@@ -3,6 +3,10 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
+    paths-ignore:
+      - 'app/src/main/assets/board/**'
+      - 'README.txt'
+      - 'tools/**'
 jobs:
   build:
     runs-on: ubuntu-latest
