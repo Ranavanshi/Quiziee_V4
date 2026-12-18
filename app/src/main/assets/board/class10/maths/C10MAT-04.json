@@ -1,0 +1,3607 @@
+{
+ "chapter": 4,
+ "chapterName": "द्विघात समीकरण / Quadratic Equations",
+ "subject": "Mathematics",
+ "questions": [
+  {
+   "id": "C10MAT-04-001",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-002",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-003",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-004",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-005",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-006",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-007",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-008",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-009",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-010",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-011",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-012",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-013",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-014",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-015",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-016",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-017",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-018",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-019",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-020",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-021",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-022",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-023",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-024",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-025",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-026",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-027",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-028",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-029",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-030",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-031",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-032",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-033",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-034",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-035",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-036",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-037",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-038",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-039",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-040",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-041",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-042",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-043",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-044",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-045",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-046",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-047",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-048",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-049",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-050",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-051",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-052",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-053",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-054",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-055",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-056",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-057",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-058",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-059",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-060",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-061",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-062",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-063",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-064",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-065",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-066",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-067",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-068",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-069",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-070",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-071",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-072",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-073",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-074",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-075",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-076",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-077",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-078",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-079",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-080",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-081",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-082",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-083",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-084",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-085",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-086",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-087",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-088",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-089",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-090",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-091",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-092",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-093",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-094",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-095",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-096",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-097",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-098",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-099",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-100",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-101",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-102",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-103",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-104",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-105",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-106",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-107",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-108",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-109",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-110",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-111",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-112",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-113",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-114",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-115",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-116",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-117",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-118",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-119",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-120",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-121",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-122",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-123",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-124",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-125",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-126",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-127",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-128",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-129",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-130",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-131",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-132",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-133",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-134",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-135",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-136",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-137",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-138",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-139",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-140",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-141",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-142",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-143",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-144",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-145",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-146",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-147",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-148",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-149",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-150",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-151",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-152",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-153",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-154",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-155",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-156",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-157",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-158",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-159",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-160",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-161",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-162",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-163",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-164",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-165",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-166",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-167",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-168",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-169",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-170",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-171",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-172",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-173",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-174",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-175",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-176",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-177",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-178",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-179",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-180",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-181",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-182",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-183",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-184",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-185",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-186",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-187",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-188",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-189",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-190",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-191",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-192",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-193",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-194",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-195",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-196",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-197",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-198",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-199",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-200",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-201",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-202",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-203",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-204",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-205",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-206",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-207",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-208",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-209",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-210",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-211",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-212",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-213",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-214",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-215",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-216",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-217",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-218",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-219",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-220",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-221",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-222",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-223",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-224",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-225",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-226",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-227",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-228",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-229",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-230",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-231",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-232",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-233",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-234",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-235",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-236",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-237",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-238",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-239",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-240",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-241",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-242",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-243",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-244",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-245",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-246",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-247",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-248",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-249",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-250",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-251",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-252",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-253",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-254",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-255",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-256",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-257",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-258",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-259",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-260",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-261",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-262",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-263",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-264",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-265",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-266",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-267",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-268",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-269",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-270",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  },
+  {
+   "id": "C10MAT-04-271",
+   "q": "समीकरण x² + (-6)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 7 = 0?",
+   "options": [
+    "8",
+    "-8",
+    "64",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(7) = 8 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 8."
+  },
+  {
+   "id": "C10MAT-04-272",
+   "q": "समीकरण x² + (-7)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 8 = 0?",
+   "options": [
+    "17",
+    "-17",
+    "81",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(8) = 17 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 17."
+  },
+  {
+   "id": "C10MAT-04-273",
+   "q": "समीकरण x² + (-8)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 9 = 0?",
+   "options": [
+    "28",
+    "-28",
+    "100",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(9) = 28 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 28."
+  },
+  {
+   "id": "C10MAT-04-274",
+   "q": "समीकरण x² + (-9)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 10 = 0?",
+   "options": [
+    "41",
+    "-41",
+    "121",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(10) = 41 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 41."
+  },
+  {
+   "id": "C10MAT-04-275",
+   "q": "समीकरण x² + (-10)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 6 = 0?",
+   "options": [
+    "76",
+    "-76",
+    "124",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(6) = 76 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 76."
+  },
+  {
+   "id": "C10MAT-04-276",
+   "q": "समीकरण x² + (-5)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 7 = 0?",
+   "options": [
+    "-3",
+    "3",
+    "53",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(7) = -3 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -3."
+  },
+  {
+   "id": "C10MAT-04-277",
+   "q": "समीकरण x² + (-6)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 8 = 0?",
+   "options": [
+    "4",
+    "-4",
+    "68",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(8) = 4 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 4."
+  },
+  {
+   "id": "C10MAT-04-278",
+   "q": "समीकरण x² + (-7)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 9 = 0?",
+   "options": [
+    "13",
+    "-13",
+    "85",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(9) = 13 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 13."
+  },
+  {
+   "id": "C10MAT-04-279",
+   "q": "समीकरण x² + (-8)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 10 = 0?",
+   "options": [
+    "24",
+    "-24",
+    "104",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(10) = 24 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 24."
+  },
+  {
+   "id": "C10MAT-04-280",
+   "q": "समीकरण x² + (-9)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 6 = 0?",
+   "options": [
+    "57",
+    "-57",
+    "105",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(6) = 57 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 57."
+  },
+  {
+   "id": "C10MAT-04-281",
+   "q": "समीकरण x² + (-10)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 7 = 0?",
+   "options": [
+    "72",
+    "-72",
+    "128",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(7) = 72 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 72."
+  },
+  {
+   "id": "C10MAT-04-282",
+   "q": "समीकरण x² + (-5)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 8 = 0?",
+   "options": [
+    "-7",
+    "7",
+    "57",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(8) = -7 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -7."
+  },
+  {
+   "id": "C10MAT-04-283",
+   "q": "समीकरण x² + (-6)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 9 = 0?",
+   "options": [
+    "0",
+    "1",
+    "72",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(9) = 0 (वास्तविक और बराबर / Real and equal)।\nD = b² - 4ac = 0."
+  },
+  {
+   "id": "C10MAT-04-284",
+   "q": "समीकरण x² + (-7)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 10 = 0?",
+   "options": [
+    "9",
+    "-9",
+    "89",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(10) = 9 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 9."
+  },
+  {
+   "id": "C10MAT-04-285",
+   "q": "समीकरण x² + (-8)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 6 = 0?",
+   "options": [
+    "40",
+    "-40",
+    "88",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(6) = 40 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 40."
+  },
+  {
+   "id": "C10MAT-04-286",
+   "q": "समीकरण x² + (-9)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 7 = 0?",
+   "options": [
+    "53",
+    "-53",
+    "109",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(7) = 53 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 53."
+  },
+  {
+   "id": "C10MAT-04-287",
+   "q": "समीकरण x² + (-10)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 8 = 0?",
+   "options": [
+    "68",
+    "-68",
+    "132",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(8) = 68 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 68."
+  },
+  {
+   "id": "C10MAT-04-288",
+   "q": "समीकरण x² + (-5)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 9 = 0?",
+   "options": [
+    "-11",
+    "11",
+    "61",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(9) = -11 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -11."
+  },
+  {
+   "id": "C10MAT-04-289",
+   "q": "समीकरण x² + (-6)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 10 = 0?",
+   "options": [
+    "-4",
+    "4",
+    "76",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(10) = -4 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -4."
+  },
+  {
+   "id": "C10MAT-04-290",
+   "q": "समीकरण x² + (-7)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 6 = 0?",
+   "options": [
+    "25",
+    "-25",
+    "73",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(6) = 25 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 25."
+  },
+  {
+   "id": "C10MAT-04-291",
+   "q": "समीकरण x² + (-8)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 7 = 0?",
+   "options": [
+    "36",
+    "-36",
+    "92",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(7) = 36 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 36."
+  },
+  {
+   "id": "C10MAT-04-292",
+   "q": "समीकरण x² + (-9)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 8 = 0?",
+   "options": [
+    "49",
+    "-49",
+    "113",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(8) = 49 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 49."
+  },
+  {
+   "id": "C10MAT-04-293",
+   "q": "समीकरण x² + (-10)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 9 = 0?",
+   "options": [
+    "64",
+    "-64",
+    "136",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(9) = 64 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 64."
+  },
+  {
+   "id": "C10MAT-04-294",
+   "q": "समीकरण x² + (-5)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 10 = 0?",
+   "options": [
+    "-15",
+    "15",
+    "65",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(10) = -15 (कोई वास्तविक मूल नहीं / No real roots)।\nD = b² - 4ac = -15."
+  },
+  {
+   "id": "C10MAT-04-295",
+   "q": "समीकरण x² + (-6)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-6)x + 6 = 0?",
+   "options": [
+    "12",
+    "-12",
+    "60",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-6)² - 4(1)(6) = 12 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 12."
+  },
+  {
+   "id": "C10MAT-04-296",
+   "q": "समीकरण x² + (-7)x + 7 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-7)x + 7 = 0?",
+   "options": [
+    "21",
+    "-21",
+    "77",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-7)² - 4(1)(7) = 21 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 21."
+  },
+  {
+   "id": "C10MAT-04-297",
+   "q": "समीकरण x² + (-8)x + 8 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-8)x + 8 = 0?",
+   "options": [
+    "32",
+    "-32",
+    "96",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-8)² - 4(1)(8) = 32 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 32."
+  },
+  {
+   "id": "C10MAT-04-298",
+   "q": "समीकरण x² + (-9)x + 9 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-9)x + 9 = 0?",
+   "options": [
+    "45",
+    "-45",
+    "117",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-9)² - 4(1)(9) = 45 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 45."
+  },
+  {
+   "id": "C10MAT-04-299",
+   "q": "समीकरण x² + (-10)x + 10 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-10)x + 10 = 0?",
+   "options": [
+    "60",
+    "-60",
+    "140",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-10)² - 4(1)(10) = 60 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 60."
+  },
+  {
+   "id": "C10MAT-04-300",
+   "q": "समीकरण x² + (-5)x + 6 = 0 के विविक्तकर (D) का मान क्या है? / What is the discriminant (D) of x² + (-5)x + 6 = 0?",
+   "options": [
+    "1",
+    "-1",
+    "49",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "D = b² - 4ac = (-5)² - 4(1)(6) = 1 (वास्तविक और भिन्न / Real and distinct)।\nD = b² - 4ac = 1."
+  }
+ ]
+}

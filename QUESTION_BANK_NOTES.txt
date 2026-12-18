@@ -1,0 +1,28 @@
+QUIZIEE V4 - Class 10 board question bank: what was imported and changed
+=========================================================================
+Source PDFs claimed ~19,000 questions. After removing "Set N -" copies (same question repeated with
+shuffled options) and meaningless template filler ("Which is true about X in Class 10 ...?"):
+  Maths 71 | Science 24 (Ch 1-2 only) | Social Science 59 | Hindi 61 | Sanskrit 96
+Plus the existing 186 Science and 80 Geography questions. Total in app: 577.
+
+Fixed / changed
+- Geography file moved from NEET list to Class 10 Geography; its answers were 1-based (answer 4 of 4) -> now 0-based.
+- Maths: Hindi text in the PDF had lost all symbols (a, b, pi, 2*pi*r...). Hindi stems/explanations rewritten.
+- Science/Economics: Hindi explanations/stems that had lost CO2, HCl, pH, HDI, IMR etc. rewritten.
+- Italy unification question reworded (1861 vs 1871 was ambiguous).
+- "Highest net sown area" -> "highest percentage of net sown area" (Punjab).
+- Biotic resource question: distractor "Coal" replaced (coal is arguably biotic in origin).
+- Sri Lankan Tamils question reworded (religion).
+- BMI question was circular ("BMI measures Body Mass Index") -> "BMI stands for?".
+- Hindi: "Mere bina tum prabhu" is by Rilke (PDF said Raidas); "Swadeshi" is by Premghan (PDF said Dinkar).
+- Sanskrit: PDF text had missing conjuncts (e.g. "vinu" for "Vishnu"); all rewritten. Guru Gobind Singh birthplace
+  question had a nonsense answer ("gurudwara") -> Takht Sri Patna Sahib. Alasakatha fire question reworded.
+- Existing Science questions: options shuffled so the correct answer is not so often option B (177 of 186).
+
+Removed (could not be verified - please check against the textbook)
+- Per capita income of India vs other countries (depends on the year).
+- Hindi Godhuli: authors/genre of "Jit-jit main nirkhat hoon" and "Machhli".
+- Hindi Varnika: authors of "Dahi wali Mangamma", "Maa", "Nagar".
+- Sanskrit: Rigveda "24 rishikas", "about 40 poetesses / 150 verses", the 4th lazy man's dialogue,
+  "Upanishads were composed by Vedavyasa", Karna's "tam ca dattam ca" verse, Mandakini forms of address.
+- All meaningless filler: Science Ch 3-16, Social Science Ch 3+ (only 5 of 21 chapters have real questions).

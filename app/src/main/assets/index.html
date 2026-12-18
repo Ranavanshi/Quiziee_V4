@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiziee</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0e1446">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--ink:#14213d;--muted:#5b6784;--line:#d5dcea;--accent:#2a4fd6;--on:#fff;--good:#1b8a5a;--goodbg:#dff5ea;--bad:#c23b3b;--badbg:#fbe3e3}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#0f1524;--card:#1a2238;--ink:#eef1fa;--muted:#9aa5c4;--line:#2d3858;--accent:#7c9bff;--on:#0f1524;--good:#5fd6a0;--goodbg:#17382b;--bad:#ff8a8a;--badbg:#3d1c1f}}
+:root[data-theme=dark]{--bg:#0f1524;--card:#1a2238;--ink:#eef1fa;--muted:#9aa5c4;--line:#2d3858;--accent:#7c9bff;--on:#0f1524;--good:#5fd6a0;--goodbg:#17382b;--bad:#ff8a8a;--badbg:#3d1c1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;display:flex;justify-content:center}
+main{width:100%;max-width:600px;padding:20px 16px 40px}
+h1{font-size:21px;line-height:1.4;margin:0 0 14px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);transition:width .3s}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-size:13px;margin:10px 0 14px}
+.opt,.btn,select{font:inherit;font-size:16px}
+.opt{display:block;width:100%;text-align:left;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;min-height:52px}
+.opt.right{background:var(--goodbg);border-color:var(--good)}.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.letters{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:10px}
+.letters .opt{text-align:center;font-weight:700;margin:0;font-size:20px}
+.btn{display:block;width:100%;font-weight:700;background:var(--accent);color:var(--on);border:0;border-radius:12px;padding:13px;cursor:pointer;margin-top:8px;text-align:center}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+select{width:100%;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);margin:4px 0 14px}
+label{font-size:14px;color:var(--muted)}
+.note{min-height:22px;font-weight:600;margin:4px 0 8px}.good{color:var(--good)}.bad{color:var(--bad)}
+.qwrap{overflow-x:auto;margin:0 0 14px}
+.qimg{display:block;width:100%;height:auto;background:#fff;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}
+.qimg.zoom{width:190%;max-width:none;cursor:zoom-out}
+.score{font-size:54px;font-weight:800;text-align:center;margin:10px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0}td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left;font-size:15px}
+.info{color:var(--muted);font-size:14px;margin:0 0 14px;line-height:1.5}
+.star{font-size:26px;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer;padding:0 4px}.star.on{color:#e5a000}
+#tm{color:var(--accent);margin-left:8px}#tm.low{color:var(--bad)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;margin-top:12px}
+#grid button{font:inherit;font-size:14px;padding:9px 0;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+#grid .g{background:var(--goodbg);border-color:var(--good)}#grid .r{background:var(--badbg);border-color:var(--bad)}#grid .cur{outline:3px solid var(--accent)}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:14px}
+.rv .o{padding:6px 8px;border-radius:8px;margin-top:6px;font-size:15px}.rv .o.right{background:var(--goodbg)}.rv .o.wrong{background:var(--badbg)}
+.top{display:flex;justify-content:space-between;align-items:center}.top button{font:inherit;font-size:13px;background:none;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:5px 12px;cursor:pointer}
+.in{width:100%;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px;margin:4px 0 12px}
+.top{gap:8px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-size:13px;color:var(--muted)}
+.card b{display:block;font-size:24px;color:var(--ink)}
+.chart{width:100%;height:110px;display:block;margin:6px 0 14px}
+.rec{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;font-size:14px}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 4px}
+.mini{font:inherit;font-size:14px;font-weight:700;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:10px 4px;cursor:pointer}
+.mini.on{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+textarea.in{resize:vertical;margin-bottom:6px}
+.npv{background:var(--card);border-left:4px solid var(--accent);border-radius:8px;padding:8px 10px;font-size:14px;margin:8px 0;white-space:pre-wrap}
+#splash{position:fixed;inset:0;z-index:50;background:#0e1446;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;transition:opacity .4s}
+#splash.done{opacity:0;pointer-events:none}
+#splash .logo{width:170px;height:170px;border-radius:30px;animation:pop 1.2s ease-in-out infinite alternate}
+#splash p{margin:22px 0 26px;opacity:.9;font-size:15px}
+#splash .pb{width:220px;height:8px;border-radius:99px;background:rgba(255,255,255,.3);overflow:hidden}
+#splash .pf{height:100%;width:0;background:#fff;border-radius:99px;animation:pf 2.4s ease-out forwards}
+@keyframes pf{to{width:88%}}@keyframes pop{to{transform:scale(1.08)}}
+#menu{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.45);display:flex;align-items:flex-start;justify-content:flex-end}
+#menu .sheet{background:var(--card);margin:56px 12px 0;border-radius:14px;padding:8px;min-width:220px;max-width:92vw;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+#menu .sheet button{display:block;width:100%;text-align:left;font:inherit;font-size:16px;color:var(--ink);background:none;border:0;padding:13px 12px;border-radius:10px;cursor:pointer}
+#menu .sheet button:active{background:var(--line)}#menu .sheet .cl{color:var(--muted)}
+#menu .about{padding:10px 12px;font-size:14px;line-height:1.55;color:var(--ink)}
+#mn{font-size:24px;line-height:1;padding:4px 12px}
+.avs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 14px}
+.av{font-size:30px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 0;cursor:pointer}
+.av.on{border-color:var(--accent);background:var(--goodbg)}
+.hello{display:flex;align-items:center;gap:12px;margin:4px 0 14px}.hello .av{width:54px;height:54px;font-size:30px;padding:0;display:flex;align-items:center;justify-content:center}
+.brand{display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:20px;letter-spacing:.5px;color:var(--ink)}
+.rbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.rbox h3{margin:0 0 8px;font-size:17px}
+.rrow{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}.rrow:last-child{border-bottom:0}
+.rrow span{color:var(--muted)}.rrow b{white-space:nowrap}
+.pbar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:8px 0}.pbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#4a7fe0,#5ec2a6)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.tile{border-radius:14px;padding:12px 4px;text-align:center;font-size:14px;border:1px solid var(--line);background:var(--card)}
+.tile b{display:block;font-size:30px;margin-top:4px}
+.tile.g{background:var(--goodbg)}.tile.r{background:var(--badbg)}
+.rwho{display:flex;align-items:center;gap:12px;margin:14px 0}.rwho .av{width:58px;height:58px;font-size:30px;padding:0;display:flex;align-items:center;justify-content:center;flex:none}
+.rt{text-align:center;margin:6px 0 2px;font-size:28px}
+.expl{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:10px 12px;margin:6px 0 10px;font-size:15px;line-height:1.55;white-space:pre-wrap}.expl b{display:block;margin-bottom:4px;color:var(--accent)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<div id="splash"><img class="logo" src="logo.png" alt="Quiziee"><p>Practice karo, Exam crack karo</p><div class="pb"><div class="pf" id="pf"></div></div></div>
+<script src="firebase-config.js"></script>
+<script>
+/* Data: data/index.json lists papers; each is data/<id>.json. Question: id, paper, year, n, subject, q, options[4],
+   answer (0-3), answers (optional list, any accepted), image, imageOnly, outOfSyllabus. */
+var app=document.getElementById("app"),INDEX=[],POOL={},Q=[],i=0,picks=[];
+function esc(s){var d=document.createElement("div");d.textContent=s==null?"":s;return d.innerHTML}
+function shuffle(a){for(var n=a.length-1;n>0;n--){var j=Math.floor(Math.random()*(n+1)),t=a[n];a[n]=a[j];a[j]=t}return a}
+function isRight(x,k){return x.answers?x.answers.indexOf(k)>=0:k===x.answer}
+function ls(k,d){try{return JSON.parse(localStorage.getItem(k)||d)}catch(e){return JSON.parse(d)}}
+function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var BM=ls("neetBM","[]"),WR=ls("neetWR","[]"),DL=ls("neetDL","[]"),DN=ls("neetDN","{}"),TH=ls("neetTheme",'"auto"');
+function addTo(a,id,key){if(a.indexOf(id)<0){a.push(id);sv(key,a);cloudSave()}}
+function delFrom(a,id,key){var p=a.indexOf(id);if(p>=0){a.splice(p,1);sv(key,a);cloudSave()}}
+function theme(){if(TH==="auto")document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme",TH)}
+theme();
+/* Timer: off | up | down (1 min per question) */
+var T={mode:"off",secs:0,limit:0,h:null};
+function fmt(s){s=Math.max(0,s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),r=s%60;return(h?h+":":"")+(h&&m<10?"0":"")+m+":"+(r<10?"0":"")+r}
+function elapsed(){return T.mode==="down"?T.limit-T.secs:T.secs}
+function stopTimer(){clearInterval(T.h);T.h=null}
+function showTm(){var e=document.getElementById("tm");if(!e||T.mode==="off")return;e.textContent=fmt(T.secs);e.className=(T.mode==="down"&&T.secs<=60)?"low":""}
+function startTimer(mode,n){
+  stopTimer();T.mode=mode;T.limit=n*60;T.secs=mode==="down"?T.limit:0;
+  if(mode==="off")return;
+  T.h=setInterval(function(){
+    if(T.mode==="down"){T.secs--;if(T.secs<=0){T.secs=0;stopTimer();result();return}}else T.secs++;
+    showTm();
+  },1000);
+}
+
+if("serviceWorker" in navigator)window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});
+/* ---------- Login, dashboard, saved results (Firebase) ---------- */
+var USER=null,DB=null,AUTH=null,GUEST=false,SAVED=false,PAPER="ALL",SUBJ="All";
+function cloudSave(){if(USER&&DB)DB.collection("users").doc(USER.uid).set({bm:BM,wr:WR,dl:DL,dn:DN},{merge:true}).catch(function(){})}
+function loadScript(u){return new Promise(function(ok,no){var e=document.createElement("script");e.src=u;e.onload=ok;e.onerror=no;document.head.appendChild(e)})}
+function normCls(c){c=String(c||"");if(/dropper/i.test(c))return"Dropper";if(c==="10th"||c==="12th")return c;return""}
+var PROFILE=ls("neetProfile","null"),splashT0=Date.now();
+if(PROFILE)PROFILE.cls=normCls(PROFILE.cls);
+
+function hideSplash(){
+  var sp=document.getElementById("splash");if(!sp)return;
+  var pf=document.getElementById("pf");if(pf){pf.style.animation="none";pf.style.width="100%";pf.style.transition="width .25s"}
+  setTimeout(function(){sp.classList.add("done");setTimeout(function(){if(sp.parentNode)sp.parentNode.removeChild(sp)},450)},Math.max(250,1500-(Date.now()-splashT0)));
+}
+setTimeout(hideSplash,12000);
+function profileOK(p){return !!(p&&p.name&&p.cls&&p.target)}
+function mergeCloud(x){
+  (x.bm||[]).forEach(function(id){if(BM.indexOf(id)<0)BM.push(id)});
+  (x.wr||[]).forEach(function(id){if(WR.indexOf(id)<0)WR.push(id)});
+  (x.dl||[]).forEach(function(id){if(DL.indexOf(id)<0)DL.push(id)});
+  Object.keys(x.dn||{}).forEach(function(id){if(!DN[id])DN[id]=x.dn[id]});
+  sv("neetBM",BM);sv("neetWR",WR);sv("neetDL",DL);sv("neetDN",DN);
+  if(x.profile){PROFILE=x.profile;PROFILE.cls=normCls(PROFILE.cls);sv("neetProfile",PROFILE)}
+}
+function authOffline(){
+  app.innerHTML='<h1>Quiziee</h1><p class="info">Login is required. Please connect to the internet for the first login, then tap Retry.</p><button class="btn" id="rt">Retry</button>';
+  document.getElementById("rt").onclick=function(){location.reload()};
+}
+function boot(){
+  if(!window.FIREBASE_CONFIG){home();hideSplash();return}
+  var base="https://www.gstatic.com/firebasejs/10.12.2/";
+  loadScript(base+"firebase-app-compat.js").then(function(){return loadScript(base+"firebase-auth-compat.js")})
+  .then(function(){return loadScript(base+"firebase-firestore-compat.js")})
+  .then(function(){
+    firebase.initializeApp(window.FIREBASE_CONFIG);AUTH=firebase.auth();DB=firebase.firestore();
+    AUTH.onAuthStateChanged(function(u){
+      USER=u;
+      if(!u){PROFILE=null;try{localStorage.removeItem("neetProfile")}catch(e){}authScreen();hideSplash();return}
+      DB.collection("users").doc(u.uid).get().then(function(d){if(d.exists)mergeCloud(d.data());cloudSave()})
+      .catch(function(){}).then(function(){if(profileOK(PROFILE))home();else profileScreen(true);hideSplash()});
+    });
+  }).catch(function(){
+    if(profileOK(PROFILE))home();else authOffline();
+    hideSplash();
+  });
+}
+/* ---------- Menu, profile ---------- */
+var AVATARS=["\uD83E\uDD8A","\uD83D\uDC3C","\uD83E\uDD89","\uD83D\uDC2F","\uD83D\uDC2C","\uD83E\uDD81","\uD83D\uDC27","\uD83D\uDC28"];
+var BRAND='<span class="brand"><svg width="18" height="22" viewBox="0 0 18 22"><path d="M11 0L0 13h7l-2 9 13-14h-8z" fill="#f5a300"/></svg>QUIZIEE</span>';
+function topBar(){return '<div class="top">'+BRAND+'<button id="mn" aria-label="Menu">\u2630</button></div>'}
+function bindMenu(){var b=document.getElementById("mn");if(b)b.onclick=openMenu}
+function openMenu(){
+  var m=document.createElement("div");m.id="menu";
+  m.innerHTML='<div class="sheet"><button data-k="home">Home</button><button data-k="dash">Dashboard</button><button data-k="prof">Profile</button><button data-k="cls">Change class</button><button data-k="theme">Theme: '+TH+'</button><button data-k="about">About app</button><button data-k="out">Log out</button><button data-k="x" class="cl">Close</button></div>';
+  document.body.appendChild(m);
+  m.onclick=function(e){
+    var k=e.target.getAttribute?e.target.getAttribute("data-k"):null;
+    if(e.target===m||k==="x"){m.remove();return}
+    if(!k)return;
+    if(k==="theme"){TH=TH==="auto"?"dark":TH==="dark"?"light":"auto";sv("neetTheme",TH);theme();e.target.textContent="Theme: "+TH;return}
+    if(k==="about"){
+      var total=INDEX.reduce(function(a,p){return a+p.count},0);
+      m.querySelector(".sheet").innerHTML='<div class="about"><b>Quiziee</b><br>Version 1.2<br><br>'+INDEX.length+' previous year papers, '+total+' questions with answer keys.<br><br>Features:year-wise papers, subject practice, 1 minute per question timer, bookmarks, doubts and notes, mistakes list, result card, dashboard.<br><br>Answers follow the key printed with each paper. If you find a mistake, check the official key.<br><br>Made with ❤️ by Divyanshu </div><button data-k="x" class="cl">Close</button>';
+      return;
+    }
+    m.remove();
+    if(k==="home")home();
+    else if(k==="dash"){if(USER&&DB)dash();else alert("Dashboard needs login and internet.")}
+    else if(k==="prof")profileScreen(false);
+    else if(k==="cls")changeClass();
+    else if(k==="out"){if(AUTH){AUTH.signOut()}else home()}
+  };
+}
+function profileScreen(first){
+  var p=PROFILE||{},av=p.avatar||AVATARS[0],yr=new Date().getFullYear(),yrs=[];
+  for(var k=0;k<6;k++)yrs.push(yr+k);
+  app.innerHTML=(first?'':topBar())+'<h1>'+(first?'Create your profile':'My profile')+'</h1><p class="info">'+(first?'This is needed once. ':'')+'Your phone number is optional and is only stored in your own account.</p>'+
+   '<label>Avatar</label><div class="avs" id="avs">'+AVATARS.map(function(a){return '<button class="av'+(a===av?' on':'')+'" data-a="'+a+'">'+a+'</button>'}).join('')+'</div>'+
+   '<label>Name</label><input id="pn" class="in" autocomplete="name">'+
+   '<label>Class</label><select id="pc"><option value="">Select class</option><option>10th</option><option>12th</option><option>Dropper</option></select>'+
+   '<label>Exam target year</label><select id="py"><option value="">Select year</option>'+yrs.map(function(y){return '<option>'+y+'</option>'}).join('')+'</select>'+
+   '<label>Phone (optional)</label><input id="pph" class="in" type="tel" autocomplete="tel">'+
+   '<div class="note bad" id="pe"></div><button class="btn" id="ps">Save profile</button>'+(first?'':'<button class="btn alt" id="pb">Back</button>');
+  bindMenu();
+  document.getElementById("pn").value=p.name||(USER&&USER.displayName)||"";
+  document.getElementById("pc").value=p.cls||"";document.getElementById("py").value=p.target||"";document.getElementById("pph").value=p.phone||"";
+  document.querySelectorAll(".av").forEach(function(b){b.onclick=function(){av=b.getAttribute("data-a");document.querySelectorAll(".av").forEach(function(x){x.classList.toggle("on",x===b)})}});
+  var pb=document.getElementById("pb");if(pb)pb.onclick=home;
+  document.getElementById("ps").onclick=function(){
+    var n=document.getElementById("pn").value.trim(),c=document.getElementById("pc").value,t=document.getElementById("py").value,ph=document.getElementById("pph").value.trim(),pe=document.getElementById("pe");
+    if(n.length<2){pe.textContent="Please enter your name.";return}
+    if(!c){pe.textContent="Please select your class.";return}
+    if(!t){pe.textContent="Please select your target year.";return}
+    PROFILE={name:n,cls:c,target:t,phone:ph,avatar:av};sv("neetProfile",PROFILE);
+    if(USER&&DB){DB.collection("users").doc(USER.uid).set({profile:PROFILE},{merge:true}).catch(function(){});USER.updateProfile({displayName:n}).catch(function(){})}
+    home();
+  };
+}
+function friendly(e){
+  var c=e&&e.code||"";
+  if(/invalid-credential|wrong-password|user-not-found|invalid-login/.test(c))return "Wrong email or password.";
+  if(c==="auth/email-already-in-use")return "This email already has an account. Log in instead.";
+  if(c==="auth/weak-password")return "Password must be at least 6 characters.";
+  if(c==="auth/invalid-email")return "That email address is not valid.";
+  if(c==="auth/network-request-failed")return "No internet connection.";
+  if(c==="auth/unauthorized-domain")return "This website address is not allowed yet. Add it under Authentication > Settings > Authorized domains.";
+  return (e&&e.message)||"Something went wrong.";
+}
+function authScreen(msg){
+  var signup=false;
+  function draw(){
+    app.innerHTML='<h1>Quiziee</h1><p class="info">Log in to save your results and see your progress.</p>'+
+      (signup?'<label>Name</label><input id="nm" class="in" autocomplete="name">':'')+
+      '<label>Email</label><input id="em" class="in" type="email" autocomplete="email">'+
+      '<label>Password</label><input id="pw" class="in" type="password" autocomplete="'+(signup?'new-password':'current-password')+'">'+
+      '<div class="note bad" id="er">'+esc(msg||"")+'</div>'+
+      '<button class="btn" id="ok">'+(signup?'Create account':'Log in')+'</button>'+
+      '<button class="btn alt" id="sw">'+(signup?'I already have an account':'Create new account')+'</button>'+
+      (signup?'':'<button class="btn alt" id="fg">Forgot password</button>');
+    msg="";
+    var er=document.getElementById("er");
+    function fail(e){er.className="note bad";er.textContent=friendly(e)}
+    document.getElementById("ok").onclick=function(){
+      var em=document.getElementById("em").value.trim(),pw=document.getElementById("pw").value,nm=signup?document.getElementById("nm").value.trim():"";
+      if(!em||pw.length<6){er.className="note bad";er.textContent="Enter your email and a password of at least 6 characters.";return}
+      this.disabled=true;
+      if(signup)AUTH.createUserWithEmailAndPassword(em,pw).then(function(cr){return cr.user.updateProfile({displayName:nm||em.split("@")[0]})}).then(function(){}).catch(function(e){draw();fail(e)});
+      else AUTH.signInWithEmailAndPassword(em,pw).catch(function(e){document.getElementById("ok").disabled=false;fail(e)});
+    };
+    document.getElementById("sw").onclick=function(){signup=!signup;draw()};
+    var fg=document.getElementById("fg");
+    if(fg)fg.onclick=function(){
+      var em=document.getElementById("em").value.trim();
+      if(!em){er.className="note bad";er.textContent="Type your email first.";return}
+      AUTH.sendPasswordResetEmail(em).then(function(){er.className="note good";er.textContent="Password reset email sent. Check your inbox."}).catch(fail);
+    };
+  }
+  draw();
+}
+function paperTitle(id){if(id&&String(id).indexOf("BK:")===0)return String(id).slice(3);var p=INDEX.filter(function(x){return x.id===id})[0];return p?p.title:(id==="REVISE"?"Revision":"All papers")}
+function dash(){
+  if(!USER){home();return}
+  var name=(PROFILE&&PROFILE.name)||USER.displayName||(USER.email||"").split("@")[0];
+  app.innerHTML=topBar()+'<h1>Hi, '+esc(name)+'</h1>'+
+    '<button class="btn" id="st">Start practice</button><div id="dl" class="info" style="margin-top:14px">Loading your results...</div>';
+  document.getElementById("st").onclick=home;
+  bindMenu();
+  DB.collection("users").doc(USER.uid).collection("attempts").orderBy("tsMs","desc").limit(100).get().then(function(sn){
+    var A=sn.docs.map(function(d){return d.data()}),dl=document.getElementById("dl");
+    if(!A.length){dl.textContent="No results yet. Finish a practice set and it will appear here.";return}
+    var tq=0,tc=0,best=-1,sum=0,bySub={};
+    A.forEach(function(a){
+      tq+=a.total;tc+=a.correct;var p=a.max?a.marks/a.max*100:0;sum+=p;if(p>best)best=p;
+      Object.keys(a.by||{}).forEach(function(k){var r=bySub[k]||(bySub[k]={c:0,t:0});r.c+=a.by[k].c;r.t+=a.by[k].t});
+    });
+    var last=A.slice(0,10).reverse(),bw=300/last.length,bars=last.map(function(a,k){
+      var p=Math.max(0,a.max?a.marks/a.max*100:0),h=p*0.9;
+      return '<rect x="'+(k*bw+3)+'" y="'+(100-h)+'" width="'+(bw-6)+'" height="'+h+'" rx="3" fill="var(--accent)"><title>'+Math.round(p)+'%</title></rect>';
+    }).join('');
+    dl.className="";dl.style.marginTop="14px";
+    dl.innerHTML='<div class="cards"><div class="card"><b>'+A.length+'</b>Practice sets</div><div class="card"><b>'+tq+'</b>Questions done</div>'+
+      '<div class="card"><b>'+Math.round(tc/tq*100)+'%</b>Overall accuracy</div><div class="card"><b>'+Math.round(best)+'%</b>Best score</div></div>'+
+      '<h1 style="font-size:17px">Last '+last.length+' scores</h1><svg class="chart" viewBox="0 0 300 100" preserveAspectRatio="none">'+bars+'</svg>'+
+      '<h1 style="font-size:17px">By subject</h1><table>'+Object.keys(bySub).map(function(k){var r=bySub[k];return '<tr><td>'+esc(k)+'</td><td>'+Math.round(r.c/r.t*100)+'% ('+r.c+'/'+r.t+')</td></tr>'}).join('')+'</table>'+
+      '<h1 style="font-size:17px">Recent results</h1>'+A.slice(0,10).map(function(a){
+        return '<div class="rec"><b>'+a.marks+' / '+a.max+'</b> | '+Math.round(a.correct/a.total*100)+'% | '+esc(paperTitle(a.paper))+' | '+esc(a.subject)+'<br>'+new Date(a.tsMs).toLocaleString()+(a.secs?' | '+fmt(a.secs):'')+'</div>';
+      }).join('');
+  }).catch(function(){document.getElementById("dl").textContent="Could not load results. Check your internet and try again."});
+}
+/* ---------- NEET papers are inside the app. Board questions come from the website (GitHub Pages) ---------- */
+var SITE="https://ranavanshi.github.io/Quiziee_V2/app/src/main/assets/";
+var IS_APP=(location.hostname==="appassets.androidplatform.net");
+var BOARD_BASE=IS_APP?SITE:"";
+var CACHE="quiziee-v3";
+function fetchT(u,ms){ /* fetch that gives up after ms, so bad networks fall back fast */
+  return new Promise(function(res,rej){
+    var done=false,t=setTimeout(function(){if(!done){done=true;rej(0)}},ms);
+    fetch(u,{cache:"no-cache"}).then(function(r){if(!done){done=true;clearTimeout(t);res(r)}},function(e){if(!done){done=true;clearTimeout(t);rej(e)}});
+  });
+}
+/* remote files: 1) online copy (and save it)  2) last saved copy  3) copy bundled inside the app */
+function getJSON(path,remote){
+  if(!remote)return fetch(path).then(function(r){if(!r.ok)throw 0;return r.json()});
+  var u=BOARD_BASE+path;
+  return fetchT(u,6000).then(function(r){
+    if(!r.ok)throw 0;
+    var cp=r.clone();
+    if(window.caches)caches.open(CACHE).then(function(c){c.put(u,cp)}).catch(function(){});
+    return r.json();
+  }).catch(function(){
+    var fromCache=window.caches?caches.open(CACHE).then(function(c){return c.match(u)}).then(function(h){if(!h)throw 0;return h.json()}):Promise.reject(0);
+    return fromCache.catch(function(){
+      return fetch(path).then(function(r){if(!r.ok)throw 0;return r.json()});
+    });
+  });
+}
+/* After the board list loads, quietly save every chapter for offline use (at most once per 12 h, only when online) */
+function prefetchBoard(idx){
+  if(!IS_APP||!window.caches||navigator.onLine===false)return;
+  var cn=navigator.connection; /* the board is ~35 MB, so only pre-download on Wi-Fi */
+  if(!cn||cn.saveData||(cn.type!=="wifi"&&cn.type!=="ethernet"))return;
+  var last=+(localStorage.getItem("boardPrefetch")||0);
+  if(Date.now()-last<86400000)return;
+  var files=idx.map(function(e){return e.file}),i=0,ok=0;
+  (function next(){
+    if(i>=files.length){if(ok===files.length)try{localStorage.setItem("boardPrefetch",String(Date.now()))}catch(e){}return}
+    getJSON(files[i++],true).then(function(){ok++}).catch(function(){}).then(function(){setTimeout(next,50)});
+  })();
+}
+function imgUrl(x){return (x.board?BOARD_BASE:"")+x.image}
+getJSON("data/index.json").then(function(d){INDEX=d;boot()})
+.catch(function(){app.innerHTML='<h1>Quiziee</h1><p class="info">Could not load the questions. Please connect to the internet and reopen the app.</p><button class="btn" id="rt">Retry</button>';document.getElementById("rt").onclick=function(){location.reload()};hideSplash()});
+
+function home(){
+  stopTimer();
+  var c=(PROFILE&&PROFILE.cls)||"Dropper";
+  if(c==="10th"||c==="12th")return homeBoard(c);
+  homeNeet();
+}
+function helloHtml(p){return '<div class="hello"><span class="av on">'+(p.avatar||"\uD83C\uDFAF")+'</span><div><b>Hi, '+esc(p.name||"Student")+'</b><div class="info" style="margin:0">'+esc((p.cls||"")+(p.target?" | NEET "+p.target:""))+'</div></div></div>'}
+var BOARDQ={},BIDX=null;
+function flat(a){return [].concat.apply([],a.map(function(x){return x||[]}))}
+function loadBoardIndex(cls,cb,fail){
+  var use=function(idx){cb(idx.filter(function(e){return e["class"]===cls}).sort(function(a,z){return a.chapter-z.chapter}))};
+  if(BIDX){use(BIDX);return}
+  getJSON("board/index.json",true).then(function(idx){BIDX=idx;use(idx);prefetchBoard(idx)}).catch(fail);
+}
+function loadChapters(entries,cb,fail){
+  var out=new Array(entries.length),left=entries.length,bad=false;
+  if(!left){cb([]);return}
+  entries.forEach(function(e,i){
+    if(BOARDQ[e.file]){out[i]=BOARDQ[e.file];if(--left===0)(bad?fail():cb(flat(out)));return}
+    getJSON(e.file,true).then(function(d){
+      var qs=Array.isArray(d)?d:(d.questions||[]),cn=parseInt(e["class"],10),pad=("0"+e.chapter).slice(-2);
+      qs.forEach(function(x,k){
+        x.book=e.book;x.chapter=e.chapter;x.chapterName=e.chapterName;x.n=k+1;x["class"]=cn;
+        if(!x.subject)x.subject=e.sub;if(!x.board)x.board="BSEB";
+        if(!x.paper)x.paper="Class"+cn+"_"+e.subject+"_Ch"+pad;
+      });
+      BOARDQ[e.file]=qs;out[i]=qs;
+    }).catch(function(){bad=true}).then(function(){if(--left===0)(bad?fail():cb(flat(out)))});
+  });
+}
+function loadBoard(cls,cb,fail){loadBoardIndex(cls,function(entries){loadChapters(entries,function(all){cb(entries,all)},fail)},fail)}
+function boardFail(){
+  app.innerHTML=topBar()+'<p class="info">Could not load board questions. Please connect to the internet and try again.</p><button class="btn" id="rt">Retry</button><button class="btn alt" id="cc">Change class</button>';
+  bindMenu();document.getElementById("rt").onclick=home;document.getElementById("cc").onclick=changeClass;
+}
+function homeBoard(cls){
+  var p=PROFILE||{};
+  app.innerHTML=topBar()+helloHtml(p)+'<p class="info">Loading questions...</p>';
+  bindMenu();
+  loadBoardIndex(cls,function(entries){
+    if(!entries.length){
+      app.innerHTML=topBar()+helloHtml(p)+'<div class="rec" style="text-align:center;padding:26px 14px"><div style="font-size:42px">\uD83D\uDEA7</div><h1 style="font-size:20px;margin:10px 0 6px">Coming soon</h1><p class="info" style="margin:0">Class '+esc(cls)+' chapter-wise practice is being prepared. It will appear here soon.</p></div><button class="btn alt" id="cc">Change class</button>';
+      bindMenu();document.getElementById("cc").onclick=changeClass;return;
+    }
+    var ch={},bk={};
+    entries.forEach(function(e){var k=e.book+"|"+e.chapter;ch[k]={k:k,book:e.book,n:e.chapter,name:e.chapterName,sub:e.sub,count:e.count,e:e};bk[e.book]=(bk[e.book]||0)+e.count});
+    var ORD=["Maths","Science","History","Geography","Civics","Economics","Hindi","Sanskrit"];
+    var names=Object.keys(bk).sort(function(a,z){var i=ORD.indexOf(a.replace(/^Class \d+ /,"")),j=ORD.indexOf(z.replace(/^Class \d+ /,""));return (i<0?99:i)-(j<0?99:j)});
+    function chOpts(b){
+      var l=Object.keys(ch).map(function(k){return ch[k]}).filter(function(c){return c.book===b}).sort(function(a,z){return a.n-z.n});
+      return '<option value="'+esc(b)+'|*">All chapters ('+bk[b]+')</option>'+l.map(function(c){return '<option value="'+esc(c.k)+'">Ch '+c.n+': '+esc(c.name)+' ('+c.count+')</option>'}).join('');
+    }
+    app.innerHTML=topBar()+helloHtml(p)+
+     '<label>Subject</label><select id="bk">'+names.map(function(b){return '<option value="'+esc(b)+'">'+esc(b.replace(/^Class \d+ /,""))+' ('+bk[b]+')</option>'}).join('')+'</select>'+
+     '<label>Choose a chapter</label><select id="pp">'+chOpts(names[0])+'</select>'+
+     '<label><input type="checkbox" id="shuf"> Shuffle questions</label>'+
+     '<p class="info">Timer: 1 minute per question. It starts when you tap Start.</p>'+
+     '<button class="btn" id="go">Start</button>'+
+     '<h1 style="font-size:17px;margin-top:22px">Revise</h1><div class="row3"><button class="mini" id="r1">Bookmarks ('+BM.length+')</button><button class="mini" id="r2">Mistakes ('+WR.length+')</button><button class="mini" id="r3">Doubts ('+DL.length+')</button></div>';
+    bindMenu();
+    document.getElementById("bk").onchange=function(){document.getElementById("pp").innerHTML=chOpts(this.value)};
+    document.getElementById("go").onclick=function(){
+      var gb=this,k=document.getElementById("pp").value,sel,c;
+      if(k.slice(-2)==="|*"){var b=k.slice(0,-2);sel=entries.filter(function(e){return e.book===b});PAPER="BK:"+b+" - All chapters";SUBJ="All"}
+      else{c=ch[k];sel=[c.e];PAPER="BK:"+c.book+" - Ch "+c.n;SUBJ=c.sub||"All"}
+      gb.disabled=true;gb.textContent="Loading...";
+      loadChapters(sel,function(L){L=L.slice();if(document.getElementById("shuf").checked)shuffle(L);startQuiz(L)},function(){gb.disabled=false;gb.textContent="Start";boardFail()});
+    };
+    document.getElementById("r1").onclick=function(){revise("bm")};
+    document.getElementById("r2").onclick=function(){revise("wr")};
+    document.getElementById("r3").onclick=function(){revise("dl")};
+  },boardFail);
+}
+function changeClass(){
+  var m=document.createElement("div");m.id="menu";
+  m.innerHTML='<div class="sheet"><div class="about"><b>Choose your class</b></div><button data-c="10th">Class 10th</button><button data-c="12th">Class 12th</button><button data-c="Dropper">Dropper</button><button data-c="x" class="cl">Cancel</button></div>';
+  document.body.appendChild(m);
+  m.onclick=function(e){
+    var c=e.target.getAttribute?e.target.getAttribute("data-c"):null;
+    if(e.target===m||c==="x"){m.remove();return}
+    if(!c)return;
+    PROFILE=PROFILE||{};PROFILE.cls=c;sv("neetProfile",PROFILE);
+    if(USER&&DB)DB.collection("users").doc(USER.uid).set({profile:PROFILE},{merge:true}).catch(function(){});
+    m.remove();home();
+  };
+}
+function homeNeet(){
+  var p=PROFILE||{},papers=INDEX.slice().sort(function(a,b){return b.year-a.year||(a.id<b.id?-1:1)});
+  app.innerHTML=topBar()+'<div class="hello"><span class="av on">'+(p.avatar||"\uD83C\uDFAF")+'</span><div><b>Hi, '+esc(p.name||"Student")+'</b><div class="info" style="margin:0">'+esc((p.cls||"")+(p.target?" | NEET "+p.target:""))+'</div></div></div>'+
+   '<label>Paper (one year at a time)</label><select id="pp">'+papers.map(function(x){return '<option value="'+x.id+'">'+esc(x.title)+' ('+x.count+')</option>'}).join('')+'</select>'+
+   '<label>Subject</label><select id="sub"><option value="">All subjects</option><option>Biology</option><option>Chemistry</option><option>Physics</option></select>'+
+   '<label><input type="checkbox" id="shuf"> Shuffle questions</label><br>'+
+   '<label><input type="checkbox" id="oos" checked> Include out-of-syllabus questions (2021+ papers)</label>'+
+   '<p class="info">Timer: 1 minute per question. It starts when you tap Start.</p>'+
+   '<button class="btn" id="go">Start</button>'+
+   '<h1 style="font-size:17px;margin-top:22px">Revise</h1><div class="row3"><button class="mini" id="r1">Bookmarks ('+BM.length+')</button><button class="mini" id="r2">Mistakes ('+WR.length+')</button><button class="mini" id="r3">Doubts ('+DL.length+')</button></div>'+
+   (IS_APP?'':'<button class="btn alt" id="off">Save all questions for offline use</button><p class="info" id="offs">Optional, about 45 MB. Do it once on Wi-Fi.</p>');
+  bindMenu();
+  document.getElementById("go").onclick=begin;
+  document.getElementById("r1").onclick=function(){revise("bm")};
+  document.getElementById("r2").onclick=function(){revise("wr")};
+  document.getElementById("r3").onclick=function(){revise("dl")};
+  var offB=document.getElementById("off");if(offB)offB.onclick=function(){
+    var st=document.getElementById("offs");
+    if(!window.caches){st.textContent="Offline saving is not supported in this browser.";return}
+    st.textContent="Preparing...";
+    loadPapers("ALL",function(all){
+      var urls=all.filter(function(x){return x.image}).map(function(x){return x.image}),done=0;
+      caches.open("quiziee-v3").then(function(c){
+        (function next(){
+          if(done>=urls.length){st.textContent="Saved. All "+urls.length+" pictures now work offline.";return}
+          var batch=urls.slice(done,done+8);
+          Promise.all(batch.map(function(u){return c.match(u).then(function(h){return h||c.add(u)}).catch(function(){})}))
+          .then(function(){done+=batch.length;st.textContent="Saving "+Math.min(done,urls.length)+" of "+urls.length+"...";next()});
+        })();
+      });
+    });
+  };
+}
+function loadPapers(id,cb){
+  var list=id==="ALL"?INDEX:INDEX.filter(function(p){return p.id===id}),left=list.length,out=[];
+  var failed=false;
+  function done(){if(--left===0){if(failed){alert("Could not load the questions. Please check your internet and try again.");home()}else cb(out)}}
+  list.forEach(function(p){
+    if(POOL[p.id]){out=out.concat(POOL[p.id]);done();return}
+    getJSON(p.file).then(function(d){POOL[p.id]=d;out=out.concat(d)}).catch(function(){failed=true}).then(done);
+  });
+}
+var LAST=[],LASTMARKS=null;
+function startQuiz(list){LAST=list.slice();Q=list;i=0;picks=[];SAVED=false;show();startTimer("down",Q.length);showTm()}
+function begin(){
+  var id=document.getElementById("pp").value,s=document.getElementById("sub").value,
+      sh=document.getElementById("shuf").checked,oos=document.getElementById("oos").checked;
+  PAPER=id;SUBJ=s||"All";
+  document.getElementById("go").textContent="Loading...";
+  loadPapers(id,function(all){
+    var L=all.filter(function(x){return(!s||x.subject===s)&&(oos||!x.outOfSyllabus)});
+    if(sh)shuffle(L);
+    if(!L.length){alert("No questions match those filters.");home();return}
+    startQuiz(L);
+  });
+}
+function revise(kind){
+  var ids=kind==="bm"?BM:kind==="wr"?WR:DL;
+  if(!ids.length){alert("Nothing saved here yet.");return}
+  PAPER="REVISE";SUBJ=kind==="bm"?"Bookmarks":kind==="wr"?"Mistakes":"Doubts";
+  var go=function(all){
+    var L=all.filter(function(x){return ids.indexOf(x.id)>=0});
+    if(!L.length){alert("Nothing saved here yet for this class.");return}
+    startQuiz(L);
+  };
+  if(PROFILE&&(PROFILE.cls==="10th"||PROFILE.cls==="12th"))loadBoard(PROFILE.cls,function(b,all){go(all)},boardFail);else loadPapers("ALL",go);
+}
+/* Board questions (Class 10/12): 1 mark each, NO negative marking. NEET papers: +4 / -1. */
+function isBd(){return !!(Q.length&&Q[0].board)}
+function explHtml(x){return x.explanation?'<div class="expl"><b>Explanation / \u0935\u094d\u092f\u093e\u0916\u094d\u092f\u093e</b>'+esc(x.explanation)+'</div>':''}
+function feedback(x,k){
+  var b=document.querySelectorAll("#o .opt"),n=document.getElementById("n"),ex=document.getElementById("ex"),bd=!!x.board;
+  b.forEach(function(e){e.disabled=true});
+  if(isRight(x,k)){b[k].classList.add("right");n.textContent=bd?"Correct! +1":"Correct! +4";n.className="note good"}
+  else{b[k].classList.add("wrong");(x.answers||[x.answer]).forEach(function(a){if(b[a])b[a].classList.add("right")});n.textContent=bd?"Wrong. 0 marks":"Wrong. -1";n.className="note bad"}
+  if(ex)ex.innerHTML=explHtml(x);
+}
+/* ---------- Doubts: Ask Claude, doubt list, notes ---------- */
+function toPngBlob(blob){
+  return new Promise(function(ok,no){
+    var u=URL.createObjectURL(blob),im=new Image();
+    im.onload=function(){var c=document.createElement("canvas");c.width=im.width;c.height=im.height;var g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0);URL.revokeObjectURL(u);c.toBlob(function(b){b?ok(b):no()},"image/png")};
+    im.onerror=no;im.src=u;
+  });
+}
+function sendQuestion(txt,png){
+  if(window.AndroidBridge){
+    if(!png){AndroidBridge.share(txt,"");return}
+    var r=new FileReader();r.onload=function(){AndroidBridge.share(txt,String(r.result).split(",")[1])};r.readAsDataURL(png);return;
+  }
+  if(png&&navigator.canShare){
+    var f=new File([png],"question.png",{type:"image/png"});
+    if(navigator.canShare({files:[f]})){navigator.share({files:[f],text:txt}).catch(function(){});return}
+  }
+  if(navigator.share){navigator.share({text:txt}).catch(function(){});return}
+  if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){alert("Question copied. Paste it in Claude and ask for the solution.")}).catch(function(){alert(txt)})}
+  else alert(txt);
+}
+function askClaude(x){
+  var txt="Quiziee ("+x.paper.replace(/_/g," ")+", Q"+x.n+(x.subject?", "+x.subject:"")+")\n";
+  if(x.q)txt+=x.q+"\n"+x.options.map(function(o,k){return "ABCD"[k]+") "+o}).join("\n")+"\n";
+  else txt+="(The question and options are in the attached picture.)\n";
+  txt+="\nOfficial answer key: "+(x.answers||[x.answer]).map(function(a){return "ABCD"[a]}).join(" or ")+"\n";
+  if(DN[x.id])txt+="My doubt: "+DN[x.id]+"\n";
+  txt+="\nPlease explain step by step why this answer is correct.";
+  if(x.image)fetch(imgUrl(x)).then(function(r){return r.blob()}).then(toPngBlob).then(function(b){sendQuestion(txt,b)}).catch(function(){sendQuestion(txt,null)});
+  else sendQuestion(txt,null);
+}
+function show(){
+  if(i>=Q.length)return result();
+  var x=Q[i],last=i===Q.length-1;
+  app.innerHTML='<div class="bar"><i style="width:'+(picks.filter(function(p){return p!==undefined}).length/Q.length*100)+'%"></i></div>'+
+   '<div class="meta"><span>Q '+(i+1)+' of '+Q.length+'<b id="tm"></b></span><span>'+esc(x.paper.replace(/_/g," "))+' | Q'+x.n+' | '+esc(x.subject||"")+'</span><button class="star" id="st" aria-label="Bookmark"></button></div>'+
+   (x.q?'<h1>'+esc(x.q)+'</h1>':'')+(x.image?'<div class="qwrap"><img class="qimg" id="qi" src="'+esc(imgUrl(x))+'" alt="Question '+x.n+'"></div>':'')+
+   '<div id="o"></div><div class="note" id="n"></div><div id="ex"></div>'+
+   '<div class="row3"><button class="mini" id="ak">Ask Claude</button><button class="mini" id="dbt"></button><button class="mini" id="nt">Note</button></div>'+
+   '<div id="npv"></div><div id="ntw" hidden><textarea id="nta" class="in" rows="3" placeholder="Write your doubt or note here..."></textarea><button class="btn" id="nts">Save note</button></div>'+
+   '<div class="row"><button class="btn alt" id="pv">Previous</button><button class="btn" id="nx"></button></div>'+
+   '<div class="row"><button class="btn alt" id="gr">All questions</button><button class="btn alt" id="fn">Finish</button></div><div id="grid" hidden></div>';
+  var qi=document.getElementById("qi");if(qi)qi.onclick=function(){qi.classList.toggle("zoom")};
+  var st=document.getElementById("st");
+  function star(){var on=BM.indexOf(x.id)>=0;st.textContent=on?"\u2605":"\u2606";st.className="star"+(on?" on":"")}
+  star();st.onclick=function(){if(BM.indexOf(x.id)>=0)delFrom(BM,x.id,"neetBM");else addTo(BM,x.id,"neetBM");star()};
+  var box=document.getElementById("o");if(x.imageOnly)box.className="letters";
+  x.options.forEach(function(t,k){
+    var b=document.createElement("button");b.className="opt";b.textContent=x.imageOnly?"ABCD"[k]:t;
+    b.onclick=function(){
+      if(picks[i]!==undefined)return;
+      picks[i]=k;
+      if(isRight(x,k))delFrom(WR,x.id,"neetWR");else addTo(WR,x.id,"neetWR");
+      feedback(x,k);refresh();
+    };
+    box.appendChild(b);
+  });
+  document.getElementById("ak").onclick=function(){askClaude(x)};
+  var dbt=document.getElementById("dbt");
+  function paintDoubt(){var on=DL.indexOf(x.id)>=0;dbt.textContent=on?"Doubt \u2691 on":"Mark doubt";dbt.className="mini"+(on?" on":"")}
+  paintDoubt();
+  dbt.onclick=function(){if(DL.indexOf(x.id)>=0)delFrom(DL,x.id,"neetDL");else addTo(DL,x.id,"neetDL");paintDoubt()};
+  var npv=document.getElementById("npv"),ntw=document.getElementById("ntw"),nta=document.getElementById("nta");
+  function paintNote(){npv.innerHTML=DN[x.id]?'<div class="npv">'+esc(DN[x.id])+'</div>':''}
+  paintNote();
+  document.getElementById("nt").onclick=function(){ntw.hidden=!ntw.hidden;nta.value=DN[x.id]||"";if(!ntw.hidden)nta.focus()};
+  document.getElementById("nts").onclick=function(){
+    var v=nta.value.trim();if(v){DN[x.id]=v;if(DL.indexOf(x.id)<0)addTo(DL,x.id,"neetDL")}else delete DN[x.id];
+    sv("neetDN",DN);cloudSave();ntw.hidden=true;paintNote();paintDoubt();
+  };
+  var nx=document.getElementById("nx");
+  function refresh(){nx.textContent=last?"See results":(picks[i]!==undefined?"Next":"Skip")}
+  refresh();
+  if(picks[i]!==undefined)feedback(x,picks[i]);
+  nx.onclick=function(){if(last)result();else{i++;show()}};
+  var pv=document.getElementById("pv");if(i===0)pv.disabled=true;pv.onclick=function(){i--;show()};
+  document.getElementById("fn").onclick=function(){if(confirm("Finish now? Unanswered questions will count as not attempted."))result()};
+  var g=document.getElementById("grid");
+  document.getElementById("gr").onclick=function(){
+    if(!g.hidden){g.hidden=true;return}
+    g.innerHTML="";g.hidden=false;
+    Q.forEach(function(q,j){
+      var b=document.createElement("button");b.textContent=j+1;
+      var c=picks[j]===undefined?"":(isRight(q,picks[j])?"g":"r");
+      b.className=c+(j===i?" cur":"");b.onclick=function(){i=j;show()};g.appendChild(b);
+    });
+  };
+  showTm();
+}
+function makeCard(d){
+  var W=1080,H=1350,cv=document.createElement("canvas");cv.width=W;cv.height=H;var g=cv.getContext("2d");
+  var gr=g.createLinearGradient(0,0,W,H);gr.addColorStop(0,"#2a4fd6");gr.addColorStop(1,"#6a3fd6");g.fillStyle=gr;g.fillRect(0,0,W,H);
+  function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+  function t(s,x,y,size,col,wt,al){g.font=(wt||"400")+" "+size+"px Trebuchet MS,Segoe UI,sans-serif";g.fillStyle=col;g.textAlign=al||"left";g.fillText(s,x,y)}
+  t("Quiziee",W/2,110,56,"#ffffff","800","center");
+  t(d.name+"  |  "+d.date,W/2,165,32,"rgba(255,255,255,.85)","400","center");
+  g.fillStyle="#ffffff";rr(60,210,W-120,1030,40);g.fill();
+  t(d.label,W/2,290,34,"#5b6784","400","center");
+  t(d.marks+" / "+d.max,W/2,470,150,"#14213d","800","center");
+  t(d.bd?"Score (1 mark each, no negative marking)":"Score (+4 right, -1 wrong)",W/2,525,30,"#5b6784","400","center");
+  var ok=d.acc>=60;g.fillStyle=ok?"#dff5ea":"#fbe3e3";rr(W/2-190,565,380,80,40);g.fill();
+  t("Accuracy "+d.acc+"%",W/2,620,42,ok?"#1b8a5a":"#c23b3b","700","center");
+  [["Correct",d.c,"#1b8a5a"],["Wrong",d.w,"#c23b3b"],["Skipped",d.sk,"#5b6784"]].forEach(function(x,k){
+    var cx=225+k*315;t(String(x[1]),cx,745,64,x[2],"800","center");t(x[0],cx,790,28,"#5b6784","400","center")});
+  if(d.time)t("Time "+d.time,W/2,850,32,"#5b6784","400","center");
+  var y=910;
+  Object.keys(d.by).slice(0,3).forEach(function(k){
+    var r=d.by[k],p=r.t?r.c/r.t:0;
+    t(k,120,y,32,"#14213d","700");t(r.c+"/"+r.t+"  ("+Math.round(p*100)+"%)",W-120,y,30,"#5b6784","400","right");
+    g.fillStyle="#d5dcea";rr(120,y+18,W-240,26,13);g.fill();
+    if(p>0){g.fillStyle="#2a4fd6";rr(120,y+18,Math.max(26,(W-240)*p),26,13);g.fill()}
+    y+=100;
+  });
+  t("Made with Quiziee",W/2,H-45,28,"rgba(255,255,255,.85)","400","center");
+  return cv;
+}
+function result(){
+  stopTimer();
+  var c=0,w=0,sk=0,by={};
+  Q.forEach(function(x,n){var s=x.subject||"Other",r=by[s]||(by[s]={c:0,t:0});r.t++;if(picks[n]===undefined)sk++;else if(isRight(x,picks[n])){c++;r.c++}else w++});
+  if(USER&&DB&&!SAVED){SAVED=true;DB.collection("users").doc(USER.uid).collection("attempts").add({tsMs:Date.now(),total:Q.length,correct:c,wrong:w,skipped:sk,marks:c*(isBd()?1:4)-(isBd()?0:w),max:Q.length*(isBd()?1:4),secs:T.mode!=="off"?elapsed():0,paper:PAPER,subject:SUBJ,by:by}).catch(function(){})}
+  var P=PROFILE||{},nm=P.name||(USER&&(USER.displayName||(USER.email||"").split("@")[0]))||"Student",bd=isBd(),RM=bd?1:4,marks=c*RM-(bd?0:w),mx=Q.length*RM,acc=Math.round(c/Q.length*100),
+      when=new Date().toLocaleString([],{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}),
+      msg=acc>=85?"Excellent work!":acc>=60?"Good job, keep going!":acc>=35?"Keep practising, you are improving.":"Review your mistakes and try again.";
+  LASTMARKS={c:c,w:w,sk:sk};
+  app.innerHTML=topBar()+
+   '<div class="rwho"><span class="av on">'+(P.avatar||"\uD83C\uDFAF")+'</span><div><b style="font-size:20px">'+esc(nm)+'</b><div class="info" style="margin:0">Finished \u00b7 '+esc(when)+'</div></div></div>'+
+   '<h1 class="rt">Score Card</h1><p class="info" style="text-align:center">'+(acc>=60?"Great work, ":"Keep going, ")+esc(nm)+'!</p>'+
+   '<div class="rbox"><div class="score">'+marks+'</div><div class="info" style="text-align:center;margin:0">Score obtained / '+mx+'</div>'+
+     '<div class="rrow" style="border:0;margin-top:6px"><span>Score obtained</span><b>'+marks+' / '+mx+'</b></div><div class="pbar"><i style="width:'+Math.max(0,Math.min(100,marks/mx*100))+'%"></i></div></div>'+
+   '<div class="rbox"><h3>Score Breakdown</h3><div class="rrow"><span>Final score</span><b>'+marks+' pts</b></div>'+
+     '<div class="rrow"><span>Correct ('+c+' \u00d7 '+RM+')</span><b>+'+c*RM+' pts</b></div><div class="rrow"><span>Wrong ('+w+' \u00d7 '+(bd?'0':'\u22121')+')</span><b>'+(bd?'0':'\u2212'+w)+' pts</b></div>'+
+     (T.mode!=="off"?'<div class="rrow"><span>Time taken</span><b>'+fmt(elapsed())+'</b></div>':'')+'</div>'+
+   '<div class="rbox"><h3>Performance</h3><div class="info" style="margin:0 0 4px">'+msg+'</div><div class="rrow" style="border:0;padding:2px 0"><span>Accuracy</span><b>'+acc+'%</b></div><div class="pbar"><i style="width:'+acc+'%"></i></div>'+
+     Object.keys(by).map(function(s){var r=by[s],p=r.t?Math.round(r.c/r.t*100):0;return '<div class="rrow" style="border:0;padding:6px 0 0"><span>'+esc(s)+'</span><b>'+r.c+' / '+r.t+'</b></div><div class="pbar"><i style="width:'+p+'%"></i></div>'}).join('')+'</div>'+
+   '<div class="tiles"><div class="tile g">Correct<b>'+c+'</b></div><div class="tile r">Incorrect<b>'+w+'</b></div><div class="tile">Skipped<b>'+sk+'</b></div></div>'+
+   '<div class="row"><button class="btn alt" id="rvw"'+(w?'':' disabled')+'>Review answers</button><button class="btn" id="pa">Play again</button></div>'+
+   '<h1 style="font-size:17px;margin-top:18px">Share your result</h1><img id="rc" class="qimg" style="cursor:default" alt="Result card"><div class="row"><button class="btn" id="shr">Share</button><button class="btn alt" id="sav">Save image</button></div>'+
+   '<button class="btn alt" id="re">Back to home</button>';
+  bindMenu();
+  document.getElementById("re").onclick=home;
+  document.getElementById("pa").onclick=function(){startQuiz(LAST.slice())};
+  var cv=makeCard({bd:bd,name:nm,date:new Date().toLocaleDateString(),label:paperTitle(PAPER)+" | "+SUBJ,marks:marks,max:mx,acc:acc,c:c,w:w,sk:sk,by:by,time:T.mode!=="off"?fmt(elapsed()):""});
+  var url=cv.toDataURL("image/png");document.getElementById("rc").src=url;
+  document.getElementById("sav").onclick=function(){
+    if(window.AndroidBridge){AndroidBridge.saveImage(url.split(",")[1]);return}
+    var a=document.createElement("a");a.href=url;a.download="quiziee-result.png";document.body.appendChild(a);a.click();a.remove();
+  };
+  document.getElementById("shr").onclick=function(){
+    cv.toBlob(function(b){
+      var f=new File([b],"quiziee-result.png",{type:"image/png"});
+      if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:"My Quiziee result"}).catch(function(){});
+      else document.getElementById("sav").click();
+    });
+  };
+  var r=document.getElementById("rvw");if(r&&w)r.onclick=function(){review(result)};
+}
+function review(back){
+  var h='<h1>Wrong answers</h1>';
+  Q.forEach(function(x,n){
+    if(picks[n]===undefined||isRight(x,picks[n]))return;
+    var ok=(x.answers||[x.answer]).map(function(a){return "ABCD"[a]}).join(" or ");
+    h+='<div class="rv"><div class="info">'+esc(x.paper.replace(/_/g," "))+' | Q'+x.n+' | '+esc(x.subject||"")+'</div>'+(x.q?'<b>'+esc(x.q)+'</b>':'')+
+       (x.image?'<div class="qwrap"><img class="qimg" src="'+esc(imgUrl(x))+'" alt=""></div>':'');
+    if(x.imageOnly)h+='<div class="o wrong">Your answer: '+"ABCD"[picks[n]]+'</div><div class="o right">Correct answer: '+ok+'</div>';
+    else x.options.forEach(function(t,k){var c=isRight(x,k)?" right":(k===picks[n]?" wrong":"");h+='<div class="o'+c+'">'+"ABCD"[k]+". "+esc(t)+(isRight(x,k)?" (correct)":k===picks[n]?" (your answer)":"")+'</div>'});
+    h+=explHtml(x)+'<button class="mini ask" data-i="'+n+'">Ask Claude</button></div>';
+  });
+  app.innerHTML=h+'<button class="btn" id="bk">Back to result</button>';
+  document.querySelectorAll(".ask").forEach(function(b){b.onclick=function(){askClaude(Q[+b.getAttribute("data-i")])}});
+  document.getElementById("bk").onclick=back;
+  document.querySelectorAll(".qimg").forEach(function(im){im.onclick=function(){im.classList.toggle("zoom")}});
+}
+</script>
+</body>
+</html>

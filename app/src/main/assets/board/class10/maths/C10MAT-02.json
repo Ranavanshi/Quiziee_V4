@@ -1,0 +1,3607 @@
+{
+ "chapter": 2,
+ "chapterName": "बहुपद / Polynomials",
+ "subject": "Mathematics",
+ "questions": [
+  {
+   "id": "C10MAT-02-001",
+   "q": "यदि शून्यक -2 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and -2, what is the sum of zeroes?",
+   "options": [
+    "-4",
+    "4",
+    "8",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (-2) = -4।\nSum of zeroes = -2 + (-2) = -4."
+  },
+  {
+   "id": "C10MAT-02-002",
+   "q": "यदि शून्यक -1 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and 0, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (0) = 0।\nProduct of zeroes = -1 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-003",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-004",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-005",
+   "q": "यदि शून्यक 2 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and -3, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "-6",
+    "1",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (-3) = -1।\nSum of zeroes = 2 + (-3) = -1."
+  },
+  {
+   "id": "C10MAT-02-006",
+   "q": "यदि शून्यक 3 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and -1, what is the product of zeroes?",
+   "options": [
+    "2",
+    "3",
+    "-3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (-1) = -3।\nProduct of zeroes = 3 × (-1) = -3."
+  },
+  {
+   "id": "C10MAT-02-007",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-008",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-009",
+   "q": "यदि शून्यक -1 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and -4, what is the sum of zeroes?",
+   "options": [
+    "-5",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (-4) = -5।\nSum of zeroes = -1 + (-4) = -5."
+  },
+  {
+   "id": "C10MAT-02-010",
+   "q": "यदि शून्यक 0 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and -2, what is the product of zeroes?",
+   "options": [
+    "-2",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (-2) = 0।\nProduct of zeroes = 0 × (-2) = 0."
+  },
+  {
+   "id": "C10MAT-02-011",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-012",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-013",
+   "q": "यदि शून्यक 3 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and 4, what is the sum of zeroes?",
+   "options": [
+    "7",
+    "12",
+    "-7",
+    "-1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (4) = 7।\nSum of zeroes = 3 + (4) = 7."
+  },
+  {
+   "id": "C10MAT-02-014",
+   "q": "यदि शून्यक -3 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and -3, what is the product of zeroes?",
+   "options": [
+    "-6",
+    "-9",
+    "9",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (-3) = 9।\nProduct of zeroes = -3 × (-3) = 9."
+  },
+  {
+   "id": "C10MAT-02-015",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-016",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-017",
+   "q": "यदि शून्यक 0 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and 3, what is the sum of zeroes?",
+   "options": [
+    "3",
+    "0",
+    "-3",
+    "-6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (3) = 3।\nSum of zeroes = 0 + (3) = 3."
+  },
+  {
+   "id": "C10MAT-02-018",
+   "q": "यदि शून्यक 1 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and -4, what is the product of zeroes?",
+   "options": [
+    "-3",
+    "4",
+    "-4",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (-4) = -4।\nProduct of zeroes = 1 × (-4) = -4."
+  },
+  {
+   "id": "C10MAT-02-019",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-020",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-021",
+   "q": "यदि शून्यक -3 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and 2, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "-6",
+    "1",
+    "-5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (2) = -1।\nSum of zeroes = -3 + (2) = -1."
+  },
+  {
+   "id": "C10MAT-02-022",
+   "q": "यदि शून्यक -2 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and 4, what is the product of zeroes?",
+   "options": [
+    "2",
+    "8",
+    "-8",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (4) = -8।\nProduct of zeroes = -2 × (4) = -8."
+  },
+  {
+   "id": "C10MAT-02-023",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-024",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-025",
+   "q": "यदि शून्यक 1 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and 1, what is the sum of zeroes?",
+   "options": [
+    "2",
+    "1",
+    "-2",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (1) = 2।\nSum of zeroes = 1 + (1) = 2."
+  },
+  {
+   "id": "C10MAT-02-026",
+   "q": "यदि शून्यक 2 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and 3, what is the product of zeroes?",
+   "options": [
+    "5",
+    "-6",
+    "6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (3) = 6।\nProduct of zeroes = 2 × (3) = 6."
+  },
+  {
+   "id": "C10MAT-02-027",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-028",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-029",
+   "q": "यदि शून्यक -2 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and 0, what is the sum of zeroes?",
+   "options": [
+    "-2",
+    "0",
+    "2",
+    "-4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (0) = -2।\nSum of zeroes = -2 + (0) = -2."
+  },
+  {
+   "id": "C10MAT-02-030",
+   "q": "यदि शून्यक -1 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and 2, what is the product of zeroes?",
+   "options": [
+    "1",
+    "2",
+    "-2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (2) = -2।\nProduct of zeroes = -1 × (2) = -2."
+  },
+  {
+   "id": "C10MAT-02-031",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-032",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-033",
+   "q": "यदि शून्यक 2 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and -1, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "-2",
+    "-1",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (-1) = 1।\nSum of zeroes = 2 + (-1) = 1."
+  },
+  {
+   "id": "C10MAT-02-034",
+   "q": "यदि शून्यक 3 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and 1, what is the product of zeroes?",
+   "options": [
+    "4",
+    "-3",
+    "3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (1) = 3।\nProduct of zeroes = 3 × (1) = 3."
+  },
+  {
+   "id": "C10MAT-02-035",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-036",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-037",
+   "q": "यदि शून्यक -1 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and -2, what is the sum of zeroes?",
+   "options": [
+    "-3",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (-2) = -3।\nSum of zeroes = -1 + (-2) = -3."
+  },
+  {
+   "id": "C10MAT-02-038",
+   "q": "यदि शून्यक 0 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and 0, what is the product of zeroes?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (0) = 0।\nProduct of zeroes = 0 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-039",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-040",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-041",
+   "q": "यदि शून्यक 3 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and -3, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "-9",
+    "1",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (-3) = 0।\nSum of zeroes = 3 + (-3) = 0."
+  },
+  {
+   "id": "C10MAT-02-042",
+   "q": "यदि शून्यक -3 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and -1, what is the product of zeroes?",
+   "options": [
+    "-4",
+    "-3",
+    "3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (-1) = 3।\nProduct of zeroes = -3 × (-1) = 3."
+  },
+  {
+   "id": "C10MAT-02-043",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-044",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-045",
+   "q": "यदि शून्यक 0 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and -4, what is the sum of zeroes?",
+   "options": [
+    "-4",
+    "0",
+    "4",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (-4) = -4।\nSum of zeroes = 0 + (-4) = -4."
+  },
+  {
+   "id": "C10MAT-02-046",
+   "q": "यदि शून्यक 1 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and -2, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "2",
+    "-2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (-2) = -2।\nProduct of zeroes = 1 × (-2) = -2."
+  },
+  {
+   "id": "C10MAT-02-047",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-048",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-049",
+   "q": "यदि शून्यक -3 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and 4, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "-12",
+    "-1",
+    "-7"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (4) = 1।\nSum of zeroes = -3 + (4) = 1."
+  },
+  {
+   "id": "C10MAT-02-050",
+   "q": "यदि शून्यक -2 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and -3, what is the product of zeroes?",
+   "options": [
+    "-5",
+    "-6",
+    "6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (-3) = 6।\nProduct of zeroes = -2 × (-3) = 6."
+  },
+  {
+   "id": "C10MAT-02-051",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-052",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-053",
+   "q": "यदि शून्यक 1 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and 3, what is the sum of zeroes?",
+   "options": [
+    "4",
+    "3",
+    "-4",
+    "-2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (3) = 4।\nSum of zeroes = 1 + (3) = 4."
+  },
+  {
+   "id": "C10MAT-02-054",
+   "q": "यदि शून्यक 2 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and -4, what is the product of zeroes?",
+   "options": [
+    "-2",
+    "8",
+    "-8",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (-4) = -8।\nProduct of zeroes = 2 × (-4) = -8."
+  },
+  {
+   "id": "C10MAT-02-055",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-056",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-057",
+   "q": "यदि शून्यक -2 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and 2, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "-4",
+    "1",
+    "-8"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (2) = 0।\nSum of zeroes = -2 + (2) = 0."
+  },
+  {
+   "id": "C10MAT-02-058",
+   "q": "यदि शून्यक -1 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and 4, what is the product of zeroes?",
+   "options": [
+    "3",
+    "4",
+    "-4",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (4) = -4।\nProduct of zeroes = -1 × (4) = -4."
+  },
+  {
+   "id": "C10MAT-02-059",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-060",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-061",
+   "q": "यदि शून्यक 2 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and 1, what is the sum of zeroes?",
+   "options": [
+    "3",
+    "2",
+    "-3",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (1) = 3।\nSum of zeroes = 2 + (1) = 3."
+  },
+  {
+   "id": "C10MAT-02-062",
+   "q": "यदि शून्यक 3 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and 3, what is the product of zeroes?",
+   "options": [
+    "6",
+    "-9",
+    "9",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (3) = 9।\nProduct of zeroes = 3 × (3) = 9."
+  },
+  {
+   "id": "C10MAT-02-063",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-064",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-065",
+   "q": "यदि शून्यक -1 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and 0, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "0",
+    "1",
+    "-2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (0) = -1।\nSum of zeroes = -1 + (0) = -1."
+  },
+  {
+   "id": "C10MAT-02-066",
+   "q": "यदि शून्यक 0 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and 2, what is the product of zeroes?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (2) = 0।\nProduct of zeroes = 0 × (2) = 0."
+  },
+  {
+   "id": "C10MAT-02-067",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-068",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-069",
+   "q": "यदि शून्यक 3 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and -1, what is the sum of zeroes?",
+   "options": [
+    "2",
+    "-3",
+    "-2",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (-1) = 2।\nSum of zeroes = 3 + (-1) = 2."
+  },
+  {
+   "id": "C10MAT-02-070",
+   "q": "यदि शून्यक -3 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and 1, what is the product of zeroes?",
+   "options": [
+    "-2",
+    "3",
+    "-3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (1) = -3।\nProduct of zeroes = -3 × (1) = -3."
+  },
+  {
+   "id": "C10MAT-02-071",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-072",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-073",
+   "q": "यदि शून्यक 0 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and -2, what is the sum of zeroes?",
+   "options": [
+    "-2",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (-2) = -2।\nSum of zeroes = 0 + (-2) = -2."
+  },
+  {
+   "id": "C10MAT-02-074",
+   "q": "यदि शून्यक 1 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and 0, what is the product of zeroes?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (0) = 0।\nProduct of zeroes = 1 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-075",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-076",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-077",
+   "q": "यदि शून्यक -3 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and -3, what is the sum of zeroes?",
+   "options": [
+    "-6",
+    "9",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (-3) = -6।\nSum of zeroes = -3 + (-3) = -6."
+  },
+  {
+   "id": "C10MAT-02-078",
+   "q": "यदि शून्यक -2 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and -1, what is the product of zeroes?",
+   "options": [
+    "-3",
+    "-2",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (-1) = 2।\nProduct of zeroes = -2 × (-1) = 2."
+  },
+  {
+   "id": "C10MAT-02-079",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-080",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-081",
+   "q": "यदि शून्यक 1 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and -4, what is the sum of zeroes?",
+   "options": [
+    "-3",
+    "-4",
+    "3",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (-4) = -3।\nSum of zeroes = 1 + (-4) = -3."
+  },
+  {
+   "id": "C10MAT-02-082",
+   "q": "यदि शून्यक 2 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and -2, what is the product of zeroes?",
+   "options": [
+    "0",
+    "4",
+    "-4",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (-2) = -4।\nProduct of zeroes = 2 × (-2) = -4."
+  },
+  {
+   "id": "C10MAT-02-083",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-084",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-085",
+   "q": "यदि शून्यक -2 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and 4, what is the sum of zeroes?",
+   "options": [
+    "2",
+    "-8",
+    "-2",
+    "-6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (4) = 2।\nSum of zeroes = -2 + (4) = 2."
+  },
+  {
+   "id": "C10MAT-02-086",
+   "q": "यदि शून्यक -1 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and -3, what is the product of zeroes?",
+   "options": [
+    "-4",
+    "-3",
+    "3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (-3) = 3।\nProduct of zeroes = -1 × (-3) = 3."
+  },
+  {
+   "id": "C10MAT-02-087",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-088",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-089",
+   "q": "यदि शून्यक 2 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and 3, what is the sum of zeroes?",
+   "options": [
+    "5",
+    "6",
+    "-5",
+    "-1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (3) = 5।\nSum of zeroes = 2 + (3) = 5."
+  },
+  {
+   "id": "C10MAT-02-090",
+   "q": "यदि शून्यक 3 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and -4, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "12",
+    "-12",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (-4) = -12।\nProduct of zeroes = 3 × (-4) = -12."
+  },
+  {
+   "id": "C10MAT-02-091",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-092",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-093",
+   "q": "यदि शून्यक -1 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and 2, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "-2",
+    "-1",
+    "-3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (2) = 1।\nSum of zeroes = -1 + (2) = 1."
+  },
+  {
+   "id": "C10MAT-02-094",
+   "q": "यदि शून्यक 0 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and 4, what is the product of zeroes?",
+   "options": [
+    "4",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (4) = 0।\nProduct of zeroes = 0 × (4) = 0."
+  },
+  {
+   "id": "C10MAT-02-095",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-096",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-097",
+   "q": "यदि शून्यक 3 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and 1, what is the sum of zeroes?",
+   "options": [
+    "4",
+    "3",
+    "-4",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (1) = 4।\nSum of zeroes = 3 + (1) = 4."
+  },
+  {
+   "id": "C10MAT-02-098",
+   "q": "यदि शून्यक -3 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and 3, what is the product of zeroes?",
+   "options": [
+    "0",
+    "9",
+    "-9",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (3) = -9।\nProduct of zeroes = -3 × (3) = -9."
+  },
+  {
+   "id": "C10MAT-02-099",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-100",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-101",
+   "q": "यदि शून्यक 0 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and 0, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (0) = 0।\nSum of zeroes = 0 + (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-102",
+   "q": "यदि शून्यक 1 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and 2, what is the product of zeroes?",
+   "options": [
+    "3",
+    "-2",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (2) = 2।\nProduct of zeroes = 1 × (2) = 2."
+  },
+  {
+   "id": "C10MAT-02-103",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-104",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-105",
+   "q": "यदि शून्यक -3 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and -1, what is the sum of zeroes?",
+   "options": [
+    "-4",
+    "3",
+    "4",
+    "-2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (-1) = -4।\nSum of zeroes = -3 + (-1) = -4."
+  },
+  {
+   "id": "C10MAT-02-106",
+   "q": "यदि शून्यक -2 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and 1, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "2",
+    "-2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (1) = -2।\nProduct of zeroes = -2 × (1) = -2."
+  },
+  {
+   "id": "C10MAT-02-107",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-108",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-109",
+   "q": "यदि शून्यक 1 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and -2, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "-2",
+    "1",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (-2) = -1।\nSum of zeroes = 1 + (-2) = -1."
+  },
+  {
+   "id": "C10MAT-02-110",
+   "q": "यदि शून्यक 2 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and 0, what is the product of zeroes?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (0) = 0।\nProduct of zeroes = 2 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-111",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-112",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-113",
+   "q": "यदि शून्यक -2 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and -3, what is the sum of zeroes?",
+   "options": [
+    "-5",
+    "6",
+    "5",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (-3) = -5।\nSum of zeroes = -2 + (-3) = -5."
+  },
+  {
+   "id": "C10MAT-02-114",
+   "q": "यदि शून्यक -1 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and -1, what is the product of zeroes?",
+   "options": [
+    "-2",
+    "-1",
+    "1",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (-1) = 1।\nProduct of zeroes = -1 × (-1) = 1."
+  },
+  {
+   "id": "C10MAT-02-115",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-116",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-117",
+   "q": "यदि शून्यक 2 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and -4, what is the sum of zeroes?",
+   "options": [
+    "-2",
+    "-8",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (-4) = -2।\nSum of zeroes = 2 + (-4) = -2."
+  },
+  {
+   "id": "C10MAT-02-118",
+   "q": "यदि शून्यक 3 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and -2, what is the product of zeroes?",
+   "options": [
+    "1",
+    "6",
+    "-6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (-2) = -6।\nProduct of zeroes = 3 × (-2) = -6."
+  },
+  {
+   "id": "C10MAT-02-119",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-120",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-121",
+   "q": "यदि शून्यक -1 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and 4, what is the sum of zeroes?",
+   "options": [
+    "3",
+    "-4",
+    "-3",
+    "-5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (4) = 3।\nSum of zeroes = -1 + (4) = 3."
+  },
+  {
+   "id": "C10MAT-02-122",
+   "q": "यदि शून्यक 0 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and -3, what is the product of zeroes?",
+   "options": [
+    "-3",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (-3) = 0।\nProduct of zeroes = 0 × (-3) = 0."
+  },
+  {
+   "id": "C10MAT-02-123",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-124",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-125",
+   "q": "यदि शून्यक 3 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and 3, what is the sum of zeroes?",
+   "options": [
+    "6",
+    "9",
+    "-6",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (3) = 6।\nSum of zeroes = 3 + (3) = 6."
+  },
+  {
+   "id": "C10MAT-02-126",
+   "q": "यदि शून्यक -3 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and -4, what is the product of zeroes?",
+   "options": [
+    "-7",
+    "-12",
+    "12",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (-4) = 12।\nProduct of zeroes = -3 × (-4) = 12."
+  },
+  {
+   "id": "C10MAT-02-127",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-128",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-129",
+   "q": "यदि शून्यक 0 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and 2, what is the sum of zeroes?",
+   "options": [
+    "2",
+    "0",
+    "-2",
+    "-4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (2) = 2।\nSum of zeroes = 0 + (2) = 2."
+  },
+  {
+   "id": "C10MAT-02-130",
+   "q": "यदि शून्यक 1 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and 4, what is the product of zeroes?",
+   "options": [
+    "5",
+    "-4",
+    "4",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (4) = 4।\nProduct of zeroes = 1 × (4) = 4."
+  },
+  {
+   "id": "C10MAT-02-131",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-132",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-133",
+   "q": "यदि शून्यक -3 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and 1, what is the sum of zeroes?",
+   "options": [
+    "-2",
+    "-3",
+    "2",
+    "-4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (1) = -2।\nSum of zeroes = -3 + (1) = -2."
+  },
+  {
+   "id": "C10MAT-02-134",
+   "q": "यदि शून्यक -2 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and 3, what is the product of zeroes?",
+   "options": [
+    "1",
+    "6",
+    "-6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (3) = -6।\nProduct of zeroes = -2 × (3) = -6."
+  },
+  {
+   "id": "C10MAT-02-135",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-136",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-137",
+   "q": "यदि शून्यक 1 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and 0, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (0) = 1।\nSum of zeroes = 1 + (0) = 1."
+  },
+  {
+   "id": "C10MAT-02-138",
+   "q": "यदि शून्यक 2 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and 2, what is the product of zeroes?",
+   "options": [
+    "8",
+    "-4",
+    "4",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (2) = 4।\nProduct of zeroes = 2 × (2) = 4."
+  },
+  {
+   "id": "C10MAT-02-139",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-140",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-141",
+   "q": "यदि शून्यक -2 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and -1, what is the sum of zeroes?",
+   "options": [
+    "-3",
+    "2",
+    "3",
+    "-1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (-1) = -3।\nSum of zeroes = -2 + (-1) = -3."
+  },
+  {
+   "id": "C10MAT-02-142",
+   "q": "यदि शून्यक -1 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and 1, what is the product of zeroes?",
+   "options": [
+    "0",
+    "1",
+    "-1",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (1) = -1।\nProduct of zeroes = -1 × (1) = -1."
+  },
+  {
+   "id": "C10MAT-02-143",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-144",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-145",
+   "q": "यदि शून्यक 2 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and -2, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "-4",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (-2) = 0।\nSum of zeroes = 2 + (-2) = 0."
+  },
+  {
+   "id": "C10MAT-02-146",
+   "q": "यदि शून्यक 3 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and 0, what is the product of zeroes?",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (0) = 0।\nProduct of zeroes = 3 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-147",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-148",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-149",
+   "q": "यदि शून्यक -1 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and -3, what is the sum of zeroes?",
+   "options": [
+    "-4",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (-3) = -4।\nSum of zeroes = -1 + (-3) = -4."
+  },
+  {
+   "id": "C10MAT-02-150",
+   "q": "यदि शून्यक 0 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and -1, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (-1) = 0।\nProduct of zeroes = 0 × (-1) = 0."
+  },
+  {
+   "id": "C10MAT-02-151",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-152",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-153",
+   "q": "यदि शून्यक 3 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and -4, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "-12",
+    "1",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (-4) = -1।\nSum of zeroes = 3 + (-4) = -1."
+  },
+  {
+   "id": "C10MAT-02-154",
+   "q": "यदि शून्यक -3 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and -2, what is the product of zeroes?",
+   "options": [
+    "-5",
+    "-6",
+    "6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (-2) = 6।\nProduct of zeroes = -3 × (-2) = 6."
+  },
+  {
+   "id": "C10MAT-02-155",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-156",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-157",
+   "q": "यदि शून्यक 0 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and 4, what is the sum of zeroes?",
+   "options": [
+    "4",
+    "0",
+    "-4",
+    "-8"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (4) = 4।\nSum of zeroes = 0 + (4) = 4."
+  },
+  {
+   "id": "C10MAT-02-158",
+   "q": "यदि शून्यक 1 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and -3, what is the product of zeroes?",
+   "options": [
+    "-2",
+    "3",
+    "-3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (-3) = -3।\nProduct of zeroes = 1 × (-3) = -3."
+  },
+  {
+   "id": "C10MAT-02-159",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-160",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-161",
+   "q": "यदि शून्यक -3 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and 3, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "-9",
+    "1",
+    "-6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (3) = 0।\nSum of zeroes = -3 + (3) = 0."
+  },
+  {
+   "id": "C10MAT-02-162",
+   "q": "यदि शून्यक -2 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and -4, what is the product of zeroes?",
+   "options": [
+    "-6",
+    "-8",
+    "8",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (-4) = 8।\nProduct of zeroes = -2 × (-4) = 8."
+  },
+  {
+   "id": "C10MAT-02-163",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-164",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-165",
+   "q": "यदि शून्यक 1 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and 2, what is the sum of zeroes?",
+   "options": [
+    "3",
+    "2",
+    "-3",
+    "-1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (2) = 3।\nSum of zeroes = 1 + (2) = 3."
+  },
+  {
+   "id": "C10MAT-02-166",
+   "q": "यदि शून्यक 2 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and 4, what is the product of zeroes?",
+   "options": [
+    "6",
+    "-8",
+    "8",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (4) = 8।\nProduct of zeroes = 2 × (4) = 8."
+  },
+  {
+   "id": "C10MAT-02-167",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-168",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-169",
+   "q": "यदि शून्यक -2 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and 1, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "-2",
+    "1",
+    "-3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (1) = -1।\nSum of zeroes = -2 + (1) = -1."
+  },
+  {
+   "id": "C10MAT-02-170",
+   "q": "यदि शून्यक -1 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and 3, what is the product of zeroes?",
+   "options": [
+    "2",
+    "3",
+    "-3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (3) = -3।\nProduct of zeroes = -1 × (3) = -3."
+  },
+  {
+   "id": "C10MAT-02-171",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-172",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-173",
+   "q": "यदि शून्यक 2 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and 0, what is the sum of zeroes?",
+   "options": [
+    "2",
+    "0",
+    "-2",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (0) = 2।\nSum of zeroes = 2 + (0) = 2."
+  },
+  {
+   "id": "C10MAT-02-174",
+   "q": "यदि शून्यक 3 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and 2, what is the product of zeroes?",
+   "options": [
+    "5",
+    "-6",
+    "6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (2) = 6।\nProduct of zeroes = 3 × (2) = 6."
+  },
+  {
+   "id": "C10MAT-02-175",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-176",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-177",
+   "q": "यदि शून्यक -1 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and -1, what is the sum of zeroes?",
+   "options": [
+    "-2",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (-1) = -2।\nSum of zeroes = -1 + (-1) = -2."
+  },
+  {
+   "id": "C10MAT-02-178",
+   "q": "यदि शून्यक 0 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and 1, what is the product of zeroes?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (1) = 0।\nProduct of zeroes = 0 × (1) = 0."
+  },
+  {
+   "id": "C10MAT-02-179",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-180",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-181",
+   "q": "यदि शून्यक 3 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and -2, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "-6",
+    "-1",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (-2) = 1।\nSum of zeroes = 3 + (-2) = 1."
+  },
+  {
+   "id": "C10MAT-02-182",
+   "q": "यदि शून्यक -3 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and 0, what is the product of zeroes?",
+   "options": [
+    "-3",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (0) = 0।\nProduct of zeroes = -3 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-183",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-184",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-185",
+   "q": "यदि शून्यक 0 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and -3, what is the sum of zeroes?",
+   "options": [
+    "-3",
+    "0",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (-3) = -3।\nSum of zeroes = 0 + (-3) = -3."
+  },
+  {
+   "id": "C10MAT-02-186",
+   "q": "यदि शून्यक 1 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and -1, what is the product of zeroes?",
+   "options": [
+    "0",
+    "1",
+    "-1",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (-1) = -1।\nProduct of zeroes = 1 × (-1) = -1."
+  },
+  {
+   "id": "C10MAT-02-187",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-188",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-189",
+   "q": "यदि शून्यक -3 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and -4, what is the sum of zeroes?",
+   "options": [
+    "-7",
+    "12",
+    "7",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (-4) = -7।\nSum of zeroes = -3 + (-4) = -7."
+  },
+  {
+   "id": "C10MAT-02-190",
+   "q": "यदि शून्यक -2 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and -2, what is the product of zeroes?",
+   "options": [
+    "-4",
+    "-8",
+    "4",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (-2) = 4।\nProduct of zeroes = -2 × (-2) = 4."
+  },
+  {
+   "id": "C10MAT-02-191",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-192",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-193",
+   "q": "यदि शून्यक 1 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and 4, what is the sum of zeroes?",
+   "options": [
+    "5",
+    "4",
+    "-5",
+    "-3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (4) = 5।\nSum of zeroes = 1 + (4) = 5."
+  },
+  {
+   "id": "C10MAT-02-194",
+   "q": "यदि शून्यक 2 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and -3, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "6",
+    "-6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (-3) = -6।\nProduct of zeroes = 2 × (-3) = -6."
+  },
+  {
+   "id": "C10MAT-02-195",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-196",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-197",
+   "q": "यदि शून्यक -2 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and 3, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "-6",
+    "-1",
+    "-5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (3) = 1।\nSum of zeroes = -2 + (3) = 1."
+  },
+  {
+   "id": "C10MAT-02-198",
+   "q": "यदि शून्यक -1 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and -4, what is the product of zeroes?",
+   "options": [
+    "-5",
+    "-4",
+    "4",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (-4) = 4।\nProduct of zeroes = -1 × (-4) = 4."
+  },
+  {
+   "id": "C10MAT-02-199",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-200",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-201",
+   "q": "यदि शून्यक 2 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and 2, what is the sum of zeroes?",
+   "options": [
+    "4",
+    "8",
+    "-4",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (2) = 4।\nSum of zeroes = 2 + (2) = 4."
+  },
+  {
+   "id": "C10MAT-02-202",
+   "q": "यदि शून्यक 3 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and 4, what is the product of zeroes?",
+   "options": [
+    "7",
+    "-12",
+    "12",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (4) = 12।\nProduct of zeroes = 3 × (4) = 12."
+  },
+  {
+   "id": "C10MAT-02-203",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-204",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-205",
+   "q": "यदि शून्यक -1 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and 1, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "-1",
+    "1",
+    "-2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (1) = 0।\nSum of zeroes = -1 + (1) = 0."
+  },
+  {
+   "id": "C10MAT-02-206",
+   "q": "यदि शून्यक 0 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and 3, what is the product of zeroes?",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (3) = 0।\nProduct of zeroes = 0 × (3) = 0."
+  },
+  {
+   "id": "C10MAT-02-207",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-208",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-209",
+   "q": "यदि शून्यक 3 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and 0, what is the sum of zeroes?",
+   "options": [
+    "3",
+    "0",
+    "-3",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (0) = 3।\nSum of zeroes = 3 + (0) = 3."
+  },
+  {
+   "id": "C10MAT-02-210",
+   "q": "यदि शून्यक -3 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and 2, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "6",
+    "-6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (2) = -6।\nProduct of zeroes = -3 × (2) = -6."
+  },
+  {
+   "id": "C10MAT-02-211",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-212",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-213",
+   "q": "यदि शून्यक 0 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and -1, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (-1) = -1।\nSum of zeroes = 0 + (-1) = -1."
+  },
+  {
+   "id": "C10MAT-02-214",
+   "q": "यदि शून्यक 1 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and 1, what is the product of zeroes?",
+   "options": [
+    "2",
+    "-1",
+    "1",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (1) = 1।\nProduct of zeroes = 1 × (1) = 1."
+  },
+  {
+   "id": "C10MAT-02-215",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-216",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-217",
+   "q": "यदि शून्यक -3 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and -2, what is the sum of zeroes?",
+   "options": [
+    "-5",
+    "6",
+    "5",
+    "-1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (-2) = -5।\nSum of zeroes = -3 + (-2) = -5."
+  },
+  {
+   "id": "C10MAT-02-218",
+   "q": "यदि शून्यक -2 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and 0, what is the product of zeroes?",
+   "options": [
+    "-2",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (0) = 0।\nProduct of zeroes = -2 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-219",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-220",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-221",
+   "q": "यदि शून्यक 1 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and -3, what is the sum of zeroes?",
+   "options": [
+    "-2",
+    "-3",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (-3) = -2।\nSum of zeroes = 1 + (-3) = -2."
+  },
+  {
+   "id": "C10MAT-02-222",
+   "q": "यदि शून्यक 2 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and -1, what is the product of zeroes?",
+   "options": [
+    "1",
+    "2",
+    "-2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (-1) = -2।\nProduct of zeroes = 2 × (-1) = -2."
+  },
+  {
+   "id": "C10MAT-02-223",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-224",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-225",
+   "q": "यदि शून्यक -2 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and -4, what is the sum of zeroes?",
+   "options": [
+    "-6",
+    "8",
+    "6",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (-4) = -6।\nSum of zeroes = -2 + (-4) = -6."
+  },
+  {
+   "id": "C10MAT-02-226",
+   "q": "यदि शून्यक -1 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and -2, what is the product of zeroes?",
+   "options": [
+    "-3",
+    "-2",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (-2) = 2।\nProduct of zeroes = -1 × (-2) = 2."
+  },
+  {
+   "id": "C10MAT-02-227",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-228",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-229",
+   "q": "यदि शून्यक 2 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and 4, what is the sum of zeroes?",
+   "options": [
+    "6",
+    "8",
+    "-6",
+    "-2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (4) = 6।\nSum of zeroes = 2 + (4) = 6."
+  },
+  {
+   "id": "C10MAT-02-230",
+   "q": "यदि शून्यक 3 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and -3, what is the product of zeroes?",
+   "options": [
+    "0",
+    "9",
+    "-9",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (-3) = -9।\nProduct of zeroes = 3 × (-3) = -9."
+  },
+  {
+   "id": "C10MAT-02-231",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-232",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-233",
+   "q": "यदि शून्यक -1 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and 3, what is the sum of zeroes?",
+   "options": [
+    "2",
+    "-3",
+    "-2",
+    "-4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (3) = 2।\nSum of zeroes = -1 + (3) = 2."
+  },
+  {
+   "id": "C10MAT-02-234",
+   "q": "यदि शून्यक 0 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and -4, what is the product of zeroes?",
+   "options": [
+    "-4",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (-4) = 0।\nProduct of zeroes = 0 × (-4) = 0."
+  },
+  {
+   "id": "C10MAT-02-235",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-236",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-237",
+   "q": "यदि शून्यक 3 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and 2, what is the sum of zeroes?",
+   "options": [
+    "5",
+    "6",
+    "-5",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (2) = 5।\nSum of zeroes = 3 + (2) = 5."
+  },
+  {
+   "id": "C10MAT-02-238",
+   "q": "यदि शून्यक -3 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and 4, what is the product of zeroes?",
+   "options": [
+    "1",
+    "12",
+    "-12",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (4) = -12।\nProduct of zeroes = -3 × (4) = -12."
+  },
+  {
+   "id": "C10MAT-02-239",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-240",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-241",
+   "q": "यदि शून्यक 0 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and 1, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "-2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (1) = 1।\nSum of zeroes = 0 + (1) = 1."
+  },
+  {
+   "id": "C10MAT-02-242",
+   "q": "यदि शून्यक 1 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and 3, what is the product of zeroes?",
+   "options": [
+    "4",
+    "-3",
+    "3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (3) = 3।\nProduct of zeroes = 1 × (3) = 3."
+  },
+  {
+   "id": "C10MAT-02-243",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-244",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-245",
+   "q": "यदि शून्यक -3 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and 0, what is the sum of zeroes?",
+   "options": [
+    "-3",
+    "0",
+    "3",
+    "-6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (0) = -3।\nSum of zeroes = -3 + (0) = -3."
+  },
+  {
+   "id": "C10MAT-02-246",
+   "q": "यदि शून्यक -2 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and 2, what is the product of zeroes?",
+   "options": [
+    "0",
+    "4",
+    "-4",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (2) = -4।\nProduct of zeroes = -2 × (2) = -4."
+  },
+  {
+   "id": "C10MAT-02-247",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-248",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-249",
+   "q": "यदि शून्यक 1 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and -1, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "-1",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (-1) = 0।\nSum of zeroes = 1 + (-1) = 0."
+  },
+  {
+   "id": "C10MAT-02-250",
+   "q": "यदि शून्यक 2 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and 1, what is the product of zeroes?",
+   "options": [
+    "3",
+    "-2",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (1) = 2।\nProduct of zeroes = 2 × (1) = 2."
+  },
+  {
+   "id": "C10MAT-02-251",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-252",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-253",
+   "q": "यदि शून्यक -2 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and -2, what is the sum of zeroes?",
+   "options": [
+    "-4",
+    "4",
+    "8",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (-2) = -4।\nSum of zeroes = -2 + (-2) = -4."
+  },
+  {
+   "id": "C10MAT-02-254",
+   "q": "यदि शून्यक -1 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and 0, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (0) = 0।\nProduct of zeroes = -1 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-255",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-256",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-257",
+   "q": "यदि शून्यक 2 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and -3, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "-6",
+    "1",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (-3) = -1।\nSum of zeroes = 2 + (-3) = -1."
+  },
+  {
+   "id": "C10MAT-02-258",
+   "q": "यदि शून्यक 3 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and -1, what is the product of zeroes?",
+   "options": [
+    "2",
+    "3",
+    "-3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (-1) = -3।\nProduct of zeroes = 3 × (-1) = -3."
+  },
+  {
+   "id": "C10MAT-02-259",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-260",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-261",
+   "q": "यदि शून्यक -1 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and -4, what is the sum of zeroes?",
+   "options": [
+    "-5",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (-4) = -5।\nSum of zeroes = -1 + (-4) = -5."
+  },
+  {
+   "id": "C10MAT-02-262",
+   "q": "यदि शून्यक 0 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and -2, what is the product of zeroes?",
+   "options": [
+    "-2",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (-2) = 0।\nProduct of zeroes = 0 × (-2) = 0."
+  },
+  {
+   "id": "C10MAT-02-263",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-264",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-265",
+   "q": "यदि शून्यक 3 और 4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and 4, what is the sum of zeroes?",
+   "options": [
+    "7",
+    "12",
+    "-7",
+    "-1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (4) = 7।\nSum of zeroes = 3 + (4) = 7."
+  },
+  {
+   "id": "C10MAT-02-266",
+   "q": "यदि शून्यक -3 और -3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and -3, what is the product of zeroes?",
+   "options": [
+    "-6",
+    "-9",
+    "9",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (-3) = 9।\nProduct of zeroes = -3 × (-3) = 9."
+  },
+  {
+   "id": "C10MAT-02-267",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-268",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-269",
+   "q": "यदि शून्यक 0 और 3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and 3, what is the sum of zeroes?",
+   "options": [
+    "3",
+    "0",
+    "-3",
+    "-6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (3) = 3।\nSum of zeroes = 0 + (3) = 3."
+  },
+  {
+   "id": "C10MAT-02-270",
+   "q": "यदि शून्यक 1 और -4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and -4, what is the product of zeroes?",
+   "options": [
+    "-3",
+    "4",
+    "-4",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (-4) = -4।\nProduct of zeroes = 1 × (-4) = -4."
+  },
+  {
+   "id": "C10MAT-02-271",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-272",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-273",
+   "q": "यदि शून्यक -3 और 2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -3 and 2, what is the sum of zeroes?",
+   "options": [
+    "-1",
+    "-6",
+    "1",
+    "-5"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -3 + (2) = -1।\nSum of zeroes = -3 + (2) = -1."
+  },
+  {
+   "id": "C10MAT-02-274",
+   "q": "यदि शून्यक -2 और 4 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -2 and 4, what is the product of zeroes?",
+   "options": [
+    "2",
+    "8",
+    "-8",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -2 × (4) = -8।\nProduct of zeroes = -2 × (4) = -8."
+  },
+  {
+   "id": "C10MAT-02-275",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-276",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-277",
+   "q": "यदि शून्यक 1 और 1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 1 and 1, what is the sum of zeroes?",
+   "options": [
+    "2",
+    "1",
+    "-2",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 1 + (1) = 2।\nSum of zeroes = 1 + (1) = 2."
+  },
+  {
+   "id": "C10MAT-02-278",
+   "q": "यदि शून्यक 2 और 3 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 2 and 3, what is the product of zeroes?",
+   "options": [
+    "5",
+    "-6",
+    "6",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 2 × (3) = 6।\nProduct of zeroes = 2 × (3) = 6."
+  },
+  {
+   "id": "C10MAT-02-279",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-280",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-281",
+   "q": "यदि शून्यक -2 और 0 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -2 and 0, what is the sum of zeroes?",
+   "options": [
+    "-2",
+    "0",
+    "2",
+    "-4"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -2 + (0) = -2।\nSum of zeroes = -2 + (0) = -2."
+  },
+  {
+   "id": "C10MAT-02-282",
+   "q": "यदि शून्यक -1 और 2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -1 and 2, what is the product of zeroes?",
+   "options": [
+    "1",
+    "2",
+    "-2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -1 × (2) = -2।\nProduct of zeroes = -1 × (2) = -2."
+  },
+  {
+   "id": "C10MAT-02-283",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-284",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-285",
+   "q": "यदि शून्यक 2 और -1 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 2 and -1, what is the sum of zeroes?",
+   "options": [
+    "1",
+    "-2",
+    "-1",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 2 + (-1) = 1।\nSum of zeroes = 2 + (-1) = 1."
+  },
+  {
+   "id": "C10MAT-02-286",
+   "q": "यदि शून्यक 3 और 1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 3 and 1, what is the product of zeroes?",
+   "options": [
+    "4",
+    "-3",
+    "3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 3 × (1) = 3।\nProduct of zeroes = 3 × (1) = 3."
+  },
+  {
+   "id": "C10MAT-02-287",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-288",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-289",
+   "q": "यदि शून्यक -1 और -2 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are -1 and -2, what is the sum of zeroes?",
+   "options": [
+    "-3",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = -1 + (-2) = -3।\nSum of zeroes = -1 + (-2) = -3."
+  },
+  {
+   "id": "C10MAT-02-290",
+   "q": "यदि शून्यक 0 और 0 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 0 and 0, what is the product of zeroes?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 0 × (0) = 0।\nProduct of zeroes = 0 × (0) = 0."
+  },
+  {
+   "id": "C10MAT-02-291",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-292",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-293",
+   "q": "यदि शून्यक 3 और -3 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 3 and -3, what is the sum of zeroes?",
+   "options": [
+    "0",
+    "-9",
+    "1",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 3 + (-3) = 0।\nSum of zeroes = 3 + (-3) = 0."
+  },
+  {
+   "id": "C10MAT-02-294",
+   "q": "यदि शून्यक -3 और -1 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are -3 and -1, what is the product of zeroes?",
+   "options": [
+    "-4",
+    "-3",
+    "3",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = -3 × (-1) = 3।\nProduct of zeroes = -3 × (-1) = 3."
+  },
+  {
+   "id": "C10MAT-02-295",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-296",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  },
+  {
+   "id": "C10MAT-02-297",
+   "q": "यदि शून्यक 0 और -4 हैं, तो द्विघात बहुपद के शून्यकों का योग क्या होगा? / If the zeroes are 0 and -4, what is the sum of zeroes?",
+   "options": [
+    "-4",
+    "0",
+    "4",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "शून्यकों का योग = 0 + (-4) = -4।\nSum of zeroes = 0 + (-4) = -4."
+  },
+  {
+   "id": "C10MAT-02-298",
+   "q": "यदि शून्यक 1 और -2 हैं, तो द्विघात बहुपद के शून्यकों का गुणनफल क्या होगा? / If the zeroes are 1 and -2, what is the product of zeroes?",
+   "options": [
+    "-1",
+    "2",
+    "-2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "शून्यकों का गुणनफल = 1 × (-2) = -2।\nProduct of zeroes = 1 × (-2) = -2."
+  },
+  {
+   "id": "C10MAT-02-299",
+   "q": "एक रैखिक बहुपद की घात कितनी होती है? / What is the degree of a linear polynomial?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "रैखिक बहुपद की अधिकतम घात 1 होती है।\nA linear polynomial has degree 1."
+  },
+  {
+   "id": "C10MAT-02-300",
+   "q": "द्विघात बहुपद ax² + bx + c के अधिकतम कितने शून्यक हो सकते हैं? / At most how many zeroes can a quadratic polynomial ax² + bx + c have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "द्विघात बहुपद के अधिकतम 2 शून्यक होते हैं।\nA quadratic polynomial has at most 2 zeroes."
+  }
+ ]
+}

@@ -1,0 +1,3607 @@
+{
+  "chapter": 12,
+  "chapterName": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-12-001",
+      "q": "Bt कपास में 'Bt' का क्या अर्थ है? / What does 'Bt' stand for in Bt cotton?",
+      "options": [
+        "बैसिलस थुरिंजिएंसिस / Bacillus thuringiensis",
+        "बायोटॉक्सिन / Biotoxin",
+        "बायोटेक्नोलॉजी / Biotechnology",
+        "बैसिलस टाइफस / Bacillus typhus"
+      ],
+      "answer": 0,
+      "explanation": "Bt जीवाणु Bacillus thuringiensis से प्राप्त कीट-प्रतिरोधी जीन को दर्शाता है।\nBt refers to the bacterium Bacillus thuringiensis which produces insecticidal protein."
+    },
+    {
+      "id": "C12BIO-12-002",
+      "q": "Bt विष (Cry प्रोटीन) जीवाणु के अंदर किस रूप में रहता है? / In what form does the Bt toxin exist inside the bacterium Bacillus thuringiensis?",
+      "options": [
+        "हार्मोन / Hormone",
+        "सक्रिय विष / Active toxin",
+        "निष्क्रिय प्रोटॉक्सिन / Inactive protoxin",
+        "एंजाइम / Enzyme"
+      ],
+      "answer": 2,
+      "explanation": "जीवाणु में यह निष्क्रिय प्रोटॉक्सिन के रूप में होता है जो कीट की आंत के क्षारीय pH में सक्रिय होता है।\nIt exists as an inactive protoxin that converts to active toxin in the alkaline pH of the insect gut."
+    },
+    {
+      "id": "C12BIO-12-003",
+      "q": "Bt विष किस pH पर सक्रिय होता है? / Bt protoxin is converted into an active toxin at which pH inside the insect gut?",
+      "options": [
+        "अम्लीय pH / Acidic pH",
+        "अति अम्लीय pH / Highly acidic pH",
+        "क्षारीय pH / Alkaline pH",
+        "उदासीन pH / Neutral pH"
+      ],
+      "answer": 2,
+      "explanation": "कीट की मध्यांत्र के क्षारीय pH के कारण क्रिस्टल घुलकर सक्रिय विष बन जाते हैं।\nThe alkaline pH of the insect gut solubilizes the crystals and activates the toxin."
+    },
+    {
+      "id": "C12BIO-12-004",
+      "q": "कपास के गोलककृमि (Cotton bollworm) को नियंत्रित करने वाले जीन कौन-से हैं? / Which cry genes control the cotton bollworms?",
+      "options": [
+        "cry IAb",
+        "cry IIIBb",
+        "cry IAc और cry IIAb",
+        "cry IV"
+      ],
+      "answer": 2,
+      "explanation": "cry IAc और cry IIAb जीन कपास के गोलककृमि (cotton bollworms) को नष्ट करते हैं।\ncry IAc and cry IIAb encode proteins that control cotton bollworms."
+    },
+    {
+      "id": "C12BIO-12-005",
+      "q": "मक्का छेदक (Corn borer) को नियंत्रित करने वाला जीन कौन-सा है? / Which cry gene controls the corn borer?",
+      "options": [
+        "cry IIIAb",
+        "cry IAc",
+        "cry IAb",
+        "cry IIAb"
+      ],
+      "answer": 2,
+      "explanation": "cry IAb जीन मक्का छेदक (corn borer) को नियंत्रित करता है।\ncry IAb controls the corn borer."
+    },
+    {
+      "id": "C12BIO-12-006",
+      "q": "तंबाकू के पौधे की जड़ों को संक्रमित करने वाला सूत्रकृमि (Nematode) कौन-सा है? / Which nematode infects the roots of tobacco plants and causes a great reduction in yield?",
+      "options": [
+        "एस्केरिस / Ascaris",
+        "ट्राइकोडर्मा / Trichoderma",
+        "वुचेरेरिया / Wuchereria",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia"
+      ],
+      "answer": 3,
+      "explanation": "Meloidegyne incognitia से बचाव के लिए RNA अंतर्क्षेप (RNAi) तकनीक का उपयोग किया जाता है।\nMeloidegyne incognitia infects tobacco roots; it is prevented using RNA interference (RNAi)."
+    },
+    {
+      "id": "C12BIO-12-007",
+      "q": "RNA अंतर्क्षेप (RNAi) किस प्रक्रिया पर आधारित है? / RNA interference (RNAi) involves silencing of a specific mRNA due to a complementary?",
+      "options": [
+        "tRNA",
+        "द्विसूत्री RNA (dsRNA) / Double-stranded RNA (dsRNA)",
+        "rRNA",
+        "एकसूत्री DNA / Single-stranded DNA"
+      ],
+      "answer": 1,
+      "explanation": "RNAi में एक पूरक dsRNA अणु विशिष्ट mRNA के स्थानांतरण (translation) को रोक देता है।\nRNAi silences specific mRNA by forming a complementary double-stranded RNA (dsRNA) molecule."
+    },
+    {
+      "id": "C12BIO-12-008",
+      "q": "गोल्डन राइस (Golden rice) में किस विटामिन की प्रचुरता होती है? / Golden rice is genetically modified to be rich in which vitamin?",
+      "options": [
+        "विटामिन A (बीटा-कैरोटीन) / Vitamin A (beta-carotene)",
+        "विटामिन B12 / Vitamin B12",
+        "विटामिन D / Vitamin D",
+        "विटामिन C / Vitamin C"
+      ],
+      "answer": 0,
+      "explanation": "गोल्डन राइस विटामिन A के पूर्वगामी बीटा-कैरोटीन से समृद्ध होता है।\nGolden rice is enriched with beta-carotene, a precursor of Vitamin A."
+    },
+    {
+      "id": "C12BIO-12-009",
+      "q": "मानव इंसुलिन (ह्यूमुलिन) को 1983 में किस कंपनी ने तैयार किया था? / Which American company prepared genetically engineered human insulin (Humulin) in 1983?",
+      "options": [
+        "रोश / Roche",
+        "फाइजर / Pfizer",
+        "बायर / Bayer",
+        "एली लिली / Eli Lilly"
+      ],
+      "answer": 3,
+      "explanation": "एली लिली कंपनी ने E. coli के प्लाज्मिड का उपयोग करके मानव इंसुलिन की A और B श्रृंखलाएँ बनाईं।\nEli Lilly prepared two DNA sequences corresponding to A and B chains of human insulin in E. coli."
+    },
+    {
+      "id": "C12BIO-12-010",
+      "q": "परिपक्व मानव इंसुलिन में कौन-सी दो पॉलीपेप्टाइड श्रृंखलाएँ होती हैं? / Mature human insulin consists of which two polypeptide chains?",
+      "options": [
+        "केवल श्रृंखला C / Only Chain C",
+        "श्रृंखला A और श्रृंखला B / Chain A and Chain B",
+        "श्रृंखला B और श्रृंखला C / Chain B and Chain C",
+        "श्रृंखला A और श्रृंखला C / Chain A and Chain C"
+      ],
+      "answer": 1,
+      "explanation": "परिपक्व इंसुलिन में A और B श्रृंखलाएँ डाइसल्फाइड बंधों से जुड़ी होती हैं; C-पेप्टाइड अलग हो जाता है।\nA and B chains are linked by disulphide bridges; the C-peptide is absent in mature insulin."
+    },
+    {
+      "id": "C12BIO-12-011",
+      "q": "प्रो-इंसुलिन में कौन-सा अतिरिक्त पेप्टाइड उपस्थित होता है जो परिपक्व इंसुलिन में नहीं होता? / Which extra stretch is present in pro-insulin but removed during maturation into insulin?",
+      "options": [
+        "B-पेप्टाइड / B-peptide",
+        "A-पेप्टाइड / A-peptide",
+        "D-पेप्टाइड / D-peptide",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 3,
+      "explanation": "प्रो-इंसुलिन में C-पेप्टाइड होता है, जो परिपक्वता के समय हट जाता है।\nPro-insulin contains an extra stretch called the C-peptide which is removed during maturation."
+    },
+    {
+      "id": "C12BIO-12-012",
+      "q": "इंसुलिन की A और B श्रृंखलाएँ आपस में किस बंध से जुड़ी होती हैं? / In insulin, chains A and B are linked together by which bonds?",
+      "options": [
+        "डाइसल्फाइड सेतु / Disulphide bridges",
+        "ग्लाइकोसिडिक बंध / Glycosidic bonds",
+        "पेप्टाइड बंध / Peptide bonds",
+        "हाइड्रोजन बंध / Hydrogen bonds"
+      ],
+      "answer": 0,
+      "explanation": "A और B श्रृंखलाएँ डाइसल्फाइड बंधों (S–S) द्वारा जुड़ी होती हैं।\nChains A and B are linked together by disulphide bridges."
+    },
+    {
+      "id": "C12BIO-12-013",
+      "q": "प्रथम नैदानिक जीन चिकित्सा (Clinical gene therapy) 1990 में किस रोग के लिए की गई थी? / The first clinical gene therapy in 1990 was given to a 4-year-old girl with a deficiency of which enzyme?",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "हीमोग्लोबिन / Haemoglobin",
+        "इंसुलिन / Insulin",
+        "एडीनोसिन डिएमीनेज (ADA) / Adenosine deaminase (ADA)"
+      ],
+      "answer": 3,
+      "explanation": "ADA की कमी से प्रतिरक्षा तंत्र कार्य करना बंद कर देता है (SCID)।\nADA deficiency severely impairs the immune system; treated using gene therapy in 1990."
+    },
+    {
+      "id": "C12BIO-12-014",
+      "q": "ADA की कमी के लिए जीन चिकित्सा में किस संवाहक (vector) का उपयोग किया गया? / Which vector is used to introduce functional ADA cDNA into lymphocytes during gene therapy?",
+      "options": [
+        "pBR322",
+        "Ti प्लाज्मिड / Ti plasmid",
+        "बैक्टीरियोफेज / Bacteriophage",
+        "रेट्रोवायरस / Retrovirus"
+      ],
+      "answer": 3,
+      "explanation": "कार्यात्मक ADA cDNA को रेट्रोवायरल संवाहक की सहायता से रोगी के लसीकाणुओं में पहुँचाया जाता है।\nA retroviral vector is used to introduce functional ADA cDNA into the patient's lymphocytes."
+    },
+    {
+      "id": "C12BIO-12-015",
+      "q": "एम्फाइसीमा (Emphysema) के उपचार में किस मानव प्रोटीन का उपयोग होता है? / Which human protein produced by transgenic animals is used to treat emphysema?",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "अल्फा-लैक्टएल्ब्यूमिन / Alpha-lactalbumin",
+        "इंसुलिन / Insulin",
+        "इंटरफेरॉन / Interferon"
+      ],
+      "answer": 0,
+      "explanation": "पारजीवी जंतुओं से प्राप्त अल्फा-1-एंटीट्रिप्सिन एम्फाइसीमा के इलाज में प्रयुक्त होता है।\nAlpha-1-antitrypsin is used to treat emphysema."
+    },
+    {
+      "id": "C12BIO-12-016",
+      "q": "प्रथम पारजीवी गाय (First transgenic cow) कौन-सी थी? / What was the name of the first transgenic cow produced in 1997?",
+      "options": [
+        "लिली / Lily",
+        "बेट्टी / Betty",
+        "डॉली / Dolly",
+        "रोजी / Rosie"
+      ],
+      "answer": 3,
+      "explanation": "1997 में रोजी ने मानव प्रोटीन युक्त दूध (2.4 ग्राम प्रति लीटर) उत्पन्न किया।\nIn 1997, Rosie produced human protein-enriched milk (2.4 g/L)."
+    },
+    {
+      "id": "C12BIO-12-017",
+      "q": "रोजी गाय के दूध में कौन-सा मानव प्रोटीन उपस्थित था? / Rosie's milk was enriched with which human protein?",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन / Human alpha-lactalbumin",
+        "इंसुलिन / Insulin",
+        "केसीन / Casein"
+      ],
+      "answer": 1,
+      "explanation": "यह दूध मानव शिशुओं के लिए प्राकृतिक गाय के दूध की अपेक्षा अधिक संतुलित पोषक था।\nIt contained human alpha-lactalbumin, nutritionally more balanced for human babies."
+    },
+    {
+      "id": "C12BIO-12-018",
+      "q": "ELISA परीक्षण किस सिद्धांत पर आधारित है? / ELISA diagnostic technique is based on the principle of?",
+      "options": [
+        "प्रोटीन संश्लेषण / Protein synthesis",
+        "DNA प्रतिकृति / DNA replication",
+        "किण्वन / Fermentation",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया / Antigen-antibody interaction"
+      ],
+      "answer": 3,
+      "explanation": "ELISA (Enzyme-Linked Immunosorbent Assay) प्रतिजन-प्रतिरक्षी बंधन पर कार्य करता है।\nELISA is based on the principle of antigen-antibody interaction."
+    },
+    {
+      "id": "C12BIO-12-019",
+      "q": "ELISA का पूर्ण रूप क्या है? / What is the full form of ELISA?",
+      "options": [
+        "एन्जाइम लेबल्ड इम्यूनो एस्से / Enzyme-Labelled Immuno Assay",
+        "एन्जाइम लिंक्ड इम्यूनोसॉर्बेंट एस्से / Enzyme-Linked Immunosorbent Assay",
+        "एन्जाइम लिंक्ड इन्सुलिन एस्से / Enzyme-Linked Insulin Assay",
+        "इलेक्ट्रॉन लिंक्ड इम्यूनोसॉर्बेंट एस्से / Electron-Linked Immunosorbent Assay"
+      ],
+      "answer": 1,
+      "explanation": "ELISA का उपयोग HIV/AIDS और अन्य संक्रमणों के प्रारंभिक निदान में होता है।\nELISA is widely used for early detection of HIV and other infections."
+    },
+    {
+      "id": "C12BIO-12-020",
+      "q": "पोलियो टीके की सुरक्षा जाँच के लिए किन पारजीवी जंतुओं का उपयोग किया जाता है? / Which transgenic animals are being developed to test the safety of the polio vaccine?",
+      "options": [
+        "पारजीवी चूहे / Transgenic mice",
+        "पारजीवी भेड़ें / Transgenic sheep",
+        "पारजीवी गायें / Transgenic cows",
+        "पारजीवी सूअर / Transgenic pigs"
+      ],
+      "answer": 0,
+      "explanation": "बंदरों के स्थान पर अब पारजीवी चूहों पर पोलियो टीके की सुरक्षा जाँच की जाती है।\nTransgenic mice are used to test the safety of polio vaccine instead of monkeys."
+    },
+    {
+      "id": "C12BIO-12-021",
+      "q": "भारत सरकार द्वारा GM अनुसंधान की वैधता व सुरक्षा जांचने वाली संस्था कौन-सी है? / Which organization set up by the Indian Government decides on the validity of GM research and safety of GM organisms?",
+      "options": [
+        "GEAC (जेनेटिक इंजीनियरिंग अप्रूवल कमेटी) / GEAC",
+        "CSIR",
+        "ICMR",
+        "WHO"
+      ],
+      "answer": 0,
+      "explanation": "GEAC (Genetic Engineering Approval Committee) GM जीवों की सार्वजनिक उपयोगिता और सुरक्षा तय करती है।\nGEAC makes decisions regarding the validity of GM research and safety of introducing GMOs."
+    },
+    {
+      "id": "C12BIO-12-022",
+      "q": "बिना उचित अनुमति के किसी देश के जैव-संसाधनों के दोहन को क्या कहते हैं? / The use of bio-resources by multinational companies without proper authorization from the countries concerned is called?",
+      "options": [
+        "बायोएथिक्स / Bioethics",
+        "बायोपेटेंट / Biopatent",
+        "बायोसेफ्टी / Biosafety",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 3,
+      "explanation": "बायोपाइरेसी का अर्थ जैविक संसाधनों की चोरी या अनधिकृत दोहन है।\nBiopiracy refers to unauthorized exploitation of bio-resources without compensatory payment."
+    },
+    {
+      "id": "C12BIO-12-023",
+      "q": "1997 में किस भारतीय फसल पर एक अमेरिकी कंपनी ने पेटेंट अधिकार प्राप्त किया था? / In 1997, an American company obtained patent rights on which traditional Indian crop?",
+      "options": [
+        "गेहूँ / Wheat",
+        "नीम / Neem",
+        "हल्दी / Turmeric",
+        "बासमती चावल / Basmati rice"
+      ],
+      "answer": 3,
+      "explanation": "बासमती चावल भारत की पारंपरिक सुगंधित किस्म है जिस पर पेटेंट को लेकर विवाद हुआ था।\nAn American company got patent rights on Basmati rice through the US Patent and Trademark Office."
+    },
+    {
+      "id": "C12BIO-12-024",
+      "q": "अल्प सांद्रता में ही रोगजनकों (जैसे HIV) की पहचान करने के लिए किस तकनीक का उपयोग होता है? / Which molecular technique allows early detection of very low concentration of pathogens like HIV by amplifying their nucleic acid?",
+      "options": [
+        "PCR (पॉलीमरेज चेन रिएक्शन) / PCR",
+        "इलेक्ट्रोकार्डियोग्राफी / ECG",
+        "एक्स-रे / X-ray",
+        "सोनोग्राफी / Sonography"
+      ],
+      "answer": 0,
+      "explanation": "PCR द्वारा सूक्ष्म मात्रा के DNA/RNA को प्रवर्धित कर रोग की प्रारंभिक पहचान की जाती है।\nPCR amplifies nucleic acid of pathogens for early detection even before symptoms appear."
+    },
+    {
+      "id": "C12BIO-12-025",
+      "q": "[रिवीजन] Bt कपास / Bt cotton का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Bt cotton?",
+      "options": [
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy"
+      ],
+      "answer": 2,
+      "explanation": "Bt कपास / Bt cotton का मुख्य विवरण: बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton।\nKey detail of Bt cotton: Insect-resistant cotton."
+    },
+    {
+      "id": "C12BIO-12-026",
+      "q": "[रिवीजन] cry IAc व cry IIAb का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of cry IAc व cry IIAb?",
+      "options": [
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton"
+      ],
+      "answer": 0,
+      "explanation": "cry IAc व cry IIAb का मुख्य विवरण: कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes।\nKey detail of cry IAc व cry IIAb: Cotton bollworm control genes."
+    },
+    {
+      "id": "C12BIO-12-027",
+      "q": "[रिवीजन] cry IAb का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of cry IAb?",
+      "options": [
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin"
+      ],
+      "answer": 1,
+      "explanation": "cry IAb का मुख्य विवरण: मक्का छेदक नियंत्रक जीन / Corn borer control gene।\nKey detail of cry IAb: Corn borer control gene."
+    },
+    {
+      "id": "C12BIO-12-028",
+      "q": "[रिवीजन] RNA अंतर्क्षेप (RNAi) / RNAi का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of RNAi?",
+      "options": [
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA"
+      ],
+      "answer": 3,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi का मुख्य विवरण: dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA।\nKey detail of RNAi: mRNA silencing via dsRNA."
+    },
+    {
+      "id": "C12BIO-12-029",
+      "q": "[रिवीजन] मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Meloidegyne incognitia?",
+      "options": [
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body"
+      ],
+      "answer": 2,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का मुख्य विवरण: तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode।\nKey detail of Meloidegyne incognitia: Tobacco root-infecting nematode."
+    },
+    {
+      "id": "C12BIO-12-030",
+      "q": "[रिवीजन] गोल्डन राइस / Golden rice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Golden rice?",
+      "options": [
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene"
+      ],
+      "answer": 2,
+      "explanation": "गोल्डन राइस / Golden rice का मुख्य विवरण: विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice।\nKey detail of Golden rice: Vitamin A-enriched rice."
+    },
+    {
+      "id": "C12BIO-12-031",
+      "q": "[रिवीजन] एली लिली / Eli Lilly का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Eli Lilly?",
+      "options": [
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy"
+      ],
+      "answer": 1,
+      "explanation": "एली लिली / Eli Lilly का मुख्य विवरण: 1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983।\nKey detail of Eli Lilly: Produced Humulin in 1983."
+    },
+    {
+      "id": "C12BIO-12-032",
+      "q": "[रिवीजन] C-पेप्टाइड / C-peptide का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of C-peptide?",
+      "options": [
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton"
+      ],
+      "answer": 0,
+      "explanation": "C-पेप्टाइड / C-peptide का मुख्य विवरण: प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin।\nKey detail of C-peptide: Extra stretch in pro-insulin."
+    },
+    {
+      "id": "C12BIO-12-033",
+      "q": "[रिवीजन] डाइसल्फाइड बंध / Disulphide bridges का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Disulphide bridges?",
+      "options": [
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)"
+      ],
+      "answer": 1,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges का मुख्य विवरण: इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains।\nKey detail of Disulphide bridges: Links A and B chains."
+    },
+    {
+      "id": "C12BIO-12-034",
+      "q": "[रिवीजन] ADA जीन चिकित्सा / ADA gene therapy का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of ADA gene therapy?",
+      "options": [
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton"
+      ],
+      "answer": 1,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy का मुख्य विवरण: 1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)।\nKey detail of ADA gene therapy: First clinical gene therapy (1990)."
+    },
+    {
+      "id": "C12BIO-12-035",
+      "q": "[रिवीजन] रेट्रोवायरस संवाहक / Retrovirus vector का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Retrovirus vector?",
+      "options": [
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine"
+      ],
+      "answer": 2,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector का मुख्य विवरण: लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes।\nKey detail of Retrovirus vector: Delivers ADA cDNA to lymphocytes."
+    },
+    {
+      "id": "C12BIO-12-036",
+      "q": "[रिवीजन] अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Alpha-1-antitrypsin?",
+      "options": [
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)",
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene"
+      ],
+      "answer": 0,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का मुख्य विवरण: एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema।\nKey detail of Alpha-1-antitrypsin: Used to treat emphysema."
+    },
+    {
+      "id": "C12BIO-12-037",
+      "q": "[रिवीजन] रोजी गाय / Rosie cow का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Rosie cow?",
+      "options": [
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes"
+      ],
+      "answer": 0,
+      "explanation": "रोजी गाय / Rosie cow का मुख्य विवरण: मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)।\nKey detail of Rosie cow: First transgenic cow (1997)."
+    },
+    {
+      "id": "C12BIO-12-038",
+      "q": "[रिवीजन] ELISA का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of ELISA?",
+      "options": [
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)"
+      ],
+      "answer": 1,
+      "explanation": "ELISA का मुख्य विवरण: प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test।\nKey detail of ELISA: Antigen-antibody test."
+    },
+    {
+      "id": "C12BIO-12-039",
+      "q": "[रिवीजन] PCR का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of PCR?",
+      "options": [
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification"
+      ],
+      "answer": 3,
+      "explanation": "PCR का मुख्य विवरण: कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification।\nKey detail of PCR: Early pathogen detection via amplification."
+    },
+    {
+      "id": "C12BIO-12-040",
+      "q": "[रिवीजन] पारजीवी चूहे / Transgenic mice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Transgenic mice?",
+      "options": [
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine"
+      ],
+      "answer": 3,
+      "explanation": "पारजीवी चूहे / Transgenic mice का मुख्य विवरण: पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine।\nKey detail of Transgenic mice: Safety testing of polio vaccine."
+    },
+    {
+      "id": "C12BIO-12-041",
+      "q": "[रिवीजन] GEAC का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of GEAC?",
+      "options": [
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body"
+      ],
+      "answer": 3,
+      "explanation": "GEAC का मुख्य विवरण: GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body।\nKey detail of GEAC: GM safety approval body."
+    },
+    {
+      "id": "C12BIO-12-042",
+      "q": "[रिवीजन] बायोपाइरेसी / Biopiracy का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Biopiracy?",
+      "options": [
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin"
+      ],
+      "answer": 0,
+      "explanation": "बायोपाइरेसी / Biopiracy का मुख्य विवरण: बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources।\nKey detail of Biopiracy: Unauthorized use of bio-resources."
+    },
+    {
+      "id": "C12BIO-12-043",
+      "q": "[रिवीजन] बासमती चावल / Basmati rice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Basmati rice?",
+      "options": [
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes"
+      ],
+      "answer": 0,
+      "explanation": "बासमती चावल / Basmati rice का मुख्य विवरण: 1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy।\nKey detail of Basmati rice: 1997 US patent controversy."
+    },
+    {
+      "id": "C12BIO-12-044",
+      "q": "[रिवीजन] 'बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton' किससे संबंधित है? / [Revision] 'Insect-resistant cotton' is associated with which of the following?",
+      "options": [
+        "cry IAc व cry IIAb",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "Bt कपास / Bt cotton",
+        "ELISA"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर Bt कपास / Bt cotton है।\nCorrect answer is Bt cotton."
+    },
+    {
+      "id": "C12BIO-12-045",
+      "q": "[रिवीजन] 'कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes' किससे संबंधित है? / [Revision] 'Cotton bollworm control genes' is associated with which of the following?",
+      "options": [
+        "GEAC",
+        "बासमती चावल / Basmati rice",
+        "cry IAb",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर cry IAc व cry IIAb है।\nCorrect answer is cry IAc व cry IIAb."
+    },
+    {
+      "id": "C12BIO-12-046",
+      "q": "[रिवीजन] 'मक्का छेदक नियंत्रक जीन / Corn borer control gene' किससे संबंधित है? / [Revision] 'Corn borer control gene' is associated with which of the following?",
+      "options": [
+        "cry IAb",
+        "बासमती चावल / Basmati rice",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर cry IAb है।\nCorrect answer is cry IAb."
+    },
+    {
+      "id": "C12BIO-12-047",
+      "q": "[रिवीजन] 'dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA' किससे संबंधित है? / [Revision] 'mRNA silencing via dsRNA' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "Bt कपास / Bt cotton"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर RNA अंतर्क्षेप (RNAi) / RNAi है।\nCorrect answer is RNAi."
+    },
+    {
+      "id": "C12BIO-12-048",
+      "q": "[रिवीजन] 'तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode' किससे संबंधित है? / [Revision] 'Tobacco root-infecting nematode' is associated with which of the following?",
+      "options": [
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "GEAC",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia है।\nCorrect answer is Meloidegyne incognitia."
+    },
+    {
+      "id": "C12BIO-12-049",
+      "q": "[रिवीजन] 'विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice' किससे संबंधित है? / [Revision] 'Vitamin A-enriched rice' is associated with which of the following?",
+      "options": [
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "बायोपाइरेसी / Biopiracy",
+        "पारजीवी चूहे / Transgenic mice",
+        "गोल्डन राइस / Golden rice"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर गोल्डन राइस / Golden rice है।\nCorrect answer is Golden rice."
+    },
+    {
+      "id": "C12BIO-12-050",
+      "q": "[रिवीजन] '1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983' किससे संबंधित है? / [Revision] 'Produced Humulin in 1983' is associated with which of the following?",
+      "options": [
+        "C-पेप्टाइड / C-peptide",
+        "एली लिली / Eli Lilly",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "रोजी गाय / Rosie cow"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर एली लिली / Eli Lilly है।\nCorrect answer is Eli Lilly."
+    },
+    {
+      "id": "C12BIO-12-051",
+      "q": "[रिवीजन] 'प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin' किससे संबंधित है? / [Revision] 'Extra stretch in pro-insulin' is associated with which of the following?",
+      "options": [
+        "GEAC",
+        "बायोपाइरेसी / Biopiracy",
+        "C-पेप्टाइड / C-peptide",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर C-पेप्टाइड / C-peptide है।\nCorrect answer is C-peptide."
+    },
+    {
+      "id": "C12BIO-12-052",
+      "q": "[रिवीजन] 'इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains' किससे संबंधित है? / [Revision] 'Links A and B chains' is associated with which of the following?",
+      "options": [
+        "गोल्डन राइस / Golden rice",
+        "Bt कपास / Bt cotton",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर डाइसल्फाइड बंध / Disulphide bridges है।\nCorrect answer is Disulphide bridges."
+    },
+    {
+      "id": "C12BIO-12-053",
+      "q": "[रिवीजन] '1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)' किससे संबंधित है? / [Revision] 'First clinical gene therapy (1990)' is associated with which of the following?",
+      "options": [
+        "पारजीवी चूहे / Transgenic mice",
+        "C-पेप्टाइड / C-peptide",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "GEAC"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर ADA जीन चिकित्सा / ADA gene therapy है।\nCorrect answer is ADA gene therapy."
+    },
+    {
+      "id": "C12BIO-12-054",
+      "q": "[रिवीजन] 'लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes' किससे संबंधित है? / [Revision] 'Delivers ADA cDNA to lymphocytes' is associated with which of the following?",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर रेट्रोवायरस संवाहक / Retrovirus vector है।\nCorrect answer is Retrovirus vector."
+    },
+    {
+      "id": "C12BIO-12-055",
+      "q": "[रिवीजन] 'एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema' किससे संबंधित है? / [Revision] 'Used to treat emphysema' is associated with which of the following?",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "GEAC",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin है।\nCorrect answer is Alpha-1-antitrypsin."
+    },
+    {
+      "id": "C12BIO-12-056",
+      "q": "[रिवीजन] 'मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)' किससे संबंधित है? / [Revision] 'First transgenic cow (1997)' is associated with which of the following?",
+      "options": [
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "गोल्डन राइस / Golden rice",
+        "रोजी गाय / Rosie cow",
+        "PCR"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर रोजी गाय / Rosie cow है।\nCorrect answer is Rosie cow."
+    },
+    {
+      "id": "C12BIO-12-057",
+      "q": "[रिवीजन] 'प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test' किससे संबंधित है? / [Revision] 'Antigen-antibody test' is associated with which of the following?",
+      "options": [
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "रोजी गाय / Rosie cow",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "ELISA"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर ELISA है।\nCorrect answer is ELISA."
+    },
+    {
+      "id": "C12BIO-12-058",
+      "q": "[रिवीजन] 'कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification' किससे संबंधित है? / [Revision] 'Early pathogen detection via amplification' is associated with which of the following?",
+      "options": [
+        "PCR",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "पारजीवी चूहे / Transgenic mice"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर PCR है।\nCorrect answer is PCR."
+    },
+    {
+      "id": "C12BIO-12-059",
+      "q": "[रिवीजन] 'पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine' किससे संबंधित है? / [Revision] 'Safety testing of polio vaccine' is associated with which of the following?",
+      "options": [
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "पारजीवी चूहे / Transgenic mice",
+        "GEAC"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर पारजीवी चूहे / Transgenic mice है।\nCorrect answer is Transgenic mice."
+    },
+    {
+      "id": "C12BIO-12-060",
+      "q": "[रिवीजन] 'GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body' किससे संबंधित है? / [Revision] 'GM safety approval body' is associated with which of the following?",
+      "options": [
+        "cry IAb",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "GEAC"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर GEAC है।\nCorrect answer is GEAC."
+    },
+    {
+      "id": "C12BIO-12-061",
+      "q": "[रिवीजन] 'बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources' किससे संबंधित है? / [Revision] 'Unauthorized use of bio-resources' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "गोल्डन राइस / Golden rice",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर बायोपाइरेसी / Biopiracy है।\nCorrect answer is Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-062",
+      "q": "[रिवीजन] '1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy' किससे संबंधित है? / [Revision] '1997 US patent controversy' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "Bt कपास / Bt cotton",
+        "ELISA",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर बासमती चावल / Basmati rice है।\nCorrect answer is Basmati rice."
+    },
+    {
+      "id": "C12BIO-12-063",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में Bt कपास / Bt cotton क्या है? / [Revision] What is Bt cotton in biotechnology applications?",
+      "options": [
+        "GM फसल / GM crop",
+        "प्रक्रिया / Process",
+        "Bt जीन / Bt gene",
+        "मानव प्रोटीन / Human protein"
+      ],
+      "answer": 0,
+      "explanation": "Bt कपास / Bt cotton एक GM फसल / GM crop है।\nBt cotton is a GM crop."
+    },
+    {
+      "id": "C12BIO-12-064",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में cry IAc व cry IIAb क्या है? / [Revision] What is cry IAc व cry IIAb in biotechnology applications?",
+      "options": [
+        "Bt जीन / Bt genes",
+        "तकनीक / Technique",
+        "पारजीवी जंतु / Transgenic animal",
+        "पेप्टाइड / Peptide"
+      ],
+      "answer": 0,
+      "explanation": "cry IAc व cry IIAb एक Bt जीन / Bt genes है।\ncry IAc व cry IIAb is a Bt genes."
+    },
+    {
+      "id": "C12BIO-12-065",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में cry IAb क्या है? / [Revision] What is cry IAb in biotechnology applications?",
+      "options": [
+        "Bt जीन / Bt gene",
+        "भारतीय फसल / Indian crop",
+        "संवाहक / Vector",
+        "पेप्टाइड / Peptide"
+      ],
+      "answer": 0,
+      "explanation": "cry IAb एक Bt जीन / Bt gene है।\ncry IAb is a Bt gene."
+    },
+    {
+      "id": "C12BIO-12-066",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में RNA अंतर्क्षेप (RNAi) / RNAi क्या है? / [Revision] What is RNAi in biotechnology applications?",
+      "options": [
+        "प्रक्रिया / Process",
+        "रासायनिक बंध / Bond",
+        "आणविक निदान / Diagnostic test",
+        "समिति / Committee"
+      ],
+      "answer": 0,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi एक प्रक्रिया / Process है।\nRNAi is a Process."
+    },
+    {
+      "id": "C12BIO-12-067",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia क्या है? / [Revision] What is Meloidegyne incognitia in biotechnology applications?",
+      "options": [
+        "तकनीक / Technique",
+        "मानव प्रोटीन / Human protein",
+        "परजीवी / Nematode",
+        "Bt जीन / Bt gene"
+      ],
+      "answer": 2,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia एक परजीवी / Nematode है।\nMeloidegyne incognitia is a Nematode."
+    },
+    {
+      "id": "C12BIO-12-068",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में गोल्डन राइस / Golden rice क्या है? / [Revision] What is Golden rice in biotechnology applications?",
+      "options": [
+        "GM फसल / GM crop",
+        "कंपनी / Company",
+        "चिकित्सा / Therapy",
+        "पेप्टाइड / Peptide"
+      ],
+      "answer": 0,
+      "explanation": "गोल्डन राइस / Golden rice एक GM फसल / GM crop है।\nGolden rice is a GM crop."
+    },
+    {
+      "id": "C12BIO-12-069",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में एली लिली / Eli Lilly क्या है? / [Revision] What is Eli Lilly in biotechnology applications?",
+      "options": [
+        "कंपनी / Company",
+        "पारजीवी जंतु / Transgenic animal",
+        "मानव प्रोटीन / Human protein",
+        "प्रक्रिया / Process"
+      ],
+      "answer": 0,
+      "explanation": "एली लिली / Eli Lilly एक कंपनी / Company है।\nEli Lilly is a Company."
+    },
+    {
+      "id": "C12BIO-12-070",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में C-पेप्टाइड / C-peptide क्या है? / [Revision] What is C-peptide in biotechnology applications?",
+      "options": [
+        "आणविक निदान / Diagnostic test",
+        "पेप्टाइड / Peptide",
+        "तकनीक / Technique",
+        "मानव प्रोटीन / Human protein"
+      ],
+      "answer": 1,
+      "explanation": "C-पेप्टाइड / C-peptide एक पेप्टाइड / Peptide है।\nC-peptide is a Peptide."
+    },
+    {
+      "id": "C12BIO-12-071",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में डाइसल्फाइड बंध / Disulphide bridges क्या है? / [Revision] What is Disulphide bridges in biotechnology applications?",
+      "options": [
+        "रासायनिक बंध / Bond",
+        "पेप्टाइड / Peptide",
+        "कंपनी / Company",
+        "नैतिक मुद्दा / Ethical issue"
+      ],
+      "answer": 0,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges एक रासायनिक बंध / Bond है।\nDisulphide bridges is a Bond."
+    },
+    {
+      "id": "C12BIO-12-072",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में ADA जीन चिकित्सा / ADA gene therapy क्या है? / [Revision] What is ADA gene therapy in biotechnology applications?",
+      "options": [
+        "आणविक निदान / Diagnostic test",
+        "प्रक्रिया / Process",
+        "चिकित्सा / Therapy",
+        "भारतीय फसल / Indian crop"
+      ],
+      "answer": 2,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy एक चिकित्सा / Therapy है।\nADA gene therapy is a Therapy."
+    },
+    {
+      "id": "C12BIO-12-073",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में रेट्रोवायरस संवाहक / Retrovirus vector क्या है? / [Revision] What is Retrovirus vector in biotechnology applications?",
+      "options": [
+        "चिकित्सा / Therapy",
+        "संवाहक / Vector",
+        "GM फसल / GM crop",
+        "भारतीय फसल / Indian crop"
+      ],
+      "answer": 1,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector एक संवाहक / Vector है।\nRetrovirus vector is a Vector."
+    },
+    {
+      "id": "C12BIO-12-074",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin क्या है? / [Revision] What is Alpha-1-antitrypsin in biotechnology applications?",
+      "options": [
+        "मानव प्रोटीन / Human protein",
+        "संवाहक / Vector",
+        "नैतिक मुद्दा / Ethical issue",
+        "पेप्टाइड / Peptide"
+      ],
+      "answer": 0,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin एक मानव प्रोटीन / Human protein है।\nAlpha-1-antitrypsin is a Human protein."
+    },
+    {
+      "id": "C12BIO-12-075",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में रोजी गाय / Rosie cow क्या है? / [Revision] What is Rosie cow in biotechnology applications?",
+      "options": [
+        "मानव प्रोटीन / Human protein",
+        "पेप्टाइड / Peptide",
+        "पारजीवी जंतु / Transgenic animal",
+        "तकनीक / Technique"
+      ],
+      "answer": 2,
+      "explanation": "रोजी गाय / Rosie cow एक पारजीवी जंतु / Transgenic animal है।\nRosie cow is a Transgenic animal."
+    },
+    {
+      "id": "C12BIO-12-076",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में ELISA क्या है? / [Revision] What is ELISA in biotechnology applications?",
+      "options": [
+        "कंपनी / Company",
+        "आणविक निदान / Diagnostic test",
+        "Bt जीन / Bt genes",
+        "भारतीय फसल / Indian crop"
+      ],
+      "answer": 1,
+      "explanation": "ELISA एक आणविक निदान / Diagnostic test है।\nELISA is a Diagnostic test."
+    },
+    {
+      "id": "C12BIO-12-077",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में PCR क्या है? / [Revision] What is PCR in biotechnology applications?",
+      "options": [
+        "Bt जीन / Bt genes",
+        "तकनीक / Technique",
+        "संवाहक / Vector",
+        "कंपनी / Company"
+      ],
+      "answer": 1,
+      "explanation": "PCR एक तकनीक / Technique है।\nPCR is a Technique."
+    },
+    {
+      "id": "C12BIO-12-078",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में पारजीवी चूहे / Transgenic mice क्या है? / [Revision] What is Transgenic mice in biotechnology applications?",
+      "options": [
+        "भारतीय फसल / Indian crop",
+        "Bt जीन / Bt genes",
+        "पारजीवी जंतु / Transgenic animal",
+        "रासायनिक बंध / Bond"
+      ],
+      "answer": 2,
+      "explanation": "पारजीवी चूहे / Transgenic mice एक पारजीवी जंतु / Transgenic animal है।\nTransgenic mice is a Transgenic animal."
+    },
+    {
+      "id": "C12BIO-12-079",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में GEAC क्या है? / [Revision] What is GEAC in biotechnology applications?",
+      "options": [
+        "समिति / Committee",
+        "परजीवी / Nematode",
+        "रासायनिक बंध / Bond",
+        "मानव प्रोटीन / Human protein"
+      ],
+      "answer": 0,
+      "explanation": "GEAC एक समिति / Committee है।\nGEAC is a Committee."
+    },
+    {
+      "id": "C12BIO-12-080",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में बायोपाइरेसी / Biopiracy क्या है? / [Revision] What is Biopiracy in biotechnology applications?",
+      "options": [
+        "पेप्टाइड / Peptide",
+        "नैतिक मुद्दा / Ethical issue",
+        "Bt जीन / Bt genes",
+        "रासायनिक बंध / Bond"
+      ],
+      "answer": 1,
+      "explanation": "बायोपाइरेसी / Biopiracy एक नैतिक मुद्दा / Ethical issue है।\nBiopiracy is a Ethical issue."
+    },
+    {
+      "id": "C12BIO-12-081",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में बासमती चावल / Basmati rice क्या है? / [Revision] What is Basmati rice in biotechnology applications?",
+      "options": [
+        "मानव प्रोटीन / Human protein",
+        "भारतीय फसल / Indian crop",
+        "रासायनिक बंध / Bond",
+        "कंपनी / Company"
+      ],
+      "answer": 1,
+      "explanation": "बासमती चावल / Basmati rice एक भारतीय फसल / Indian crop है।\nBasmati rice is a Indian crop."
+    },
+    {
+      "id": "C12BIO-12-082",
+      "q": "[बोर्ड अभ्यास] Bt कपास / Bt cotton मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Bt cotton mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "कृषि / Agriculture",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 1,
+      "explanation": "Bt कपास / Bt cotton का संबंध 'कृषि / Agriculture' से है।\nBt cotton relates to Agriculture."
+    },
+    {
+      "id": "C12BIO-12-083",
+      "q": "[बोर्ड अभ्यास] cry IAc व cry IIAb मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] cry IAc व cry IIAb mainly belongs to which area/category?",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "पोषण / Nutrition",
+        "कीट नियंत्रण / Pest control",
+        "पारजीवी जंतु / Transgenic"
+      ],
+      "answer": 2,
+      "explanation": "cry IAc व cry IIAb का संबंध 'कीट नियंत्रण / Pest control' से है।\ncry IAc व cry IIAb relates to Pest control."
+    },
+    {
+      "id": "C12BIO-12-084",
+      "q": "[बोर्ड अभ्यास] cry IAb मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] cry IAb mainly belongs to which area/category?",
+      "options": [
+        "पोषण / Nutrition",
+        "चिकित्सा / Medicine",
+        "कृषि / Agriculture",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 3,
+      "explanation": "cry IAb का संबंध 'कीट नियंत्रण / Pest control' से है।\ncry IAb relates to Pest control."
+    },
+    {
+      "id": "C12BIO-12-085",
+      "q": "[बोर्ड अभ्यास] RNA अंतर्क्षेप (RNAi) / RNAi मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] RNAi mainly belongs to which area/category?",
+      "options": [
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "बायोपाइरेसी / Biopiracy",
+        "कृषि / Agriculture",
+        "जैव-सुरक्षा / Biosafety"
+      ],
+      "answer": 0,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi का संबंध 'सूत्रकृमि प्रतिरोध / Nematode resistance' से है।\nRNAi relates to Nematode resistance."
+    },
+    {
+      "id": "C12BIO-12-086",
+      "q": "[बोर्ड अभ्यास] मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Meloidegyne incognitia mainly belongs to which area/category?",
+      "options": [
+        "पादप रोग / Plant pest",
+        "बायोपाइरेसी / Biopiracy",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 0,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का संबंध 'पादप रोग / Plant pest' से है।\nMeloidegyne incognitia relates to Plant pest."
+    },
+    {
+      "id": "C12BIO-12-087",
+      "q": "[बोर्ड अभ्यास] गोल्डन राइस / Golden rice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Golden rice mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "इंसुलिन / Insulin",
+        "पोषण / Nutrition",
+        "कृषि / Agriculture"
+      ],
+      "answer": 2,
+      "explanation": "गोल्डन राइस / Golden rice का संबंध 'पोषण / Nutrition' से है।\nGolden rice relates to Nutrition."
+    },
+    {
+      "id": "C12BIO-12-088",
+      "q": "[बोर्ड अभ्यास] एली लिली / Eli Lilly मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Eli Lilly mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "नैतिकता / Ethics",
+        "पारजीवी जंतु / Transgenic",
+        "चिकित्सा / Medicine"
+      ],
+      "answer": 3,
+      "explanation": "एली लिली / Eli Lilly का संबंध 'चिकित्सा / Medicine' से है।\nEli Lilly relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-089",
+      "q": "[बोर्ड अभ्यास] C-पेप्टाइड / C-peptide मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] C-peptide mainly belongs to which area/category?",
+      "options": [
+        "कृषि / Agriculture",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "पारजीवी जंतु / Transgenic",
+        "इंसुलिन / Insulin"
+      ],
+      "answer": 3,
+      "explanation": "C-पेप्टाइड / C-peptide का संबंध 'इंसुलिन / Insulin' से है।\nC-peptide relates to Insulin."
+    },
+    {
+      "id": "C12BIO-12-090",
+      "q": "[बोर्ड अभ्यास] डाइसल्फाइड बंध / Disulphide bridges मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Disulphide bridges mainly belongs to which area/category?",
+      "options": [
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "इंसुलिन / Insulin",
+        "पादप रोग / Plant pest",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 1,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges का संबंध 'इंसुलिन / Insulin' से है।\nDisulphide bridges relates to Insulin."
+    },
+    {
+      "id": "C12BIO-12-091",
+      "q": "[बोर्ड अभ्यास] ADA जीन चिकित्सा / ADA gene therapy मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] ADA gene therapy mainly belongs to which area/category?",
+      "options": [
+        "पारजीवी जंतु / Transgenic",
+        "जैव-सुरक्षा / Biosafety",
+        "चिकित्सा / Medicine",
+        "रोग निदान / Diagnosis"
+      ],
+      "answer": 2,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy का संबंध 'चिकित्सा / Medicine' से है।\nADA gene therapy relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-092",
+      "q": "[बोर्ड अभ्यास] रेट्रोवायरस संवाहक / Retrovirus vector मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Retrovirus vector mainly belongs to which area/category?",
+      "options": [
+        "कीट नियंत्रण / Pest control",
+        "जीन चिकित्सा / Gene therapy",
+        "पोषण / Nutrition",
+        "रोग निदान / Diagnosis"
+      ],
+      "answer": 1,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector का संबंध 'जीन चिकित्सा / Gene therapy' से है।\nRetrovirus vector relates to Gene therapy."
+    },
+    {
+      "id": "C12BIO-12-093",
+      "q": "[बोर्ड अभ्यास] अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Alpha-1-antitrypsin mainly belongs to which area/category?",
+      "options": [
+        "कीट नियंत्रण / Pest control",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "नैतिकता / Ethics",
+        "चिकित्सा / Medicine"
+      ],
+      "answer": 3,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का संबंध 'चिकित्सा / Medicine' से है।\nAlpha-1-antitrypsin relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-094",
+      "q": "[बोर्ड अभ्यास] रोजी गाय / Rosie cow मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Rosie cow mainly belongs to which area/category?",
+      "options": [
+        "नैतिकता / Ethics",
+        "जैव-सुरक्षा / Biosafety",
+        "पोषण / Nutrition",
+        "पारजीवी जंतु / Transgenic"
+      ],
+      "answer": 3,
+      "explanation": "रोजी गाय / Rosie cow का संबंध 'पारजीवी जंतु / Transgenic' से है।\nRosie cow relates to Transgenic."
+    },
+    {
+      "id": "C12BIO-12-095",
+      "q": "[बोर्ड अभ्यास] ELISA मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] ELISA mainly belongs to which area/category?",
+      "options": [
+        "टीका सुरक्षा / Vaccine safety",
+        "रोग निदान / Diagnosis",
+        "कीट नियंत्रण / Pest control",
+        "चिकित्सा / Medicine"
+      ],
+      "answer": 1,
+      "explanation": "ELISA का संबंध 'रोग निदान / Diagnosis' से है।\nELISA relates to Diagnosis."
+    },
+    {
+      "id": "C12BIO-12-096",
+      "q": "[बोर्ड अभ्यास] PCR मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] PCR mainly belongs to which area/category?",
+      "options": [
+        "कीट नियंत्रण / Pest control",
+        "रोग निदान / Diagnosis",
+        "टीका सुरक्षा / Vaccine safety",
+        "कृषि / Agriculture"
+      ],
+      "answer": 1,
+      "explanation": "PCR का संबंध 'रोग निदान / Diagnosis' से है।\nPCR relates to Diagnosis."
+    },
+    {
+      "id": "C12BIO-12-097",
+      "q": "[बोर्ड अभ्यास] पारजीवी चूहे / Transgenic mice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Transgenic mice mainly belongs to which area/category?",
+      "options": [
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "जैव-सुरक्षा / Biosafety",
+        "इंसुलिन / Insulin",
+        "टीका सुरक्षा / Vaccine safety"
+      ],
+      "answer": 3,
+      "explanation": "पारजीवी चूहे / Transgenic mice का संबंध 'टीका सुरक्षा / Vaccine safety' से है।\nTransgenic mice relates to Vaccine safety."
+    },
+    {
+      "id": "C12BIO-12-098",
+      "q": "[बोर्ड अभ्यास] GEAC मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] GEAC mainly belongs to which area/category?",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "जैव-सुरक्षा / Biosafety",
+        "चिकित्सा / Medicine"
+      ],
+      "answer": 2,
+      "explanation": "GEAC का संबंध 'जैव-सुरक्षा / Biosafety' से है।\nGEAC relates to Biosafety."
+    },
+    {
+      "id": "C12BIO-12-099",
+      "q": "[बोर्ड अभ्यास] बायोपाइरेसी / Biopiracy मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Biopiracy mainly belongs to which area/category?",
+      "options": [
+        "रोग निदान / Diagnosis",
+        "कृषि / Agriculture",
+        "नैतिकता / Ethics",
+        "जैव-सुरक्षा / Biosafety"
+      ],
+      "answer": 2,
+      "explanation": "बायोपाइरेसी / Biopiracy का संबंध 'नैतिकता / Ethics' से है।\nBiopiracy relates to Ethics."
+    },
+    {
+      "id": "C12BIO-12-100",
+      "q": "[बोर्ड अभ्यास] बासमती चावल / Basmati rice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Basmati rice mainly belongs to which area/category?",
+      "options": [
+        "नैतिकता / Ethics",
+        "रोग निदान / Diagnosis",
+        "पारजीवी जंतु / Transgenic",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 3,
+      "explanation": "बासमती चावल / Basmati rice का संबंध 'बायोपाइरेसी / Biopiracy' से है।\nBasmati rice relates to Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-101",
+      "q": "[अभ्यास] 'कृषि / Agriculture' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Insect-resistant cotton':",
+      "options": [
+        "Bt कपास / Bt cotton",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "रोजी गाय / Rosie cow",
+        "बासमती चावल / Basmati rice"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प Bt कपास / Bt cotton है।\nThe correct option is Bt cotton."
+    },
+    {
+      "id": "C12BIO-12-102",
+      "q": "[अभ्यास] 'कीट नियंत्रण / Pest control' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Cotton bollworm control genes':",
+      "options": [
+        "C-पेप्टाइड / C-peptide",
+        "GEAC",
+        "cry IAb",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प cry IAc व cry IIAb है।\nThe correct option is cry IAc व cry IIAb."
+    },
+    {
+      "id": "C12BIO-12-103",
+      "q": "[अभ्यास] 'कीट नियंत्रण / Pest control' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Corn borer control gene':",
+      "options": [
+        "cry IAb",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "cry IAc व cry IIAb",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प cry IAb है।\nThe correct option is cry IAb."
+    },
+    {
+      "id": "C12BIO-12-104",
+      "q": "[अभ्यास] 'सूत्रकृमि प्रतिरोध / Nematode resistance' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'mRNA silencing via dsRNA':",
+      "options": [
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "गोल्डन राइस / Golden rice",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प RNA अंतर्क्षेप (RNAi) / RNAi है।\nThe correct option is RNAi."
+    },
+    {
+      "id": "C12BIO-12-105",
+      "q": "[अभ्यास] 'पादप रोग / Plant pest' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Tobacco root-infecting nematode':",
+      "options": [
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "गोल्डन राइस / Golden rice",
+        "cry IAb",
+        "PCR"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia है।\nThe correct option is Meloidegyne incognitia."
+    },
+    {
+      "id": "C12BIO-12-106",
+      "q": "[अभ्यास] 'पोषण / Nutrition' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Vitamin A-enriched rice':",
+      "options": [
+        "गोल्डन राइस / Golden rice",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "बायोपाइरेसी / Biopiracy",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प गोल्डन राइस / Golden rice है।\nThe correct option is Golden rice."
+    },
+    {
+      "id": "C12BIO-12-107",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Produced Humulin in 1983':",
+      "options": [
+        "पारजीवी चूहे / Transgenic mice",
+        "एली लिली / Eli Lilly",
+        "गोल्डन राइस / Golden rice",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प एली लिली / Eli Lilly है।\nThe correct option is Eli Lilly."
+    },
+    {
+      "id": "C12BIO-12-108",
+      "q": "[अभ्यास] 'इंसुलिन / Insulin' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extra stretch in pro-insulin':",
+      "options": [
+        "cry IAc व cry IIAb",
+        "C-पेप्टाइड / C-peptide",
+        "एली लिली / Eli Lilly",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प C-पेप्टाइड / C-peptide है।\nThe correct option is C-peptide."
+    },
+    {
+      "id": "C12BIO-12-109",
+      "q": "[अभ्यास] 'इंसुलिन / Insulin' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Links A and B chains':",
+      "options": [
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "GEAC",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प डाइसल्फाइड बंध / Disulphide bridges है।\nThe correct option is Disulphide bridges."
+    },
+    {
+      "id": "C12BIO-12-110",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'First clinical gene therapy (1990)':",
+      "options": [
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "बासमती चावल / Basmati rice",
+        "पारजीवी चूहे / Transgenic mice"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प ADA जीन चिकित्सा / ADA gene therapy है।\nThe correct option is ADA gene therapy."
+    },
+    {
+      "id": "C12BIO-12-111",
+      "q": "[अभ्यास] 'जीन चिकित्सा / Gene therapy' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Delivers ADA cDNA to lymphocytes':",
+      "options": [
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "RNA अंतर्क्षेप (RNAi) / RNAi"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प रेट्रोवायरस संवाहक / Retrovirus vector है।\nThe correct option is Retrovirus vector."
+    },
+    {
+      "id": "C12BIO-12-112",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Used to treat emphysema':",
+      "options": [
+        "cry IAc व cry IIAb",
+        "ELISA",
+        "बासमती चावल / Basmati rice",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin है।\nThe correct option is Alpha-1-antitrypsin."
+    },
+    {
+      "id": "C12BIO-12-113",
+      "q": "[अभ्यास] 'पारजीवी जंतु / Transgenic' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'First transgenic cow (1997)':",
+      "options": [
+        "Bt कपास / Bt cotton",
+        "रोजी गाय / Rosie cow",
+        "बासमती चावल / Basmati rice",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प रोजी गाय / Rosie cow है।\nThe correct option is Rosie cow."
+    },
+    {
+      "id": "C12BIO-12-114",
+      "q": "[अभ्यास] 'रोग निदान / Diagnosis' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Antigen-antibody test':",
+      "options": [
+        "Bt कपास / Bt cotton",
+        "ELISA",
+        "एली लिली / Eli Lilly",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प ELISA है।\nThe correct option is ELISA."
+    },
+    {
+      "id": "C12BIO-12-115",
+      "q": "[अभ्यास] 'रोग निदान / Diagnosis' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Early pathogen detection via amplification':",
+      "options": [
+        "रोजी गाय / Rosie cow",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "PCR",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प PCR है।\nThe correct option is PCR."
+    },
+    {
+      "id": "C12BIO-12-116",
+      "q": "[अभ्यास] 'टीका सुरक्षा / Vaccine safety' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Safety testing of polio vaccine':",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "रोजी गाय / Rosie cow",
+        "PCR",
+        "पारजीवी चूहे / Transgenic mice"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प पारजीवी चूहे / Transgenic mice है।\nThe correct option is Transgenic mice."
+    },
+    {
+      "id": "C12BIO-12-117",
+      "q": "[अभ्यास] 'जैव-सुरक्षा / Biosafety' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'GM safety approval body':",
+      "options": [
+        "C-पेप्टाइड / C-peptide",
+        "GEAC",
+        "PCR",
+        "डाइसल्फाइड बंध / Disulphide bridges"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प GEAC है।\nThe correct option is GEAC."
+    },
+    {
+      "id": "C12BIO-12-118",
+      "q": "[अभ्यास] 'नैतिकता / Ethics' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Unauthorized use of bio-resources':",
+      "options": [
+        "पारजीवी चूहे / Transgenic mice",
+        "cry IAc व cry IIAb",
+        "बायोपाइरेसी / Biopiracy",
+        "cry IAb"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प बायोपाइरेसी / Biopiracy है।\nThe correct option is Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-119",
+      "q": "[अभ्यास] 'बायोपाइरेसी / Biopiracy' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with '1997 US patent controversy':",
+      "options": [
+        "रोजी गाय / Rosie cow",
+        "ELISA",
+        "cry IAc व cry IIAb",
+        "बासमती चावल / Basmati rice"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प बासमती चावल / Basmati rice है।\nThe correct option is Basmati rice."
+    },
+    {
+      "id": "C12BIO-12-120",
+      "q": "[रिवीजन] Bt कपास / Bt cotton का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Bt cotton?",
+      "options": [
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin"
+      ],
+      "answer": 2,
+      "explanation": "Bt कपास / Bt cotton का मुख्य विवरण: बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton।\nKey detail of Bt cotton: Insect-resistant cotton."
+    },
+    {
+      "id": "C12BIO-12-121",
+      "q": "[रिवीजन] cry IAc व cry IIAb का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of cry IAc व cry IIAb?",
+      "options": [
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification"
+      ],
+      "answer": 2,
+      "explanation": "cry IAc व cry IIAb का मुख्य विवरण: कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes।\nKey detail of cry IAc व cry IIAb: Cotton bollworm control genes."
+    },
+    {
+      "id": "C12BIO-12-122",
+      "q": "[रिवीजन] cry IAb का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of cry IAb?",
+      "options": [
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains"
+      ],
+      "answer": 2,
+      "explanation": "cry IAb का मुख्य विवरण: मक्का छेदक नियंत्रक जीन / Corn borer control gene।\nKey detail of cry IAb: Corn borer control gene."
+    },
+    {
+      "id": "C12BIO-12-123",
+      "q": "[रिवीजन] RNA अंतर्क्षेप (RNAi) / RNAi का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of RNAi?",
+      "options": [
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)"
+      ],
+      "answer": 2,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi का मुख्य विवरण: dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA।\nKey detail of RNAi: mRNA silencing via dsRNA."
+    },
+    {
+      "id": "C12BIO-12-124",
+      "q": "[रिवीजन] मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Meloidegyne incognitia?",
+      "options": [
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode"
+      ],
+      "answer": 3,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का मुख्य विवरण: तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode।\nKey detail of Meloidegyne incognitia: Tobacco root-infecting nematode."
+    },
+    {
+      "id": "C12BIO-12-125",
+      "q": "[रिवीजन] गोल्डन राइस / Golden rice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Golden rice?",
+      "options": [
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)"
+      ],
+      "answer": 2,
+      "explanation": "गोल्डन राइस / Golden rice का मुख्य विवरण: विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice।\nKey detail of Golden rice: Vitamin A-enriched rice."
+    },
+    {
+      "id": "C12BIO-12-126",
+      "q": "[रिवीजन] एली लिली / Eli Lilly का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Eli Lilly?",
+      "options": [
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983"
+      ],
+      "answer": 3,
+      "explanation": "एली लिली / Eli Lilly का मुख्य विवरण: 1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983।\nKey detail of Eli Lilly: Produced Humulin in 1983."
+    },
+    {
+      "id": "C12BIO-12-127",
+      "q": "[रिवीजन] C-पेप्टाइड / C-peptide का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of C-peptide?",
+      "options": [
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains"
+      ],
+      "answer": 0,
+      "explanation": "C-पेप्टाइड / C-peptide का मुख्य विवरण: प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin।\nKey detail of C-peptide: Extra stretch in pro-insulin."
+    },
+    {
+      "id": "C12BIO-12-128",
+      "q": "[रिवीजन] डाइसल्फाइड बंध / Disulphide bridges का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Disulphide bridges?",
+      "options": [
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA",
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test"
+      ],
+      "answer": 2,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges का मुख्य विवरण: इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains।\nKey detail of Disulphide bridges: Links A and B chains."
+    },
+    {
+      "id": "C12BIO-12-129",
+      "q": "[रिवीजन] ADA जीन चिकित्सा / ADA gene therapy का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of ADA gene therapy?",
+      "options": [
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes",
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice"
+      ],
+      "answer": 1,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy का मुख्य विवरण: 1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)।\nKey detail of ADA gene therapy: First clinical gene therapy (1990)."
+    },
+    {
+      "id": "C12BIO-12-130",
+      "q": "[रिवीजन] रेट्रोवायरस संवाहक / Retrovirus vector का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Retrovirus vector?",
+      "options": [
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine",
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes",
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA"
+      ],
+      "answer": 2,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector का मुख्य विवरण: लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes।\nKey detail of Retrovirus vector: Delivers ADA cDNA to lymphocytes."
+    },
+    {
+      "id": "C12BIO-12-131",
+      "q": "[रिवीजन] अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Alpha-1-antitrypsin?",
+      "options": [
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983"
+      ],
+      "answer": 1,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का मुख्य विवरण: एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema।\nKey detail of Alpha-1-antitrypsin: Used to treat emphysema."
+    },
+    {
+      "id": "C12BIO-12-132",
+      "q": "[रिवीजन] रोजी गाय / Rosie cow का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Rosie cow?",
+      "options": [
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)",
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test"
+      ],
+      "answer": 1,
+      "explanation": "रोजी गाय / Rosie cow का मुख्य विवरण: मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)।\nKey detail of Rosie cow: First transgenic cow (1997)."
+    },
+    {
+      "id": "C12BIO-12-133",
+      "q": "[रिवीजन] ELISA का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of ELISA?",
+      "options": [
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test"
+      ],
+      "answer": 3,
+      "explanation": "ELISA का मुख्य विवरण: प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test।\nKey detail of ELISA: Antigen-antibody test."
+    },
+    {
+      "id": "C12BIO-12-134",
+      "q": "[रिवीजन] PCR का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of PCR?",
+      "options": [
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton"
+      ],
+      "answer": 1,
+      "explanation": "PCR का मुख्य विवरण: कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification।\nKey detail of PCR: Early pathogen detection via amplification."
+    },
+    {
+      "id": "C12BIO-12-135",
+      "q": "[रिवीजन] पारजीवी चूहे / Transgenic mice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Transgenic mice?",
+      "options": [
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton"
+      ],
+      "answer": 2,
+      "explanation": "पारजीवी चूहे / Transgenic mice का मुख्य विवरण: पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine।\nKey detail of Transgenic mice: Safety testing of polio vaccine."
+    },
+    {
+      "id": "C12BIO-12-136",
+      "q": "[रिवीजन] GEAC का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of GEAC?",
+      "options": [
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body"
+      ],
+      "answer": 3,
+      "explanation": "GEAC का मुख्य विवरण: GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body।\nKey detail of GEAC: GM safety approval body."
+    },
+    {
+      "id": "C12BIO-12-137",
+      "q": "[रिवीजन] बायोपाइरेसी / Biopiracy का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Biopiracy?",
+      "options": [
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains"
+      ],
+      "answer": 2,
+      "explanation": "बायोपाइरेसी / Biopiracy का मुख्य विवरण: बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources।\nKey detail of Biopiracy: Unauthorized use of bio-resources."
+    },
+    {
+      "id": "C12BIO-12-138",
+      "q": "[रिवीजन] बासमती चावल / Basmati rice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Basmati rice?",
+      "options": [
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine"
+      ],
+      "answer": 2,
+      "explanation": "बासमती चावल / Basmati rice का मुख्य विवरण: 1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy।\nKey detail of Basmati rice: 1997 US patent controversy."
+    },
+    {
+      "id": "C12BIO-12-139",
+      "q": "[रिवीजन] 'बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton' किससे संबंधित है? / [Revision] 'Insect-resistant cotton' is associated with which of the following?",
+      "options": [
+        "Bt कपास / Bt cotton",
+        "C-पेप्टाइड / C-peptide",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर Bt कपास / Bt cotton है।\nCorrect answer is Bt cotton."
+    },
+    {
+      "id": "C12BIO-12-140",
+      "q": "[रिवीजन] 'कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes' किससे संबंधित है? / [Revision] 'Cotton bollworm control genes' is associated with which of the following?",
+      "options": [
+        "गोल्डन राइस / Golden rice",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "cry IAb",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर cry IAc व cry IIAb है।\nCorrect answer is cry IAc व cry IIAb."
+    },
+    {
+      "id": "C12BIO-12-141",
+      "q": "[रिवीजन] 'मक्का छेदक नियंत्रक जीन / Corn borer control gene' किससे संबंधित है? / [Revision] 'Corn borer control gene' is associated with which of the following?",
+      "options": [
+        "रोजी गाय / Rosie cow",
+        "cry IAc व cry IIAb",
+        "cry IAb",
+        "RNA अंतर्क्षेप (RNAi) / RNAi"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर cry IAb है।\nCorrect answer is cry IAb."
+    },
+    {
+      "id": "C12BIO-12-142",
+      "q": "[रिवीजन] 'dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA' किससे संबंधित है? / [Revision] 'mRNA silencing via dsRNA' is associated with which of the following?",
+      "options": [
+        "cry IAb",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "गोल्डन राइस / Golden rice"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर RNA अंतर्क्षेप (RNAi) / RNAi है।\nCorrect answer is RNAi."
+    },
+    {
+      "id": "C12BIO-12-143",
+      "q": "[रिवीजन] 'तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode' किससे संबंधित है? / [Revision] 'Tobacco root-infecting nematode' is associated with which of the following?",
+      "options": [
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "रोजी गाय / Rosie cow",
+        "ELISA",
+        "एली लिली / Eli Lilly"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia है।\nCorrect answer is Meloidegyne incognitia."
+    },
+    {
+      "id": "C12BIO-12-144",
+      "q": "[रिवीजन] 'विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice' किससे संबंधित है? / [Revision] 'Vitamin A-enriched rice' is associated with which of the following?",
+      "options": [
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "C-पेप्टाइड / C-peptide",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "गोल्डन राइस / Golden rice"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर गोल्डन राइस / Golden rice है।\nCorrect answer is Golden rice."
+    },
+    {
+      "id": "C12BIO-12-145",
+      "q": "[रिवीजन] '1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983' किससे संबंधित है? / [Revision] 'Produced Humulin in 1983' is associated with which of the following?",
+      "options": [
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "बायोपाइरेसी / Biopiracy",
+        "एली लिली / Eli Lilly",
+        "Bt कपास / Bt cotton"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर एली लिली / Eli Lilly है।\nCorrect answer is Eli Lilly."
+    },
+    {
+      "id": "C12BIO-12-146",
+      "q": "[रिवीजन] 'प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin' किससे संबंधित है? / [Revision] 'Extra stretch in pro-insulin' is associated with which of the following?",
+      "options": [
+        "एली लिली / Eli Lilly",
+        "C-पेप्टाइड / C-peptide",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "cry IAb"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर C-पेप्टाइड / C-peptide है।\nCorrect answer is C-peptide."
+    },
+    {
+      "id": "C12BIO-12-147",
+      "q": "[रिवीजन] 'इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains' किससे संबंधित है? / [Revision] 'Links A and B chains' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "cry IAc व cry IIAb",
+        "PCR"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर डाइसल्फाइड बंध / Disulphide bridges है।\nCorrect answer is Disulphide bridges."
+    },
+    {
+      "id": "C12BIO-12-148",
+      "q": "[रिवीजन] '1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)' किससे संबंधित है? / [Revision] 'First clinical gene therapy (1990)' is associated with which of the following?",
+      "options": [
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "GEAC",
+        "cry IAc व cry IIAb",
+        "एली लिली / Eli Lilly"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर ADA जीन चिकित्सा / ADA gene therapy है।\nCorrect answer is ADA gene therapy."
+    },
+    {
+      "id": "C12BIO-12-149",
+      "q": "[रिवीजन] 'लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes' किससे संबंधित है? / [Revision] 'Delivers ADA cDNA to lymphocytes' is associated with which of the following?",
+      "options": [
+        "पारजीवी चूहे / Transgenic mice",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "एली लिली / Eli Lilly",
+        "रोजी गाय / Rosie cow"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर रेट्रोवायरस संवाहक / Retrovirus vector है।\nCorrect answer is Retrovirus vector."
+    },
+    {
+      "id": "C12BIO-12-150",
+      "q": "[रिवीजन] 'एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema' किससे संबंधित है? / [Revision] 'Used to treat emphysema' is associated with which of the following?",
+      "options": [
+        "PCR",
+        "GEAC",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin है।\nCorrect answer is Alpha-1-antitrypsin."
+    },
+    {
+      "id": "C12BIO-12-151",
+      "q": "[रिवीजन] 'मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)' किससे संबंधित है? / [Revision] 'First transgenic cow (1997)' is associated with which of the following?",
+      "options": [
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "पारजीवी चूहे / Transgenic mice",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "रोजी गाय / Rosie cow"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर रोजी गाय / Rosie cow है।\nCorrect answer is Rosie cow."
+    },
+    {
+      "id": "C12BIO-12-152",
+      "q": "[रिवीजन] 'प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test' किससे संबंधित है? / [Revision] 'Antigen-antibody test' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "PCR",
+        "ELISA",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर ELISA है।\nCorrect answer is ELISA."
+    },
+    {
+      "id": "C12BIO-12-153",
+      "q": "[रिवीजन] 'कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification' किससे संबंधित है? / [Revision] 'Early pathogen detection via amplification' is associated with which of the following?",
+      "options": [
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "गोल्डन राइस / Golden rice",
+        "PCR",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर PCR है।\nCorrect answer is PCR."
+    },
+    {
+      "id": "C12BIO-12-154",
+      "q": "[रिवीजन] 'पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine' किससे संबंधित है? / [Revision] 'Safety testing of polio vaccine' is associated with which of the following?",
+      "options": [
+        "गोल्डन राइस / Golden rice",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "पारजीवी चूहे / Transgenic mice",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर पारजीवी चूहे / Transgenic mice है।\nCorrect answer is Transgenic mice."
+    },
+    {
+      "id": "C12BIO-12-155",
+      "q": "[रिवीजन] 'GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body' किससे संबंधित है? / [Revision] 'GM safety approval body' is associated with which of the following?",
+      "options": [
+        "ELISA",
+        "cry IAb",
+        "GEAC",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर GEAC है।\nCorrect answer is GEAC."
+    },
+    {
+      "id": "C12BIO-12-156",
+      "q": "[रिवीजन] 'बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources' किससे संबंधित है? / [Revision] 'Unauthorized use of bio-resources' is associated with which of the following?",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "PCR",
+        "ELISA",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर बायोपाइरेसी / Biopiracy है।\nCorrect answer is Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-157",
+      "q": "[रिवीजन] '1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy' किससे संबंधित है? / [Revision] '1997 US patent controversy' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "cry IAc व cry IIAb",
+        "पारजीवी चूहे / Transgenic mice"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर बासमती चावल / Basmati rice है।\nCorrect answer is Basmati rice."
+    },
+    {
+      "id": "C12BIO-12-158",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में Bt कपास / Bt cotton क्या है? / [Revision] What is Bt cotton in biotechnology applications?",
+      "options": [
+        "चिकित्सा / Therapy",
+        "GM फसल / GM crop",
+        "समिति / Committee",
+        "प्रक्रिया / Process"
+      ],
+      "answer": 1,
+      "explanation": "Bt कपास / Bt cotton एक GM फसल / GM crop है।\nBt cotton is a GM crop."
+    },
+    {
+      "id": "C12BIO-12-159",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में cry IAc व cry IIAb क्या है? / [Revision] What is cry IAc व cry IIAb in biotechnology applications?",
+      "options": [
+        "प्रक्रिया / Process",
+        "पारजीवी जंतु / Transgenic animal",
+        "Bt जीन / Bt genes",
+        "रासायनिक बंध / Bond"
+      ],
+      "answer": 2,
+      "explanation": "cry IAc व cry IIAb एक Bt जीन / Bt genes है।\ncry IAc व cry IIAb is a Bt genes."
+    },
+    {
+      "id": "C12BIO-12-160",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में cry IAb क्या है? / [Revision] What is cry IAb in biotechnology applications?",
+      "options": [
+        "प्रक्रिया / Process",
+        "आणविक निदान / Diagnostic test",
+        "Bt जीन / Bt gene",
+        "तकनीक / Technique"
+      ],
+      "answer": 2,
+      "explanation": "cry IAb एक Bt जीन / Bt gene है।\ncry IAb is a Bt gene."
+    },
+    {
+      "id": "C12BIO-12-161",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में RNA अंतर्क्षेप (RNAi) / RNAi क्या है? / [Revision] What is RNAi in biotechnology applications?",
+      "options": [
+        "GM फसल / GM crop",
+        "प्रक्रिया / Process",
+        "नैतिक मुद्दा / Ethical issue",
+        "चिकित्सा / Therapy"
+      ],
+      "answer": 1,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi एक प्रक्रिया / Process है।\nRNAi is a Process."
+    },
+    {
+      "id": "C12BIO-12-162",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia क्या है? / [Revision] What is Meloidegyne incognitia in biotechnology applications?",
+      "options": [
+        "पारजीवी जंतु / Transgenic animal",
+        "नैतिक मुद्दा / Ethical issue",
+        "परजीवी / Nematode",
+        "रासायनिक बंध / Bond"
+      ],
+      "answer": 2,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia एक परजीवी / Nematode है।\nMeloidegyne incognitia is a Nematode."
+    },
+    {
+      "id": "C12BIO-12-163",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में गोल्डन राइस / Golden rice क्या है? / [Revision] What is Golden rice in biotechnology applications?",
+      "options": [
+        "GM फसल / GM crop",
+        "भारतीय फसल / Indian crop",
+        "कंपनी / Company",
+        "परजीवी / Nematode"
+      ],
+      "answer": 0,
+      "explanation": "गोल्डन राइस / Golden rice एक GM फसल / GM crop है।\nGolden rice is a GM crop."
+    },
+    {
+      "id": "C12BIO-12-164",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में एली लिली / Eli Lilly क्या है? / [Revision] What is Eli Lilly in biotechnology applications?",
+      "options": [
+        "परजीवी / Nematode",
+        "कंपनी / Company",
+        "आणविक निदान / Diagnostic test",
+        "GM फसल / GM crop"
+      ],
+      "answer": 1,
+      "explanation": "एली लिली / Eli Lilly एक कंपनी / Company है।\nEli Lilly is a Company."
+    },
+    {
+      "id": "C12BIO-12-165",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में C-पेप्टाइड / C-peptide क्या है? / [Revision] What is C-peptide in biotechnology applications?",
+      "options": [
+        "समिति / Committee",
+        "पारजीवी जंतु / Transgenic animal",
+        "पेप्टाइड / Peptide",
+        "आणविक निदान / Diagnostic test"
+      ],
+      "answer": 2,
+      "explanation": "C-पेप्टाइड / C-peptide एक पेप्टाइड / Peptide है।\nC-peptide is a Peptide."
+    },
+    {
+      "id": "C12BIO-12-166",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में डाइसल्फाइड बंध / Disulphide bridges क्या है? / [Revision] What is Disulphide bridges in biotechnology applications?",
+      "options": [
+        "नैतिक मुद्दा / Ethical issue",
+        "चिकित्सा / Therapy",
+        "GM फसल / GM crop",
+        "रासायनिक बंध / Bond"
+      ],
+      "answer": 3,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges एक रासायनिक बंध / Bond है।\nDisulphide bridges is a Bond."
+    },
+    {
+      "id": "C12BIO-12-167",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में ADA जीन चिकित्सा / ADA gene therapy क्या है? / [Revision] What is ADA gene therapy in biotechnology applications?",
+      "options": [
+        "तकनीक / Technique",
+        "प्रक्रिया / Process",
+        "भारतीय फसल / Indian crop",
+        "चिकित्सा / Therapy"
+      ],
+      "answer": 3,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy एक चिकित्सा / Therapy है।\nADA gene therapy is a Therapy."
+    },
+    {
+      "id": "C12BIO-12-168",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में रेट्रोवायरस संवाहक / Retrovirus vector क्या है? / [Revision] What is Retrovirus vector in biotechnology applications?",
+      "options": [
+        "परजीवी / Nematode",
+        "कंपनी / Company",
+        "आणविक निदान / Diagnostic test",
+        "संवाहक / Vector"
+      ],
+      "answer": 3,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector एक संवाहक / Vector है।\nRetrovirus vector is a Vector."
+    },
+    {
+      "id": "C12BIO-12-169",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin क्या है? / [Revision] What is Alpha-1-antitrypsin in biotechnology applications?",
+      "options": [
+        "रासायनिक बंध / Bond",
+        "कंपनी / Company",
+        "प्रक्रिया / Process",
+        "मानव प्रोटीन / Human protein"
+      ],
+      "answer": 3,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin एक मानव प्रोटीन / Human protein है।\nAlpha-1-antitrypsin is a Human protein."
+    },
+    {
+      "id": "C12BIO-12-170",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में रोजी गाय / Rosie cow क्या है? / [Revision] What is Rosie cow in biotechnology applications?",
+      "options": [
+        "पारजीवी जंतु / Transgenic animal",
+        "कंपनी / Company",
+        "प्रक्रिया / Process",
+        "परजीवी / Nematode"
+      ],
+      "answer": 0,
+      "explanation": "रोजी गाय / Rosie cow एक पारजीवी जंतु / Transgenic animal है।\nRosie cow is a Transgenic animal."
+    },
+    {
+      "id": "C12BIO-12-171",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में ELISA क्या है? / [Revision] What is ELISA in biotechnology applications?",
+      "options": [
+        "पारजीवी जंतु / Transgenic animal",
+        "प्रक्रिया / Process",
+        "आणविक निदान / Diagnostic test",
+        "रासायनिक बंध / Bond"
+      ],
+      "answer": 2,
+      "explanation": "ELISA एक आणविक निदान / Diagnostic test है।\nELISA is a Diagnostic test."
+    },
+    {
+      "id": "C12BIO-12-172",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में PCR क्या है? / [Revision] What is PCR in biotechnology applications?",
+      "options": [
+        "तकनीक / Technique",
+        "समिति / Committee",
+        "पेप्टाइड / Peptide",
+        "प्रक्रिया / Process"
+      ],
+      "answer": 0,
+      "explanation": "PCR एक तकनीक / Technique है।\nPCR is a Technique."
+    },
+    {
+      "id": "C12BIO-12-173",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में पारजीवी चूहे / Transgenic mice क्या है? / [Revision] What is Transgenic mice in biotechnology applications?",
+      "options": [
+        "मानव प्रोटीन / Human protein",
+        "पारजीवी जंतु / Transgenic animal",
+        "Bt जीन / Bt genes",
+        "परजीवी / Nematode"
+      ],
+      "answer": 1,
+      "explanation": "पारजीवी चूहे / Transgenic mice एक पारजीवी जंतु / Transgenic animal है।\nTransgenic mice is a Transgenic animal."
+    },
+    {
+      "id": "C12BIO-12-174",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में GEAC क्या है? / [Revision] What is GEAC in biotechnology applications?",
+      "options": [
+        "Bt जीन / Bt gene",
+        "संवाहक / Vector",
+        "समिति / Committee",
+        "पेप्टाइड / Peptide"
+      ],
+      "answer": 2,
+      "explanation": "GEAC एक समिति / Committee है।\nGEAC is a Committee."
+    },
+    {
+      "id": "C12BIO-12-175",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में बायोपाइरेसी / Biopiracy क्या है? / [Revision] What is Biopiracy in biotechnology applications?",
+      "options": [
+        "चिकित्सा / Therapy",
+        "कंपनी / Company",
+        "संवाहक / Vector",
+        "नैतिक मुद्दा / Ethical issue"
+      ],
+      "answer": 3,
+      "explanation": "बायोपाइरेसी / Biopiracy एक नैतिक मुद्दा / Ethical issue है।\nBiopiracy is a Ethical issue."
+    },
+    {
+      "id": "C12BIO-12-176",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में बासमती चावल / Basmati rice क्या है? / [Revision] What is Basmati rice in biotechnology applications?",
+      "options": [
+        "भारतीय फसल / Indian crop",
+        "प्रक्रिया / Process",
+        "चिकित्सा / Therapy",
+        "नैतिक मुद्दा / Ethical issue"
+      ],
+      "answer": 0,
+      "explanation": "बासमती चावल / Basmati rice एक भारतीय फसल / Indian crop है।\nBasmati rice is a Indian crop."
+    },
+    {
+      "id": "C12BIO-12-177",
+      "q": "[बोर्ड अभ्यास] Bt कपास / Bt cotton मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Bt cotton mainly belongs to which area/category?",
+      "options": [
+        "कृषि / Agriculture",
+        "नैतिकता / Ethics",
+        "जीन चिकित्सा / Gene therapy",
+        "पादप रोग / Plant pest"
+      ],
+      "answer": 0,
+      "explanation": "Bt कपास / Bt cotton का संबंध 'कृषि / Agriculture' से है।\nBt cotton relates to Agriculture."
+    },
+    {
+      "id": "C12BIO-12-178",
+      "q": "[बोर्ड अभ्यास] cry IAc व cry IIAb मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] cry IAc व cry IIAb mainly belongs to which area/category?",
+      "options": [
+        "कीट नियंत्रण / Pest control",
+        "जैव-सुरक्षा / Biosafety",
+        "बायोपाइरेसी / Biopiracy",
+        "पारजीवी जंतु / Transgenic"
+      ],
+      "answer": 0,
+      "explanation": "cry IAc व cry IIAb का संबंध 'कीट नियंत्रण / Pest control' से है।\ncry IAc व cry IIAb relates to Pest control."
+    },
+    {
+      "id": "C12BIO-12-179",
+      "q": "[बोर्ड अभ्यास] cry IAb मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] cry IAb mainly belongs to which area/category?",
+      "options": [
+        "इंसुलिन / Insulin",
+        "कीट नियंत्रण / Pest control",
+        "जैव-सुरक्षा / Biosafety",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 1,
+      "explanation": "cry IAb का संबंध 'कीट नियंत्रण / Pest control' से है।\ncry IAb relates to Pest control."
+    },
+    {
+      "id": "C12BIO-12-180",
+      "q": "[बोर्ड अभ्यास] RNA अंतर्क्षेप (RNAi) / RNAi मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] RNAi mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "नैतिकता / Ethics",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 2,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi का संबंध 'सूत्रकृमि प्रतिरोध / Nematode resistance' से है।\nRNAi relates to Nematode resistance."
+    },
+    {
+      "id": "C12BIO-12-181",
+      "q": "[बोर्ड अभ्यास] मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Meloidegyne incognitia mainly belongs to which area/category?",
+      "options": [
+        "पारजीवी जंतु / Transgenic",
+        "इंसुलिन / Insulin",
+        "टीका सुरक्षा / Vaccine safety",
+        "पादप रोग / Plant pest"
+      ],
+      "answer": 3,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का संबंध 'पादप रोग / Plant pest' से है।\nMeloidegyne incognitia relates to Plant pest."
+    },
+    {
+      "id": "C12BIO-12-182",
+      "q": "[बोर्ड अभ्यास] गोल्डन राइस / Golden rice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Golden rice mainly belongs to which area/category?",
+      "options": [
+        "पोषण / Nutrition",
+        "कृषि / Agriculture",
+        "पारजीवी जंतु / Transgenic",
+        "जीन चिकित्सा / Gene therapy"
+      ],
+      "answer": 0,
+      "explanation": "गोल्डन राइस / Golden rice का संबंध 'पोषण / Nutrition' से है।\nGolden rice relates to Nutrition."
+    },
+    {
+      "id": "C12BIO-12-183",
+      "q": "[बोर्ड अभ्यास] एली लिली / Eli Lilly मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Eli Lilly mainly belongs to which area/category?",
+      "options": [
+        "पोषण / Nutrition",
+        "चिकित्सा / Medicine",
+        "रोग निदान / Diagnosis",
+        "नैतिकता / Ethics"
+      ],
+      "answer": 1,
+      "explanation": "एली लिली / Eli Lilly का संबंध 'चिकित्सा / Medicine' से है।\nEli Lilly relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-184",
+      "q": "[बोर्ड अभ्यास] C-पेप्टाइड / C-peptide मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] C-peptide mainly belongs to which area/category?",
+      "options": [
+        "नैतिकता / Ethics",
+        "रोग निदान / Diagnosis",
+        "पारजीवी जंतु / Transgenic",
+        "इंसुलिन / Insulin"
+      ],
+      "answer": 3,
+      "explanation": "C-पेप्टाइड / C-peptide का संबंध 'इंसुलिन / Insulin' से है।\nC-peptide relates to Insulin."
+    },
+    {
+      "id": "C12BIO-12-185",
+      "q": "[बोर्ड अभ्यास] डाइसल्फाइड बंध / Disulphide bridges मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Disulphide bridges mainly belongs to which area/category?",
+      "options": [
+        "इंसुलिन / Insulin",
+        "टीका सुरक्षा / Vaccine safety",
+        "जीन चिकित्सा / Gene therapy",
+        "रोग निदान / Diagnosis"
+      ],
+      "answer": 0,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges का संबंध 'इंसुलिन / Insulin' से है।\nDisulphide bridges relates to Insulin."
+    },
+    {
+      "id": "C12BIO-12-186",
+      "q": "[बोर्ड अभ्यास] ADA जीन चिकित्सा / ADA gene therapy मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] ADA gene therapy mainly belongs to which area/category?",
+      "options": [
+        "चिकित्सा / Medicine",
+        "इंसुलिन / Insulin",
+        "जीन चिकित्सा / Gene therapy",
+        "बायोपाइरेसी / Biopiracy"
+      ],
+      "answer": 0,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy का संबंध 'चिकित्सा / Medicine' से है।\nADA gene therapy relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-187",
+      "q": "[बोर्ड अभ्यास] रेट्रोवायरस संवाहक / Retrovirus vector मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Retrovirus vector mainly belongs to which area/category?",
+      "options": [
+        "इंसुलिन / Insulin",
+        "टीका सुरक्षा / Vaccine safety",
+        "पारजीवी जंतु / Transgenic",
+        "जीन चिकित्सा / Gene therapy"
+      ],
+      "answer": 3,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector का संबंध 'जीन चिकित्सा / Gene therapy' से है।\nRetrovirus vector relates to Gene therapy."
+    },
+    {
+      "id": "C12BIO-12-188",
+      "q": "[बोर्ड अभ्यास] अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Alpha-1-antitrypsin mainly belongs to which area/category?",
+      "options": [
+        "पोषण / Nutrition",
+        "कीट नियंत्रण / Pest control",
+        "चिकित्सा / Medicine",
+        "जैव-सुरक्षा / Biosafety"
+      ],
+      "answer": 2,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का संबंध 'चिकित्सा / Medicine' से है।\nAlpha-1-antitrypsin relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-189",
+      "q": "[बोर्ड अभ्यास] रोजी गाय / Rosie cow मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Rosie cow mainly belongs to which area/category?",
+      "options": [
+        "पोषण / Nutrition",
+        "पादप रोग / Plant pest",
+        "चिकित्सा / Medicine",
+        "पारजीवी जंतु / Transgenic"
+      ],
+      "answer": 3,
+      "explanation": "रोजी गाय / Rosie cow का संबंध 'पारजीवी जंतु / Transgenic' से है।\nRosie cow relates to Transgenic."
+    },
+    {
+      "id": "C12BIO-12-190",
+      "q": "[बोर्ड अभ्यास] ELISA मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] ELISA mainly belongs to which area/category?",
+      "options": [
+        "नैतिकता / Ethics",
+        "पारजीवी जंतु / Transgenic",
+        "टीका सुरक्षा / Vaccine safety",
+        "रोग निदान / Diagnosis"
+      ],
+      "answer": 3,
+      "explanation": "ELISA का संबंध 'रोग निदान / Diagnosis' से है।\nELISA relates to Diagnosis."
+    },
+    {
+      "id": "C12BIO-12-191",
+      "q": "[बोर्ड अभ्यास] PCR मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] PCR mainly belongs to which area/category?",
+      "options": [
+        "टीका सुरक्षा / Vaccine safety",
+        "जैव-सुरक्षा / Biosafety",
+        "रोग निदान / Diagnosis",
+        "पादप रोग / Plant pest"
+      ],
+      "answer": 2,
+      "explanation": "PCR का संबंध 'रोग निदान / Diagnosis' से है।\nPCR relates to Diagnosis."
+    },
+    {
+      "id": "C12BIO-12-192",
+      "q": "[बोर्ड अभ्यास] पारजीवी चूहे / Transgenic mice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Transgenic mice mainly belongs to which area/category?",
+      "options": [
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "कीट नियंत्रण / Pest control",
+        "टीका सुरक्षा / Vaccine safety",
+        "नैतिकता / Ethics"
+      ],
+      "answer": 2,
+      "explanation": "पारजीवी चूहे / Transgenic mice का संबंध 'टीका सुरक्षा / Vaccine safety' से है।\nTransgenic mice relates to Vaccine safety."
+    },
+    {
+      "id": "C12BIO-12-193",
+      "q": "[बोर्ड अभ्यास] GEAC मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] GEAC mainly belongs to which area/category?",
+      "options": [
+        "इंसुलिन / Insulin",
+        "कीट नियंत्रण / Pest control",
+        "जैव-सुरक्षा / Biosafety",
+        "कृषि / Agriculture"
+      ],
+      "answer": 2,
+      "explanation": "GEAC का संबंध 'जैव-सुरक्षा / Biosafety' से है।\nGEAC relates to Biosafety."
+    },
+    {
+      "id": "C12BIO-12-194",
+      "q": "[बोर्ड अभ्यास] बायोपाइरेसी / Biopiracy मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Biopiracy mainly belongs to which area/category?",
+      "options": [
+        "टीका सुरक्षा / Vaccine safety",
+        "जीन चिकित्सा / Gene therapy",
+        "नैतिकता / Ethics",
+        "पारजीवी जंतु / Transgenic"
+      ],
+      "answer": 2,
+      "explanation": "बायोपाइरेसी / Biopiracy का संबंध 'नैतिकता / Ethics' से है।\nBiopiracy relates to Ethics."
+    },
+    {
+      "id": "C12BIO-12-195",
+      "q": "[बोर्ड अभ्यास] बासमती चावल / Basmati rice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Basmati rice mainly belongs to which area/category?",
+      "options": [
+        "नैतिकता / Ethics",
+        "बायोपाइरेसी / Biopiracy",
+        "पोषण / Nutrition",
+        "पारजीवी जंतु / Transgenic"
+      ],
+      "answer": 1,
+      "explanation": "बासमती चावल / Basmati rice का संबंध 'बायोपाइरेसी / Biopiracy' से है।\nBasmati rice relates to Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-196",
+      "q": "[अभ्यास] 'कृषि / Agriculture' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Insect-resistant cotton':",
+      "options": [
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "बायोपाइरेसी / Biopiracy",
+        "PCR",
+        "Bt कपास / Bt cotton"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प Bt कपास / Bt cotton है।\nThe correct option is Bt cotton."
+    },
+    {
+      "id": "C12BIO-12-197",
+      "q": "[अभ्यास] 'कीट नियंत्रण / Pest control' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Cotton bollworm control genes':",
+      "options": [
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "cry IAc व cry IIAb",
+        "एली लिली / Eli Lilly"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प cry IAc व cry IIAb है।\nThe correct option is cry IAc व cry IIAb."
+    },
+    {
+      "id": "C12BIO-12-198",
+      "q": "[अभ्यास] 'कीट नियंत्रण / Pest control' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Corn borer control gene':",
+      "options": [
+        "ELISA",
+        "cry IAb",
+        "C-पेप्टाइड / C-peptide",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प cry IAb है।\nThe correct option is cry IAb."
+    },
+    {
+      "id": "C12BIO-12-199",
+      "q": "[अभ्यास] 'सूत्रकृमि प्रतिरोध / Nematode resistance' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'mRNA silencing via dsRNA':",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "cry IAc व cry IIAb",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "रोजी गाय / Rosie cow"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प RNA अंतर्क्षेप (RNAi) / RNAi है।\nThe correct option is RNAi."
+    },
+    {
+      "id": "C12BIO-12-200",
+      "q": "[अभ्यास] 'पादप रोग / Plant pest' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Tobacco root-infecting nematode':",
+      "options": [
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "रोजी गाय / Rosie cow",
+        "Bt कपास / Bt cotton"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia है।\nThe correct option is Meloidegyne incognitia."
+    },
+    {
+      "id": "C12BIO-12-201",
+      "q": "[अभ्यास] 'पोषण / Nutrition' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Vitamin A-enriched rice':",
+      "options": [
+        "ELISA",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "गोल्डन राइस / Golden rice"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प गोल्डन राइस / Golden rice है।\nThe correct option is Golden rice."
+    },
+    {
+      "id": "C12BIO-12-202",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Produced Humulin in 1983':",
+      "options": [
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "एली लिली / Eli Lilly",
+        "C-पेप्टाइड / C-peptide",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प एली लिली / Eli Lilly है।\nThe correct option is Eli Lilly."
+    },
+    {
+      "id": "C12BIO-12-203",
+      "q": "[अभ्यास] 'इंसुलिन / Insulin' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extra stretch in pro-insulin':",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "बायोपाइरेसी / Biopiracy",
+        "C-पेप्टाइड / C-peptide",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प C-पेप्टाइड / C-peptide है।\nThe correct option is C-peptide."
+    },
+    {
+      "id": "C12BIO-12-204",
+      "q": "[अभ्यास] 'इंसुलिन / Insulin' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Links A and B chains':",
+      "options": [
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "रेट्रोवायरस संवाहक / Retrovirus vector"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प डाइसल्फाइड बंध / Disulphide bridges है।\nThe correct option is Disulphide bridges."
+    },
+    {
+      "id": "C12BIO-12-205",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'First clinical gene therapy (1990)':",
+      "options": [
+        "PCR",
+        "एली लिली / Eli Lilly",
+        "C-पेप्टाइड / C-peptide",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प ADA जीन चिकित्सा / ADA gene therapy है।\nThe correct option is ADA gene therapy."
+    },
+    {
+      "id": "C12BIO-12-206",
+      "q": "[अभ्यास] 'जीन चिकित्सा / Gene therapy' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Delivers ADA cDNA to lymphocytes':",
+      "options": [
+        "एली लिली / Eli Lilly",
+        "गोल्डन राइस / Golden rice",
+        "GEAC",
+        "रेट्रोवायरस संवाहक / Retrovirus vector"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प रेट्रोवायरस संवाहक / Retrovirus vector है।\nThe correct option is Retrovirus vector."
+    },
+    {
+      "id": "C12BIO-12-207",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Used to treat emphysema':",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin है।\nThe correct option is Alpha-1-antitrypsin."
+    },
+    {
+      "id": "C12BIO-12-208",
+      "q": "[अभ्यास] 'पारजीवी जंतु / Transgenic' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'First transgenic cow (1997)':",
+      "options": [
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "Bt कपास / Bt cotton",
+        "रोजी गाय / Rosie cow"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प रोजी गाय / Rosie cow है।\nThe correct option is Rosie cow."
+    },
+    {
+      "id": "C12BIO-12-209",
+      "q": "[अभ्यास] 'रोग निदान / Diagnosis' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Antigen-antibody test':",
+      "options": [
+        "GEAC",
+        "एली लिली / Eli Lilly",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "ELISA"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प ELISA है।\nThe correct option is ELISA."
+    },
+    {
+      "id": "C12BIO-12-210",
+      "q": "[अभ्यास] 'रोग निदान / Diagnosis' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Early pathogen detection via amplification':",
+      "options": [
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "बासमती चावल / Basmati rice",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "PCR"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प PCR है।\nThe correct option is PCR."
+    },
+    {
+      "id": "C12BIO-12-211",
+      "q": "[अभ्यास] 'टीका सुरक्षा / Vaccine safety' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Safety testing of polio vaccine':",
+      "options": [
+        "पारजीवी चूहे / Transgenic mice",
+        "cry IAb",
+        "PCR",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प पारजीवी चूहे / Transgenic mice है।\nThe correct option is Transgenic mice."
+    },
+    {
+      "id": "C12BIO-12-212",
+      "q": "[अभ्यास] 'जैव-सुरक्षा / Biosafety' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'GM safety approval body':",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "cry IAc व cry IIAb",
+        "GEAC"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प GEAC है।\nThe correct option is GEAC."
+    },
+    {
+      "id": "C12BIO-12-213",
+      "q": "[अभ्यास] 'नैतिकता / Ethics' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Unauthorized use of bio-resources':",
+      "options": [
+        "cry IAc व cry IIAb",
+        "बायोपाइरेसी / Biopiracy",
+        "cry IAb",
+        "GEAC"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प बायोपाइरेसी / Biopiracy है।\nThe correct option is Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-214",
+      "q": "[अभ्यास] 'बायोपाइरेसी / Biopiracy' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with '1997 US patent controversy':",
+      "options": [
+        "Bt कपास / Bt cotton",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "बासमती चावल / Basmati rice"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प बासमती चावल / Basmati rice है।\nThe correct option is Basmati rice."
+    },
+    {
+      "id": "C12BIO-12-215",
+      "q": "[रिवीजन] Bt कपास / Bt cotton का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Bt cotton?",
+      "options": [
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body"
+      ],
+      "answer": 0,
+      "explanation": "Bt कपास / Bt cotton का मुख्य विवरण: बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton।\nKey detail of Bt cotton: Insect-resistant cotton."
+    },
+    {
+      "id": "C12BIO-12-216",
+      "q": "[रिवीजन] cry IAc व cry IIAb का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of cry IAc व cry IIAb?",
+      "options": [
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes"
+      ],
+      "answer": 3,
+      "explanation": "cry IAc व cry IIAb का मुख्य विवरण: कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes।\nKey detail of cry IAc व cry IIAb: Cotton bollworm control genes."
+    },
+    {
+      "id": "C12BIO-12-217",
+      "q": "[रिवीजन] cry IAb का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of cry IAb?",
+      "options": [
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA"
+      ],
+      "answer": 1,
+      "explanation": "cry IAb का मुख्य विवरण: मक्का छेदक नियंत्रक जीन / Corn borer control gene।\nKey detail of cry IAb: Corn borer control gene."
+    },
+    {
+      "id": "C12BIO-12-218",
+      "q": "[रिवीजन] RNA अंतर्क्षेप (RNAi) / RNAi का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of RNAi?",
+      "options": [
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA"
+      ],
+      "answer": 3,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi का मुख्य विवरण: dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA।\nKey detail of RNAi: mRNA silencing via dsRNA."
+    },
+    {
+      "id": "C12BIO-12-219",
+      "q": "[रिवीजन] मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Meloidegyne incognitia?",
+      "options": [
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode"
+      ],
+      "answer": 3,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का मुख्य विवरण: तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode।\nKey detail of Meloidegyne incognitia: Tobacco root-infecting nematode."
+    },
+    {
+      "id": "C12BIO-12-220",
+      "q": "[रिवीजन] गोल्डन राइस / Golden rice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Golden rice?",
+      "options": [
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode"
+      ],
+      "answer": 0,
+      "explanation": "गोल्डन राइस / Golden rice का मुख्य विवरण: विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice।\nKey detail of Golden rice: Vitamin A-enriched rice."
+    },
+    {
+      "id": "C12BIO-12-221",
+      "q": "[रिवीजन] एली लिली / Eli Lilly का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Eli Lilly?",
+      "options": [
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine"
+      ],
+      "answer": 2,
+      "explanation": "एली लिली / Eli Lilly का मुख्य विवरण: 1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983।\nKey detail of Eli Lilly: Produced Humulin in 1983."
+    },
+    {
+      "id": "C12BIO-12-222",
+      "q": "[रिवीजन] C-पेप्टाइड / C-peptide का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of C-peptide?",
+      "options": [
+        "कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes",
+        "dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin"
+      ],
+      "answer": 3,
+      "explanation": "C-पेप्टाइड / C-peptide का मुख्य विवरण: प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin।\nKey detail of C-peptide: Extra stretch in pro-insulin."
+    },
+    {
+      "id": "C12BIO-12-223",
+      "q": "[रिवीजन] डाइसल्फाइड बंध / Disulphide bridges का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Disulphide bridges?",
+      "options": [
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine"
+      ],
+      "answer": 2,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges का मुख्य विवरण: इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains।\nKey detail of Disulphide bridges: Links A and B chains."
+    },
+    {
+      "id": "C12BIO-12-224",
+      "q": "[रिवीजन] ADA जीन चिकित्सा / ADA gene therapy का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of ADA gene therapy?",
+      "options": [
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification",
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes",
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test"
+      ],
+      "answer": 2,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy का मुख्य विवरण: 1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)।\nKey detail of ADA gene therapy: First clinical gene therapy (1990)."
+    },
+    {
+      "id": "C12BIO-12-225",
+      "q": "[रिवीजन] रेट्रोवायरस संवाहक / Retrovirus vector का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Retrovirus vector?",
+      "options": [
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes",
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice"
+      ],
+      "answer": 2,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector का मुख्य विवरण: लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes।\nKey detail of Retrovirus vector: Delivers ADA cDNA to lymphocytes."
+    },
+    {
+      "id": "C12BIO-12-226",
+      "q": "[रिवीजन] अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Alpha-1-antitrypsin?",
+      "options": [
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body",
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)"
+      ],
+      "answer": 0,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का मुख्य विवरण: एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema।\nKey detail of Alpha-1-antitrypsin: Used to treat emphysema."
+    },
+    {
+      "id": "C12BIO-12-227",
+      "q": "[रिवीजन] रोजी गाय / Rosie cow का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Rosie cow?",
+      "options": [
+        "1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)"
+      ],
+      "answer": 3,
+      "explanation": "रोजी गाय / Rosie cow का मुख्य विवरण: मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)।\nKey detail of Rosie cow: First transgenic cow (1997)."
+    },
+    {
+      "id": "C12BIO-12-228",
+      "q": "[रिवीजन] ELISA का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of ELISA?",
+      "options": [
+        "विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test"
+      ],
+      "answer": 3,
+      "explanation": "ELISA का मुख्य विवरण: प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test।\nKey detail of ELISA: Antigen-antibody test."
+    },
+    {
+      "id": "C12BIO-12-229",
+      "q": "[रिवीजन] PCR का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of PCR?",
+      "options": [
+        "मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)",
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode"
+      ],
+      "answer": 1,
+      "explanation": "PCR का मुख्य विवरण: कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification।\nKey detail of PCR: Early pathogen detection via amplification."
+    },
+    {
+      "id": "C12BIO-12-230",
+      "q": "[रिवीजन] पारजीवी चूहे / Transgenic mice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Transgenic mice?",
+      "options": [
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy"
+      ],
+      "answer": 2,
+      "explanation": "पारजीवी चूहे / Transgenic mice का मुख्य विवरण: पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine।\nKey detail of Transgenic mice: Safety testing of polio vaccine."
+    },
+    {
+      "id": "C12BIO-12-231",
+      "q": "[रिवीजन] GEAC का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of GEAC?",
+      "options": [
+        "तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode",
+        "कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification",
+        "GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body",
+        "1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)"
+      ],
+      "answer": 2,
+      "explanation": "GEAC का मुख्य विवरण: GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body।\nKey detail of GEAC: GM safety approval body."
+    },
+    {
+      "id": "C12BIO-12-232",
+      "q": "[रिवीजन] बायोपाइरेसी / Biopiracy का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Biopiracy?",
+      "options": [
+        "बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources",
+        "एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema",
+        "इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains",
+        "पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine"
+      ],
+      "answer": 0,
+      "explanation": "बायोपाइरेसी / Biopiracy का मुख्य विवरण: बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources।\nKey detail of Biopiracy: Unauthorized use of bio-resources."
+    },
+    {
+      "id": "C12BIO-12-233",
+      "q": "[रिवीजन] बासमती चावल / Basmati rice का मुख्य कार्य/विवरण क्या है? / [Revision] What is the main function/description of Basmati rice?",
+      "options": [
+        "प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test",
+        "1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy",
+        "लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes",
+        "मक्का छेदक नियंत्रक जीन / Corn borer control gene"
+      ],
+      "answer": 1,
+      "explanation": "बासमती चावल / Basmati rice का मुख्य विवरण: 1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy।\nKey detail of Basmati rice: 1997 US patent controversy."
+    },
+    {
+      "id": "C12BIO-12-234",
+      "q": "[रिवीजन] 'बैसिलस थुरिंजिएंसिस से प्राप्त कीट-प्रतिरोधी कपास / Insect-resistant cotton' किससे संबंधित है? / [Revision] 'Insect-resistant cotton' is associated with which of the following?",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "Bt कपास / Bt cotton",
+        "रोजी गाय / Rosie cow",
+        "डाइसल्फाइड बंध / Disulphide bridges"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर Bt कपास / Bt cotton है।\nCorrect answer is Bt cotton."
+    },
+    {
+      "id": "C12BIO-12-235",
+      "q": "[रिवीजन] 'कपास गोलककृमि नियंत्रक जीन / Cotton bollworm control genes' किससे संबंधित है? / [Revision] 'Cotton bollworm control genes' is associated with which of the following?",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "cry IAc व cry IIAb",
+        "Bt कपास / Bt cotton",
+        "रेट्रोवायरस संवाहक / Retrovirus vector"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर cry IAc व cry IIAb है।\nCorrect answer is cry IAc व cry IIAb."
+    },
+    {
+      "id": "C12BIO-12-236",
+      "q": "[रिवीजन] 'मक्का छेदक नियंत्रक जीन / Corn borer control gene' किससे संबंधित है? / [Revision] 'Corn borer control gene' is associated with which of the following?",
+      "options": [
+        "cry IAb",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "बासमती चावल / Basmati rice",
+        "ELISA"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर cry IAb है।\nCorrect answer is cry IAb."
+    },
+    {
+      "id": "C12BIO-12-237",
+      "q": "[रिवीजन] 'dsRNA द्वारा विशिष्ट mRNA साइलेंसिंग / mRNA silencing via dsRNA' किससे संबंधित है? / [Revision] 'mRNA silencing via dsRNA' is associated with which of the following?",
+      "options": [
+        "cry IAc व cry IIAb",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "बायोपाइरेसी / Biopiracy",
+        "RNA अंतर्क्षेप (RNAi) / RNAi"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर RNA अंतर्क्षेप (RNAi) / RNAi है।\nCorrect answer is RNAi."
+    },
+    {
+      "id": "C12BIO-12-238",
+      "q": "[रिवीजन] 'तंबाकू की जड़ों का सूत्रकृमि / Tobacco root-infecting nematode' किससे संबंधित है? / [Revision] 'Tobacco root-infecting nematode' is associated with which of the following?",
+      "options": [
+        "cry IAc व cry IIAb",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "बासमती चावल / Basmati rice",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia है।\nCorrect answer is Meloidegyne incognitia."
+    },
+    {
+      "id": "C12BIO-12-239",
+      "q": "[रिवीजन] 'विटामिन A (बीटा-कैरोटीन) समृद्ध चावल / Vitamin A-enriched rice' किससे संबंधित है? / [Revision] 'Vitamin A-enriched rice' is associated with which of the following?",
+      "options": [
+        "cry IAb",
+        "बायोपाइरेसी / Biopiracy",
+        "गोल्डन राइस / Golden rice",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर गोल्डन राइस / Golden rice है।\nCorrect answer is Golden rice."
+    },
+    {
+      "id": "C12BIO-12-240",
+      "q": "[रिवीजन] '1983 में मानव इंसुलिन (ह्यूमुलिन) निर्माण / Produced Humulin in 1983' किससे संबंधित है? / [Revision] 'Produced Humulin in 1983' is associated with which of the following?",
+      "options": [
+        "C-पेप्टाइड / C-peptide",
+        "एली लिली / Eli Lilly",
+        "cry IAc व cry IIAb",
+        "ELISA"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर एली लिली / Eli Lilly है।\nCorrect answer is Eli Lilly."
+    },
+    {
+      "id": "C12BIO-12-241",
+      "q": "[रिवीजन] 'प्रो-इंसुलिन में उपस्थित अतिरिक्त पेप्टाइड / Extra stretch in pro-insulin' किससे संबंधित है? / [Revision] 'Extra stretch in pro-insulin' is associated with which of the following?",
+      "options": [
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "cry IAb",
+        "C-पेप्टाइड / C-peptide",
+        "Bt कपास / Bt cotton"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर C-पेप्टाइड / C-peptide है।\nCorrect answer is C-peptide."
+    },
+    {
+      "id": "C12BIO-12-242",
+      "q": "[रिवीजन] 'इंसुलिन की A और B श्रृंखलाओं को जोड़ता है / Links A and B chains' किससे संबंधित है? / [Revision] 'Links A and B chains' is associated with which of the following?",
+      "options": [
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "C-पेप्टाइड / C-peptide",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "एली लिली / Eli Lilly"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर डाइसल्फाइड बंध / Disulphide bridges है।\nCorrect answer is Disulphide bridges."
+    },
+    {
+      "id": "C12BIO-12-243",
+      "q": "[रिवीजन] '1990 में प्रथम नैदानिक जीन थेरेपी / First clinical gene therapy (1990)' किससे संबंधित है? / [Revision] 'First clinical gene therapy (1990)' is associated with which of the following?",
+      "options": [
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "गोल्डन राइस / Golden rice",
+        "cry IAb"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर ADA जीन चिकित्सा / ADA gene therapy है।\nCorrect answer is ADA gene therapy."
+    },
+    {
+      "id": "C12BIO-12-244",
+      "q": "[रिवीजन] 'लसीकाणुओं में ADA cDNA पहुँचाना / Delivers ADA cDNA to lymphocytes' किससे संबंधित है? / [Revision] 'Delivers ADA cDNA to lymphocytes' is associated with which of the following?",
+      "options": [
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "Bt कपास / Bt cotton",
+        "PCR",
+        "ELISA"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर रेट्रोवायरस संवाहक / Retrovirus vector है।\nCorrect answer is Retrovirus vector."
+    },
+    {
+      "id": "C12BIO-12-245",
+      "q": "[रिवीजन] 'एम्फाइसीमा (Emphysema) का उपचार / Used to treat emphysema' किससे संबंधित है? / [Revision] 'Used to treat emphysema' is associated with which of the following?",
+      "options": [
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "cry IAc व cry IIAb",
+        "Bt कपास / Bt cotton",
+        "गोल्डन राइस / Golden rice"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin है।\nCorrect answer is Alpha-1-antitrypsin."
+    },
+    {
+      "id": "C12BIO-12-246",
+      "q": "[रिवीजन] 'मानव अल्फा-लैक्टएल्ब्यूमिन युक्त दूध (2.4g/L) / First transgenic cow (1997)' किससे संबंधित है? / [Revision] 'First transgenic cow (1997)' is associated with which of the following?",
+      "options": [
+        "cry IAc व cry IIAb",
+        "पारजीवी चूहे / Transgenic mice",
+        "रोजी गाय / Rosie cow",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर रोजी गाय / Rosie cow है।\nCorrect answer is Rosie cow."
+    },
+    {
+      "id": "C12BIO-12-247",
+      "q": "[रिवीजन] 'प्रतिजन-प्रतिरक्षी पारस्परिक क्रिया आधारित परीक्षण / Antigen-antibody test' किससे संबंधित है? / [Revision] 'Antigen-antibody test' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "ELISA",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "C-पेप्टाइड / C-peptide"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर ELISA है।\nCorrect answer is ELISA."
+    },
+    {
+      "id": "C12BIO-12-248",
+      "q": "[रिवीजन] 'कम सांद्रता में रोगजनक की प्रारंभिक पहचान / Early pathogen detection via amplification' किससे संबंधित है? / [Revision] 'Early pathogen detection via amplification' is associated with which of the following?",
+      "options": [
+        "cry IAb",
+        "बायोपाइरेसी / Biopiracy",
+        "PCR",
+        "गोल्डन राइस / Golden rice"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर PCR है।\nCorrect answer is PCR."
+    },
+    {
+      "id": "C12BIO-12-249",
+      "q": "[रिवीजन] 'पोलियो टीके की सुरक्षा जाँच / Safety testing of polio vaccine' किससे संबंधित है? / [Revision] 'Safety testing of polio vaccine' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "पारजीवी चूहे / Transgenic mice",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "cry IAb"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर पारजीवी चूहे / Transgenic mice है।\nCorrect answer is Transgenic mice."
+    },
+    {
+      "id": "C12BIO-12-250",
+      "q": "[रिवीजन] 'GM अनुसंधान की वैधता व सुरक्षा नियंत्रक संस्था / GM safety approval body' किससे संबंधित है? / [Revision] 'GM safety approval body' is associated with which of the following?",
+      "options": [
+        "GEAC",
+        "पारजीवी चूहे / Transgenic mice",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "एली लिली / Eli Lilly"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर GEAC है।\nCorrect answer is GEAC."
+    },
+    {
+      "id": "C12BIO-12-251",
+      "q": "[रिवीजन] 'बिना अनुमति जैव-संसाधनों का दोहन / Unauthorized use of bio-resources' किससे संबंधित है? / [Revision] 'Unauthorized use of bio-resources' is associated with which of the following?",
+      "options": [
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "बायोपाइरेसी / Biopiracy",
+        "Bt कपास / Bt cotton"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर बायोपाइरेसी / Biopiracy है।\nCorrect answer is Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-252",
+      "q": "[रिवीजन] '1997 में अमेरिकी कंपनी द्वारा पेटेंट विवाद / 1997 US patent controversy' किससे संबंधित है? / [Revision] '1997 US patent controversy' is associated with which of the following?",
+      "options": [
+        "बासमती चावल / Basmati rice",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "एली लिली / Eli Lilly",
+        "Bt कपास / Bt cotton"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर बासमती चावल / Basmati rice है।\nCorrect answer is Basmati rice."
+    },
+    {
+      "id": "C12BIO-12-253",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में Bt कपास / Bt cotton क्या है? / [Revision] What is Bt cotton in biotechnology applications?",
+      "options": [
+        "GM फसल / GM crop",
+        "भारतीय फसल / Indian crop",
+        "नैतिक मुद्दा / Ethical issue",
+        "मानव प्रोटीन / Human protein"
+      ],
+      "answer": 0,
+      "explanation": "Bt कपास / Bt cotton एक GM फसल / GM crop है।\nBt cotton is a GM crop."
+    },
+    {
+      "id": "C12BIO-12-254",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में cry IAc व cry IIAb क्या है? / [Revision] What is cry IAc व cry IIAb in biotechnology applications?",
+      "options": [
+        "Bt जीन / Bt genes",
+        "पेप्टाइड / Peptide",
+        "GM फसल / GM crop",
+        "Bt जीन / Bt gene"
+      ],
+      "answer": 0,
+      "explanation": "cry IAc व cry IIAb एक Bt जीन / Bt genes है।\ncry IAc व cry IIAb is a Bt genes."
+    },
+    {
+      "id": "C12BIO-12-255",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में cry IAb क्या है? / [Revision] What is cry IAb in biotechnology applications?",
+      "options": [
+        "तकनीक / Technique",
+        "Bt जीन / Bt gene",
+        "परजीवी / Nematode",
+        "GM फसल / GM crop"
+      ],
+      "answer": 1,
+      "explanation": "cry IAb एक Bt जीन / Bt gene है।\ncry IAb is a Bt gene."
+    },
+    {
+      "id": "C12BIO-12-256",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में RNA अंतर्क्षेप (RNAi) / RNAi क्या है? / [Revision] What is RNAi in biotechnology applications?",
+      "options": [
+        "GM फसल / GM crop",
+        "तकनीक / Technique",
+        "भारतीय फसल / Indian crop",
+        "प्रक्रिया / Process"
+      ],
+      "answer": 3,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi एक प्रक्रिया / Process है।\nRNAi is a Process."
+    },
+    {
+      "id": "C12BIO-12-257",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia क्या है? / [Revision] What is Meloidegyne incognitia in biotechnology applications?",
+      "options": [
+        "प्रक्रिया / Process",
+        "Bt जीन / Bt genes",
+        "आणविक निदान / Diagnostic test",
+        "परजीवी / Nematode"
+      ],
+      "answer": 3,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia एक परजीवी / Nematode है।\nMeloidegyne incognitia is a Nematode."
+    },
+    {
+      "id": "C12BIO-12-258",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में गोल्डन राइस / Golden rice क्या है? / [Revision] What is Golden rice in biotechnology applications?",
+      "options": [
+        "GM फसल / GM crop",
+        "पेप्टाइड / Peptide",
+        "आणविक निदान / Diagnostic test",
+        "Bt जीन / Bt gene"
+      ],
+      "answer": 0,
+      "explanation": "गोल्डन राइस / Golden rice एक GM फसल / GM crop है।\nGolden rice is a GM crop."
+    },
+    {
+      "id": "C12BIO-12-259",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में एली लिली / Eli Lilly क्या है? / [Revision] What is Eli Lilly in biotechnology applications?",
+      "options": [
+        "आणविक निदान / Diagnostic test",
+        "भारतीय फसल / Indian crop",
+        "कंपनी / Company",
+        "Bt जीन / Bt genes"
+      ],
+      "answer": 2,
+      "explanation": "एली लिली / Eli Lilly एक कंपनी / Company है।\nEli Lilly is a Company."
+    },
+    {
+      "id": "C12BIO-12-260",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में C-पेप्टाइड / C-peptide क्या है? / [Revision] What is C-peptide in biotechnology applications?",
+      "options": [
+        "नैतिक मुद्दा / Ethical issue",
+        "पेप्टाइड / Peptide",
+        "भारतीय फसल / Indian crop",
+        "पारजीवी जंतु / Transgenic animal"
+      ],
+      "answer": 1,
+      "explanation": "C-पेप्टाइड / C-peptide एक पेप्टाइड / Peptide है।\nC-peptide is a Peptide."
+    },
+    {
+      "id": "C12BIO-12-261",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में डाइसल्फाइड बंध / Disulphide bridges क्या है? / [Revision] What is Disulphide bridges in biotechnology applications?",
+      "options": [
+        "रासायनिक बंध / Bond",
+        "तकनीक / Technique",
+        "चिकित्सा / Therapy",
+        "Bt जीन / Bt gene"
+      ],
+      "answer": 0,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges एक रासायनिक बंध / Bond है।\nDisulphide bridges is a Bond."
+    },
+    {
+      "id": "C12BIO-12-262",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में ADA जीन चिकित्सा / ADA gene therapy क्या है? / [Revision] What is ADA gene therapy in biotechnology applications?",
+      "options": [
+        "चिकित्सा / Therapy",
+        "समिति / Committee",
+        "संवाहक / Vector",
+        "आणविक निदान / Diagnostic test"
+      ],
+      "answer": 0,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy एक चिकित्सा / Therapy है।\nADA gene therapy is a Therapy."
+    },
+    {
+      "id": "C12BIO-12-263",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में रेट्रोवायरस संवाहक / Retrovirus vector क्या है? / [Revision] What is Retrovirus vector in biotechnology applications?",
+      "options": [
+        "प्रक्रिया / Process",
+        "पेप्टाइड / Peptide",
+        "GM फसल / GM crop",
+        "संवाहक / Vector"
+      ],
+      "answer": 3,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector एक संवाहक / Vector है।\nRetrovirus vector is a Vector."
+    },
+    {
+      "id": "C12BIO-12-264",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin क्या है? / [Revision] What is Alpha-1-antitrypsin in biotechnology applications?",
+      "options": [
+        "मानव प्रोटीन / Human protein",
+        "परजीवी / Nematode",
+        "समिति / Committee",
+        "पेप्टाइड / Peptide"
+      ],
+      "answer": 0,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin एक मानव प्रोटीन / Human protein है।\nAlpha-1-antitrypsin is a Human protein."
+    },
+    {
+      "id": "C12BIO-12-265",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में रोजी गाय / Rosie cow क्या है? / [Revision] What is Rosie cow in biotechnology applications?",
+      "options": [
+        "Bt जीन / Bt genes",
+        "पारजीवी जंतु / Transgenic animal",
+        "कंपनी / Company",
+        "प्रक्रिया / Process"
+      ],
+      "answer": 1,
+      "explanation": "रोजी गाय / Rosie cow एक पारजीवी जंतु / Transgenic animal है।\nRosie cow is a Transgenic animal."
+    },
+    {
+      "id": "C12BIO-12-266",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में ELISA क्या है? / [Revision] What is ELISA in biotechnology applications?",
+      "options": [
+        "संवाहक / Vector",
+        "आणविक निदान / Diagnostic test",
+        "प्रक्रिया / Process",
+        "नैतिक मुद्दा / Ethical issue"
+      ],
+      "answer": 1,
+      "explanation": "ELISA एक आणविक निदान / Diagnostic test है।\nELISA is a Diagnostic test."
+    },
+    {
+      "id": "C12BIO-12-267",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में PCR क्या है? / [Revision] What is PCR in biotechnology applications?",
+      "options": [
+        "Bt जीन / Bt gene",
+        "आणविक निदान / Diagnostic test",
+        "तकनीक / Technique",
+        "चिकित्सा / Therapy"
+      ],
+      "answer": 2,
+      "explanation": "PCR एक तकनीक / Technique है।\nPCR is a Technique."
+    },
+    {
+      "id": "C12BIO-12-268",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में पारजीवी चूहे / Transgenic mice क्या है? / [Revision] What is Transgenic mice in biotechnology applications?",
+      "options": [
+        "प्रक्रिया / Process",
+        "Bt जीन / Bt genes",
+        "पारजीवी जंतु / Transgenic animal",
+        "नैतिक मुद्दा / Ethical issue"
+      ],
+      "answer": 2,
+      "explanation": "पारजीवी चूहे / Transgenic mice एक पारजीवी जंतु / Transgenic animal है।\nTransgenic mice is a Transgenic animal."
+    },
+    {
+      "id": "C12BIO-12-269",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में GEAC क्या है? / [Revision] What is GEAC in biotechnology applications?",
+      "options": [
+        "समिति / Committee",
+        "नैतिक मुद्दा / Ethical issue",
+        "रासायनिक बंध / Bond",
+        "प्रक्रिया / Process"
+      ],
+      "answer": 0,
+      "explanation": "GEAC एक समिति / Committee है।\nGEAC is a Committee."
+    },
+    {
+      "id": "C12BIO-12-270",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में बायोपाइरेसी / Biopiracy क्या है? / [Revision] What is Biopiracy in biotechnology applications?",
+      "options": [
+        "कंपनी / Company",
+        "मानव प्रोटीन / Human protein",
+        "पेप्टाइड / Peptide",
+        "नैतिक मुद्दा / Ethical issue"
+      ],
+      "answer": 3,
+      "explanation": "बायोपाइरेसी / Biopiracy एक नैतिक मुद्दा / Ethical issue है।\nBiopiracy is a Ethical issue."
+    },
+    {
+      "id": "C12BIO-12-271",
+      "q": "[रिवीजन] जैव प्रौद्योगिकी अनुप्रयोग में बासमती चावल / Basmati rice क्या है? / [Revision] What is Basmati rice in biotechnology applications?",
+      "options": [
+        "तकनीक / Technique",
+        "परजीवी / Nematode",
+        "भारतीय फसल / Indian crop",
+        "Bt जीन / Bt genes"
+      ],
+      "answer": 2,
+      "explanation": "बासमती चावल / Basmati rice एक भारतीय फसल / Indian crop है।\nBasmati rice is a Indian crop."
+    },
+    {
+      "id": "C12BIO-12-272",
+      "q": "[बोर्ड अभ्यास] Bt कपास / Bt cotton मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Bt cotton mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "कीट नियंत्रण / Pest control",
+        "इंसुलिन / Insulin",
+        "कृषि / Agriculture"
+      ],
+      "answer": 3,
+      "explanation": "Bt कपास / Bt cotton का संबंध 'कृषि / Agriculture' से है।\nBt cotton relates to Agriculture."
+    },
+    {
+      "id": "C12BIO-12-273",
+      "q": "[बोर्ड अभ्यास] cry IAc व cry IIAb मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] cry IAc व cry IIAb mainly belongs to which area/category?",
+      "options": [
+        "पारजीवी जंतु / Transgenic",
+        "जैव-सुरक्षा / Biosafety",
+        "बायोपाइरेसी / Biopiracy",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 3,
+      "explanation": "cry IAc व cry IIAb का संबंध 'कीट नियंत्रण / Pest control' से है।\ncry IAc व cry IIAb relates to Pest control."
+    },
+    {
+      "id": "C12BIO-12-274",
+      "q": "[बोर्ड अभ्यास] cry IAb मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] cry IAb mainly belongs to which area/category?",
+      "options": [
+        "पोषण / Nutrition",
+        "इंसुलिन / Insulin",
+        "जैव-सुरक्षा / Biosafety",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 3,
+      "explanation": "cry IAb का संबंध 'कीट नियंत्रण / Pest control' से है।\ncry IAb relates to Pest control."
+    },
+    {
+      "id": "C12BIO-12-275",
+      "q": "[बोर्ड अभ्यास] RNA अंतर्क्षेप (RNAi) / RNAi मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] RNAi mainly belongs to which area/category?",
+      "options": [
+        "रोग निदान / Diagnosis",
+        "नैतिकता / Ethics",
+        "टीका सुरक्षा / Vaccine safety",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance"
+      ],
+      "answer": 3,
+      "explanation": "RNA अंतर्क्षेप (RNAi) / RNAi का संबंध 'सूत्रकृमि प्रतिरोध / Nematode resistance' से है।\nRNAi relates to Nematode resistance."
+    },
+    {
+      "id": "C12BIO-12-276",
+      "q": "[बोर्ड अभ्यास] मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Meloidegyne incognitia mainly belongs to which area/category?",
+      "options": [
+        "पोषण / Nutrition",
+        "पादप रोग / Plant pest",
+        "बायोपाइरेसी / Biopiracy",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 1,
+      "explanation": "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia का संबंध 'पादप रोग / Plant pest' से है।\nMeloidegyne incognitia relates to Plant pest."
+    },
+    {
+      "id": "C12BIO-12-277",
+      "q": "[बोर्ड अभ्यास] गोल्डन राइस / Golden rice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Golden rice mainly belongs to which area/category?",
+      "options": [
+        "पादप रोग / Plant pest",
+        "पोषण / Nutrition",
+        "कृषि / Agriculture",
+        "टीका सुरक्षा / Vaccine safety"
+      ],
+      "answer": 1,
+      "explanation": "गोल्डन राइस / Golden rice का संबंध 'पोषण / Nutrition' से है।\nGolden rice relates to Nutrition."
+    },
+    {
+      "id": "C12BIO-12-278",
+      "q": "[बोर्ड अभ्यास] एली लिली / Eli Lilly मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Eli Lilly mainly belongs to which area/category?",
+      "options": [
+        "कृषि / Agriculture",
+        "जैव-सुरक्षा / Biosafety",
+        "पादप रोग / Plant pest",
+        "चिकित्सा / Medicine"
+      ],
+      "answer": 3,
+      "explanation": "एली लिली / Eli Lilly का संबंध 'चिकित्सा / Medicine' से है।\nEli Lilly relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-279",
+      "q": "[बोर्ड अभ्यास] C-पेप्टाइड / C-peptide मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] C-peptide mainly belongs to which area/category?",
+      "options": [
+        "जैव-सुरक्षा / Biosafety",
+        "इंसुलिन / Insulin",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "कीट नियंत्रण / Pest control"
+      ],
+      "answer": 1,
+      "explanation": "C-पेप्टाइड / C-peptide का संबंध 'इंसुलिन / Insulin' से है।\nC-peptide relates to Insulin."
+    },
+    {
+      "id": "C12BIO-12-280",
+      "q": "[बोर्ड अभ्यास] डाइसल्फाइड बंध / Disulphide bridges मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Disulphide bridges mainly belongs to which area/category?",
+      "options": [
+        "इंसुलिन / Insulin",
+        "बायोपाइरेसी / Biopiracy",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "जीन चिकित्सा / Gene therapy"
+      ],
+      "answer": 0,
+      "explanation": "डाइसल्फाइड बंध / Disulphide bridges का संबंध 'इंसुलिन / Insulin' से है।\nDisulphide bridges relates to Insulin."
+    },
+    {
+      "id": "C12BIO-12-281",
+      "q": "[बोर्ड अभ्यास] ADA जीन चिकित्सा / ADA gene therapy मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] ADA gene therapy mainly belongs to which area/category?",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "इंसुलिन / Insulin",
+        "चिकित्सा / Medicine",
+        "पारजीवी जंतु / Transgenic"
+      ],
+      "answer": 2,
+      "explanation": "ADA जीन चिकित्सा / ADA gene therapy का संबंध 'चिकित्सा / Medicine' से है।\nADA gene therapy relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-282",
+      "q": "[बोर्ड अभ्यास] रेट्रोवायरस संवाहक / Retrovirus vector मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Retrovirus vector mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "टीका सुरक्षा / Vaccine safety",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "नैतिकता / Ethics"
+      ],
+      "answer": 0,
+      "explanation": "रेट्रोवायरस संवाहक / Retrovirus vector का संबंध 'जीन चिकित्सा / Gene therapy' से है।\nRetrovirus vector relates to Gene therapy."
+    },
+    {
+      "id": "C12BIO-12-283",
+      "q": "[बोर्ड अभ्यास] अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Alpha-1-antitrypsin mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "इंसुलिन / Insulin",
+        "चिकित्सा / Medicine",
+        "जैव-सुरक्षा / Biosafety"
+      ],
+      "answer": 2,
+      "explanation": "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin का संबंध 'चिकित्सा / Medicine' से है।\nAlpha-1-antitrypsin relates to Medicine."
+    },
+    {
+      "id": "C12BIO-12-284",
+      "q": "[बोर्ड अभ्यास] रोजी गाय / Rosie cow मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Rosie cow mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "रोग निदान / Diagnosis",
+        "पारजीवी जंतु / Transgenic",
+        "कृषि / Agriculture"
+      ],
+      "answer": 2,
+      "explanation": "रोजी गाय / Rosie cow का संबंध 'पारजीवी जंतु / Transgenic' से है।\nRosie cow relates to Transgenic."
+    },
+    {
+      "id": "C12BIO-12-285",
+      "q": "[बोर्ड अभ्यास] ELISA मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] ELISA mainly belongs to which area/category?",
+      "options": [
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "रोग निदान / Diagnosis",
+        "पादप रोग / Plant pest",
+        "नैतिकता / Ethics"
+      ],
+      "answer": 1,
+      "explanation": "ELISA का संबंध 'रोग निदान / Diagnosis' से है।\nELISA relates to Diagnosis."
+    },
+    {
+      "id": "C12BIO-12-286",
+      "q": "[बोर्ड अभ्यास] PCR मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] PCR mainly belongs to which area/category?",
+      "options": [
+        "रोग निदान / Diagnosis",
+        "पोषण / Nutrition",
+        "बायोपाइरेसी / Biopiracy",
+        "पादप रोग / Plant pest"
+      ],
+      "answer": 0,
+      "explanation": "PCR का संबंध 'रोग निदान / Diagnosis' से है।\nPCR relates to Diagnosis."
+    },
+    {
+      "id": "C12BIO-12-287",
+      "q": "[बोर्ड अभ्यास] पारजीवी चूहे / Transgenic mice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Transgenic mice mainly belongs to which area/category?",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "पोषण / Nutrition",
+        "जैव-सुरक्षा / Biosafety",
+        "टीका सुरक्षा / Vaccine safety"
+      ],
+      "answer": 3,
+      "explanation": "पारजीवी चूहे / Transgenic mice का संबंध 'टीका सुरक्षा / Vaccine safety' से है।\nTransgenic mice relates to Vaccine safety."
+    },
+    {
+      "id": "C12BIO-12-288",
+      "q": "[बोर्ड अभ्यास] GEAC मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] GEAC mainly belongs to which area/category?",
+      "options": [
+        "जीन चिकित्सा / Gene therapy",
+        "जैव-सुरक्षा / Biosafety",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "कृषि / Agriculture"
+      ],
+      "answer": 1,
+      "explanation": "GEAC का संबंध 'जैव-सुरक्षा / Biosafety' से है।\nGEAC relates to Biosafety."
+    },
+    {
+      "id": "C12BIO-12-289",
+      "q": "[बोर्ड अभ्यास] बायोपाइरेसी / Biopiracy मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Biopiracy mainly belongs to which area/category?",
+      "options": [
+        "नैतिकता / Ethics",
+        "जीन चिकित्सा / Gene therapy",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance",
+        "रोग निदान / Diagnosis"
+      ],
+      "answer": 0,
+      "explanation": "बायोपाइरेसी / Biopiracy का संबंध 'नैतिकता / Ethics' से है।\nBiopiracy relates to Ethics."
+    },
+    {
+      "id": "C12BIO-12-290",
+      "q": "[बोर्ड अभ्यास] बासमती चावल / Basmati rice मुख्यतः किस क्षेत्र/श्रेणी से संबंधित है? / [Board Practice] Basmati rice mainly belongs to which area/category?",
+      "options": [
+        "टीका सुरक्षा / Vaccine safety",
+        "पादप रोग / Plant pest",
+        "बायोपाइरेसी / Biopiracy",
+        "सूत्रकृमि प्रतिरोध / Nematode resistance"
+      ],
+      "answer": 2,
+      "explanation": "बासमती चावल / Basmati rice का संबंध 'बायोपाइरेसी / Biopiracy' से है।\nBasmati rice relates to Biopiracy."
+    },
+    {
+      "id": "C12BIO-12-291",
+      "q": "[अभ्यास] 'कृषि / Agriculture' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Insect-resistant cotton':",
+      "options": [
+        "Bt कपास / Bt cotton",
+        "बासमती चावल / Basmati rice",
+        "C-पेप्टाइड / C-peptide",
+        "रेट्रोवायरस संवाहक / Retrovirus vector"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प Bt कपास / Bt cotton है।\nThe correct option is Bt cotton."
+    },
+    {
+      "id": "C12BIO-12-292",
+      "q": "[अभ्यास] 'कीट नियंत्रण / Pest control' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Cotton bollworm control genes':",
+      "options": [
+        "cry IAb",
+        "cry IAc व cry IIAb",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प cry IAc व cry IIAb है।\nThe correct option is cry IAc व cry IIAb."
+    },
+    {
+      "id": "C12BIO-12-293",
+      "q": "[अभ्यास] 'कीट नियंत्रण / Pest control' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Corn borer control gene':",
+      "options": [
+        "PCR",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin",
+        "रोजी गाय / Rosie cow",
+        "cry IAb"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प cry IAb है।\nThe correct option is cry IAb."
+    },
+    {
+      "id": "C12BIO-12-294",
+      "q": "[अभ्यास] 'सूत्रकृमि प्रतिरोध / Nematode resistance' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'mRNA silencing via dsRNA':",
+      "options": [
+        "बायोपाइरेसी / Biopiracy",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "अल्फा-1-एंटीट्रिप्सिन / Alpha-1-antitrypsin"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प RNA अंतर्क्षेप (RNAi) / RNAi है।\nThe correct option is RNAi."
+    },
+    {
+      "id": "C12BIO-12-295",
+      "q": "[अभ्यास] 'पादप रोग / Plant pest' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Tobacco root-infecting nematode':",
+      "options": [
+        "C-पेप्टाइड / C-peptide",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "रोजी गाय / Rosie cow"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia है।\nThe correct option is Meloidegyne incognitia."
+    },
+    {
+      "id": "C12BIO-12-296",
+      "q": "[अभ्यास] 'पोषण / Nutrition' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Vitamin A-enriched rice':",
+      "options": [
+        "गोल्डन राइस / Golden rice",
+        "cry IAb",
+        "RNA अंतर्क्षेप (RNAi) / RNAi",
+        "रोजी गाय / Rosie cow"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प गोल्डन राइस / Golden rice है।\nThe correct option is Golden rice."
+    },
+    {
+      "id": "C12BIO-12-297",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Produced Humulin in 1983':",
+      "options": [
+        "ELISA",
+        "रेट्रोवायरस संवाहक / Retrovirus vector",
+        "Bt कपास / Bt cotton",
+        "एली लिली / Eli Lilly"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प एली लिली / Eli Lilly है।\nThe correct option is Eli Lilly."
+    },
+    {
+      "id": "C12BIO-12-298",
+      "q": "[अभ्यास] 'इंसुलिन / Insulin' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extra stretch in pro-insulin':",
+      "options": [
+        "C-पेप्टाइड / C-peptide",
+        "ADA जीन चिकित्सा / ADA gene therapy",
+        "मेलोइडोगाइनी इनकोग्नीशिया / Meloidegyne incognitia",
+        "cry IAc व cry IIAb"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प C-पेप्टाइड / C-peptide है।\nThe correct option is C-peptide."
+    },
+    {
+      "id": "C12BIO-12-299",
+      "q": "[अभ्यास] 'इंसुलिन / Insulin' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Links A and B chains':",
+      "options": [
+        "रोजी गाय / Rosie cow",
+        "डाइसल्फाइड बंध / Disulphide bridges",
+        "cry IAc व cry IIAb",
+        "PCR"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प डाइसल्फाइड बंध / Disulphide bridges है।\nThe correct option is Disulphide bridges."
+    },
+    {
+      "id": "C12BIO-12-300",
+      "q": "[अभ्यास] 'चिकित्सा / Medicine' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'First clinical gene therapy (1990)':",
+      "options": [
+        "एली लिली / Eli Lilly",
+        "रोजी गाय / Rosie cow",
+        "बायोपाइरेसी / Biopiracy",
+        "ADA जीन चिकित्सा / ADA gene therapy"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प ADA जीन चिकित्सा / ADA gene therapy है।\nThe correct option is ADA gene therapy."
+    }
+  ]
+}

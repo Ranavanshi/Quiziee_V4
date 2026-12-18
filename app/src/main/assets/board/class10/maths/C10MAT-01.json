@@ -1,0 +1,3607 @@
+{
+ "chapter": 1,
+ "chapterName": "वास्तविक संख्याएँ / Real Numbers",
+ "subject": "Mathematics",
+ "questions": [
+  {
+   "id": "C10MAT-01-001",
+   "q": "13 और 7 का HCF कितना है? / What is the HCF of 13 and 7?",
+   "options": [
+    "1 / 1",
+    "91 / 91",
+    "20 / 20",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 7) = 1 है।\nBy prime factorization, HCF(13, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-002",
+   "q": "14 और 8 का LCM कितना है? / What is the LCM of 14 and 8?",
+   "options": [
+    "2 / 2",
+    "56 / 56",
+    "112 / 112",
+    "14 / 14"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 8) = 56 है।\nUsing LCM × HCF = product, LCM(14, 8) = 56."
+  },
+  {
+   "id": "C10MAT-01-003",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #3) / Which of the following is an irrational number? (Q#3)",
+   "options": [
+    "√225 / √225",
+    "15/9 / 15/9",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-004",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-005",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-006",
+   "q": "18 और 12 का HCF कितना है? / What is the HCF of 18 and 12?",
+   "options": [
+    "6 / 6",
+    "36 / 36",
+    "30 / 30",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 12) = 6 है।\nBy prime factorization, HCF(18, 12) = 6."
+  },
+  {
+   "id": "C10MAT-01-007",
+   "q": "19 और 13 का LCM कितना है? / What is the LCM of 19 and 13?",
+   "options": [
+    "1 / 1",
+    "247 / 247",
+    "494 / 494",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 13) = 247 है।\nUsing LCM × HCF = product, LCM(19, 13) = 247."
+  },
+  {
+   "id": "C10MAT-01-008",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #8) / Which of the following is an irrational number? (Q#8)",
+   "options": [
+    "√400 / √400",
+    "20/14 / 20/14",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-009",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-010",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-011",
+   "q": "23 और 17 का HCF कितना है? / What is the HCF of 23 and 17?",
+   "options": [
+    "1 / 1",
+    "391 / 391",
+    "40 / 40",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 17) = 1 है।\nBy prime factorization, HCF(23, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-012",
+   "q": "24 और 18 का LCM कितना है? / What is the LCM of 24 and 18?",
+   "options": [
+    "6 / 6",
+    "72 / 72",
+    "432 / 432",
+    "24 / 24"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 18) = 72 है।\nUsing LCM × HCF = product, LCM(24, 18) = 72."
+  },
+  {
+   "id": "C10MAT-01-013",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #13) / Which of the following is an irrational number? (Q#13)",
+   "options": [
+    "√625 / √625",
+    "25/19 / 25/19",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-014",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-015",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-016",
+   "q": "28 और 7 का HCF कितना है? / What is the HCF of 28 and 7?",
+   "options": [
+    "7 / 7",
+    "28 / 28",
+    "35 / 35",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 7) = 7 है।\nBy prime factorization, HCF(28, 7) = 7."
+  },
+  {
+   "id": "C10MAT-01-017",
+   "q": "29 और 8 का LCM कितना है? / What is the LCM of 29 and 8?",
+   "options": [
+    "1 / 1",
+    "232 / 232",
+    "464 / 464",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 8) = 232 है।\nUsing LCM × HCF = product, LCM(29, 8) = 232."
+  },
+  {
+   "id": "C10MAT-01-018",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #18) / Which of the following is an irrational number? (Q#18)",
+   "options": [
+    "√900 / √900",
+    "30/9 / 30/9",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-019",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-020",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-021",
+   "q": "33 और 12 का HCF कितना है? / What is the HCF of 33 and 12?",
+   "options": [
+    "3 / 3",
+    "132 / 132",
+    "45 / 45",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(33, 12) = 3 है।\nBy prime factorization, HCF(33, 12) = 3."
+  },
+  {
+   "id": "C10MAT-01-022",
+   "q": "34 और 13 का LCM कितना है? / What is the LCM of 34 and 13?",
+   "options": [
+    "1 / 1",
+    "442 / 442",
+    "884 / 884",
+    "34 / 34"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(34, 13) = 442 है।\nUsing LCM × HCF = product, LCM(34, 13) = 442."
+  },
+  {
+   "id": "C10MAT-01-023",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #23) / Which of the following is an irrational number? (Q#23)",
+   "options": [
+    "√1225 / √1225",
+    "35/14 / 35/14",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-024",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-025",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-026",
+   "q": "38 और 17 का HCF कितना है? / What is the HCF of 38 and 17?",
+   "options": [
+    "1 / 1",
+    "646 / 646",
+    "55 / 55",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(38, 17) = 1 है।\nBy prime factorization, HCF(38, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-027",
+   "q": "39 और 18 का LCM कितना है? / What is the LCM of 39 and 18?",
+   "options": [
+    "3 / 3",
+    "234 / 234",
+    "702 / 702",
+    "39 / 39"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(39, 18) = 234 है।\nUsing LCM × HCF = product, LCM(39, 18) = 234."
+  },
+  {
+   "id": "C10MAT-01-028",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #28) / Which of the following is an irrational number? (Q#28)",
+   "options": [
+    "√1600 / √1600",
+    "40/19 / 40/19",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-029",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-030",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-031",
+   "q": "43 और 7 का HCF कितना है? / What is the HCF of 43 and 7?",
+   "options": [
+    "1 / 1",
+    "301 / 301",
+    "50 / 50",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(43, 7) = 1 है।\nBy prime factorization, HCF(43, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-032",
+   "q": "44 और 8 का LCM कितना है? / What is the LCM of 44 and 8?",
+   "options": [
+    "4 / 4",
+    "88 / 88",
+    "352 / 352",
+    "44 / 44"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(44, 8) = 88 है।\nUsing LCM × HCF = product, LCM(44, 8) = 88."
+  },
+  {
+   "id": "C10MAT-01-033",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #33) / Which of the following is an irrational number? (Q#33)",
+   "options": [
+    "√2025 / √2025",
+    "45/9 / 45/9",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-034",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-035",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-036",
+   "q": "48 और 12 का HCF कितना है? / What is the HCF of 48 and 12?",
+   "options": [
+    "12 / 12",
+    "48 / 48",
+    "60 / 60",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(48, 12) = 12 है।\nBy prime factorization, HCF(48, 12) = 12."
+  },
+  {
+   "id": "C10MAT-01-037",
+   "q": "49 और 13 का LCM कितना है? / What is the LCM of 49 and 13?",
+   "options": [
+    "1 / 1",
+    "637 / 637",
+    "1274 / 1274",
+    "49 / 49"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(49, 13) = 637 है।\nUsing LCM × HCF = product, LCM(49, 13) = 637."
+  },
+  {
+   "id": "C10MAT-01-038",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #38) / Which of the following is an irrational number? (Q#38)",
+   "options": [
+    "√2500 / √2500",
+    "50/14 / 50/14",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-039",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-040",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-041",
+   "q": "13 और 17 का HCF कितना है? / What is the HCF of 13 and 17?",
+   "options": [
+    "1 / 1",
+    "221 / 221",
+    "30 / 30",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 17) = 1 है।\nBy prime factorization, HCF(13, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-042",
+   "q": "14 और 18 का LCM कितना है? / What is the LCM of 14 and 18?",
+   "options": [
+    "2 / 2",
+    "126 / 126",
+    "252 / 252",
+    "18 / 18"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 18) = 126 है।\nUsing LCM × HCF = product, LCM(14, 18) = 126."
+  },
+  {
+   "id": "C10MAT-01-043",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #43) / Which of the following is an irrational number? (Q#43)",
+   "options": [
+    "√225 / √225",
+    "15/19 / 15/19",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-044",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-045",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-046",
+   "q": "18 और 7 का HCF कितना है? / What is the HCF of 18 and 7?",
+   "options": [
+    "1 / 1",
+    "126 / 126",
+    "25 / 25",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 7) = 1 है।\nBy prime factorization, HCF(18, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-047",
+   "q": "19 और 8 का LCM कितना है? / What is the LCM of 19 and 8?",
+   "options": [
+    "1 / 1",
+    "152 / 152",
+    "304 / 304",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 8) = 152 है।\nUsing LCM × HCF = product, LCM(19, 8) = 152."
+  },
+  {
+   "id": "C10MAT-01-048",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #48) / Which of the following is an irrational number? (Q#48)",
+   "options": [
+    "√400 / √400",
+    "20/9 / 20/9",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-049",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-050",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-051",
+   "q": "23 और 12 का HCF कितना है? / What is the HCF of 23 and 12?",
+   "options": [
+    "1 / 1",
+    "276 / 276",
+    "35 / 35",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 12) = 1 है।\nBy prime factorization, HCF(23, 12) = 1."
+  },
+  {
+   "id": "C10MAT-01-052",
+   "q": "24 और 13 का LCM कितना है? / What is the LCM of 24 and 13?",
+   "options": [
+    "1 / 1",
+    "312 / 312",
+    "624 / 624",
+    "24 / 24"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 13) = 312 है।\nUsing LCM × HCF = product, LCM(24, 13) = 312."
+  },
+  {
+   "id": "C10MAT-01-053",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #53) / Which of the following is an irrational number? (Q#53)",
+   "options": [
+    "√625 / √625",
+    "25/14 / 25/14",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-054",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-055",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-056",
+   "q": "28 और 17 का HCF कितना है? / What is the HCF of 28 and 17?",
+   "options": [
+    "1 / 1",
+    "476 / 476",
+    "45 / 45",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 17) = 1 है।\nBy prime factorization, HCF(28, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-057",
+   "q": "29 और 18 का LCM कितना है? / What is the LCM of 29 and 18?",
+   "options": [
+    "1 / 1",
+    "522 / 522",
+    "1044 / 1044",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 18) = 522 है।\nUsing LCM × HCF = product, LCM(29, 18) = 522."
+  },
+  {
+   "id": "C10MAT-01-058",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #58) / Which of the following is an irrational number? (Q#58)",
+   "options": [
+    "√900 / √900",
+    "30/19 / 30/19",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-059",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-060",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-061",
+   "q": "33 और 7 का HCF कितना है? / What is the HCF of 33 and 7?",
+   "options": [
+    "1 / 1",
+    "231 / 231",
+    "40 / 40",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(33, 7) = 1 है।\nBy prime factorization, HCF(33, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-062",
+   "q": "34 और 8 का LCM कितना है? / What is the LCM of 34 and 8?",
+   "options": [
+    "2 / 2",
+    "136 / 136",
+    "272 / 272",
+    "34 / 34"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(34, 8) = 136 है।\nUsing LCM × HCF = product, LCM(34, 8) = 136."
+  },
+  {
+   "id": "C10MAT-01-063",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #63) / Which of the following is an irrational number? (Q#63)",
+   "options": [
+    "√1225 / √1225",
+    "35/9 / 35/9",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-064",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-065",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-066",
+   "q": "38 और 12 का HCF कितना है? / What is the HCF of 38 and 12?",
+   "options": [
+    "2 / 2",
+    "228 / 228",
+    "50 / 50",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(38, 12) = 2 है।\nBy prime factorization, HCF(38, 12) = 2."
+  },
+  {
+   "id": "C10MAT-01-067",
+   "q": "39 और 13 का LCM कितना है? / What is the LCM of 39 and 13?",
+   "options": [
+    "13 / 13",
+    "39 / 39",
+    "507 / 507",
+    "78 / 78"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(39, 13) = 39 है।\nUsing LCM × HCF = product, LCM(39, 13) = 39."
+  },
+  {
+   "id": "C10MAT-01-068",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #68) / Which of the following is an irrational number? (Q#68)",
+   "options": [
+    "√1600 / √1600",
+    "40/14 / 40/14",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-069",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-070",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-071",
+   "q": "43 और 17 का HCF कितना है? / What is the HCF of 43 and 17?",
+   "options": [
+    "1 / 1",
+    "731 / 731",
+    "60 / 60",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(43, 17) = 1 है।\nBy prime factorization, HCF(43, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-072",
+   "q": "44 और 18 का LCM कितना है? / What is the LCM of 44 and 18?",
+   "options": [
+    "2 / 2",
+    "396 / 396",
+    "792 / 792",
+    "44 / 44"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(44, 18) = 396 है।\nUsing LCM × HCF = product, LCM(44, 18) = 396."
+  },
+  {
+   "id": "C10MAT-01-073",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #73) / Which of the following is an irrational number? (Q#73)",
+   "options": [
+    "√2025 / √2025",
+    "45/19 / 45/19",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-074",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-075",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-076",
+   "q": "48 और 7 का HCF कितना है? / What is the HCF of 48 and 7?",
+   "options": [
+    "1 / 1",
+    "336 / 336",
+    "55 / 55",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(48, 7) = 1 है।\nBy prime factorization, HCF(48, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-077",
+   "q": "49 और 8 का LCM कितना है? / What is the LCM of 49 and 8?",
+   "options": [
+    "1 / 1",
+    "392 / 392",
+    "784 / 784",
+    "49 / 49"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(49, 8) = 392 है।\nUsing LCM × HCF = product, LCM(49, 8) = 392."
+  },
+  {
+   "id": "C10MAT-01-078",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #78) / Which of the following is an irrational number? (Q#78)",
+   "options": [
+    "√2500 / √2500",
+    "50/9 / 50/9",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-079",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-080",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-081",
+   "q": "13 और 12 का HCF कितना है? / What is the HCF of 13 and 12?",
+   "options": [
+    "1 / 1",
+    "156 / 156",
+    "25 / 25",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 12) = 1 है।\nBy prime factorization, HCF(13, 12) = 1."
+  },
+  {
+   "id": "C10MAT-01-082",
+   "q": "14 और 13 का LCM कितना है? / What is the LCM of 14 and 13?",
+   "options": [
+    "1 / 1",
+    "182 / 182",
+    "364 / 364",
+    "14 / 14"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 13) = 182 है।\nUsing LCM × HCF = product, LCM(14, 13) = 182."
+  },
+  {
+   "id": "C10MAT-01-083",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #83) / Which of the following is an irrational number? (Q#83)",
+   "options": [
+    "√225 / √225",
+    "15/14 / 15/14",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-084",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-085",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-086",
+   "q": "18 और 17 का HCF कितना है? / What is the HCF of 18 and 17?",
+   "options": [
+    "1 / 1",
+    "306 / 306",
+    "35 / 35",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 17) = 1 है।\nBy prime factorization, HCF(18, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-087",
+   "q": "19 और 18 का LCM कितना है? / What is the LCM of 19 and 18?",
+   "options": [
+    "1 / 1",
+    "342 / 342",
+    "684 / 684",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 18) = 342 है।\nUsing LCM × HCF = product, LCM(19, 18) = 342."
+  },
+  {
+   "id": "C10MAT-01-088",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #88) / Which of the following is an irrational number? (Q#88)",
+   "options": [
+    "√400 / √400",
+    "20/19 / 20/19",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-089",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-090",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-091",
+   "q": "23 और 7 का HCF कितना है? / What is the HCF of 23 and 7?",
+   "options": [
+    "1 / 1",
+    "161 / 161",
+    "30 / 30",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 7) = 1 है।\nBy prime factorization, HCF(23, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-092",
+   "q": "24 और 8 का LCM कितना है? / What is the LCM of 24 and 8?",
+   "options": [
+    "8 / 8",
+    "24 / 24",
+    "192 / 192",
+    "48 / 48"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 8) = 24 है।\nUsing LCM × HCF = product, LCM(24, 8) = 24."
+  },
+  {
+   "id": "C10MAT-01-093",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #93) / Which of the following is an irrational number? (Q#93)",
+   "options": [
+    "√625 / √625",
+    "25/9 / 25/9",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-094",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-095",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-096",
+   "q": "28 और 12 का HCF कितना है? / What is the HCF of 28 and 12?",
+   "options": [
+    "4 / 4",
+    "84 / 84",
+    "40 / 40",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 12) = 4 है।\nBy prime factorization, HCF(28, 12) = 4."
+  },
+  {
+   "id": "C10MAT-01-097",
+   "q": "29 और 13 का LCM कितना है? / What is the LCM of 29 and 13?",
+   "options": [
+    "1 / 1",
+    "377 / 377",
+    "754 / 754",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 13) = 377 है।\nUsing LCM × HCF = product, LCM(29, 13) = 377."
+  },
+  {
+   "id": "C10MAT-01-098",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #98) / Which of the following is an irrational number? (Q#98)",
+   "options": [
+    "√900 / √900",
+    "30/14 / 30/14",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-099",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-100",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-101",
+   "q": "33 और 17 का HCF कितना है? / What is the HCF of 33 and 17?",
+   "options": [
+    "1 / 1",
+    "561 / 561",
+    "50 / 50",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(33, 17) = 1 है।\nBy prime factorization, HCF(33, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-102",
+   "q": "34 और 18 का LCM कितना है? / What is the LCM of 34 and 18?",
+   "options": [
+    "2 / 2",
+    "306 / 306",
+    "612 / 612",
+    "34 / 34"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(34, 18) = 306 है।\nUsing LCM × HCF = product, LCM(34, 18) = 306."
+  },
+  {
+   "id": "C10MAT-01-103",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #103) / Which of the following is an irrational number? (Q#103)",
+   "options": [
+    "√1225 / √1225",
+    "35/19 / 35/19",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-104",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-105",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-106",
+   "q": "38 और 7 का HCF कितना है? / What is the HCF of 38 and 7?",
+   "options": [
+    "1 / 1",
+    "266 / 266",
+    "45 / 45",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(38, 7) = 1 है।\nBy prime factorization, HCF(38, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-107",
+   "q": "39 और 8 का LCM कितना है? / What is the LCM of 39 and 8?",
+   "options": [
+    "1 / 1",
+    "312 / 312",
+    "624 / 624",
+    "39 / 39"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(39, 8) = 312 है।\nUsing LCM × HCF = product, LCM(39, 8) = 312."
+  },
+  {
+   "id": "C10MAT-01-108",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #108) / Which of the following is an irrational number? (Q#108)",
+   "options": [
+    "√1600 / √1600",
+    "40/9 / 40/9",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-109",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-110",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-111",
+   "q": "43 और 12 का HCF कितना है? / What is the HCF of 43 and 12?",
+   "options": [
+    "1 / 1",
+    "516 / 516",
+    "55 / 55",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(43, 12) = 1 है।\nBy prime factorization, HCF(43, 12) = 1."
+  },
+  {
+   "id": "C10MAT-01-112",
+   "q": "44 और 13 का LCM कितना है? / What is the LCM of 44 and 13?",
+   "options": [
+    "1 / 1",
+    "572 / 572",
+    "1144 / 1144",
+    "44 / 44"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(44, 13) = 572 है।\nUsing LCM × HCF = product, LCM(44, 13) = 572."
+  },
+  {
+   "id": "C10MAT-01-113",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #113) / Which of the following is an irrational number? (Q#113)",
+   "options": [
+    "√2025 / √2025",
+    "45/14 / 45/14",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-114",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-115",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-116",
+   "q": "48 और 17 का HCF कितना है? / What is the HCF of 48 and 17?",
+   "options": [
+    "1 / 1",
+    "816 / 816",
+    "65 / 65",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(48, 17) = 1 है।\nBy prime factorization, HCF(48, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-117",
+   "q": "49 और 18 का LCM कितना है? / What is the LCM of 49 and 18?",
+   "options": [
+    "1 / 1",
+    "882 / 882",
+    "1764 / 1764",
+    "49 / 49"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(49, 18) = 882 है।\nUsing LCM × HCF = product, LCM(49, 18) = 882."
+  },
+  {
+   "id": "C10MAT-01-118",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #118) / Which of the following is an irrational number? (Q#118)",
+   "options": [
+    "√2500 / √2500",
+    "50/19 / 50/19",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-119",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-120",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-121",
+   "q": "13 और 7 का HCF कितना है? / What is the HCF of 13 and 7?",
+   "options": [
+    "1 / 1",
+    "91 / 91",
+    "20 / 20",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 7) = 1 है।\nBy prime factorization, HCF(13, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-122",
+   "q": "14 और 8 का LCM कितना है? / What is the LCM of 14 and 8?",
+   "options": [
+    "2 / 2",
+    "56 / 56",
+    "112 / 112",
+    "14 / 14"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 8) = 56 है।\nUsing LCM × HCF = product, LCM(14, 8) = 56."
+  },
+  {
+   "id": "C10MAT-01-123",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #123) / Which of the following is an irrational number? (Q#123)",
+   "options": [
+    "√225 / √225",
+    "15/9 / 15/9",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-124",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-125",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-126",
+   "q": "18 और 12 का HCF कितना है? / What is the HCF of 18 and 12?",
+   "options": [
+    "6 / 6",
+    "36 / 36",
+    "30 / 30",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 12) = 6 है।\nBy prime factorization, HCF(18, 12) = 6."
+  },
+  {
+   "id": "C10MAT-01-127",
+   "q": "19 और 13 का LCM कितना है? / What is the LCM of 19 and 13?",
+   "options": [
+    "1 / 1",
+    "247 / 247",
+    "494 / 494",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 13) = 247 है।\nUsing LCM × HCF = product, LCM(19, 13) = 247."
+  },
+  {
+   "id": "C10MAT-01-128",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #128) / Which of the following is an irrational number? (Q#128)",
+   "options": [
+    "√400 / √400",
+    "20/14 / 20/14",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-129",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-130",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-131",
+   "q": "23 और 17 का HCF कितना है? / What is the HCF of 23 and 17?",
+   "options": [
+    "1 / 1",
+    "391 / 391",
+    "40 / 40",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 17) = 1 है।\nBy prime factorization, HCF(23, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-132",
+   "q": "24 और 18 का LCM कितना है? / What is the LCM of 24 and 18?",
+   "options": [
+    "6 / 6",
+    "72 / 72",
+    "432 / 432",
+    "24 / 24"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 18) = 72 है।\nUsing LCM × HCF = product, LCM(24, 18) = 72."
+  },
+  {
+   "id": "C10MAT-01-133",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #133) / Which of the following is an irrational number? (Q#133)",
+   "options": [
+    "√625 / √625",
+    "25/19 / 25/19",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-134",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-135",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-136",
+   "q": "28 और 7 का HCF कितना है? / What is the HCF of 28 and 7?",
+   "options": [
+    "7 / 7",
+    "28 / 28",
+    "35 / 35",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 7) = 7 है।\nBy prime factorization, HCF(28, 7) = 7."
+  },
+  {
+   "id": "C10MAT-01-137",
+   "q": "29 और 8 का LCM कितना है? / What is the LCM of 29 and 8?",
+   "options": [
+    "1 / 1",
+    "232 / 232",
+    "464 / 464",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 8) = 232 है।\nUsing LCM × HCF = product, LCM(29, 8) = 232."
+  },
+  {
+   "id": "C10MAT-01-138",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #138) / Which of the following is an irrational number? (Q#138)",
+   "options": [
+    "√900 / √900",
+    "30/9 / 30/9",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-139",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-140",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-141",
+   "q": "33 और 12 का HCF कितना है? / What is the HCF of 33 and 12?",
+   "options": [
+    "3 / 3",
+    "132 / 132",
+    "45 / 45",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(33, 12) = 3 है।\nBy prime factorization, HCF(33, 12) = 3."
+  },
+  {
+   "id": "C10MAT-01-142",
+   "q": "34 और 13 का LCM कितना है? / What is the LCM of 34 and 13?",
+   "options": [
+    "1 / 1",
+    "442 / 442",
+    "884 / 884",
+    "34 / 34"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(34, 13) = 442 है।\nUsing LCM × HCF = product, LCM(34, 13) = 442."
+  },
+  {
+   "id": "C10MAT-01-143",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #143) / Which of the following is an irrational number? (Q#143)",
+   "options": [
+    "√1225 / √1225",
+    "35/14 / 35/14",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-144",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-145",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-146",
+   "q": "38 और 17 का HCF कितना है? / What is the HCF of 38 and 17?",
+   "options": [
+    "1 / 1",
+    "646 / 646",
+    "55 / 55",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(38, 17) = 1 है।\nBy prime factorization, HCF(38, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-147",
+   "q": "39 और 18 का LCM कितना है? / What is the LCM of 39 and 18?",
+   "options": [
+    "3 / 3",
+    "234 / 234",
+    "702 / 702",
+    "39 / 39"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(39, 18) = 234 है।\nUsing LCM × HCF = product, LCM(39, 18) = 234."
+  },
+  {
+   "id": "C10MAT-01-148",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #148) / Which of the following is an irrational number? (Q#148)",
+   "options": [
+    "√1600 / √1600",
+    "40/19 / 40/19",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-149",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-150",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-151",
+   "q": "43 और 7 का HCF कितना है? / What is the HCF of 43 and 7?",
+   "options": [
+    "1 / 1",
+    "301 / 301",
+    "50 / 50",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(43, 7) = 1 है।\nBy prime factorization, HCF(43, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-152",
+   "q": "44 और 8 का LCM कितना है? / What is the LCM of 44 and 8?",
+   "options": [
+    "4 / 4",
+    "88 / 88",
+    "352 / 352",
+    "44 / 44"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(44, 8) = 88 है।\nUsing LCM × HCF = product, LCM(44, 8) = 88."
+  },
+  {
+   "id": "C10MAT-01-153",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #153) / Which of the following is an irrational number? (Q#153)",
+   "options": [
+    "√2025 / √2025",
+    "45/9 / 45/9",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-154",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-155",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-156",
+   "q": "48 और 12 का HCF कितना है? / What is the HCF of 48 and 12?",
+   "options": [
+    "12 / 12",
+    "48 / 48",
+    "60 / 60",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(48, 12) = 12 है।\nBy prime factorization, HCF(48, 12) = 12."
+  },
+  {
+   "id": "C10MAT-01-157",
+   "q": "49 और 13 का LCM कितना है? / What is the LCM of 49 and 13?",
+   "options": [
+    "1 / 1",
+    "637 / 637",
+    "1274 / 1274",
+    "49 / 49"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(49, 13) = 637 है।\nUsing LCM × HCF = product, LCM(49, 13) = 637."
+  },
+  {
+   "id": "C10MAT-01-158",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #158) / Which of the following is an irrational number? (Q#158)",
+   "options": [
+    "√2500 / √2500",
+    "50/14 / 50/14",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-159",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-160",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-161",
+   "q": "13 और 17 का HCF कितना है? / What is the HCF of 13 and 17?",
+   "options": [
+    "1 / 1",
+    "221 / 221",
+    "30 / 30",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 17) = 1 है।\nBy prime factorization, HCF(13, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-162",
+   "q": "14 और 18 का LCM कितना है? / What is the LCM of 14 and 18?",
+   "options": [
+    "2 / 2",
+    "126 / 126",
+    "252 / 252",
+    "18 / 18"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 18) = 126 है।\nUsing LCM × HCF = product, LCM(14, 18) = 126."
+  },
+  {
+   "id": "C10MAT-01-163",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #163) / Which of the following is an irrational number? (Q#163)",
+   "options": [
+    "√225 / √225",
+    "15/19 / 15/19",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-164",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-165",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-166",
+   "q": "18 और 7 का HCF कितना है? / What is the HCF of 18 and 7?",
+   "options": [
+    "1 / 1",
+    "126 / 126",
+    "25 / 25",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 7) = 1 है।\nBy prime factorization, HCF(18, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-167",
+   "q": "19 और 8 का LCM कितना है? / What is the LCM of 19 and 8?",
+   "options": [
+    "1 / 1",
+    "152 / 152",
+    "304 / 304",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 8) = 152 है।\nUsing LCM × HCF = product, LCM(19, 8) = 152."
+  },
+  {
+   "id": "C10MAT-01-168",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #168) / Which of the following is an irrational number? (Q#168)",
+   "options": [
+    "√400 / √400",
+    "20/9 / 20/9",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-169",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-170",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-171",
+   "q": "23 और 12 का HCF कितना है? / What is the HCF of 23 and 12?",
+   "options": [
+    "1 / 1",
+    "276 / 276",
+    "35 / 35",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 12) = 1 है।\nBy prime factorization, HCF(23, 12) = 1."
+  },
+  {
+   "id": "C10MAT-01-172",
+   "q": "24 और 13 का LCM कितना है? / What is the LCM of 24 and 13?",
+   "options": [
+    "1 / 1",
+    "312 / 312",
+    "624 / 624",
+    "24 / 24"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 13) = 312 है।\nUsing LCM × HCF = product, LCM(24, 13) = 312."
+  },
+  {
+   "id": "C10MAT-01-173",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #173) / Which of the following is an irrational number? (Q#173)",
+   "options": [
+    "√625 / √625",
+    "25/14 / 25/14",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-174",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-175",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-176",
+   "q": "28 और 17 का HCF कितना है? / What is the HCF of 28 and 17?",
+   "options": [
+    "1 / 1",
+    "476 / 476",
+    "45 / 45",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 17) = 1 है।\nBy prime factorization, HCF(28, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-177",
+   "q": "29 और 18 का LCM कितना है? / What is the LCM of 29 and 18?",
+   "options": [
+    "1 / 1",
+    "522 / 522",
+    "1044 / 1044",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 18) = 522 है।\nUsing LCM × HCF = product, LCM(29, 18) = 522."
+  },
+  {
+   "id": "C10MAT-01-178",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #178) / Which of the following is an irrational number? (Q#178)",
+   "options": [
+    "√900 / √900",
+    "30/19 / 30/19",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-179",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-180",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-181",
+   "q": "33 और 7 का HCF कितना है? / What is the HCF of 33 and 7?",
+   "options": [
+    "1 / 1",
+    "231 / 231",
+    "40 / 40",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(33, 7) = 1 है।\nBy prime factorization, HCF(33, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-182",
+   "q": "34 और 8 का LCM कितना है? / What is the LCM of 34 and 8?",
+   "options": [
+    "2 / 2",
+    "136 / 136",
+    "272 / 272",
+    "34 / 34"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(34, 8) = 136 है।\nUsing LCM × HCF = product, LCM(34, 8) = 136."
+  },
+  {
+   "id": "C10MAT-01-183",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #183) / Which of the following is an irrational number? (Q#183)",
+   "options": [
+    "√1225 / √1225",
+    "35/9 / 35/9",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-184",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-185",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-186",
+   "q": "38 और 12 का HCF कितना है? / What is the HCF of 38 and 12?",
+   "options": [
+    "2 / 2",
+    "228 / 228",
+    "50 / 50",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(38, 12) = 2 है।\nBy prime factorization, HCF(38, 12) = 2."
+  },
+  {
+   "id": "C10MAT-01-187",
+   "q": "39 और 13 का LCM कितना है? / What is the LCM of 39 and 13?",
+   "options": [
+    "13 / 13",
+    "39 / 39",
+    "507 / 507",
+    "78 / 78"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(39, 13) = 39 है।\nUsing LCM × HCF = product, LCM(39, 13) = 39."
+  },
+  {
+   "id": "C10MAT-01-188",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #188) / Which of the following is an irrational number? (Q#188)",
+   "options": [
+    "√1600 / √1600",
+    "40/14 / 40/14",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-189",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-190",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-191",
+   "q": "43 और 17 का HCF कितना है? / What is the HCF of 43 and 17?",
+   "options": [
+    "1 / 1",
+    "731 / 731",
+    "60 / 60",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(43, 17) = 1 है।\nBy prime factorization, HCF(43, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-192",
+   "q": "44 और 18 का LCM कितना है? / What is the LCM of 44 and 18?",
+   "options": [
+    "2 / 2",
+    "396 / 396",
+    "792 / 792",
+    "44 / 44"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(44, 18) = 396 है।\nUsing LCM × HCF = product, LCM(44, 18) = 396."
+  },
+  {
+   "id": "C10MAT-01-193",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #193) / Which of the following is an irrational number? (Q#193)",
+   "options": [
+    "√2025 / √2025",
+    "45/19 / 45/19",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-194",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-195",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-196",
+   "q": "48 और 7 का HCF कितना है? / What is the HCF of 48 and 7?",
+   "options": [
+    "1 / 1",
+    "336 / 336",
+    "55 / 55",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(48, 7) = 1 है।\nBy prime factorization, HCF(48, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-197",
+   "q": "49 और 8 का LCM कितना है? / What is the LCM of 49 and 8?",
+   "options": [
+    "1 / 1",
+    "392 / 392",
+    "784 / 784",
+    "49 / 49"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(49, 8) = 392 है।\nUsing LCM × HCF = product, LCM(49, 8) = 392."
+  },
+  {
+   "id": "C10MAT-01-198",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #198) / Which of the following is an irrational number? (Q#198)",
+   "options": [
+    "√2500 / √2500",
+    "50/9 / 50/9",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-199",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-200",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-201",
+   "q": "13 और 12 का HCF कितना है? / What is the HCF of 13 and 12?",
+   "options": [
+    "1 / 1",
+    "156 / 156",
+    "25 / 25",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 12) = 1 है।\nBy prime factorization, HCF(13, 12) = 1."
+  },
+  {
+   "id": "C10MAT-01-202",
+   "q": "14 और 13 का LCM कितना है? / What is the LCM of 14 and 13?",
+   "options": [
+    "1 / 1",
+    "182 / 182",
+    "364 / 364",
+    "14 / 14"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 13) = 182 है।\nUsing LCM × HCF = product, LCM(14, 13) = 182."
+  },
+  {
+   "id": "C10MAT-01-203",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #203) / Which of the following is an irrational number? (Q#203)",
+   "options": [
+    "√225 / √225",
+    "15/14 / 15/14",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-204",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-205",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-206",
+   "q": "18 और 17 का HCF कितना है? / What is the HCF of 18 and 17?",
+   "options": [
+    "1 / 1",
+    "306 / 306",
+    "35 / 35",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 17) = 1 है।\nBy prime factorization, HCF(18, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-207",
+   "q": "19 और 18 का LCM कितना है? / What is the LCM of 19 and 18?",
+   "options": [
+    "1 / 1",
+    "342 / 342",
+    "684 / 684",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 18) = 342 है।\nUsing LCM × HCF = product, LCM(19, 18) = 342."
+  },
+  {
+   "id": "C10MAT-01-208",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #208) / Which of the following is an irrational number? (Q#208)",
+   "options": [
+    "√400 / √400",
+    "20/19 / 20/19",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-209",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-210",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-211",
+   "q": "23 और 7 का HCF कितना है? / What is the HCF of 23 and 7?",
+   "options": [
+    "1 / 1",
+    "161 / 161",
+    "30 / 30",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 7) = 1 है।\nBy prime factorization, HCF(23, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-212",
+   "q": "24 और 8 का LCM कितना है? / What is the LCM of 24 and 8?",
+   "options": [
+    "8 / 8",
+    "24 / 24",
+    "192 / 192",
+    "48 / 48"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 8) = 24 है।\nUsing LCM × HCF = product, LCM(24, 8) = 24."
+  },
+  {
+   "id": "C10MAT-01-213",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #213) / Which of the following is an irrational number? (Q#213)",
+   "options": [
+    "√625 / √625",
+    "25/9 / 25/9",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-214",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-215",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-216",
+   "q": "28 और 12 का HCF कितना है? / What is the HCF of 28 and 12?",
+   "options": [
+    "4 / 4",
+    "84 / 84",
+    "40 / 40",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 12) = 4 है।\nBy prime factorization, HCF(28, 12) = 4."
+  },
+  {
+   "id": "C10MAT-01-217",
+   "q": "29 और 13 का LCM कितना है? / What is the LCM of 29 and 13?",
+   "options": [
+    "1 / 1",
+    "377 / 377",
+    "754 / 754",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 13) = 377 है।\nUsing LCM × HCF = product, LCM(29, 13) = 377."
+  },
+  {
+   "id": "C10MAT-01-218",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #218) / Which of the following is an irrational number? (Q#218)",
+   "options": [
+    "√900 / √900",
+    "30/14 / 30/14",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-219",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-220",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-221",
+   "q": "33 और 17 का HCF कितना है? / What is the HCF of 33 and 17?",
+   "options": [
+    "1 / 1",
+    "561 / 561",
+    "50 / 50",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(33, 17) = 1 है।\nBy prime factorization, HCF(33, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-222",
+   "q": "34 और 18 का LCM कितना है? / What is the LCM of 34 and 18?",
+   "options": [
+    "2 / 2",
+    "306 / 306",
+    "612 / 612",
+    "34 / 34"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(34, 18) = 306 है।\nUsing LCM × HCF = product, LCM(34, 18) = 306."
+  },
+  {
+   "id": "C10MAT-01-223",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #223) / Which of the following is an irrational number? (Q#223)",
+   "options": [
+    "√1225 / √1225",
+    "35/19 / 35/19",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-224",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-225",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-226",
+   "q": "38 और 7 का HCF कितना है? / What is the HCF of 38 and 7?",
+   "options": [
+    "1 / 1",
+    "266 / 266",
+    "45 / 45",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(38, 7) = 1 है।\nBy prime factorization, HCF(38, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-227",
+   "q": "39 और 8 का LCM कितना है? / What is the LCM of 39 and 8?",
+   "options": [
+    "1 / 1",
+    "312 / 312",
+    "624 / 624",
+    "39 / 39"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(39, 8) = 312 है।\nUsing LCM × HCF = product, LCM(39, 8) = 312."
+  },
+  {
+   "id": "C10MAT-01-228",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #228) / Which of the following is an irrational number? (Q#228)",
+   "options": [
+    "√1600 / √1600",
+    "40/9 / 40/9",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-229",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-230",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-231",
+   "q": "43 और 12 का HCF कितना है? / What is the HCF of 43 and 12?",
+   "options": [
+    "1 / 1",
+    "516 / 516",
+    "55 / 55",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(43, 12) = 1 है।\nBy prime factorization, HCF(43, 12) = 1."
+  },
+  {
+   "id": "C10MAT-01-232",
+   "q": "44 और 13 का LCM कितना है? / What is the LCM of 44 and 13?",
+   "options": [
+    "1 / 1",
+    "572 / 572",
+    "1144 / 1144",
+    "44 / 44"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(44, 13) = 572 है।\nUsing LCM × HCF = product, LCM(44, 13) = 572."
+  },
+  {
+   "id": "C10MAT-01-233",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #233) / Which of the following is an irrational number? (Q#233)",
+   "options": [
+    "√2025 / √2025",
+    "45/14 / 45/14",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-234",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-235",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-236",
+   "q": "48 और 17 का HCF कितना है? / What is the HCF of 48 and 17?",
+   "options": [
+    "1 / 1",
+    "816 / 816",
+    "65 / 65",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(48, 17) = 1 है।\nBy prime factorization, HCF(48, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-237",
+   "q": "49 और 18 का LCM कितना है? / What is the LCM of 49 and 18?",
+   "options": [
+    "1 / 1",
+    "882 / 882",
+    "1764 / 1764",
+    "49 / 49"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(49, 18) = 882 है।\nUsing LCM × HCF = product, LCM(49, 18) = 882."
+  },
+  {
+   "id": "C10MAT-01-238",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #238) / Which of the following is an irrational number? (Q#238)",
+   "options": [
+    "√2500 / √2500",
+    "50/19 / 50/19",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-239",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-240",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-241",
+   "q": "13 और 7 का HCF कितना है? / What is the HCF of 13 and 7?",
+   "options": [
+    "1 / 1",
+    "91 / 91",
+    "20 / 20",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 7) = 1 है।\nBy prime factorization, HCF(13, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-242",
+   "q": "14 और 8 का LCM कितना है? / What is the LCM of 14 and 8?",
+   "options": [
+    "2 / 2",
+    "56 / 56",
+    "112 / 112",
+    "14 / 14"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 8) = 56 है।\nUsing LCM × HCF = product, LCM(14, 8) = 56."
+  },
+  {
+   "id": "C10MAT-01-243",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #243) / Which of the following is an irrational number? (Q#243)",
+   "options": [
+    "√225 / √225",
+    "15/9 / 15/9",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-244",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-245",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-246",
+   "q": "18 और 12 का HCF कितना है? / What is the HCF of 18 and 12?",
+   "options": [
+    "6 / 6",
+    "36 / 36",
+    "30 / 30",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 12) = 6 है।\nBy prime factorization, HCF(18, 12) = 6."
+  },
+  {
+   "id": "C10MAT-01-247",
+   "q": "19 और 13 का LCM कितना है? / What is the LCM of 19 and 13?",
+   "options": [
+    "1 / 1",
+    "247 / 247",
+    "494 / 494",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 13) = 247 है।\nUsing LCM × HCF = product, LCM(19, 13) = 247."
+  },
+  {
+   "id": "C10MAT-01-248",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #248) / Which of the following is an irrational number? (Q#248)",
+   "options": [
+    "√400 / √400",
+    "20/14 / 20/14",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-249",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-250",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-251",
+   "q": "23 और 17 का HCF कितना है? / What is the HCF of 23 and 17?",
+   "options": [
+    "1 / 1",
+    "391 / 391",
+    "40 / 40",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 17) = 1 है।\nBy prime factorization, HCF(23, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-252",
+   "q": "24 और 18 का LCM कितना है? / What is the LCM of 24 and 18?",
+   "options": [
+    "6 / 6",
+    "72 / 72",
+    "432 / 432",
+    "24 / 24"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 18) = 72 है।\nUsing LCM × HCF = product, LCM(24, 18) = 72."
+  },
+  {
+   "id": "C10MAT-01-253",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #253) / Which of the following is an irrational number? (Q#253)",
+   "options": [
+    "√625 / √625",
+    "25/19 / 25/19",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-254",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-255",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-256",
+   "q": "28 और 7 का HCF कितना है? / What is the HCF of 28 and 7?",
+   "options": [
+    "7 / 7",
+    "28 / 28",
+    "35 / 35",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 7) = 7 है।\nBy prime factorization, HCF(28, 7) = 7."
+  },
+  {
+   "id": "C10MAT-01-257",
+   "q": "29 और 8 का LCM कितना है? / What is the LCM of 29 and 8?",
+   "options": [
+    "1 / 1",
+    "232 / 232",
+    "464 / 464",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 8) = 232 है।\nUsing LCM × HCF = product, LCM(29, 8) = 232."
+  },
+  {
+   "id": "C10MAT-01-258",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #258) / Which of the following is an irrational number? (Q#258)",
+   "options": [
+    "√900 / √900",
+    "30/9 / 30/9",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-259",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-260",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-261",
+   "q": "33 और 12 का HCF कितना है? / What is the HCF of 33 and 12?",
+   "options": [
+    "3 / 3",
+    "132 / 132",
+    "45 / 45",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(33, 12) = 3 है।\nBy prime factorization, HCF(33, 12) = 3."
+  },
+  {
+   "id": "C10MAT-01-262",
+   "q": "34 और 13 का LCM कितना है? / What is the LCM of 34 and 13?",
+   "options": [
+    "1 / 1",
+    "442 / 442",
+    "884 / 884",
+    "34 / 34"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(34, 13) = 442 है।\nUsing LCM × HCF = product, LCM(34, 13) = 442."
+  },
+  {
+   "id": "C10MAT-01-263",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #263) / Which of the following is an irrational number? (Q#263)",
+   "options": [
+    "√1225 / √1225",
+    "35/14 / 35/14",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-264",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-265",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-266",
+   "q": "38 और 17 का HCF कितना है? / What is the HCF of 38 and 17?",
+   "options": [
+    "1 / 1",
+    "646 / 646",
+    "55 / 55",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(38, 17) = 1 है।\nBy prime factorization, HCF(38, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-267",
+   "q": "39 और 18 का LCM कितना है? / What is the LCM of 39 and 18?",
+   "options": [
+    "3 / 3",
+    "234 / 234",
+    "702 / 702",
+    "39 / 39"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(39, 18) = 234 है।\nUsing LCM × HCF = product, LCM(39, 18) = 234."
+  },
+  {
+   "id": "C10MAT-01-268",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #268) / Which of the following is an irrational number? (Q#268)",
+   "options": [
+    "√1600 / √1600",
+    "40/19 / 40/19",
+    "√7 / √7",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-269",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-270",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-271",
+   "q": "43 और 7 का HCF कितना है? / What is the HCF of 43 and 7?",
+   "options": [
+    "1 / 1",
+    "301 / 301",
+    "50 / 50",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(43, 7) = 1 है।\nBy prime factorization, HCF(43, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-272",
+   "q": "44 और 8 का LCM कितना है? / What is the LCM of 44 and 8?",
+   "options": [
+    "4 / 4",
+    "88 / 88",
+    "352 / 352",
+    "44 / 44"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(44, 8) = 88 है।\nUsing LCM × HCF = product, LCM(44, 8) = 88."
+  },
+  {
+   "id": "C10MAT-01-273",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #273) / Which of the following is an irrational number? (Q#273)",
+   "options": [
+    "√2025 / √2025",
+    "45/9 / 45/9",
+    "√3 / √3",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-274",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-275",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-276",
+   "q": "48 और 12 का HCF कितना है? / What is the HCF of 48 and 12?",
+   "options": [
+    "12 / 12",
+    "48 / 48",
+    "60 / 60",
+    "1 / 1"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(48, 12) = 12 है।\nBy prime factorization, HCF(48, 12) = 12."
+  },
+  {
+   "id": "C10MAT-01-277",
+   "q": "49 और 13 का LCM कितना है? / What is the LCM of 49 and 13?",
+   "options": [
+    "1 / 1",
+    "637 / 637",
+    "1274 / 1274",
+    "49 / 49"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(49, 13) = 637 है।\nUsing LCM × HCF = product, LCM(49, 13) = 637."
+  },
+  {
+   "id": "C10MAT-01-278",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #278) / Which of the following is an irrational number? (Q#278)",
+   "options": [
+    "√2500 / √2500",
+    "50/14 / 50/14",
+    "√13 / √13",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-279",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-280",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-281",
+   "q": "13 और 17 का HCF कितना है? / What is the HCF of 13 and 17?",
+   "options": [
+    "1 / 1",
+    "221 / 221",
+    "30 / 30",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(13, 17) = 1 है।\nBy prime factorization, HCF(13, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-282",
+   "q": "14 और 18 का LCM कितना है? / What is the LCM of 14 and 18?",
+   "options": [
+    "2 / 2",
+    "126 / 126",
+    "252 / 252",
+    "18 / 18"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(14, 18) = 126 है।\nUsing LCM × HCF = product, LCM(14, 18) = 126."
+  },
+  {
+   "id": "C10MAT-01-283",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #283) / Which of the following is an irrational number? (Q#283)",
+   "options": [
+    "√225 / √225",
+    "15/19 / 15/19",
+    "√9 / √9",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-284",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-285",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-286",
+   "q": "18 और 7 का HCF कितना है? / What is the HCF of 18 and 7?",
+   "options": [
+    "1 / 1",
+    "126 / 126",
+    "25 / 25",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(18, 7) = 1 है।\nBy prime factorization, HCF(18, 7) = 1."
+  },
+  {
+   "id": "C10MAT-01-287",
+   "q": "19 और 8 का LCM कितना है? / What is the LCM of 19 and 8?",
+   "options": [
+    "1 / 1",
+    "152 / 152",
+    "304 / 304",
+    "19 / 19"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(19, 8) = 152 है।\nUsing LCM × HCF = product, LCM(19, 8) = 152."
+  },
+  {
+   "id": "C10MAT-01-288",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #288) / Which of the following is an irrational number? (Q#288)",
+   "options": [
+    "√400 / √400",
+    "20/9 / 20/9",
+    "√5 / √5",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-289",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-290",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-291",
+   "q": "23 और 12 का HCF कितना है? / What is the HCF of 23 and 12?",
+   "options": [
+    "1 / 1",
+    "276 / 276",
+    "35 / 35",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(23, 12) = 1 है।\nBy prime factorization, HCF(23, 12) = 1."
+  },
+  {
+   "id": "C10MAT-01-292",
+   "q": "24 और 13 का LCM कितना है? / What is the LCM of 24 and 13?",
+   "options": [
+    "1 / 1",
+    "312 / 312",
+    "624 / 624",
+    "24 / 24"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(24, 13) = 312 है।\nUsing LCM × HCF = product, LCM(24, 13) = 312."
+  },
+  {
+   "id": "C10MAT-01-293",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #293) / Which of the following is an irrational number? (Q#293)",
+   "options": [
+    "√625 / √625",
+    "25/14 / 25/14",
+    "√15 / √15",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-294",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-295",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  },
+  {
+   "id": "C10MAT-01-296",
+   "q": "28 और 17 का HCF कितना है? / What is the HCF of 28 and 17?",
+   "options": [
+    "1 / 1",
+    "476 / 476",
+    "45 / 45",
+    "2 / 2"
+   ],
+   "answer": 0,
+   "explanation": "यूक्लिड विभाजन और अभाज्य गुणनखंड से HCF(28, 17) = 1 है।\nBy prime factorization, HCF(28, 17) = 1."
+  },
+  {
+   "id": "C10MAT-01-297",
+   "q": "29 और 18 का LCM कितना है? / What is the LCM of 29 and 18?",
+   "options": [
+    "1 / 1",
+    "522 / 522",
+    "1044 / 1044",
+    "29 / 29"
+   ],
+   "answer": 1,
+   "explanation": "LCM × HCF = गुणनफल के अनुसार LCM(29, 18) = 522 है।\nUsing LCM × HCF = product, LCM(29, 18) = 522."
+  },
+  {
+   "id": "C10MAT-01-298",
+   "q": "निम्नलिखित में से कौन-सी एक अपरिमेय संख्या है? (प्रश्न #298) / Which of the following is an irrational number? (Q#298)",
+   "options": [
+    "√900 / √900",
+    "30/19 / 30/19",
+    "√11 / √11",
+    "0.25 / 0.25"
+   ],
+   "answer": 2,
+   "explanation": "पूर्ण वर्ग न होने वाली संख्या का वर्गमूल अपरिमेय होता है।\nSquare root of a non-square integer is irrational."
+  },
+  {
+   "id": "C10MAT-01-299",
+   "q": "यूक्लिड विभाजन प्रमेयिका (a = bq + r) में r के लिए कौन-सा संबंध सत्य है? / For Euclid's division lemma (a = bq + r), which condition holds for r?",
+   "options": [
+    "0 ≤ r < b / 0 ≤ r < b",
+    "0 < r ≤ b / 0 < r ≤ b",
+    "r > b / r > b",
+    "r < 0 / r < 0"
+   ],
+   "answer": 0,
+   "explanation": "शेषफल r हमेशा 0 के बराबर या बड़ा और भाजक b से छोटा होता है।\nRemainder r satisfies 0 ≤ r < b."
+  },
+  {
+   "id": "C10MAT-01-300",
+   "q": "किसी धनात्मक पूर्णांक n के लिए 2n किस प्रकार की संख्या है? / For any positive integer n, what type of number is 2n?",
+   "options": [
+    "विषम / Odd",
+    "सम / Even",
+    "अभाज्य / Prime",
+    "अपरिमेय / Irrational"
+   ],
+   "answer": 1,
+   "explanation": "2 से विभाज्य कोई भी पूर्णांक सम संख्या होता है।\nAny integer divisible by 2 is even."
+  }
+ ]
+}

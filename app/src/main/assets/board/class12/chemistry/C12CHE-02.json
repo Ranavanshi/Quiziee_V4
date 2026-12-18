@@ -1,0 +1,3609 @@
+{
+  "chapter": 2,
+  "chapterName": "वैद्युतरसायन",
+  "chapterNameEn": "Electrochemistry",
+  "subject": "Chemistry",
+  "totalQuestions": 300,
+  "questions": [
+    {
+      "id": "C12CHE-02-001",
+      "q": "मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-002",
+      "q": "फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-003",
+      "q": "मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-004",
+      "q": "नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-005",
+      "q": "शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-006",
+      "q": "[सेट 2 / Set 2] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-007",
+      "q": "[सेट 2 / Set 2] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-008",
+      "q": "[सेट 2 / Set 2] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-009",
+      "q": "[सेट 2 / Set 2] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-010",
+      "q": "[सेट 2 / Set 2] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-011",
+      "q": "[सेट 3 / Set 3] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-012",
+      "q": "[सेट 3 / Set 3] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-013",
+      "q": "[सेट 3 / Set 3] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-014",
+      "q": "[सेट 3 / Set 3] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-015",
+      "q": "[सेट 3 / Set 3] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-016",
+      "q": "[सेट 4 / Set 4] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-017",
+      "q": "[सेट 4 / Set 4] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-018",
+      "q": "[सेट 4 / Set 4] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-019",
+      "q": "[सेट 4 / Set 4] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-020",
+      "q": "[सेट 4 / Set 4] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-021",
+      "q": "[सेट 5 / Set 5] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-022",
+      "q": "[सेट 5 / Set 5] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-023",
+      "q": "[सेट 5 / Set 5] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-024",
+      "q": "[सेट 5 / Set 5] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-025",
+      "q": "[सेट 5 / Set 5] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-026",
+      "q": "[सेट 6 / Set 6] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-027",
+      "q": "[सेट 6 / Set 6] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-028",
+      "q": "[सेट 6 / Set 6] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-029",
+      "q": "[सेट 6 / Set 6] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-030",
+      "q": "[सेट 6 / Set 6] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-031",
+      "q": "[सेट 7 / Set 7] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-032",
+      "q": "[सेट 7 / Set 7] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-033",
+      "q": "[सेट 7 / Set 7] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-034",
+      "q": "[सेट 7 / Set 7] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-035",
+      "q": "[सेट 7 / Set 7] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-036",
+      "q": "[सेट 8 / Set 8] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-037",
+      "q": "[सेट 8 / Set 8] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-038",
+      "q": "[सेट 8 / Set 8] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-039",
+      "q": "[सेट 8 / Set 8] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-040",
+      "q": "[सेट 8 / Set 8] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-041",
+      "q": "[सेट 9 / Set 9] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-042",
+      "q": "[सेट 9 / Set 9] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-043",
+      "q": "[सेट 9 / Set 9] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-044",
+      "q": "[सेट 9 / Set 9] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-045",
+      "q": "[सेट 9 / Set 9] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-046",
+      "q": "[सेट 10 / Set 10] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-047",
+      "q": "[सेट 10 / Set 10] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-048",
+      "q": "[सेट 10 / Set 10] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-049",
+      "q": "[सेट 10 / Set 10] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-050",
+      "q": "[सेट 10 / Set 10] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-051",
+      "q": "[सेट 11 / Set 11] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-052",
+      "q": "[सेट 11 / Set 11] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-053",
+      "q": "[सेट 11 / Set 11] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-054",
+      "q": "[सेट 11 / Set 11] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-055",
+      "q": "[सेट 11 / Set 11] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-056",
+      "q": "[सेट 12 / Set 12] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-057",
+      "q": "[सेट 12 / Set 12] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-058",
+      "q": "[सेट 12 / Set 12] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-059",
+      "q": "[सेट 12 / Set 12] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-060",
+      "q": "[सेट 12 / Set 12] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-061",
+      "q": "[सेट 13 / Set 13] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-062",
+      "q": "[सेट 13 / Set 13] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-063",
+      "q": "[सेट 13 / Set 13] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-064",
+      "q": "[सेट 13 / Set 13] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-065",
+      "q": "[सेट 13 / Set 13] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-066",
+      "q": "[सेट 14 / Set 14] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-067",
+      "q": "[सेट 14 / Set 14] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-068",
+      "q": "[सेट 14 / Set 14] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-069",
+      "q": "[सेट 14 / Set 14] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-070",
+      "q": "[सेट 14 / Set 14] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-071",
+      "q": "[सेट 15 / Set 15] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-072",
+      "q": "[सेट 15 / Set 15] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-073",
+      "q": "[सेट 15 / Set 15] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-074",
+      "q": "[सेट 15 / Set 15] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-075",
+      "q": "[सेट 15 / Set 15] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-076",
+      "q": "[सेट 16 / Set 16] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-077",
+      "q": "[सेट 16 / Set 16] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-078",
+      "q": "[सेट 16 / Set 16] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-079",
+      "q": "[सेट 16 / Set 16] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-080",
+      "q": "[सेट 16 / Set 16] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-081",
+      "q": "[सेट 17 / Set 17] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-082",
+      "q": "[सेट 17 / Set 17] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-083",
+      "q": "[सेट 17 / Set 17] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-084",
+      "q": "[सेट 17 / Set 17] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-085",
+      "q": "[सेट 17 / Set 17] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-086",
+      "q": "[सेट 18 / Set 18] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-087",
+      "q": "[सेट 18 / Set 18] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-088",
+      "q": "[सेट 18 / Set 18] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-089",
+      "q": "[सेट 18 / Set 18] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-090",
+      "q": "[सेट 18 / Set 18] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-091",
+      "q": "[सेट 19 / Set 19] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-092",
+      "q": "[सेट 19 / Set 19] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-093",
+      "q": "[सेट 19 / Set 19] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-094",
+      "q": "[सेट 19 / Set 19] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-095",
+      "q": "[सेट 19 / Set 19] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-096",
+      "q": "[सेट 20 / Set 20] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-097",
+      "q": "[सेट 20 / Set 20] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-098",
+      "q": "[सेट 20 / Set 20] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-099",
+      "q": "[सेट 20 / Set 20] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-100",
+      "q": "[सेट 20 / Set 20] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-101",
+      "q": "[सेट 21 / Set 21] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-102",
+      "q": "[सेट 21 / Set 21] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-103",
+      "q": "[सेट 21 / Set 21] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-104",
+      "q": "[सेट 21 / Set 21] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-105",
+      "q": "[सेट 21 / Set 21] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-106",
+      "q": "[सेट 22 / Set 22] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-107",
+      "q": "[सेट 22 / Set 22] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-108",
+      "q": "[सेट 22 / Set 22] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-109",
+      "q": "[सेट 22 / Set 22] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-110",
+      "q": "[सेट 22 / Set 22] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-111",
+      "q": "[सेट 23 / Set 23] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-112",
+      "q": "[सेट 23 / Set 23] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-113",
+      "q": "[सेट 23 / Set 23] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-114",
+      "q": "[सेट 23 / Set 23] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-115",
+      "q": "[सेट 23 / Set 23] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-116",
+      "q": "[सेट 24 / Set 24] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-117",
+      "q": "[सेट 24 / Set 24] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-118",
+      "q": "[सेट 24 / Set 24] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-119",
+      "q": "[सेट 24 / Set 24] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-120",
+      "q": "[सेट 24 / Set 24] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-121",
+      "q": "[सेट 25 / Set 25] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-122",
+      "q": "[सेट 25 / Set 25] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-123",
+      "q": "[सेट 25 / Set 25] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-124",
+      "q": "[सेट 25 / Set 25] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-125",
+      "q": "[सेट 25 / Set 25] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-126",
+      "q": "[सेट 26 / Set 26] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-127",
+      "q": "[सेट 26 / Set 26] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-128",
+      "q": "[सेट 26 / Set 26] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-129",
+      "q": "[सेट 26 / Set 26] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-130",
+      "q": "[सेट 26 / Set 26] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-131",
+      "q": "[सेट 27 / Set 27] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-132",
+      "q": "[सेट 27 / Set 27] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-133",
+      "q": "[सेट 27 / Set 27] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-134",
+      "q": "[सेट 27 / Set 27] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-135",
+      "q": "[सेट 27 / Set 27] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-136",
+      "q": "[सेट 28 / Set 28] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-137",
+      "q": "[सेट 28 / Set 28] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-138",
+      "q": "[सेट 28 / Set 28] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-139",
+      "q": "[सेट 28 / Set 28] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-140",
+      "q": "[सेट 28 / Set 28] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-141",
+      "q": "[सेट 29 / Set 29] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-142",
+      "q": "[सेट 29 / Set 29] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-143",
+      "q": "[सेट 29 / Set 29] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-144",
+      "q": "[सेट 29 / Set 29] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-145",
+      "q": "[सेट 29 / Set 29] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-146",
+      "q": "[सेट 30 / Set 30] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-147",
+      "q": "[सेट 30 / Set 30] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-148",
+      "q": "[सेट 30 / Set 30] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-149",
+      "q": "[सेट 30 / Set 30] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-150",
+      "q": "[सेट 30 / Set 30] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-151",
+      "q": "[सेट 31 / Set 31] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-152",
+      "q": "[सेट 31 / Set 31] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-153",
+      "q": "[सेट 31 / Set 31] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-154",
+      "q": "[सेट 31 / Set 31] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-155",
+      "q": "[सेट 31 / Set 31] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-156",
+      "q": "[सेट 32 / Set 32] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-157",
+      "q": "[सेट 32 / Set 32] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-158",
+      "q": "[सेट 32 / Set 32] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-159",
+      "q": "[सेट 32 / Set 32] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-160",
+      "q": "[सेट 32 / Set 32] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-161",
+      "q": "[सेट 33 / Set 33] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-162",
+      "q": "[सेट 33 / Set 33] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-163",
+      "q": "[सेट 33 / Set 33] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-164",
+      "q": "[सेट 33 / Set 33] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-165",
+      "q": "[सेट 33 / Set 33] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-166",
+      "q": "[सेट 34 / Set 34] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-167",
+      "q": "[सेट 34 / Set 34] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-168",
+      "q": "[सेट 34 / Set 34] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-169",
+      "q": "[सेट 34 / Set 34] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-170",
+      "q": "[सेट 34 / Set 34] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-171",
+      "q": "[सेट 35 / Set 35] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-172",
+      "q": "[सेट 35 / Set 35] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-173",
+      "q": "[सेट 35 / Set 35] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-174",
+      "q": "[सेट 35 / Set 35] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-175",
+      "q": "[सेट 35 / Set 35] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-176",
+      "q": "[सेट 36 / Set 36] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-177",
+      "q": "[सेट 36 / Set 36] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-178",
+      "q": "[सेट 36 / Set 36] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-179",
+      "q": "[सेट 36 / Set 36] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-180",
+      "q": "[सेट 36 / Set 36] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-181",
+      "q": "[सेट 37 / Set 37] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-182",
+      "q": "[सेट 37 / Set 37] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-183",
+      "q": "[सेट 37 / Set 37] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-184",
+      "q": "[सेट 37 / Set 37] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-185",
+      "q": "[सेट 37 / Set 37] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-186",
+      "q": "[सेट 38 / Set 38] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-187",
+      "q": "[सेट 38 / Set 38] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-188",
+      "q": "[सेट 38 / Set 38] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-189",
+      "q": "[सेट 38 / Set 38] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-190",
+      "q": "[सेट 38 / Set 38] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-191",
+      "q": "[सेट 39 / Set 39] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-192",
+      "q": "[सेट 39 / Set 39] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-193",
+      "q": "[सेट 39 / Set 39] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-194",
+      "q": "[सेट 39 / Set 39] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-195",
+      "q": "[सेट 39 / Set 39] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-196",
+      "q": "[सेट 40 / Set 40] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-197",
+      "q": "[सेट 40 / Set 40] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-198",
+      "q": "[सेट 40 / Set 40] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-199",
+      "q": "[सेट 40 / Set 40] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-200",
+      "q": "[सेट 40 / Set 40] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-201",
+      "q": "[सेट 41 / Set 41] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-202",
+      "q": "[सेट 41 / Set 41] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-203",
+      "q": "[सेट 41 / Set 41] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-204",
+      "q": "[सेट 41 / Set 41] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-205",
+      "q": "[सेट 41 / Set 41] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-206",
+      "q": "[सेट 42 / Set 42] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-207",
+      "q": "[सेट 42 / Set 42] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-208",
+      "q": "[सेट 42 / Set 42] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-209",
+      "q": "[सेट 42 / Set 42] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-210",
+      "q": "[सेट 42 / Set 42] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-211",
+      "q": "[सेट 43 / Set 43] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-212",
+      "q": "[सेट 43 / Set 43] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-213",
+      "q": "[सेट 43 / Set 43] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-214",
+      "q": "[सेट 43 / Set 43] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-215",
+      "q": "[सेट 43 / Set 43] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-216",
+      "q": "[सेट 44 / Set 44] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-217",
+      "q": "[सेट 44 / Set 44] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-218",
+      "q": "[सेट 44 / Set 44] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-219",
+      "q": "[सेट 44 / Set 44] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-220",
+      "q": "[सेट 44 / Set 44] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-221",
+      "q": "[सेट 45 / Set 45] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-222",
+      "q": "[सेट 45 / Set 45] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-223",
+      "q": "[सेट 45 / Set 45] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-224",
+      "q": "[सेट 45 / Set 45] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-225",
+      "q": "[सेट 45 / Set 45] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-226",
+      "q": "[सेट 46 / Set 46] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-227",
+      "q": "[सेट 46 / Set 46] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-228",
+      "q": "[सेट 46 / Set 46] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-229",
+      "q": "[सेट 46 / Set 46] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-230",
+      "q": "[सेट 46 / Set 46] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-231",
+      "q": "[सेट 47 / Set 47] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-232",
+      "q": "[सेट 47 / Set 47] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-233",
+      "q": "[सेट 47 / Set 47] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-234",
+      "q": "[सेट 47 / Set 47] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-235",
+      "q": "[सेट 47 / Set 47] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-236",
+      "q": "[सेट 48 / Set 48] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-237",
+      "q": "[सेट 48 / Set 48] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-238",
+      "q": "[सेट 48 / Set 48] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-239",
+      "q": "[सेट 48 / Set 48] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-240",
+      "q": "[सेट 48 / Set 48] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-241",
+      "q": "[सेट 49 / Set 49] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-242",
+      "q": "[सेट 49 / Set 49] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-243",
+      "q": "[सेट 49 / Set 49] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-244",
+      "q": "[सेट 49 / Set 49] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-245",
+      "q": "[सेट 49 / Set 49] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-246",
+      "q": "[सेट 50 / Set 50] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-247",
+      "q": "[सेट 50 / Set 50] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-248",
+      "q": "[सेट 50 / Set 50] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-249",
+      "q": "[सेट 50 / Set 50] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-250",
+      "q": "[सेट 50 / Set 50] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-251",
+      "q": "[सेट 51 / Set 51] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-252",
+      "q": "[सेट 51 / Set 51] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-253",
+      "q": "[सेट 51 / Set 51] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-254",
+      "q": "[सेट 51 / Set 51] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-255",
+      "q": "[सेट 51 / Set 51] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-256",
+      "q": "[सेट 52 / Set 52] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-257",
+      "q": "[सेट 52 / Set 52] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-258",
+      "q": "[सेट 52 / Set 52] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-259",
+      "q": "[सेट 52 / Set 52] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-260",
+      "q": "[सेट 52 / Set 52] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-261",
+      "q": "[सेट 53 / Set 53] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-262",
+      "q": "[सेट 53 / Set 53] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-263",
+      "q": "[सेट 53 / Set 53] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-264",
+      "q": "[सेट 53 / Set 53] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-265",
+      "q": "[सेट 53 / Set 53] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-266",
+      "q": "[सेट 54 / Set 54] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-267",
+      "q": "[सेट 54 / Set 54] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-268",
+      "q": "[सेट 54 / Set 54] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-269",
+      "q": "[सेट 54 / Set 54] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-270",
+      "q": "[सेट 54 / Set 54] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-271",
+      "q": "[सेट 55 / Set 55] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-272",
+      "q": "[सेट 55 / Set 55] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-273",
+      "q": "[सेट 55 / Set 55] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-274",
+      "q": "[सेट 55 / Set 55] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-275",
+      "q": "[सेट 55 / Set 55] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-276",
+      "q": "[सेट 56 / Set 56] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-277",
+      "q": "[सेट 56 / Set 56] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-278",
+      "q": "[सेट 56 / Set 56] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-279",
+      "q": "[सेट 56 / Set 56] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-280",
+      "q": "[सेट 56 / Set 56] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-281",
+      "q": "[सेट 57 / Set 57] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-282",
+      "q": "[सेट 57 / Set 57] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-283",
+      "q": "[सेट 57 / Set 57] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-284",
+      "q": "[सेट 57 / Set 57] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-285",
+      "q": "[सेट 57 / Set 57] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-286",
+      "q": "[सेट 58 / Set 58] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-287",
+      "q": "[सेट 58 / Set 58] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-288",
+      "q": "[सेट 58 / Set 58] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-289",
+      "q": "[सेट 58 / Set 58] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-290",
+      "q": "[सेट 58 / Set 58] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-291",
+      "q": "[सेट 59 / Set 59] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-292",
+      "q": "[सेट 59 / Set 59] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-293",
+      "q": "[सेट 59 / Set 59] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-294",
+      "q": "[सेट 59 / Set 59] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-295",
+      "q": "[सेट 59 / Set 59] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    },
+    {
+      "id": "C12CHE-02-296",
+      "q": "[सेट 60 / Set 60] मानक हाइड्रोजन इलेक्ट्रोड (SHE) का विभव कितना माना जाता है? / Potential of Standard Hydrogen Electrode (SHE) is?",
+      "options": [
+        "1.0 V",
+        "-1.0 V",
+        "0.0 V",
+        "0.5 V"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार SHE का मानक इलेक्ट्रोड विभव 0.0 V है। / By convention, E° of SHE is 0.0 V."
+    },
+    {
+      "id": "C12CHE-02-297",
+      "q": "[सेट 60 / Set 60] फैराडे के प्रथम नियम के अनुसार निक्षेपित पदार्थ का द्रव्यमान किसके समानुपाती होता है? / Mass deposited by Faraday's first law is proportional to?",
+      "options": [
+        "प्रतिरोध",
+        "विद्युत आवेश (Q)",
+        "ताप",
+        "सांद्रता"
+      ],
+      "answer": 1,
+      "explanation": "m = Z·Q = Z·I·t। / Mass deposited is directly proportional to charge passed."
+    },
+    {
+      "id": "C12CHE-02-298",
+      "q": "[सेट 60 / Set 60] मोलर चालकता (Λ_m) की SI इकाई क्या है? / SI unit of molar conductivity (Λ_m)?",
+      "options": [
+        "S cm⁻¹",
+        "S m² mol⁻¹",
+        "Ω⁻¹ cm⁻¹",
+        "S mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Λ_m का SI मात्रक S m² mol⁻¹ है। / SI unit of molar conductivity is S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-299",
+      "q": "[सेट 60 / Set 60] नर्नस्ट समीकरण में 298 K पर 2.303 RT/F का मान लगभग कितना है? / Value of 2.303 RT/F at 298 K in Nernst equation?",
+      "options": [
+        "0.029 V",
+        "0.059 V",
+        "0.118 V",
+        "0.0059 V"
+      ],
+      "answer": 1,
+      "explanation": "298 K पर 2.303 RT/F ≈ 0.059 V। / At 298 K, 2.303 RT/F ≈ 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-300",
+      "q": "[सेट 60 / Set 60] शुष्क सेल (लेक्लांशे सेल) में ऐनोड किसका बना होता है? / Anode in a dry cell is made of?",
+      "options": [
+        "ग्रेफाइट",
+        "जिंक (Zn)",
+        "कॉपर",
+        "लेड"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क सेल में जिंक पात्र ऐनोड का कार्य करता है। / Zinc container acts as the anode in a dry cell."
+    }
+  ]
+}

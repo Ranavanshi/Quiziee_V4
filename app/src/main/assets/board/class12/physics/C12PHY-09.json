@@ -1,0 +1,3607 @@
+{
+ "chapter": 9,
+ "chapterName": "किरण प्रकाशिकी तथा प्रकाशिक यंत्र / Ray Optics and Optical Instruments",
+ "subject": "Physics",
+ "questions": [
+  {
+   "id": "C12PHY-09-Q001",
+   "q": "According to the laws of reflection, the angle of incidence is always: / परावर्तन के नियमों के अनुसार, आपतन कोण सदैव होता है:",
+   "options": [
+    "Equal to the angle of reflection / परावर्तन कोण के बराबर",
+    "Greater than the angle of reflection / परावर्तन कोण से अधिक",
+    "Less than the angle of reflection / परावर्तन कोण से कम",
+    "Independent of the angle of reflection / परावर्तन कोण से स्वतंत्र"
+   ],
+   "answer": 0,
+   "explanation": "By the first law of reflection, the angle of incidence (i) is always equal to the angle of reflection (r) for any reflecting surface. / परावर्तन के प्रथम नियम के अनुसार, किसी भी परावर्तक पृष्ठ के लिए आपतन कोण (i) सदैव परावर्तन कोण (r) के बराबर होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q002",
+   "q": "For a spherical mirror of small aperture, the relation between focal length (f) and radius of curvature (R) is: / छोटे द्वारक वाले गोलीय दर्पण के लिए फोकस दूरी (f) और वक्रता त्रिज्या (R) के बीच संबंध है:",
+   "options": [
+    "f = R / f = R",
+    "f = R / 2 / f = R / 2",
+    "f = 2R / f = 2R",
+    "f = R / 4 / f = R / 4"
+   ],
+   "answer": 1,
+   "explanation": "In the paraxial approximation for a spherical mirror, the focal length equals half the radius of curvature: f = R/2. / गोलीय दर्पण के उपाक्षीय सन्निकटन में फोकस दूरी वक्रता त्रिज्या की आधी होती है: f = R/2।"
+  },
+  {
+   "id": "C12PHY-09-Q003",
+   "q": "Using the new Cartesian sign convention, the focal length of a concave mirror is: / नई कार्तीय चिह्न परिपाटी के अनुसार, अवतल दर्पण की फोकस दूरी होती है:",
+   "options": [
+    "Positive / धनात्मक",
+    "Negative / ऋणात्मक",
+    "Zero / शून्य",
+    "Infinite / अनंत"
+   ],
+   "answer": 1,
+   "explanation": "Since light is incident from left to right and the focus of a concave mirror lies in front of the mirror (on the left), f is negative. / चूँकि प्रकाश बाएँ से दाएँ आपतित होता है और अवतल दर्पण का फोकस दर्पण के सामने (बाईं ओर) होता है, अतः f ऋणात्मक होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q004",
+   "q": "A convex mirror always forms an image of a real object that is: / उत्तल दर्पण किसी वास्तविक बिंब का प्रतिबिंब सदैव बनाता है:",
+   "options": [
+    "Real, inverted and magnified / वास्तविक, उल्टा और आवर्धित",
+    "Real, erect and diminished / वास्तविक, सीधा और छोटा",
+    "Virtual, erect and diminished / आभासी, सीधा और छोटा",
+    "Virtual, inverted and same size / आभासी, उल्टा और समान आकार का"
+   ],
+   "answer": 2,
+   "explanation": "For any real object position in front of a convex mirror, the image is virtual, erect, and smaller than the object (diminished). / उत्तल दर्पण के सामने वास्तविक बिंब की किसी भी स्थिति के लिए प्रतिबिंब आभासी, सीधा और बिंब से छोटा बनता है।"
+  },
+  {
+   "id": "C12PHY-09-Q005",
+   "q": "The mirror formula relating object distance (u), image distance (v), and focal length (f) is: / बिंब दूरी (u), प्रतिबिंब दूरी (v) और फोकस दूरी (f) को जोड़ने वाला दर्पण सूत्र है:",
+   "options": [
+    "1/v - 1/u = 1/f / 1/v - 1/u = 1/f",
+    "1/v + 1/u = 1/f / 1/v + 1/u = 1/f",
+    "1/u - 1/v = 1/f / 1/u - 1/v = 1/f",
+    "v + u = f / v + u = f"
+   ],
+   "answer": 1,
+   "explanation": "The spherical mirror equation is 1/v + 1/u = 1/f with proper Cartesian signs. / उचित कार्तीय चिह्नों के साथ गोलीय दर्पण का सूत्र 1/v + 1/u = 1/f है।"
+  },
+  {
+   "id": "C12PHY-09-Q006",
+   "q": "Linear magnification (m) produced by a spherical mirror is given by: / गोलीय दर्पण द्वारा उत्पन्न रेखीय आवर्धन (m) दिया जाता है:",
+   "options": [
+    "m = h' / h = -v / u / m = h' / h = -v / u",
+    "m = h' / h = +v / u / m = h' / h = +v / u",
+    "m = h / h' = -v / u / m = h / h' = -v / u",
+    "m = h' / h = -u / v / m = h' / h = -u / v"
+   ],
+   "answer": 0,
+   "explanation": "Linear magnification m is the ratio of image height h' to object height h, which equals -v/u for spherical mirrors. / रेखीय आवर्धन m प्रतिबिंब की ऊँचाई h' तथा बिंब की ऊँचाई h का अनुपात है, जो गोलीय दर्पण के लिए -v/u के बराबर होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q007",
+   "q": "A concave mirror of focal length 15 cm forms a real image at a distance of 30 cm in front of it. The object distance is: / 15 cm फोकस दूरी का एक अवतल दर्पण अपने सामने 30 cm की दूरी पर वास्तविक प्रतिबिंब बनाता है। बिंब दूरी है:",
+   "options": [
+    "15 cm / 15 cm",
+    "20 cm / 20 cm",
+    "30 cm / 30 cm",
+    "45 cm / 45 cm"
+   ],
+   "answer": 2,
+   "explanation": "Using 1/u = 1/f - 1/v with f = -15 cm and v = -30 cm: 1/u = -1/15 + 1/30 = -1/30, so u = -30 cm (30 cm in front). / f = -15 cm तथा v = -30 cm के साथ 1/u = 1/f - 1/v से: 1/u = -1/15 + 1/30 = -1/30, अतः u = -30 cm (सामने 30 cm)।"
+  },
+  {
+   "id": "C12PHY-09-Q008",
+   "q": "Why is a convex mirror preferred as a rear-view mirror in vehicles? / वाहनों में पश्च-दृश्य दर्पण के रूप में उत्तल दर्पण को प्राथमिकता क्यों दी जाती है?",
+   "options": [
+    "It forms inverted images / यह उल्टा प्रतिबिंब बनाता है",
+    "It provides a wider field of view and erect images / यह विस्तृत दृष्टि क्षेत्र और सीधा प्रतिबिंब देता है",
+    "It has a negative magnification / इसका आवर्धन ऋणात्मक होता है",
+    "It converges parallel rays to a real point / यह समांतर किरणों को वास्तविक बिंदु पर अभिसरित करता है"
+   ],
+   "answer": 1,
+   "explanation": "A convex mirror always produces an erect, diminished image and covers a wider field of view than a plane or concave mirror. / उत्तल दर्पण सदैव सीधा व छोटा प्रतिबिंब बनाता है तथा समतल या अवतल दर्पण की तुलना में अधिक विस्तृत दृष्टि क्षेत्र प्रदान करता है।"
+  },
+  {
+   "id": "C12PHY-09-Q009",
+   "q": "If a concave mirror has a radius of curvature of 40 cm, what is its focal length? / यदि किसी अवतल दर्पण की वक्रता त्रिज्या 40 cm है, तो इसकी फोकस दूरी क्या है?",
+   "options": [
+    "10 cm / 10 cm",
+    "20 cm / 20 cm",
+    "40 cm / 40 cm",
+    "80 cm / 80 cm"
+   ],
+   "answer": 1,
+   "explanation": "Focal length f = R/2 = 40/2 = 20 cm (or -20 cm using sign convention). / फोकस दूरी f = R/2 = 40/2 = 20 cm (चिह्न परिपाटी के अनुसार -20 cm)।"
+  },
+  {
+   "id": "C12PHY-09-Q010",
+   "q": "When an object is placed at the centre of curvature (C) of a concave mirror, the image is formed: / जब किसी बिंब को अवतल दर्पण के वक्रता केंद्र (C) पर रखा जाता है, तो प्रतिबिंब बनता है:",
+   "options": [
+    "At focus F / फोकस F पर",
+    "At infinity / अनंत पर",
+    "At C, real, inverted and of same size / C पर, वास्तविक, उल्टा और समान आकार का",
+    "Behind the mirror, virtual and enlarged / दर्पण के पीछे, आभासी और बड़ा"
+   ],
+   "answer": 2,
+   "explanation": "An object at C of a concave mirror produces a real, inverted image at C having the same size as the object (m = -1). / अवतल दर्पण के वक्रता केंद्र C पर स्थित बिंब का प्रतिबिंब C पर ही वास्तविक, उल्टा तथा बिंब के समान आकार का (m = -1) बनता है।"
+  },
+  {
+   "id": "C12PHY-09-Q011",
+   "q": "Snell's law of refraction states that for a given pair of media and wavelength of light: / अपवर्तन का स्नेल नियम कहता है कि माध्यमों के दिए गए युग्म तथा प्रकाश की तरंगदैर्घ्य के लिए:",
+   "options": [
+    "sin i / sin r = constant / sin i / sin r = नियतांक",
+    "sin i * sin r = constant / sin i * sin r = नियतांक",
+    "cos i / cos r = constant / cos i / cos r = नियतांक",
+    "tan i / tan r = constant / tan i / tan r = नियतांक"
+   ],
+   "answer": 0,
+   "explanation": "Snell's law states that the ratio of sine of angle of incidence to sine of angle of refraction is constant: n_1 sin i = n_2 sin r. / स्नेल के नियम के अनुसार आपतन कोण की ज्या (sin i) तथा अपवर्तन कोण की ज्या (sin r) का अनुपात नियत रहता है: n_1 sin i = n_2 sin r।"
+  },
+  {
+   "id": "C12PHY-09-Q012",
+   "q": "If the refractive index of a medium with respect to vacuum is n = 1.5, the speed of light in the medium is approximately: / यदि निर्वात के सापेक्ष किसी माध्यम का अपवर्तनांक n = 1.5 है, तो माध्यम में प्रकाश की चाल लगभग है:",
+   "options": [
+    "3 × 10^8 m/s / 3 × 10^8 m/s",
+    "2 × 10^8 m/s / 2 × 10^8 m/s",
+    "1.5 × 10^8 m/s / 1.5 × 10^8 m/s",
+    "4.5 × 10^8 m/s / 4.5 × 10^8 m/s"
+   ],
+   "answer": 1,
+   "explanation": "v = c / n = (3 × 10^8) / 1.5 = 2 × 10^8 m/s. / v = c / n = (3 × 10^8) / 1.5 = 2 × 10^8 m/s।"
+  },
+  {
+   "id": "C12PHY-09-Q013",
+   "q": "The lateral shift produced by a rectangular glass slab of thickness t and refractive index n for small angle of incidence i is approximately: / मोटाई t तथा अपवर्तनांक n वाले आयताकार काँच के गुटके द्वारा छोटे आपतन कोण i के लिए उत्पन्न पार्श्विक विस्थापन लगभग है:",
+   "options": [
+    "t i (n - 1) / n / t i (n - 1) / n",
+    "t i (n + 1) / n / t i (n + 1) / n",
+    "t n / (n - 1) / t n / (n - 1)",
+    "t (n - 1) / i / t (n - 1) / i"
+   ],
+   "answer": 0,
+   "explanation": "Lateral shift d = t sin(i - r) / cos r. For small angles, sin(i-r) ≈ i - r = i(1 - 1/n) = i(n-1)/n and cos r ≈ 1, giving d ≈ t i (n-1)/n. / पार्श्विक विस्थापन d = t sin(i - r) / cos r है। छोटे कोणों के लिए sin(i-r) ≈ i(n-1)/n तथा cos r ≈ 1 लेने पर d ≈ t i (n-1)/n प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q014",
+   "q": "Real depth and apparent depth of an object submerged in a medium of refractive index n (viewed nearly normally from air) are related as: / अपवर्तनांक n वाले माध्यम में डूबे बिंब की वास्तविक गहराई तथा आभासी गहराई (वायु से लगभग अभिलंबवत देखने पर) में संबंध है:",
+   "options": [
+    "Apparent depth = Real depth × n / आभासी गहराई = वास्तविक गहराई × n",
+    "Apparent depth = Real depth / n / आभासी गहराई = वास्तविक गहराई / n",
+    "Apparent depth = Real depth + n / आभासी गहराई = वास्तविक गहराई + n",
+    "Apparent depth = Real depth - n / आभासी गहराई = वास्तविक गहराई - n"
+   ],
+   "answer": 1,
+   "explanation": "When viewed nearly normally from rarer to denser medium, apparent depth = real depth / n. / सघन माध्यम से विरल माध्यम (वायु) में लगभग अभिलंबवत देखने पर आभासी गहराई = वास्तविक गहराई / n होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q015",
+   "q": "Total internal reflection (TIR) occurs when light travels from: / पूर्ण आंतरिक परावर्तन (TIR) तब होता है जब प्रकाश गमन करता है:",
+   "options": [
+    "Rarer to denser medium at any angle / विरल से सघन माध्यम में किसी भी कोण पर",
+    "Denser to rarer medium at angle greater than critical angle / सघन से विरल माध्यम में क्रांतिक कोण से अधिक कोण पर",
+    "Denser to rarer medium at angle less than critical angle / सघन से विरल माध्यम में क्रांतिक कोण से कम कोण पर",
+    "Vacuum to any medium normally / निर्वात से किसी माध्यम में अभिलंबवत"
+   ],
+   "answer": 1,
+   "explanation": "TIR requires light to travel from an optically denser to a rarer medium with the angle of incidence exceeding the critical angle (i > i_c). / पूर्ण आंतरिक परावर्तन के लिए प्रकाश का सघन माध्यम से विरल माध्यम में जाना तथा आपतन कोण का क्रांतिक कोण से अधिक (i > i_c) होना आवश्यक है।"
+  },
+  {
+   "id": "C12PHY-09-Q016",
+   "q": "The critical angle i_c for a boundary between a medium of refractive index n_1 (denser) and n_2 (rarer) is given by: / सघन माध्यम (अपवर्तनांक n_1) तथा विरल माध्यम (अपवर्तनांक n_2) की सीमा के लिए क्रांतिक कोण i_c दिया जाता है:",
+   "options": [
+    "sin i_c = n_2 / n_1 / sin i_c = n_2 / n_1",
+    "sin i_c = n_1 / n_2 / sin i_c = n_1 / n_2",
+    "cos i_c = n_2 / n_1 / cos i_c = n_2 / n_1",
+    "tan i_c = n_2 / n_1 / tan i_c = n_2 / n_1"
+   ],
+   "answer": 0,
+   "explanation": "At critical angle, refracted angle r = 90°, so n_1 sin i_c = n_2 sin 90° => sin i_c = n_2 / n_1. / क्रांतिक कोण पर अपवर्तन कोण r = 90° होता है, अतः n_1 sin i_c = n_2 sin 90° => sin i_c = n_2 / n_1।"
+  },
+  {
+   "id": "C12PHY-09-Q017",
+   "q": "Mirage in hot deserts and looming in cold regions are phenomena caused primarily by: / गर्म रेगिस्तानों में मृगतृष्णा तथा ठंडे क्षेत्रों में लूमिंग मुख्यतः किस परिघटना के कारण होती है?",
+   "options": [
+    "Diffraction of light / प्रकाश का विवर्तन",
+    "Total internal reflection / पूर्ण आंतरिक परावर्तन",
+    "Polarization of light / प्रकाश का ध्रुवण",
+    "Photoelectric effect / प्रकाश-विद्युत प्रभाव"
+   ],
+   "answer": 1,
+   "explanation": "Temperature gradients alter air refractive index layers, causing rays to bend and undergo total internal reflection, producing mirages. / ताप प्रवणता के कारण वायु की परतों का अपवर्तनांक बदलता है, जिससे प्रकाश किरणें मुड़कर पूर्ण आंतरिक परावर्तन करती हैं और मृगतृष्णा बनती है।"
+  },
+  {
+   "id": "C12PHY-09-Q018",
+   "q": "Optical fibres transmit signals over long distances with very low loss mainly due to: / प्रकाशिक तंतु (Optical fibres) अत्यंत कम क्षय के साथ लंबी दूरी तक संकेतों का संचरण मुख्यतः किस कारण करते हैं?",
+   "options": [
+    "Total internal reflection at core-cladding interface / क्रोड-क्लैडिंग अंतरापृष्ठ पर पूर्ण आंतरिक परावर्तन",
+    "Multiple diffraction gratings / बहु-विवर्तन ग्रेटिंग",
+    "Magnetic resonance / चुंबकीय अनुनाद",
+    "Compton scattering / कॉम्पटन प्रकीर्णन"
+   ],
+   "answer": 0,
+   "explanation": "Light entering the core at suitable angles undergoes repeated total internal reflection at the core-cladding boundary with minimal attenuation. / क्रोड में उचित कोण पर प्रवेश करने वाला प्रकाश क्रोड-क्लैडिंग सीमा पर बार-बार पूर्ण आंतरिक परावर्तन करता है और क्षय न्यूनतम रहता है।"
+  },
+  {
+   "id": "C12PHY-09-Q019",
+   "q": "For refraction at a single spherical surface separating medium 1 (refractive index n_1) and medium 2 (refractive index n_2) with radius of curvature R, the formula is: / माध्यम 1 (अपवर्तनांक n_1) तथा माध्यम 2 (अपवर्तनांक n_2) को पृथक करने वाले वक्रता त्रिज्या R के एकल गोलीय पृष्ठ पर अपवर्तन का सूत्र है:",
+   "options": [
+    "n_2 / v - n_1 / u = (n_2 - n_1) / R / n_2 / v - n_1 / u = (n_2 - n_1) / R",
+    "n_2 / v + n_1 / u = (n_2 - n_1) / R / n_2 / v + n_1 / u = (n_2 - n_1) / R",
+    "n_1 / v - n_2 / u = (n_1 - n_2) / R / n_1 / v - n_2 / u = (n_1 - n_2) / R",
+    "n_2 / u - n_1 / v = (n_2 - n_1) / R / n_2 / u - n_1 / v = (n_2 - n_1) / R"
+   ],
+   "answer": 0,
+   "explanation": "The standard spherical refracting surface equation is n_2/v - n_1/u = (n_2 - n_1)/R. / गोलीय अपवर्तक पृष्ठ का मानक समीकरण n_2/v - n_1/u = (n_2 - n_1)/R है।"
+  },
+  {
+   "id": "C12PHY-09-Q020",
+   "q": "The critical angle for diamond in air (refractive index of diamond ≈ 2.42) is approximately: / वायु में हीरे के लिए क्रांतिक कोण (हीरे का अपवर्तनांक ≈ 2.42) लगभग होता है:",
+   "options": [
+    "24.4° / 24.4°",
+    "41.8° / 41.8°",
+    "48.6° / 48.6°",
+    "60.0° / 60.0°"
+   ],
+   "answer": 0,
+   "explanation": "sin i_c = 1 / 2.42 ≈ 0.4132, which gives i_c ≈ 24.4°. / sin i_c = 1 / 2.42 ≈ 0.4132, जिससे i_c ≈ 24.4° प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q021",
+   "q": "The Lens Maker's formula for a thin lens of refractive index n_2 in a medium of refractive index n_1 is: / अपवर्तनांक n_1 वाले माध्यम में स्थित n_2 अपवर्तनांक के पतले लेंस के लिए लेंस निर्माता सूत्र है:",
+   "options": [
+    "1/f = (n_21 - 1)(1/R_1 - 1/R_2) / 1/f = (n_21 - 1)(1/R_1 - 1/R_2)",
+    "1/f = (n_21 + 1)(1/R_1 - 1/R_2) / 1/f = (n_21 + 1)(1/R_1 - 1/R_2)",
+    "1/f = (n_21 - 1)(1/R_1 + 1/R_2) / 1/f = (n_21 - 1)(1/R_1 + 1/R_2)",
+    "1/f = (1 - n_21)(1/R_1 - 1/R_2) / 1/f = (1 - n_21)(1/R_1 - 1/R_2)"
+   ],
+   "answer": 0,
+   "explanation": "Here n_21 = n_2 / n_1, and 1/f = (n_21 - 1)(1/R_1 - 1/R_2) with proper sign conventions for R_1 and R_2. / यहाँ n_21 = n_2 / n_1 है, तथा R_1 और R_2 के उचित चिह्नों के साथ 1/f = (n_21 - 1)(1/R_1 - 1/R_2) होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q022",
+   "q": "The thin lens formula relating u, v, and f is: / u, v तथा f को जोड़ने वाला पतले लेंस का सूत्र है:",
+   "options": [
+    "1/v + 1/u = 1/f / 1/v + 1/u = 1/f",
+    "1/v - 1/u = 1/f / 1/v - 1/u = 1/f",
+    "1/u - 1/v = 1/f / 1/u - 1/v = 1/f",
+    "v - u = f / v - u = f"
+   ],
+   "answer": 1,
+   "explanation": "By applying the spherical surface refraction formula twice for a thin lens, we obtain 1/v - 1/u = 1/f. / पतले लेंस के लिए गोलीय पृष्ठ अपवर्तन सूत्र को दो बार लगाने पर 1/v - 1/u = 1/f प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q023",
+   "q": "Magnification (m) produced by a thin lens is given by: / पतले लेंस द्वारा उत्पन्न आवर्धन (m) दिया जाता है:",
+   "options": [
+    "m = h' / h = -v / u / m = h' / h = -v / u",
+    "m = h' / h = +v / u / m = h' / h = +v / u",
+    "m = h' / h = +u / v / m = h' / h = +u / v",
+    "m = h / h' = +v / u / m = h / h' = +v / u"
+   ],
+   "answer": 1,
+   "explanation": "For a thin lens, linear magnification m = h'/h = +v/u. / पतले लेंस के लिए रेखीय आवर्धन m = h'/h = +v/u होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q024",
+   "q": "Power P of a lens of focal length f (in metres) is defined as: / फोकस दूरी f (मीटर में) वाले लेंस की क्षमता P परिभाषित की जाती है:",
+   "options": [
+    "P = f / P = f",
+    "P = 1 / f / P = 1 / f",
+    "P = 1 / f^2 / P = 1 / f^2",
+    "P = 100 / f / P = 100 / f"
+   ],
+   "answer": 1,
+   "explanation": "Power of a lens is P = 1/f when f is in metres, measured in dioptres (D = m^-1). / जब फोकस दूरी f मीटर में हो, तो लेंस की क्षमता P = 1/f होती है, जिसका मात्रक डाइऑप्टर (D = m^-1) है।"
+  },
+  {
+   "id": "C12PHY-09-Q025",
+   "q": "A converging lens has a focal length of 20 cm in air. Its power in dioptres is: / वायु में किसी अभिसारी लेंस की फोकस दूरी 20 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+5.0 D / +5.0 D",
+    "-5.0 D / -5.0 D",
+    "+0.05 D / +0.05 D"
+   ],
+   "answer": 1,
+   "explanation": "f = 20 cm = 0.20 m, so P = 1 / 0.20 = +5.0 D. / f = 20 cm = 0.20 m, अतः P = 1 / 0.20 = +5.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q026",
+   "q": "When two thin lenses of focal lengths f_1 and f_2 are placed in contact coaxially, the equivalent focal length F is given by: / जब फोकस दूरियों f_1 तथा f_2 के दो पतले लेंसों को समाक्षीय रूप से संपर्क में रखा जाता है, तो तुल्य फोकस दूरी F दी जाती है:",
+   "options": [
+    "1/F = 1/f_1 + 1/f_2 / 1/F = 1/f_1 + 1/f_2",
+    "1/F = 1/f_1 - 1/f_2 / 1/F = 1/f_1 - 1/f_2",
+    "F = f_1 + f_2 / F = f_1 + f_2",
+    "1/F = f_1 f_2 / (f_1 + f_2) / 1/F = f_1 f_2 / (f_1 + f_2)"
+   ],
+   "answer": 0,
+   "explanation": "For thin lenses in contact, net power P = P_1 + P_2, which gives 1/F = 1/f_1 + 1/f_2. / संपर्क में रखे पतले लेंसों के लिए कुल क्षमता P = P_1 + P_2 होती है, जिससे 1/F = 1/f_1 + 1/f_2 प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q027",
+   "q": "The net magnification m of a combination of thin lenses in contact with individual magnifications m_1, m_2, ... is: / संपर्क में रखे पतले लेंसों के संयोजन (जिनके व्यक्तिगत आवर्धन m_1, m_2, ... हैं) का कुल आवर्धन m होता है:",
+   "options": [
+    "m = m_1 + m_2 + ... / m = m_1 + m_2 + ...",
+    "m = m_1 * m_2 * ... / m = m_1 * m_2 * ...",
+    "1/m = 1/m_1 + 1/m_2 + ... / 1/m = 1/m_1 + 1/m_2 + ...",
+    "m = m_1 / m_2 / m = m_1 / m_2"
+   ],
+   "answer": 1,
+   "explanation": "Because the image of the first lens serves as the object for the second, total magnification is the product m = m_1 × m_2 × .... / चूँकि पहले लेंस का प्रतिबिंब दूसरे लेंस के लिए बिंब का कार्य करता है, अतः कुल आवर्धन गुणनफल m = m_1 × m_2 × ... होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q028",
+   "q": "If a convex lens of refractive index 1.5 is immersed in a liquid of refractive index 1.5, it will behave as: / यदि 1.5 अपवर्तनांक के उत्तल लेंस को 1.5 अपवर्तनांक वाले द्रव में डुबोया जाए, तो यह व्यवहार करेगा:",
+   "options": [
+    "A converging lens of larger focal length / अधिक फोकस दूरी के अभिसारी लेंस की तरह",
+    "A diverging lens / अपसारी लेंस की तरह",
+    "A plane glass plate (zero power / infinite focal length) / समतल काँच की पट्टिका (शून्य क्षमता / अनंत फोकस दूरी) की तरह",
+    "A concave mirror / अवतल दर्पण की तरह"
+   ],
+   "answer": 2,
+   "explanation": "When n_2 = n_1, n_21 = 1, so 1/f = (1 - 1)(1/R_1 - 1/R_2) = 0, meaning f -> ∞ and P = 0. / जब n_2 = n_1 हो, तो n_21 = 1 होता है, जिससे 1/f = (1 - 1)(1/R_1 - 1/R_2) = 0, अर्थात् f -> ∞ और P = 0।"
+  },
+  {
+   "id": "C12PHY-09-Q029",
+   "q": "If a convex lens (n = 1.5) is placed in water (n = 1.33), its focal length: / यदि एक उत्तल लेंस (n = 1.5) को जल (n = 1.33) में रखा जाए, तो इसकी फोकस दूरी:",
+   "options": [
+    "Decreases / घटती है",
+    "Increases / बढ़ती है",
+    "Remains unchanged / अपरिवर्तित रहती है",
+    "Becomes negative / ऋणात्मक हो जाती है"
+   ],
+   "answer": 1,
+   "explanation": "(n_21 - 1) decreases from (1.5 - 1) = 0.5 to (1.5/1.33 - 1) ≈ 0.128, so focal length increases by nearly four times. / (n_21 - 1) का मान (1.5 - 1) = 0.5 से घटकर (1.5/1.33 - 1) ≈ 0.128 हो जाता है, जिससे फोकस दूरी लगभग चार गुना बढ़ जाती है।"
+  },
+  {
+   "id": "C12PHY-09-Q030",
+   "q": "An object is placed at 2F in front of a convex lens. The image is formed at: / उत्तल लेंस के सामने 2F पर रखे बिंब का प्रतिबिंब बनता है:",
+   "options": [
+    "Focus F on the other side / दूसरी ओर फोकस F पर",
+    "2F on the other side with same size / दूसरी ओर 2F पर समान आकार का",
+    "Infinity / अनंत पर",
+    "Same side between F and 2F / उसी ओर F तथा 2F के बीच"
+   ],
+   "answer": 1,
+   "explanation": "An object at u = -2f gives v = +2f and m = -1, meaning a real, inverted image of equal size at 2F on the opposite side. / u = -2f पर रखे बिंब के लिए v = +2f तथा m = -1 प्राप्त होता है, अर्थात् दूसरी ओर 2F पर वास्तविक, उल्टा तथा समान आकार का प्रतिबिंब बनता है।"
+  },
+  {
+   "id": "C12PHY-09-Q031",
+   "q": "For a triangular prism of refracting angle A, the sum of angle of incidence (i) and angle of emergence (e) equals: / अपवर्तक कोण A वाले त्रिभुजाकार प्रिज्म के लिए आपतन कोण (i) तथा निर्गत कोण (e) का योग बराबर होता है:",
+   "options": [
+    "A + δ / A + δ",
+    "A - δ / A - δ",
+    "δ - A / δ - A",
+    "2A + δ / 2A + δ"
+   ],
+   "answer": 0,
+   "explanation": "In a prism, refracted angles satisfy r_1 + r_2 = A, and deviation δ = (i - r_1) + (e - r_2) = i + e - A, hence i + e = A + δ. / प्रिज्म में r_1 + r_2 = A तथा विचलन δ = (i - r_1) + (e - r_2) = i + e - A होता है, अतः i + e = A + δ।"
+  },
+  {
+   "id": "C12PHY-09-Q032",
+   "q": "At the position of minimum deviation (δ_m) through a prism: / प्रिज्म से न्यूनतम विचलन (δ_m) की स्थिति में:",
+   "options": [
+    "Angle of incidence equals angle of emergence (i = e) and r_1 = r_2 / आपतन कोण निर्गत कोण के बराबर (i = e) तथा r_1 = r_2 होता है",
+    "Angle of deviation is zero / विचलन कोण शून्य होता है",
+    "Refracted ray is perpendicular to the base / अपवर्तित किरण आधार के लंबवत होती है",
+    "Emergent ray is parallel to incident ray / निर्गत किरण आपतित किरण के समांतर होती है"
+   ],
+   "answer": 0,
+   "explanation": "Symmetry at minimum deviation requires i = e, which implies r_1 = r_2 = A/2 and the ray inside is parallel to the base (for isosceles prism). / न्यूनतम विचलन की सममिति से i = e तथा r_1 = r_2 = A/2 होता है और समद्विबाहु प्रिज्म में किरण आधार के समांतर होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q033",
+   "q": "The refractive index n_21 of a prism material in terms of prism angle A and minimum deviation δ_m is: / प्रिज्म कोण A तथा न्यूनतम विचलन δ_m के पदों में प्रिज्म पदार्थ का अपवर्तनांक n_21 है:",
+   "options": [
+    "sin[(A + δ_m)/2] / sin(A/2) / sin[(A + δ_m)/2] / sin(A/2)",
+    "sin[(A - δ_m)/2] / sin(A/2) / sin[(A - δ_m)/2] / sin(A/2)",
+    "sin(A/2) / sin[(A + δ_m)/2] / sin(A/2) / sin[(A + δ_m)/2]",
+    "tan[(A + δ_m)/2] / tan(A/2) / tan[(A + δ_m)/2] / tan(A/2)"
+   ],
+   "answer": 0,
+   "explanation": "At minimum deviation, i = (A + δ_m)/2 and r = A/2, so n_21 = sin[(A + δ_m)/2] / sin(A/2). / न्यूनतम विचलन पर i = (A + δ_m)/2 तथा r = A/2 होता है, अतः n_21 = sin[(A + δ_m)/2] / sin(A/2)।"
+  },
+  {
+   "id": "C12PHY-09-Q034",
+   "q": "For a thin prism of small refracting angle A, the angle of deviation δ is approximately: / छोटे अपवर्तक कोण A वाले पतले प्रिज्म के लिए विचलन कोण δ लगभग होता है:",
+   "options": [
+    "δ = (n_21 - 1) A / δ = (n_21 - 1) A",
+    "δ = (n_21 + 1) A / δ = (n_21 + 1) A",
+    "δ = A / (n_21 - 1) / δ = A / (n_21 - 1)",
+    "δ = (n_21 - 1) / A / δ = (n_21 - 1) / A"
+   ],
+   "answer": 0,
+   "explanation": "For small angles, sin[(A + δ_m)/2] ≈ (A + δ_m)/2 and sin(A/2) ≈ A/2, yielding δ_m ≈ (n_21 - 1) A. / छोटे कोणों के लिए sin[(A + δ_m)/2] ≈ (A + δ_m)/2 तथा sin(A/2) ≈ A/2 लेने पर δ_m ≈ (n_21 - 1) A प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q035",
+   "q": "When white light passes through a glass prism, violet light deviates more than red light because: / जब श्वेत प्रकाश काँच के प्रिज्म से गुजरता है, तो बैंगनी प्रकाश लाल प्रकाश की तुलना में अधिक विचलित होता है क्योंकि:",
+   "options": [
+    "Glass has a higher refractive index for violet than for red light / लाल प्रकाश की तुलना में बैंगनी प्रकाश के लिए काँच का अपवर्तनांक अधिक होता है",
+    "Violet light travels faster in glass than red light / काँच में बैंगनी प्रकाश की चाल लाल प्रकाश से अधिक होती है",
+    "Red light has shorter wavelength than violet light / लाल प्रकाश की तरंगदैर्घ्य बैंगनी से कम होती है",
+    "Dispersion only happens for red light / विक्षेपण केवल लाल प्रकाश के लिए होता है"
+   ],
+   "answer": 0,
+   "explanation": "Refractive index generally decreases with increasing wavelength; since violet has shorter wavelength than red, n_violet > n_red and δ_violet > δ_red. / सामान्यतः तरंगदैर्घ्य बढ़ने पर अपवर्तनांक घटता है; बैंगनी की तरंगदैर्घ्य लाल से कम होने के कारण n_violet > n_red तथा δ_violet > δ_red होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q036",
+   "q": "The least distance of distinct vision (near point distance d) for a normal human eye is approximately: / सामान्य मानव नेत्र के लिए स्पष्ट दर्शन की अल्पतम दूरी (निकट बिंदु दूरी d) लगभग होती है:",
+   "options": [
+    "10 cm / 10 cm",
+    "25 cm / 25 cm",
+    "50 cm / 50 cm",
+    "100 cm / 100 cm"
+   ],
+   "answer": 1,
+   "explanation": "For a normal young adult eye, the near point distance d is conventionally taken as 25 cm. / सामान्य युवा वयस्क नेत्र के लिए निकट बिंदु दूरी d का मानक मान 25 cm लिया जाता है।"
+  },
+  {
+   "id": "C12PHY-09-Q037",
+   "q": "The magnifying power (angular magnification) of a simple microscope when the final image is formed at the near point d is: / सरल सूक्ष्मदर्शी की आवर्धन क्षमता (कोणीय आवर्धन), जब अंतिम प्रतिबिंब निकट बिंदु d पर बनता है, होती है:",
+   "options": [
+    "m = 1 + d / f / m = 1 + d / f",
+    "m = d / f / m = d / f",
+    "m = 1 - d / f / m = 1 - d / f",
+    "m = f / d / m = f / d"
+   ],
+   "answer": 0,
+   "explanation": "With the final image at near point d, the angular magnification of a convex lens of focal length f is m = 1 + d/f. / अंतिम प्रतिबिंब निकट बिंदु d पर बनने की स्थिति में फोकस दूरी f के उत्तल लेंस का कोणीय आवर्धन m = 1 + d/f होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q038",
+   "q": "When the image formed by a simple microscope is at infinity (relaxed eye / normal adjustment), its magnifying power is: / जब सरल सूक्ष्मदर्शी द्वारा बना प्रतिबिंब अनंत पर (विश्रांत नेत्र / सामान्य समायोजन) हो, तो इसकी आवर्धन क्षमता होती है:",
+   "options": [
+    "m = 1 + d / f / m = 1 + d / f",
+    "m = d / f / m = d / f",
+    "m = f / (d + f) / m = f / (d + f)",
+    "m = d / (d + f) / m = d / (d + f)"
+   ],
+   "answer": 1,
+   "explanation": "For image at infinity, the object is at focus f, giving angular magnification m = d/f. / प्रतिबिंब अनंत पर होने पर बिंब फोकस f पर स्थित होता है, जिससे कोणीय आवर्धन m = d/f प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q039",
+   "q": "In a compound microscope, which lens has a smaller focal length? / संयुक्त सूक्ष्मदर्शी में किस लेंस की फोकस दूरी कम होती है?",
+   "options": [
+    "Objective lens / अभिदृश्यक लेंस (Objective)",
+    "Eyepiece / नेत्रिका (Eyepiece)",
+    "Both have equal focal length / दोनों की फोकस दूरी समान होती है",
+    "Neither has a focal length / किसी की फोकस दूरी नहीं होती"
+   ],
+   "answer": 0,
+   "explanation": "The objective lens of a compound microscope has a short focal length (typically a few millimetres or centimetres) to achieve high linear magnification. / संयुक्त सूक्ष्मदर्शी के अभिदृश्यक लेंस की फोकस दूरी कम होती है ताकि उच्च रेखीय आवर्धन प्राप्त हो सके।"
+  },
+  {
+   "id": "C12PHY-09-Q040",
+   "q": "Total magnification m of a compound microscope when final image is formed at near point d is approximately: / अंतिम प्रतिबिंब निकट बिंदु d पर बनने की स्थिति में संयुक्त सूक्ष्मदर्शी का कुल आवर्धन m लगभग होता है:",
+   "options": [
+    "m ≈ m_o × (1 + d / f_e) / m ≈ m_o × (1 + d / f_e)",
+    "m ≈ m_o + (1 + d / f_e) / m ≈ m_o + (1 + d / f_e)",
+    "m ≈ f_o / f_e / m ≈ f_o / f_e",
+    "m ≈ f_e / f_o / m ≈ f_e / f_o"
+   ],
+   "answer": 0,
+   "explanation": "Total magnification is the product of objective linear magnification m_o and eyepiece angular magnification m_e = 1 + d/f_e. / कुल आवर्धन अभिदृश्यक के रेखीय आवर्धन m_o तथा नेत्रिका के कोणीय आवर्धन m_e = 1 + d/f_e का गुणनफल होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q041",
+   "q": "For a refracting astronomical telescope in normal adjustment (final image at infinity), the magnifying power m is: / सामान्य समायोजन (अंतिम प्रतिबिंब अनंत पर) में अपवर्ती खगोलीय दूरदर्शक की आवर्धन क्षमता m होती है:",
+   "options": [
+    "m = -f_o / f_e / m = -f_o / f_e",
+    "m = -f_e / f_o / m = -f_e / f_o",
+    "m = f_o + f_e / m = f_o + f_e",
+    "m = (f_o / f_e)(1 + f_e / d) / m = (f_o / f_e)(1 + f_e / d)"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment of an astronomical telescope, m = -f_o / f_e and the tube length is f_o + f_e. / खगोलीय दूरदर्शक के सामान्य समायोजन में m = -f_o / f_e तथा नली की लंबाई f_o + f_e होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q042",
+   "q": "In an astronomical telescope, the objective lens has: / खगोलीय दूरदर्शक में अभिदृश्यक लेंस की विशेषता होती है:",
+   "options": [
+    "Large focal length and large aperture / बड़ी फोकस दूरी और बड़ा द्वारक",
+    "Small focal length and small aperture / छोटी फोकस दूरी और छोटा द्वारक",
+    "Large focal length and small aperture / बड़ी फोकस दूरी और छोटा द्वारक",
+    "Small focal length and large aperture / छोटी फोकस दूरी और बड़ा द्वारक"
+   ],
+   "answer": 0,
+   "explanation": "A large aperture gathers more light from distant faint objects, and a large f_o relative to small f_e increases magnification. / बड़ा द्वारक दूरस्थ मंद पिंडों से अधिक प्रकाश एकत्र करता है, और f_e की तुलना में बड़ा f_o आवर्धन बढ़ाता है।"
+  },
+  {
+   "id": "C12PHY-09-Q043",
+   "q": "Which of the following is an advantage of reflecting telescopes over refracting telescopes? / अपवर्ती दूरदर्शकों की तुलना में परावर्ती दूरदर्शकों का कौन-सा लाभ है?",
+   "options": [
+    "No chromatic aberration and much lighter large mirrors than large lenses / वर्ण विपथन नहीं होता तथा बड़े लेंसों की तुलना में बड़े दर्पण हल्के होते हैं",
+    "They require two large lenses in series / इनमें श्रेणीक्रम में दो बड़े लेंस लगते हैं",
+    "They cannot form bright images of stars / ये तारों के चमकीले प्रतिबिंब नहीं बना सकते",
+    "They have shorter tube lengths due to refraction / अपवर्तन के कारण इनकी नली की लंबाई कम होती है"
+   ],
+   "answer": 0,
+   "explanation": "Reflecting telescopes use mirrors (no chromatic aberration), are easier to support mechanically from the back, and can be made with large apertures. / परावर्ती दूरदर्शकों में दर्पण प्रयुक्त होने से वर्ण विपथन नहीं होता, बड़े दर्पणों को पीछे से सहारा देना आसान होता है और बड़े द्वारक संभव हैं।"
+  },
+  {
+   "id": "C12PHY-09-Q044",
+   "q": "The length of a telescope tube in normal adjustment is equal to: / सामान्य समायोजन में दूरदर्शक की नली की लंबाई बराबर होती है:",
+   "options": [
+    "f_o + f_e / f_o + f_e",
+    "f_o - f_e / f_o - f_e",
+    "f_o × f_e / f_o × f_e",
+    "f_o / f_e / f_o / f_e"
+   ],
+   "answer": 0,
+   "explanation": "Parallel rays from infinity focus at the focal plane of the objective (distance f_o), which is also the focal plane of the eyepiece (distance f_e), so separation is f_o + f_e. / अनंत से आने वाली समांतर किरणें अभिदृश्यक के फोकस तल (दूरी f_o) पर मिलती हैं जो नेत्रिका का भी फोकस तल (दूरी f_e) होता है, अतः दूरी f_o + f_e होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q045",
+   "q": "Cassegrain telescope uses: / कैसेग्रेन (Cassegrain) दूरदर्शक में प्रयुक्त होता है:",
+   "options": [
+    "A concave primary mirror and a convex secondary mirror / एक अवतल प्राथमिक दर्पण तथा एक उत्तल द्वितीयक दर्पण",
+    "Two convex lenses only / केवल दो उत्तल लेंस",
+    "A plane mirror and a prism / एक समतल दर्पण तथा एक प्रिज्म",
+    "Two concave mirrors facing away / एक-दूसरे से दूर मुख किए दो अवतल दर्पण"
+   ],
+   "answer": 0,
+   "explanation": "A Cassegrain reflecting telescope uses a large concave parabolic mirror and a smaller convex secondary mirror to reflect light through a hole in the primary. / कैसेग्रेन परावर्ती दूरदर्शक में एक बड़े अवतल परवलयिक दर्पण तथा एक छोटे उत्तल द्वितीयक दर्पण का उपयोग कर प्रकाश को प्राथमिक दर्पण के छिद्र से बाहर निकाला जाता है।"
+  },
+  {
+   "id": "C12PHY-09-Q046",
+   "q": "A concave mirror has focal length f = 10 cm. For a real object at 30 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 10 cm है। दर्पण के सामने 30 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-15.0 cm / -15.0 cm",
+    "-11.0 cm / -11.0 cm",
+    "-18.5 cm / -18.5 cm",
+    "15.0 cm / 15.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -10 cm and u = -30 cm gives v = -15.0 cm (magnitude 15.0 cm). / f = -10 cm तथा u = -30 cm के साथ 1/v = 1/f - 1/u से v = -15.0 cm (परिमाण 15.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q047",
+   "q": "What is the speed of light in a medium of refractive index n = 1.25 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.25 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.40 × 10^8 m/s / 2.40 × 10^8 m/s",
+    "3.75 × 10^8 m/s / 3.75 × 10^8 m/s",
+    "2.07 × 10^8 m/s / 2.07 × 10^8 m/s",
+    "1.20 × 10^8 m/s / 1.20 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q048",
+   "q": "For a ray travelling from a denser medium of refractive index 1.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.83 / 0.83",
+    "1.20 / 1.20",
+    "0.59 / 0.59",
+    "0.42 / 0.42"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.2 = 0.83. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.2 = 0.83।"
+  },
+  {
+   "id": "C12PHY-09-Q049",
+   "q": "A convex lens has a focal length of 10 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 10 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+10.0 D / +10.0 D",
+    "-10.0 D / -10.0 D",
+    "+5.0 D / +5.0 D",
+    "+20.0 D / +20.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.100 m, so P = 1 / f(m) = 100 / 10 = +10.0 D. / मीटर में फोकस दूरी 0.100 m है, अतः P = 1 / f(m) = 100 / 10 = +10.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q050",
+   "q": "A converging lens of power +2.0 D is placed in coaxial contact with a diverging lens of power -1.0 D. The net power is: / +2.0 D क्षमता के अभिसारी लेंस को -1.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.0 D / +1.0 D",
+    "+3.0 D / +3.0 D",
+    "-1.0 D / -1.0 D",
+    "+2.0 D / +2.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q051",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q052",
+   "q": "A concave mirror has focal length f = 12 cm. For a real object at 34 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 12 cm है। दर्पण के सामने 34 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-18.5 cm / -18.5 cm",
+    "-14.5 cm / -14.5 cm",
+    "-22.0 cm / -22.0 cm",
+    "18.5 cm / 18.5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -12 cm and u = -34 cm gives v = -18.5 cm (magnitude 18.5 cm). / f = -12 cm तथा u = -34 cm के साथ 1/v = 1/f - 1/u से v = -18.5 cm (परिमाण 18.5 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q053",
+   "q": "What is the speed of light in a medium of refractive index n = 1.33 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.33 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.26 × 10^8 m/s / 2.26 × 10^8 m/s",
+    "3.99 × 10^8 m/s / 3.99 × 10^8 m/s",
+    "1.96 × 10^8 m/s / 1.96 × 10^8 m/s",
+    "1.13 × 10^8 m/s / 1.13 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q054",
+   "q": "For a ray travelling from a denser medium of refractive index 1.4 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.4 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.71 / 0.71",
+    "1.40 / 1.40",
+    "0.53 / 0.53",
+    "0.36 / 0.36"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.4 = 0.71. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.4 = 0.71।"
+  },
+  {
+   "id": "C12PHY-09-Q055",
+   "q": "A convex lens has a focal length of 12.5 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 12.5 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+8.0 D / +8.0 D",
+    "-8.0 D / -8.0 D",
+    "+4.0 D / +4.0 D",
+    "+16.0 D / +16.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.125 m, so P = 1 / f(m) = 100 / 12.5 = +8.0 D. / मीटर में फोकस दूरी 0.125 m है, अतः P = 1 / f(m) = 100 / 12.5 = +8.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q056",
+   "q": "A converging lens of power +3.0 D is placed in coaxial contact with a diverging lens of power -1.5 D. The net power is: / +3.0 D क्षमता के अभिसारी लेंस को -1.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.5 D / +1.5 D",
+    "+4.5 D / +4.5 D",
+    "-1.5 D / -1.5 D",
+    "+9 D / +9 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q057",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q058",
+   "q": "A concave mirror has focal length f = 15 cm. For a real object at 40 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 15 cm है। दर्पण के सामने 40 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-24.0 cm / -24.0 cm",
+    "-20.0 cm / -20.0 cm",
+    "-27.5 cm / -27.5 cm",
+    "24.0 cm / 24.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -15 cm and u = -40 cm gives v = -24.0 cm (magnitude 24.0 cm). / f = -15 cm तथा u = -40 cm के साथ 1/v = 1/f - 1/u से v = -24.0 cm (परिमाण 24.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q059",
+   "q": "What is the speed of light in a medium of refractive index n = 1.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.14 × 10^8 m/s / 2.14 × 10^8 m/s",
+    "4.20 × 10^8 m/s / 4.20 × 10^8 m/s",
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "1.07 × 10^8 m/s / 1.07 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q060",
+   "q": "For a ray travelling from a denser medium of refractive index 1.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.67 / 0.67",
+    "1.50 / 1.50",
+    "0.50 / 0.50",
+    "0.33 / 0.33"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.5 = 0.67. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.5 = 0.67।"
+  },
+  {
+   "id": "C12PHY-09-Q061",
+   "q": "A convex lens has a focal length of 16 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 16 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+6.2 D / +6.2 D",
+    "-6.2 D / -6.2 D",
+    "+3.1 D / +3.1 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.160 m, so P = 1 / f(m) = 100 / 16 = +6.2 D. / मीटर में फोकस दूरी 0.160 m है, अतः P = 1 / f(m) = 100 / 16 = +6.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q062",
+   "q": "A converging lens of power +4.0 D is placed in coaxial contact with a diverging lens of power -2.0 D. The net power is: / +4.0 D क्षमता के अभिसारी लेंस को -2.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+6.0 D / +6.0 D",
+    "-2.0 D / -2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q063",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q064",
+   "q": "A concave mirror has focal length f = 18 cm. For a real object at 46 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 18 cm है। दर्पण के सामने 46 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-29.6 cm / -29.6 cm",
+    "-25.6 cm / -25.6 cm",
+    "-33.1 cm / -33.1 cm",
+    "29.6 cm / 29.6 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -18 cm and u = -46 cm gives v = -29.6 cm (magnitude 29.6 cm). / f = -18 cm तथा u = -46 cm के साथ 1/v = 1/f - 1/u से v = -29.6 cm (परिमाण 29.6 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q065",
+   "q": "What is the speed of light in a medium of refractive index n = 1.5 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.5 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.00 × 10^8 m/s / 2.00 × 10^8 m/s",
+    "4.50 × 10^8 m/s / 4.50 × 10^8 m/s",
+    "1.76 × 10^8 m/s / 1.76 × 10^8 m/s",
+    "1.00 × 10^8 m/s / 1.00 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q066",
+   "q": "For a ray travelling from a denser medium of refractive index 1.6 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.6 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.62 / 0.62",
+    "1.60 / 1.60",
+    "0.48 / 0.48",
+    "0.31 / 0.31"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.6 = 0.62. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.6 = 0.62।"
+  },
+  {
+   "id": "C12PHY-09-Q067",
+   "q": "A convex lens has a focal length of 20 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 20 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+5.0 D / +5.0 D",
+    "-5.0 D / -5.0 D",
+    "+2.5 D / +2.5 D",
+    "+10.0 D / +10.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.200 m, so P = 1 / f(m) = 100 / 20 = +5.0 D. / मीटर में फोकस दूरी 0.200 m है, अतः P = 1 / f(m) = 100 / 20 = +5.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q068",
+   "q": "A converging lens of power +5.0 D is placed in coaxial contact with a diverging lens of power -2.5 D. The net power is: / +5.0 D क्षमता के अभिसारी लेंस को -2.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "+7.5 D / +7.5 D",
+    "-2.5 D / -2.5 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q069",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q070",
+   "q": "A concave mirror has focal length f = 20 cm. For a real object at 50 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 20 cm है। दर्पण के सामने 50 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-33.3 cm / -33.3 cm",
+    "-29.3 cm / -29.3 cm",
+    "-36.8 cm / -36.8 cm",
+    "33.3 cm / 33.3 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -20 cm and u = -50 cm gives v = -33.3 cm (magnitude 33.3 cm). / f = -20 cm तथा u = -50 cm के साथ 1/v = 1/f - 1/u से v = -33.3 cm (परिमाण 33.3 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q071",
+   "q": "What is the speed of light in a medium of refractive index n = 1.6 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.6 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "4.80 × 10^8 m/s / 4.80 × 10^8 m/s",
+    "1.67 × 10^8 m/s / 1.67 × 10^8 m/s",
+    "0.94 × 10^8 m/s / 0.94 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q072",
+   "q": "For a ray travelling from a denser medium of refractive index 1.8 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.8 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.56 / 0.56",
+    "1.80 / 1.80",
+    "0.43 / 0.43",
+    "0.28 / 0.28"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.8 = 0.56. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.8 = 0.56।"
+  },
+  {
+   "id": "C12PHY-09-Q073",
+   "q": "A convex lens has a focal length of 25 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 25 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "-4.0 D / -4.0 D",
+    "+2.0 D / +2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.250 m, so P = 1 / f(m) = 100 / 25 = +4.0 D. / मीटर में फोकस दूरी 0.250 m है, अतः P = 1 / f(m) = 100 / 25 = +4.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q074",
+   "q": "A converging lens of power +6.0 D is placed in coaxial contact with a diverging lens of power -3.0 D. The net power is: / +6.0 D क्षमता के अभिसारी लेंस को -3.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+3.0 D / +3.0 D",
+    "+9.0 D / +9.0 D",
+    "-3.0 D / -3.0 D",
+    "+18.0 D / +18.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q075",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q076",
+   "q": "A concave mirror has focal length f = 24 cm. For a real object at 58 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 24 cm है। दर्पण के सामने 58 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-40.9 cm / -40.9 cm",
+    "-36.9 cm / -36.9 cm",
+    "-44.4 cm / -44.4 cm",
+    "40.9 cm / 40.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -24 cm and u = -58 cm gives v = -40.9 cm (magnitude 40.9 cm). / f = -24 cm तथा u = -58 cm के साथ 1/v = 1/f - 1/u से v = -40.9 cm (परिमाण 40.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q077",
+   "q": "What is the speed of light in a medium of refractive index n = 1.75 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.75 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.71 × 10^8 m/s / 1.71 × 10^8 m/s",
+    "5.25 × 10^8 m/s / 5.25 × 10^8 m/s",
+    "1.54 × 10^8 m/s / 1.54 × 10^8 m/s",
+    "0.86 × 10^8 m/s / 0.86 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q078",
+   "q": "For a ray travelling from a denser medium of refractive index 2.0 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.0 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.50 / 0.50",
+    "2.00 / 2.00",
+    "0.40 / 0.40",
+    "0.25 / 0.25"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.0 = 0.50. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.0 = 0.50।"
+  },
+  {
+   "id": "C12PHY-09-Q079",
+   "q": "A convex lens has a focal length of 40 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 40 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "-2.5 D / -2.5 D",
+    "+1.2 D / +1.2 D",
+    "+5.0 D / +5.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.400 m, so P = 1 / f(m) = 100 / 40 = +2.5 D. / मीटर में फोकस दूरी 0.400 m है, अतः P = 1 / f(m) = 100 / 40 = +2.5 D।"
+  },
+  {
+   "id": "C12PHY-09-Q080",
+   "q": "A converging lens of power +8.0 D is placed in coaxial contact with a diverging lens of power -4.0 D. The net power is: / +8.0 D क्षमता के अभिसारी लेंस को -4.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "+12.0 D / +12.0 D",
+    "-4.0 D / -4.0 D",
+    "+32.0 D / +32.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q081",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q082",
+   "q": "A concave mirror has focal length f = 25 cm. For a real object at 60 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 25 cm है। दर्पण के सामने 60 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-42.9 cm / -42.9 cm",
+    "-38.9 cm / -38.9 cm",
+    "-46.4 cm / -46.4 cm",
+    "42.9 cm / 42.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -25 cm and u = -60 cm gives v = -42.9 cm (magnitude 42.9 cm). / f = -25 cm तथा u = -60 cm के साथ 1/v = 1/f - 1/u से v = -42.9 cm (परिमाण 42.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q083",
+   "q": "What is the speed of light in a medium of refractive index n = 2.0 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.0 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.50 × 10^8 m/s / 1.50 × 10^8 m/s",
+    "6.00 × 10^8 m/s / 6.00 × 10^8 m/s",
+    "1.36 × 10^8 m/s / 1.36 × 10^8 m/s",
+    "0.75 × 10^8 m/s / 0.75 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q084",
+   "q": "For a ray travelling from a denser medium of refractive index 2.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.45 / 0.45",
+    "2.20 / 2.20",
+    "0.37 / 0.37",
+    "0.23 / 0.23"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.2 = 0.45. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.2 = 0.45।"
+  },
+  {
+   "id": "C12PHY-09-Q085",
+   "q": "A convex lens has a focal length of 50 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 50 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "-2.0 D / -2.0 D",
+    "+1.0 D / +1.0 D",
+    "+4.0 D / +4.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.500 m, so P = 1 / f(m) = 100 / 50 = +2.0 D. / मीटर में फोकस दूरी 0.500 m है, अतः P = 1 / f(m) = 100 / 50 = +2.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q086",
+   "q": "A converging lens of power +2.0 D is placed in coaxial contact with a diverging lens of power -1.0 D. The net power is: / +2.0 D क्षमता के अभिसारी लेंस को -1.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.0 D / +1.0 D",
+    "+3.0 D / +3.0 D",
+    "-1.0 D / -1.0 D",
+    "+2.0 D / +2.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q087",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q088",
+   "q": "A concave mirror has focal length f = 30 cm. For a real object at 70 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 30 cm है। दर्पण के सामने 70 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-52.5 cm / -52.5 cm",
+    "-48.5 cm / -48.5 cm",
+    "-56.0 cm / -56.0 cm",
+    "52.5 cm / 52.5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -30 cm and u = -70 cm gives v = -52.5 cm (magnitude 52.5 cm). / f = -30 cm तथा u = -70 cm के साथ 1/v = 1/f - 1/u से v = -52.5 cm (परिमाण 52.5 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q089",
+   "q": "What is the speed of light in a medium of refractive index n = 2.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.25 × 10^8 m/s / 1.25 × 10^8 m/s",
+    "7.20 × 10^8 m/s / 7.20 × 10^8 m/s",
+    "1.15 × 10^8 m/s / 1.15 × 10^8 m/s",
+    "0.62 × 10^8 m/s / 0.62 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q090",
+   "q": "For a ray travelling from a denser medium of refractive index 2.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.40 / 0.40",
+    "2.50 / 2.50",
+    "0.33 / 0.33",
+    "0.20 / 0.20"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.5 = 0.40. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.5 = 0.40।"
+  },
+  {
+   "id": "C12PHY-09-Q091",
+   "q": "A convex lens has a focal length of 80 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 80 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+1.2 D / +1.2 D",
+    "-1.2 D / -1.2 D",
+    "+0.6 D / +0.6 D",
+    "+2.5 D / +2.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.800 m, so P = 1 / f(m) = 100 / 80 = +1.2 D. / मीटर में फोकस दूरी 0.800 m है, अतः P = 1 / f(m) = 100 / 80 = +1.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q092",
+   "q": "A converging lens of power +3.0 D is placed in coaxial contact with a diverging lens of power -1.5 D. The net power is: / +3.0 D क्षमता के अभिसारी लेंस को -1.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.5 D / +1.5 D",
+    "+4.5 D / +4.5 D",
+    "-1.5 D / -1.5 D",
+    "+9 D / +9 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q093",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q094",
+   "q": "A concave mirror has focal length f = 36 cm. For a real object at 82 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 36 cm है। दर्पण के सामने 82 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-64.2 cm / -64.2 cm",
+    "-60.2 cm / -60.2 cm",
+    "-67.7 cm / -67.7 cm",
+    "64.2 cm / 64.2 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -36 cm and u = -82 cm gives v = -64.2 cm (magnitude 64.2 cm). / f = -36 cm तथा u = -82 cm के साथ 1/v = 1/f - 1/u से v = -64.2 cm (परिमाण 64.2 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q095",
+   "q": "What is the speed of light in a medium of refractive index n = 1.25 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.25 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.40 × 10^8 m/s / 2.40 × 10^8 m/s",
+    "3.75 × 10^8 m/s / 3.75 × 10^8 m/s",
+    "2.07 × 10^8 m/s / 2.07 × 10^8 m/s",
+    "1.20 × 10^8 m/s / 1.20 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q096",
+   "q": "For a ray travelling from a denser medium of refractive index 1.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.83 / 0.83",
+    "1.20 / 1.20",
+    "0.59 / 0.59",
+    "0.42 / 0.42"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.2 = 0.83. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.2 = 0.83।"
+  },
+  {
+   "id": "C12PHY-09-Q097",
+   "q": "A convex lens has a focal length of 10 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 10 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+10.0 D / +10.0 D",
+    "-10.0 D / -10.0 D",
+    "+5.0 D / +5.0 D",
+    "+20.0 D / +20.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.100 m, so P = 1 / f(m) = 100 / 10 = +10.0 D. / मीटर में फोकस दूरी 0.100 m है, अतः P = 1 / f(m) = 100 / 10 = +10.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q098",
+   "q": "A converging lens of power +4.0 D is placed in coaxial contact with a diverging lens of power -2.0 D. The net power is: / +4.0 D क्षमता के अभिसारी लेंस को -2.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+6.0 D / +6.0 D",
+    "-2.0 D / -2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q099",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q100",
+   "q": "A concave mirror has focal length f = 40 cm. For a real object at 90 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 40 cm है। दर्पण के सामने 90 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-72.0 cm / -72.0 cm",
+    "-68.0 cm / -68.0 cm",
+    "-75.5 cm / -75.5 cm",
+    "72.0 cm / 72.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -40 cm and u = -90 cm gives v = -72.0 cm (magnitude 72.0 cm). / f = -40 cm तथा u = -90 cm के साथ 1/v = 1/f - 1/u से v = -72.0 cm (परिमाण 72.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q101",
+   "q": "What is the speed of light in a medium of refractive index n = 1.33 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.33 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.26 × 10^8 m/s / 2.26 × 10^8 m/s",
+    "3.99 × 10^8 m/s / 3.99 × 10^8 m/s",
+    "1.96 × 10^8 m/s / 1.96 × 10^8 m/s",
+    "1.13 × 10^8 m/s / 1.13 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q102",
+   "q": "For a ray travelling from a denser medium of refractive index 1.4 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.4 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.71 / 0.71",
+    "1.40 / 1.40",
+    "0.53 / 0.53",
+    "0.36 / 0.36"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.4 = 0.71. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.4 = 0.71।"
+  },
+  {
+   "id": "C12PHY-09-Q103",
+   "q": "A convex lens has a focal length of 12.5 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 12.5 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+8.0 D / +8.0 D",
+    "-8.0 D / -8.0 D",
+    "+4.0 D / +4.0 D",
+    "+16.0 D / +16.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.125 m, so P = 1 / f(m) = 100 / 12.5 = +8.0 D. / मीटर में फोकस दूरी 0.125 m है, अतः P = 1 / f(m) = 100 / 12.5 = +8.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q104",
+   "q": "A converging lens of power +5.0 D is placed in coaxial contact with a diverging lens of power -2.5 D. The net power is: / +5.0 D क्षमता के अभिसारी लेंस को -2.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "+7.5 D / +7.5 D",
+    "-2.5 D / -2.5 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q105",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q106",
+   "q": "A concave mirror has focal length f = 50 cm. For a real object at 110 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 50 cm है। दर्पण के सामने 110 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-91.7 cm / -91.7 cm",
+    "-87.7 cm / -87.7 cm",
+    "-95.2 cm / -95.2 cm",
+    "91.7 cm / 91.7 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -50 cm and u = -110 cm gives v = -91.7 cm (magnitude 91.7 cm). / f = -50 cm तथा u = -110 cm के साथ 1/v = 1/f - 1/u से v = -91.7 cm (परिमाण 91.7 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q107",
+   "q": "What is the speed of light in a medium of refractive index n = 1.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.14 × 10^8 m/s / 2.14 × 10^8 m/s",
+    "4.20 × 10^8 m/s / 4.20 × 10^8 m/s",
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "1.07 × 10^8 m/s / 1.07 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q108",
+   "q": "For a ray travelling from a denser medium of refractive index 1.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.67 / 0.67",
+    "1.50 / 1.50",
+    "0.50 / 0.50",
+    "0.33 / 0.33"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.5 = 0.67. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.5 = 0.67।"
+  },
+  {
+   "id": "C12PHY-09-Q109",
+   "q": "A convex lens has a focal length of 16 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 16 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+6.2 D / +6.2 D",
+    "-6.2 D / -6.2 D",
+    "+3.1 D / +3.1 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.160 m, so P = 1 / f(m) = 100 / 16 = +6.2 D. / मीटर में फोकस दूरी 0.160 m है, अतः P = 1 / f(m) = 100 / 16 = +6.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q110",
+   "q": "A converging lens of power +6.0 D is placed in coaxial contact with a diverging lens of power -3.0 D. The net power is: / +6.0 D क्षमता के अभिसारी लेंस को -3.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+3.0 D / +3.0 D",
+    "+9.0 D / +9.0 D",
+    "-3.0 D / -3.0 D",
+    "+18.0 D / +18.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q111",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q112",
+   "q": "A concave mirror has focal length f = 60 cm. For a real object at 130 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 60 cm है। दर्पण के सामने 130 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-111.4 cm / -111.4 cm",
+    "-107.4 cm / -107.4 cm",
+    "-114.9 cm / -114.9 cm",
+    "111.4 cm / 111.4 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -60 cm and u = -130 cm gives v = -111.4 cm (magnitude 111.4 cm). / f = -60 cm तथा u = -130 cm के साथ 1/v = 1/f - 1/u से v = -111.4 cm (परिमाण 111.4 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q113",
+   "q": "What is the speed of light in a medium of refractive index n = 1.5 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.5 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.00 × 10^8 m/s / 2.00 × 10^8 m/s",
+    "4.50 × 10^8 m/s / 4.50 × 10^8 m/s",
+    "1.76 × 10^8 m/s / 1.76 × 10^8 m/s",
+    "1.00 × 10^8 m/s / 1.00 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q114",
+   "q": "For a ray travelling from a denser medium of refractive index 1.6 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.6 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.62 / 0.62",
+    "1.60 / 1.60",
+    "0.48 / 0.48",
+    "0.31 / 0.31"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.6 = 0.62. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.6 = 0.62।"
+  },
+  {
+   "id": "C12PHY-09-Q115",
+   "q": "A convex lens has a focal length of 20 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 20 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+5.0 D / +5.0 D",
+    "-5.0 D / -5.0 D",
+    "+2.5 D / +2.5 D",
+    "+10.0 D / +10.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.200 m, so P = 1 / f(m) = 100 / 20 = +5.0 D. / मीटर में फोकस दूरी 0.200 m है, अतः P = 1 / f(m) = 100 / 20 = +5.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q116",
+   "q": "A converging lens of power +8.0 D is placed in coaxial contact with a diverging lens of power -4.0 D. The net power is: / +8.0 D क्षमता के अभिसारी लेंस को -4.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "+12.0 D / +12.0 D",
+    "-4.0 D / -4.0 D",
+    "+32.0 D / +32.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q117",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q118",
+   "q": "A concave mirror has focal length f = 10 cm. For a real object at 30 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 10 cm है। दर्पण के सामने 30 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-15.0 cm / -15.0 cm",
+    "-11.0 cm / -11.0 cm",
+    "-18.5 cm / -18.5 cm",
+    "15.0 cm / 15.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -10 cm and u = -30 cm gives v = -15.0 cm (magnitude 15.0 cm). / f = -10 cm तथा u = -30 cm के साथ 1/v = 1/f - 1/u से v = -15.0 cm (परिमाण 15.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q119",
+   "q": "What is the speed of light in a medium of refractive index n = 1.6 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.6 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "4.80 × 10^8 m/s / 4.80 × 10^8 m/s",
+    "1.67 × 10^8 m/s / 1.67 × 10^8 m/s",
+    "0.94 × 10^8 m/s / 0.94 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q120",
+   "q": "For a ray travelling from a denser medium of refractive index 1.8 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.8 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.56 / 0.56",
+    "1.80 / 1.80",
+    "0.43 / 0.43",
+    "0.28 / 0.28"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.8 = 0.56. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.8 = 0.56।"
+  },
+  {
+   "id": "C12PHY-09-Q121",
+   "q": "A convex lens has a focal length of 25 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 25 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "-4.0 D / -4.0 D",
+    "+2.0 D / +2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.250 m, so P = 1 / f(m) = 100 / 25 = +4.0 D. / मीटर में फोकस दूरी 0.250 m है, अतः P = 1 / f(m) = 100 / 25 = +4.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q122",
+   "q": "A converging lens of power +2.0 D is placed in coaxial contact with a diverging lens of power -1.0 D. The net power is: / +2.0 D क्षमता के अभिसारी लेंस को -1.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.0 D / +1.0 D",
+    "+3.0 D / +3.0 D",
+    "-1.0 D / -1.0 D",
+    "+2.0 D / +2.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q123",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q124",
+   "q": "A concave mirror has focal length f = 12 cm. For a real object at 34 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 12 cm है। दर्पण के सामने 34 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-18.5 cm / -18.5 cm",
+    "-14.5 cm / -14.5 cm",
+    "-22.0 cm / -22.0 cm",
+    "18.5 cm / 18.5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -12 cm and u = -34 cm gives v = -18.5 cm (magnitude 18.5 cm). / f = -12 cm तथा u = -34 cm के साथ 1/v = 1/f - 1/u से v = -18.5 cm (परिमाण 18.5 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q125",
+   "q": "What is the speed of light in a medium of refractive index n = 1.75 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.75 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.71 × 10^8 m/s / 1.71 × 10^8 m/s",
+    "5.25 × 10^8 m/s / 5.25 × 10^8 m/s",
+    "1.54 × 10^8 m/s / 1.54 × 10^8 m/s",
+    "0.86 × 10^8 m/s / 0.86 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q126",
+   "q": "For a ray travelling from a denser medium of refractive index 2.0 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.0 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.50 / 0.50",
+    "2.00 / 2.00",
+    "0.40 / 0.40",
+    "0.25 / 0.25"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.0 = 0.50. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.0 = 0.50।"
+  },
+  {
+   "id": "C12PHY-09-Q127",
+   "q": "A convex lens has a focal length of 40 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 40 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "-2.5 D / -2.5 D",
+    "+1.2 D / +1.2 D",
+    "+5.0 D / +5.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.400 m, so P = 1 / f(m) = 100 / 40 = +2.5 D. / मीटर में फोकस दूरी 0.400 m है, अतः P = 1 / f(m) = 100 / 40 = +2.5 D।"
+  },
+  {
+   "id": "C12PHY-09-Q128",
+   "q": "A converging lens of power +3.0 D is placed in coaxial contact with a diverging lens of power -1.5 D. The net power is: / +3.0 D क्षमता के अभिसारी लेंस को -1.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.5 D / +1.5 D",
+    "+4.5 D / +4.5 D",
+    "-1.5 D / -1.5 D",
+    "+9 D / +9 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q129",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q130",
+   "q": "A concave mirror has focal length f = 15 cm. For a real object at 40 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 15 cm है। दर्पण के सामने 40 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-24.0 cm / -24.0 cm",
+    "-20.0 cm / -20.0 cm",
+    "-27.5 cm / -27.5 cm",
+    "24.0 cm / 24.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -15 cm and u = -40 cm gives v = -24.0 cm (magnitude 24.0 cm). / f = -15 cm तथा u = -40 cm के साथ 1/v = 1/f - 1/u से v = -24.0 cm (परिमाण 24.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q131",
+   "q": "What is the speed of light in a medium of refractive index n = 2.0 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.0 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.50 × 10^8 m/s / 1.50 × 10^8 m/s",
+    "6.00 × 10^8 m/s / 6.00 × 10^8 m/s",
+    "1.36 × 10^8 m/s / 1.36 × 10^8 m/s",
+    "0.75 × 10^8 m/s / 0.75 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q132",
+   "q": "For a ray travelling from a denser medium of refractive index 2.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.45 / 0.45",
+    "2.20 / 2.20",
+    "0.37 / 0.37",
+    "0.23 / 0.23"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.2 = 0.45. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.2 = 0.45।"
+  },
+  {
+   "id": "C12PHY-09-Q133",
+   "q": "A convex lens has a focal length of 50 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 50 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "-2.0 D / -2.0 D",
+    "+1.0 D / +1.0 D",
+    "+4.0 D / +4.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.500 m, so P = 1 / f(m) = 100 / 50 = +2.0 D. / मीटर में फोकस दूरी 0.500 m है, अतः P = 1 / f(m) = 100 / 50 = +2.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q134",
+   "q": "A converging lens of power +4.0 D is placed in coaxial contact with a diverging lens of power -2.0 D. The net power is: / +4.0 D क्षमता के अभिसारी लेंस को -2.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+6.0 D / +6.0 D",
+    "-2.0 D / -2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q135",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q136",
+   "q": "A concave mirror has focal length f = 18 cm. For a real object at 46 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 18 cm है। दर्पण के सामने 46 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-29.6 cm / -29.6 cm",
+    "-25.6 cm / -25.6 cm",
+    "-33.1 cm / -33.1 cm",
+    "29.6 cm / 29.6 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -18 cm and u = -46 cm gives v = -29.6 cm (magnitude 29.6 cm). / f = -18 cm तथा u = -46 cm के साथ 1/v = 1/f - 1/u से v = -29.6 cm (परिमाण 29.6 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q137",
+   "q": "What is the speed of light in a medium of refractive index n = 2.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.25 × 10^8 m/s / 1.25 × 10^8 m/s",
+    "7.20 × 10^8 m/s / 7.20 × 10^8 m/s",
+    "1.15 × 10^8 m/s / 1.15 × 10^8 m/s",
+    "0.62 × 10^8 m/s / 0.62 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q138",
+   "q": "For a ray travelling from a denser medium of refractive index 2.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.40 / 0.40",
+    "2.50 / 2.50",
+    "0.33 / 0.33",
+    "0.20 / 0.20"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.5 = 0.40. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.5 = 0.40।"
+  },
+  {
+   "id": "C12PHY-09-Q139",
+   "q": "A convex lens has a focal length of 80 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 80 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+1.2 D / +1.2 D",
+    "-1.2 D / -1.2 D",
+    "+0.6 D / +0.6 D",
+    "+2.5 D / +2.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.800 m, so P = 1 / f(m) = 100 / 80 = +1.2 D. / मीटर में फोकस दूरी 0.800 m है, अतः P = 1 / f(m) = 100 / 80 = +1.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q140",
+   "q": "A converging lens of power +5.0 D is placed in coaxial contact with a diverging lens of power -2.5 D. The net power is: / +5.0 D क्षमता के अभिसारी लेंस को -2.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "+7.5 D / +7.5 D",
+    "-2.5 D / -2.5 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q141",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q142",
+   "q": "A concave mirror has focal length f = 20 cm. For a real object at 50 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 20 cm है। दर्पण के सामने 50 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-33.3 cm / -33.3 cm",
+    "-29.3 cm / -29.3 cm",
+    "-36.8 cm / -36.8 cm",
+    "33.3 cm / 33.3 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -20 cm and u = -50 cm gives v = -33.3 cm (magnitude 33.3 cm). / f = -20 cm तथा u = -50 cm के साथ 1/v = 1/f - 1/u से v = -33.3 cm (परिमाण 33.3 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q143",
+   "q": "What is the speed of light in a medium of refractive index n = 1.25 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.25 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.40 × 10^8 m/s / 2.40 × 10^8 m/s",
+    "3.75 × 10^8 m/s / 3.75 × 10^8 m/s",
+    "2.07 × 10^8 m/s / 2.07 × 10^8 m/s",
+    "1.20 × 10^8 m/s / 1.20 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q144",
+   "q": "For a ray travelling from a denser medium of refractive index 1.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.83 / 0.83",
+    "1.20 / 1.20",
+    "0.59 / 0.59",
+    "0.42 / 0.42"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.2 = 0.83. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.2 = 0.83।"
+  },
+  {
+   "id": "C12PHY-09-Q145",
+   "q": "A convex lens has a focal length of 10 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 10 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+10.0 D / +10.0 D",
+    "-10.0 D / -10.0 D",
+    "+5.0 D / +5.0 D",
+    "+20.0 D / +20.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.100 m, so P = 1 / f(m) = 100 / 10 = +10.0 D. / मीटर में फोकस दूरी 0.100 m है, अतः P = 1 / f(m) = 100 / 10 = +10.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q146",
+   "q": "A converging lens of power +6.0 D is placed in coaxial contact with a diverging lens of power -3.0 D. The net power is: / +6.0 D क्षमता के अभिसारी लेंस को -3.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+3.0 D / +3.0 D",
+    "+9.0 D / +9.0 D",
+    "-3.0 D / -3.0 D",
+    "+18.0 D / +18.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q147",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q148",
+   "q": "A concave mirror has focal length f = 24 cm. For a real object at 58 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 24 cm है। दर्पण के सामने 58 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-40.9 cm / -40.9 cm",
+    "-36.9 cm / -36.9 cm",
+    "-44.4 cm / -44.4 cm",
+    "40.9 cm / 40.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -24 cm and u = -58 cm gives v = -40.9 cm (magnitude 40.9 cm). / f = -24 cm तथा u = -58 cm के साथ 1/v = 1/f - 1/u से v = -40.9 cm (परिमाण 40.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q149",
+   "q": "What is the speed of light in a medium of refractive index n = 1.33 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.33 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.26 × 10^8 m/s / 2.26 × 10^8 m/s",
+    "3.99 × 10^8 m/s / 3.99 × 10^8 m/s",
+    "1.96 × 10^8 m/s / 1.96 × 10^8 m/s",
+    "1.13 × 10^8 m/s / 1.13 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q150",
+   "q": "For a ray travelling from a denser medium of refractive index 1.4 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.4 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.71 / 0.71",
+    "1.40 / 1.40",
+    "0.53 / 0.53",
+    "0.36 / 0.36"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.4 = 0.71. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.4 = 0.71।"
+  },
+  {
+   "id": "C12PHY-09-Q151",
+   "q": "A convex lens has a focal length of 12.5 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 12.5 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+8.0 D / +8.0 D",
+    "-8.0 D / -8.0 D",
+    "+4.0 D / +4.0 D",
+    "+16.0 D / +16.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.125 m, so P = 1 / f(m) = 100 / 12.5 = +8.0 D. / मीटर में फोकस दूरी 0.125 m है, अतः P = 1 / f(m) = 100 / 12.5 = +8.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q152",
+   "q": "A converging lens of power +8.0 D is placed in coaxial contact with a diverging lens of power -4.0 D. The net power is: / +8.0 D क्षमता के अभिसारी लेंस को -4.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "+12.0 D / +12.0 D",
+    "-4.0 D / -4.0 D",
+    "+32.0 D / +32.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q153",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q154",
+   "q": "A concave mirror has focal length f = 25 cm. For a real object at 60 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 25 cm है। दर्पण के सामने 60 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-42.9 cm / -42.9 cm",
+    "-38.9 cm / -38.9 cm",
+    "-46.4 cm / -46.4 cm",
+    "42.9 cm / 42.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -25 cm and u = -60 cm gives v = -42.9 cm (magnitude 42.9 cm). / f = -25 cm तथा u = -60 cm के साथ 1/v = 1/f - 1/u से v = -42.9 cm (परिमाण 42.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q155",
+   "q": "What is the speed of light in a medium of refractive index n = 1.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.14 × 10^8 m/s / 2.14 × 10^8 m/s",
+    "4.20 × 10^8 m/s / 4.20 × 10^8 m/s",
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "1.07 × 10^8 m/s / 1.07 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q156",
+   "q": "For a ray travelling from a denser medium of refractive index 1.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.67 / 0.67",
+    "1.50 / 1.50",
+    "0.50 / 0.50",
+    "0.33 / 0.33"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.5 = 0.67. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.5 = 0.67।"
+  },
+  {
+   "id": "C12PHY-09-Q157",
+   "q": "A convex lens has a focal length of 16 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 16 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+6.2 D / +6.2 D",
+    "-6.2 D / -6.2 D",
+    "+3.1 D / +3.1 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.160 m, so P = 1 / f(m) = 100 / 16 = +6.2 D. / मीटर में फोकस दूरी 0.160 m है, अतः P = 1 / f(m) = 100 / 16 = +6.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q158",
+   "q": "A converging lens of power +2.0 D is placed in coaxial contact with a diverging lens of power -1.0 D. The net power is: / +2.0 D क्षमता के अभिसारी लेंस को -1.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.0 D / +1.0 D",
+    "+3.0 D / +3.0 D",
+    "-1.0 D / -1.0 D",
+    "+2.0 D / +2.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q159",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q160",
+   "q": "A concave mirror has focal length f = 30 cm. For a real object at 70 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 30 cm है। दर्पण के सामने 70 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-52.5 cm / -52.5 cm",
+    "-48.5 cm / -48.5 cm",
+    "-56.0 cm / -56.0 cm",
+    "52.5 cm / 52.5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -30 cm and u = -70 cm gives v = -52.5 cm (magnitude 52.5 cm). / f = -30 cm तथा u = -70 cm के साथ 1/v = 1/f - 1/u से v = -52.5 cm (परिमाण 52.5 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q161",
+   "q": "What is the speed of light in a medium of refractive index n = 1.5 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.5 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.00 × 10^8 m/s / 2.00 × 10^8 m/s",
+    "4.50 × 10^8 m/s / 4.50 × 10^8 m/s",
+    "1.76 × 10^8 m/s / 1.76 × 10^8 m/s",
+    "1.00 × 10^8 m/s / 1.00 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q162",
+   "q": "For a ray travelling from a denser medium of refractive index 1.6 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.6 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.62 / 0.62",
+    "1.60 / 1.60",
+    "0.48 / 0.48",
+    "0.31 / 0.31"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.6 = 0.62. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.6 = 0.62।"
+  },
+  {
+   "id": "C12PHY-09-Q163",
+   "q": "A convex lens has a focal length of 20 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 20 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+5.0 D / +5.0 D",
+    "-5.0 D / -5.0 D",
+    "+2.5 D / +2.5 D",
+    "+10.0 D / +10.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.200 m, so P = 1 / f(m) = 100 / 20 = +5.0 D. / मीटर में फोकस दूरी 0.200 m है, अतः P = 1 / f(m) = 100 / 20 = +5.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q164",
+   "q": "A converging lens of power +3.0 D is placed in coaxial contact with a diverging lens of power -1.5 D. The net power is: / +3.0 D क्षमता के अभिसारी लेंस को -1.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.5 D / +1.5 D",
+    "+4.5 D / +4.5 D",
+    "-1.5 D / -1.5 D",
+    "+9 D / +9 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q165",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q166",
+   "q": "A concave mirror has focal length f = 36 cm. For a real object at 82 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 36 cm है। दर्पण के सामने 82 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-64.2 cm / -64.2 cm",
+    "-60.2 cm / -60.2 cm",
+    "-67.7 cm / -67.7 cm",
+    "64.2 cm / 64.2 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -36 cm and u = -82 cm gives v = -64.2 cm (magnitude 64.2 cm). / f = -36 cm तथा u = -82 cm के साथ 1/v = 1/f - 1/u से v = -64.2 cm (परिमाण 64.2 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q167",
+   "q": "What is the speed of light in a medium of refractive index n = 1.6 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.6 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "4.80 × 10^8 m/s / 4.80 × 10^8 m/s",
+    "1.67 × 10^8 m/s / 1.67 × 10^8 m/s",
+    "0.94 × 10^8 m/s / 0.94 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q168",
+   "q": "For a ray travelling from a denser medium of refractive index 1.8 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.8 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.56 / 0.56",
+    "1.80 / 1.80",
+    "0.43 / 0.43",
+    "0.28 / 0.28"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.8 = 0.56. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.8 = 0.56।"
+  },
+  {
+   "id": "C12PHY-09-Q169",
+   "q": "A convex lens has a focal length of 25 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 25 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "-4.0 D / -4.0 D",
+    "+2.0 D / +2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.250 m, so P = 1 / f(m) = 100 / 25 = +4.0 D. / मीटर में फोकस दूरी 0.250 m है, अतः P = 1 / f(m) = 100 / 25 = +4.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q170",
+   "q": "A converging lens of power +4.0 D is placed in coaxial contact with a diverging lens of power -2.0 D. The net power is: / +4.0 D क्षमता के अभिसारी लेंस को -2.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+6.0 D / +6.0 D",
+    "-2.0 D / -2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q171",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q172",
+   "q": "A concave mirror has focal length f = 40 cm. For a real object at 90 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 40 cm है। दर्पण के सामने 90 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-72.0 cm / -72.0 cm",
+    "-68.0 cm / -68.0 cm",
+    "-75.5 cm / -75.5 cm",
+    "72.0 cm / 72.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -40 cm and u = -90 cm gives v = -72.0 cm (magnitude 72.0 cm). / f = -40 cm तथा u = -90 cm के साथ 1/v = 1/f - 1/u से v = -72.0 cm (परिमाण 72.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q173",
+   "q": "What is the speed of light in a medium of refractive index n = 1.75 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.75 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.71 × 10^8 m/s / 1.71 × 10^8 m/s",
+    "5.25 × 10^8 m/s / 5.25 × 10^8 m/s",
+    "1.54 × 10^8 m/s / 1.54 × 10^8 m/s",
+    "0.86 × 10^8 m/s / 0.86 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q174",
+   "q": "For a ray travelling from a denser medium of refractive index 2.0 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.0 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.50 / 0.50",
+    "2.00 / 2.00",
+    "0.40 / 0.40",
+    "0.25 / 0.25"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.0 = 0.50. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.0 = 0.50।"
+  },
+  {
+   "id": "C12PHY-09-Q175",
+   "q": "A convex lens has a focal length of 40 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 40 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "-2.5 D / -2.5 D",
+    "+1.2 D / +1.2 D",
+    "+5.0 D / +5.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.400 m, so P = 1 / f(m) = 100 / 40 = +2.5 D. / मीटर में फोकस दूरी 0.400 m है, अतः P = 1 / f(m) = 100 / 40 = +2.5 D।"
+  },
+  {
+   "id": "C12PHY-09-Q176",
+   "q": "A converging lens of power +5.0 D is placed in coaxial contact with a diverging lens of power -2.5 D. The net power is: / +5.0 D क्षमता के अभिसारी लेंस को -2.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "+7.5 D / +7.5 D",
+    "-2.5 D / -2.5 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q177",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q178",
+   "q": "A concave mirror has focal length f = 50 cm. For a real object at 110 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 50 cm है। दर्पण के सामने 110 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-91.7 cm / -91.7 cm",
+    "-87.7 cm / -87.7 cm",
+    "-95.2 cm / -95.2 cm",
+    "91.7 cm / 91.7 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -50 cm and u = -110 cm gives v = -91.7 cm (magnitude 91.7 cm). / f = -50 cm तथा u = -110 cm के साथ 1/v = 1/f - 1/u से v = -91.7 cm (परिमाण 91.7 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q179",
+   "q": "What is the speed of light in a medium of refractive index n = 2.0 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.0 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.50 × 10^8 m/s / 1.50 × 10^8 m/s",
+    "6.00 × 10^8 m/s / 6.00 × 10^8 m/s",
+    "1.36 × 10^8 m/s / 1.36 × 10^8 m/s",
+    "0.75 × 10^8 m/s / 0.75 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q180",
+   "q": "For a ray travelling from a denser medium of refractive index 2.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.45 / 0.45",
+    "2.20 / 2.20",
+    "0.37 / 0.37",
+    "0.23 / 0.23"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.2 = 0.45. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.2 = 0.45।"
+  },
+  {
+   "id": "C12PHY-09-Q181",
+   "q": "A convex lens has a focal length of 50 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 50 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "-2.0 D / -2.0 D",
+    "+1.0 D / +1.0 D",
+    "+4.0 D / +4.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.500 m, so P = 1 / f(m) = 100 / 50 = +2.0 D. / मीटर में फोकस दूरी 0.500 m है, अतः P = 1 / f(m) = 100 / 50 = +2.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q182",
+   "q": "A converging lens of power +6.0 D is placed in coaxial contact with a diverging lens of power -3.0 D. The net power is: / +6.0 D क्षमता के अभिसारी लेंस को -3.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+3.0 D / +3.0 D",
+    "+9.0 D / +9.0 D",
+    "-3.0 D / -3.0 D",
+    "+18.0 D / +18.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q183",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q184",
+   "q": "A concave mirror has focal length f = 60 cm. For a real object at 130 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 60 cm है। दर्पण के सामने 130 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-111.4 cm / -111.4 cm",
+    "-107.4 cm / -107.4 cm",
+    "-114.9 cm / -114.9 cm",
+    "111.4 cm / 111.4 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -60 cm and u = -130 cm gives v = -111.4 cm (magnitude 111.4 cm). / f = -60 cm तथा u = -130 cm के साथ 1/v = 1/f - 1/u से v = -111.4 cm (परिमाण 111.4 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q185",
+   "q": "What is the speed of light in a medium of refractive index n = 2.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.25 × 10^8 m/s / 1.25 × 10^8 m/s",
+    "7.20 × 10^8 m/s / 7.20 × 10^8 m/s",
+    "1.15 × 10^8 m/s / 1.15 × 10^8 m/s",
+    "0.62 × 10^8 m/s / 0.62 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q186",
+   "q": "For a ray travelling from a denser medium of refractive index 2.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.40 / 0.40",
+    "2.50 / 2.50",
+    "0.33 / 0.33",
+    "0.20 / 0.20"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.5 = 0.40. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.5 = 0.40।"
+  },
+  {
+   "id": "C12PHY-09-Q187",
+   "q": "A convex lens has a focal length of 80 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 80 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+1.2 D / +1.2 D",
+    "-1.2 D / -1.2 D",
+    "+0.6 D / +0.6 D",
+    "+2.5 D / +2.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.800 m, so P = 1 / f(m) = 100 / 80 = +1.2 D. / मीटर में फोकस दूरी 0.800 m है, अतः P = 1 / f(m) = 100 / 80 = +1.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q188",
+   "q": "A converging lens of power +8.0 D is placed in coaxial contact with a diverging lens of power -4.0 D. The net power is: / +8.0 D क्षमता के अभिसारी लेंस को -4.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "+12.0 D / +12.0 D",
+    "-4.0 D / -4.0 D",
+    "+32.0 D / +32.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q189",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q190",
+   "q": "A concave mirror has focal length f = 10 cm. For a real object at 30 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 10 cm है। दर्पण के सामने 30 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-15.0 cm / -15.0 cm",
+    "-11.0 cm / -11.0 cm",
+    "-18.5 cm / -18.5 cm",
+    "15.0 cm / 15.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -10 cm and u = -30 cm gives v = -15.0 cm (magnitude 15.0 cm). / f = -10 cm तथा u = -30 cm के साथ 1/v = 1/f - 1/u से v = -15.0 cm (परिमाण 15.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q191",
+   "q": "What is the speed of light in a medium of refractive index n = 1.25 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.25 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.40 × 10^8 m/s / 2.40 × 10^8 m/s",
+    "3.75 × 10^8 m/s / 3.75 × 10^8 m/s",
+    "2.07 × 10^8 m/s / 2.07 × 10^8 m/s",
+    "1.20 × 10^8 m/s / 1.20 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q192",
+   "q": "For a ray travelling from a denser medium of refractive index 1.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.83 / 0.83",
+    "1.20 / 1.20",
+    "0.59 / 0.59",
+    "0.42 / 0.42"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.2 = 0.83. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.2 = 0.83।"
+  },
+  {
+   "id": "C12PHY-09-Q193",
+   "q": "A convex lens has a focal length of 10 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 10 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+10.0 D / +10.0 D",
+    "-10.0 D / -10.0 D",
+    "+5.0 D / +5.0 D",
+    "+20.0 D / +20.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.100 m, so P = 1 / f(m) = 100 / 10 = +10.0 D. / मीटर में फोकस दूरी 0.100 m है, अतः P = 1 / f(m) = 100 / 10 = +10.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q194",
+   "q": "A converging lens of power +2.0 D is placed in coaxial contact with a diverging lens of power -1.0 D. The net power is: / +2.0 D क्षमता के अभिसारी लेंस को -1.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.0 D / +1.0 D",
+    "+3.0 D / +3.0 D",
+    "-1.0 D / -1.0 D",
+    "+2.0 D / +2.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q195",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q196",
+   "q": "A concave mirror has focal length f = 12 cm. For a real object at 34 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 12 cm है। दर्पण के सामने 34 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-18.5 cm / -18.5 cm",
+    "-14.5 cm / -14.5 cm",
+    "-22.0 cm / -22.0 cm",
+    "18.5 cm / 18.5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -12 cm and u = -34 cm gives v = -18.5 cm (magnitude 18.5 cm). / f = -12 cm तथा u = -34 cm के साथ 1/v = 1/f - 1/u से v = -18.5 cm (परिमाण 18.5 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q197",
+   "q": "What is the speed of light in a medium of refractive index n = 1.33 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.33 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.26 × 10^8 m/s / 2.26 × 10^8 m/s",
+    "3.99 × 10^8 m/s / 3.99 × 10^8 m/s",
+    "1.96 × 10^8 m/s / 1.96 × 10^8 m/s",
+    "1.13 × 10^8 m/s / 1.13 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q198",
+   "q": "For a ray travelling from a denser medium of refractive index 1.4 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.4 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.71 / 0.71",
+    "1.40 / 1.40",
+    "0.53 / 0.53",
+    "0.36 / 0.36"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.4 = 0.71. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.4 = 0.71।"
+  },
+  {
+   "id": "C12PHY-09-Q199",
+   "q": "A convex lens has a focal length of 12.5 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 12.5 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+8.0 D / +8.0 D",
+    "-8.0 D / -8.0 D",
+    "+4.0 D / +4.0 D",
+    "+16.0 D / +16.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.125 m, so P = 1 / f(m) = 100 / 12.5 = +8.0 D. / मीटर में फोकस दूरी 0.125 m है, अतः P = 1 / f(m) = 100 / 12.5 = +8.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q200",
+   "q": "A converging lens of power +3.0 D is placed in coaxial contact with a diverging lens of power -1.5 D. The net power is: / +3.0 D क्षमता के अभिसारी लेंस को -1.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.5 D / +1.5 D",
+    "+4.5 D / +4.5 D",
+    "-1.5 D / -1.5 D",
+    "+9 D / +9 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q201",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q202",
+   "q": "A concave mirror has focal length f = 15 cm. For a real object at 40 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 15 cm है। दर्पण के सामने 40 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-24.0 cm / -24.0 cm",
+    "-20.0 cm / -20.0 cm",
+    "-27.5 cm / -27.5 cm",
+    "24.0 cm / 24.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -15 cm and u = -40 cm gives v = -24.0 cm (magnitude 24.0 cm). / f = -15 cm तथा u = -40 cm के साथ 1/v = 1/f - 1/u से v = -24.0 cm (परिमाण 24.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q203",
+   "q": "What is the speed of light in a medium of refractive index n = 1.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.14 × 10^8 m/s / 2.14 × 10^8 m/s",
+    "4.20 × 10^8 m/s / 4.20 × 10^8 m/s",
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "1.07 × 10^8 m/s / 1.07 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q204",
+   "q": "For a ray travelling from a denser medium of refractive index 1.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.67 / 0.67",
+    "1.50 / 1.50",
+    "0.50 / 0.50",
+    "0.33 / 0.33"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.5 = 0.67. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.5 = 0.67।"
+  },
+  {
+   "id": "C12PHY-09-Q205",
+   "q": "A convex lens has a focal length of 16 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 16 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+6.2 D / +6.2 D",
+    "-6.2 D / -6.2 D",
+    "+3.1 D / +3.1 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.160 m, so P = 1 / f(m) = 100 / 16 = +6.2 D. / मीटर में फोकस दूरी 0.160 m है, अतः P = 1 / f(m) = 100 / 16 = +6.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q206",
+   "q": "A converging lens of power +4.0 D is placed in coaxial contact with a diverging lens of power -2.0 D. The net power is: / +4.0 D क्षमता के अभिसारी लेंस को -2.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+6.0 D / +6.0 D",
+    "-2.0 D / -2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q207",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q208",
+   "q": "A concave mirror has focal length f = 18 cm. For a real object at 46 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 18 cm है। दर्पण के सामने 46 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-29.6 cm / -29.6 cm",
+    "-25.6 cm / -25.6 cm",
+    "-33.1 cm / -33.1 cm",
+    "29.6 cm / 29.6 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -18 cm and u = -46 cm gives v = -29.6 cm (magnitude 29.6 cm). / f = -18 cm तथा u = -46 cm के साथ 1/v = 1/f - 1/u से v = -29.6 cm (परिमाण 29.6 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q209",
+   "q": "What is the speed of light in a medium of refractive index n = 1.5 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.5 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.00 × 10^8 m/s / 2.00 × 10^8 m/s",
+    "4.50 × 10^8 m/s / 4.50 × 10^8 m/s",
+    "1.76 × 10^8 m/s / 1.76 × 10^8 m/s",
+    "1.00 × 10^8 m/s / 1.00 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q210",
+   "q": "For a ray travelling from a denser medium of refractive index 1.6 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.6 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.62 / 0.62",
+    "1.60 / 1.60",
+    "0.48 / 0.48",
+    "0.31 / 0.31"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.6 = 0.62. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.6 = 0.62।"
+  },
+  {
+   "id": "C12PHY-09-Q211",
+   "q": "A convex lens has a focal length of 20 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 20 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+5.0 D / +5.0 D",
+    "-5.0 D / -5.0 D",
+    "+2.5 D / +2.5 D",
+    "+10.0 D / +10.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.200 m, so P = 1 / f(m) = 100 / 20 = +5.0 D. / मीटर में फोकस दूरी 0.200 m है, अतः P = 1 / f(m) = 100 / 20 = +5.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q212",
+   "q": "A converging lens of power +5.0 D is placed in coaxial contact with a diverging lens of power -2.5 D. The net power is: / +5.0 D क्षमता के अभिसारी लेंस को -2.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "+7.5 D / +7.5 D",
+    "-2.5 D / -2.5 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q213",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q214",
+   "q": "A concave mirror has focal length f = 20 cm. For a real object at 50 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 20 cm है। दर्पण के सामने 50 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-33.3 cm / -33.3 cm",
+    "-29.3 cm / -29.3 cm",
+    "-36.8 cm / -36.8 cm",
+    "33.3 cm / 33.3 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -20 cm and u = -50 cm gives v = -33.3 cm (magnitude 33.3 cm). / f = -20 cm तथा u = -50 cm के साथ 1/v = 1/f - 1/u से v = -33.3 cm (परिमाण 33.3 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q215",
+   "q": "What is the speed of light in a medium of refractive index n = 1.6 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.6 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "4.80 × 10^8 m/s / 4.80 × 10^8 m/s",
+    "1.67 × 10^8 m/s / 1.67 × 10^8 m/s",
+    "0.94 × 10^8 m/s / 0.94 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q216",
+   "q": "For a ray travelling from a denser medium of refractive index 1.8 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.8 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.56 / 0.56",
+    "1.80 / 1.80",
+    "0.43 / 0.43",
+    "0.28 / 0.28"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.8 = 0.56. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.8 = 0.56।"
+  },
+  {
+   "id": "C12PHY-09-Q217",
+   "q": "A convex lens has a focal length of 25 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 25 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "-4.0 D / -4.0 D",
+    "+2.0 D / +2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.250 m, so P = 1 / f(m) = 100 / 25 = +4.0 D. / मीटर में फोकस दूरी 0.250 m है, अतः P = 1 / f(m) = 100 / 25 = +4.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q218",
+   "q": "A converging lens of power +6.0 D is placed in coaxial contact with a diverging lens of power -3.0 D. The net power is: / +6.0 D क्षमता के अभिसारी लेंस को -3.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+3.0 D / +3.0 D",
+    "+9.0 D / +9.0 D",
+    "-3.0 D / -3.0 D",
+    "+18.0 D / +18.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q219",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q220",
+   "q": "A concave mirror has focal length f = 24 cm. For a real object at 58 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 24 cm है। दर्पण के सामने 58 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-40.9 cm / -40.9 cm",
+    "-36.9 cm / -36.9 cm",
+    "-44.4 cm / -44.4 cm",
+    "40.9 cm / 40.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -24 cm and u = -58 cm gives v = -40.9 cm (magnitude 40.9 cm). / f = -24 cm तथा u = -58 cm के साथ 1/v = 1/f - 1/u से v = -40.9 cm (परिमाण 40.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q221",
+   "q": "What is the speed of light in a medium of refractive index n = 1.75 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.75 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.71 × 10^8 m/s / 1.71 × 10^8 m/s",
+    "5.25 × 10^8 m/s / 5.25 × 10^8 m/s",
+    "1.54 × 10^8 m/s / 1.54 × 10^8 m/s",
+    "0.86 × 10^8 m/s / 0.86 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q222",
+   "q": "For a ray travelling from a denser medium of refractive index 2.0 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.0 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.50 / 0.50",
+    "2.00 / 2.00",
+    "0.40 / 0.40",
+    "0.25 / 0.25"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.0 = 0.50. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.0 = 0.50।"
+  },
+  {
+   "id": "C12PHY-09-Q223",
+   "q": "A convex lens has a focal length of 40 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 40 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "-2.5 D / -2.5 D",
+    "+1.2 D / +1.2 D",
+    "+5.0 D / +5.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.400 m, so P = 1 / f(m) = 100 / 40 = +2.5 D. / मीटर में फोकस दूरी 0.400 m है, अतः P = 1 / f(m) = 100 / 40 = +2.5 D।"
+  },
+  {
+   "id": "C12PHY-09-Q224",
+   "q": "A converging lens of power +8.0 D is placed in coaxial contact with a diverging lens of power -4.0 D. The net power is: / +8.0 D क्षमता के अभिसारी लेंस को -4.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "+12.0 D / +12.0 D",
+    "-4.0 D / -4.0 D",
+    "+32.0 D / +32.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q225",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q226",
+   "q": "A concave mirror has focal length f = 25 cm. For a real object at 60 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 25 cm है। दर्पण के सामने 60 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-42.9 cm / -42.9 cm",
+    "-38.9 cm / -38.9 cm",
+    "-46.4 cm / -46.4 cm",
+    "42.9 cm / 42.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -25 cm and u = -60 cm gives v = -42.9 cm (magnitude 42.9 cm). / f = -25 cm तथा u = -60 cm के साथ 1/v = 1/f - 1/u से v = -42.9 cm (परिमाण 42.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q227",
+   "q": "What is the speed of light in a medium of refractive index n = 2.0 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.0 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.50 × 10^8 m/s / 1.50 × 10^8 m/s",
+    "6.00 × 10^8 m/s / 6.00 × 10^8 m/s",
+    "1.36 × 10^8 m/s / 1.36 × 10^8 m/s",
+    "0.75 × 10^8 m/s / 0.75 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q228",
+   "q": "For a ray travelling from a denser medium of refractive index 2.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.45 / 0.45",
+    "2.20 / 2.20",
+    "0.37 / 0.37",
+    "0.23 / 0.23"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.2 = 0.45. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.2 = 0.45।"
+  },
+  {
+   "id": "C12PHY-09-Q229",
+   "q": "A convex lens has a focal length of 50 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 50 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "-2.0 D / -2.0 D",
+    "+1.0 D / +1.0 D",
+    "+4.0 D / +4.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.500 m, so P = 1 / f(m) = 100 / 50 = +2.0 D. / मीटर में फोकस दूरी 0.500 m है, अतः P = 1 / f(m) = 100 / 50 = +2.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q230",
+   "q": "A converging lens of power +2.0 D is placed in coaxial contact with a diverging lens of power -1.0 D. The net power is: / +2.0 D क्षमता के अभिसारी लेंस को -1.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.0 D / +1.0 D",
+    "+3.0 D / +3.0 D",
+    "-1.0 D / -1.0 D",
+    "+2.0 D / +2.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q231",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q232",
+   "q": "A concave mirror has focal length f = 30 cm. For a real object at 70 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 30 cm है। दर्पण के सामने 70 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-52.5 cm / -52.5 cm",
+    "-48.5 cm / -48.5 cm",
+    "-56.0 cm / -56.0 cm",
+    "52.5 cm / 52.5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -30 cm and u = -70 cm gives v = -52.5 cm (magnitude 52.5 cm). / f = -30 cm तथा u = -70 cm के साथ 1/v = 1/f - 1/u से v = -52.5 cm (परिमाण 52.5 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q233",
+   "q": "What is the speed of light in a medium of refractive index n = 2.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.25 × 10^8 m/s / 1.25 × 10^8 m/s",
+    "7.20 × 10^8 m/s / 7.20 × 10^8 m/s",
+    "1.15 × 10^8 m/s / 1.15 × 10^8 m/s",
+    "0.62 × 10^8 m/s / 0.62 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q234",
+   "q": "For a ray travelling from a denser medium of refractive index 2.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.40 / 0.40",
+    "2.50 / 2.50",
+    "0.33 / 0.33",
+    "0.20 / 0.20"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.5 = 0.40. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.5 = 0.40।"
+  },
+  {
+   "id": "C12PHY-09-Q235",
+   "q": "A convex lens has a focal length of 80 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 80 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+1.2 D / +1.2 D",
+    "-1.2 D / -1.2 D",
+    "+0.6 D / +0.6 D",
+    "+2.5 D / +2.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.800 m, so P = 1 / f(m) = 100 / 80 = +1.2 D. / मीटर में फोकस दूरी 0.800 m है, अतः P = 1 / f(m) = 100 / 80 = +1.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q236",
+   "q": "A converging lens of power +3.0 D is placed in coaxial contact with a diverging lens of power -1.5 D. The net power is: / +3.0 D क्षमता के अभिसारी लेंस को -1.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.5 D / +1.5 D",
+    "+4.5 D / +4.5 D",
+    "-1.5 D / -1.5 D",
+    "+9 D / +9 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q237",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q238",
+   "q": "A concave mirror has focal length f = 36 cm. For a real object at 82 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 36 cm है। दर्पण के सामने 82 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-64.2 cm / -64.2 cm",
+    "-60.2 cm / -60.2 cm",
+    "-67.7 cm / -67.7 cm",
+    "64.2 cm / 64.2 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -36 cm and u = -82 cm gives v = -64.2 cm (magnitude 64.2 cm). / f = -36 cm तथा u = -82 cm के साथ 1/v = 1/f - 1/u से v = -64.2 cm (परिमाण 64.2 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q239",
+   "q": "What is the speed of light in a medium of refractive index n = 1.25 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.25 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.40 × 10^8 m/s / 2.40 × 10^8 m/s",
+    "3.75 × 10^8 m/s / 3.75 × 10^8 m/s",
+    "2.07 × 10^8 m/s / 2.07 × 10^8 m/s",
+    "1.20 × 10^8 m/s / 1.20 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q240",
+   "q": "For a ray travelling from a denser medium of refractive index 1.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.83 / 0.83",
+    "1.20 / 1.20",
+    "0.59 / 0.59",
+    "0.42 / 0.42"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.2 = 0.83. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.2 = 0.83।"
+  },
+  {
+   "id": "C12PHY-09-Q241",
+   "q": "A convex lens has a focal length of 10 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 10 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+10.0 D / +10.0 D",
+    "-10.0 D / -10.0 D",
+    "+5.0 D / +5.0 D",
+    "+20.0 D / +20.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.100 m, so P = 1 / f(m) = 100 / 10 = +10.0 D. / मीटर में फोकस दूरी 0.100 m है, अतः P = 1 / f(m) = 100 / 10 = +10.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q242",
+   "q": "A converging lens of power +4.0 D is placed in coaxial contact with a diverging lens of power -2.0 D. The net power is: / +4.0 D क्षमता के अभिसारी लेंस को -2.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+6.0 D / +6.0 D",
+    "-2.0 D / -2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q243",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q244",
+   "q": "A concave mirror has focal length f = 40 cm. For a real object at 90 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 40 cm है। दर्पण के सामने 90 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-72.0 cm / -72.0 cm",
+    "-68.0 cm / -68.0 cm",
+    "-75.5 cm / -75.5 cm",
+    "72.0 cm / 72.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -40 cm and u = -90 cm gives v = -72.0 cm (magnitude 72.0 cm). / f = -40 cm तथा u = -90 cm के साथ 1/v = 1/f - 1/u से v = -72.0 cm (परिमाण 72.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q245",
+   "q": "What is the speed of light in a medium of refractive index n = 1.33 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.33 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.26 × 10^8 m/s / 2.26 × 10^8 m/s",
+    "3.99 × 10^8 m/s / 3.99 × 10^8 m/s",
+    "1.96 × 10^8 m/s / 1.96 × 10^8 m/s",
+    "1.13 × 10^8 m/s / 1.13 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q246",
+   "q": "For a ray travelling from a denser medium of refractive index 1.4 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.4 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.71 / 0.71",
+    "1.40 / 1.40",
+    "0.53 / 0.53",
+    "0.36 / 0.36"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.4 = 0.71. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.4 = 0.71।"
+  },
+  {
+   "id": "C12PHY-09-Q247",
+   "q": "A convex lens has a focal length of 12.5 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 12.5 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+8.0 D / +8.0 D",
+    "-8.0 D / -8.0 D",
+    "+4.0 D / +4.0 D",
+    "+16.0 D / +16.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.125 m, so P = 1 / f(m) = 100 / 12.5 = +8.0 D. / मीटर में फोकस दूरी 0.125 m है, अतः P = 1 / f(m) = 100 / 12.5 = +8.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q248",
+   "q": "A converging lens of power +5.0 D is placed in coaxial contact with a diverging lens of power -2.5 D. The net power is: / +5.0 D क्षमता के अभिसारी लेंस को -2.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "+7.5 D / +7.5 D",
+    "-2.5 D / -2.5 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q249",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q250",
+   "q": "A concave mirror has focal length f = 50 cm. For a real object at 110 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 50 cm है। दर्पण के सामने 110 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-91.7 cm / -91.7 cm",
+    "-87.7 cm / -87.7 cm",
+    "-95.2 cm / -95.2 cm",
+    "91.7 cm / 91.7 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -50 cm and u = -110 cm gives v = -91.7 cm (magnitude 91.7 cm). / f = -50 cm तथा u = -110 cm के साथ 1/v = 1/f - 1/u से v = -91.7 cm (परिमाण 91.7 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q251",
+   "q": "What is the speed of light in a medium of refractive index n = 1.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.14 × 10^8 m/s / 2.14 × 10^8 m/s",
+    "4.20 × 10^8 m/s / 4.20 × 10^8 m/s",
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "1.07 × 10^8 m/s / 1.07 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q252",
+   "q": "For a ray travelling from a denser medium of refractive index 1.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.67 / 0.67",
+    "1.50 / 1.50",
+    "0.50 / 0.50",
+    "0.33 / 0.33"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.5 = 0.67. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.5 = 0.67।"
+  },
+  {
+   "id": "C12PHY-09-Q253",
+   "q": "A convex lens has a focal length of 16 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 16 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+6.2 D / +6.2 D",
+    "-6.2 D / -6.2 D",
+    "+3.1 D / +3.1 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.160 m, so P = 1 / f(m) = 100 / 16 = +6.2 D. / मीटर में फोकस दूरी 0.160 m है, अतः P = 1 / f(m) = 100 / 16 = +6.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q254",
+   "q": "A converging lens of power +6.0 D is placed in coaxial contact with a diverging lens of power -3.0 D. The net power is: / +6.0 D क्षमता के अभिसारी लेंस को -3.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+3.0 D / +3.0 D",
+    "+9.0 D / +9.0 D",
+    "-3.0 D / -3.0 D",
+    "+18.0 D / +18.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q255",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q256",
+   "q": "A concave mirror has focal length f = 60 cm. For a real object at 130 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 60 cm है। दर्पण के सामने 130 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-111.4 cm / -111.4 cm",
+    "-107.4 cm / -107.4 cm",
+    "-114.9 cm / -114.9 cm",
+    "111.4 cm / 111.4 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -60 cm and u = -130 cm gives v = -111.4 cm (magnitude 111.4 cm). / f = -60 cm तथा u = -130 cm के साथ 1/v = 1/f - 1/u से v = -111.4 cm (परिमाण 111.4 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q257",
+   "q": "What is the speed of light in a medium of refractive index n = 1.5 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.5 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.00 × 10^8 m/s / 2.00 × 10^8 m/s",
+    "4.50 × 10^8 m/s / 4.50 × 10^8 m/s",
+    "1.76 × 10^8 m/s / 1.76 × 10^8 m/s",
+    "1.00 × 10^8 m/s / 1.00 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.5 = 2.00 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q258",
+   "q": "For a ray travelling from a denser medium of refractive index 1.6 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.6 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.62 / 0.62",
+    "1.60 / 1.60",
+    "0.48 / 0.48",
+    "0.31 / 0.31"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.6 = 0.62. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.6 = 0.62।"
+  },
+  {
+   "id": "C12PHY-09-Q259",
+   "q": "A convex lens has a focal length of 20 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 20 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+5.0 D / +5.0 D",
+    "-5.0 D / -5.0 D",
+    "+2.5 D / +2.5 D",
+    "+10.0 D / +10.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.200 m, so P = 1 / f(m) = 100 / 20 = +5.0 D. / मीटर में फोकस दूरी 0.200 m है, अतः P = 1 / f(m) = 100 / 20 = +5.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q260",
+   "q": "A converging lens of power +8.0 D is placed in coaxial contact with a diverging lens of power -4.0 D. The net power is: / +8.0 D क्षमता के अभिसारी लेंस को -4.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "+12.0 D / +12.0 D",
+    "-4.0 D / -4.0 D",
+    "+32.0 D / +32.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q261",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q262",
+   "q": "A concave mirror has focal length f = 10 cm. For a real object at 30 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 10 cm है। दर्पण के सामने 30 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-15.0 cm / -15.0 cm",
+    "-11.0 cm / -11.0 cm",
+    "-18.5 cm / -18.5 cm",
+    "15.0 cm / 15.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -10 cm and u = -30 cm gives v = -15.0 cm (magnitude 15.0 cm). / f = -10 cm तथा u = -30 cm के साथ 1/v = 1/f - 1/u से v = -15.0 cm (परिमाण 15.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q263",
+   "q": "What is the speed of light in a medium of refractive index n = 1.6 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.6 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "4.80 × 10^8 m/s / 4.80 × 10^8 m/s",
+    "1.67 × 10^8 m/s / 1.67 × 10^8 m/s",
+    "0.94 × 10^8 m/s / 0.94 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.6 = 1.88 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q264",
+   "q": "For a ray travelling from a denser medium of refractive index 1.8 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.8 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.56 / 0.56",
+    "1.80 / 1.80",
+    "0.43 / 0.43",
+    "0.28 / 0.28"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.8 = 0.56. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.8 = 0.56।"
+  },
+  {
+   "id": "C12PHY-09-Q265",
+   "q": "A convex lens has a focal length of 25 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 25 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "-4.0 D / -4.0 D",
+    "+2.0 D / +2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.250 m, so P = 1 / f(m) = 100 / 25 = +4.0 D. / मीटर में फोकस दूरी 0.250 m है, अतः P = 1 / f(m) = 100 / 25 = +4.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q266",
+   "q": "A converging lens of power +2.0 D is placed in coaxial contact with a diverging lens of power -1.0 D. The net power is: / +2.0 D क्षमता के अभिसारी लेंस को -1.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.0 D / +1.0 D",
+    "+3.0 D / +3.0 D",
+    "-1.0 D / -1.0 D",
+    "+2.0 D / +2.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +2.0 - 1.0 = +1.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q267",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q268",
+   "q": "A concave mirror has focal length f = 12 cm. For a real object at 34 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 12 cm है। दर्पण के सामने 34 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-18.5 cm / -18.5 cm",
+    "-14.5 cm / -14.5 cm",
+    "-22.0 cm / -22.0 cm",
+    "18.5 cm / 18.5 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -12 cm and u = -34 cm gives v = -18.5 cm (magnitude 18.5 cm). / f = -12 cm तथा u = -34 cm के साथ 1/v = 1/f - 1/u से v = -18.5 cm (परिमाण 18.5 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q269",
+   "q": "What is the speed of light in a medium of refractive index n = 1.75 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.75 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.71 × 10^8 m/s / 1.71 × 10^8 m/s",
+    "5.25 × 10^8 m/s / 5.25 × 10^8 m/s",
+    "1.54 × 10^8 m/s / 1.54 × 10^8 m/s",
+    "0.86 × 10^8 m/s / 0.86 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.75 = 1.71 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q270",
+   "q": "For a ray travelling from a denser medium of refractive index 2.0 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.0 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.50 / 0.50",
+    "2.00 / 2.00",
+    "0.40 / 0.40",
+    "0.25 / 0.25"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.0 = 0.50. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.0 = 0.50।"
+  },
+  {
+   "id": "C12PHY-09-Q271",
+   "q": "A convex lens has a focal length of 40 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 40 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "-2.5 D / -2.5 D",
+    "+1.2 D / +1.2 D",
+    "+5.0 D / +5.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.400 m, so P = 1 / f(m) = 100 / 40 = +2.5 D. / मीटर में फोकस दूरी 0.400 m है, अतः P = 1 / f(m) = 100 / 40 = +2.5 D।"
+  },
+  {
+   "id": "C12PHY-09-Q272",
+   "q": "A converging lens of power +3.0 D is placed in coaxial contact with a diverging lens of power -1.5 D. The net power is: / +3.0 D क्षमता के अभिसारी लेंस को -1.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+1.5 D / +1.5 D",
+    "+4.5 D / +4.5 D",
+    "-1.5 D / -1.5 D",
+    "+9 D / +9 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +3.0 - 1.5 = +1.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q273",
+   "q": "An astronomical telescope has an objective of focal length 100 cm and eyepiece of focal length 4 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की फोकस दूरी 4 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "104.0 / 104.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -100 / 4 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -100 / 4 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q274",
+   "q": "A concave mirror has focal length f = 15 cm. For a real object at 40 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 15 cm है। दर्पण के सामने 40 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-24.0 cm / -24.0 cm",
+    "-20.0 cm / -20.0 cm",
+    "-27.5 cm / -27.5 cm",
+    "24.0 cm / 24.0 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -15 cm and u = -40 cm gives v = -24.0 cm (magnitude 24.0 cm). / f = -15 cm तथा u = -40 cm के साथ 1/v = 1/f - 1/u से v = -24.0 cm (परिमाण 24.0 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q275",
+   "q": "What is the speed of light in a medium of refractive index n = 2.0 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.0 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.50 × 10^8 m/s / 1.50 × 10^8 m/s",
+    "6.00 × 10^8 m/s / 6.00 × 10^8 m/s",
+    "1.36 × 10^8 m/s / 1.36 × 10^8 m/s",
+    "0.75 × 10^8 m/s / 0.75 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.0 = 1.50 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q276",
+   "q": "For a ray travelling from a denser medium of refractive index 2.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.45 / 0.45",
+    "2.20 / 2.20",
+    "0.37 / 0.37",
+    "0.23 / 0.23"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.2 = 0.45. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.2 = 0.45।"
+  },
+  {
+   "id": "C12PHY-09-Q277",
+   "q": "A convex lens has a focal length of 50 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 50 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "-2.0 D / -2.0 D",
+    "+1.0 D / +1.0 D",
+    "+4.0 D / +4.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.500 m, so P = 1 / f(m) = 100 / 50 = +2.0 D. / मीटर में फोकस दूरी 0.500 m है, अतः P = 1 / f(m) = 100 / 50 = +2.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q278",
+   "q": "A converging lens of power +4.0 D is placed in coaxial contact with a diverging lens of power -2.0 D. The net power is: / +4.0 D क्षमता के अभिसारी लेंस को -2.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.0 D / +2.0 D",
+    "+6.0 D / +6.0 D",
+    "-2.0 D / -2.0 D",
+    "+8.0 D / +8.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +4.0 - 2.0 = +2.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q279",
+   "q": "An astronomical telescope has an objective of focal length 120 cm and eyepiece of focal length 5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की फोकस दूरी 5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-24.0 / -24.0",
+    "24.0 / 24.0",
+    "0.04 / 0.04",
+    "125.0 / 125.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -120 / 5 = -24.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -120 / 5 = -24.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q280",
+   "q": "A concave mirror has focal length f = 18 cm. For a real object at 46 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 18 cm है। दर्पण के सामने 46 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-29.6 cm / -29.6 cm",
+    "-25.6 cm / -25.6 cm",
+    "-33.1 cm / -33.1 cm",
+    "29.6 cm / 29.6 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -18 cm and u = -46 cm gives v = -29.6 cm (magnitude 29.6 cm). / f = -18 cm तथा u = -46 cm के साथ 1/v = 1/f - 1/u से v = -29.6 cm (परिमाण 29.6 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q281",
+   "q": "What is the speed of light in a medium of refractive index n = 2.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 2.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "1.25 × 10^8 m/s / 1.25 × 10^8 m/s",
+    "7.20 × 10^8 m/s / 7.20 × 10^8 m/s",
+    "1.15 × 10^8 m/s / 1.15 × 10^8 m/s",
+    "0.62 × 10^8 m/s / 0.62 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 2.4 = 1.25 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q282",
+   "q": "For a ray travelling from a denser medium of refractive index 2.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 2.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.40 / 0.40",
+    "2.50 / 2.50",
+    "0.33 / 0.33",
+    "0.20 / 0.20"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 2.5 = 0.40. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 2.5 = 0.40।"
+  },
+  {
+   "id": "C12PHY-09-Q283",
+   "q": "A convex lens has a focal length of 80 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 80 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+1.2 D / +1.2 D",
+    "-1.2 D / -1.2 D",
+    "+0.6 D / +0.6 D",
+    "+2.5 D / +2.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.800 m, so P = 1 / f(m) = 100 / 80 = +1.2 D. / मीटर में फोकस दूरी 0.800 m है, अतः P = 1 / f(m) = 100 / 80 = +1.2 D।"
+  },
+  {
+   "id": "C12PHY-09-Q284",
+   "q": "A converging lens of power +5.0 D is placed in coaxial contact with a diverging lens of power -2.5 D. The net power is: / +5.0 D क्षमता के अभिसारी लेंस को -2.5 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+2.5 D / +2.5 D",
+    "+7.5 D / +7.5 D",
+    "-2.5 D / -2.5 D",
+    "+12.5 D / +12.5 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +5.0 - 2.5 = +2.5 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q285",
+   "q": "An astronomical telescope has an objective of focal length 150 cm and eyepiece of focal length 6 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की फोकस दूरी 6 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-25.0 / -25.0",
+    "25.0 / 25.0",
+    "0.04 / 0.04",
+    "156.0 / 156.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -150 / 6 = -25.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -150 / 6 = -25.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q286",
+   "q": "A concave mirror has focal length f = 20 cm. For a real object at 50 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 20 cm है। दर्पण के सामने 50 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-33.3 cm / -33.3 cm",
+    "-29.3 cm / -29.3 cm",
+    "-36.8 cm / -36.8 cm",
+    "33.3 cm / 33.3 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -20 cm and u = -50 cm gives v = -33.3 cm (magnitude 33.3 cm). / f = -20 cm तथा u = -50 cm के साथ 1/v = 1/f - 1/u से v = -33.3 cm (परिमाण 33.3 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q287",
+   "q": "What is the speed of light in a medium of refractive index n = 1.25 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.25 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.40 × 10^8 m/s / 2.40 × 10^8 m/s",
+    "3.75 × 10^8 m/s / 3.75 × 10^8 m/s",
+    "2.07 × 10^8 m/s / 2.07 × 10^8 m/s",
+    "1.20 × 10^8 m/s / 1.20 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.25 = 2.40 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q288",
+   "q": "For a ray travelling from a denser medium of refractive index 1.2 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.2 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.83 / 0.83",
+    "1.20 / 1.20",
+    "0.59 / 0.59",
+    "0.42 / 0.42"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.2 = 0.83. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.2 = 0.83।"
+  },
+  {
+   "id": "C12PHY-09-Q289",
+   "q": "A convex lens has a focal length of 10 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 10 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+10.0 D / +10.0 D",
+    "-10.0 D / -10.0 D",
+    "+5.0 D / +5.0 D",
+    "+20.0 D / +20.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.100 m, so P = 1 / f(m) = 100 / 10 = +10.0 D. / मीटर में फोकस दूरी 0.100 m है, अतः P = 1 / f(m) = 100 / 10 = +10.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q290",
+   "q": "A converging lens of power +6.0 D is placed in coaxial contact with a diverging lens of power -3.0 D. The net power is: / +6.0 D क्षमता के अभिसारी लेंस को -3.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+3.0 D / +3.0 D",
+    "+9.0 D / +9.0 D",
+    "-3.0 D / -3.0 D",
+    "+18.0 D / +18.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +6.0 - 3.0 = +3.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q291",
+   "q": "An astronomical telescope has an objective of focal length 60 cm and eyepiece of focal length 2 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की फोकस दूरी 2 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-30.0 / -30.0",
+    "30.0 / 30.0",
+    "0.03 / 0.03",
+    "62.0 / 62.0"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -60 / 2 = -30.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -60 / 2 = -30.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q292",
+   "q": "A concave mirror has focal length f = 24 cm. For a real object at 58 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 24 cm है। दर्पण के सामने 58 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-40.9 cm / -40.9 cm",
+    "-36.9 cm / -36.9 cm",
+    "-44.4 cm / -44.4 cm",
+    "40.9 cm / 40.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -24 cm and u = -58 cm gives v = -40.9 cm (magnitude 40.9 cm). / f = -24 cm तथा u = -58 cm के साथ 1/v = 1/f - 1/u से v = -40.9 cm (परिमाण 40.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q293",
+   "q": "What is the speed of light in a medium of refractive index n = 1.33 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.33 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.26 × 10^8 m/s / 2.26 × 10^8 m/s",
+    "3.99 × 10^8 m/s / 3.99 × 10^8 m/s",
+    "1.96 × 10^8 m/s / 1.96 × 10^8 m/s",
+    "1.13 × 10^8 m/s / 1.13 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.33 = 2.26 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q294",
+   "q": "For a ray travelling from a denser medium of refractive index 1.4 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.4 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.71 / 0.71",
+    "1.40 / 1.40",
+    "0.53 / 0.53",
+    "0.36 / 0.36"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.4 = 0.71. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.4 = 0.71।"
+  },
+  {
+   "id": "C12PHY-09-Q295",
+   "q": "A convex lens has a focal length of 12.5 cm in air. Its power in dioptres is: / वायु में एक उत्तल लेंस की फोकस दूरी 12.5 cm है। डाइऑप्टर में इसकी क्षमता है:",
+   "options": [
+    "+8.0 D / +8.0 D",
+    "-8.0 D / -8.0 D",
+    "+4.0 D / +4.0 D",
+    "+16.0 D / +16.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Focal length in metres is 0.125 m, so P = 1 / f(m) = 100 / 12.5 = +8.0 D. / मीटर में फोकस दूरी 0.125 m है, अतः P = 1 / f(m) = 100 / 12.5 = +8.0 D।"
+  },
+  {
+   "id": "C12PHY-09-Q296",
+   "q": "A converging lens of power +8.0 D is placed in coaxial contact with a diverging lens of power -4.0 D. The net power is: / +8.0 D क्षमता के अभिसारी लेंस को -4.0 D क्षमता के अपसारी लेंस के साथ समाक्षीय संपर्क में रखा गया है। कुल क्षमता है:",
+   "options": [
+    "+4.0 D / +4.0 D",
+    "+12.0 D / +12.0 D",
+    "-4.0 D / -4.0 D",
+    "+32.0 D / +32.0 D"
+   ],
+   "answer": 0,
+   "explanation": "Net power of lenses in contact is P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D. / संपर्क में रखे लेंसों की कुल क्षमता P = P_1 + P_2 = +8.0 - 4.0 = +4.0 D है।"
+  },
+  {
+   "id": "C12PHY-09-Q297",
+   "q": "An astronomical telescope has an objective of focal length 80 cm and eyepiece of focal length 2.5 cm. What is its magnifying power in normal adjustment? / एक खगोलीय दूरदर्शक के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की फोकस दूरी 2.5 cm है। सामान्य समायोजन में इसकी आवर्धन क्षमता क्या है?",
+   "options": [
+    "-32.0 / -32.0",
+    "32.0 / 32.0",
+    "0.03 / 0.03",
+    "82.5 / 82.5"
+   ],
+   "answer": 0,
+   "explanation": "In normal adjustment, magnifying power m = -f_o / f_e = -80 / 2.5 = -32.0. / सामान्य समायोजन में आवर्धन क्षमता m = -f_o / f_e = -80 / 2.5 = -32.0 होती है।"
+  },
+  {
+   "id": "C12PHY-09-Q298",
+   "q": "A concave mirror has focal length f = 25 cm. For a real object at 60 cm in front of the mirror, the magnitude of image distance is: / एक अवतल दर्पण की फोकस दूरी f = 25 cm है। दर्पण के सामने 60 cm पर रखे वास्तविक बिंब के लिए प्रतिबिंब दूरी का परिमाण है:",
+   "options": [
+    "-42.9 cm / -42.9 cm",
+    "-38.9 cm / -38.9 cm",
+    "-46.4 cm / -46.4 cm",
+    "42.9 cm / 42.9 cm"
+   ],
+   "answer": 0,
+   "explanation": "Using 1/v = 1/f - 1/u with f = -25 cm and u = -60 cm gives v = -42.9 cm (magnitude 42.9 cm). / f = -25 cm तथा u = -60 cm के साथ 1/v = 1/f - 1/u से v = -42.9 cm (परिमाण 42.9 cm) प्राप्त होता है।"
+  },
+  {
+   "id": "C12PHY-09-Q299",
+   "q": "What is the speed of light in a medium of refractive index n = 1.4 (taking c = 3 × 10^8 m/s)? / अपवर्तनांक n = 1.4 वाले माध्यम में प्रकाश की चाल क्या है (c = 3 × 10^8 m/s मानें)?",
+   "options": [
+    "2.14 × 10^8 m/s / 2.14 × 10^8 m/s",
+    "4.20 × 10^8 m/s / 4.20 × 10^8 m/s",
+    "1.88 × 10^8 m/s / 1.88 × 10^8 m/s",
+    "1.07 × 10^8 m/s / 1.07 × 10^8 m/s"
+   ],
+   "answer": 0,
+   "explanation": "Speed of light in medium v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s. / माध्यम में प्रकाश की चाल v = c / n = (3 × 10^8) / 1.4 = 2.14 × 10^8 m/s है।"
+  },
+  {
+   "id": "C12PHY-09-Q300",
+   "q": "For a ray travelling from a denser medium of refractive index 1.5 into air (n = 1), the sine of the critical angle (sin i_c) is: / अपवर्तनांक 1.5 वाले सघन माध्यम से वायु (n = 1) में जाती किरण के लिए क्रांतिक कोण की ज्या (sin i_c) है:",
+   "options": [
+    "0.67 / 0.67",
+    "1.50 / 1.50",
+    "0.50 / 0.50",
+    "0.33 / 0.33"
+   ],
+   "answer": 0,
+   "explanation": "By Snell's law at critical angle, sin i_c = n_rarer / n_denser = 1 / 1.5 = 0.67. / क्रांतिक कोण पर स्नेल के नियम से sin i_c = n_विरल / n_सघन = 1 / 1.5 = 0.67।"
+  }
+ ]
+}

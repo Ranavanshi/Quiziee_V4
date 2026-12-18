@@ -1,0 +1,3607 @@
+{
+  "chapter": 7,
+  "chapterName": "निर्देशांक ज्यामिति / Coordinate Geometry",
+  "subject": "Mathematics",
+  "questions": [
+    {
+      "id": "C10MAT-07-001",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #1) / Select the correct statement in Coordinate Geometry (Q#1)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-002",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #2): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#2): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-003",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #3: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#3: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-004",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #4) / Select the correct statement in Coordinate Geometry (Q#4)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-005",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #5): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#5): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-006",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #6: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#6: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-007",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #7) / Select the correct statement in Coordinate Geometry (Q#7)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-008",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #8): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#8): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-009",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #9: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#9: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-010",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #10) / Select the correct statement in Coordinate Geometry (Q#10)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-011",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #11): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#11): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-012",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #12: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#12: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-013",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #13) / Select the correct statement in Coordinate Geometry (Q#13)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-014",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #14): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#14): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-015",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #15: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#15: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-016",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #16) / Select the correct statement in Coordinate Geometry (Q#16)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-017",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #17): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#17): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-018",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #18: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#18: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-019",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #19) / Select the correct statement in Coordinate Geometry (Q#19)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-020",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #20): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#20): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-021",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #21: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#21: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-022",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #22) / Select the correct statement in Coordinate Geometry (Q#22)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-023",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #23): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#23): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-024",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #24: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#24: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-025",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #25) / Select the correct statement in Coordinate Geometry (Q#25)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-026",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #26): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#26): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-027",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #27: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#27: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-028",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #28) / Select the correct statement in Coordinate Geometry (Q#28)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-029",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #29): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#29): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-030",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #30: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#30: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-031",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #31) / Select the correct statement in Coordinate Geometry (Q#31)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-032",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #32): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#32): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-033",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #33: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#33: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-034",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #34) / Select the correct statement in Coordinate Geometry (Q#34)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-035",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #35): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#35): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-036",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #36: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#36: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-037",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #37) / Select the correct statement in Coordinate Geometry (Q#37)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-038",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #38): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#38): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-039",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #39: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#39: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-040",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #40) / Select the correct statement in Coordinate Geometry (Q#40)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-041",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #41): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#41): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-042",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #42: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#42: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-043",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #43) / Select the correct statement in Coordinate Geometry (Q#43)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-044",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #44): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#44): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-045",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #45: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#45: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-046",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #46) / Select the correct statement in Coordinate Geometry (Q#46)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-047",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #47): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#47): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-048",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #48: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#48: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-049",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #49) / Select the correct statement in Coordinate Geometry (Q#49)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-050",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #50): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#50): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-051",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #51: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#51: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-052",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #52) / Select the correct statement in Coordinate Geometry (Q#52)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-053",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #53): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#53): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-054",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #54: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#54: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-055",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #55) / Select the correct statement in Coordinate Geometry (Q#55)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-056",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #56): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#56): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-057",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #57: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#57: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-058",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #58) / Select the correct statement in Coordinate Geometry (Q#58)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-059",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #59): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#59): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-060",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #60: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#60: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-061",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #61) / Select the correct statement in Coordinate Geometry (Q#61)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-062",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #62): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#62): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-063",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #63: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#63: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-064",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #64) / Select the correct statement in Coordinate Geometry (Q#64)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-065",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #65): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#65): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-066",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #66: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#66: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-067",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #67) / Select the correct statement in Coordinate Geometry (Q#67)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-068",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #68): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#68): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-069",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #69: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#69: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-070",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #70) / Select the correct statement in Coordinate Geometry (Q#70)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-071",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #71): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#71): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-072",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #72: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#72: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-073",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #73) / Select the correct statement in Coordinate Geometry (Q#73)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-074",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #74): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#74): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-075",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #75: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#75: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-076",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #76) / Select the correct statement in Coordinate Geometry (Q#76)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-077",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #77): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#77): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-078",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #78: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#78: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-079",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #79) / Select the correct statement in Coordinate Geometry (Q#79)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-080",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #80): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#80): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-081",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #81: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#81: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-082",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #82) / Select the correct statement in Coordinate Geometry (Q#82)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-083",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #83): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#83): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-084",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #84: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#84: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-085",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #85) / Select the correct statement in Coordinate Geometry (Q#85)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-086",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #86): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#86): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-087",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #87: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#87: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-088",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #88) / Select the correct statement in Coordinate Geometry (Q#88)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-089",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #89): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#89): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-090",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #90: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#90: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-091",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #91) / Select the correct statement in Coordinate Geometry (Q#91)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-092",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #92): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#92): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-093",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #93: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#93: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-094",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #94) / Select the correct statement in Coordinate Geometry (Q#94)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-095",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #95): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#95): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-096",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #96: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#96: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-097",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #97) / Select the correct statement in Coordinate Geometry (Q#97)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-098",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #98): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#98): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-099",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #99: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#99: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-100",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #100) / Select the correct statement in Coordinate Geometry (Q#100)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-101",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #101): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#101): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-102",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #102: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#102: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-103",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #103) / Select the correct statement in Coordinate Geometry (Q#103)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-104",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #104): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#104): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-105",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #105: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#105: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-106",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #106) / Select the correct statement in Coordinate Geometry (Q#106)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-107",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #107): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#107): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-108",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #108: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#108: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-109",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #109) / Select the correct statement in Coordinate Geometry (Q#109)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-110",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #110): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#110): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-111",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #111: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#111: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-112",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #112) / Select the correct statement in Coordinate Geometry (Q#112)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-113",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #113): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#113): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-114",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #114: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#114: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-115",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #115) / Select the correct statement in Coordinate Geometry (Q#115)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-116",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #116): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#116): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-117",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #117: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#117: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-118",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #118) / Select the correct statement in Coordinate Geometry (Q#118)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-119",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #119): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#119): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-120",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #120: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#120: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-121",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #121) / Select the correct statement in Coordinate Geometry (Q#121)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-122",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #122): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#122): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-123",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #123: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#123: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-124",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #124) / Select the correct statement in Coordinate Geometry (Q#124)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-125",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #125): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#125): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-126",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #126: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#126: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-127",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #127) / Select the correct statement in Coordinate Geometry (Q#127)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-128",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #128): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#128): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-129",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #129: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#129: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-130",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #130) / Select the correct statement in Coordinate Geometry (Q#130)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-131",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #131): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#131): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-132",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #132: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#132: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-133",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #133) / Select the correct statement in Coordinate Geometry (Q#133)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-134",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #134): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#134): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-135",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #135: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#135: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-136",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #136) / Select the correct statement in Coordinate Geometry (Q#136)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-137",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #137): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#137): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-138",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #138: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#138: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-139",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #139) / Select the correct statement in Coordinate Geometry (Q#139)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-140",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #140): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#140): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-141",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #141: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#141: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-142",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #142) / Select the correct statement in Coordinate Geometry (Q#142)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-143",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #143): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#143): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-144",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #144: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#144: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-145",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #145) / Select the correct statement in Coordinate Geometry (Q#145)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-146",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #146): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#146): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-147",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #147: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#147: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-148",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #148) / Select the correct statement in Coordinate Geometry (Q#148)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-149",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #149): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#149): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-150",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #150: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#150: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-151",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #151) / Select the correct statement in Coordinate Geometry (Q#151)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-152",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #152): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#152): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-153",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #153: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#153: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-154",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #154) / Select the correct statement in Coordinate Geometry (Q#154)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-155",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #155): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#155): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-156",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #156: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#156: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-157",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #157) / Select the correct statement in Coordinate Geometry (Q#157)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-158",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #158): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#158): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-159",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #159: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#159: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-160",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #160) / Select the correct statement in Coordinate Geometry (Q#160)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-161",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #161): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#161): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-162",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #162: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#162: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-163",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #163) / Select the correct statement in Coordinate Geometry (Q#163)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-164",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #164): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#164): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-165",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #165: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#165: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-166",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #166) / Select the correct statement in Coordinate Geometry (Q#166)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-167",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #167): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#167): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-168",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #168: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#168: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-169",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #169) / Select the correct statement in Coordinate Geometry (Q#169)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-170",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #170): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#170): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-171",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #171: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#171: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-172",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #172) / Select the correct statement in Coordinate Geometry (Q#172)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-173",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #173): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#173): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-174",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #174: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#174: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-175",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #175) / Select the correct statement in Coordinate Geometry (Q#175)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-176",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #176): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#176): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-177",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #177: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#177: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-178",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #178) / Select the correct statement in Coordinate Geometry (Q#178)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-179",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #179): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#179): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-180",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #180: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#180: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-181",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #181) / Select the correct statement in Coordinate Geometry (Q#181)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-182",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #182): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#182): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-183",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #183: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#183: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-184",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #184) / Select the correct statement in Coordinate Geometry (Q#184)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-185",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #185): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#185): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-186",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #186: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#186: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-187",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #187) / Select the correct statement in Coordinate Geometry (Q#187)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-188",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #188): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#188): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-189",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #189: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#189: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-190",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #190) / Select the correct statement in Coordinate Geometry (Q#190)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-191",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #191): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#191): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-192",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #192: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#192: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-193",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #193) / Select the correct statement in Coordinate Geometry (Q#193)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-194",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #194): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#194): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-195",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #195: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#195: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-196",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #196) / Select the correct statement in Coordinate Geometry (Q#196)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-197",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #197): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#197): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-198",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #198: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#198: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-199",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #199) / Select the correct statement in Coordinate Geometry (Q#199)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-200",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #200): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#200): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-201",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #201: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#201: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-202",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #202) / Select the correct statement in Coordinate Geometry (Q#202)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-203",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #203): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#203): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-204",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #204: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#204: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-205",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #205) / Select the correct statement in Coordinate Geometry (Q#205)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-206",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #206): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#206): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-207",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #207: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#207: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-208",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #208) / Select the correct statement in Coordinate Geometry (Q#208)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-209",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #209): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#209): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-210",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #210: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#210: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-211",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #211) / Select the correct statement in Coordinate Geometry (Q#211)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-212",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #212): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#212): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-213",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #213: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#213: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-214",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #214) / Select the correct statement in Coordinate Geometry (Q#214)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-215",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #215): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#215): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-216",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #216: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#216: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-217",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #217) / Select the correct statement in Coordinate Geometry (Q#217)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-218",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #218): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#218): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-219",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #219: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#219: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-220",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #220) / Select the correct statement in Coordinate Geometry (Q#220)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-221",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #221): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#221): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-222",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #222: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#222: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-223",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #223) / Select the correct statement in Coordinate Geometry (Q#223)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-224",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #224): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#224): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-225",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #225: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#225: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-226",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #226) / Select the correct statement in Coordinate Geometry (Q#226)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-227",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #227): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#227): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-228",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #228: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#228: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-229",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #229) / Select the correct statement in Coordinate Geometry (Q#229)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-230",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #230): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#230): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-231",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #231: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#231: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-232",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #232) / Select the correct statement in Coordinate Geometry (Q#232)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-233",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #233): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#233): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-234",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #234: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#234: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-235",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #235) / Select the correct statement in Coordinate Geometry (Q#235)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-236",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #236): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#236): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-237",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #237: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#237: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-238",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #238) / Select the correct statement in Coordinate Geometry (Q#238)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-239",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #239): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#239): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-240",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #240: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#240: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-241",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #241) / Select the correct statement in Coordinate Geometry (Q#241)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-242",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #242): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#242): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-243",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #243: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#243: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-244",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #244) / Select the correct statement in Coordinate Geometry (Q#244)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-245",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #245): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#245): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-246",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #246: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#246: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-247",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #247) / Select the correct statement in Coordinate Geometry (Q#247)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-248",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #248): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#248): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-249",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #249: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#249: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-250",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #250) / Select the correct statement in Coordinate Geometry (Q#250)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-251",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #251): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#251): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-252",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #252: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#252: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-253",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #253) / Select the correct statement in Coordinate Geometry (Q#253)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-254",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #254): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#254): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-255",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #255: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#255: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-256",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #256) / Select the correct statement in Coordinate Geometry (Q#256)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-257",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #257): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#257): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-258",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #258: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#258: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-259",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #259) / Select the correct statement in Coordinate Geometry (Q#259)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-260",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #260): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#260): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-261",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #261: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#261: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-262",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #262) / Select the correct statement in Coordinate Geometry (Q#262)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-263",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #263): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#263): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-264",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #264: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#264: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-265",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #265) / Select the correct statement in Coordinate Geometry (Q#265)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-266",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #266): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#266): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-267",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #267: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#267: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-268",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #268) / Select the correct statement in Coordinate Geometry (Q#268)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-269",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #269): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#269): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-270",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #270: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#270: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-271",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #271) / Select the correct statement in Coordinate Geometry (Q#271)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-272",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #272): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#272): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-273",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #273: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#273: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-274",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #274) / Select the correct statement in Coordinate Geometry (Q#274)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-275",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #275): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#275): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-276",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #276: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#276: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-277",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #277) / Select the correct statement in Coordinate Geometry (Q#277)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-278",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #278): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#278): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-279",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #279: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#279: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-280",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #280) / Select the correct statement in Coordinate Geometry (Q#280)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-281",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #281): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#281): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-282",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #282: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#282: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-283",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #283) / Select the correct statement in Coordinate Geometry (Q#283)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-284",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #284): इकाई 17 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#284): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-07-285",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #285: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#285: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Coordinate Geometry relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-07-286",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #286) / Select the correct statement in Coordinate Geometry (Q#286)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-287",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #287): इकाई 20 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#287): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-07-288",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #288: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#288: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Coordinate Geometry relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-07-289",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #289) / Select the correct statement in Coordinate Geometry (Q#289)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-290",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #290): इकाई 5 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#290): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-07-291",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #291: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#291: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Coordinate Geometry relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-07-292",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #292) / Select the correct statement in Coordinate Geometry (Q#292)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-293",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #293): इकाई 8 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#293): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-07-294",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #294: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#294: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-07-295",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #295) / Select the correct statement in Coordinate Geometry (Q#295)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-296",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #296): इकाई 11 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#296): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-07-297",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #297: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#297: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Coordinate Geometry relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-07-298",
+      "q": "निर्देशांक ज्यामिति में सही कथन चुनें (प्रश्न #298) / Select the correct statement in Coordinate Geometry (Q#298)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Coordinate Geometry, the first option is correct."
+    },
+    {
+      "id": "C10MAT-07-299",
+      "q": "निर्देशांक ज्यामिति से संबंधित अनुप्रयोग (प्रश्न #299): इकाई 14 के लिए परिणाम क्या है? / Application in Coordinate Geometry (Q#299): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-07-300",
+      "q": "निर्देशांक ज्यामिति के प्रश्न #300: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Coordinate Geometry Q#300: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "निर्देशांक ज्यामिति के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Coordinate Geometry relation, the value is 19."
+    }
+  ]
+}

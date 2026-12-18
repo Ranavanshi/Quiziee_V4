@@ -1,0 +1,3607 @@
+{
+  "chapter": 15,
+  "chapterName": "जैव-विविधता एवं संरक्षण",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-15-001",
+      "q": "जैव-विविधता (Biodiversity) शब्द किसके द्वारा लोकप्रिय बनाया गया था? / The term 'Biodiversity' was popularised by?",
+      "options": [
+        "रॉबर्ट मे / Robert May",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Alexander von Humboldt",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 2,
+      "explanation": "समाज जीवविज्ञानी एडवर्ड विल्सन ने जैव-विविधता के विभिन्न स्तरों का वर्णन करने के लिए इस शब्द को लोकप्रिय बनाया।\nSociobiologist Edward Wilson popularised the term biodiversity to describe combined diversity at all levels."
+    },
+    {
+      "id": "C12BIO-15-002",
+      "q": "रॉबर्ट मे के वैश्विक आकलन के अनुसार पृथ्वी पर कुल कितनी जातियाँ (Species) हैं? / According to Robert May's global estimate, the total number of species on Earth is approximately?",
+      "options": [
+        "7 मिलियन (70 लाख) / 7 million",
+        "5 लाख / 0.5 million",
+        "20 से 50 मिलियन / 20 to 50 million",
+        "1.5 मिलियन / 1.5 million"
+      ],
+      "answer": 0,
+      "explanation": "रॉबर्ट मे ने एक अधिक रूढ़िवादी और वैज्ञानिक रूप से ठोस आकलन करते हुए पृथ्वी पर लगभग 7 मिलियन जातियों का अनुमान लगाया।\nRobert May places the global species diversity at about 7 million."
+    },
+    {
+      "id": "C12BIO-15-003",
+      "q": "भारत में विश्व के कुल भू-क्षेत्रफल का कितना प्रतिशत है, और वैश्विक जाति विविधता का कितना प्रतिशत हिस्सा है? / India has what percentage of the world's land area and global species diversity respectively?",
+      "options": [
+        "1.2% क्षेत्रफल, 4.5% विविधता",
+        "5% क्षेत्रफल, 10% विविधता",
+        "2.4% क्षेत्रफल, 8.1% जाति विविधता / 2.4% land area, 8.1% species diversity",
+        "8.1% क्षेत्रफल, 2.4% विविधता"
+      ],
+      "answer": 2,
+      "explanation": "भारत का क्षेत्रफल विश्व का मात्र 2.4% है लेकिन यहाँ विश्व की 8.1% जैव-विविधता पाई जाती है।\nIndia has only 2.4% of the world's land area, yet its share of global species diversity is an impressive 8.1%."
+    },
+    {
+      "id": "C12BIO-15-004",
+      "q": "जंतुओं में सबसे अधिक विविधता किस वर्ग (Taxonomic group) में पाई जाती है? / Which is the most species-rich taxonomic group among animals?",
+      "options": [
+        "मछलियाँ / Fishes",
+        "कीट (Insects) / Insects",
+        "स्तनधारी / Mammals",
+        "पक्षी / Birds"
+      ],
+      "answer": 1,
+      "explanation": "कुल ज्ञात जंतु जातियों में से 70% से अधिक कीट (Insects) हैं।\nInsects make up more than 70% of the total known animal species."
+    },
+    {
+      "id": "C12BIO-15-005",
+      "q": "जाति-क्षेत्र संबंध (Species-Area Relationship) का प्रतिपादन किसने किया था? / Who proposed the Species-Area Relationship?",
+      "options": [
+        "एडवर्ड विल्सन / Edward Wilson",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Alexander von Humboldt",
+        "डेविड टिलमैन / David Tilman",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 1,
+      "explanation": "दक्षिण अमेरिकी जंगलों के अध्ययन के दौरान हम्बोल्ट ने पाया कि क्षेत्र बढ़ने के साथ जाति समृद्धि बढ़ती है (एक सीमा तक)।\nAlexander von Humboldt observed that species richness increases with increasing explored area, up to a limit."
+    },
+    {
+      "id": "C12BIO-15-006",
+      "q": "जाति-क्षेत्र संबंध के लघुगणकीय समीकरण (Logarithmic scale equation) का सही रूप क्या है? / What is the equation for Species-Area Relationship on a logarithmic scale?",
+      "options": [
+        "$S = CA^Z$",
+        "$\\log A = \\log C + Z \\log S$",
+        "$\\log S = \\log C + Z \\log A$",
+        "$\\log S = \\log Z + C \\log A$"
+      ],
+      "answer": 2,
+      "explanation": "लघुगणकीय पैमाने पर यह एक सीधी रेखा का समीकरण $\\log S = \\log C + Z \\log A$ होता है।\nOn a logarithmic scale, the relationship is a straight line described by $\\log S = \\log C + Z \\log A$."
+    },
+    {
+      "id": "C12BIO-15-007",
+      "q": "रिवेट पोपर परिकल्पना (Rivet Popper Hypothesis) किसने दी थी? / Who proposed the 'Rivet Popper Hypothesis'?",
+      "options": [
+        "डेविड टिलमैन / David Tilman",
+        "नॉर्मन मायर्स / Norman Myers",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Alexander von Humboldt",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 3,
+      "explanation": "स्टैनफोर्ड के पारिस्थितिकीविद पॉल एर्लिच ने हवाई जहाज (पारितंत्र) और रिवेट (जाति) की तुलना की थी।\nStanford ecologist Paul Ehrlich used the airplane-rivet analogy to explain the importance of species richness."
+    },
+    {
+      "id": "C12BIO-15-008",
+      "q": "'द इविल क्वार्टेट' (The Evil Quartet) में निम्नलिखित में से कौन शामिल नहीं है? / Which of the following is NOT included in 'The Evil Quartet' of biodiversity loss?",
+      "options": [
+        "अति-दोहन / Over-exploitation",
+        "पुनर्वनीकरण (Reforestation) / Reforestation",
+        "विदेशी जातियों का आक्रमण / Alien species invasions",
+        "आवासीय क्षति व विखंडन / Habitat loss & fragmentation"
+      ],
+      "answer": 1,
+      "explanation": "द इविल क्वार्टेट के चार कारण हैं: आवासीय क्षति व विखंडन, अति-दोहन, विदेशी जातियों का आक्रमण, और सह-विलुप्तता।\nThe Evil Quartet includes habitat loss & fragmentation, over-exploitation, alien species invasions, and co-extinctions."
+    },
+    {
+      "id": "C12BIO-15-009",
+      "q": "किसे 'पृथ्वी का फेफड़ा' (Lungs of the Planet) कहा जाता है? / Which ecosystem is called the 'Lungs of the Planet'?",
+      "options": [
+        "सुंदरबन डेल्टा / Sundarban delta",
+        "हिमालय के वन / Himalayan forests",
+        "अमेज़न वर्षा वन / Amazon rain forest",
+        "पश्चिमी घाट / Western Ghats"
+      ],
+      "answer": 2,
+      "explanation": "अमेज़न वर्षा वन पृथ्वी के वायुमंडल की कुल ऑक्सीजन का लगभग 20% भाग उत्पन्न करते हैं।\nThe Amazon rain forest produces about 20% of the total oxygen in the Earth's atmosphere."
+    },
+    {
+      "id": "C12BIO-15-010",
+      "q": "पूर्वी अफ्रीका की विक्टोरिया झील में किस विदेशी मछली को डालने से 200 से अधिक सिचलिड मछलियाँ विलुप्त हो गईं? / Introduction of which alien fish into Lake Victoria caused the extinction of more than 200 species of cichlid fish?",
+      "options": [
+        "नाइल पर्च (Nile perch) / Nile perch",
+        "क्लैरियस गैरीपाइनस / Clarias gariepinus",
+        "कतला / Catla",
+        "रोहू / Rohu"
+      ],
+      "answer": 0,
+      "explanation": "नाइल पर्च के प्रवेश से स्थानीय सिचलिड मछलियों का एक पारिस्थितिक रूप से अद्वितीय समूह विलुप्त हो गया।\nThe Nile perch introduced into Lake Victoria led eventually to the extinction of over 200 species of cichlid fish."
+    },
+    {
+      "id": "C12BIO-15-011",
+      "q": "विश्व में कुल कितने जैव-विविधता हॉटस्पॉट (Biodiversity Hotspots) हैं? / How many biodiversity hotspots are identified in the world?",
+      "options": [
+        "25",
+        "3",
+        "14",
+        "34"
+      ],
+      "answer": 3,
+      "explanation": "प्रारंभ में 25 हॉटस्पॉट पहचाने गए थे, बाद में 9 और जोड़े जाने से इनकी कुल संख्या 34 हो गई (भारत में 3 प्रमुख: पश्चिमी घाट व श्रीलंका, इंडो-बर्मा, हिमालय)।\nInitially 25 hotspots were identified, subsequently 9 more were added, bringing the total to 34."
+    },
+    {
+      "id": "C12BIO-15-012",
+      "q": "निम्नलिखित में से कौन-सा स्व-स्थाने (In-situ) संरक्षण का उदाहरण है? / Which of the following is an example of In-situ conservation?",
+      "options": [
+        "चिड़ियाघर / Zoological parks",
+        "राष्ट्रीय उद्यान एवं जीवमंडल आरक्षित क्षेत्र / National parks & Biosphere reserves",
+        "निम्नताप संरक्षण (Cryopreservation) / Cryopreservation",
+        "वनस्पति उद्यान / Botanical gardens"
+      ],
+      "answer": 1,
+      "explanation": "जीवों को उनके प्राकृतिक आवास में ही संरक्षित करना स्व-स्थाने (In-situ) संरक्षण कहलाता है।\nIn-situ conservation protects organisms within their natural habitats, like national parks and biosphere reserves."
+    },
+    {
+      "id": "C12BIO-15-013",
+      "q": "निम्नलिखित में से कौन-सा बाह्य-स्थाने (Ex-situ) संरक्षण का उदाहरण है? / Which of the following is an example of Ex-situ conservation?",
+      "options": [
+        "पवित्र उपवन / Sacred groves",
+        "बीज बैंक और निम्नताप संरक्षण / Seed banks & Cryopreservation",
+        "राष्ट्रीय उद्यान / National parks",
+        "अभयारण्य / Sanctuaries"
+      ],
+      "answer": 1,
+      "explanation": "संकटापन्न जीवों को उनके प्राकृतिक आवास से बाहर सुरक्षित स्थान पर संरक्षित करना बाह्य-स्थाने संरक्षण है।\nEx-situ conservation protects threatened organisms outside their natural habitats, such as seed banks and cryopreservation."
+    },
+    {
+      "id": "C12BIO-15-014",
+      "q": "IUCN द्वारा प्रकाशित रेड डेटा बुक (Red Data Book) में किसकी सूची होती है? / The Red Data Book published by IUCN contains the list of?",
+      "options": [
+        "संकटापन्न (Threatened) पादप एवं जंतु जातियाँ / Threatened plants and animals",
+        "केवल स्थानीय जातियाँ / Only endemic species",
+        "केवल औषधीय पौधे / Only medicinal plants",
+        "केवल विदेशी जातियाँ / Only alien species"
+      ],
+      "answer": 0,
+      "explanation": "IUCN रेड लिस्ट संकटापन्न और विलुप्ति के कगार पर पहुँची जातियों का वैश्विक रिकॉर्ड है।\nThe IUCN Red List documents the conservation status of threatened plant and animal species."
+    },
+    {
+      "id": "C12BIO-15-015",
+      "q": "निम्नताप संरक्षण (Cryopreservation) में युग्मकों को किस तापमान पर संरक्षित रखा जाता है? / At what temperature are gametes of threatened species preserved in cryopreservation?",
+      "options": [
+        "-20°C",
+        "-70°C",
+        "-196°C (द्रव नाइट्रोजन) / -196°C (Liquid nitrogen)",
+        "0°C"
+      ],
+      "answer": 2,
+      "explanation": "द्रव नाइट्रोजन में -196°C पर संकटापन्न जातियों के युग्मकों को लंबे समय तक जीवित रखा जा सकता है।\nGametes of threatened species can be preserved in viable condition in liquid nitrogen at -196°C."
+    },
+    {
+      "id": "C12BIO-15-016",
+      "q": "पृथ्वी शिखर सम्मेलन (Earth Summit) 1992 कहाँ आयोजित हुआ था? / Where was the historic Convention on Biological Diversity ('The Earth Summit') held in 1992?",
+      "options": [
+        "मॉन्ट्रियल (कनाडा) / Montreal",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro (Brazil)",
+        "स्टॉकहोम (स्वीडन) / Stockholm"
+      ],
+      "answer": 2,
+      "explanation": "1992 में रियो डी जेनेरियो में जैव-विविधता के संरक्षण पर ऐतिहासिक पृथ्वी सम्मेलन हुआ था।\nThe Earth Summit was held in Rio de Janeiro in 1992 to take measures for biodiversity conservation."
+    },
+    {
+      "id": "C12BIO-15-017",
+      "q": "सतत विकास पर विश्व शिखर सम्मेलन (World Summit) 2002 कहाँ आयोजित हुआ था? / Where was the World Summit on Sustainable Development held in 2002?",
+      "options": [
+        "नई दिल्ली / New Delhi",
+        "क्योटो / Kyoto",
+        "रियो डी जेनेरियो / Rio de Janeiro",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg (South Africa)"
+      ],
+      "answer": 3,
+      "explanation": "2002 में जोहान्सबर्ग में आयोजित सम्मेलन में 190 देशों ने 2010 तक जैव-विविधता क्षति में कमी लाने का संकल्प लिया था।\nThe 2002 World Summit was held in Johannesburg, South Africa."
+    },
+    {
+      "id": "C12BIO-15-018",
+      "q": "औषधीय पादप राउवोल्फिया वोमिटोरिया (Rauwolfia vomitoria) से प्राप्त रसायन जो आनुवंशिक विविधता दर्शाता है, वह है? / The active chemical produced by Rauwolfia vomitoria showing genetic diversity is?",
+      "options": [
+        "क्विनिन / Quinine",
+        "रेसरपिन (Reserpine) / Reserpine",
+        "मॉर्फिन / Morphine",
+        "निकोटीन / Nicotine"
+      ],
+      "answer": 1,
+      "explanation": "हिमालय के विभिन्न क्षेत्रों में उगने वाले राउवोल्फिया वोमिटोरिया में रेसरपिन की सांद्रता और शक्ति भिन्न होती है।\nRauwolfia vomitoria shows genetic diversity in the potency and concentration of the active chemical reserpine."
+    },
+    {
+      "id": "C12BIO-15-019",
+      "q": "निम्नलिखित में से कौन-सा आक्रामक विदेशी खरपतवार (Invasive weed) नहीं है? / Which of the following is NOT an invasive alien weed species in India?",
+      "options": [
+        "गाजर घास (Parthenium) / Parthenium",
+        "लैंटाना (Lantana) / Lantana",
+        "जलकुंभी (Eicchornia) / Water hyacinth",
+        "आम (Mangifera indica) / Mango"
+      ],
+      "answer": 3,
+      "explanation": "पार्थेनियम, लैंटाना और जलकुंभी भारत में देशी जातियों के लिए खतरा बनने वाले विदेशी खरपतवार हैं।\nParthenium, Lantana, and Eicchornia are well-known invasive weed species posing threats to native biodiversity."
+    },
+    {
+      "id": "C12BIO-15-020",
+      "q": "पवित्र उपवन (Sacred groves) भारत में किस राज्य में पाए जाते हैं? / Sacred groves in India are found in?",
+      "options": [
+        "मेघालय, राजस्थान, महाराष्ट्र व कर्नाटक / Meghalaya, Rajasthan, Maharashtra & Karnataka",
+        "केवल गोवा / Only Goa",
+        "केवल दिल्ली / Only Delhi",
+        "केवल पंजाब / Only Punjab"
+      ],
+      "answer": 0,
+      "explanation": "खासी और जयंतिया पहाड़ियाँ (मेघालय), अरावली (राजस्थान), पश्चिमी घाट आदि में पवित्र उपवन संरक्षित हैं।\nSacred groves are protected forest patches in Meghalaya, Rajasthan, Western Ghats of Karnataka & Maharashtra, and MP."
+    },
+    {
+      "id": "C12BIO-15-021",
+      "q": "कौन-सा जीव हाल ही में मॉरीशस से विलुप्त हुआ है? / Which of the following species has recently become extinct from Mauritius?",
+      "options": [
+        "क्वागा / Quagga",
+        "थायलासीन / Thylacine",
+        "डोडो (Dodo) / Dodo",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 2,
+      "explanation": "डोडो मॉरीशस से, क्वागा अफ्रीका से, थायलासीन ऑस्ट्रेलिया से और स्टेलर समुद्री गाय रूस से विलुप्त हुई हैं।\nDodo became extinct in Mauritius, Quagga in Africa, Thylacine in Australia, and Steller's sea cow in Russia."
+    },
+    {
+      "id": "C12BIO-15-022",
+      "q": "महाद्वीपों के लिए जाति-क्षेत्र संबंध में 'Z' (रेखा की ढाल / समाश्रयण गुणांक) का मान सामान्यतः कितना होता है? / For very large areas like entire continents, the slope of the line (Z value) in species-area relationship is?",
+      "options": [
+        "0.6 से 1.2 / 0.6 to 1.2",
+        "0.01 से 0.05",
+        "0.1 से 0.2 / 0.1 to 0.2",
+        "1.5 से 2.5 / 1.5 to 2.5"
+      ],
+      "answer": 0,
+      "explanation": "छोटे क्षेत्रों के लिए Z का मान 0.1–0.2 होता है, जबकि महाद्वीपों जैसे बड़े क्षेत्रों के लिए 0.6–1.2 होता है।\nFor large areas like entire continents, the Z value ranges between 0.6 and 1.2."
+    },
+    {
+      "id": "C12BIO-15-023",
+      "q": "पवित्र उपवन किस प्रकार के संरक्षण की विधि है? / Sacred groves are especially useful in?",
+      "options": [
+        "वायु प्रदूषण नियंत्रण / Controlling air pollution",
+        "कृत्रिम प्रजनन / Artificial breeding",
+        "दुर्लभ व संकटापन्न जातियों का स्व-स्थाने संरक्षण / In-situ conservation of rare & threatened species",
+        "जैव-आवर्धन / Biomagnification"
+      ],
+      "answer": 2,
+      "explanation": "धार्मिक एवं सांस्कृतिक मान्यताओं के कारण ये वनखंड दुर्लभ पादपों व जीवों का प्राकृतिक आवास के भीतर संरक्षण करते हैं।\nSacred groves provide in-situ protection to rare and threatened species through cultural traditions."
+    },
+    {
+      "id": "C12BIO-15-024",
+      "q": "डेविड टिलमैन के लंबे समय के पारितंत्र प्रयोगों से क्या सिद्ध हुआ? / David Tilman's long-term ecosystem experiments showed that?",
+      "options": [
+        "अधिक जाति विविधता वाले भूखंडों में उत्पादकता अधिक स्थिर होती है / Plots with more species show less year-to-year variation in biomass",
+        "विविधता का उत्पादकता पर कोई प्रभाव नहीं पड़ता",
+        "कम जाति विविधता से अधिक स्थिरता मिलती है",
+        "केवल विदेशी जातियाँ ही उत्पादकता बढ़ाती हैं"
+      ],
+      "answer": 0,
+      "explanation": "टिलमैन ने पाया कि अधिक जाति विविधता से जैवभार में वार्षिक उतार-चढ़ाव कम होता है और उत्पादकता बढ़ती है।\nTilman found that plots with more species showed less year-to-year variation in total biomass and higher productivity."
+    },
+    {
+      "id": "C12BIO-15-025",
+      "q": "[रिवीजन] एडवर्ड विल्सन / Edward Wilson का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Edward Wilson?",
+      "options": [
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments"
+      ],
+      "answer": 1,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson का मुख्य विवरण: जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity।\nKey detail of Edward Wilson: Popularised term Biodiversity."
+    },
+    {
+      "id": "C12BIO-15-026",
+      "q": "[रिवीजन] रॉबर्ट मे / Robert May का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Robert May?",
+      "options": [
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish"
+      ],
+      "answer": 0,
+      "explanation": "रॉबर्ट मे / Robert May का मुख्य विवरण: वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally।\nKey detail of Robert May: ~7 million species globally."
+    },
+    {
+      "id": "C12BIO-15-027",
+      "q": "[रिवीजन] अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Humboldt?",
+      "options": [
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2"
+      ],
+      "answer": 1,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य विवरण: जाति-क्षेत्र संबंध दिया / Species-Area Relationship।\nKey detail of Humboldt: Species-Area Relationship."
+    },
+    {
+      "id": "C12BIO-15-028",
+      "q": "[रिवीजन] पॉल एर्लिच / Paul Ehrlich का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Paul Ehrlich?",
+      "options": [
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis"
+      ],
+      "answer": 3,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich का मुख्य विवरण: रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis।\nKey detail of Paul Ehrlich: Rivet Popper Hypothesis."
+    },
+    {
+      "id": "C12BIO-15-029",
+      "q": "[रिवीजन] डेविड टिलमैन / David Tilman का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of David Tilman?",
+      "options": [
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments"
+      ],
+      "answer": 3,
+      "explanation": "डेविड टिलमैन / David Tilman का मुख्य विवरण: विविधता व स्थिरता प्रयोग / Diversity & stability experiments।\nKey detail of David Tilman: Diversity & stability experiments."
+    },
+    {
+      "id": "C12BIO-15-030",
+      "q": "[रिवीजन] अमेज़न वर्षा वन / Amazon rainforest का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Amazon rainforest?",
+      "options": [
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally"
+      ],
+      "answer": 1,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest का मुख्य विवरण: पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet।\nKey detail of Amazon rainforest: Lungs of the planet."
+    },
+    {
+      "id": "C12BIO-15-031",
+      "q": "[रिवीजन] नाइल पर्च / Nile perch का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Nile perch?",
+      "options": [
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish"
+      ],
+      "answer": 3,
+      "explanation": "नाइल पर्च / Nile perch का मुख्य विवरण: 200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish।\nKey detail of Nile perch: Extinction of cichlid fish."
+    },
+    {
+      "id": "C12BIO-15-032",
+      "q": "[रिवीजन] 34 हॉटस्पॉट / 34 Hotspots का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of 34 Hotspots?",
+      "options": [
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity"
+      ],
+      "answer": 0,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots का मुख्य विवरण: विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots।\nKey detail of 34 Hotspots: Global biodiversity hotspots."
+    },
+    {
+      "id": "C12BIO-15-033",
+      "q": "[रिवीजन] स्व-स्थाने (In-situ) का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of स्व-स्थाने (In-situ)?",
+      "options": [
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "आवास के बाहर संरक्षण / Conservation outside habitat",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat"
+      ],
+      "answer": 3,
+      "explanation": "स्व-स्थाने (In-situ) का मुख्य विवरण: प्राकृतिक आवास में संरक्षण / Conservation in natural habitat।\nKey detail of स्व-स्थाने (In-situ): Conservation in natural habitat."
+    },
+    {
+      "id": "C12BIO-15-034",
+      "q": "[रिवीजन] बाह्य-स्थाने (Ex-situ) का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of बाह्य-स्थाने (Ex-situ)?",
+      "options": [
+        "आवास के बाहर संरक्षण / Conservation outside habitat",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine"
+      ],
+      "answer": 0,
+      "explanation": "बाह्य-स्थाने (Ex-situ) का मुख्य विवरण: आवास के बाहर संरक्षण / Conservation outside habitat।\nKey detail of बाह्य-स्थाने (Ex-situ): Conservation outside habitat."
+    },
+    {
+      "id": "C12BIO-15-035",
+      "q": "[रिवीजन] निम्नताप संरक्षण / Cryopreservation का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Cryopreservation?",
+      "options": [
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis"
+      ],
+      "answer": 2,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation का मुख्य विवरण: -196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2।\nKey detail of Cryopreservation: Preserved in liquid N2."
+    },
+    {
+      "id": "C12BIO-15-036",
+      "q": "[रिवीजन] पृथ्वी सम्मेलन 1992 / Earth Summit का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Earth Summit?",
+      "options": [
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments"
+      ],
+      "answer": 1,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit का मुख्य विवरण: रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro।\nKey detail of Earth Summit: Rio de Janeiro."
+    },
+    {
+      "id": "C12BIO-15-037",
+      "q": "[रिवीजन] विश्व शिखर सम्मेलन 2002 / World Summit का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of World Summit?",
+      "options": [
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg"
+      ],
+      "answer": 3,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit का मुख्य विवरण: जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg।\nKey detail of World Summit: Johannesburg."
+    },
+    {
+      "id": "C12BIO-15-038",
+      "q": "[रिवीजन] राउवोल्फिया वोमिटोरिया / Rauwolfia का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Rauwolfia?",
+      "options": [
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity"
+      ],
+      "answer": 1,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia का मुख्य विवरण: रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine।\nKey detail of Rauwolfia: Genetic diversity of reserpine."
+    },
+    {
+      "id": "C12BIO-15-039",
+      "q": "[रिवीजन] डोडो / Dodo का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Dodo?",
+      "options": [
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius"
+      ],
+      "answer": 3,
+      "explanation": "डोडो / Dodo का मुख्य विवरण: मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius।\nKey detail of Dodo: Extinct bird of Mauritius."
+    },
+    {
+      "id": "C12BIO-15-040",
+      "q": "[रिवीजन] क्वागा / Quagga का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Quagga?",
+      "options": [
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "आवास के बाहर संरक्षण / Conservation outside habitat",
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius"
+      ],
+      "answer": 0,
+      "explanation": "क्वागा / Quagga का मुख्य विवरण: अफ्रीका से विलुप्त जीव / Extinct species of Africa।\nKey detail of Quagga: Extinct species of Africa."
+    },
+    {
+      "id": "C12BIO-15-041",
+      "q": "[रिवीजन] थायलासीन / Thylacine का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Thylacine?",
+      "options": [
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "आवास के बाहर संरक्षण / Conservation outside habitat"
+      ],
+      "answer": 2,
+      "explanation": "थायलासीन / Thylacine का मुख्य विवरण: ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia।\nKey detail of Thylacine: Extinct species of Australia."
+    },
+    {
+      "id": "C12BIO-15-042",
+      "q": "[रिवीजन] स्टेलर समुद्री गाय / Steller's sea cow का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Steller's sea cow?",
+      "options": [
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine"
+      ],
+      "answer": 2,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow का मुख्य विवरण: रूस से विलुप्त जीव / Extinct species of Russia।\nKey detail of Steller's sea cow: Extinct species of Russia."
+    },
+    {
+      "id": "C12BIO-15-043",
+      "q": "[रिवीजन] 'जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity' किससे संबंधित है? / [Revision] 'Popularised term Biodiversity' is associated with which of the following?",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "नाइल पर्च / Nile perch",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "एडवर्ड विल्सन / Edward Wilson"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर एडवर्ड विल्सन / Edward Wilson है।\nCorrect answer is Edward Wilson."
+    },
+    {
+      "id": "C12BIO-15-044",
+      "q": "[रिवीजन] 'वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally' किससे संबंधित है? / [Revision] '~7 million species globally' is associated with which of the following?",
+      "options": [
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "बाह्य-स्थाने (Ex-situ)",
+        "रॉबर्ट मे / Robert May",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर रॉबर्ट मे / Robert May है।\nCorrect answer is Robert May."
+    },
+    {
+      "id": "C12BIO-15-045",
+      "q": "[रिवीजन] 'जाति-क्षेत्र संबंध दिया / Species-Area Relationship' किससे संबंधित है? / [Revision] 'Species-Area Relationship' is associated with which of the following?",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर अलेक्जेंडर वॉन हम्बोल्ट / Humboldt है।\nCorrect answer is Humboldt."
+    },
+    {
+      "id": "C12BIO-15-046",
+      "q": "[रिवीजन] 'रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis' किससे संबंधित है? / [Revision] 'Rivet Popper Hypothesis' is associated with which of the following?",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "थायलासीन / Thylacine",
+        "नाइल पर्च / Nile perch",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर पॉल एर्लिच / Paul Ehrlich है।\nCorrect answer is Paul Ehrlich."
+    },
+    {
+      "id": "C12BIO-15-047",
+      "q": "[रिवीजन] 'विविधता व स्थिरता प्रयोग / Diversity & stability experiments' किससे संबंधित है? / [Revision] 'Diversity & stability experiments' is associated with which of the following?",
+      "options": [
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "डेविड टिलमैन / David Tilman",
+        "एडवर्ड विल्सन / Edward Wilson"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर डेविड टिलमैन / David Tilman है।\nCorrect answer is David Tilman."
+    },
+    {
+      "id": "C12BIO-15-048",
+      "q": "[रिवीजन] 'पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet' किससे संबंधित है? / [Revision] 'Lungs of the planet' is associated with which of the following?",
+      "options": [
+        "पॉल एर्लिच / Paul Ehrlich",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "रॉबर्ट मे / Robert May",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर अमेज़न वर्षा वन / Amazon rainforest है।\nCorrect answer is Amazon rainforest."
+    },
+    {
+      "id": "C12BIO-15-049",
+      "q": "[रिवीजन] '200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish' किससे संबंधित है? / [Revision] 'Extinction of cichlid fish' is associated with which of the following?",
+      "options": [
+        "पॉल एर्लिच / Paul Ehrlich",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "नाइल पर्च / Nile perch",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर नाइल पर्च / Nile perch है।\nCorrect answer is Nile perch."
+    },
+    {
+      "id": "C12BIO-15-050",
+      "q": "[रिवीजन] 'विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots' किससे संबंधित है? / [Revision] 'Global biodiversity hotspots' is associated with which of the following?",
+      "options": [
+        "डोडो / Dodo",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "क्वागा / Quagga",
+        "बाह्य-स्थाने (Ex-situ)"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर 34 हॉटस्पॉट / 34 Hotspots है।\nCorrect answer is 34 Hotspots."
+    },
+    {
+      "id": "C12BIO-15-051",
+      "q": "[रिवीजन] 'प्राकृतिक आवास में संरक्षण / Conservation in natural habitat' किससे संबंधित है? / [Revision] 'Conservation in natural habitat' is associated with which of the following?",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "क्वागा / Quagga",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "बाह्य-स्थाने (Ex-situ)"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर स्व-स्थाने (In-situ) है।\nCorrect answer is स्व-स्थाने (In-situ)."
+    },
+    {
+      "id": "C12BIO-15-052",
+      "q": "[रिवीजन] 'आवास के बाहर संरक्षण / Conservation outside habitat' किससे संबंधित है? / [Revision] 'Conservation outside habitat' is associated with which of the following?",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "डोडो / Dodo",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर बाह्य-स्थाने (Ex-situ) है।\nCorrect answer is बाह्य-स्थाने (Ex-situ)."
+    },
+    {
+      "id": "C12BIO-15-053",
+      "q": "[रिवीजन] '-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2' किससे संबंधित है? / [Revision] 'Preserved in liquid N2' is associated with which of the following?",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर निम्नताप संरक्षण / Cryopreservation है।\nCorrect answer is Cryopreservation."
+    },
+    {
+      "id": "C12BIO-15-054",
+      "q": "[रिवीजन] 'रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro' किससे संबंधित है? / [Revision] 'Rio de Janeiro' is associated with which of the following?",
+      "options": [
+        "डोडो / Dodo",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "अमेज़न वर्षा वन / Amazon rainforest"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर पृथ्वी सम्मेलन 1992 / Earth Summit है।\nCorrect answer is Earth Summit."
+    },
+    {
+      "id": "C12BIO-15-055",
+      "q": "[रिवीजन] 'जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg' किससे संबंधित है? / [Revision] 'Johannesburg' is associated with which of the following?",
+      "options": [
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "स्व-स्थाने (In-situ)",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "बाह्य-स्थाने (Ex-situ)"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर विश्व शिखर सम्मेलन 2002 / World Summit है।\nCorrect answer is World Summit."
+    },
+    {
+      "id": "C12BIO-15-056",
+      "q": "[रिवीजन] 'रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine' किससे संबंधित है? / [Revision] 'Genetic diversity of reserpine' is associated with which of the following?",
+      "options": [
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "क्वागा / Quagga",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर राउवोल्फिया वोमिटोरिया / Rauwolfia है।\nCorrect answer is Rauwolfia."
+    },
+    {
+      "id": "C12BIO-15-057",
+      "q": "[रिवीजन] 'मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius' किससे संबंधित है? / [Revision] 'Extinct bird of Mauritius' is associated with which of the following?",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "डोडो / Dodo",
+        "स्व-स्थाने (In-situ)",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर डोडो / Dodo है।\nCorrect answer is Dodo."
+    },
+    {
+      "id": "C12BIO-15-058",
+      "q": "[रिवीजन] 'अफ्रीका से विलुप्त जीव / Extinct species of Africa' किससे संबंधित है? / [Revision] 'Extinct species of Africa' is associated with which of the following?",
+      "options": [
+        "क्वागा / Quagga",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर क्वागा / Quagga है।\nCorrect answer is Quagga."
+    },
+    {
+      "id": "C12BIO-15-059",
+      "q": "[रिवीजन] 'ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia' किससे संबंधित है? / [Revision] 'Extinct species of Australia' is associated with which of the following?",
+      "options": [
+        "रॉबर्ट मे / Robert May",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "स्व-स्थाने (In-situ)",
+        "थायलासीन / Thylacine"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर थायलासीन / Thylacine है।\nCorrect answer is Thylacine."
+    },
+    {
+      "id": "C12BIO-15-060",
+      "q": "[रिवीजन] 'रूस से विलुप्त जीव / Extinct species of Russia' किससे संबंधित है? / [Revision] 'Extinct species of Russia' is associated with which of the following?",
+      "options": [
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "डेविड टिलमैन / David Tilman"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर स्टेलर समुद्री गाय / Steller's sea cow है।\nCorrect answer is Steller's sea cow."
+    },
+    {
+      "id": "C12BIO-15-061",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में एडवर्ड विल्सन / Edward Wilson क्या है? / [Revision] What is Edward Wilson in the Biodiversity chapter?",
+      "options": [
+        "वैज्ञानिक / Scientist",
+        "विदेशी जाति / Alien species",
+        "विलुप्त जाति / Extinct",
+        "पारितंत्र / Ecosystem"
+      ],
+      "answer": 0,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson एक वैज्ञानिक / Scientist है।\nEdward Wilson is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-062",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में रॉबर्ट मे / Robert May क्या है? / [Revision] What is Robert May in the Biodiversity chapter?",
+      "options": [
+        "विदेशी जाति / Alien species",
+        "सम्मेलन / Summit",
+        "तकनीक / Technique",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 3,
+      "explanation": "रॉबर्ट मे / Robert May एक वैज्ञानिक / Scientist है।\nRobert May is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-063",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में अलेक्जेंडर वॉन हम्बोल्ट / Humboldt क्या है? / [Revision] What is Humboldt in the Biodiversity chapter?",
+      "options": [
+        "वैज्ञानिक / Scientist",
+        "तकनीक / Technique",
+        "पारितंत्र / Ecosystem",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 0,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt एक वैज्ञानिक / Scientist है।\nHumboldt is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-064",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में पॉल एर्लिच / Paul Ehrlich क्या है? / [Revision] What is Paul Ehrlich in the Biodiversity chapter?",
+      "options": [
+        "औषधीय पादप / Plant",
+        "पारितंत्र / Ecosystem",
+        "विलुप्त जाति / Extinct",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 3,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich एक वैज्ञानिक / Scientist है।\nPaul Ehrlich is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-065",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में डेविड टिलमैन / David Tilman क्या है? / [Revision] What is David Tilman in the Biodiversity chapter?",
+      "options": [
+        "विदेशी जाति / Alien species",
+        "तकनीक / Technique",
+        "सम्मेलन / Summit",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 3,
+      "explanation": "डेविड टिलमैन / David Tilman एक वैज्ञानिक / Scientist है।\nDavid Tilman is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-066",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में अमेज़न वर्षा वन / Amazon rainforest क्या है? / [Revision] What is Amazon rainforest in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "वैज्ञानिक / Scientist",
+        "संरक्षण विधि / Method",
+        "पारितंत्र / Ecosystem"
+      ],
+      "answer": 3,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest एक पारितंत्र / Ecosystem है।\nAmazon rainforest is a Ecosystem."
+    },
+    {
+      "id": "C12BIO-15-067",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में नाइल पर्च / Nile perch क्या है? / [Revision] What is Nile perch in the Biodiversity chapter?",
+      "options": [
+        "तकनीक / Technique",
+        "पारितंत्र / Ecosystem",
+        "विलुप्त जाति / Extinct",
+        "विदेशी जाति / Alien species"
+      ],
+      "answer": 3,
+      "explanation": "नाइल पर्च / Nile perch एक विदेशी जाति / Alien species है।\nNile perch is a Alien species."
+    },
+    {
+      "id": "C12BIO-15-068",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में 34 हॉटस्पॉट / 34 Hotspots क्या है? / [Revision] What is 34 Hotspots in the Biodiversity chapter?",
+      "options": [
+        "औषधीय पादप / Plant",
+        "पारितंत्र / Ecosystem",
+        "वैज्ञानिक / Scientist",
+        "संरक्षण आंकड़ा / Stat"
+      ],
+      "answer": 3,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots एक संरक्षण आंकड़ा / Stat है।\n34 Hotspots is a Stat."
+    },
+    {
+      "id": "C12BIO-15-069",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में स्व-स्थाने (In-situ) क्या है? / [Revision] What is स्व-स्थाने (In-situ) in the Biodiversity chapter?",
+      "options": [
+        "तकनीक / Technique",
+        "संरक्षण विधि / Method",
+        "सम्मेलन / Summit",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 1,
+      "explanation": "स्व-स्थाने (In-situ) एक संरक्षण विधि / Method है।\nस्व-स्थाने (In-situ) is a Method."
+    },
+    {
+      "id": "C12BIO-15-070",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में बाह्य-स्थाने (Ex-situ) क्या है? / [Revision] What is बाह्य-स्थाने (Ex-situ) in the Biodiversity chapter?",
+      "options": [
+        "औषधीय पादप / Plant",
+        "तकनीक / Technique",
+        "विदेशी जाति / Alien species",
+        "संरक्षण विधि / Method"
+      ],
+      "answer": 3,
+      "explanation": "बाह्य-स्थाने (Ex-situ) एक संरक्षण विधि / Method है।\nबाह्य-स्थाने (Ex-situ) is a Method."
+    },
+    {
+      "id": "C12BIO-15-071",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में निम्नताप संरक्षण / Cryopreservation क्या है? / [Revision] What is Cryopreservation in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "संरक्षण विधि / Method",
+        "विदेशी जाति / Alien species",
+        "तकनीक / Technique"
+      ],
+      "answer": 3,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation एक तकनीक / Technique है।\nCryopreservation is a Technique."
+    },
+    {
+      "id": "C12BIO-15-072",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में पृथ्वी सम्मेलन 1992 / Earth Summit क्या है? / [Revision] What is Earth Summit in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "संरक्षण विधि / Method",
+        "पारितंत्र / Ecosystem",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 3,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit एक सम्मेलन / Summit है।\nEarth Summit is a Summit."
+    },
+    {
+      "id": "C12BIO-15-073",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में विश्व शिखर सम्मेलन 2002 / World Summit क्या है? / [Revision] What is World Summit in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "सम्मेलन / Summit",
+        "विदेशी जाति / Alien species",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 1,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit एक सम्मेलन / Summit है।\nWorld Summit is a Summit."
+    },
+    {
+      "id": "C12BIO-15-074",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में राउवोल्फिया वोमिटोरिया / Rauwolfia क्या है? / [Revision] What is Rauwolfia in the Biodiversity chapter?",
+      "options": [
+        "तकनीक / Technique",
+        "औषधीय पादप / Plant",
+        "सम्मेलन / Summit",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 1,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia एक औषधीय पादप / Plant है।\nRauwolfia is a Plant."
+    },
+    {
+      "id": "C12BIO-15-075",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में डोडो / Dodo क्या है? / [Revision] What is Dodo in the Biodiversity chapter?",
+      "options": [
+        "विदेशी जाति / Alien species",
+        "सम्मेलन / Summit",
+        "पारितंत्र / Ecosystem",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 3,
+      "explanation": "डोडो / Dodo एक विलुप्त जाति / Extinct है।\nDodo is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-076",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में क्वागा / Quagga क्या है? / [Revision] What is Quagga in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "संरक्षण आंकड़ा / Stat",
+        "विदेशी जाति / Alien species",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 0,
+      "explanation": "क्वागा / Quagga एक विलुप्त जाति / Extinct है।\nQuagga is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-077",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में थायलासीन / Thylacine क्या है? / [Revision] What is Thylacine in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "पारितंत्र / Ecosystem",
+        "विलुप्त जाति / Extinct",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 2,
+      "explanation": "थायलासीन / Thylacine एक विलुप्त जाति / Extinct है।\nThylacine is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-078",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में स्टेलर समुद्री गाय / Steller's sea cow क्या है? / [Revision] What is Steller's sea cow in the Biodiversity chapter?",
+      "options": [
+        "तकनीक / Technique",
+        "विदेशी जाति / Alien species",
+        "सम्मेलन / Summit",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 3,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow एक विलुप्त जाति / Extinct है।\nSteller's sea cow is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-079",
+      "q": "[बोर्ड अभ्यास] एडवर्ड विल्सन / Edward Wilson मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Edward Wilson mainly relates to which fact/region?",
+      "options": [
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "log S = log C + Z log A",
+        "आकलन / Estimate"
+      ],
+      "answer": 1,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson का संबंध 'समाज जीवविज्ञानी / Sociobiologist' से है।\nEdward Wilson relates to Sociobiologist."
+    },
+    {
+      "id": "C12BIO-15-080",
+      "q": "[बोर्ड अभ्यास] रॉबर्ट मे / Robert May मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Robert May mainly relates to which fact/region?",
+      "options": [
+        "आकलन / Estimate",
+        "बाह्य-स्थाने संरक्षण / Ex-situ",
+        "विक्टोरिया झील / Lake Victoria",
+        "भारत में 3 / 3 in India"
+      ],
+      "answer": 0,
+      "explanation": "रॉबर्ट मे / Robert May का संबंध 'आकलन / Estimate' से है।\nRobert May relates to Estimate."
+    },
+    {
+      "id": "C12BIO-15-081",
+      "q": "[बोर्ड अभ्यास] अलेक्जेंडर वॉन हम्बोल्ट / Humboldt मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Humboldt mainly relates to which fact/region?",
+      "options": [
+        "आकलन / Estimate",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "विक्टोरिया झील / Lake Victoria",
+        "log S = log C + Z log A"
+      ],
+      "answer": 3,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का संबंध 'log S = log C + Z log A' से है।\nHumboldt relates to log S = log C + Z log A."
+    },
+    {
+      "id": "C12BIO-15-082",
+      "q": "[बोर्ड अभ्यास] पॉल एर्लिच / Paul Ehrlich मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Paul Ehrlich mainly relates to which fact/region?",
+      "options": [
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "log S = log C + Z log A",
+        "आकलन / Estimate",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos"
+      ],
+      "answer": 0,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich का संबंध 'स्टैनफोर्ड पारिस्थितिकीविद / Ecologist' से है।\nPaul Ehrlich relates to Ecologist."
+    },
+    {
+      "id": "C12BIO-15-083",
+      "q": "[बोर्ड अभ्यास] डेविड टिलमैन / David Tilman मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] David Tilman mainly relates to which fact/region?",
+      "options": [
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "भारत में 3 / 3 in India"
+      ],
+      "answer": 2,
+      "explanation": "डेविड टिलमैन / David Tilman का संबंध 'बाहरी भूखंड प्रयोग / Outdoor plots' से है।\nDavid Tilman relates to Outdoor plots."
+    },
+    {
+      "id": "C12BIO-15-084",
+      "q": "[बोर्ड अभ्यास] अमेज़न वर्षा वन / Amazon rainforest मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Amazon rainforest mainly relates to which fact/region?",
+      "options": [
+        "आकलन / Estimate",
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "बाहरी भूखंड प्रयोग / Outdoor plots"
+      ],
+      "answer": 1,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest का संबंध 'उष्णकटिबंधीय वन / Tropical forest' से है।\nAmazon rainforest relates to Tropical forest."
+    },
+    {
+      "id": "C12BIO-15-085",
+      "q": "[बोर्ड अभ्यास] नाइल पर्च / Nile perch मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Nile perch mainly relates to which fact/region?",
+      "options": [
+        "हालिया विलुप्ति / Recent extinction",
+        "विक्टोरिया झील / Lake Victoria",
+        "सतत विकास / Sustainable development",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 1,
+      "explanation": "नाइल पर्च / Nile perch का संबंध 'विक्टोरिया झील / Lake Victoria' से है।\nNile perch relates to Lake Victoria."
+    },
+    {
+      "id": "C12BIO-15-086",
+      "q": "[बोर्ड अभ्यास] 34 हॉटस्पॉट / 34 Hotspots मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] 34 Hotspots mainly relates to which fact/region?",
+      "options": [
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "log S = log C + Z log A",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "भारत में 3 / 3 in India"
+      ],
+      "answer": 3,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots का संबंध 'भारत में 3 / 3 in India' से है।\n34 Hotspots relates to 3 in India."
+    },
+    {
+      "id": "C12BIO-15-087",
+      "q": "[बोर्ड अभ्यास] स्व-स्थाने (In-situ) मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] स्व-स्थाने (In-situ) mainly relates to which fact/region?",
+      "options": [
+        "हिमालय क्षेत्र / Himalayan range",
+        "आकलन / Estimate",
+        "हालिया विलुप्ति / Recent extinction",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 3,
+      "explanation": "स्व-स्थाने (In-situ) का संबंध 'राष्ट्रीय उद्यान व पवित्र उपवन / National parks' से है।\nस्व-स्थाने (In-situ) relates to National parks."
+    },
+    {
+      "id": "C12BIO-15-088",
+      "q": "[बोर्ड अभ्यास] बाह्य-स्थाने (Ex-situ) मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] बाह्य-स्थाने (Ex-situ) mainly relates to which fact/region?",
+      "options": [
+        "आकलन / Estimate",
+        "log S = log C + Z log A",
+        "सतत विकास / Sustainable development",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos"
+      ],
+      "answer": 3,
+      "explanation": "बाह्य-स्थाने (Ex-situ) का संबंध 'बीज बैंक व चिड़ियाघर / Seed banks & Zoos' से है।\nबाह्य-स्थाने (Ex-situ) relates to Seed banks & Zoos."
+    },
+    {
+      "id": "C12BIO-15-089",
+      "q": "[बोर्ड अभ्यास] निम्नताप संरक्षण / Cryopreservation मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Cryopreservation mainly relates to which fact/region?",
+      "options": [
+        "बाह्य-स्थाने संरक्षण / Ex-situ",
+        "सतत विकास / Sustainable development",
+        "हिमालय क्षेत्र / Himalayan range",
+        "बाहरी भूखंड प्रयोग / Outdoor plots"
+      ],
+      "answer": 0,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation का संबंध 'बाह्य-स्थाने संरक्षण / Ex-situ' से है।\nCryopreservation relates to Ex-situ."
+    },
+    {
+      "id": "C12BIO-15-090",
+      "q": "[बोर्ड अभ्यास] पृथ्वी सम्मेलन 1992 / Earth Summit मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Earth Summit mainly relates to which fact/region?",
+      "options": [
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "जैव-विविधता संधि / Biodiversity convention",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 1,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit का संबंध 'जैव-विविधता संधि / Biodiversity convention' से है।\nEarth Summit relates to Biodiversity convention."
+    },
+    {
+      "id": "C12BIO-15-091",
+      "q": "[बोर्ड अभ्यास] विश्व शिखर सम्मेलन 2002 / World Summit मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] World Summit mainly relates to which fact/region?",
+      "options": [
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "सतत विकास / Sustainable development",
+        "हालिया विलुप्ति / Recent extinction",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist"
+      ],
+      "answer": 1,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit का संबंध 'सतत विकास / Sustainable development' से है।\nWorld Summit relates to Sustainable development."
+    },
+    {
+      "id": "C12BIO-15-092",
+      "q": "[बोर्ड अभ्यास] राउवोल्फिया वोमिटोरिया / Rauwolfia मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Rauwolfia mainly relates to which fact/region?",
+      "options": [
+        "हिमालय क्षेत्र / Himalayan range",
+        "जैव-विविधता संधि / Biodiversity convention",
+        "log S = log C + Z log A",
+        "भारत में 3 / 3 in India"
+      ],
+      "answer": 0,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia का संबंध 'हिमालय क्षेत्र / Himalayan range' से है।\nRauwolfia relates to Himalayan range."
+    },
+    {
+      "id": "C12BIO-15-093",
+      "q": "[बोर्ड अभ्यास] डोडो / Dodo मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Dodo mainly relates to which fact/region?",
+      "options": [
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "सतत विकास / Sustainable development"
+      ],
+      "answer": 1,
+      "explanation": "डोडो / Dodo का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nDodo relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-094",
+      "q": "[बोर्ड अभ्यास] क्वागा / Quagga मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Quagga mainly relates to which fact/region?",
+      "options": [
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "हिमालय क्षेत्र / Himalayan range",
+        "हालिया विलुप्ति / Recent extinction",
+        "उष्णकटिबंधीय वन / Tropical forest"
+      ],
+      "answer": 2,
+      "explanation": "क्वागा / Quagga का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nQuagga relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-095",
+      "q": "[बोर्ड अभ्यास] थायलासीन / Thylacine मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Thylacine mainly relates to which fact/region?",
+      "options": [
+        "log S = log C + Z log A",
+        "हालिया विलुप्ति / Recent extinction",
+        "भारत में 3 / 3 in India",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist"
+      ],
+      "answer": 1,
+      "explanation": "थायलासीन / Thylacine का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nThylacine relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-096",
+      "q": "[बोर्ड अभ्यास] स्टेलर समुद्री गाय / Steller's sea cow मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Steller's sea cow mainly relates to which fact/region?",
+      "options": [
+        "हालिया विलुप्ति / Recent extinction",
+        "भारत में 3 / 3 in India",
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "विक्टोरिया झील / Lake Victoria"
+      ],
+      "answer": 0,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nSteller's sea cow relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-097",
+      "q": "[अभ्यास] 'समाज जीवविज्ञानी / Sociobiologist' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Popularised term Biodiversity':",
+      "options": [
+        "पॉल एर्लिच / Paul Ehrlich",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "विश्व शिखर सम्मेलन 2002 / World Summit"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प एडवर्ड विल्सन / Edward Wilson है।\nThe correct option is Edward Wilson."
+    },
+    {
+      "id": "C12BIO-15-098",
+      "q": "[अभ्यास] 'आकलन / Estimate' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with '~7 million species globally':",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "डोडो / Dodo",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प रॉबर्ट मे / Robert May है।\nThe correct option is Robert May."
+    },
+    {
+      "id": "C12BIO-15-099",
+      "q": "[अभ्यास] 'log S = log C + Z log A' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Species-Area Relationship':",
+      "options": [
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "नाइल पर्च / Nile perch",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प अलेक्जेंडर वॉन हम्बोल्ट / Humboldt है।\nThe correct option is Humboldt."
+    },
+    {
+      "id": "C12BIO-15-100",
+      "q": "[अभ्यास] 'स्टैनफोर्ड पारिस्थितिकीविद / Ecologist' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Rivet Popper Hypothesis':",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प पॉल एर्लिच / Paul Ehrlich है।\nThe correct option is Paul Ehrlich."
+    },
+    {
+      "id": "C12BIO-15-101",
+      "q": "[अभ्यास] 'बाहरी भूखंड प्रयोग / Outdoor plots' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Diversity & stability experiments':",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "क्वागा / Quagga",
+        "डेविड टिलमैन / David Tilman"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प डेविड टिलमैन / David Tilman है।\nThe correct option is David Tilman."
+    },
+    {
+      "id": "C12BIO-15-102",
+      "q": "[अभ्यास] 'उष्णकटिबंधीय वन / Tropical forest' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Lungs of the planet':",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "स्व-स्थाने (In-situ)",
+        "एडवर्ड विल्सन / Edward Wilson"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प अमेज़न वर्षा वन / Amazon rainforest है।\nThe correct option is Amazon rainforest."
+    },
+    {
+      "id": "C12BIO-15-103",
+      "q": "[अभ्यास] 'विक्टोरिया झील / Lake Victoria' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinction of cichlid fish':",
+      "options": [
+        "निम्नताप संरक्षण / Cryopreservation",
+        "क्वागा / Quagga",
+        "नाइल पर्च / Nile perch",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प नाइल पर्च / Nile perch है।\nThe correct option is Nile perch."
+    },
+    {
+      "id": "C12BIO-15-104",
+      "q": "[अभ्यास] 'भारत में 3 / 3 in India' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Global biodiversity hotspots':",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "डोडो / Dodo",
+        "डेविड टिलमैन / David Tilman",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प 34 हॉटस्पॉट / 34 Hotspots है।\nThe correct option is 34 Hotspots."
+    },
+    {
+      "id": "C12BIO-15-105",
+      "q": "[अभ्यास] 'राष्ट्रीय उद्यान व पवित्र उपवन / National parks' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Conservation in natural habitat':",
+      "options": [
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "क्वागा / Quagga",
+        "डेविड टिलमैन / David Tilman",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प स्व-स्थाने (In-situ) है।\nThe correct option is स्व-स्थाने (In-situ)."
+    },
+    {
+      "id": "C12BIO-15-106",
+      "q": "[अभ्यास] 'बीज बैंक व चिड़ियाघर / Seed banks & Zoos' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Conservation outside habitat':",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "थायलासीन / Thylacine",
+        "नाइल पर्च / Nile perch"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प बाह्य-स्थाने (Ex-situ) है।\nThe correct option is बाह्य-स्थाने (Ex-situ)."
+    },
+    {
+      "id": "C12BIO-15-107",
+      "q": "[अभ्यास] 'बाह्य-स्थाने संरक्षण / Ex-situ' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Preserved in liquid N2':",
+      "options": [
+        "निम्नताप संरक्षण / Cryopreservation",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "बाह्य-स्थाने (Ex-situ)"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प निम्नताप संरक्षण / Cryopreservation है।\nThe correct option is Cryopreservation."
+    },
+    {
+      "id": "C12BIO-15-108",
+      "q": "[अभ्यास] 'जैव-विविधता संधि / Biodiversity convention' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Rio de Janeiro':",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "बाह्य-स्थाने (Ex-situ)",
+        "नाइल पर्च / Nile perch",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प पृथ्वी सम्मेलन 1992 / Earth Summit है।\nThe correct option is Earth Summit."
+    },
+    {
+      "id": "C12BIO-15-109",
+      "q": "[अभ्यास] 'सतत विकास / Sustainable development' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Johannesburg':",
+      "options": [
+        "निम्नताप संरक्षण / Cryopreservation",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प विश्व शिखर सम्मेलन 2002 / World Summit है।\nThe correct option is World Summit."
+    },
+    {
+      "id": "C12BIO-15-110",
+      "q": "[अभ्यास] 'हिमालय क्षेत्र / Himalayan range' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Genetic diversity of reserpine':",
+      "options": [
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "डेविड टिलमैन / David Tilman",
+        "एडवर्ड विल्सन / Edward Wilson"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प राउवोल्फिया वोमिटोरिया / Rauwolfia है।\nThe correct option is Rauwolfia."
+    },
+    {
+      "id": "C12BIO-15-111",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct bird of Mauritius':",
+      "options": [
+        "डोडो / Dodo",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "स्व-स्थाने (In-situ)",
+        "थायलासीन / Thylacine"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प डोडो / Dodo है।\nThe correct option is Dodo."
+    },
+    {
+      "id": "C12BIO-15-112",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Africa':",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "क्वागा / Quagga",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "34 हॉटस्पॉट / 34 Hotspots"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प क्वागा / Quagga है।\nThe correct option is Quagga."
+    },
+    {
+      "id": "C12BIO-15-113",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Australia':",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "रॉबर्ट मे / Robert May",
+        "थायलासीन / Thylacine",
+        "डोडो / Dodo"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प थायलासीन / Thylacine है।\nThe correct option is Thylacine."
+    },
+    {
+      "id": "C12BIO-15-114",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Russia':",
+      "options": [
+        "डेविड टिलमैन / David Tilman",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प स्टेलर समुद्री गाय / Steller's sea cow है।\nThe correct option is Steller's sea cow."
+    },
+    {
+      "id": "C12BIO-15-115",
+      "q": "[रिवीजन] एडवर्ड विल्सन / Edward Wilson का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Edward Wilson?",
+      "options": [
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis"
+      ],
+      "answer": 0,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson का मुख्य विवरण: जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity।\nKey detail of Edward Wilson: Popularised term Biodiversity."
+    },
+    {
+      "id": "C12BIO-15-116",
+      "q": "[रिवीजन] रॉबर्ट मे / Robert May का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Robert May?",
+      "options": [
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2",
+        "आवास के बाहर संरक्षण / Conservation outside habitat",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally"
+      ],
+      "answer": 3,
+      "explanation": "रॉबर्ट मे / Robert May का मुख्य विवरण: वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally।\nKey detail of Robert May: ~7 million species globally."
+    },
+    {
+      "id": "C12BIO-15-117",
+      "q": "[रिवीजन] अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Humboldt?",
+      "options": [
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2"
+      ],
+      "answer": 0,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य विवरण: जाति-क्षेत्र संबंध दिया / Species-Area Relationship।\nKey detail of Humboldt: Species-Area Relationship."
+    },
+    {
+      "id": "C12BIO-15-118",
+      "q": "[रिवीजन] पॉल एर्लिच / Paul Ehrlich का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Paul Ehrlich?",
+      "options": [
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish"
+      ],
+      "answer": 0,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich का मुख्य विवरण: रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis।\nKey detail of Paul Ehrlich: Rivet Popper Hypothesis."
+    },
+    {
+      "id": "C12BIO-15-119",
+      "q": "[रिवीजन] डेविड टिलमैन / David Tilman का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of David Tilman?",
+      "options": [
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments"
+      ],
+      "answer": 3,
+      "explanation": "डेविड टिलमैन / David Tilman का मुख्य विवरण: विविधता व स्थिरता प्रयोग / Diversity & stability experiments।\nKey detail of David Tilman: Diversity & stability experiments."
+    },
+    {
+      "id": "C12BIO-15-120",
+      "q": "[रिवीजन] अमेज़न वर्षा वन / Amazon rainforest का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Amazon rainforest?",
+      "options": [
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius"
+      ],
+      "answer": 0,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest का मुख्य विवरण: पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet।\nKey detail of Amazon rainforest: Lungs of the planet."
+    },
+    {
+      "id": "C12BIO-15-121",
+      "q": "[रिवीजन] नाइल पर्च / Nile perch का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Nile perch?",
+      "options": [
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa"
+      ],
+      "answer": 0,
+      "explanation": "नाइल पर्च / Nile perch का मुख्य विवरण: 200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish।\nKey detail of Nile perch: Extinction of cichlid fish."
+    },
+    {
+      "id": "C12BIO-15-122",
+      "q": "[रिवीजन] 34 हॉटस्पॉट / 34 Hotspots का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of 34 Hotspots?",
+      "options": [
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship"
+      ],
+      "answer": 0,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots का मुख्य विवरण: विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots।\nKey detail of 34 Hotspots: Global biodiversity hotspots."
+    },
+    {
+      "id": "C12BIO-15-123",
+      "q": "[रिवीजन] स्व-स्थाने (In-situ) का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of स्व-स्थाने (In-situ)?",
+      "options": [
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa"
+      ],
+      "answer": 1,
+      "explanation": "स्व-स्थाने (In-situ) का मुख्य विवरण: प्राकृतिक आवास में संरक्षण / Conservation in natural habitat।\nKey detail of स्व-स्थाने (In-situ): Conservation in natural habitat."
+    },
+    {
+      "id": "C12BIO-15-124",
+      "q": "[रिवीजन] बाह्य-स्थाने (Ex-situ) का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of बाह्य-स्थाने (Ex-situ)?",
+      "options": [
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "आवास के बाहर संरक्षण / Conservation outside habitat",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa"
+      ],
+      "answer": 2,
+      "explanation": "बाह्य-स्थाने (Ex-situ) का मुख्य विवरण: आवास के बाहर संरक्षण / Conservation outside habitat।\nKey detail of बाह्य-स्थाने (Ex-situ): Conservation outside habitat."
+    },
+    {
+      "id": "C12BIO-15-125",
+      "q": "[रिवीजन] निम्नताप संरक्षण / Cryopreservation का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Cryopreservation?",
+      "options": [
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2"
+      ],
+      "answer": 3,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation का मुख्य विवरण: -196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2।\nKey detail of Cryopreservation: Preserved in liquid N2."
+    },
+    {
+      "id": "C12BIO-15-126",
+      "q": "[रिवीजन] पृथ्वी सम्मेलन 1992 / Earth Summit का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Earth Summit?",
+      "options": [
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat"
+      ],
+      "answer": 1,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit का मुख्य विवरण: रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro।\nKey detail of Earth Summit: Rio de Janeiro."
+    },
+    {
+      "id": "C12BIO-15-127",
+      "q": "[रिवीजन] विश्व शिखर सम्मेलन 2002 / World Summit का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of World Summit?",
+      "options": [
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "आवास के बाहर संरक्षण / Conservation outside habitat"
+      ],
+      "answer": 2,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit का मुख्य विवरण: जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg।\nKey detail of World Summit: Johannesburg."
+    },
+    {
+      "id": "C12BIO-15-128",
+      "q": "[रिवीजन] राउवोल्फिया वोमिटोरिया / Rauwolfia का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Rauwolfia?",
+      "options": [
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments"
+      ],
+      "answer": 2,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia का मुख्य विवरण: रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine।\nKey detail of Rauwolfia: Genetic diversity of reserpine."
+    },
+    {
+      "id": "C12BIO-15-129",
+      "q": "[रिवीजन] डोडो / Dodo का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Dodo?",
+      "options": [
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship"
+      ],
+      "answer": 2,
+      "explanation": "डोडो / Dodo का मुख्य विवरण: मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius।\nKey detail of Dodo: Extinct bird of Mauritius."
+    },
+    {
+      "id": "C12BIO-15-130",
+      "q": "[रिवीजन] क्वागा / Quagga का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Quagga?",
+      "options": [
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis"
+      ],
+      "answer": 1,
+      "explanation": "क्वागा / Quagga का मुख्य विवरण: अफ्रीका से विलुप्त जीव / Extinct species of Africa।\nKey detail of Quagga: Extinct species of Africa."
+    },
+    {
+      "id": "C12BIO-15-131",
+      "q": "[रिवीजन] थायलासीन / Thylacine का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Thylacine?",
+      "options": [
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa"
+      ],
+      "answer": 0,
+      "explanation": "थायलासीन / Thylacine का मुख्य विवरण: ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia।\nKey detail of Thylacine: Extinct species of Australia."
+    },
+    {
+      "id": "C12BIO-15-132",
+      "q": "[रिवीजन] स्टेलर समुद्री गाय / Steller's sea cow का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Steller's sea cow?",
+      "options": [
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius"
+      ],
+      "answer": 0,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow का मुख्य विवरण: रूस से विलुप्त जीव / Extinct species of Russia।\nKey detail of Steller's sea cow: Extinct species of Russia."
+    },
+    {
+      "id": "C12BIO-15-133",
+      "q": "[रिवीजन] 'जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity' किससे संबंधित है? / [Revision] 'Popularised term Biodiversity' is associated with which of the following?",
+      "options": [
+        "डेविड टिलमैन / David Tilman",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "डोडो / Dodo",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर एडवर्ड विल्सन / Edward Wilson है।\nCorrect answer is Edward Wilson."
+    },
+    {
+      "id": "C12BIO-15-134",
+      "q": "[रिवीजन] 'वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally' किससे संबंधित है? / [Revision] '~7 million species globally' is associated with which of the following?",
+      "options": [
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "रॉबर्ट मे / Robert May",
+        "एडवर्ड विल्सन / Edward Wilson"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर रॉबर्ट मे / Robert May है।\nCorrect answer is Robert May."
+    },
+    {
+      "id": "C12BIO-15-135",
+      "q": "[रिवीजन] 'जाति-क्षेत्र संबंध दिया / Species-Area Relationship' किससे संबंधित है? / [Revision] 'Species-Area Relationship' is associated with which of the following?",
+      "options": [
+        "रॉबर्ट मे / Robert May",
+        "डोडो / Dodo",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर अलेक्जेंडर वॉन हम्बोल्ट / Humboldt है।\nCorrect answer is Humboldt."
+    },
+    {
+      "id": "C12BIO-15-136",
+      "q": "[रिवीजन] 'रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis' किससे संबंधित है? / [Revision] 'Rivet Popper Hypothesis' is associated with which of the following?",
+      "options": [
+        "क्वागा / Quagga",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर पॉल एर्लिच / Paul Ehrlich है।\nCorrect answer is Paul Ehrlich."
+    },
+    {
+      "id": "C12BIO-15-137",
+      "q": "[रिवीजन] 'विविधता व स्थिरता प्रयोग / Diversity & stability experiments' किससे संबंधित है? / [Revision] 'Diversity & stability experiments' is associated with which of the following?",
+      "options": [
+        "क्वागा / Quagga",
+        "डोडो / Dodo",
+        "डेविड टिलमैन / David Tilman",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर डेविड टिलमैन / David Tilman है।\nCorrect answer is David Tilman."
+    },
+    {
+      "id": "C12BIO-15-138",
+      "q": "[रिवीजन] 'पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet' किससे संबंधित है? / [Revision] 'Lungs of the planet' is associated with which of the following?",
+      "options": [
+        "निम्नताप संरक्षण / Cryopreservation",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर अमेज़न वर्षा वन / Amazon rainforest है।\nCorrect answer is Amazon rainforest."
+    },
+    {
+      "id": "C12BIO-15-139",
+      "q": "[रिवीजन] '200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish' किससे संबंधित है? / [Revision] 'Extinction of cichlid fish' is associated with which of the following?",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "क्वागा / Quagga",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर नाइल पर्च / Nile perch है।\nCorrect answer is Nile perch."
+    },
+    {
+      "id": "C12BIO-15-140",
+      "q": "[रिवीजन] 'विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots' किससे संबंधित है? / [Revision] 'Global biodiversity hotspots' is associated with which of the following?",
+      "options": [
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "34 हॉटस्पॉट / 34 Hotspots"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर 34 हॉटस्पॉट / 34 Hotspots है।\nCorrect answer is 34 Hotspots."
+    },
+    {
+      "id": "C12BIO-15-141",
+      "q": "[रिवीजन] 'प्राकृतिक आवास में संरक्षण / Conservation in natural habitat' किससे संबंधित है? / [Revision] 'Conservation in natural habitat' is associated with which of the following?",
+      "options": [
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "स्व-स्थाने (In-situ)",
+        "क्वागा / Quagga"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर स्व-स्थाने (In-situ) है।\nCorrect answer is स्व-स्थाने (In-situ)."
+    },
+    {
+      "id": "C12BIO-15-142",
+      "q": "[रिवीजन] 'आवास के बाहर संरक्षण / Conservation outside habitat' किससे संबंधित है? / [Revision] 'Conservation outside habitat' is associated with which of the following?",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर बाह्य-स्थाने (Ex-situ) है।\nCorrect answer is बाह्य-स्थाने (Ex-situ)."
+    },
+    {
+      "id": "C12BIO-15-143",
+      "q": "[रिवीजन] '-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2' किससे संबंधित है? / [Revision] 'Preserved in liquid N2' is associated with which of the following?",
+      "options": [
+        "डोडो / Dodo",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर निम्नताप संरक्षण / Cryopreservation है।\nCorrect answer is Cryopreservation."
+    },
+    {
+      "id": "C12BIO-15-144",
+      "q": "[रिवीजन] 'रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro' किससे संबंधित है? / [Revision] 'Rio de Janeiro' is associated with which of the following?",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "नाइल पर्च / Nile perch"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर पृथ्वी सम्मेलन 1992 / Earth Summit है।\nCorrect answer is Earth Summit."
+    },
+    {
+      "id": "C12BIO-15-145",
+      "q": "[रिवीजन] 'जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg' किससे संबंधित है? / [Revision] 'Johannesburg' is associated with which of the following?",
+      "options": [
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "रॉबर्ट मे / Robert May",
+        "विश्व शिखर सम्मेलन 2002 / World Summit"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर विश्व शिखर सम्मेलन 2002 / World Summit है।\nCorrect answer is World Summit."
+    },
+    {
+      "id": "C12BIO-15-146",
+      "q": "[रिवीजन] 'रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine' किससे संबंधित है? / [Revision] 'Genetic diversity of reserpine' is associated with which of the following?",
+      "options": [
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर राउवोल्फिया वोमिटोरिया / Rauwolfia है।\nCorrect answer is Rauwolfia."
+    },
+    {
+      "id": "C12BIO-15-147",
+      "q": "[रिवीजन] 'मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius' किससे संबंधित है? / [Revision] 'Extinct bird of Mauritius' is associated with which of the following?",
+      "options": [
+        "डोडो / Dodo",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर डोडो / Dodo है।\nCorrect answer is Dodo."
+    },
+    {
+      "id": "C12BIO-15-148",
+      "q": "[रिवीजन] 'अफ्रीका से विलुप्त जीव / Extinct species of Africa' किससे संबंधित है? / [Revision] 'Extinct species of Africa' is associated with which of the following?",
+      "options": [
+        "क्वागा / Quagga",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "थायलासीन / Thylacine",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर क्वागा / Quagga है।\nCorrect answer is Quagga."
+    },
+    {
+      "id": "C12BIO-15-149",
+      "q": "[रिवीजन] 'ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia' किससे संबंधित है? / [Revision] 'Extinct species of Australia' is associated with which of the following?",
+      "options": [
+        "डेविड टिलमैन / David Tilman",
+        "थायलासीन / Thylacine",
+        "डोडो / Dodo",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर थायलासीन / Thylacine है।\nCorrect answer is Thylacine."
+    },
+    {
+      "id": "C12BIO-15-150",
+      "q": "[रिवीजन] 'रूस से विलुप्त जीव / Extinct species of Russia' किससे संबंधित है? / [Revision] 'Extinct species of Russia' is associated with which of the following?",
+      "options": [
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "रॉबर्ट मे / Robert May",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "डोडो / Dodo"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर स्टेलर समुद्री गाय / Steller's sea cow है।\nCorrect answer is Steller's sea cow."
+    },
+    {
+      "id": "C12BIO-15-151",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में एडवर्ड विल्सन / Edward Wilson क्या है? / [Revision] What is Edward Wilson in the Biodiversity chapter?",
+      "options": [
+        "औषधीय पादप / Plant",
+        "सम्मेलन / Summit",
+        "तकनीक / Technique",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 3,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson एक वैज्ञानिक / Scientist है।\nEdward Wilson is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-152",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में रॉबर्ट मे / Robert May क्या है? / [Revision] What is Robert May in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "विदेशी जाति / Alien species",
+        "तकनीक / Technique",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 3,
+      "explanation": "रॉबर्ट मे / Robert May एक वैज्ञानिक / Scientist है।\nRobert May is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-153",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में अलेक्जेंडर वॉन हम्बोल्ट / Humboldt क्या है? / [Revision] What is Humboldt in the Biodiversity chapter?",
+      "options": [
+        "सम्मेलन / Summit",
+        "वैज्ञानिक / Scientist",
+        "विदेशी जाति / Alien species",
+        "संरक्षण विधि / Method"
+      ],
+      "answer": 1,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt एक वैज्ञानिक / Scientist है।\nHumboldt is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-154",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में पॉल एर्लिच / Paul Ehrlich क्या है? / [Revision] What is Paul Ehrlich in the Biodiversity chapter?",
+      "options": [
+        "वैज्ञानिक / Scientist",
+        "संरक्षण आंकड़ा / Stat",
+        "संरक्षण विधि / Method",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 0,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich एक वैज्ञानिक / Scientist है।\nPaul Ehrlich is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-155",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में डेविड टिलमैन / David Tilman क्या है? / [Revision] What is David Tilman in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "विलुप्त जाति / Extinct",
+        "वैज्ञानिक / Scientist",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 2,
+      "explanation": "डेविड टिलमैन / David Tilman एक वैज्ञानिक / Scientist है।\nDavid Tilman is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-156",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में अमेज़न वर्षा वन / Amazon rainforest क्या है? / [Revision] What is Amazon rainforest in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "पारितंत्र / Ecosystem",
+        "विदेशी जाति / Alien species",
+        "संरक्षण आंकड़ा / Stat"
+      ],
+      "answer": 1,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest एक पारितंत्र / Ecosystem है।\nAmazon rainforest is a Ecosystem."
+    },
+    {
+      "id": "C12BIO-15-157",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में नाइल पर्च / Nile perch क्या है? / [Revision] What is Nile perch in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "औषधीय पादप / Plant",
+        "वैज्ञानिक / Scientist",
+        "विदेशी जाति / Alien species"
+      ],
+      "answer": 3,
+      "explanation": "नाइल पर्च / Nile perch एक विदेशी जाति / Alien species है।\nNile perch is a Alien species."
+    },
+    {
+      "id": "C12BIO-15-158",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में 34 हॉटस्पॉट / 34 Hotspots क्या है? / [Revision] What is 34 Hotspots in the Biodiversity chapter?",
+      "options": [
+        "तकनीक / Technique",
+        "संरक्षण विधि / Method",
+        "संरक्षण आंकड़ा / Stat",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 2,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots एक संरक्षण आंकड़ा / Stat है।\n34 Hotspots is a Stat."
+    },
+    {
+      "id": "C12BIO-15-159",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में स्व-स्थाने (In-situ) क्या है? / [Revision] What is स्व-स्थाने (In-situ) in the Biodiversity chapter?",
+      "options": [
+        "वैज्ञानिक / Scientist",
+        "विदेशी जाति / Alien species",
+        "पारितंत्र / Ecosystem",
+        "संरक्षण विधि / Method"
+      ],
+      "answer": 3,
+      "explanation": "स्व-स्थाने (In-situ) एक संरक्षण विधि / Method है।\nस्व-स्थाने (In-situ) is a Method."
+    },
+    {
+      "id": "C12BIO-15-160",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में बाह्य-स्थाने (Ex-situ) क्या है? / [Revision] What is बाह्य-स्थाने (Ex-situ) in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "संरक्षण विधि / Method",
+        "सम्मेलन / Summit",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 1,
+      "explanation": "बाह्य-स्थाने (Ex-situ) एक संरक्षण विधि / Method है।\nबाह्य-स्थाने (Ex-situ) is a Method."
+    },
+    {
+      "id": "C12BIO-15-161",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में निम्नताप संरक्षण / Cryopreservation क्या है? / [Revision] What is Cryopreservation in the Biodiversity chapter?",
+      "options": [
+        "पारितंत्र / Ecosystem",
+        "तकनीक / Technique",
+        "सम्मेलन / Summit",
+        "औषधीय पादप / Plant"
+      ],
+      "answer": 1,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation एक तकनीक / Technique है।\nCryopreservation is a Technique."
+    },
+    {
+      "id": "C12BIO-15-162",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में पृथ्वी सम्मेलन 1992 / Earth Summit क्या है? / [Revision] What is Earth Summit in the Biodiversity chapter?",
+      "options": [
+        "सम्मेलन / Summit",
+        "संरक्षण आंकड़ा / Stat",
+        "तकनीक / Technique",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 0,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit एक सम्मेलन / Summit है।\nEarth Summit is a Summit."
+    },
+    {
+      "id": "C12BIO-15-163",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में विश्व शिखर सम्मेलन 2002 / World Summit क्या है? / [Revision] What is World Summit in the Biodiversity chapter?",
+      "options": [
+        "औषधीय पादप / Plant",
+        "वैज्ञानिक / Scientist",
+        "संरक्षण विधि / Method",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 3,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit एक सम्मेलन / Summit है।\nWorld Summit is a Summit."
+    },
+    {
+      "id": "C12BIO-15-164",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में राउवोल्फिया वोमिटोरिया / Rauwolfia क्या है? / [Revision] What is Rauwolfia in the Biodiversity chapter?",
+      "options": [
+        "पारितंत्र / Ecosystem",
+        "विदेशी जाति / Alien species",
+        "सम्मेलन / Summit",
+        "औषधीय पादप / Plant"
+      ],
+      "answer": 3,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia एक औषधीय पादप / Plant है।\nRauwolfia is a Plant."
+    },
+    {
+      "id": "C12BIO-15-165",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में डोडो / Dodo क्या है? / [Revision] What is Dodo in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "औषधीय पादप / Plant",
+        "वैज्ञानिक / Scientist",
+        "संरक्षण विधि / Method"
+      ],
+      "answer": 0,
+      "explanation": "डोडो / Dodo एक विलुप्त जाति / Extinct है।\nDodo is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-166",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में क्वागा / Quagga क्या है? / [Revision] What is Quagga in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "औषधीय पादप / Plant",
+        "विलुप्त जाति / Extinct",
+        "तकनीक / Technique"
+      ],
+      "answer": 2,
+      "explanation": "क्वागा / Quagga एक विलुप्त जाति / Extinct है।\nQuagga is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-167",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में थायलासीन / Thylacine क्या है? / [Revision] What is Thylacine in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "औषधीय पादप / Plant",
+        "तकनीक / Technique",
+        "विलुप्त जाति / Extinct"
+      ],
+      "answer": 3,
+      "explanation": "थायलासीन / Thylacine एक विलुप्त जाति / Extinct है।\nThylacine is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-168",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में स्टेलर समुद्री गाय / Steller's sea cow क्या है? / [Revision] What is Steller's sea cow in the Biodiversity chapter?",
+      "options": [
+        "पारितंत्र / Ecosystem",
+        "विलुप्त जाति / Extinct",
+        "विदेशी जाति / Alien species",
+        "तकनीक / Technique"
+      ],
+      "answer": 1,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow एक विलुप्त जाति / Extinct है।\nSteller's sea cow is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-169",
+      "q": "[बोर्ड अभ्यास] एडवर्ड विल्सन / Edward Wilson मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Edward Wilson mainly relates to which fact/region?",
+      "options": [
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "उष्णकटिबंधीय वन / Tropical forest"
+      ],
+      "answer": 0,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson का संबंध 'समाज जीवविज्ञानी / Sociobiologist' से है।\nEdward Wilson relates to Sociobiologist."
+    },
+    {
+      "id": "C12BIO-15-170",
+      "q": "[बोर्ड अभ्यास] रॉबर्ट मे / Robert May मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Robert May mainly relates to which fact/region?",
+      "options": [
+        "आकलन / Estimate",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "log S = log C + Z log A"
+      ],
+      "answer": 0,
+      "explanation": "रॉबर्ट मे / Robert May का संबंध 'आकलन / Estimate' से है।\nRobert May relates to Estimate."
+    },
+    {
+      "id": "C12BIO-15-171",
+      "q": "[बोर्ड अभ्यास] अलेक्जेंडर वॉन हम्बोल्ट / Humboldt मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Humboldt mainly relates to which fact/region?",
+      "options": [
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "log S = log C + Z log A",
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos"
+      ],
+      "answer": 1,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का संबंध 'log S = log C + Z log A' से है।\nHumboldt relates to log S = log C + Z log A."
+    },
+    {
+      "id": "C12BIO-15-172",
+      "q": "[बोर्ड अभ्यास] पॉल एर्लिच / Paul Ehrlich मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Paul Ehrlich mainly relates to which fact/region?",
+      "options": [
+        "हिमालय क्षेत्र / Himalayan range",
+        "भारत में 3 / 3 in India",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "उष्णकटिबंधीय वन / Tropical forest"
+      ],
+      "answer": 2,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich का संबंध 'स्टैनफोर्ड पारिस्थितिकीविद / Ecologist' से है।\nPaul Ehrlich relates to Ecologist."
+    },
+    {
+      "id": "C12BIO-15-173",
+      "q": "[बोर्ड अभ्यास] डेविड टिलमैन / David Tilman मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] David Tilman mainly relates to which fact/region?",
+      "options": [
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "सतत विकास / Sustainable development",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 0,
+      "explanation": "डेविड टिलमैन / David Tilman का संबंध 'बाहरी भूखंड प्रयोग / Outdoor plots' से है।\nDavid Tilman relates to Outdoor plots."
+    },
+    {
+      "id": "C12BIO-15-174",
+      "q": "[बोर्ड अभ्यास] अमेज़न वर्षा वन / Amazon rainforest मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Amazon rainforest mainly relates to which fact/region?",
+      "options": [
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "भारत में 3 / 3 in India",
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "log S = log C + Z log A"
+      ],
+      "answer": 2,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest का संबंध 'उष्णकटिबंधीय वन / Tropical forest' से है।\nAmazon rainforest relates to Tropical forest."
+    },
+    {
+      "id": "C12BIO-15-175",
+      "q": "[बोर्ड अभ्यास] नाइल पर्च / Nile perch मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Nile perch mainly relates to which fact/region?",
+      "options": [
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "विक्टोरिया झील / Lake Victoria",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks",
+        "बाह्य-स्थाने संरक्षण / Ex-situ"
+      ],
+      "answer": 1,
+      "explanation": "नाइल पर्च / Nile perch का संबंध 'विक्टोरिया झील / Lake Victoria' से है।\nNile perch relates to Lake Victoria."
+    },
+    {
+      "id": "C12BIO-15-176",
+      "q": "[बोर्ड अभ्यास] 34 हॉटस्पॉट / 34 Hotspots मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] 34 Hotspots mainly relates to which fact/region?",
+      "options": [
+        "बाह्य-स्थाने संरक्षण / Ex-situ",
+        "विक्टोरिया झील / Lake Victoria",
+        "जैव-विविधता संधि / Biodiversity convention",
+        "भारत में 3 / 3 in India"
+      ],
+      "answer": 3,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots का संबंध 'भारत में 3 / 3 in India' से है।\n34 Hotspots relates to 3 in India."
+    },
+    {
+      "id": "C12BIO-15-177",
+      "q": "[बोर्ड अभ्यास] स्व-स्थाने (In-situ) मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] स्व-स्थाने (In-situ) mainly relates to which fact/region?",
+      "options": [
+        "जैव-विविधता संधि / Biodiversity convention",
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 3,
+      "explanation": "स्व-स्थाने (In-situ) का संबंध 'राष्ट्रीय उद्यान व पवित्र उपवन / National parks' से है।\nस्व-स्थाने (In-situ) relates to National parks."
+    },
+    {
+      "id": "C12BIO-15-178",
+      "q": "[बोर्ड अभ्यास] बाह्य-स्थाने (Ex-situ) मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] बाह्य-स्थाने (Ex-situ) mainly relates to which fact/region?",
+      "options": [
+        "आकलन / Estimate",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "विक्टोरिया झील / Lake Victoria",
+        "बाह्य-स्थाने संरक्षण / Ex-situ"
+      ],
+      "answer": 1,
+      "explanation": "बाह्य-स्थाने (Ex-situ) का संबंध 'बीज बैंक व चिड़ियाघर / Seed banks & Zoos' से है।\nबाह्य-स्थाने (Ex-situ) relates to Seed banks & Zoos."
+    },
+    {
+      "id": "C12BIO-15-179",
+      "q": "[बोर्ड अभ्यास] निम्नताप संरक्षण / Cryopreservation मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Cryopreservation mainly relates to which fact/region?",
+      "options": [
+        "बाह्य-स्थाने संरक्षण / Ex-situ",
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "विक्टोरिया झील / Lake Victoria"
+      ],
+      "answer": 0,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation का संबंध 'बाह्य-स्थाने संरक्षण / Ex-situ' से है।\nCryopreservation relates to Ex-situ."
+    },
+    {
+      "id": "C12BIO-15-180",
+      "q": "[बोर्ड अभ्यास] पृथ्वी सम्मेलन 1992 / Earth Summit मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Earth Summit mainly relates to which fact/region?",
+      "options": [
+        "जैव-विविधता संधि / Biodiversity convention",
+        "सतत विकास / Sustainable development",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "हिमालय क्षेत्र / Himalayan range"
+      ],
+      "answer": 0,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit का संबंध 'जैव-विविधता संधि / Biodiversity convention' से है।\nEarth Summit relates to Biodiversity convention."
+    },
+    {
+      "id": "C12BIO-15-181",
+      "q": "[बोर्ड अभ्यास] विश्व शिखर सम्मेलन 2002 / World Summit मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] World Summit mainly relates to which fact/region?",
+      "options": [
+        "हिमालय क्षेत्र / Himalayan range",
+        "सतत विकास / Sustainable development",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "उष्णकटिबंधीय वन / Tropical forest"
+      ],
+      "answer": 1,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit का संबंध 'सतत विकास / Sustainable development' से है।\nWorld Summit relates to Sustainable development."
+    },
+    {
+      "id": "C12BIO-15-182",
+      "q": "[बोर्ड अभ्यास] राउवोल्फिया वोमिटोरिया / Rauwolfia मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Rauwolfia mainly relates to which fact/region?",
+      "options": [
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "हिमालय क्षेत्र / Himalayan range",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "भारत में 3 / 3 in India"
+      ],
+      "answer": 1,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia का संबंध 'हिमालय क्षेत्र / Himalayan range' से है।\nRauwolfia relates to Himalayan range."
+    },
+    {
+      "id": "C12BIO-15-183",
+      "q": "[बोर्ड अभ्यास] डोडो / Dodo मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Dodo mainly relates to which fact/region?",
+      "options": [
+        "log S = log C + Z log A",
+        "हिमालय क्षेत्र / Himalayan range",
+        "हालिया विलुप्ति / Recent extinction",
+        "समाज जीवविज्ञानी / Sociobiologist"
+      ],
+      "answer": 2,
+      "explanation": "डोडो / Dodo का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nDodo relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-184",
+      "q": "[बोर्ड अभ्यास] क्वागा / Quagga मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Quagga mainly relates to which fact/region?",
+      "options": [
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "जैव-विविधता संधि / Biodiversity convention",
+        "हालिया विलुप्ति / Recent extinction"
+      ],
+      "answer": 3,
+      "explanation": "क्वागा / Quagga का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nQuagga relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-185",
+      "q": "[बोर्ड अभ्यास] थायलासीन / Thylacine मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Thylacine mainly relates to which fact/region?",
+      "options": [
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks",
+        "log S = log C + Z log A",
+        "हालिया विलुप्ति / Recent extinction",
+        "आकलन / Estimate"
+      ],
+      "answer": 2,
+      "explanation": "थायलासीन / Thylacine का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nThylacine relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-186",
+      "q": "[बोर्ड अभ्यास] स्टेलर समुद्री गाय / Steller's sea cow मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Steller's sea cow mainly relates to which fact/region?",
+      "options": [
+        "जैव-विविधता संधि / Biodiversity convention",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "बाह्य-स्थाने संरक्षण / Ex-situ"
+      ],
+      "answer": 2,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nSteller's sea cow relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-187",
+      "q": "[अभ्यास] 'समाज जीवविज्ञानी / Sociobiologist' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Popularised term Biodiversity':",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "क्वागा / Quagga",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प एडवर्ड विल्सन / Edward Wilson है।\nThe correct option is Edward Wilson."
+    },
+    {
+      "id": "C12BIO-15-188",
+      "q": "[अभ्यास] 'आकलन / Estimate' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with '~7 million species globally':",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "रॉबर्ट मे / Robert May",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "क्वागा / Quagga"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प रॉबर्ट मे / Robert May है।\nThe correct option is Robert May."
+    },
+    {
+      "id": "C12BIO-15-189",
+      "q": "[अभ्यास] 'log S = log C + Z log A' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Species-Area Relationship':",
+      "options": [
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "बाह्य-स्थाने (Ex-situ)"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प अलेक्जेंडर वॉन हम्बोल्ट / Humboldt है।\nThe correct option is Humboldt."
+    },
+    {
+      "id": "C12BIO-15-190",
+      "q": "[अभ्यास] 'स्टैनफोर्ड पारिस्थितिकीविद / Ecologist' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Rivet Popper Hypothesis':",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "बाह्य-स्थाने (Ex-situ)",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "थायलासीन / Thylacine"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प पॉल एर्लिच / Paul Ehrlich है।\nThe correct option is Paul Ehrlich."
+    },
+    {
+      "id": "C12BIO-15-191",
+      "q": "[अभ्यास] 'बाहरी भूखंड प्रयोग / Outdoor plots' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Diversity & stability experiments':",
+      "options": [
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "डेविड टिलमैन / David Tilman",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प डेविड टिलमैन / David Tilman है।\nThe correct option is David Tilman."
+    },
+    {
+      "id": "C12BIO-15-192",
+      "q": "[अभ्यास] 'उष्णकटिबंधीय वन / Tropical forest' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Lungs of the planet':",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "डोडो / Dodo"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प अमेज़न वर्षा वन / Amazon rainforest है।\nThe correct option is Amazon rainforest."
+    },
+    {
+      "id": "C12BIO-15-193",
+      "q": "[अभ्यास] 'विक्टोरिया झील / Lake Victoria' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinction of cichlid fish':",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "स्व-स्थाने (In-situ)",
+        "विश्व शिखर सम्मेलन 2002 / World Summit"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प नाइल पर्च / Nile perch है।\nThe correct option is Nile perch."
+    },
+    {
+      "id": "C12BIO-15-194",
+      "q": "[अभ्यास] 'भारत में 3 / 3 in India' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Global biodiversity hotspots':",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "बाह्य-स्थाने (Ex-situ)",
+        "डोडो / Dodo",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प 34 हॉटस्पॉट / 34 Hotspots है।\nThe correct option is 34 Hotspots."
+    },
+    {
+      "id": "C12BIO-15-195",
+      "q": "[अभ्यास] 'राष्ट्रीय उद्यान व पवित्र उपवन / National parks' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Conservation in natural habitat':",
+      "options": [
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "स्व-स्थाने (In-situ)",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प स्व-स्थाने (In-situ) है।\nThe correct option is स्व-स्थाने (In-situ)."
+    },
+    {
+      "id": "C12BIO-15-196",
+      "q": "[अभ्यास] 'बीज बैंक व चिड़ियाघर / Seed banks & Zoos' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Conservation outside habitat':",
+      "options": [
+        "डेविड टिलमैन / David Tilman",
+        "बाह्य-स्थाने (Ex-situ)",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "थायलासीन / Thylacine"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प बाह्य-स्थाने (Ex-situ) है।\nThe correct option is बाह्य-स्थाने (Ex-situ)."
+    },
+    {
+      "id": "C12BIO-15-197",
+      "q": "[अभ्यास] 'बाह्य-स्थाने संरक्षण / Ex-situ' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Preserved in liquid N2':",
+      "options": [
+        "निम्नताप संरक्षण / Cryopreservation",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "34 हॉटस्पॉट / 34 Hotspots"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प निम्नताप संरक्षण / Cryopreservation है।\nThe correct option is Cryopreservation."
+    },
+    {
+      "id": "C12BIO-15-198",
+      "q": "[अभ्यास] 'जैव-विविधता संधि / Biodiversity convention' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Rio de Janeiro':",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "नाइल पर्च / Nile perch",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प पृथ्वी सम्मेलन 1992 / Earth Summit है।\nThe correct option is Earth Summit."
+    },
+    {
+      "id": "C12BIO-15-199",
+      "q": "[अभ्यास] 'सतत विकास / Sustainable development' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Johannesburg':",
+      "options": [
+        "एडवर्ड विल्सन / Edward Wilson",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "क्वागा / Quagga",
+        "विश्व शिखर सम्मेलन 2002 / World Summit"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प विश्व शिखर सम्मेलन 2002 / World Summit है।\nThe correct option is World Summit."
+    },
+    {
+      "id": "C12BIO-15-200",
+      "q": "[अभ्यास] 'हिमालय क्षेत्र / Himalayan range' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Genetic diversity of reserpine':",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "रॉबर्ट मे / Robert May",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प राउवोल्फिया वोमिटोरिया / Rauwolfia है।\nThe correct option is Rauwolfia."
+    },
+    {
+      "id": "C12BIO-15-201",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct bird of Mauritius':",
+      "options": [
+        "एडवर्ड विल्सन / Edward Wilson",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "डोडो / Dodo",
+        "नाइल पर्च / Nile perch"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प डोडो / Dodo है।\nThe correct option is Dodo."
+    },
+    {
+      "id": "C12BIO-15-202",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Africa':",
+      "options": [
+        "क्वागा / Quagga",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प क्वागा / Quagga है।\nThe correct option is Quagga."
+    },
+    {
+      "id": "C12BIO-15-203",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Australia':",
+      "options": [
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "थायलासीन / Thylacine",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प थायलासीन / Thylacine है।\nThe correct option is Thylacine."
+    },
+    {
+      "id": "C12BIO-15-204",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Russia':",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "रॉबर्ट मे / Robert May",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "बाह्य-स्थाने (Ex-situ)"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प स्टेलर समुद्री गाय / Steller's sea cow है।\nThe correct option is Steller's sea cow."
+    },
+    {
+      "id": "C12BIO-15-205",
+      "q": "[रिवीजन] एडवर्ड विल्सन / Edward Wilson का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Edward Wilson?",
+      "options": [
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa"
+      ],
+      "answer": 0,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson का मुख्य विवरण: जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity।\nKey detail of Edward Wilson: Popularised term Biodiversity."
+    },
+    {
+      "id": "C12BIO-15-206",
+      "q": "[रिवीजन] रॉबर्ट मे / Robert May का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Robert May?",
+      "options": [
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally"
+      ],
+      "answer": 3,
+      "explanation": "रॉबर्ट मे / Robert May का मुख्य विवरण: वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally।\nKey detail of Robert May: ~7 million species globally."
+    },
+    {
+      "id": "C12BIO-15-207",
+      "q": "[रिवीजन] अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Humboldt?",
+      "options": [
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet"
+      ],
+      "answer": 2,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य विवरण: जाति-क्षेत्र संबंध दिया / Species-Area Relationship।\nKey detail of Humboldt: Species-Area Relationship."
+    },
+    {
+      "id": "C12BIO-15-208",
+      "q": "[रिवीजन] पॉल एर्लिच / Paul Ehrlich का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Paul Ehrlich?",
+      "options": [
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg"
+      ],
+      "answer": 0,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich का मुख्य विवरण: रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis।\nKey detail of Paul Ehrlich: Rivet Popper Hypothesis."
+    },
+    {
+      "id": "C12BIO-15-209",
+      "q": "[रिवीजन] डेविड टिलमैन / David Tilman का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of David Tilman?",
+      "options": [
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship"
+      ],
+      "answer": 0,
+      "explanation": "डेविड टिलमैन / David Tilman का मुख्य विवरण: विविधता व स्थिरता प्रयोग / Diversity & stability experiments।\nKey detail of David Tilman: Diversity & stability experiments."
+    },
+    {
+      "id": "C12BIO-15-210",
+      "q": "[रिवीजन] अमेज़न वर्षा वन / Amazon rainforest का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Amazon rainforest?",
+      "options": [
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots"
+      ],
+      "answer": 2,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest का मुख्य विवरण: पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet।\nKey detail of Amazon rainforest: Lungs of the planet."
+    },
+    {
+      "id": "C12BIO-15-211",
+      "q": "[रिवीजन] नाइल पर्च / Nile perch का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Nile perch?",
+      "options": [
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally"
+      ],
+      "answer": 0,
+      "explanation": "नाइल पर्च / Nile perch का मुख्य विवरण: 200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish।\nKey detail of Nile perch: Extinction of cichlid fish."
+    },
+    {
+      "id": "C12BIO-15-212",
+      "q": "[रिवीजन] 34 हॉटस्पॉट / 34 Hotspots का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of 34 Hotspots?",
+      "options": [
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine"
+      ],
+      "answer": 1,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots का मुख्य विवरण: विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots।\nKey detail of 34 Hotspots: Global biodiversity hotspots."
+    },
+    {
+      "id": "C12BIO-15-213",
+      "q": "[रिवीजन] स्व-स्थाने (In-situ) का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of स्व-स्थाने (In-situ)?",
+      "options": [
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia"
+      ],
+      "answer": 1,
+      "explanation": "स्व-स्थाने (In-situ) का मुख्य विवरण: प्राकृतिक आवास में संरक्षण / Conservation in natural habitat।\nKey detail of स्व-स्थाने (In-situ): Conservation in natural habitat."
+    },
+    {
+      "id": "C12BIO-15-214",
+      "q": "[रिवीजन] बाह्य-स्थाने (Ex-situ) का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of बाह्य-स्थाने (Ex-situ)?",
+      "options": [
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "आवास के बाहर संरक्षण / Conservation outside habitat"
+      ],
+      "answer": 3,
+      "explanation": "बाह्य-स्थाने (Ex-situ) का मुख्य विवरण: आवास के बाहर संरक्षण / Conservation outside habitat।\nKey detail of बाह्य-स्थाने (Ex-situ): Conservation outside habitat."
+    },
+    {
+      "id": "C12BIO-15-215",
+      "q": "[रिवीजन] निम्नताप संरक्षण / Cryopreservation का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Cryopreservation?",
+      "options": [
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "आवास के बाहर संरक्षण / Conservation outside habitat",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity"
+      ],
+      "answer": 2,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation का मुख्य विवरण: -196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2।\nKey detail of Cryopreservation: Preserved in liquid N2."
+    },
+    {
+      "id": "C12BIO-15-216",
+      "q": "[रिवीजन] पृथ्वी सम्मेलन 1992 / Earth Summit का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Earth Summit?",
+      "options": [
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish",
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro"
+      ],
+      "answer": 3,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit का मुख्य विवरण: रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro।\nKey detail of Earth Summit: Rio de Janeiro."
+    },
+    {
+      "id": "C12BIO-15-217",
+      "q": "[रिवीजन] विश्व शिखर सम्मेलन 2002 / World Summit का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of World Summit?",
+      "options": [
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "आवास के बाहर संरक्षण / Conservation outside habitat",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa"
+      ],
+      "answer": 2,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit का मुख्य विवरण: जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg।\nKey detail of World Summit: Johannesburg."
+    },
+    {
+      "id": "C12BIO-15-218",
+      "q": "[रिवीजन] राउवोल्फिया वोमिटोरिया / Rauwolfia का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Rauwolfia?",
+      "options": [
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet"
+      ],
+      "answer": 1,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia का मुख्य विवरण: रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine।\nKey detail of Rauwolfia: Genetic diversity of reserpine."
+    },
+    {
+      "id": "C12BIO-15-219",
+      "q": "[रिवीजन] डोडो / Dodo का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Dodo?",
+      "options": [
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro"
+      ],
+      "answer": 1,
+      "explanation": "डोडो / Dodo का मुख्य विवरण: मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius।\nKey detail of Dodo: Extinct bird of Mauritius."
+    },
+    {
+      "id": "C12BIO-15-220",
+      "q": "[रिवीजन] क्वागा / Quagga का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Quagga?",
+      "options": [
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2"
+      ],
+      "answer": 1,
+      "explanation": "क्वागा / Quagga का मुख्य विवरण: अफ्रीका से विलुप्त जीव / Extinct species of Africa।\nKey detail of Quagga: Extinct species of Africa."
+    },
+    {
+      "id": "C12BIO-15-221",
+      "q": "[रिवीजन] थायलासीन / Thylacine का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Thylacine?",
+      "options": [
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro",
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia"
+      ],
+      "answer": 3,
+      "explanation": "थायलासीन / Thylacine का मुख्य विवरण: ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia।\nKey detail of Thylacine: Extinct species of Australia."
+    },
+    {
+      "id": "C12BIO-15-222",
+      "q": "[रिवीजन] स्टेलर समुद्री गाय / Steller's sea cow का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Steller's sea cow?",
+      "options": [
+        "रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine",
+        "रूस से विलुप्त जीव / Extinct species of Russia",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally",
+        "200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish"
+      ],
+      "answer": 1,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow का मुख्य विवरण: रूस से विलुप्त जीव / Extinct species of Russia।\nKey detail of Steller's sea cow: Extinct species of Russia."
+    },
+    {
+      "id": "C12BIO-15-223",
+      "q": "[रिवीजन] 'जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity' किससे संबंधित है? / [Revision] 'Popularised term Biodiversity' is associated with which of the following?",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "डोडो / Dodo",
+        "डेविड टिलमैन / David Tilman"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर एडवर्ड विल्सन / Edward Wilson है।\nCorrect answer is Edward Wilson."
+    },
+    {
+      "id": "C12BIO-15-224",
+      "q": "[रिवीजन] 'वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally' किससे संबंधित है? / [Revision] '~7 million species globally' is associated with which of the following?",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "रॉबर्ट मे / Robert May",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर रॉबर्ट मे / Robert May है।\nCorrect answer is Robert May."
+    },
+    {
+      "id": "C12BIO-15-225",
+      "q": "[रिवीजन] 'जाति-क्षेत्र संबंध दिया / Species-Area Relationship' किससे संबंधित है? / [Revision] 'Species-Area Relationship' is associated with which of the following?",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "क्वागा / Quagga",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर अलेक्जेंडर वॉन हम्बोल्ट / Humboldt है।\nCorrect answer is Humboldt."
+    },
+    {
+      "id": "C12BIO-15-226",
+      "q": "[रिवीजन] 'रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis' किससे संबंधित है? / [Revision] 'Rivet Popper Hypothesis' is associated with which of the following?",
+      "options": [
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "नाइल पर्च / Nile perch",
+        "डोडो / Dodo",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर पॉल एर्लिच / Paul Ehrlich है।\nCorrect answer is Paul Ehrlich."
+    },
+    {
+      "id": "C12BIO-15-227",
+      "q": "[रिवीजन] 'विविधता व स्थिरता प्रयोग / Diversity & stability experiments' किससे संबंधित है? / [Revision] 'Diversity & stability experiments' is associated with which of the following?",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "थायलासीन / Thylacine",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "डेविड टिलमैन / David Tilman"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर डेविड टिलमैन / David Tilman है।\nCorrect answer is David Tilman."
+    },
+    {
+      "id": "C12BIO-15-228",
+      "q": "[रिवीजन] 'पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet' किससे संबंधित है? / [Revision] 'Lungs of the planet' is associated with which of the following?",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "डेविड टिलमैन / David Tilman",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "क्वागा / Quagga"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर अमेज़न वर्षा वन / Amazon rainforest है।\nCorrect answer is Amazon rainforest."
+    },
+    {
+      "id": "C12BIO-15-229",
+      "q": "[रिवीजन] '200+ सिचलिड मछलियाँ विलुप्त / Extinction of cichlid fish' किससे संबंधित है? / [Revision] 'Extinction of cichlid fish' is associated with which of the following?",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "नाइल पर्च / Nile perch",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "क्वागा / Quagga"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर नाइल पर्च / Nile perch है।\nCorrect answer is Nile perch."
+    },
+    {
+      "id": "C12BIO-15-230",
+      "q": "[रिवीजन] 'विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots' किससे संबंधित है? / [Revision] 'Global biodiversity hotspots' is associated with which of the following?",
+      "options": [
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "क्वागा / Quagga",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "थायलासीन / Thylacine"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर 34 हॉटस्पॉट / 34 Hotspots है।\nCorrect answer is 34 Hotspots."
+    },
+    {
+      "id": "C12BIO-15-231",
+      "q": "[रिवीजन] 'प्राकृतिक आवास में संरक्षण / Conservation in natural habitat' किससे संबंधित है? / [Revision] 'Conservation in natural habitat' is associated with which of the following?",
+      "options": [
+        "डोडो / Dodo",
+        "क्वागा / Quagga",
+        "रॉबर्ट मे / Robert May",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर स्व-स्थाने (In-situ) है।\nCorrect answer is स्व-स्थाने (In-situ)."
+    },
+    {
+      "id": "C12BIO-15-232",
+      "q": "[रिवीजन] 'आवास के बाहर संरक्षण / Conservation outside habitat' किससे संबंधित है? / [Revision] 'Conservation outside habitat' is associated with which of the following?",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "बाह्य-स्थाने (Ex-situ)",
+        "रॉबर्ट मे / Robert May",
+        "क्वागा / Quagga"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर बाह्य-स्थाने (Ex-situ) है।\nCorrect answer is बाह्य-स्थाने (Ex-situ)."
+    },
+    {
+      "id": "C12BIO-15-233",
+      "q": "[रिवीजन] '-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2' किससे संबंधित है? / [Revision] 'Preserved in liquid N2' is associated with which of the following?",
+      "options": [
+        "क्वागा / Quagga",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "बाह्य-स्थाने (Ex-situ)",
+        "34 हॉटस्पॉट / 34 Hotspots"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर निम्नताप संरक्षण / Cryopreservation है।\nCorrect answer is Cryopreservation."
+    },
+    {
+      "id": "C12BIO-15-234",
+      "q": "[रिवीजन] 'रियो डी जेनेरियो (ब्राजील) / Rio de Janeiro' किससे संबंधित है? / [Revision] 'Rio de Janeiro' is associated with which of the following?",
+      "options": [
+        "पॉल एर्लिच / Paul Ehrlich",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "थायलासीन / Thylacine"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर पृथ्वी सम्मेलन 1992 / Earth Summit है।\nCorrect answer is Earth Summit."
+    },
+    {
+      "id": "C12BIO-15-235",
+      "q": "[रिवीजन] 'जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg' किससे संबंधित है? / [Revision] 'Johannesburg' is associated with which of the following?",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "डोडो / Dodo",
+        "स्व-स्थाने (In-situ)",
+        "विश्व शिखर सम्मेलन 2002 / World Summit"
+      ],
+      "answer": 3,
+      "explanation": "सही उत्तर विश्व शिखर सम्मेलन 2002 / World Summit है।\nCorrect answer is World Summit."
+    },
+    {
+      "id": "C12BIO-15-236",
+      "q": "[रिवीजन] 'रेसरपिन की आनुवंशिक विविधता / Genetic diversity of reserpine' किससे संबंधित है? / [Revision] 'Genetic diversity of reserpine' is associated with which of the following?",
+      "options": [
+        "पॉल एर्लिच / Paul Ehrlich",
+        "डेविड टिलमैन / David Tilman",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "क्वागा / Quagga"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर राउवोल्फिया वोमिटोरिया / Rauwolfia है।\nCorrect answer is Rauwolfia."
+    },
+    {
+      "id": "C12BIO-15-237",
+      "q": "[रिवीजन] 'मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius' किससे संबंधित है? / [Revision] 'Extinct bird of Mauritius' is associated with which of the following?",
+      "options": [
+        "डोडो / Dodo",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर डोडो / Dodo है।\nCorrect answer is Dodo."
+    },
+    {
+      "id": "C12BIO-15-238",
+      "q": "[रिवीजन] 'अफ्रीका से विलुप्त जीव / Extinct species of Africa' किससे संबंधित है? / [Revision] 'Extinct species of Africa' is associated with which of the following?",
+      "options": [
+        "डेविड टिलमैन / David Tilman",
+        "क्वागा / Quagga",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "स्टेलर समुद्री गाय / Steller's sea cow"
+      ],
+      "answer": 1,
+      "explanation": "सही उत्तर क्वागा / Quagga है।\nCorrect answer is Quagga."
+    },
+    {
+      "id": "C12BIO-15-239",
+      "q": "[रिवीजन] 'ऑस्ट्रेलिया से विलुप्त जीव / Extinct species of Australia' किससे संबंधित है? / [Revision] 'Extinct species of Australia' is associated with which of the following?",
+      "options": [
+        "थायलासीन / Thylacine",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 0,
+      "explanation": "सही उत्तर थायलासीन / Thylacine है।\nCorrect answer is Thylacine."
+    },
+    {
+      "id": "C12BIO-15-240",
+      "q": "[रिवीजन] 'रूस से विलुप्त जीव / Extinct species of Russia' किससे संबंधित है? / [Revision] 'Extinct species of Russia' is associated with which of the following?",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "डोडो / Dodo"
+      ],
+      "answer": 2,
+      "explanation": "सही उत्तर स्टेलर समुद्री गाय / Steller's sea cow है।\nCorrect answer is Steller's sea cow."
+    },
+    {
+      "id": "C12BIO-15-241",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में एडवर्ड विल्सन / Edward Wilson क्या है? / [Revision] What is Edward Wilson in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "वैज्ञानिक / Scientist",
+        "संरक्षण आंकड़ा / Stat",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 1,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson एक वैज्ञानिक / Scientist है।\nEdward Wilson is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-242",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में रॉबर्ट मे / Robert May क्या है? / [Revision] What is Robert May in the Biodiversity chapter?",
+      "options": [
+        "वैज्ञानिक / Scientist",
+        "तकनीक / Technique",
+        "पारितंत्र / Ecosystem",
+        "संरक्षण आंकड़ा / Stat"
+      ],
+      "answer": 0,
+      "explanation": "रॉबर्ट मे / Robert May एक वैज्ञानिक / Scientist है।\nRobert May is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-243",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में अलेक्जेंडर वॉन हम्बोल्ट / Humboldt क्या है? / [Revision] What is Humboldt in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "सम्मेलन / Summit",
+        "पारितंत्र / Ecosystem",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 3,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt एक वैज्ञानिक / Scientist है।\nHumboldt is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-244",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में पॉल एर्लिच / Paul Ehrlich क्या है? / [Revision] What is Paul Ehrlich in the Biodiversity chapter?",
+      "options": [
+        "वैज्ञानिक / Scientist",
+        "सम्मेलन / Summit",
+        "संरक्षण आंकड़ा / Stat",
+        "तकनीक / Technique"
+      ],
+      "answer": 0,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich एक वैज्ञानिक / Scientist है।\nPaul Ehrlich is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-245",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में डेविड टिलमैन / David Tilman क्या है? / [Revision] What is David Tilman in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "वैज्ञानिक / Scientist",
+        "तकनीक / Technique",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 1,
+      "explanation": "डेविड टिलमैन / David Tilman एक वैज्ञानिक / Scientist है।\nDavid Tilman is a Scientist."
+    },
+    {
+      "id": "C12BIO-15-246",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में अमेज़न वर्षा वन / Amazon rainforest क्या है? / [Revision] What is Amazon rainforest in the Biodiversity chapter?",
+      "options": [
+        "वैज्ञानिक / Scientist",
+        "विदेशी जाति / Alien species",
+        "विलुप्त जाति / Extinct",
+        "पारितंत्र / Ecosystem"
+      ],
+      "answer": 3,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest एक पारितंत्र / Ecosystem है।\nAmazon rainforest is a Ecosystem."
+    },
+    {
+      "id": "C12BIO-15-247",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में नाइल पर्च / Nile perch क्या है? / [Revision] What is Nile perch in the Biodiversity chapter?",
+      "options": [
+        "पारितंत्र / Ecosystem",
+        "विलुप्त जाति / Extinct",
+        "विदेशी जाति / Alien species",
+        "तकनीक / Technique"
+      ],
+      "answer": 2,
+      "explanation": "नाइल पर्च / Nile perch एक विदेशी जाति / Alien species है।\nNile perch is a Alien species."
+    },
+    {
+      "id": "C12BIO-15-248",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में 34 हॉटस्पॉट / 34 Hotspots क्या है? / [Revision] What is 34 Hotspots in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "विलुप्त जाति / Extinct",
+        "औषधीय पादप / Plant",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 0,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots एक संरक्षण आंकड़ा / Stat है।\n34 Hotspots is a Stat."
+    },
+    {
+      "id": "C12BIO-15-249",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में स्व-स्थाने (In-situ) क्या है? / [Revision] What is स्व-स्थाने (In-situ) in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "विलुप्त जाति / Extinct",
+        "वैज्ञानिक / Scientist",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 0,
+      "explanation": "स्व-स्थाने (In-situ) एक संरक्षण विधि / Method है।\nस्व-स्थाने (In-situ) is a Method."
+    },
+    {
+      "id": "C12BIO-15-250",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में बाह्य-स्थाने (Ex-situ) क्या है? / [Revision] What is बाह्य-स्थाने (Ex-situ) in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "औषधीय पादप / Plant",
+        "संरक्षण विधि / Method",
+        "पारितंत्र / Ecosystem"
+      ],
+      "answer": 2,
+      "explanation": "बाह्य-स्थाने (Ex-situ) एक संरक्षण विधि / Method है।\nबाह्य-स्थाने (Ex-situ) is a Method."
+    },
+    {
+      "id": "C12BIO-15-251",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में निम्नताप संरक्षण / Cryopreservation क्या है? / [Revision] What is Cryopreservation in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "पारितंत्र / Ecosystem",
+        "तकनीक / Technique",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 2,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation एक तकनीक / Technique है।\nCryopreservation is a Technique."
+    },
+    {
+      "id": "C12BIO-15-252",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में पृथ्वी सम्मेलन 1992 / Earth Summit क्या है? / [Revision] What is Earth Summit in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "सम्मेलन / Summit",
+        "विदेशी जाति / Alien species",
+        "वैज्ञानिक / Scientist"
+      ],
+      "answer": 1,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit एक सम्मेलन / Summit है।\nEarth Summit is a Summit."
+    },
+    {
+      "id": "C12BIO-15-253",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में विश्व शिखर सम्मेलन 2002 / World Summit क्या है? / [Revision] What is World Summit in the Biodiversity chapter?",
+      "options": [
+        "विदेशी जाति / Alien species",
+        "पारितंत्र / Ecosystem",
+        "तकनीक / Technique",
+        "सम्मेलन / Summit"
+      ],
+      "answer": 3,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit एक सम्मेलन / Summit है।\nWorld Summit is a Summit."
+    },
+    {
+      "id": "C12BIO-15-254",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में राउवोल्फिया वोमिटोरिया / Rauwolfia क्या है? / [Revision] What is Rauwolfia in the Biodiversity chapter?",
+      "options": [
+        "सम्मेलन / Summit",
+        "संरक्षण विधि / Method",
+        "वैज्ञानिक / Scientist",
+        "औषधीय पादप / Plant"
+      ],
+      "answer": 3,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia एक औषधीय पादप / Plant है।\nRauwolfia is a Plant."
+    },
+    {
+      "id": "C12BIO-15-255",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में डोडो / Dodo क्या है? / [Revision] What is Dodo in the Biodiversity chapter?",
+      "options": [
+        "विदेशी जाति / Alien species",
+        "विलुप्त जाति / Extinct",
+        "संरक्षण विधि / Method",
+        "संरक्षण आंकड़ा / Stat"
+      ],
+      "answer": 1,
+      "explanation": "डोडो / Dodo एक विलुप्त जाति / Extinct है।\nDodo is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-256",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में क्वागा / Quagga क्या है? / [Revision] What is Quagga in the Biodiversity chapter?",
+      "options": [
+        "विलुप्त जाति / Extinct",
+        "संरक्षण विधि / Method",
+        "तकनीक / Technique",
+        "विदेशी जाति / Alien species"
+      ],
+      "answer": 0,
+      "explanation": "क्वागा / Quagga एक विलुप्त जाति / Extinct है।\nQuagga is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-257",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में थायलासीन / Thylacine क्या है? / [Revision] What is Thylacine in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण आंकड़ा / Stat",
+        "औषधीय पादप / Plant",
+        "विलुप्त जाति / Extinct",
+        "संरक्षण विधि / Method"
+      ],
+      "answer": 2,
+      "explanation": "थायलासीन / Thylacine एक विलुप्त जाति / Extinct है।\nThylacine is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-258",
+      "q": "[रिवीजन] जैव-विविधता एवं संरक्षण अध्याय में स्टेलर समुद्री गाय / Steller's sea cow क्या है? / [Revision] What is Steller's sea cow in the Biodiversity chapter?",
+      "options": [
+        "संरक्षण विधि / Method",
+        "तकनीक / Technique",
+        "विलुप्त जाति / Extinct",
+        "विदेशी जाति / Alien species"
+      ],
+      "answer": 2,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow एक विलुप्त जाति / Extinct है।\nSteller's sea cow is a Extinct."
+    },
+    {
+      "id": "C12BIO-15-259",
+      "q": "[बोर्ड अभ्यास] एडवर्ड विल्सन / Edward Wilson मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Edward Wilson mainly relates to which fact/region?",
+      "options": [
+        "आकलन / Estimate",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "जैव-विविधता संधि / Biodiversity convention"
+      ],
+      "answer": 2,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson का संबंध 'समाज जीवविज्ञानी / Sociobiologist' से है।\nEdward Wilson relates to Sociobiologist."
+    },
+    {
+      "id": "C12BIO-15-260",
+      "q": "[बोर्ड अभ्यास] रॉबर्ट मे / Robert May मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Robert May mainly relates to which fact/region?",
+      "options": [
+        "विक्टोरिया झील / Lake Victoria",
+        "आकलन / Estimate",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "जैव-विविधता संधि / Biodiversity convention"
+      ],
+      "answer": 1,
+      "explanation": "रॉबर्ट मे / Robert May का संबंध 'आकलन / Estimate' से है।\nRobert May relates to Estimate."
+    },
+    {
+      "id": "C12BIO-15-261",
+      "q": "[बोर्ड अभ्यास] अलेक्जेंडर वॉन हम्बोल्ट / Humboldt मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Humboldt mainly relates to which fact/region?",
+      "options": [
+        "विक्टोरिया झील / Lake Victoria",
+        "log S = log C + Z log A",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "बाहरी भूखंड प्रयोग / Outdoor plots"
+      ],
+      "answer": 1,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का संबंध 'log S = log C + Z log A' से है।\nHumboldt relates to log S = log C + Z log A."
+    },
+    {
+      "id": "C12BIO-15-262",
+      "q": "[बोर्ड अभ्यास] पॉल एर्लिच / Paul Ehrlich मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Paul Ehrlich mainly relates to which fact/region?",
+      "options": [
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "विक्टोरिया झील / Lake Victoria"
+      ],
+      "answer": 1,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich का संबंध 'स्टैनफोर्ड पारिस्थितिकीविद / Ecologist' से है।\nPaul Ehrlich relates to Ecologist."
+    },
+    {
+      "id": "C12BIO-15-263",
+      "q": "[बोर्ड अभ्यास] डेविड टिलमैन / David Tilman मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] David Tilman mainly relates to which fact/region?",
+      "options": [
+        "जैव-विविधता संधि / Biodiversity convention",
+        "समाज जीवविज्ञानी / Sociobiologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "बाहरी भूखंड प्रयोग / Outdoor plots"
+      ],
+      "answer": 3,
+      "explanation": "डेविड टिलमैन / David Tilman का संबंध 'बाहरी भूखंड प्रयोग / Outdoor plots' से है।\nDavid Tilman relates to Outdoor plots."
+    },
+    {
+      "id": "C12BIO-15-264",
+      "q": "[बोर्ड अभ्यास] अमेज़न वर्षा वन / Amazon rainforest मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Amazon rainforest mainly relates to which fact/region?",
+      "options": [
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "हालिया विलुप्ति / Recent extinction"
+      ],
+      "answer": 0,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest का संबंध 'उष्णकटिबंधीय वन / Tropical forest' से है।\nAmazon rainforest relates to Tropical forest."
+    },
+    {
+      "id": "C12BIO-15-265",
+      "q": "[बोर्ड अभ्यास] नाइल पर्च / Nile perch मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Nile perch mainly relates to which fact/region?",
+      "options": [
+        "सतत विकास / Sustainable development",
+        "हिमालय क्षेत्र / Himalayan range",
+        "विक्टोरिया झील / Lake Victoria",
+        "हालिया विलुप्ति / Recent extinction"
+      ],
+      "answer": 2,
+      "explanation": "नाइल पर्च / Nile perch का संबंध 'विक्टोरिया झील / Lake Victoria' से है।\nNile perch relates to Lake Victoria."
+    },
+    {
+      "id": "C12BIO-15-266",
+      "q": "[बोर्ड अभ्यास] 34 हॉटस्पॉट / 34 Hotspots मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] 34 Hotspots mainly relates to which fact/region?",
+      "options": [
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "भारत में 3 / 3 in India",
+        "हालिया विलुप्ति / Recent extinction"
+      ],
+      "answer": 2,
+      "explanation": "34 हॉटस्पॉट / 34 Hotspots का संबंध 'भारत में 3 / 3 in India' से है।\n34 Hotspots relates to 3 in India."
+    },
+    {
+      "id": "C12BIO-15-267",
+      "q": "[बोर्ड अभ्यास] स्व-स्थाने (In-situ) मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] स्व-स्थाने (In-situ) mainly relates to which fact/region?",
+      "options": [
+        "उष्णकटिबंधीय वन / Tropical forest",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "सतत विकास / Sustainable development",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 3,
+      "explanation": "स्व-स्थाने (In-situ) का संबंध 'राष्ट्रीय उद्यान व पवित्र उपवन / National parks' से है।\nस्व-स्थाने (In-situ) relates to National parks."
+    },
+    {
+      "id": "C12BIO-15-268",
+      "q": "[बोर्ड अभ्यास] बाह्य-स्थाने (Ex-situ) मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] बाह्य-स्थाने (Ex-situ) mainly relates to which fact/region?",
+      "options": [
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "log S = log C + Z log A",
+        "सतत विकास / Sustainable development",
+        "विक्टोरिया झील / Lake Victoria"
+      ],
+      "answer": 0,
+      "explanation": "बाह्य-स्थाने (Ex-situ) का संबंध 'बीज बैंक व चिड़ियाघर / Seed banks & Zoos' से है।\nबाह्य-स्थाने (Ex-situ) relates to Seed banks & Zoos."
+    },
+    {
+      "id": "C12BIO-15-269",
+      "q": "[बोर्ड अभ्यास] निम्नताप संरक्षण / Cryopreservation मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Cryopreservation mainly relates to which fact/region?",
+      "options": [
+        "बाह्य-स्थाने संरक्षण / Ex-situ",
+        "log S = log C + Z log A",
+        "विक्टोरिया झील / Lake Victoria",
+        "बाहरी भूखंड प्रयोग / Outdoor plots"
+      ],
+      "answer": 0,
+      "explanation": "निम्नताप संरक्षण / Cryopreservation का संबंध 'बाह्य-स्थाने संरक्षण / Ex-situ' से है।\nCryopreservation relates to Ex-situ."
+    },
+    {
+      "id": "C12BIO-15-270",
+      "q": "[बोर्ड अभ्यास] पृथ्वी सम्मेलन 1992 / Earth Summit मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Earth Summit mainly relates to which fact/region?",
+      "options": [
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "जैव-विविधता संधि / Biodiversity convention",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks",
+        "log S = log C + Z log A"
+      ],
+      "answer": 1,
+      "explanation": "पृथ्वी सम्मेलन 1992 / Earth Summit का संबंध 'जैव-विविधता संधि / Biodiversity convention' से है।\nEarth Summit relates to Biodiversity convention."
+    },
+    {
+      "id": "C12BIO-15-271",
+      "q": "[बोर्ड अभ्यास] विश्व शिखर सम्मेलन 2002 / World Summit मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] World Summit mainly relates to which fact/region?",
+      "options": [
+        "विक्टोरिया झील / Lake Victoria",
+        "log S = log C + Z log A",
+        "सतत विकास / Sustainable development",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 2,
+      "explanation": "विश्व शिखर सम्मेलन 2002 / World Summit का संबंध 'सतत विकास / Sustainable development' से है।\nWorld Summit relates to Sustainable development."
+    },
+    {
+      "id": "C12BIO-15-272",
+      "q": "[बोर्ड अभ्यास] राउवोल्फिया वोमिटोरिया / Rauwolfia मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Rauwolfia mainly relates to which fact/region?",
+      "options": [
+        "हिमालय क्षेत्र / Himalayan range",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "आकलन / Estimate",
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist"
+      ],
+      "answer": 0,
+      "explanation": "राउवोल्फिया वोमिटोरिया / Rauwolfia का संबंध 'हिमालय क्षेत्र / Himalayan range' से है।\nRauwolfia relates to Himalayan range."
+    },
+    {
+      "id": "C12BIO-15-273",
+      "q": "[बोर्ड अभ्यास] डोडो / Dodo मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Dodo mainly relates to which fact/region?",
+      "options": [
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "सतत विकास / Sustainable development",
+        "हिमालय क्षेत्र / Himalayan range"
+      ],
+      "answer": 1,
+      "explanation": "डोडो / Dodo का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nDodo relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-274",
+      "q": "[बोर्ड अभ्यास] क्वागा / Quagga मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Quagga mainly relates to which fact/region?",
+      "options": [
+        "स्टैनफोर्ड पारिस्थितिकीविद / Ecologist",
+        "हालिया विलुप्ति / Recent extinction",
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "जैव-विविधता संधि / Biodiversity convention"
+      ],
+      "answer": 1,
+      "explanation": "क्वागा / Quagga का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nQuagga relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-275",
+      "q": "[बोर्ड अभ्यास] थायलासीन / Thylacine मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Thylacine mainly relates to which fact/region?",
+      "options": [
+        "बाह्य-स्थाने संरक्षण / Ex-situ",
+        "जैव-विविधता संधि / Biodiversity convention",
+        "हालिया विलुप्ति / Recent extinction",
+        "राष्ट्रीय उद्यान व पवित्र उपवन / National parks"
+      ],
+      "answer": 2,
+      "explanation": "थायलासीन / Thylacine का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nThylacine relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-276",
+      "q": "[बोर्ड अभ्यास] स्टेलर समुद्री गाय / Steller's sea cow मुख्यतः किस तथ्य/क्षेत्र से संबंधित है? / [Board Practice] Steller's sea cow mainly relates to which fact/region?",
+      "options": [
+        "हालिया विलुप्ति / Recent extinction",
+        "बाहरी भूखंड प्रयोग / Outdoor plots",
+        "बीज बैंक व चिड़ियाघर / Seed banks & Zoos",
+        "log S = log C + Z log A"
+      ],
+      "answer": 0,
+      "explanation": "स्टेलर समुद्री गाय / Steller's sea cow का संबंध 'हालिया विलुप्ति / Recent extinction' से है।\nSteller's sea cow relates to Recent extinction."
+    },
+    {
+      "id": "C12BIO-15-277",
+      "q": "[अभ्यास] 'समाज जीवविज्ञानी / Sociobiologist' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Popularised term Biodiversity':",
+      "options": [
+        "रॉबर्ट मे / Robert May",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "डोडो / Dodo",
+        "एडवर्ड विल्सन / Edward Wilson"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प एडवर्ड विल्सन / Edward Wilson है।\nThe correct option is Edward Wilson."
+    },
+    {
+      "id": "C12BIO-15-278",
+      "q": "[अभ्यास] 'आकलन / Estimate' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with '~7 million species globally':",
+      "options": [
+        "निम्नताप संरक्षण / Cryopreservation",
+        "नाइल पर्च / Nile perch",
+        "डेविड टिलमैन / David Tilman",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प रॉबर्ट मे / Robert May है।\nThe correct option is Robert May."
+    },
+    {
+      "id": "C12BIO-15-279",
+      "q": "[अभ्यास] 'log S = log C + Z log A' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Species-Area Relationship':",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "डेविड टिलमैन / David Tilman",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प अलेक्जेंडर वॉन हम्बोल्ट / Humboldt है।\nThe correct option is Humboldt."
+    },
+    {
+      "id": "C12BIO-15-280",
+      "q": "[अभ्यास] 'स्टैनफोर्ड पारिस्थितिकीविद / Ecologist' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Rivet Popper Hypothesis':",
+      "options": [
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "पॉल एर्लिच / Paul Ehrlich"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प पॉल एर्लिच / Paul Ehrlich है।\nThe correct option is Paul Ehrlich."
+    },
+    {
+      "id": "C12BIO-15-281",
+      "q": "[अभ्यास] 'बाहरी भूखंड प्रयोग / Outdoor plots' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Diversity & stability experiments':",
+      "options": [
+        "पॉल एर्लिच / Paul Ehrlich",
+        "निम्नताप संरक्षण / Cryopreservation",
+        "डेविड टिलमैन / David Tilman",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प डेविड टिलमैन / David Tilman है।\nThe correct option is David Tilman."
+    },
+    {
+      "id": "C12BIO-15-282",
+      "q": "[अभ्यास] 'उष्णकटिबंधीय वन / Tropical forest' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Lungs of the planet':",
+      "options": [
+        "अमेज़न वर्षा वन / Amazon rainforest",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "क्वागा / Quagga"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प अमेज़न वर्षा वन / Amazon rainforest है।\nThe correct option is Amazon rainforest."
+    },
+    {
+      "id": "C12BIO-15-283",
+      "q": "[अभ्यास] 'विक्टोरिया झील / Lake Victoria' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinction of cichlid fish':",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "डेविड टिलमैन / David Tilman",
+        "नाइल पर्च / Nile perch",
+        "34 हॉटस्पॉट / 34 Hotspots"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प नाइल पर्च / Nile perch है।\nThe correct option is Nile perch."
+    },
+    {
+      "id": "C12BIO-15-284",
+      "q": "[अभ्यास] 'भारत में 3 / 3 in India' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Global biodiversity hotspots':",
+      "options": [
+        "थायलासीन / Thylacine",
+        "डोडो / Dodo",
+        "नाइल पर्च / Nile perch",
+        "34 हॉटस्पॉट / 34 Hotspots"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प 34 हॉटस्पॉट / 34 Hotspots है।\nThe correct option is 34 Hotspots."
+    },
+    {
+      "id": "C12BIO-15-285",
+      "q": "[अभ्यास] 'राष्ट्रीय उद्यान व पवित्र उपवन / National parks' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Conservation in natural habitat':",
+      "options": [
+        "रॉबर्ट मे / Robert May",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "स्व-स्थाने (In-situ)"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प स्व-स्थाने (In-situ) है।\nThe correct option is स्व-स्थाने (In-situ)."
+    },
+    {
+      "id": "C12BIO-15-286",
+      "q": "[अभ्यास] 'बीज बैंक व चिड़ियाघर / Seed banks & Zoos' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Conservation outside habitat':",
+      "options": [
+        "बाह्य-स्थाने (Ex-situ)",
+        "क्वागा / Quagga",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प बाह्य-स्थाने (Ex-situ) है।\nThe correct option is बाह्य-स्थाने (Ex-situ)."
+    },
+    {
+      "id": "C12BIO-15-287",
+      "q": "[अभ्यास] 'बाह्य-स्थाने संरक्षण / Ex-situ' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Preserved in liquid N2':",
+      "options": [
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "डोडो / Dodo",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "निम्नताप संरक्षण / Cryopreservation"
+      ],
+      "answer": 3,
+      "explanation": "सही विकल्प निम्नताप संरक्षण / Cryopreservation है।\nThe correct option is Cryopreservation."
+    },
+    {
+      "id": "C12BIO-15-288",
+      "q": "[अभ्यास] 'जैव-विविधता संधि / Biodiversity convention' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Rio de Janeiro':",
+      "options": [
+        "डोडो / Dodo",
+        "पृथ्वी सम्मेलन 1992 / Earth Summit",
+        "34 हॉटस्पॉट / 34 Hotspots",
+        "रॉबर्ट मे / Robert May"
+      ],
+      "answer": 1,
+      "explanation": "सही विकल्प पृथ्वी सम्मेलन 1992 / Earth Summit है।\nThe correct option is Earth Summit."
+    },
+    {
+      "id": "C12BIO-15-289",
+      "q": "[अभ्यास] 'सतत विकास / Sustainable development' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Johannesburg':",
+      "options": [
+        "थायलासीन / Thylacine",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "डोडो / Dodo"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प विश्व शिखर सम्मेलन 2002 / World Summit है।\nThe correct option is World Summit."
+    },
+    {
+      "id": "C12BIO-15-290",
+      "q": "[अभ्यास] 'हिमालय क्षेत्र / Himalayan range' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Genetic diversity of reserpine':",
+      "options": [
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "डोडो / Dodo",
+        "क्वागा / Quagga",
+        "विश्व शिखर सम्मेलन 2002 / World Summit"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प राउवोल्फिया वोमिटोरिया / Rauwolfia है।\nThe correct option is Rauwolfia."
+    },
+    {
+      "id": "C12BIO-15-291",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct bird of Mauritius':",
+      "options": [
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "रॉबर्ट मे / Robert May",
+        "डोडो / Dodo",
+        "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प डोडो / Dodo है।\nThe correct option is Dodo."
+    },
+    {
+      "id": "C12BIO-15-292",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Africa':",
+      "options": [
+        "स्व-स्थाने (In-situ)",
+        "एडवर्ड विल्सन / Edward Wilson",
+        "क्वागा / Quagga",
+        "डोडो / Dodo"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प क्वागा / Quagga है।\nThe correct option is Quagga."
+    },
+    {
+      "id": "C12BIO-15-293",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Australia':",
+      "options": [
+        "थायलासीन / Thylacine",
+        "पॉल एर्लिच / Paul Ehrlich",
+        "राउवोल्फिया वोमिटोरिया / Rauwolfia",
+        "निम्नताप संरक्षण / Cryopreservation"
+      ],
+      "answer": 0,
+      "explanation": "सही विकल्प थायलासीन / Thylacine है।\nThe correct option is Thylacine."
+    },
+    {
+      "id": "C12BIO-15-294",
+      "q": "[अभ्यास] 'हालिया विलुप्ति / Recent extinction' हेतु निम्न में से सही विकल्प चुनें: / [Practice] Choose the correct option associated with 'Extinct species of Russia':",
+      "options": [
+        "नाइल पर्च / Nile perch",
+        "विश्व शिखर सम्मेलन 2002 / World Summit",
+        "स्टेलर समुद्री गाय / Steller's sea cow",
+        "बाह्य-स्थाने (Ex-situ)"
+      ],
+      "answer": 2,
+      "explanation": "सही विकल्प स्टेलर समुद्री गाय / Steller's sea cow है।\nThe correct option is Steller's sea cow."
+    },
+    {
+      "id": "C12BIO-15-295",
+      "q": "[रिवीजन] एडवर्ड विल्सन / Edward Wilson का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Edward Wilson?",
+      "options": [
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally"
+      ],
+      "answer": 2,
+      "explanation": "एडवर्ड विल्सन / Edward Wilson का मुख्य विवरण: जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity।\nKey detail of Edward Wilson: Popularised term Biodiversity."
+    },
+    {
+      "id": "C12BIO-15-296",
+      "q": "[रिवीजन] रॉबर्ट मे / Robert May का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Robert May?",
+      "options": [
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally"
+      ],
+      "answer": 3,
+      "explanation": "रॉबर्ट मे / Robert May का मुख्य विवरण: वैश्विक जाति संख्या ~7 मिलियन / ~7 million species globally।\nKey detail of Robert May: ~7 million species globally."
+    },
+    {
+      "id": "C12BIO-15-297",
+      "q": "[रिवीजन] अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Humboldt?",
+      "options": [
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "अफ्रीका से विलुप्त जीव / Extinct species of Africa",
+        "मॉरीशस से विलुप्त पक्षी / Extinct bird of Mauritius",
+        "जाति-क्षेत्र संबंध दिया / Species-Area Relationship"
+      ],
+      "answer": 3,
+      "explanation": "अलेक्जेंडर वॉन हम्बोल्ट / Humboldt का मुख्य विवरण: जाति-क्षेत्र संबंध दिया / Species-Area Relationship।\nKey detail of Humboldt: Species-Area Relationship."
+    },
+    {
+      "id": "C12BIO-15-298",
+      "q": "[रिवीजन] पॉल एर्लिच / Paul Ehrlich का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Paul Ehrlich?",
+      "options": [
+        "रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis",
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments"
+      ],
+      "answer": 0,
+      "explanation": "पॉल एर्लिच / Paul Ehrlich का मुख्य विवरण: रिवेट पोपर परिकल्पना / Rivet Popper Hypothesis।\nKey detail of Paul Ehrlich: Rivet Popper Hypothesis."
+    },
+    {
+      "id": "C12BIO-15-299",
+      "q": "[रिवीजन] डेविड टिलमैन / David Tilman का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of David Tilman?",
+      "options": [
+        "प्राकृतिक आवास में संरक्षण / Conservation in natural habitat",
+        "विविधता व स्थिरता प्रयोग / Diversity & stability experiments",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet",
+        "विश्व के जैव-विविधता हॉटस्पॉट / Global biodiversity hotspots"
+      ],
+      "answer": 1,
+      "explanation": "डेविड टिलमैन / David Tilman का मुख्य विवरण: विविधता व स्थिरता प्रयोग / Diversity & stability experiments।\nKey detail of David Tilman: Diversity & stability experiments."
+    },
+    {
+      "id": "C12BIO-15-300",
+      "q": "[रिवीजन] अमेज़न वर्षा वन / Amazon rainforest का मुख्य लक्षण/विवरण क्या है? / [Revision] What is the main feature/description of Amazon rainforest?",
+      "options": [
+        "-196°C द्रव नाइट्रोजन में संरक्षण / Preserved in liquid N2",
+        "जोहान्सबर्ग (दक्षिण अफ्रीका) / Johannesburg",
+        "जैव-विविधता शब्द लोकप्रिय किया / Popularised term Biodiversity",
+        "पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet"
+      ],
+      "answer": 3,
+      "explanation": "अमेज़न वर्षा वन / Amazon rainforest का मुख्य विवरण: पृथ्वी का फेफड़ा (20% O2) / Lungs of the planet।\nKey detail of Amazon rainforest: Lungs of the planet."
+    }
+  ]
+}

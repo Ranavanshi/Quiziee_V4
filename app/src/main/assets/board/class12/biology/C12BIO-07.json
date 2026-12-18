@@ -1,0 +1,3607 @@
+{
+  "chapter": 7,
+  "chapterName": "मानव स्वास्थ्य तथा रोग",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-07-001",
+      "q": "टाइफाइड (Typhoid) रोग किस रोगजनक द्वारा होता है? / Typhoid fever is caused by which pathogen?",
+      "options": [
+        "साल्मोनेला टाइफी / Salmonella typhi",
+        "स्ट्रेप्टोकोकस निमोनिया / Streptococcus pneumoniae",
+        "प्लाज़्मोडियम / Plasmodium",
+        "राइनोवायरस / Rhinovirus"
+      ],
+      "answer": 0,
+      "explanation": "टाइफाइड बुखार साल्मोनेला टाइफी नामक जीवाणु द्वारा होता है, जो दूषित भोजन और जल के माध्यम से छोटी आंत में प्रवेश करता है।\nTyphoid fever is caused by the pathogenic bacterium Salmonella typhi, which generally enters the small intestine through contaminated food and water."
+    },
+    {
+      "id": "C12BIO-07-002",
+      "q": "टाइफाइड की पुष्टि किस परीक्षण द्वारा की जाती है? / Typhoid fever can be confirmed by which test?",
+      "options": [
+        "विडाल परीक्षण / Widal test",
+        "एलिसा परीक्षण / ELISA test",
+        "पीसीआर / PCR",
+        "बायोप्सी / Biopsy"
+      ],
+      "answer": 0,
+      "explanation": "टाइफाइड बुखार की पुष्टि के लिए विडाल परीक्षण (Widal test) किया जाता है।\nTyphoid fever can be confirmed by the Widal test."
+    },
+    {
+      "id": "C12BIO-07-003",
+      "q": "निमोनिया (Pneumonia) रोग मुख्य रूप से शरीर के किस अंग को प्रभावित करता है? / Pneumonia mainly affects which part of the human body?",
+      "options": [
+        "यकृत / Liver",
+        "फेफड़ों के वायुकोष / Alveoli of lungs",
+        "वृक्क / Kidney",
+        "मस्तिष्क / Brain"
+      ],
+      "answer": 1,
+      "explanation": "निमोनिया में फेफड़ों के वायुकोष (alveoli) संक्रमित होकर तरल पदार्थ से भर जाते हैं, जिससे सांस लेने में गंभीर कठिनाई होती है।\nIn pneumonia, the alveoli (air filled sacs) of the lungs get filled with fluid leading to severe problems in respiration."
+    },
+    {
+      "id": "C12BIO-07-004",
+      "q": "सामान्य जुकाम (Common cold) किसके द्वारा होता है? / The common cold is caused by:",
+      "options": [
+        "राइनोवायरस / Rhinovirus",
+        "एचआईवी / HIV",
+        "प्लाज़्मोडियम / Plasmodium",
+        "साल्मोनेला / Salmonella"
+      ],
+      "answer": 0,
+      "explanation": "राइनोवायरस (विषाणुओं का एक समूह) मानव में सबसे अधिक संक्रामक रोग 'सामान्य जुकाम' उत्पन्न करता है।\nRhinoviruses represent one of the most infectious human ailments – the common cold."
+    },
+    {
+      "id": "C12BIO-07-005",
+      "q": "मलेरिया रोग किस प्रोटोजोआ द्वारा होता है? / Malaria is caused by which protozoan?",
+      "options": [
+        "प्लाज़्मोडियम / Plasmodium",
+        "एंटअमीबा हिस्टोलिटिका / Entamoeba histolytica",
+        "वुचेरेरिया / Wuchereria",
+        "ट्रिपैनोसोमा / Trypanosoma"
+      ],
+      "answer": 0,
+      "explanation": "मलेरिया एक छोटे प्रोटोजोआ प्लाज़्मोडियम (P. vivax, P. malariae, P. falciparum) के कारण होता है।\nPlasmodium, a tiny protozoan, is responsible for malaria."
+    },
+    {
+      "id": "C12BIO-07-006",
+      "q": "सबसे घातक और जानलेवा मलेरिया (Malignant malaria) किस प्रजाति के कारण होता है? / Malignant malaria is caused by which species of Plasmodium?",
+      "options": [
+        "प्लाज़्मोडियम वाइवैक्स / Plasmodium vivax",
+        "प्लाज़्मोडियम फैल्सीपेरम / Plasmodium falciparum",
+        "प्लाज़्मोडियम मलेरी / Plasmodium malariae",
+        "प्लाज़्मोडियम ओवेल / Plasmodium ovale"
+      ],
+      "answer": 1,
+      "explanation": "प्लाज़्मोडियम फैल्सीपेरम द्वारा होने वाला दुर्दम (malignant) मलेरिया सबसे गंभीर होता है और यह जानलेवा हो सकता है।\nMalignant malaria caused by Plasmodium falciparum is the most serious one and can even be fatal."
+    },
+    {
+      "id": "C12BIO-07-007",
+      "q": "मादा एनोफिलीज़ मच्छर के काटने पर प्लाज़्मोडियम किस संक्रामक रूप में मानव शरीर में प्रवेश करता है? / Plasmodium enters the human body as which infectious form through the bite of a female Anopheles mosquito?",
+      "options": [
+        "मीरोज़ोइट्स / Merozoites",
+        "स्पोरोज़ोइट्स (जीवाणुज) / Sporozoites",
+        "युग्मकजनक / Gametocytes",
+        "ट्रोफोज़ोइट्स / Trophozoites"
+      ],
+      "answer": 1,
+      "explanation": "प्लाज़्मोडियम मादा एनोफिलीज़ मच्छर के काटने से स्पोरोज़ोइट्स (जीवाणुज) के रूप में मानव शरीर में प्रवेश करता है।\nPlasmodium enters the human body as sporozoites (infectious form) through the bite of an infected female Anopheles mosquito."
+    },
+    {
+      "id": "C12BIO-07-008",
+      "q": "मलेरिया में ठंड लगकर तेज बुखार आने के लिए कौन-सा विषैला पदार्थ जिम्मेदार है? / Which toxic substance is responsible for the chill and high fever recurring every 3–4 days in malaria?",
+      "options": [
+        "हीमोग्लोबिन / Haemoglobin",
+        "हीमोज़ोइन / Haemozoin",
+        "हिस्टामिन / Histamine",
+        "इंटरफेरॉन / Interferon"
+      ],
+      "answer": 1,
+      "explanation": "लाल रक्त कोशिकाओं (RBCs) के फटने पर हीमोज़ोइन नामक विषैला पदार्थ मुक्त होता है, जिससे हर तीन-चार दिन में ठंड लगकर तेज बुखार आता है।\nThe rupture of RBCs is associated with the release of a toxic substance, haemozoin, responsible for the chill and high fever."
+    },
+    {
+      "id": "C12BIO-07-009",
+      "q": "अमीबता (Amoebiasis) या अमीबी अतिसार किस प्रोटोजोआ द्वारा होता है? / Amoebiasis (amoebic dysentery) is caused by:",
+      "options": [
+        "एंटअमीबा हिस्टोलिटिका / Entamoeba histolytica",
+        "प्लाज़्मोडियम वाइवैक्स / Plasmodium vivax",
+        "एस्केरिस / Ascaris",
+        "माइक्रोस्पोरम / Microsporum"
+      ],
+      "answer": 0,
+      "explanation": "एंटअमीबा हिस्टोलिटिका मानव की बड़ी आंत में पाया जाने वाला एक प्रोटोजोआ परजीवी है जो अमीबता उत्पन्न करता है।\nEntamoeba histolytica is a protozoan parasite in the large intestine of human which causes amoebiasis."
+    },
+    {
+      "id": "C12BIO-07-010",
+      "q": "हाथीपांव (Elephantiasis / Filariasis) रोग किस कृमि द्वारा होता है? / Elephantiasis (Filariasis) is caused by which worm?",
+      "options": [
+        "एस्केरिस / Ascaris",
+        "वुचेरेरिया (फाइलेरिया कृमि) / Wuchereria",
+        "टिनिया सोलियम / Taenia solium",
+        "हुकवर्म / Hookworm"
+      ],
+      "answer": 1,
+      "explanation": "वुचेरेरिया (W. bancrofti और W. malayi) निचले अंगों की लसिका वाहिकाओं में दीर्घकालिक सूजन पैदा करता है, जिसे हाथीपांव कहते हैं।\nWuchereria (filarial worms) cause slowly developing chronic inflammation of the lymphatic vessels of the lower limbs (elephantiasis)."
+    },
+    {
+      "id": "C12BIO-07-011",
+      "q": "दाद (Ringworm) किस प्रकार के रोगजनक द्वारा होता है? / Ringworm in humans is caused by:",
+      "options": [
+        "जीवाणु / Bacteria",
+        "विषाणु / Virus",
+        "कवक / Fungi",
+        "प्रोटोजोआ / Protozoa"
+      ],
+      "answer": 2,
+      "explanation": "माइक्रोस्पोरम, ट्राइकोफाइटन और एपिडर्मोफाइटन वंश के अनेक कवक (fungi) दाद (ringworm) उत्पन्न करते हैं।\nMany fungi belonging to the genera Microsporum, Trichophyton and Epidermophyton are responsible for ringworms."
+    },
+    {
+      "id": "C12BIO-07-012",
+      "q": "डेंगू और चिकनगुनिया रोग किस मच्छर द्वारा फैलते हैं? / Dengue and Chikungunya are transmitted by which mosquito?",
+      "options": [
+        "मादा एनोफिलीज़ / Female Anopheles",
+        "एडीज़ मच्छर / Aedes mosquito",
+        "क्यूलेक्स मच्छर / Culex mosquito",
+        "घरेलू मक्खी / Housefly"
+      ],
+      "answer": 1,
+      "explanation": "डेंगू और चिकनगुनिया जैसे रोग एडीज़ (Aedes) मच्छरों द्वारा फैलते हैं।\nDiseases like dengue and chikungunya are transmitted by Aedes mosquitoes."
+    },
+    {
+      "id": "C12BIO-07-013",
+      "q": "हमारे शरीर में विषाणु-संक्रमित कोशिकाएं अन्य गैर-संक्रमित कोशिकाओं को बचाने के लिए कौन-सा प्रोटीन स्रावित करती हैं? / Virus-infected cells secrete which proteins to protect non-infected cells from further viral infection?",
+      "options": [
+        "एंटीबॉडी / Antibodies",
+        "इंटरफेरॉन / Interferons",
+        "हिस्टामिन / Histamine",
+        "सीरोटोनिन / Serotonin"
+      ],
+      "answer": 1,
+      "explanation": "इंटरफेरॉन (Interferons) विषाणु-संक्रमित कोशिकाओं द्वारा स्रावित साइटोकाइन रोध हैं जो अन्य कोशिकाओं को विषाणु संक्रमण से बचाते हैं।\nVirus-infected cells secrete proteins called interferons which protect non-infected cells from further viral infection."
+    },
+    {
+      "id": "C12BIO-07-014",
+      "q": "एक प्रतिरक्षी (Antibody) अणु में कितनी पॉलीपेप्टाइड श्रृंखलाएं होती हैं? / Each antibody molecule has how many peptide chains?",
+      "options": [
+        "2 श्रृंखलाएं (1 भारी, 1 हल्की)",
+        "4 श्रृंखलाएं (2 भारी, 2 हल्की)",
+        "6 श्रृंखलाएं (3 भारी, 3 हल्की)",
+        "3 श्रृंखलाएं"
+      ],
+      "answer": 1,
+      "explanation": "प्रत्येक प्रतिरक्षी अणु में चार पेप्टाइड श्रृंखलाएं होती हैं — दो छोटी (हल्की / light) और दो लंबी (भारी / heavy), अतः इसे H2L2 के रूप में दर्शाया जाता है।\nEach antibody molecule has four peptide chains, two small light chains and two longer heavy chains, represented as H2L2."
+    },
+    {
+      "id": "C12BIO-07-015",
+      "q": "नवजात शिशु के लिए माँ के प्रथम दूध (कोलोस्ट्रम) में कौन-सी प्रतिरक्षी प्रचुर मात्रा में पाई जाती है? / Which antibody is abundant in the yellowish fluid colostrum secreted by the mother?",
+      "options": [
+        "IgG",
+        "IgA",
+        "IgM",
+        "IgE"
+      ],
+      "answer": 1,
+      "explanation": "माँ के पीले दूध (कोलोस्ट्रम) में IgA प्रतिरक्षियां प्रचुर मात्रा में होती हैं, जो शिशु को निष्क्रिय प्रतिरक्षा प्रदान करती हैं।\nThe yellowish fluid colostrum secreted by mother during the initial days of lactation has abundant antibodies (IgA) to protect the infant."
+    },
+    {
+      "id": "C12BIO-07-016",
+      "q": "अपरा (Placenta) के माध्यम से माँ से भ्रूण में कौन-सी प्रतिरक्षी स्थानांतरित होती है? / Which antibody can cross the placenta from mother to foetus?",
+      "options": [
+        "IgA",
+        "IgG",
+        "IgE",
+        "IgM"
+      ],
+      "answer": 1,
+      "explanation": "IgG प्रतिरक्षी गर्भावस्था के दौरान प्लेसेंटा के माध्यम से माँ से भ्रूण में जाती है और निष्क्रिय प्रतिरक्षा प्रदान करती है।\nThe foetus receives IgG antibodies from their mother through the placenta during pregnancy."
+    },
+    {
+      "id": "C12BIO-07-017",
+      "q": "एलर्जी (Allergy) की प्रतिक्रिया के दौरान कौन-सी प्रतिरक्षी उत्पन्न होती है? / Which type of antibody is produced during allergic reactions?",
+      "options": [
+        "IgG",
+        "IgA",
+        "IgE",
+        "IgD"
+      ],
+      "answer": 2,
+      "explanation": "एलर्जी प्रतिक्रियाओं में उत्पन्न होने वाले प्रतिरक्षी IgE प्रकार के होते हैं और मास्ट कोशिकाओं से हिस्टामिन व सीरोटोनिन निकलते हैं।\nThe antibodies produced in allergic reactions are of the IgE type."
+    },
+    {
+      "id": "C12BIO-07-018",
+      "q": "एड्स (AIDS) का विषाणु (HIV) किस प्रकार का विषाणु है? / HIV (Human Immunodeficiency Virus) belongs to which group of viruses?",
+      "options": [
+        "एडिनोवायरस / Adenovirus",
+        "पश्चविषाणु (Retrovirus)",
+        "राइनोवायरस / Rhinovirus",
+        "बैक्टीरियोफेज / Bacteriophage"
+      ],
+      "answer": 1,
+      "explanation": "HIV एक पश्चविषाणु (Retrovirus) है जिसमें RNA जीनोम होता है।\nHIV is a member of a group of viruses called retrovirus, which have an envelope enclosing the RNA genome."
+    },
+    {
+      "id": "C12BIO-07-019",
+      "q": "एड्स (AIDS) के निदान के लिए व्यापक रूप से प्रयुक्त परीक्षण कौन-सा है? / Which is a widely used diagnostic test for AIDS?",
+      "options": [
+        "विडाल परीक्षण / Widal test",
+        "एलिसा (ELISA)",
+        "बायोप्सी / Biopsy",
+        "ईसीजी / ECG"
+      ],
+      "answer": 1,
+      "explanation": "एड्स के निदान के लिए ELISA (Enzyme Linked Immuno-Sorbent Assay) एक व्यापक रूप से प्रयुक्त परीक्षण है।\nA widely used diagnostic test for AIDS is enzyme linked immuno-sorbent assay (ELISA)."
+    },
+    {
+      "id": "C12BIO-07-020",
+      "q": "HIV मुख्य रूप से मानव शरीर की किन कोशिकाओं को नष्ट करता है? / HIV primarily enters and destroys which cells in the human body?",
+      "options": [
+        "लाल रक्त कोशिकाएं / RBCs",
+        "सहायक टी-लसीकाणु / Helper T-lymphocytes (TH)",
+        "प्लेटलेट्स / Platelets",
+        "बी-लसीकाणु / B-lymphocytes"
+      ],
+      "answer": 1,
+      "explanation": "HIV सहायक टी-लसीकाणुओं (Helper T-lymphocytes) में प्रवेश कर अपनी प्रतिकृति बनाता है और उन्हें नष्ट करता है, जिससे प्रतिरक्षा कमजोर हो जाती है।\nHIV enters into helper T-lymphocytes (TH), replicates and produces progeny viruses, leading to a progressive decrease in TH cells."
+    },
+    {
+      "id": "C12BIO-07-021",
+      "q": "कैंसर कोशिकाओं का एक स्थान से दूसरे स्थान पर फैलना क्या कहलाता है? / The property of malignant tumor cells spreading to distant sites through blood is called:",
+      "options": [
+        "संपर्क संदमन / Contact inhibition",
+        "मेटास्टैसिस (मेटास्टेसिस) / Metastasis",
+        "बायोप्सी / Biopsy",
+        "टीकाकरण / Vaccination"
+      ],
+      "answer": 1,
+      "explanation": "दुर्दम अर्बुद (malignant tumor) की कोशिकाओं के रक्त द्वारा दूरस्थ स्थानों पर जाकर नए अर्बुद बनाने के गुण को मेटास्टैसिस कहते हैं।\nCells sloughed from malignant tumors reach distant sites through blood and start a new tumor there; this property is called metastasis."
+    },
+    {
+      "id": "C12BIO-07-022",
+      "q": "सामान्य कोशिकाओं में पाया जाने वाला वह गुण जिसके द्वारा वे अन्य कोशिकाओं के संपर्क से अपनी अनियंत्रित वृद्धि रोकती हैं: / Normal cells show a property by virtue of which contact with other cells inhibits their uncontrolled growth:",
+      "options": [
+        "मेटास्टैसिस / Metastasis",
+        "संपर्क संदमन / Contact inhibition",
+        "प्रतिरक्षण / Immunisation",
+        "संवेदनशीलता / Sensitivity"
+      ],
+      "answer": 1,
+      "explanation": "सामान्य कोशिकाएं संपर्क संदमन (Contact inhibition) दर्शाती हैं, जबकि कैंसर कोशिकाओं में यह गुण समाप्त हो जाता है।\nNormal cells show contact inhibition, whereas cancer cells appear to have lost this property."
+    },
+    {
+      "id": "C12BIO-07-023",
+      "q": "ओपिओइड्स (जैसे मॉर्फिन और हेरोइन) किस पौधे के लेटेक्स से प्राप्त होते हैं? / Opioids (morphine, heroin) are extracted from the latex of which plant?",
+      "options": [
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "पापावर सोमनीफेरम (पोस्ता) / Papaver somniferum",
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "धतूरा / Datura"
+      ],
+      "answer": 1,
+      "explanation": "हेरोइन (स्मैक) मॉर्फिन के एसिटिलीकरण से प्राप्त होती है, जो पोस्ता के पौधे (Papaver somniferum) के लेटेक्स से निकाला जाता है।\nHeroin is obtained by acetylation of morphine, which is extracted from the latex of poppy plant Papaver somniferum."
+    },
+    {
+      "id": "C12BIO-07-024",
+      "q": "कैनाबिनोइड्स (भांग, चरस, गांजा) किस पौधे के पुष्पक्रम से प्राप्त होते हैं? / Cannabinoids are obtained from the inflorescences of which plant?",
+      "options": [
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "एट्रोपा बेलाडोना / Atropa belladonna"
+      ],
+      "answer": 1,
+      "explanation": "प्राकृतिक कैनाबिनोइड्स कैनाबिस सैटाइवा (Cannabis sativa) पौधे के पुष्पक्रम से प्राप्त किए जाते हैं।\nNatural cannabinoids are obtained from the inflorescences of the plant Cannabis sativa."
+    },
+    {
+      "id": "C12BIO-07-025",
+      "q": "निम्न में से कौन-सा एक प्राथमिक लसिकाभ अंग (Primary lymphoid organ) है? / Which of the following is a primary lymphoid organ?",
+      "options": [
+        "प्लीहा / Spleen",
+        "लसिका पर्व / Lymph nodes",
+        "अस्थि मज्जा और थाइमस / Bone marrow and Thymus",
+        "टॉन्सिल / Tonsils"
+      ],
+      "answer": 2,
+      "explanation": "अस्थि मज्जा (bone marrow) और थाइमस (thymus) प्राथमिक लसिकाभ अंग हैं, जहाँ अपरिपक्व लसीकाणुओं का विभेदन होता है।\nThe primary lymphoid organs are bone marrow and thymus where immature lymphocytes differentiate into antigen-sensitive lymphocytes."
+    },
+    {
+      "id": "C12BIO-07-026",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 1 / Set 1)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-027",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 1 / Set 1)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-028",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 1 / Set 1)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-029",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 1 / Set 1)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-030",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 1 / Set 1)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-031",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 1 / Set 1)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-032",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 1 / Set 1)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-033",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 1 / Set 1)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-034",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 1 / Set 1)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-035",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 1 / Set 1)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-036",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 2 / Set 2)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-037",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 2 / Set 2)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-038",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 2 / Set 2)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-039",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 2 / Set 2)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-040",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 2 / Set 2)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-041",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 2 / Set 2)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-042",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 2 / Set 2)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-043",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 2 / Set 2)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-044",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 2 / Set 2)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-045",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 2 / Set 2)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-046",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 3 / Set 3)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-047",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 3 / Set 3)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-048",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 3 / Set 3)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-049",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 3 / Set 3)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-050",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 3 / Set 3)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-051",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 3 / Set 3)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-052",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 3 / Set 3)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-053",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 3 / Set 3)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-054",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 3 / Set 3)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-055",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 3 / Set 3)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-056",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 4 / Set 4)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-057",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 4 / Set 4)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-058",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 4 / Set 4)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-059",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 4 / Set 4)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-060",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 4 / Set 4)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-061",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 4 / Set 4)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-062",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 4 / Set 4)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-063",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 4 / Set 4)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-064",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 4 / Set 4)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-065",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 4 / Set 4)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-066",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 5 / Set 5)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-067",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 5 / Set 5)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-068",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 5 / Set 5)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-069",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 5 / Set 5)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-070",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 5 / Set 5)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-071",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 5 / Set 5)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-072",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 5 / Set 5)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-073",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 5 / Set 5)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-074",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 5 / Set 5)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-075",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 5 / Set 5)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-076",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 6 / Set 6)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-077",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 6 / Set 6)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-078",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 6 / Set 6)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-079",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 6 / Set 6)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-080",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 6 / Set 6)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-081",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 6 / Set 6)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-082",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 6 / Set 6)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-083",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 6 / Set 6)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-084",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 6 / Set 6)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-085",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 6 / Set 6)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-086",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 7 / Set 7)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-087",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 7 / Set 7)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-088",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 7 / Set 7)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-089",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 7 / Set 7)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-090",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 7 / Set 7)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-091",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 7 / Set 7)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-092",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 7 / Set 7)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-093",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 7 / Set 7)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-094",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 7 / Set 7)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-095",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 7 / Set 7)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-096",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 8 / Set 8)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-097",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 8 / Set 8)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-098",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 8 / Set 8)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-099",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 8 / Set 8)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-100",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 8 / Set 8)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-101",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 8 / Set 8)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-102",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 8 / Set 8)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-103",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 8 / Set 8)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-104",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 8 / Set 8)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-105",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 8 / Set 8)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-106",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 9 / Set 9)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-107",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 9 / Set 9)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-108",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 9 / Set 9)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-109",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 9 / Set 9)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-110",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 9 / Set 9)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-111",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 9 / Set 9)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-112",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 9 / Set 9)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-113",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 9 / Set 9)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-114",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 9 / Set 9)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-115",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 9 / Set 9)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-116",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 10 / Set 10)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-117",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 10 / Set 10)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-118",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 10 / Set 10)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-119",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 10 / Set 10)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-120",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 10 / Set 10)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-121",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 10 / Set 10)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-122",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 10 / Set 10)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-123",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 10 / Set 10)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-124",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 10 / Set 10)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-125",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 10 / Set 10)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-126",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 11 / Set 11)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-127",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 11 / Set 11)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-128",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 11 / Set 11)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-129",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 11 / Set 11)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-130",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 11 / Set 11)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-131",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 11 / Set 11)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-132",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 11 / Set 11)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-133",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 11 / Set 11)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-134",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 11 / Set 11)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-135",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 11 / Set 11)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-136",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 12 / Set 12)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-137",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 12 / Set 12)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-138",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 12 / Set 12)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-139",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 12 / Set 12)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-140",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 12 / Set 12)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-141",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 12 / Set 12)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-142",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 12 / Set 12)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-143",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 12 / Set 12)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-144",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 12 / Set 12)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-145",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 12 / Set 12)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-146",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 13 / Set 13)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-147",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 13 / Set 13)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-148",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 13 / Set 13)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-149",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 13 / Set 13)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-150",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 13 / Set 13)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-151",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 13 / Set 13)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-152",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 13 / Set 13)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-153",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 13 / Set 13)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-154",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 13 / Set 13)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-155",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 13 / Set 13)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-156",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 14 / Set 14)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-157",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 14 / Set 14)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-158",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 14 / Set 14)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-159",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 14 / Set 14)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-160",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 14 / Set 14)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-161",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 14 / Set 14)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-162",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 14 / Set 14)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-163",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 14 / Set 14)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-164",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 14 / Set 14)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-165",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 14 / Set 14)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-166",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 15 / Set 15)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-167",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 15 / Set 15)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-168",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 15 / Set 15)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-169",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 15 / Set 15)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-170",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 15 / Set 15)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-171",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 15 / Set 15)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-172",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 15 / Set 15)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-173",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 15 / Set 15)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-174",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 15 / Set 15)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-175",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 15 / Set 15)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-176",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 16 / Set 16)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-177",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 16 / Set 16)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-178",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 16 / Set 16)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-179",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 16 / Set 16)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-180",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 16 / Set 16)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-181",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 16 / Set 16)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-182",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 16 / Set 16)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-183",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 16 / Set 16)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-184",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 16 / Set 16)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-185",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 16 / Set 16)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-186",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 17 / Set 17)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-187",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 17 / Set 17)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-188",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 17 / Set 17)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-189",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 17 / Set 17)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-190",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 17 / Set 17)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-191",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 17 / Set 17)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-192",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 17 / Set 17)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-193",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 17 / Set 17)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-194",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 17 / Set 17)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-195",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 17 / Set 17)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-196",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 18 / Set 18)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-197",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 18 / Set 18)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-198",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 18 / Set 18)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-199",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 18 / Set 18)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-200",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 18 / Set 18)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-201",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 18 / Set 18)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-202",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 18 / Set 18)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-203",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 18 / Set 18)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-204",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 18 / Set 18)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-205",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 18 / Set 18)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-206",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 19 / Set 19)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-207",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 19 / Set 19)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-208",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 19 / Set 19)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-209",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 19 / Set 19)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-210",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 19 / Set 19)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-211",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 19 / Set 19)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-212",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 19 / Set 19)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-213",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 19 / Set 19)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-214",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 19 / Set 19)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-215",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 19 / Set 19)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-216",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 20 / Set 20)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-217",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 20 / Set 20)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-218",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 20 / Set 20)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-219",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 20 / Set 20)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-220",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 20 / Set 20)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-221",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 20 / Set 20)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-222",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 20 / Set 20)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-223",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 20 / Set 20)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-224",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 20 / Set 20)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-225",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 20 / Set 20)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-226",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 21 / Set 21)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-227",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 21 / Set 21)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-228",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 21 / Set 21)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-229",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 21 / Set 21)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-230",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 21 / Set 21)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-231",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 21 / Set 21)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-232",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 21 / Set 21)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-233",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 21 / Set 21)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-234",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 21 / Set 21)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-235",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 21 / Set 21)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-236",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 22 / Set 22)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-237",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 22 / Set 22)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-238",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 22 / Set 22)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-239",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 22 / Set 22)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-240",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 22 / Set 22)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-241",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 22 / Set 22)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-242",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 22 / Set 22)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-243",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 22 / Set 22)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-244",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 22 / Set 22)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-245",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 22 / Set 22)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-246",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 23 / Set 23)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-247",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 23 / Set 23)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-248",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 23 / Set 23)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-249",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 23 / Set 23)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-250",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 23 / Set 23)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-251",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 23 / Set 23)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-252",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 23 / Set 23)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-253",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 23 / Set 23)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-254",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 23 / Set 23)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-255",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 23 / Set 23)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-256",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 24 / Set 24)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-257",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 24 / Set 24)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-258",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 24 / Set 24)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-259",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 24 / Set 24)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-260",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 24 / Set 24)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-261",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 24 / Set 24)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-262",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 24 / Set 24)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-263",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 24 / Set 24)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-264",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 24 / Set 24)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-265",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 24 / Set 24)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-266",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 25 / Set 25)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-267",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 25 / Set 25)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-268",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 25 / Set 25)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-269",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 25 / Set 25)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-270",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 25 / Set 25)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-271",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 25 / Set 25)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-272",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 25 / Set 25)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-273",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 25 / Set 25)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-274",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 25 / Set 25)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-275",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 25 / Set 25)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-276",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 26 / Set 26)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-277",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 26 / Set 26)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-278",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 26 / Set 26)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-279",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 26 / Set 26)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-280",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 26 / Set 26)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-281",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 26 / Set 26)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-282",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 26 / Set 26)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-283",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 26 / Set 26)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-284",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 26 / Set 26)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-285",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 26 / Set 26)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-286",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 27 / Set 27)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-287",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 27 / Set 27)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-288",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 27 / Set 27)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-289",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 27 / Set 27)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-290",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 27 / Set 27)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    },
+    {
+      "id": "C12BIO-07-291",
+      "q": "कौन-सा स्वप्रतिरक्षा रोग (Auto-immune disease) का उदाहरण है? / Which of the following is an example of an auto-immune disease? (सेट 27 / Set 27)",
+      "options": [
+        "रुमेटॉइड आर्थराइटिस (आमवात संधिशोथ) / Rheumatoid arthritis",
+        "टाइफाइड / Typhoid",
+        "मलेरिया / Malaria",
+        "डेंगू / Dengue"
+      ],
+      "answer": 0,
+      "explanation": "जब शरीर अपनी ही कोशिकाओं पर हमला करता है तो उसे स्वप्रतिरक्षा रोग कहते हैं, जैसे रुमेटॉइड आर्थराइटिस।\nRheumatoid arthritis which affects many people in our society is an auto-immune disease."
+    },
+    {
+      "id": "C12BIO-07-292",
+      "q": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के कुल लसिकाभ ऊतक का लगभग कितना प्रतिशत होता है? / MALT constitutes about what percent of the lymphoid tissue in the human body? (सेट 27 / Set 27)",
+      "options": [
+        "50%",
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "श्लेष्मा संबद्ध लसिकाभ ऊतक (MALT) मानव शरीर के लसिकाभ ऊतक का लगभग 50 प्रतिशत होता है।\nMucosal associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in human body."
+    },
+    {
+      "id": "C12BIO-07-293",
+      "q": "लसीकाणुओं का कौन-सा प्रकार एंटीबॉडी बनाता है? / Which type of lymphocytes produce antibodies? (सेट 27 / Set 27)",
+      "options": [
+        "बी-लसीकाणु / B-lymphocytes",
+        "टी-लसीकाणु / T-lymphocytes",
+        "मैक्रोफेज / Macrophages",
+        "न्यूट्रोफिल / Neutrophils"
+      ],
+      "answer": 0,
+      "explanation": "बी-लसीकाणु (B-lymphocytes) रोगजनकों से लड़ने के लिए रक्त में प्रोटीन (एंटीबॉडी) की सेना उत्पन्न करते हैं।\nThe B-lymphocytes produce an army of proteins (antibodies) in response to pathogens into our blood."
+    },
+    {
+      "id": "C12BIO-07-294",
+      "q": "तीव्र प्रोटोटाइप प्रतिरक्षण में टिटनेस के मामले में सीधे क्या दिया जाता है? / In case of tetanus, what is directly injected for quick immune response? (सेट 27 / Set 27)",
+      "options": [
+        "पूर्व-निर्मित प्रतिरक्षी (एंटीटॉक्सिन)",
+        "मृत जीवाणु",
+        "एंटीबायोटिक",
+        "विटामिन"
+      ],
+      "answer": 0,
+      "explanation": "टिटनेस में त्वरित प्रतिरक्षा अनुक्रिया के लिए पूर्व-निर्मित प्रतिरक्षी (preformed antibodies) या एंटीटॉक्सिन इंजेक्ट किए जाते हैं।\nIn tetanus, we need to directly inject the preformed antibodies or antitoxin (passive immunisation)."
+    },
+    {
+      "id": "C12BIO-07-295",
+      "q": "हेपेटाइटिस-बी का टीका किस जीव के उपयोग से पुनर्योज्य DNA तकनीक द्वारा बनाया गया है? / Hepatitis-B vaccine is produced from which organism using recombinant DNA technology? (सेट 27 / Set 27)",
+      "options": [
+        "यीस्ट (खमीर) / Yeast",
+        "ई. कोलाई / E. coli",
+        "विषाणु / Virus",
+        "कवक / Mould"
+      ],
+      "answer": 0,
+      "explanation": "पुनर्योज्य डीएनए प्रौद्योगिकी से यीस्ट (yeast) में हेपेटाइटिस-बी टीका उत्पन्न किया जाता है।\nRecombinant DNA technology has allowed the production of antigenic polypeptides of pathogen in yeast (e.g., hepatitis B vaccine)."
+    },
+    {
+      "id": "C12BIO-07-296",
+      "q": "कोकीन (कोका ऐल्कलॉइड) किस पौधे से प्राप्त होता है? / Cocaine (coca alkaloid) is obtained from: (सेट 28 / Set 28)",
+      "options": [
+        "एरिथ्रोज़ाइलम कोका / Erythroxylum coca",
+        "पापावर सोमनीफेरम / Papaver somniferum",
+        "कैनाबिस सैटाइवा / Cannabis sativa",
+        "धतूरा / Datura"
+      ],
+      "answer": 0,
+      "explanation": "कोका ऐल्कलॉइड या कोकीन दक्षिण अमेरिका के मूल निवासी पौधे एरिथ्रोज़ाइलम कोका से प्राप्त होता है।\nCoca alkaloid or cocaine is obtained from coca plant Erythroxylum coca."
+    },
+    {
+      "id": "C12BIO-07-297",
+      "q": "तम्बाकू में पाया जाने वाला हानिकारक ऐल्कलॉइड कौन-सा है? / Which harmful alkaloid is present in tobacco? (सेट 28 / Set 28)",
+      "options": [
+        "मॉर्फिन / Morphine",
+        "निकोटिन / Nicotine",
+        "कोकीन / Cocaine",
+        "कैफीन / Caffeine"
+      ],
+      "answer": 1,
+      "explanation": "तम्बाकू में निकोटिन (nicotine) होता है जो अधिवृक्क ग्रंथि को उत्तेजित कर एड्रीनलीन और नॉरएड्रीनलीन मुक्त कराता है।\nTobacco contains nicotine, an alkaloid that stimulates adrenal gland to release adrenaline and nor-adrenaline."
+    },
+    {
+      "id": "C12BIO-07-298",
+      "q": "कैंसर पैदा करने वाले कारकों को क्या कहते हैं? / Agents that cause cancer are called: (सेट 28 / Set 28)",
+      "options": [
+        "कार्सिनोजेन (कैंसरजन) / Carcinogens",
+        "एंटीजन / Antigens",
+        "एलर्जेन / Allergens",
+        "पैथोजन / Pathogens"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले भौतिक, रासायनिक या जैविक कारकों को कैंसरजन (carcinogens) कहते हैं।\nTransformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents called carcinogens."
+    },
+    {
+      "id": "C12BIO-07-299",
+      "q": "रक्त में किस प्रकार की प्रतिरक्षा पाई जाती है जो एंटीबॉडी द्वारा मध्यस्थ होती है? / Which immune response is mediated by antibodies found in the blood? (सेट 28 / Set 28)",
+      "options": [
+        "तरल प्रतिरक्षा अनुक्रिया / Humoral immune response",
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immunity",
+        "सहज प्रतिरक्षा / Innate immunity",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity"
+      ],
+      "answer": 0,
+      "explanation": "चूँकि ये प्रतिरक्षी (एंटीबॉडी) रक्त में पाए जाते हैं, इसलिए इस अनुक्रिया को तरल प्रतिरक्षा अनुक्रिया (humoral immune response) कहते हैं।\nBecause antibodies are found in the blood, the response is called humoral immune response."
+    },
+    {
+      "id": "C12BIO-07-300",
+      "q": "अंग प्रत्यारोपण (Organ transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा जिम्मेदार है? / Which type of immune response is responsible for graft rejection? (सेट 28 / Set 28)",
+      "options": [
+        "कोशिका-माध्यित प्रतिरक्षा / Cell-mediated immune response",
+        "तरल प्रतिरक्षा / Humoral immune response",
+        "निष्क्रिय प्रतिरक्षा / Passive immunity",
+        "भौतिक रोध / Physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "कोशिका-माध्यित प्रतिरक्षा अनुक्रिया (CMI) 'स्व' और 'पर' में भेद कर सकती है और निरोप (graft) को अस्वीकृत करने के लिए उत्तरदायी है।\nThe cell-mediated immune response (CMI) is responsible for graft rejection."
+    }
+  ]
+}

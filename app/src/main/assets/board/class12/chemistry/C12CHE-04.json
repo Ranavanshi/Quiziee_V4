@@ -1,0 +1,3609 @@
+{
+  "chapter": 4,
+  "chapterName": "d- एवं f-ब्लॉक के तत्त्व",
+  "chapterNameEn": "d- and f-Block Elements",
+  "subject": "Chemistry",
+  "totalQuestions": 300,
+  "questions": [
+    {
+      "id": "C12CHE-04-001",
+      "q": "संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-002",
+      "q": "लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-003",
+      "q": "KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-004",
+      "q": "कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-005",
+      "q": "ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-006",
+      "q": "[सेट 2 / Set 2] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-007",
+      "q": "[सेट 2 / Set 2] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-008",
+      "q": "[सेट 2 / Set 2] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-009",
+      "q": "[सेट 2 / Set 2] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-010",
+      "q": "[सेट 2 / Set 2] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-011",
+      "q": "[सेट 3 / Set 3] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-012",
+      "q": "[सेट 3 / Set 3] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-013",
+      "q": "[सेट 3 / Set 3] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-014",
+      "q": "[सेट 3 / Set 3] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-015",
+      "q": "[सेट 3 / Set 3] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-016",
+      "q": "[सेट 4 / Set 4] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-017",
+      "q": "[सेट 4 / Set 4] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-018",
+      "q": "[सेट 4 / Set 4] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-019",
+      "q": "[सेट 4 / Set 4] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-020",
+      "q": "[सेट 4 / Set 4] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-021",
+      "q": "[सेट 5 / Set 5] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-022",
+      "q": "[सेट 5 / Set 5] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-023",
+      "q": "[सेट 5 / Set 5] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-024",
+      "q": "[सेट 5 / Set 5] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-025",
+      "q": "[सेट 5 / Set 5] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-026",
+      "q": "[सेट 6 / Set 6] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-027",
+      "q": "[सेट 6 / Set 6] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-028",
+      "q": "[सेट 6 / Set 6] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-029",
+      "q": "[सेट 6 / Set 6] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-030",
+      "q": "[सेट 6 / Set 6] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-031",
+      "q": "[सेट 7 / Set 7] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-032",
+      "q": "[सेट 7 / Set 7] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-033",
+      "q": "[सेट 7 / Set 7] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-034",
+      "q": "[सेट 7 / Set 7] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-035",
+      "q": "[सेट 7 / Set 7] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-036",
+      "q": "[सेट 8 / Set 8] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-037",
+      "q": "[सेट 8 / Set 8] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-038",
+      "q": "[सेट 8 / Set 8] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-039",
+      "q": "[सेट 8 / Set 8] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-040",
+      "q": "[सेट 8 / Set 8] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-041",
+      "q": "[सेट 9 / Set 9] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-042",
+      "q": "[सेट 9 / Set 9] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-043",
+      "q": "[सेट 9 / Set 9] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-044",
+      "q": "[सेट 9 / Set 9] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-045",
+      "q": "[सेट 9 / Set 9] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-046",
+      "q": "[सेट 10 / Set 10] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-047",
+      "q": "[सेट 10 / Set 10] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-048",
+      "q": "[सेट 10 / Set 10] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-049",
+      "q": "[सेट 10 / Set 10] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-050",
+      "q": "[सेट 10 / Set 10] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-051",
+      "q": "[सेट 11 / Set 11] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-052",
+      "q": "[सेट 11 / Set 11] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-053",
+      "q": "[सेट 11 / Set 11] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-054",
+      "q": "[सेट 11 / Set 11] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-055",
+      "q": "[सेट 11 / Set 11] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-056",
+      "q": "[सेट 12 / Set 12] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-057",
+      "q": "[सेट 12 / Set 12] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-058",
+      "q": "[सेट 12 / Set 12] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-059",
+      "q": "[सेट 12 / Set 12] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-060",
+      "q": "[सेट 12 / Set 12] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-061",
+      "q": "[सेट 13 / Set 13] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-062",
+      "q": "[सेट 13 / Set 13] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-063",
+      "q": "[सेट 13 / Set 13] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-064",
+      "q": "[सेट 13 / Set 13] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-065",
+      "q": "[सेट 13 / Set 13] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-066",
+      "q": "[सेट 14 / Set 14] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-067",
+      "q": "[सेट 14 / Set 14] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-068",
+      "q": "[सेट 14 / Set 14] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-069",
+      "q": "[सेट 14 / Set 14] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-070",
+      "q": "[सेट 14 / Set 14] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-071",
+      "q": "[सेट 15 / Set 15] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-072",
+      "q": "[सेट 15 / Set 15] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-073",
+      "q": "[सेट 15 / Set 15] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-074",
+      "q": "[सेट 15 / Set 15] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-075",
+      "q": "[सेट 15 / Set 15] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-076",
+      "q": "[सेट 16 / Set 16] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-077",
+      "q": "[सेट 16 / Set 16] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-078",
+      "q": "[सेट 16 / Set 16] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-079",
+      "q": "[सेट 16 / Set 16] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-080",
+      "q": "[सेट 16 / Set 16] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-081",
+      "q": "[सेट 17 / Set 17] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-082",
+      "q": "[सेट 17 / Set 17] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-083",
+      "q": "[सेट 17 / Set 17] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-084",
+      "q": "[सेट 17 / Set 17] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-085",
+      "q": "[सेट 17 / Set 17] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-086",
+      "q": "[सेट 18 / Set 18] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-087",
+      "q": "[सेट 18 / Set 18] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-088",
+      "q": "[सेट 18 / Set 18] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-089",
+      "q": "[सेट 18 / Set 18] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-090",
+      "q": "[सेट 18 / Set 18] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-091",
+      "q": "[सेट 19 / Set 19] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-092",
+      "q": "[सेट 19 / Set 19] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-093",
+      "q": "[सेट 19 / Set 19] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-094",
+      "q": "[सेट 19 / Set 19] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-095",
+      "q": "[सेट 19 / Set 19] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-096",
+      "q": "[सेट 20 / Set 20] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-097",
+      "q": "[सेट 20 / Set 20] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-098",
+      "q": "[सेट 20 / Set 20] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-099",
+      "q": "[सेट 20 / Set 20] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-100",
+      "q": "[सेट 20 / Set 20] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-101",
+      "q": "[सेट 21 / Set 21] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-102",
+      "q": "[सेट 21 / Set 21] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-103",
+      "q": "[सेट 21 / Set 21] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-104",
+      "q": "[सेट 21 / Set 21] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-105",
+      "q": "[सेट 21 / Set 21] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-106",
+      "q": "[सेट 22 / Set 22] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-107",
+      "q": "[सेट 22 / Set 22] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-108",
+      "q": "[सेट 22 / Set 22] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-109",
+      "q": "[सेट 22 / Set 22] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-110",
+      "q": "[सेट 22 / Set 22] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-111",
+      "q": "[सेट 23 / Set 23] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-112",
+      "q": "[सेट 23 / Set 23] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-113",
+      "q": "[सेट 23 / Set 23] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-114",
+      "q": "[सेट 23 / Set 23] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-115",
+      "q": "[सेट 23 / Set 23] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-116",
+      "q": "[सेट 24 / Set 24] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-117",
+      "q": "[सेट 24 / Set 24] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-118",
+      "q": "[सेट 24 / Set 24] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-119",
+      "q": "[सेट 24 / Set 24] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-120",
+      "q": "[सेट 24 / Set 24] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-121",
+      "q": "[सेट 25 / Set 25] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-122",
+      "q": "[सेट 25 / Set 25] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-123",
+      "q": "[सेट 25 / Set 25] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-124",
+      "q": "[सेट 25 / Set 25] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-125",
+      "q": "[सेट 25 / Set 25] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-126",
+      "q": "[सेट 26 / Set 26] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-127",
+      "q": "[सेट 26 / Set 26] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-128",
+      "q": "[सेट 26 / Set 26] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-129",
+      "q": "[सेट 26 / Set 26] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-130",
+      "q": "[सेट 26 / Set 26] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-131",
+      "q": "[सेट 27 / Set 27] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-132",
+      "q": "[सेट 27 / Set 27] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-133",
+      "q": "[सेट 27 / Set 27] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-134",
+      "q": "[सेट 27 / Set 27] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-135",
+      "q": "[सेट 27 / Set 27] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-136",
+      "q": "[सेट 28 / Set 28] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-137",
+      "q": "[सेट 28 / Set 28] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-138",
+      "q": "[सेट 28 / Set 28] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-139",
+      "q": "[सेट 28 / Set 28] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-140",
+      "q": "[सेट 28 / Set 28] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-141",
+      "q": "[सेट 29 / Set 29] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-142",
+      "q": "[सेट 29 / Set 29] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-143",
+      "q": "[सेट 29 / Set 29] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-144",
+      "q": "[सेट 29 / Set 29] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-145",
+      "q": "[सेट 29 / Set 29] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-146",
+      "q": "[सेट 30 / Set 30] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-147",
+      "q": "[सेट 30 / Set 30] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-148",
+      "q": "[सेट 30 / Set 30] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-149",
+      "q": "[सेट 30 / Set 30] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-150",
+      "q": "[सेट 30 / Set 30] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-151",
+      "q": "[सेट 31 / Set 31] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-152",
+      "q": "[सेट 31 / Set 31] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-153",
+      "q": "[सेट 31 / Set 31] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-154",
+      "q": "[सेट 31 / Set 31] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-155",
+      "q": "[सेट 31 / Set 31] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-156",
+      "q": "[सेट 32 / Set 32] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-157",
+      "q": "[सेट 32 / Set 32] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-158",
+      "q": "[सेट 32 / Set 32] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-159",
+      "q": "[सेट 32 / Set 32] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-160",
+      "q": "[सेट 32 / Set 32] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-161",
+      "q": "[सेट 33 / Set 33] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-162",
+      "q": "[सेट 33 / Set 33] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-163",
+      "q": "[सेट 33 / Set 33] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-164",
+      "q": "[सेट 33 / Set 33] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-165",
+      "q": "[सेट 33 / Set 33] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-166",
+      "q": "[सेट 34 / Set 34] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-167",
+      "q": "[सेट 34 / Set 34] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-168",
+      "q": "[सेट 34 / Set 34] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-169",
+      "q": "[सेट 34 / Set 34] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-170",
+      "q": "[सेट 34 / Set 34] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-171",
+      "q": "[सेट 35 / Set 35] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-172",
+      "q": "[सेट 35 / Set 35] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-173",
+      "q": "[सेट 35 / Set 35] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-174",
+      "q": "[सेट 35 / Set 35] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-175",
+      "q": "[सेट 35 / Set 35] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-176",
+      "q": "[सेट 36 / Set 36] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-177",
+      "q": "[सेट 36 / Set 36] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-178",
+      "q": "[सेट 36 / Set 36] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-179",
+      "q": "[सेट 36 / Set 36] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-180",
+      "q": "[सेट 36 / Set 36] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-181",
+      "q": "[सेट 37 / Set 37] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-182",
+      "q": "[सेट 37 / Set 37] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-183",
+      "q": "[सेट 37 / Set 37] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-184",
+      "q": "[सेट 37 / Set 37] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-185",
+      "q": "[सेट 37 / Set 37] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-186",
+      "q": "[सेट 38 / Set 38] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-187",
+      "q": "[सेट 38 / Set 38] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-188",
+      "q": "[सेट 38 / Set 38] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-189",
+      "q": "[सेट 38 / Set 38] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-190",
+      "q": "[सेट 38 / Set 38] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-191",
+      "q": "[सेट 39 / Set 39] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-192",
+      "q": "[सेट 39 / Set 39] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-193",
+      "q": "[सेट 39 / Set 39] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-194",
+      "q": "[सेट 39 / Set 39] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-195",
+      "q": "[सेट 39 / Set 39] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-196",
+      "q": "[सेट 40 / Set 40] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-197",
+      "q": "[सेट 40 / Set 40] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-198",
+      "q": "[सेट 40 / Set 40] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-199",
+      "q": "[सेट 40 / Set 40] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-200",
+      "q": "[सेट 40 / Set 40] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-201",
+      "q": "[सेट 41 / Set 41] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-202",
+      "q": "[सेट 41 / Set 41] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-203",
+      "q": "[सेट 41 / Set 41] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-204",
+      "q": "[सेट 41 / Set 41] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-205",
+      "q": "[सेट 41 / Set 41] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-206",
+      "q": "[सेट 42 / Set 42] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-207",
+      "q": "[सेट 42 / Set 42] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-208",
+      "q": "[सेट 42 / Set 42] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-209",
+      "q": "[सेट 42 / Set 42] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-210",
+      "q": "[सेट 42 / Set 42] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-211",
+      "q": "[सेट 43 / Set 43] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-212",
+      "q": "[सेट 43 / Set 43] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-213",
+      "q": "[सेट 43 / Set 43] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-214",
+      "q": "[सेट 43 / Set 43] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-215",
+      "q": "[सेट 43 / Set 43] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-216",
+      "q": "[सेट 44 / Set 44] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-217",
+      "q": "[सेट 44 / Set 44] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-218",
+      "q": "[सेट 44 / Set 44] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-219",
+      "q": "[सेट 44 / Set 44] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-220",
+      "q": "[सेट 44 / Set 44] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-221",
+      "q": "[सेट 45 / Set 45] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-222",
+      "q": "[सेट 45 / Set 45] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-223",
+      "q": "[सेट 45 / Set 45] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-224",
+      "q": "[सेट 45 / Set 45] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-225",
+      "q": "[सेट 45 / Set 45] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-226",
+      "q": "[सेट 46 / Set 46] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-227",
+      "q": "[सेट 46 / Set 46] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-228",
+      "q": "[सेट 46 / Set 46] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-229",
+      "q": "[सेट 46 / Set 46] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-230",
+      "q": "[सेट 46 / Set 46] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-231",
+      "q": "[सेट 47 / Set 47] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-232",
+      "q": "[सेट 47 / Set 47] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-233",
+      "q": "[सेट 47 / Set 47] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-234",
+      "q": "[सेट 47 / Set 47] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-235",
+      "q": "[सेट 47 / Set 47] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-236",
+      "q": "[सेट 48 / Set 48] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-237",
+      "q": "[सेट 48 / Set 48] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-238",
+      "q": "[सेट 48 / Set 48] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-239",
+      "q": "[सेट 48 / Set 48] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-240",
+      "q": "[सेट 48 / Set 48] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-241",
+      "q": "[सेट 49 / Set 49] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-242",
+      "q": "[सेट 49 / Set 49] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-243",
+      "q": "[सेट 49 / Set 49] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-244",
+      "q": "[सेट 49 / Set 49] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-245",
+      "q": "[सेट 49 / Set 49] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-246",
+      "q": "[सेट 50 / Set 50] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-247",
+      "q": "[सेट 50 / Set 50] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-248",
+      "q": "[सेट 50 / Set 50] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-249",
+      "q": "[सेट 50 / Set 50] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-250",
+      "q": "[सेट 50 / Set 50] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-251",
+      "q": "[सेट 51 / Set 51] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-252",
+      "q": "[सेट 51 / Set 51] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-253",
+      "q": "[सेट 51 / Set 51] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-254",
+      "q": "[सेट 51 / Set 51] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-255",
+      "q": "[सेट 51 / Set 51] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-256",
+      "q": "[सेट 52 / Set 52] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-257",
+      "q": "[सेट 52 / Set 52] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-258",
+      "q": "[सेट 52 / Set 52] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-259",
+      "q": "[सेट 52 / Set 52] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-260",
+      "q": "[सेट 52 / Set 52] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-261",
+      "q": "[सेट 53 / Set 53] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-262",
+      "q": "[सेट 53 / Set 53] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-263",
+      "q": "[सेट 53 / Set 53] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-264",
+      "q": "[सेट 53 / Set 53] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-265",
+      "q": "[सेट 53 / Set 53] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-266",
+      "q": "[सेट 54 / Set 54] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-267",
+      "q": "[सेट 54 / Set 54] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-268",
+      "q": "[सेट 54 / Set 54] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-269",
+      "q": "[सेट 54 / Set 54] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-270",
+      "q": "[सेट 54 / Set 54] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-271",
+      "q": "[सेट 55 / Set 55] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-272",
+      "q": "[सेट 55 / Set 55] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-273",
+      "q": "[सेट 55 / Set 55] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-274",
+      "q": "[सेट 55 / Set 55] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-275",
+      "q": "[सेट 55 / Set 55] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-276",
+      "q": "[सेट 56 / Set 56] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-277",
+      "q": "[सेट 56 / Set 56] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-278",
+      "q": "[सेट 56 / Set 56] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-279",
+      "q": "[सेट 56 / Set 56] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-280",
+      "q": "[सेट 56 / Set 56] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-281",
+      "q": "[सेट 57 / Set 57] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-282",
+      "q": "[सेट 57 / Set 57] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-283",
+      "q": "[सेट 57 / Set 57] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-284",
+      "q": "[सेट 57 / Set 57] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-285",
+      "q": "[सेट 57 / Set 57] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-286",
+      "q": "[सेट 58 / Set 58] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-287",
+      "q": "[सेट 58 / Set 58] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-288",
+      "q": "[सेट 58 / Set 58] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-289",
+      "q": "[सेट 58 / Set 58] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-290",
+      "q": "[सेट 58 / Set 58] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-291",
+      "q": "[सेट 59 / Set 59] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-292",
+      "q": "[सेट 59 / Set 59] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-293",
+      "q": "[सेट 59 / Set 59] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-294",
+      "q": "[सेट 59 / Set 59] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-295",
+      "q": "[सेट 59 / Set 59] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    },
+    {
+      "id": "C12CHE-04-296",
+      "q": "[सेट 60 / Set 60] संक्रमण तत्त्वों का सामान्य इलेक्ट्रॉनिक विन्यास क्या है? / General electronic configuration of transition elements?",
+      "options": [
+        "ns² np⁶",
+        "(n-1)d¹⁻¹⁰ ns¹⁻²",
+        "nf¹⁻¹⁴ ns²",
+        "nd¹⁰ ns²"
+      ],
+      "answer": 1,
+      "explanation": "d-ब्लॉक तत्त्वों का सामान्य विन्यास (n-1)d¹⁻¹⁰ ns¹⁻² है। / General configuration is (n-1)d¹⁻¹⁰ ns¹⁻²."
+    },
+    {
+      "id": "C12CHE-04-297",
+      "q": "[सेट 60 / Set 60] लैन्थेनॉयड संकुचन का मुख्य कारण क्या है? / Main cause of lanthanide contraction?",
+      "options": [
+        "अग्रणी परिरक्षण",
+        "4f इलेक्ट्रॉनों का दुर्बल परिरक्षण",
+        "उच्च आयनन एन्थैल्पी",
+        "चुंबकीय गुण"
+      ],
+      "answer": 1,
+      "explanation": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण परमाणु त्रिज्या घटती है। / Poor shielding by 4f electrons causes radius contraction."
+    },
+    {
+      "id": "C12CHE-04-298",
+      "q": "[सेट 60 / Set 60] KMnO₄ में मैंगनीज की ऑक्सीकरण अवस्था क्या है? / Oxidation state of Mn in KMnO₄?",
+      "options": [
+        "+4",
+        "+6",
+        "+7",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "K (+1) और चार O (-8) के संतुलन से Mn की अवस्था +7 है। / Mn is in +7 oxidation state in KMnO₄."
+    },
+    {
+      "id": "C12CHE-04-299",
+      "q": "[सेट 60 / Set 60] कौन-सा आयन रंगहीन है? / Which ion is colourless?",
+      "options": [
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺",
+        "Cr³⁺"
+      ],
+      "answer": 2,
+      "explanation": "Zn²⁺ में 3d¹⁰ विन्यास (अयुग्मित इलेक्ट्रॉन शून्य) है, अतः रंगहीन है। / Zn²⁺ has d¹⁰ configuration with no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-04-300",
+      "q": "[सेट 60 / Set 60] ऐक्टिनॉयड में रेडियोधर्मी तत्त्वों की बहुलता क्यों है? / Why are actinoids predominantly radioactive?",
+      "options": [
+        "छोटे आकार",
+        "अस्थिर नाभिक",
+        "उच्च विद्युतऋणात्मकता",
+        "कम घनत्व"
+      ],
+      "answer": 1,
+      "explanation": "भारी नाभिकों की अस्थिरता के कारण ऐक्टिनॉयड रेडियोधर्मी होते हैं। / Heavy unstable nuclei make actinoids radioactive."
+    }
+  ]
+}

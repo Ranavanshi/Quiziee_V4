@@ -1,0 +1,3609 @@
+{
+  "chapter": 8,
+  "chapterName": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+  "chapterNameEn": "Aldehydes, Ketones and Carboxylic Acids",
+  "subject": "Chemistry",
+  "totalQuestions": 300,
+  "questions": [
+    {
+      "id": "C12CHE-08-001",
+      "q": "टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-002",
+      "q": "कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-003",
+      "q": "ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-004",
+      "q": "फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-005",
+      "q": "HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-006",
+      "q": "[सेट 2 / Set 2] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-007",
+      "q": "[सेट 2 / Set 2] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-008",
+      "q": "[सेट 2 / Set 2] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-009",
+      "q": "[सेट 2 / Set 2] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-010",
+      "q": "[सेट 2 / Set 2] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-011",
+      "q": "[सेट 3 / Set 3] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-012",
+      "q": "[सेट 3 / Set 3] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-013",
+      "q": "[सेट 3 / Set 3] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-014",
+      "q": "[सेट 3 / Set 3] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-015",
+      "q": "[सेट 3 / Set 3] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-016",
+      "q": "[सेट 4 / Set 4] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-017",
+      "q": "[सेट 4 / Set 4] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-018",
+      "q": "[सेट 4 / Set 4] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-019",
+      "q": "[सेट 4 / Set 4] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-020",
+      "q": "[सेट 4 / Set 4] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-021",
+      "q": "[सेट 5 / Set 5] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-022",
+      "q": "[सेट 5 / Set 5] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-023",
+      "q": "[सेट 5 / Set 5] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-024",
+      "q": "[सेट 5 / Set 5] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-025",
+      "q": "[सेट 5 / Set 5] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-026",
+      "q": "[सेट 6 / Set 6] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-027",
+      "q": "[सेट 6 / Set 6] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-028",
+      "q": "[सेट 6 / Set 6] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-029",
+      "q": "[सेट 6 / Set 6] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-030",
+      "q": "[सेट 6 / Set 6] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-031",
+      "q": "[सेट 7 / Set 7] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-032",
+      "q": "[सेट 7 / Set 7] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-033",
+      "q": "[सेट 7 / Set 7] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-034",
+      "q": "[सेट 7 / Set 7] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-035",
+      "q": "[सेट 7 / Set 7] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-036",
+      "q": "[सेट 8 / Set 8] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-037",
+      "q": "[सेट 8 / Set 8] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-038",
+      "q": "[सेट 8 / Set 8] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-039",
+      "q": "[सेट 8 / Set 8] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-040",
+      "q": "[सेट 8 / Set 8] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-041",
+      "q": "[सेट 9 / Set 9] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-042",
+      "q": "[सेट 9 / Set 9] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-043",
+      "q": "[सेट 9 / Set 9] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-044",
+      "q": "[सेट 9 / Set 9] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-045",
+      "q": "[सेट 9 / Set 9] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-046",
+      "q": "[सेट 10 / Set 10] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-047",
+      "q": "[सेट 10 / Set 10] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-048",
+      "q": "[सेट 10 / Set 10] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-049",
+      "q": "[सेट 10 / Set 10] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-050",
+      "q": "[सेट 10 / Set 10] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-051",
+      "q": "[सेट 11 / Set 11] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-052",
+      "q": "[सेट 11 / Set 11] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-053",
+      "q": "[सेट 11 / Set 11] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-054",
+      "q": "[सेट 11 / Set 11] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-055",
+      "q": "[सेट 11 / Set 11] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-056",
+      "q": "[सेट 12 / Set 12] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-057",
+      "q": "[सेट 12 / Set 12] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-058",
+      "q": "[सेट 12 / Set 12] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-059",
+      "q": "[सेट 12 / Set 12] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-060",
+      "q": "[सेट 12 / Set 12] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-061",
+      "q": "[सेट 13 / Set 13] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-062",
+      "q": "[सेट 13 / Set 13] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-063",
+      "q": "[सेट 13 / Set 13] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-064",
+      "q": "[सेट 13 / Set 13] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-065",
+      "q": "[सेट 13 / Set 13] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-066",
+      "q": "[सेट 14 / Set 14] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-067",
+      "q": "[सेट 14 / Set 14] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-068",
+      "q": "[सेट 14 / Set 14] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-069",
+      "q": "[सेट 14 / Set 14] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-070",
+      "q": "[सेट 14 / Set 14] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-071",
+      "q": "[सेट 15 / Set 15] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-072",
+      "q": "[सेट 15 / Set 15] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-073",
+      "q": "[सेट 15 / Set 15] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-074",
+      "q": "[सेट 15 / Set 15] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-075",
+      "q": "[सेट 15 / Set 15] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-076",
+      "q": "[सेट 16 / Set 16] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-077",
+      "q": "[सेट 16 / Set 16] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-078",
+      "q": "[सेट 16 / Set 16] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-079",
+      "q": "[सेट 16 / Set 16] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-080",
+      "q": "[सेट 16 / Set 16] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-081",
+      "q": "[सेट 17 / Set 17] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-082",
+      "q": "[सेट 17 / Set 17] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-083",
+      "q": "[सेट 17 / Set 17] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-084",
+      "q": "[सेट 17 / Set 17] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-085",
+      "q": "[सेट 17 / Set 17] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-086",
+      "q": "[सेट 18 / Set 18] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-087",
+      "q": "[सेट 18 / Set 18] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-088",
+      "q": "[सेट 18 / Set 18] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-089",
+      "q": "[सेट 18 / Set 18] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-090",
+      "q": "[सेट 18 / Set 18] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-091",
+      "q": "[सेट 19 / Set 19] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-092",
+      "q": "[सेट 19 / Set 19] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-093",
+      "q": "[सेट 19 / Set 19] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-094",
+      "q": "[सेट 19 / Set 19] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-095",
+      "q": "[सेट 19 / Set 19] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-096",
+      "q": "[सेट 20 / Set 20] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-097",
+      "q": "[सेट 20 / Set 20] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-098",
+      "q": "[सेट 20 / Set 20] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-099",
+      "q": "[सेट 20 / Set 20] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-100",
+      "q": "[सेट 20 / Set 20] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-101",
+      "q": "[सेट 21 / Set 21] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-102",
+      "q": "[सेट 21 / Set 21] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-103",
+      "q": "[सेट 21 / Set 21] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-104",
+      "q": "[सेट 21 / Set 21] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-105",
+      "q": "[सेट 21 / Set 21] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-106",
+      "q": "[सेट 22 / Set 22] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-107",
+      "q": "[सेट 22 / Set 22] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-108",
+      "q": "[सेट 22 / Set 22] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-109",
+      "q": "[सेट 22 / Set 22] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-110",
+      "q": "[सेट 22 / Set 22] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-111",
+      "q": "[सेट 23 / Set 23] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-112",
+      "q": "[सेट 23 / Set 23] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-113",
+      "q": "[सेट 23 / Set 23] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-114",
+      "q": "[सेट 23 / Set 23] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-115",
+      "q": "[सेट 23 / Set 23] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-116",
+      "q": "[सेट 24 / Set 24] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-117",
+      "q": "[सेट 24 / Set 24] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-118",
+      "q": "[सेट 24 / Set 24] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-119",
+      "q": "[सेट 24 / Set 24] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-120",
+      "q": "[सेट 24 / Set 24] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-121",
+      "q": "[सेट 25 / Set 25] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-122",
+      "q": "[सेट 25 / Set 25] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-123",
+      "q": "[सेट 25 / Set 25] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-124",
+      "q": "[सेट 25 / Set 25] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-125",
+      "q": "[सेट 25 / Set 25] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-126",
+      "q": "[सेट 26 / Set 26] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-127",
+      "q": "[सेट 26 / Set 26] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-128",
+      "q": "[सेट 26 / Set 26] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-129",
+      "q": "[सेट 26 / Set 26] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-130",
+      "q": "[सेट 26 / Set 26] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-131",
+      "q": "[सेट 27 / Set 27] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-132",
+      "q": "[सेट 27 / Set 27] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-133",
+      "q": "[सेट 27 / Set 27] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-134",
+      "q": "[सेट 27 / Set 27] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-135",
+      "q": "[सेट 27 / Set 27] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-136",
+      "q": "[सेट 28 / Set 28] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-137",
+      "q": "[सेट 28 / Set 28] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-138",
+      "q": "[सेट 28 / Set 28] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-139",
+      "q": "[सेट 28 / Set 28] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-140",
+      "q": "[सेट 28 / Set 28] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-141",
+      "q": "[सेट 29 / Set 29] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-142",
+      "q": "[सेट 29 / Set 29] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-143",
+      "q": "[सेट 29 / Set 29] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-144",
+      "q": "[सेट 29 / Set 29] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-145",
+      "q": "[सेट 29 / Set 29] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-146",
+      "q": "[सेट 30 / Set 30] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-147",
+      "q": "[सेट 30 / Set 30] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-148",
+      "q": "[सेट 30 / Set 30] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-149",
+      "q": "[सेट 30 / Set 30] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-150",
+      "q": "[सेट 30 / Set 30] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-151",
+      "q": "[सेट 31 / Set 31] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-152",
+      "q": "[सेट 31 / Set 31] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-153",
+      "q": "[सेट 31 / Set 31] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-154",
+      "q": "[सेट 31 / Set 31] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-155",
+      "q": "[सेट 31 / Set 31] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-156",
+      "q": "[सेट 32 / Set 32] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-157",
+      "q": "[सेट 32 / Set 32] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-158",
+      "q": "[सेट 32 / Set 32] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-159",
+      "q": "[सेट 32 / Set 32] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-160",
+      "q": "[सेट 32 / Set 32] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-161",
+      "q": "[सेट 33 / Set 33] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-162",
+      "q": "[सेट 33 / Set 33] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-163",
+      "q": "[सेट 33 / Set 33] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-164",
+      "q": "[सेट 33 / Set 33] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-165",
+      "q": "[सेट 33 / Set 33] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-166",
+      "q": "[सेट 34 / Set 34] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-167",
+      "q": "[सेट 34 / Set 34] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-168",
+      "q": "[सेट 34 / Set 34] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-169",
+      "q": "[सेट 34 / Set 34] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-170",
+      "q": "[सेट 34 / Set 34] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-171",
+      "q": "[सेट 35 / Set 35] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-172",
+      "q": "[सेट 35 / Set 35] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-173",
+      "q": "[सेट 35 / Set 35] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-174",
+      "q": "[सेट 35 / Set 35] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-175",
+      "q": "[सेट 35 / Set 35] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-176",
+      "q": "[सेट 36 / Set 36] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-177",
+      "q": "[सेट 36 / Set 36] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-178",
+      "q": "[सेट 36 / Set 36] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-179",
+      "q": "[सेट 36 / Set 36] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-180",
+      "q": "[सेट 36 / Set 36] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-181",
+      "q": "[सेट 37 / Set 37] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-182",
+      "q": "[सेट 37 / Set 37] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-183",
+      "q": "[सेट 37 / Set 37] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-184",
+      "q": "[सेट 37 / Set 37] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-185",
+      "q": "[सेट 37 / Set 37] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-186",
+      "q": "[सेट 38 / Set 38] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-187",
+      "q": "[सेट 38 / Set 38] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-188",
+      "q": "[सेट 38 / Set 38] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-189",
+      "q": "[सेट 38 / Set 38] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-190",
+      "q": "[सेट 38 / Set 38] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-191",
+      "q": "[सेट 39 / Set 39] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-192",
+      "q": "[सेट 39 / Set 39] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-193",
+      "q": "[सेट 39 / Set 39] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-194",
+      "q": "[सेट 39 / Set 39] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-195",
+      "q": "[सेट 39 / Set 39] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-196",
+      "q": "[सेट 40 / Set 40] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-197",
+      "q": "[सेट 40 / Set 40] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-198",
+      "q": "[सेट 40 / Set 40] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-199",
+      "q": "[सेट 40 / Set 40] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-200",
+      "q": "[सेट 40 / Set 40] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-201",
+      "q": "[सेट 41 / Set 41] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-202",
+      "q": "[सेट 41 / Set 41] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-203",
+      "q": "[सेट 41 / Set 41] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-204",
+      "q": "[सेट 41 / Set 41] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-205",
+      "q": "[सेट 41 / Set 41] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-206",
+      "q": "[सेट 42 / Set 42] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-207",
+      "q": "[सेट 42 / Set 42] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-208",
+      "q": "[सेट 42 / Set 42] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-209",
+      "q": "[सेट 42 / Set 42] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-210",
+      "q": "[सेट 42 / Set 42] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-211",
+      "q": "[सेट 43 / Set 43] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-212",
+      "q": "[सेट 43 / Set 43] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-213",
+      "q": "[सेट 43 / Set 43] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-214",
+      "q": "[सेट 43 / Set 43] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-215",
+      "q": "[सेट 43 / Set 43] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-216",
+      "q": "[सेट 44 / Set 44] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-217",
+      "q": "[सेट 44 / Set 44] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-218",
+      "q": "[सेट 44 / Set 44] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-219",
+      "q": "[सेट 44 / Set 44] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-220",
+      "q": "[सेट 44 / Set 44] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-221",
+      "q": "[सेट 45 / Set 45] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-222",
+      "q": "[सेट 45 / Set 45] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-223",
+      "q": "[सेट 45 / Set 45] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-224",
+      "q": "[सेट 45 / Set 45] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-225",
+      "q": "[सेट 45 / Set 45] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-226",
+      "q": "[सेट 46 / Set 46] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-227",
+      "q": "[सेट 46 / Set 46] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-228",
+      "q": "[सेट 46 / Set 46] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-229",
+      "q": "[सेट 46 / Set 46] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-230",
+      "q": "[सेट 46 / Set 46] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-231",
+      "q": "[सेट 47 / Set 47] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-232",
+      "q": "[सेट 47 / Set 47] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-233",
+      "q": "[सेट 47 / Set 47] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-234",
+      "q": "[सेट 47 / Set 47] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-235",
+      "q": "[सेट 47 / Set 47] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-236",
+      "q": "[सेट 48 / Set 48] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-237",
+      "q": "[सेट 48 / Set 48] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-238",
+      "q": "[सेट 48 / Set 48] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-239",
+      "q": "[सेट 48 / Set 48] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-240",
+      "q": "[सेट 48 / Set 48] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-241",
+      "q": "[सेट 49 / Set 49] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-242",
+      "q": "[सेट 49 / Set 49] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-243",
+      "q": "[सेट 49 / Set 49] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-244",
+      "q": "[सेट 49 / Set 49] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-245",
+      "q": "[सेट 49 / Set 49] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-246",
+      "q": "[सेट 50 / Set 50] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-247",
+      "q": "[सेट 50 / Set 50] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-248",
+      "q": "[सेट 50 / Set 50] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-249",
+      "q": "[सेट 50 / Set 50] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-250",
+      "q": "[सेट 50 / Set 50] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-251",
+      "q": "[सेट 51 / Set 51] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-252",
+      "q": "[सेट 51 / Set 51] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-253",
+      "q": "[सेट 51 / Set 51] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-254",
+      "q": "[सेट 51 / Set 51] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-255",
+      "q": "[सेट 51 / Set 51] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-256",
+      "q": "[सेट 52 / Set 52] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-257",
+      "q": "[सेट 52 / Set 52] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-258",
+      "q": "[सेट 52 / Set 52] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-259",
+      "q": "[सेट 52 / Set 52] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-260",
+      "q": "[सेट 52 / Set 52] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-261",
+      "q": "[सेट 53 / Set 53] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-262",
+      "q": "[सेट 53 / Set 53] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-263",
+      "q": "[सेट 53 / Set 53] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-264",
+      "q": "[सेट 53 / Set 53] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-265",
+      "q": "[सेट 53 / Set 53] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-266",
+      "q": "[सेट 54 / Set 54] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-267",
+      "q": "[सेट 54 / Set 54] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-268",
+      "q": "[सेट 54 / Set 54] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-269",
+      "q": "[सेट 54 / Set 54] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-270",
+      "q": "[सेट 54 / Set 54] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-271",
+      "q": "[सेट 55 / Set 55] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-272",
+      "q": "[सेट 55 / Set 55] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-273",
+      "q": "[सेट 55 / Set 55] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-274",
+      "q": "[सेट 55 / Set 55] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-275",
+      "q": "[सेट 55 / Set 55] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-276",
+      "q": "[सेट 56 / Set 56] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-277",
+      "q": "[सेट 56 / Set 56] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-278",
+      "q": "[सेट 56 / Set 56] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-279",
+      "q": "[सेट 56 / Set 56] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-280",
+      "q": "[सेट 56 / Set 56] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-281",
+      "q": "[सेट 57 / Set 57] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-282",
+      "q": "[सेट 57 / Set 57] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-283",
+      "q": "[सेट 57 / Set 57] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-284",
+      "q": "[सेट 57 / Set 57] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-285",
+      "q": "[सेट 57 / Set 57] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-286",
+      "q": "[सेट 58 / Set 58] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-287",
+      "q": "[सेट 58 / Set 58] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-288",
+      "q": "[सेट 58 / Set 58] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-289",
+      "q": "[सेट 58 / Set 58] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-290",
+      "q": "[सेट 58 / Set 58] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-291",
+      "q": "[सेट 59 / Set 59] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-292",
+      "q": "[सेट 59 / Set 59] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-293",
+      "q": "[सेट 59 / Set 59] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-294",
+      "q": "[सेट 59 / Set 59] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-295",
+      "q": "[सेट 59 / Set 59] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    },
+    {
+      "id": "C12CHE-08-296",
+      "q": "[सेट 60 / Set 60] टॉलेन अभिकर्मक क्या है? / What is Tollens' reagent?",
+      "options": [
+        "क्षारीय CuSO₄",
+        "अमोनियामय AgNO₃ विलयन",
+        "FeCl₃ विलयन",
+        "NaHSO₃"
+      ],
+      "answer": 1,
+      "explanation": "अमोनियामय सिल्वर नाइट्रेट को टॉलेन अभिकर्मक कहते हैं। / Ammoniacal silver nitrate solution."
+    },
+    {
+      "id": "C12CHE-08-297",
+      "q": "[सेट 60 / Set 60] कौन-सा यौगिक कैनिज़ारो अभिक्रिया देता है? / Which compound undergoes Cannizzaro reaction?",
+      "options": [
+        "ऐसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (α-H रहित)",
+        "ऐसीटोन",
+        "ब्यूटेनोन"
+      ],
+      "answer": 1,
+      "explanation": "α-हाइड्रोजन रहित ऐल्डिहाइड स्व-ऑक्सीकरण-अपचयन (कैनिज़ारो) देते हैं। / Aldehydes lacking α-H undergo Cannizzaro reaction."
+    },
+    {
+      "id": "C12CHE-08-298",
+      "q": "[सेट 60 / Set 60] ऐल्डोल संघनन के लिए आवश्यक शर्त क्या है? / Essential condition for aldol condensation?",
+      "options": [
+        "बेंज़ीन वलय",
+        "कम से कम एक α-हाइड्रोजन",
+        "कार्बोक्सिल समूह",
+        "हैलोजन परमाणु"
+      ],
+      "answer": 1,
+      "explanation": "ऐल्डोल संघनन हेतु α-हाइड्रोजन परमाणु आवश्यक है। / Requires at least one α-hydrogen."
+    },
+    {
+      "id": "C12CHE-08-299",
+      "q": "[सेट 60 / Set 60] फेलिंग विलयन-A क्या है? / What is Fehling solution A?",
+      "options": [
+        "सोडियम पोटैशियम टार्टरेट",
+        "जलीय कॉपर सल्फेट (CuSO₄)",
+        "सोडियम हाइड्रॉक्साइड",
+        "सिल्वर नाइट्रेट"
+      ],
+      "answer": 1,
+      "explanation": "फेलिंग-A जलीय CuSO₄ और फेलिंग-B क्षारीय सोडियम पोटैशियम टार्टरेट है। / Fehling A is aqueous CuSO₄."
+    },
+    {
+      "id": "C12CHE-08-300",
+      "q": "[सेट 60 / Set 60] HVZ अभिक्रिया किससे संबंधित है? / Hell-Volhard-Zelinsky reaction involves?",
+      "options": [
+        "ऐल्कोहॉल",
+        "α-हैलोजनीकृत कार्बोक्सिलिक अम्ल",
+        "ईथर",
+        "ऐमीन"
+      ],
+      "answer": 1,
+      "explanation": "लाल फॉस्फोरस व X₂ से α-हैलोजनीकृत अम्ल बनते हैं। / Yields α-halo carboxylic acids."
+    }
+  ]
+}

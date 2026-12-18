@@ -1,0 +1,80 @@
+HOW TO ADD QUESTIONS (Class 10 / Class 12 board)
+================================================
+Folders (inside app/src/main/assets/board):
+
+    board/
+      index.json              <- made automatically, never edit by hand
+      class10/
+        maths/     ch01.json  ch02.json  ...
+        science/   ch01.json  ...
+        history/   geography/   civics/   economics/   hindi/   sanskrit/
+      class12/                <- same idea: class12/physics/ch01.json ...
+
+One file = one chapter.  File names must be ch01.json, ch02.json, ch03.json ...
+
+ADD QUESTIONS TO AN EXISTING CHAPTER
+  Open that chapter file and add more items inside "questions".
+
+ADD A NEW CHAPTER
+  1. Copy tools/TEMPLATE_chapter.json to  board/class10/<subject>/chNN.json
+  2. Change "chapterName" (and "subject" if you want a different name in results).
+  3. Write the questions.
+
+ADD A NEW SUBJECT OR CLASS
+  Just make the folder, e.g. board/class10/english/ch01.json  or  board/class12/physics/ch01.json.
+  Class 12 appears automatically for students who choose 12th.
+
+THEN RUN (once, after any change):
+    python3 tools/build_board_index.py
+  It checks every question (4 different options, answer 0-3), gives an id to new
+  questions, and rebuilds board/index.json. If something is wrong it tells you the
+  file and question number and does not touch the index.
+
+QUESTION FORMAT
+  {
+    "q": "हिंदी प्रश्न / English question",
+    "options": ["A", "B", "C", "D"],        <- always exactly 4
+    "answer": 1,                            <- 0 = first option, 1 = second, 2 = third, 3 = fourth
+    "explanation": "optional - shown after the student answers"
+  }
+  "id" is optional (the tool adds it). Do not change an id later - bookmarks and mistakes use it.
+  Board questions are always 1 mark, no negative marking.
+
+AFTER THAT
+  Upload the board/ folder to GitHub (the app reads questions from your GitHub Pages site).
+  New questions need no new APK build; only changes to index.html do.
+
+
+CONVERT A PDF AUTOMATICALLY  (tools/pdf_to_json.py)
+===================================================
+One-time setup:   pip install pymupdf        (or install poppler-utils / pip install pypdf)
+
+PDF with chapter headings ("Chapter 1 : ..." or "अध्याय 1 : ...")  -> one file per chapter:
+    python3 tools/pdf_to_json.py maths.pdf --class 10 --subject maths
+
+PDF that is ONE chapter:
+    python3 tools/pdf_to_json.py ch3.pdf --class 10 --subject science --chapter 3 --name "धातु एवं अधातु"
+
+Look first, write nothing (recommended the first time):
+    ... add  --dry-run
+
+Other options
+    --skip-regex "Which is true about"    drop filler questions whose text matches
+    --replace                             overwrite existing chapter files (default: add new questions only)
+    --heading-regex "REGEX@N"             other heading styles; N shifts the chapter number
+        Hindi example (gadya 1-12, then padya becomes chapters 13-24):
+        --heading-regex '^गद्य\s*(\d+)\s*:\s*(.+)$' --heading-regex '^पद्य\s*(\d+)\s*:\s*(.+)$@12'
+
+What it understands
+  * questions:  Q1.  1.  1)  प्रश्न 1.  प्र. 1.     * options: (A) (a) A) A. (क) - one per line or all on one line
+  * answers:    "Answer: (B)"  "उत्तर: (ख)"  "Ans: B"  "Answer: <option text>"  or an "Answer Key" list at the end (1-A 2-C ...)
+  * "Explanation:" / "व्याख्या:" lines become the explanation
+  * bilingual PDFs ("Q1. English" followed by "प्र. 1. Hindi") are joined as "Hindi / English"
+  * removes "Set 2 -" copies and repeated questions, and page headers/footers
+  * a question with a missing answer, != 4 options, or two equal options is NOT imported and is listed at the end
+
+What it cannot do
+  * It cannot know if a question is factually right - always read the result (the PDFs you sent had wrong
+    authors and wrong answers). Send me the PDF if you want me to check the facts as well.
+  * PDFs with broken fonts lose Hindi/Sanskrit letters (the tool warns "Type 3 fonts"). Use a better PDF.
+  * Scanned/image PDFs have no text; they need OCR first.

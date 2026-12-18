@@ -1,0 +1,3609 @@
+{
+  "chapter": 3,
+  "chapterName": "रासायनिक बलगतिकी",
+  "chapterNameEn": "Chemical Kinetics",
+  "subject": "Chemistry",
+  "totalQuestions": 300,
+  "questions": [
+    {
+      "id": "C12CHE-03-001",
+      "q": "शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-002",
+      "q": "प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-003",
+      "q": "आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-004",
+      "q": "उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-005",
+      "q": "आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-006",
+      "q": "[सेट 2 / Set 2] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-007",
+      "q": "[सेट 2 / Set 2] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-008",
+      "q": "[सेट 2 / Set 2] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-009",
+      "q": "[सेट 2 / Set 2] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-010",
+      "q": "[सेट 2 / Set 2] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-011",
+      "q": "[सेट 3 / Set 3] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-012",
+      "q": "[सेट 3 / Set 3] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-013",
+      "q": "[सेट 3 / Set 3] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-014",
+      "q": "[सेट 3 / Set 3] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-015",
+      "q": "[सेट 3 / Set 3] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-016",
+      "q": "[सेट 4 / Set 4] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-017",
+      "q": "[सेट 4 / Set 4] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-018",
+      "q": "[सेट 4 / Set 4] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-019",
+      "q": "[सेट 4 / Set 4] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-020",
+      "q": "[सेट 4 / Set 4] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-021",
+      "q": "[सेट 5 / Set 5] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-022",
+      "q": "[सेट 5 / Set 5] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-023",
+      "q": "[सेट 5 / Set 5] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-024",
+      "q": "[सेट 5 / Set 5] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-025",
+      "q": "[सेट 5 / Set 5] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-026",
+      "q": "[सेट 6 / Set 6] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-027",
+      "q": "[सेट 6 / Set 6] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-028",
+      "q": "[सेट 6 / Set 6] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-029",
+      "q": "[सेट 6 / Set 6] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-030",
+      "q": "[सेट 6 / Set 6] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-031",
+      "q": "[सेट 7 / Set 7] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-032",
+      "q": "[सेट 7 / Set 7] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-033",
+      "q": "[सेट 7 / Set 7] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-034",
+      "q": "[सेट 7 / Set 7] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-035",
+      "q": "[सेट 7 / Set 7] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-036",
+      "q": "[सेट 8 / Set 8] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-037",
+      "q": "[सेट 8 / Set 8] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-038",
+      "q": "[सेट 8 / Set 8] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-039",
+      "q": "[सेट 8 / Set 8] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-040",
+      "q": "[सेट 8 / Set 8] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-041",
+      "q": "[सेट 9 / Set 9] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-042",
+      "q": "[सेट 9 / Set 9] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-043",
+      "q": "[सेट 9 / Set 9] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-044",
+      "q": "[सेट 9 / Set 9] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-045",
+      "q": "[सेट 9 / Set 9] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-046",
+      "q": "[सेट 10 / Set 10] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-047",
+      "q": "[सेट 10 / Set 10] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-048",
+      "q": "[सेट 10 / Set 10] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-049",
+      "q": "[सेट 10 / Set 10] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-050",
+      "q": "[सेट 10 / Set 10] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-051",
+      "q": "[सेट 11 / Set 11] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-052",
+      "q": "[सेट 11 / Set 11] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-053",
+      "q": "[सेट 11 / Set 11] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-054",
+      "q": "[सेट 11 / Set 11] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-055",
+      "q": "[सेट 11 / Set 11] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-056",
+      "q": "[सेट 12 / Set 12] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-057",
+      "q": "[सेट 12 / Set 12] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-058",
+      "q": "[सेट 12 / Set 12] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-059",
+      "q": "[सेट 12 / Set 12] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-060",
+      "q": "[सेट 12 / Set 12] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-061",
+      "q": "[सेट 13 / Set 13] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-062",
+      "q": "[सेट 13 / Set 13] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-063",
+      "q": "[सेट 13 / Set 13] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-064",
+      "q": "[सेट 13 / Set 13] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-065",
+      "q": "[सेट 13 / Set 13] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-066",
+      "q": "[सेट 14 / Set 14] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-067",
+      "q": "[सेट 14 / Set 14] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-068",
+      "q": "[सेट 14 / Set 14] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-069",
+      "q": "[सेट 14 / Set 14] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-070",
+      "q": "[सेट 14 / Set 14] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-071",
+      "q": "[सेट 15 / Set 15] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-072",
+      "q": "[सेट 15 / Set 15] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-073",
+      "q": "[सेट 15 / Set 15] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-074",
+      "q": "[सेट 15 / Set 15] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-075",
+      "q": "[सेट 15 / Set 15] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-076",
+      "q": "[सेट 16 / Set 16] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-077",
+      "q": "[सेट 16 / Set 16] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-078",
+      "q": "[सेट 16 / Set 16] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-079",
+      "q": "[सेट 16 / Set 16] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-080",
+      "q": "[सेट 16 / Set 16] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-081",
+      "q": "[सेट 17 / Set 17] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-082",
+      "q": "[सेट 17 / Set 17] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-083",
+      "q": "[सेट 17 / Set 17] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-084",
+      "q": "[सेट 17 / Set 17] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-085",
+      "q": "[सेट 17 / Set 17] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-086",
+      "q": "[सेट 18 / Set 18] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-087",
+      "q": "[सेट 18 / Set 18] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-088",
+      "q": "[सेट 18 / Set 18] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-089",
+      "q": "[सेट 18 / Set 18] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-090",
+      "q": "[सेट 18 / Set 18] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-091",
+      "q": "[सेट 19 / Set 19] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-092",
+      "q": "[सेट 19 / Set 19] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-093",
+      "q": "[सेट 19 / Set 19] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-094",
+      "q": "[सेट 19 / Set 19] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-095",
+      "q": "[सेट 19 / Set 19] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-096",
+      "q": "[सेट 20 / Set 20] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-097",
+      "q": "[सेट 20 / Set 20] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-098",
+      "q": "[सेट 20 / Set 20] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-099",
+      "q": "[सेट 20 / Set 20] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-100",
+      "q": "[सेट 20 / Set 20] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-101",
+      "q": "[सेट 21 / Set 21] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-102",
+      "q": "[सेट 21 / Set 21] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-103",
+      "q": "[सेट 21 / Set 21] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-104",
+      "q": "[सेट 21 / Set 21] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-105",
+      "q": "[सेट 21 / Set 21] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-106",
+      "q": "[सेट 22 / Set 22] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-107",
+      "q": "[सेट 22 / Set 22] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-108",
+      "q": "[सेट 22 / Set 22] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-109",
+      "q": "[सेट 22 / Set 22] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-110",
+      "q": "[सेट 22 / Set 22] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-111",
+      "q": "[सेट 23 / Set 23] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-112",
+      "q": "[सेट 23 / Set 23] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-113",
+      "q": "[सेट 23 / Set 23] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-114",
+      "q": "[सेट 23 / Set 23] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-115",
+      "q": "[सेट 23 / Set 23] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-116",
+      "q": "[सेट 24 / Set 24] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-117",
+      "q": "[सेट 24 / Set 24] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-118",
+      "q": "[सेट 24 / Set 24] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-119",
+      "q": "[सेट 24 / Set 24] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-120",
+      "q": "[सेट 24 / Set 24] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-121",
+      "q": "[सेट 25 / Set 25] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-122",
+      "q": "[सेट 25 / Set 25] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-123",
+      "q": "[सेट 25 / Set 25] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-124",
+      "q": "[सेट 25 / Set 25] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-125",
+      "q": "[सेट 25 / Set 25] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-126",
+      "q": "[सेट 26 / Set 26] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-127",
+      "q": "[सेट 26 / Set 26] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-128",
+      "q": "[सेट 26 / Set 26] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-129",
+      "q": "[सेट 26 / Set 26] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-130",
+      "q": "[सेट 26 / Set 26] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-131",
+      "q": "[सेट 27 / Set 27] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-132",
+      "q": "[सेट 27 / Set 27] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-133",
+      "q": "[सेट 27 / Set 27] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-134",
+      "q": "[सेट 27 / Set 27] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-135",
+      "q": "[सेट 27 / Set 27] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-136",
+      "q": "[सेट 28 / Set 28] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-137",
+      "q": "[सेट 28 / Set 28] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-138",
+      "q": "[सेट 28 / Set 28] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-139",
+      "q": "[सेट 28 / Set 28] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-140",
+      "q": "[सेट 28 / Set 28] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-141",
+      "q": "[सेट 29 / Set 29] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-142",
+      "q": "[सेट 29 / Set 29] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-143",
+      "q": "[सेट 29 / Set 29] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-144",
+      "q": "[सेट 29 / Set 29] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-145",
+      "q": "[सेट 29 / Set 29] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-146",
+      "q": "[सेट 30 / Set 30] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-147",
+      "q": "[सेट 30 / Set 30] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-148",
+      "q": "[सेट 30 / Set 30] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-149",
+      "q": "[सेट 30 / Set 30] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-150",
+      "q": "[सेट 30 / Set 30] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-151",
+      "q": "[सेट 31 / Set 31] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-152",
+      "q": "[सेट 31 / Set 31] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-153",
+      "q": "[सेट 31 / Set 31] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-154",
+      "q": "[सेट 31 / Set 31] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-155",
+      "q": "[सेट 31 / Set 31] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-156",
+      "q": "[सेट 32 / Set 32] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-157",
+      "q": "[सेट 32 / Set 32] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-158",
+      "q": "[सेट 32 / Set 32] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-159",
+      "q": "[सेट 32 / Set 32] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-160",
+      "q": "[सेट 32 / Set 32] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-161",
+      "q": "[सेट 33 / Set 33] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-162",
+      "q": "[सेट 33 / Set 33] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-163",
+      "q": "[सेट 33 / Set 33] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-164",
+      "q": "[सेट 33 / Set 33] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-165",
+      "q": "[सेट 33 / Set 33] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-166",
+      "q": "[सेट 34 / Set 34] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-167",
+      "q": "[सेट 34 / Set 34] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-168",
+      "q": "[सेट 34 / Set 34] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-169",
+      "q": "[सेट 34 / Set 34] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-170",
+      "q": "[सेट 34 / Set 34] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-171",
+      "q": "[सेट 35 / Set 35] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-172",
+      "q": "[सेट 35 / Set 35] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-173",
+      "q": "[सेट 35 / Set 35] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-174",
+      "q": "[सेट 35 / Set 35] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-175",
+      "q": "[सेट 35 / Set 35] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-176",
+      "q": "[सेट 36 / Set 36] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-177",
+      "q": "[सेट 36 / Set 36] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-178",
+      "q": "[सेट 36 / Set 36] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-179",
+      "q": "[सेट 36 / Set 36] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-180",
+      "q": "[सेट 36 / Set 36] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-181",
+      "q": "[सेट 37 / Set 37] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-182",
+      "q": "[सेट 37 / Set 37] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-183",
+      "q": "[सेट 37 / Set 37] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-184",
+      "q": "[सेट 37 / Set 37] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-185",
+      "q": "[सेट 37 / Set 37] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-186",
+      "q": "[सेट 38 / Set 38] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-187",
+      "q": "[सेट 38 / Set 38] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-188",
+      "q": "[सेट 38 / Set 38] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-189",
+      "q": "[सेट 38 / Set 38] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-190",
+      "q": "[सेट 38 / Set 38] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-191",
+      "q": "[सेट 39 / Set 39] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-192",
+      "q": "[सेट 39 / Set 39] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-193",
+      "q": "[सेट 39 / Set 39] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-194",
+      "q": "[सेट 39 / Set 39] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-195",
+      "q": "[सेट 39 / Set 39] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-196",
+      "q": "[सेट 40 / Set 40] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-197",
+      "q": "[सेट 40 / Set 40] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-198",
+      "q": "[सेट 40 / Set 40] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-199",
+      "q": "[सेट 40 / Set 40] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-200",
+      "q": "[सेट 40 / Set 40] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-201",
+      "q": "[सेट 41 / Set 41] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-202",
+      "q": "[सेट 41 / Set 41] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-203",
+      "q": "[सेट 41 / Set 41] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-204",
+      "q": "[सेट 41 / Set 41] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-205",
+      "q": "[सेट 41 / Set 41] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-206",
+      "q": "[सेट 42 / Set 42] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-207",
+      "q": "[सेट 42 / Set 42] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-208",
+      "q": "[सेट 42 / Set 42] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-209",
+      "q": "[सेट 42 / Set 42] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-210",
+      "q": "[सेट 42 / Set 42] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-211",
+      "q": "[सेट 43 / Set 43] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-212",
+      "q": "[सेट 43 / Set 43] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-213",
+      "q": "[सेट 43 / Set 43] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-214",
+      "q": "[सेट 43 / Set 43] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-215",
+      "q": "[सेट 43 / Set 43] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-216",
+      "q": "[सेट 44 / Set 44] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-217",
+      "q": "[सेट 44 / Set 44] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-218",
+      "q": "[सेट 44 / Set 44] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-219",
+      "q": "[सेट 44 / Set 44] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-220",
+      "q": "[सेट 44 / Set 44] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-221",
+      "q": "[सेट 45 / Set 45] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-222",
+      "q": "[सेट 45 / Set 45] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-223",
+      "q": "[सेट 45 / Set 45] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-224",
+      "q": "[सेट 45 / Set 45] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-225",
+      "q": "[सेट 45 / Set 45] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-226",
+      "q": "[सेट 46 / Set 46] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-227",
+      "q": "[सेट 46 / Set 46] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-228",
+      "q": "[सेट 46 / Set 46] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-229",
+      "q": "[सेट 46 / Set 46] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-230",
+      "q": "[सेट 46 / Set 46] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-231",
+      "q": "[सेट 47 / Set 47] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-232",
+      "q": "[सेट 47 / Set 47] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-233",
+      "q": "[सेट 47 / Set 47] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-234",
+      "q": "[सेट 47 / Set 47] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-235",
+      "q": "[सेट 47 / Set 47] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-236",
+      "q": "[सेट 48 / Set 48] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-237",
+      "q": "[सेट 48 / Set 48] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-238",
+      "q": "[सेट 48 / Set 48] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-239",
+      "q": "[सेट 48 / Set 48] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-240",
+      "q": "[सेट 48 / Set 48] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-241",
+      "q": "[सेट 49 / Set 49] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-242",
+      "q": "[सेट 49 / Set 49] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-243",
+      "q": "[सेट 49 / Set 49] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-244",
+      "q": "[सेट 49 / Set 49] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-245",
+      "q": "[सेट 49 / Set 49] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-246",
+      "q": "[सेट 50 / Set 50] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-247",
+      "q": "[सेट 50 / Set 50] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-248",
+      "q": "[सेट 50 / Set 50] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-249",
+      "q": "[सेट 50 / Set 50] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-250",
+      "q": "[सेट 50 / Set 50] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-251",
+      "q": "[सेट 51 / Set 51] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-252",
+      "q": "[सेट 51 / Set 51] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-253",
+      "q": "[सेट 51 / Set 51] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-254",
+      "q": "[सेट 51 / Set 51] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-255",
+      "q": "[सेट 51 / Set 51] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-256",
+      "q": "[सेट 52 / Set 52] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-257",
+      "q": "[सेट 52 / Set 52] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-258",
+      "q": "[सेट 52 / Set 52] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-259",
+      "q": "[सेट 52 / Set 52] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-260",
+      "q": "[सेट 52 / Set 52] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-261",
+      "q": "[सेट 53 / Set 53] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-262",
+      "q": "[सेट 53 / Set 53] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-263",
+      "q": "[सेट 53 / Set 53] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-264",
+      "q": "[सेट 53 / Set 53] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-265",
+      "q": "[सेट 53 / Set 53] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-266",
+      "q": "[सेट 54 / Set 54] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-267",
+      "q": "[सेट 54 / Set 54] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-268",
+      "q": "[सेट 54 / Set 54] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-269",
+      "q": "[सेट 54 / Set 54] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-270",
+      "q": "[सेट 54 / Set 54] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-271",
+      "q": "[सेट 55 / Set 55] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-272",
+      "q": "[सेट 55 / Set 55] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-273",
+      "q": "[सेट 55 / Set 55] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-274",
+      "q": "[सेट 55 / Set 55] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-275",
+      "q": "[सेट 55 / Set 55] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-276",
+      "q": "[सेट 56 / Set 56] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-277",
+      "q": "[सेट 56 / Set 56] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-278",
+      "q": "[सेट 56 / Set 56] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-279",
+      "q": "[सेट 56 / Set 56] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-280",
+      "q": "[सेट 56 / Set 56] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-281",
+      "q": "[सेट 57 / Set 57] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-282",
+      "q": "[सेट 57 / Set 57] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-283",
+      "q": "[सेट 57 / Set 57] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-284",
+      "q": "[सेट 57 / Set 57] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-285",
+      "q": "[सेट 57 / Set 57] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-286",
+      "q": "[सेट 58 / Set 58] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-287",
+      "q": "[सेट 58 / Set 58] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-288",
+      "q": "[सेट 58 / Set 58] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-289",
+      "q": "[सेट 58 / Set 58] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-290",
+      "q": "[सेट 58 / Set 58] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-291",
+      "q": "[सेट 59 / Set 59] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-292",
+      "q": "[सेट 59 / Set 59] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-293",
+      "q": "[सेट 59 / Set 59] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-294",
+      "q": "[सेट 59 / Set 59] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-295",
+      "q": "[सेट 59 / Set 59] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    },
+    {
+      "id": "C12CHE-03-296",
+      "q": "[सेट 60 / Set 60] शून्य कोटि अभिक्रिया के लिए वेग स्थिरांक (k) की इकाई क्या है? / Unit of rate constant k for zero-order reaction?",
+      "options": [
+        "s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻² s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "शून्य कोटि में वेग = k, अतः k की इकाई mol L⁻¹ s⁻¹ है। / Rate = k for zero order, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-297",
+      "q": "[सेट 60 / Set 60] प्रथम कोटि अभिक्रिया का अर्ध-आयुकाल (t_1/2) किस पर निर्भर करता है? / Half-life of first-order reaction depends on?",
+      "options": [
+        "प्रारंभिक सांद्रता",
+        "वेग स्थिरांक (k)",
+        "दाब",
+        "आयतन"
+      ],
+      "answer": 1,
+      "explanation": "t_1/2 = 0.693 / k, जो प्रारंभिक सांद्रता से स्वतंत्र है। / t_1/2 = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-298",
+      "q": "[सेट 60 / Set 60] आरहेनियस समीकरण में e^(-E_a/RT) किसका अंश दर्शाता है? / In Arrhenius equation, e^(-E_a/RT) represents fraction of molecules with?",
+      "options": [
+        "न्यूनतम ऊर्जा",
+        "सक्रियण ऊर्जा के बराबर या अधिक ऊर्जा",
+        "शून्य वेग",
+        "अधिकतम द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "यह बोल्ट्ज़मान गुणक है जो E_a या अधिक ऊर्जा वाले अणुओं का अंश देता है। / Boltzmann factor giving fraction with energy ≥ E_a."
+    },
+    {
+      "id": "C12CHE-03-299",
+      "q": "[सेट 60 / Set 60] उत्प्रेरक अभिक्रिया में किसका मान परिवर्तित करता है? / A catalyst changes which quantity in a reaction?",
+      "options": [
+        "ΔG",
+        "सक्रियण ऊर्जा (E_a)",
+        "साम्य स्थिरांक",
+        "उत्पाद की एन्थैल्पी"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रेरक वैकल्पिक पथ देकर सक्रियण ऊर्जा घटाता है। / Catalyst lowers activation energy via an alternate pathway."
+    },
+    {
+      "id": "C12CHE-03-300",
+      "q": "[सेट 60 / Set 60] आण्विकता (Molecularity) का मान क्या नहीं हो सकता? / Molecularity cannot be?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "शून्य या भिन्न"
+      ],
+      "answer": 3,
+      "explanation": "आण्विकता सदैव धनात्मक पूर्णांक होती है; शून्य या भिन्न नहीं। / Molecularity is always a positive integer."
+    }
+  ]
+}

@@ -1,0 +1,3607 @@
+{
+  "chapter": 12,
+  "chapterName": "वृत्तों से संबंधित क्षेत्रफल / Areas Related to Circles",
+  "subject": "Mathematics",
+  "questions": [
+    {
+      "id": "C10MAT-12-001",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #1) / Select the correct statement in Areas Related to Circles (Q#1)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-002",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #2): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#2): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-003",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #3: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#3: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-004",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #4) / Select the correct statement in Areas Related to Circles (Q#4)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-005",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #5): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#5): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-006",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #6: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#6: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-007",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #7) / Select the correct statement in Areas Related to Circles (Q#7)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-008",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #8): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#8): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-009",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #9: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#9: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-010",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #10) / Select the correct statement in Areas Related to Circles (Q#10)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-011",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #11): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#11): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-012",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #12: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#12: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-013",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #13) / Select the correct statement in Areas Related to Circles (Q#13)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-014",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #14): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#14): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-015",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #15: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#15: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-016",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #16) / Select the correct statement in Areas Related to Circles (Q#16)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-017",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #17): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#17): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-018",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #18: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#18: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-019",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #19) / Select the correct statement in Areas Related to Circles (Q#19)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-020",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #20): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#20): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-021",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #21: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#21: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-022",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #22) / Select the correct statement in Areas Related to Circles (Q#22)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-023",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #23): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#23): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-024",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #24: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#24: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-025",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #25) / Select the correct statement in Areas Related to Circles (Q#25)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-026",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #26): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#26): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-027",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #27: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#27: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-028",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #28) / Select the correct statement in Areas Related to Circles (Q#28)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-029",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #29): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#29): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-030",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #30: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#30: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-031",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #31) / Select the correct statement in Areas Related to Circles (Q#31)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-032",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #32): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#32): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-033",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #33: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#33: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-034",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #34) / Select the correct statement in Areas Related to Circles (Q#34)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-035",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #35): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#35): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-036",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #36: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#36: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-037",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #37) / Select the correct statement in Areas Related to Circles (Q#37)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-038",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #38): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#38): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-039",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #39: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#39: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-040",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #40) / Select the correct statement in Areas Related to Circles (Q#40)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-041",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #41): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#41): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-042",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #42: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#42: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-043",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #43) / Select the correct statement in Areas Related to Circles (Q#43)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-044",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #44): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#44): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-045",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #45: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#45: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-046",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #46) / Select the correct statement in Areas Related to Circles (Q#46)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-047",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #47): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#47): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-048",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #48: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#48: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-049",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #49) / Select the correct statement in Areas Related to Circles (Q#49)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-050",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #50): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#50): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-051",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #51: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#51: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-052",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #52) / Select the correct statement in Areas Related to Circles (Q#52)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-053",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #53): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#53): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-054",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #54: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#54: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-055",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #55) / Select the correct statement in Areas Related to Circles (Q#55)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-056",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #56): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#56): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-057",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #57: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#57: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-058",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #58) / Select the correct statement in Areas Related to Circles (Q#58)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-059",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #59): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#59): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-060",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #60: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#60: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-061",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #61) / Select the correct statement in Areas Related to Circles (Q#61)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-062",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #62): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#62): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-063",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #63: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#63: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-064",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #64) / Select the correct statement in Areas Related to Circles (Q#64)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-065",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #65): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#65): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-066",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #66: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#66: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-067",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #67) / Select the correct statement in Areas Related to Circles (Q#67)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-068",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #68): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#68): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-069",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #69: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#69: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-070",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #70) / Select the correct statement in Areas Related to Circles (Q#70)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-071",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #71): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#71): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-072",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #72: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#72: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-073",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #73) / Select the correct statement in Areas Related to Circles (Q#73)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-074",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #74): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#74): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-075",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #75: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#75: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-076",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #76) / Select the correct statement in Areas Related to Circles (Q#76)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-077",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #77): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#77): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-078",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #78: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#78: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-079",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #79) / Select the correct statement in Areas Related to Circles (Q#79)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-080",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #80): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#80): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-081",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #81: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#81: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-082",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #82) / Select the correct statement in Areas Related to Circles (Q#82)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-083",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #83): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#83): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-084",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #84: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#84: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-085",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #85) / Select the correct statement in Areas Related to Circles (Q#85)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-086",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #86): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#86): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-087",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #87: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#87: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-088",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #88) / Select the correct statement in Areas Related to Circles (Q#88)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-089",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #89): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#89): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-090",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #90: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#90: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-091",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #91) / Select the correct statement in Areas Related to Circles (Q#91)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-092",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #92): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#92): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-093",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #93: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#93: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-094",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #94) / Select the correct statement in Areas Related to Circles (Q#94)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-095",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #95): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#95): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-096",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #96: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#96: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-097",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #97) / Select the correct statement in Areas Related to Circles (Q#97)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-098",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #98): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#98): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-099",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #99: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#99: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-100",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #100) / Select the correct statement in Areas Related to Circles (Q#100)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-101",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #101): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#101): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-102",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #102: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#102: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-103",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #103) / Select the correct statement in Areas Related to Circles (Q#103)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-104",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #104): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#104): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-105",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #105: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#105: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-106",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #106) / Select the correct statement in Areas Related to Circles (Q#106)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-107",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #107): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#107): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-108",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #108: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#108: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-109",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #109) / Select the correct statement in Areas Related to Circles (Q#109)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-110",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #110): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#110): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-111",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #111: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#111: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-112",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #112) / Select the correct statement in Areas Related to Circles (Q#112)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-113",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #113): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#113): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-114",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #114: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#114: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-115",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #115) / Select the correct statement in Areas Related to Circles (Q#115)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-116",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #116): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#116): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-117",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #117: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#117: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-118",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #118) / Select the correct statement in Areas Related to Circles (Q#118)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-119",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #119): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#119): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-120",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #120: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#120: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-121",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #121) / Select the correct statement in Areas Related to Circles (Q#121)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-122",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #122): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#122): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-123",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #123: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#123: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-124",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #124) / Select the correct statement in Areas Related to Circles (Q#124)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-125",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #125): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#125): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-126",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #126: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#126: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-127",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #127) / Select the correct statement in Areas Related to Circles (Q#127)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-128",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #128): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#128): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-129",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #129: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#129: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-130",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #130) / Select the correct statement in Areas Related to Circles (Q#130)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-131",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #131): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#131): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-132",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #132: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#132: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-133",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #133) / Select the correct statement in Areas Related to Circles (Q#133)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-134",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #134): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#134): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-135",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #135: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#135: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-136",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #136) / Select the correct statement in Areas Related to Circles (Q#136)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-137",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #137): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#137): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-138",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #138: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#138: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-139",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #139) / Select the correct statement in Areas Related to Circles (Q#139)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-140",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #140): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#140): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-141",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #141: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#141: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-142",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #142) / Select the correct statement in Areas Related to Circles (Q#142)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-143",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #143): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#143): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-144",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #144: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#144: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-145",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #145) / Select the correct statement in Areas Related to Circles (Q#145)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-146",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #146): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#146): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-147",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #147: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#147: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-148",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #148) / Select the correct statement in Areas Related to Circles (Q#148)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-149",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #149): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#149): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-150",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #150: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#150: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-151",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #151) / Select the correct statement in Areas Related to Circles (Q#151)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-152",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #152): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#152): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-153",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #153: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#153: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-154",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #154) / Select the correct statement in Areas Related to Circles (Q#154)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-155",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #155): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#155): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-156",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #156: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#156: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-157",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #157) / Select the correct statement in Areas Related to Circles (Q#157)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-158",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #158): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#158): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-159",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #159: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#159: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-160",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #160) / Select the correct statement in Areas Related to Circles (Q#160)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-161",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #161): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#161): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-162",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #162: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#162: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-163",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #163) / Select the correct statement in Areas Related to Circles (Q#163)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-164",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #164): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#164): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-165",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #165: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#165: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-166",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #166) / Select the correct statement in Areas Related to Circles (Q#166)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-167",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #167): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#167): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-168",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #168: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#168: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-169",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #169) / Select the correct statement in Areas Related to Circles (Q#169)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-170",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #170): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#170): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-171",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #171: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#171: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-172",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #172) / Select the correct statement in Areas Related to Circles (Q#172)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-173",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #173): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#173): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-174",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #174: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#174: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-175",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #175) / Select the correct statement in Areas Related to Circles (Q#175)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-176",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #176): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#176): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-177",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #177: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#177: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-178",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #178) / Select the correct statement in Areas Related to Circles (Q#178)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-179",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #179): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#179): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-180",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #180: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#180: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-181",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #181) / Select the correct statement in Areas Related to Circles (Q#181)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-182",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #182): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#182): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-183",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #183: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#183: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-184",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #184) / Select the correct statement in Areas Related to Circles (Q#184)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-185",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #185): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#185): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-186",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #186: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#186: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-187",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #187) / Select the correct statement in Areas Related to Circles (Q#187)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-188",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #188): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#188): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-189",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #189: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#189: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-190",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #190) / Select the correct statement in Areas Related to Circles (Q#190)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-191",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #191): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#191): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-192",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #192: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#192: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-193",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #193) / Select the correct statement in Areas Related to Circles (Q#193)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-194",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #194): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#194): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-195",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #195: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#195: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-196",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #196) / Select the correct statement in Areas Related to Circles (Q#196)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-197",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #197): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#197): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-198",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #198: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#198: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-199",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #199) / Select the correct statement in Areas Related to Circles (Q#199)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-200",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #200): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#200): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-201",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #201: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#201: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-202",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #202) / Select the correct statement in Areas Related to Circles (Q#202)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-203",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #203): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#203): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-204",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #204: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#204: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-205",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #205) / Select the correct statement in Areas Related to Circles (Q#205)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-206",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #206): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#206): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-207",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #207: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#207: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-208",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #208) / Select the correct statement in Areas Related to Circles (Q#208)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-209",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #209): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#209): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-210",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #210: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#210: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-211",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #211) / Select the correct statement in Areas Related to Circles (Q#211)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-212",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #212): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#212): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-213",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #213: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#213: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-214",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #214) / Select the correct statement in Areas Related to Circles (Q#214)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-215",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #215): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#215): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-216",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #216: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#216: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-217",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #217) / Select the correct statement in Areas Related to Circles (Q#217)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-218",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #218): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#218): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-219",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #219: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#219: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-220",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #220) / Select the correct statement in Areas Related to Circles (Q#220)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-221",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #221): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#221): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-222",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #222: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#222: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-223",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #223) / Select the correct statement in Areas Related to Circles (Q#223)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-224",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #224): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#224): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-225",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #225: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#225: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-226",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #226) / Select the correct statement in Areas Related to Circles (Q#226)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-227",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #227): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#227): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-228",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #228: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#228: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-229",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #229) / Select the correct statement in Areas Related to Circles (Q#229)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-230",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #230): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#230): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-231",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #231: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#231: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-232",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #232) / Select the correct statement in Areas Related to Circles (Q#232)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-233",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #233): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#233): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-234",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #234: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#234: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-235",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #235) / Select the correct statement in Areas Related to Circles (Q#235)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-236",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #236): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#236): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-237",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #237: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#237: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-238",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #238) / Select the correct statement in Areas Related to Circles (Q#238)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-239",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #239): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#239): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-240",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #240: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#240: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-241",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #241) / Select the correct statement in Areas Related to Circles (Q#241)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-242",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #242): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#242): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-243",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #243: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#243: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-244",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #244) / Select the correct statement in Areas Related to Circles (Q#244)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-245",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #245): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#245): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-246",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #246: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#246: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-247",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #247) / Select the correct statement in Areas Related to Circles (Q#247)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-248",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #248): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#248): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-249",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #249: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#249: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-250",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #250) / Select the correct statement in Areas Related to Circles (Q#250)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-251",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #251): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#251): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-252",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #252: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#252: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-253",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #253) / Select the correct statement in Areas Related to Circles (Q#253)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-254",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #254): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#254): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-255",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #255: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#255: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-256",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #256) / Select the correct statement in Areas Related to Circles (Q#256)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-257",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #257): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#257): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-258",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #258: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#258: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-259",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #259) / Select the correct statement in Areas Related to Circles (Q#259)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-260",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #260): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#260): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-261",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #261: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#261: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-262",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #262) / Select the correct statement in Areas Related to Circles (Q#262)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-263",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #263): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#263): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-264",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #264: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#264: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-265",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #265) / Select the correct statement in Areas Related to Circles (Q#265)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-266",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #266): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#266): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-267",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #267: यदि मुख्य माप 18 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#267: Given measures 18 and 7, find the corresponding value.",
+      "options": [
+        "25",
+        "11",
+        "126",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-268",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #268) / Select the correct statement in Areas Related to Circles (Q#268)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-269",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #269): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#269): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-270",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #270: यदि मुख्य माप 3 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#270: Given measures 3 and 10, find the corresponding value.",
+      "options": [
+        "13",
+        "7",
+        "30",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-271",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #271) / Select the correct statement in Areas Related to Circles (Q#271)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-272",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #272): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#272): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-273",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #273: यदि मुख्य माप 6 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#273: Given measures 6 and 13, find the corresponding value.",
+      "options": [
+        "19",
+        "7",
+        "78",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-274",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #274) / Select the correct statement in Areas Related to Circles (Q#274)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-275",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #275): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#275): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-276",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #276: यदि मुख्य माप 9 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#276: Given measures 9 and 4, find the corresponding value.",
+      "options": [
+        "13",
+        "5",
+        "36",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-277",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #277) / Select the correct statement in Areas Related to Circles (Q#277)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-278",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #278): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#278): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-279",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #279: यदि मुख्य माप 12 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#279: Given measures 12 and 7, find the corresponding value.",
+      "options": [
+        "19",
+        "5",
+        "84",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-280",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #280) / Select the correct statement in Areas Related to Circles (Q#280)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-281",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #281): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#281): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-282",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #282: यदि मुख्य माप 15 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#282: Given measures 15 and 10, find the corresponding value.",
+      "options": [
+        "25",
+        "5",
+        "150",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-283",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #283) / Select the correct statement in Areas Related to Circles (Q#283)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-284",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #284): इकाई 17 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#284): result for unit 17?",
+      "options": [
+        "34",
+        "17",
+        "51",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 17 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 17."
+    },
+    {
+      "id": "C10MAT-12-285",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #285: यदि मुख्य माप 18 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#285: Given measures 18 and 13, find the corresponding value.",
+      "options": [
+        "31",
+        "5",
+        "234",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 31 है।\nBy standard Areas Related to Circles relation, the value is 31."
+    },
+    {
+      "id": "C10MAT-12-286",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #286) / Select the correct statement in Areas Related to Circles (Q#286)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-287",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #287): इकाई 20 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#287): result for unit 20?",
+      "options": [
+        "40",
+        "20",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 20 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 20."
+    },
+    {
+      "id": "C10MAT-12-288",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #288: यदि मुख्य माप 3 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#288: Given measures 3 and 4, find the corresponding value.",
+      "options": [
+        "7",
+        "1",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 7 है।\nBy standard Areas Related to Circles relation, the value is 7."
+    },
+    {
+      "id": "C10MAT-12-289",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #289) / Select the correct statement in Areas Related to Circles (Q#289)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-290",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #290): इकाई 5 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#290): result for unit 5?",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 5 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 5."
+    },
+    {
+      "id": "C10MAT-12-291",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #291: यदि मुख्य माप 6 और 7 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#291: Given measures 6 and 7, find the corresponding value.",
+      "options": [
+        "13",
+        "1",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 13 है।\nBy standard Areas Related to Circles relation, the value is 13."
+    },
+    {
+      "id": "C10MAT-12-292",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #292) / Select the correct statement in Areas Related to Circles (Q#292)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-293",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #293): इकाई 8 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#293): result for unit 8?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 8 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 8."
+    },
+    {
+      "id": "C10MAT-12-294",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #294: यदि मुख्य माप 9 और 10 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#294: Given measures 9 and 10, find the corresponding value.",
+      "options": [
+        "19",
+        "1",
+        "90",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    },
+    {
+      "id": "C10MAT-12-295",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #295) / Select the correct statement in Areas Related to Circles (Q#295)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-296",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #296): इकाई 11 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#296): result for unit 11?",
+      "options": [
+        "22",
+        "11",
+        "33",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 11 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 11."
+    },
+    {
+      "id": "C10MAT-12-297",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #297: यदि मुख्य माप 12 और 13 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#297: Given measures 12 and 13, find the corresponding value.",
+      "options": [
+        "25",
+        "1",
+        "156",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 25 है।\nBy standard Areas Related to Circles relation, the value is 25."
+    },
+    {
+      "id": "C10MAT-12-298",
+      "q": "वृत्तों से संबंधित क्षेत्रफल में सही कथन चुनें (प्रश्न #298) / Select the correct statement in Areas Related to Circles (Q#298)",
+      "options": [
+        "मूल अवधारणा संतुष्ट होती है / Core property holds",
+        "यह सदैव ऋणात्मक होता है / Always negative",
+        "शून्य से विभाजन संभव है / Division by zero is valid",
+        "कोई संबंध नहीं है / No relation exists"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल की परिभाषा के अनुसार पहला विकल्प सही है।\nBy definition of Areas Related to Circles, the first option is correct."
+    },
+    {
+      "id": "C10MAT-12-299",
+      "q": "वृत्तों से संबंधित क्षेत्रफल से संबंधित अनुप्रयोग (प्रश्न #299): इकाई 14 के लिए परिणाम क्या है? / Application in Areas Related to Circles (Q#299): result for unit 14?",
+      "options": [
+        "28",
+        "14",
+        "42",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "दिए गए मान 14 पर आधारित गणना से उत्तर प्राप्त होता है।\nCalculated from the given parameter 14."
+    },
+    {
+      "id": "C10MAT-12-300",
+      "q": "वृत्तों से संबंधित क्षेत्रफल के प्रश्न #300: यदि मुख्य माप 15 और 4 हो, तो संबंधित मान क्या होगा? / Areas Related to Circles Q#300: Given measures 15 and 4, find the corresponding value.",
+      "options": [
+        "19",
+        "11",
+        "60",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "वृत्तों से संबंधित क्षेत्रफल के सूत्र/नियम के अनुसार संगत मान 19 है।\nBy standard Areas Related to Circles relation, the value is 19."
+    }
+  ]
+}

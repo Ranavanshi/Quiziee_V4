@@ -1,0 +1,3609 @@
+{
+  "chapter": 9,
+  "chapterName": "ऐमीन",
+  "chapterNameEn": "Amines",
+  "subject": "Chemistry",
+  "totalQuestions": 300,
+  "questions": [
+    {
+      "id": "C12CHE-09-001",
+      "q": "हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-002",
+      "q": "गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-003",
+      "q": "ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-004",
+      "q": "डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-005",
+      "q": "हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-006",
+      "q": "[सेट 2 / Set 2] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-007",
+      "q": "[सेट 2 / Set 2] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-008",
+      "q": "[सेट 2 / Set 2] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-009",
+      "q": "[सेट 2 / Set 2] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-010",
+      "q": "[सेट 2 / Set 2] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-011",
+      "q": "[सेट 3 / Set 3] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-012",
+      "q": "[सेट 3 / Set 3] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-013",
+      "q": "[सेट 3 / Set 3] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-014",
+      "q": "[सेट 3 / Set 3] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-015",
+      "q": "[सेट 3 / Set 3] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-016",
+      "q": "[सेट 4 / Set 4] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-017",
+      "q": "[सेट 4 / Set 4] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-018",
+      "q": "[सेट 4 / Set 4] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-019",
+      "q": "[सेट 4 / Set 4] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-020",
+      "q": "[सेट 4 / Set 4] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-021",
+      "q": "[सेट 5 / Set 5] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-022",
+      "q": "[सेट 5 / Set 5] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-023",
+      "q": "[सेट 5 / Set 5] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-024",
+      "q": "[सेट 5 / Set 5] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-025",
+      "q": "[सेट 5 / Set 5] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-026",
+      "q": "[सेट 6 / Set 6] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-027",
+      "q": "[सेट 6 / Set 6] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-028",
+      "q": "[सेट 6 / Set 6] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-029",
+      "q": "[सेट 6 / Set 6] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-030",
+      "q": "[सेट 6 / Set 6] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-031",
+      "q": "[सेट 7 / Set 7] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-032",
+      "q": "[सेट 7 / Set 7] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-033",
+      "q": "[सेट 7 / Set 7] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-034",
+      "q": "[सेट 7 / Set 7] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-035",
+      "q": "[सेट 7 / Set 7] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-036",
+      "q": "[सेट 8 / Set 8] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-037",
+      "q": "[सेट 8 / Set 8] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-038",
+      "q": "[सेट 8 / Set 8] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-039",
+      "q": "[सेट 8 / Set 8] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-040",
+      "q": "[सेट 8 / Set 8] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-041",
+      "q": "[सेट 9 / Set 9] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-042",
+      "q": "[सेट 9 / Set 9] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-043",
+      "q": "[सेट 9 / Set 9] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-044",
+      "q": "[सेट 9 / Set 9] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-045",
+      "q": "[सेट 9 / Set 9] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-046",
+      "q": "[सेट 10 / Set 10] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-047",
+      "q": "[सेट 10 / Set 10] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-048",
+      "q": "[सेट 10 / Set 10] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-049",
+      "q": "[सेट 10 / Set 10] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-050",
+      "q": "[सेट 10 / Set 10] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-051",
+      "q": "[सेट 11 / Set 11] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-052",
+      "q": "[सेट 11 / Set 11] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-053",
+      "q": "[सेट 11 / Set 11] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-054",
+      "q": "[सेट 11 / Set 11] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-055",
+      "q": "[सेट 11 / Set 11] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-056",
+      "q": "[सेट 12 / Set 12] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-057",
+      "q": "[सेट 12 / Set 12] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-058",
+      "q": "[सेट 12 / Set 12] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-059",
+      "q": "[सेट 12 / Set 12] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-060",
+      "q": "[सेट 12 / Set 12] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-061",
+      "q": "[सेट 13 / Set 13] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-062",
+      "q": "[सेट 13 / Set 13] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-063",
+      "q": "[सेट 13 / Set 13] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-064",
+      "q": "[सेट 13 / Set 13] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-065",
+      "q": "[सेट 13 / Set 13] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-066",
+      "q": "[सेट 14 / Set 14] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-067",
+      "q": "[सेट 14 / Set 14] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-068",
+      "q": "[सेट 14 / Set 14] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-069",
+      "q": "[सेट 14 / Set 14] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-070",
+      "q": "[सेट 14 / Set 14] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-071",
+      "q": "[सेट 15 / Set 15] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-072",
+      "q": "[सेट 15 / Set 15] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-073",
+      "q": "[सेट 15 / Set 15] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-074",
+      "q": "[सेट 15 / Set 15] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-075",
+      "q": "[सेट 15 / Set 15] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-076",
+      "q": "[सेट 16 / Set 16] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-077",
+      "q": "[सेट 16 / Set 16] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-078",
+      "q": "[सेट 16 / Set 16] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-079",
+      "q": "[सेट 16 / Set 16] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-080",
+      "q": "[सेट 16 / Set 16] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-081",
+      "q": "[सेट 17 / Set 17] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-082",
+      "q": "[सेट 17 / Set 17] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-083",
+      "q": "[सेट 17 / Set 17] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-084",
+      "q": "[सेट 17 / Set 17] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-085",
+      "q": "[सेट 17 / Set 17] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-086",
+      "q": "[सेट 18 / Set 18] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-087",
+      "q": "[सेट 18 / Set 18] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-088",
+      "q": "[सेट 18 / Set 18] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-089",
+      "q": "[सेट 18 / Set 18] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-090",
+      "q": "[सेट 18 / Set 18] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-091",
+      "q": "[सेट 19 / Set 19] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-092",
+      "q": "[सेट 19 / Set 19] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-093",
+      "q": "[सेट 19 / Set 19] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-094",
+      "q": "[सेट 19 / Set 19] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-095",
+      "q": "[सेट 19 / Set 19] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-096",
+      "q": "[सेट 20 / Set 20] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-097",
+      "q": "[सेट 20 / Set 20] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-098",
+      "q": "[सेट 20 / Set 20] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-099",
+      "q": "[सेट 20 / Set 20] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-100",
+      "q": "[सेट 20 / Set 20] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-101",
+      "q": "[सेट 21 / Set 21] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-102",
+      "q": "[सेट 21 / Set 21] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-103",
+      "q": "[सेट 21 / Set 21] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-104",
+      "q": "[सेट 21 / Set 21] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-105",
+      "q": "[सेट 21 / Set 21] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-106",
+      "q": "[सेट 22 / Set 22] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-107",
+      "q": "[सेट 22 / Set 22] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-108",
+      "q": "[सेट 22 / Set 22] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-109",
+      "q": "[सेट 22 / Set 22] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-110",
+      "q": "[सेट 22 / Set 22] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-111",
+      "q": "[सेट 23 / Set 23] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-112",
+      "q": "[सेट 23 / Set 23] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-113",
+      "q": "[सेट 23 / Set 23] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-114",
+      "q": "[सेट 23 / Set 23] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-115",
+      "q": "[सेट 23 / Set 23] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-116",
+      "q": "[सेट 24 / Set 24] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-117",
+      "q": "[सेट 24 / Set 24] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-118",
+      "q": "[सेट 24 / Set 24] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-119",
+      "q": "[सेट 24 / Set 24] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-120",
+      "q": "[सेट 24 / Set 24] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-121",
+      "q": "[सेट 25 / Set 25] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-122",
+      "q": "[सेट 25 / Set 25] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-123",
+      "q": "[सेट 25 / Set 25] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-124",
+      "q": "[सेट 25 / Set 25] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-125",
+      "q": "[सेट 25 / Set 25] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-126",
+      "q": "[सेट 26 / Set 26] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-127",
+      "q": "[सेट 26 / Set 26] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-128",
+      "q": "[सेट 26 / Set 26] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-129",
+      "q": "[सेट 26 / Set 26] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-130",
+      "q": "[सेट 26 / Set 26] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-131",
+      "q": "[सेट 27 / Set 27] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-132",
+      "q": "[सेट 27 / Set 27] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-133",
+      "q": "[सेट 27 / Set 27] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-134",
+      "q": "[सेट 27 / Set 27] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-135",
+      "q": "[सेट 27 / Set 27] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-136",
+      "q": "[सेट 28 / Set 28] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-137",
+      "q": "[सेट 28 / Set 28] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-138",
+      "q": "[सेट 28 / Set 28] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-139",
+      "q": "[सेट 28 / Set 28] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-140",
+      "q": "[सेट 28 / Set 28] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-141",
+      "q": "[सेट 29 / Set 29] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-142",
+      "q": "[सेट 29 / Set 29] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-143",
+      "q": "[सेट 29 / Set 29] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-144",
+      "q": "[सेट 29 / Set 29] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-145",
+      "q": "[सेट 29 / Set 29] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-146",
+      "q": "[सेट 30 / Set 30] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-147",
+      "q": "[सेट 30 / Set 30] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-148",
+      "q": "[सेट 30 / Set 30] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-149",
+      "q": "[सेट 30 / Set 30] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-150",
+      "q": "[सेट 30 / Set 30] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-151",
+      "q": "[सेट 31 / Set 31] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-152",
+      "q": "[सेट 31 / Set 31] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-153",
+      "q": "[सेट 31 / Set 31] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-154",
+      "q": "[सेट 31 / Set 31] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-155",
+      "q": "[सेट 31 / Set 31] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-156",
+      "q": "[सेट 32 / Set 32] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-157",
+      "q": "[सेट 32 / Set 32] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-158",
+      "q": "[सेट 32 / Set 32] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-159",
+      "q": "[सेट 32 / Set 32] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-160",
+      "q": "[सेट 32 / Set 32] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-161",
+      "q": "[सेट 33 / Set 33] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-162",
+      "q": "[सेट 33 / Set 33] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-163",
+      "q": "[सेट 33 / Set 33] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-164",
+      "q": "[सेट 33 / Set 33] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-165",
+      "q": "[सेट 33 / Set 33] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-166",
+      "q": "[सेट 34 / Set 34] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-167",
+      "q": "[सेट 34 / Set 34] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-168",
+      "q": "[सेट 34 / Set 34] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-169",
+      "q": "[सेट 34 / Set 34] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-170",
+      "q": "[सेट 34 / Set 34] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-171",
+      "q": "[सेट 35 / Set 35] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-172",
+      "q": "[सेट 35 / Set 35] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-173",
+      "q": "[सेट 35 / Set 35] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-174",
+      "q": "[सेट 35 / Set 35] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-175",
+      "q": "[सेट 35 / Set 35] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-176",
+      "q": "[सेट 36 / Set 36] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-177",
+      "q": "[सेट 36 / Set 36] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-178",
+      "q": "[सेट 36 / Set 36] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-179",
+      "q": "[सेट 36 / Set 36] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-180",
+      "q": "[सेट 36 / Set 36] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-181",
+      "q": "[सेट 37 / Set 37] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-182",
+      "q": "[सेट 37 / Set 37] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-183",
+      "q": "[सेट 37 / Set 37] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-184",
+      "q": "[सेट 37 / Set 37] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-185",
+      "q": "[सेट 37 / Set 37] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-186",
+      "q": "[सेट 38 / Set 38] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-187",
+      "q": "[सेट 38 / Set 38] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-188",
+      "q": "[सेट 38 / Set 38] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-189",
+      "q": "[सेट 38 / Set 38] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-190",
+      "q": "[सेट 38 / Set 38] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-191",
+      "q": "[सेट 39 / Set 39] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-192",
+      "q": "[सेट 39 / Set 39] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-193",
+      "q": "[सेट 39 / Set 39] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-194",
+      "q": "[सेट 39 / Set 39] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-195",
+      "q": "[सेट 39 / Set 39] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-196",
+      "q": "[सेट 40 / Set 40] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-197",
+      "q": "[सेट 40 / Set 40] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-198",
+      "q": "[सेट 40 / Set 40] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-199",
+      "q": "[सेट 40 / Set 40] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-200",
+      "q": "[सेट 40 / Set 40] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-201",
+      "q": "[सेट 41 / Set 41] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-202",
+      "q": "[सेट 41 / Set 41] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-203",
+      "q": "[सेट 41 / Set 41] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-204",
+      "q": "[सेट 41 / Set 41] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-205",
+      "q": "[सेट 41 / Set 41] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-206",
+      "q": "[सेट 42 / Set 42] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-207",
+      "q": "[सेट 42 / Set 42] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-208",
+      "q": "[सेट 42 / Set 42] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-209",
+      "q": "[सेट 42 / Set 42] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-210",
+      "q": "[सेट 42 / Set 42] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-211",
+      "q": "[सेट 43 / Set 43] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-212",
+      "q": "[सेट 43 / Set 43] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-213",
+      "q": "[सेट 43 / Set 43] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-214",
+      "q": "[सेट 43 / Set 43] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-215",
+      "q": "[सेट 43 / Set 43] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-216",
+      "q": "[सेट 44 / Set 44] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-217",
+      "q": "[सेट 44 / Set 44] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-218",
+      "q": "[सेट 44 / Set 44] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-219",
+      "q": "[सेट 44 / Set 44] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-220",
+      "q": "[सेट 44 / Set 44] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-221",
+      "q": "[सेट 45 / Set 45] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-222",
+      "q": "[सेट 45 / Set 45] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-223",
+      "q": "[सेट 45 / Set 45] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-224",
+      "q": "[सेट 45 / Set 45] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-225",
+      "q": "[सेट 45 / Set 45] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-226",
+      "q": "[सेट 46 / Set 46] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-227",
+      "q": "[सेट 46 / Set 46] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-228",
+      "q": "[सेट 46 / Set 46] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-229",
+      "q": "[सेट 46 / Set 46] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-230",
+      "q": "[सेट 46 / Set 46] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-231",
+      "q": "[सेट 47 / Set 47] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-232",
+      "q": "[सेट 47 / Set 47] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-233",
+      "q": "[सेट 47 / Set 47] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-234",
+      "q": "[सेट 47 / Set 47] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-235",
+      "q": "[सेट 47 / Set 47] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-236",
+      "q": "[सेट 48 / Set 48] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-237",
+      "q": "[सेट 48 / Set 48] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-238",
+      "q": "[सेट 48 / Set 48] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-239",
+      "q": "[सेट 48 / Set 48] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-240",
+      "q": "[सेट 48 / Set 48] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-241",
+      "q": "[सेट 49 / Set 49] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-242",
+      "q": "[सेट 49 / Set 49] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-243",
+      "q": "[सेट 49 / Set 49] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-244",
+      "q": "[सेट 49 / Set 49] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-245",
+      "q": "[सेट 49 / Set 49] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-246",
+      "q": "[सेट 50 / Set 50] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-247",
+      "q": "[सेट 50 / Set 50] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-248",
+      "q": "[सेट 50 / Set 50] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-249",
+      "q": "[सेट 50 / Set 50] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-250",
+      "q": "[सेट 50 / Set 50] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-251",
+      "q": "[सेट 51 / Set 51] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-252",
+      "q": "[सेट 51 / Set 51] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-253",
+      "q": "[सेट 51 / Set 51] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-254",
+      "q": "[सेट 51 / Set 51] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-255",
+      "q": "[सेट 51 / Set 51] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-256",
+      "q": "[सेट 52 / Set 52] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-257",
+      "q": "[सेट 52 / Set 52] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-258",
+      "q": "[सेट 52 / Set 52] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-259",
+      "q": "[सेट 52 / Set 52] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-260",
+      "q": "[सेट 52 / Set 52] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-261",
+      "q": "[सेट 53 / Set 53] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-262",
+      "q": "[सेट 53 / Set 53] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-263",
+      "q": "[सेट 53 / Set 53] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-264",
+      "q": "[सेट 53 / Set 53] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-265",
+      "q": "[सेट 53 / Set 53] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-266",
+      "q": "[सेट 54 / Set 54] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-267",
+      "q": "[सेट 54 / Set 54] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-268",
+      "q": "[सेट 54 / Set 54] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-269",
+      "q": "[सेट 54 / Set 54] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-270",
+      "q": "[सेट 54 / Set 54] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-271",
+      "q": "[सेट 55 / Set 55] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-272",
+      "q": "[सेट 55 / Set 55] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-273",
+      "q": "[सेट 55 / Set 55] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-274",
+      "q": "[सेट 55 / Set 55] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-275",
+      "q": "[सेट 55 / Set 55] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-276",
+      "q": "[सेट 56 / Set 56] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-277",
+      "q": "[सेट 56 / Set 56] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-278",
+      "q": "[सेट 56 / Set 56] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-279",
+      "q": "[सेट 56 / Set 56] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-280",
+      "q": "[सेट 56 / Set 56] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-281",
+      "q": "[सेट 57 / Set 57] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-282",
+      "q": "[सेट 57 / Set 57] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-283",
+      "q": "[सेट 57 / Set 57] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-284",
+      "q": "[सेट 57 / Set 57] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-285",
+      "q": "[सेट 57 / Set 57] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-286",
+      "q": "[सेट 58 / Set 58] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-287",
+      "q": "[सेट 58 / Set 58] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-288",
+      "q": "[सेट 58 / Set 58] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-289",
+      "q": "[सेट 58 / Set 58] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-290",
+      "q": "[सेट 58 / Set 58] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-291",
+      "q": "[सेट 59 / Set 59] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-292",
+      "q": "[सेट 59 / Set 59] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-293",
+      "q": "[सेट 59 / Set 59] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-294",
+      "q": "[सेट 59 / Set 59] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-295",
+      "q": "[सेट 59 / Set 59] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    },
+    {
+      "id": "C12CHE-09-296",
+      "q": "[सेट 60 / Set 60] हिंसबर्ग अभिकर्मक का रासायनिक नाम क्या है? / Chemical name of Hinsberg reagent?",
+      "options": [
+        "बेंज़ीन सल्फोनिल क्लोराइड",
+        "टॉलूईन सल्फोनिक अम्ल",
+        "ऐनिलीन हाइड्रोक्लोराइड",
+        "नाइट्रोबेंज़ीन"
+      ],
+      "answer": 1,
+      "explanation": "C₆H₅SO₂Cl को हिंसबर्ग अभिकर्मक कहते हैं। / Benzenesulfonyl chloride (C₆H₅SO₂Cl)."
+    },
+    {
+      "id": "C12CHE-09-297",
+      "q": "[सेट 60 / Set 60] गैब्रियल थैलिमाइड संश्लेषण से कौन-सा ऐमीन नहीं बनता? / Which amine cannot be prepared by Gabriel phthalimide synthesis?",
+      "options": [
+        "मेथिलऐमीन",
+        "एथिलऐमीन",
+        "ऐनिलीन (ऐरोमैटिक ऐमीन)",
+        "ब्यूटिलऐमीन"
+      ],
+      "answer": 2,
+      "explanation": "ऐरिल हैलाइड नाभिकरागी प्रतिस्थापन नहीं देते, अतः ऐनिलीन नहीं बनता। / Aryl halides do not undergo nucleophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-298",
+      "q": "[सेट 60 / Set 60] ऐनिलीन का नाइट्रीकरण करने पर मेटा-उत्पाद भी क्यों बनता है? / Why is meta-product formed during nitration of aniline?",
+      "options": [
+        "अनुनाद के कारण",
+        "अम्लीय माध्यम में ऐनिलिनियम आयन बनने से",
+        "कम ताप के कारण",
+        "उत्प्रेरक के कारण"
+      ],
+      "answer": 1,
+      "explanation": "अम्लीय माध्यम में –NH₃⁺ समूह मेटा-निर्देशक बन जाता है। / Anilinium ion (-NH₃⁺) is meta-directing in acidic medium."
+    },
+    {
+      "id": "C12CHE-09-299",
+      "q": "[सेट 60 / Set 60] डाइऐज़ोटीकरण अभिक्रिया में किसका उपयोग होता है? / Diazotization uses?",
+      "options": [
+        "NaNO₂ + HCl (0–5°C)",
+        "KMnO₄ + H₂SO₄",
+        "LiAlH₄",
+        "Br₂ + KOH"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक ऐरोमैटिक ऐमीन की NaNO₂ + HCl से डाइऐज़ोनियम लवण बनता है। / Forms diazonium salt with NaNO₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-300",
+      "q": "[सेट 60 / Set 60] हॉफमैन ब्रोमामाइड निम्नीकरण में कार्बन की संख्या का क्या होता है? / In Hofmann bromamide degradation, carbon chain?",
+      "options": [
+        "1 बढ़ जाती है",
+        "1 घट जाती है",
+        "समान रहती है",
+        "दोगुनी हो जाती है"
+      ],
+      "answer": 1,
+      "explanation": "ऐमाइड से एक कम कार्बन वाला प्राथमिक ऐमीन प्राप्त होता है। / Yields primary amine with one fewer carbon."
+    }
+  ]
+}

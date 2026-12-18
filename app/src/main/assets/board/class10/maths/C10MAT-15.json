@@ -1,0 +1,3607 @@
+{
+  "chapter": 15,
+  "chapterName": "प्रायिकता / Probability",
+  "subject": "Mathematics",
+  "questions": [
+    {
+      "id": "C10MAT-15-001",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/21",
+        "21/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/21 = 2/21।\nP(E) = favorable/total = 2/21."
+    },
+    {
+      "id": "C10MAT-15-002",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 3 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 3, what is P(E)?",
+      "options": [
+        "3/22",
+        "22/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 3/22 = 3/22।\nP(E) = favorable/total = 3/22."
+    },
+    {
+      "id": "C10MAT-15-003",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 4 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 4, what is P(E)?",
+      "options": [
+        "4/23",
+        "23/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 4/23 = 4/23।\nP(E) = favorable/total = 4/23."
+    },
+    {
+      "id": "C10MAT-15-004",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 5 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 5, what is P(E)?",
+      "options": [
+        "5/24",
+        "24/5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 5/24 = 5/24।\nP(E) = favorable/total = 5/24."
+    },
+    {
+      "id": "C10MAT-15-005",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/25",
+        "25/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/25 = 6/25।\nP(E) = favorable/total = 6/25."
+    },
+    {
+      "id": "C10MAT-15-006",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/26",
+        "26/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/26 = 7/26।\nP(E) = favorable/total = 7/26."
+    },
+    {
+      "id": "C10MAT-15-007",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 8, what is P(E)?",
+      "options": [
+        "8/27",
+        "27/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/27 = 8/27।\nP(E) = favorable/total = 8/27."
+    },
+    {
+      "id": "C10MAT-15-008",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 9 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 9, what is P(E)?",
+      "options": [
+        "9/28",
+        "28/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 9/28 = 9/28।\nP(E) = favorable/total = 9/28."
+    },
+    {
+      "id": "C10MAT-15-009",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 10, what is P(E)?",
+      "options": [
+        "10/29",
+        "29/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/29 = 10/29।\nP(E) = favorable/total = 10/29."
+    },
+    {
+      "id": "C10MAT-15-010",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 11 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 11, what is P(E)?",
+      "options": [
+        "11/30",
+        "30/11",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 11/30 = 11/30।\nP(E) = favorable/total = 11/30."
+    },
+    {
+      "id": "C10MAT-15-011",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-012",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 13 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 13, what is P(E)?",
+      "options": [
+        "13/32",
+        "32/13",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 13/32 = 13/32।\nP(E) = favorable/total = 13/32."
+    },
+    {
+      "id": "C10MAT-15-013",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 14, what is P(E)?",
+      "options": [
+        "14/33",
+        "33/14",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/33 = 14/33।\nP(E) = favorable/total = 14/33."
+    },
+    {
+      "id": "C10MAT-15-014",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 15 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 15, what is P(E)?",
+      "options": [
+        "15/34",
+        "34/15",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 15/34 = 15/34।\nP(E) = favorable/total = 15/34."
+    },
+    {
+      "id": "C10MAT-15-015",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 16, what is P(E)?",
+      "options": [
+        "16/35",
+        "35/16",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/35 = 16/35।\nP(E) = favorable/total = 16/35."
+    },
+    {
+      "id": "C10MAT-15-016",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/36",
+        "36/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/36 = 17/36।\nP(E) = favorable/total = 17/36."
+    },
+    {
+      "id": "C10MAT-15-017",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/37",
+        "37/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/37 = 18/37।\nP(E) = favorable/total = 18/37."
+    },
+    {
+      "id": "C10MAT-15-018",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 19 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 19, what is P(E)?",
+      "options": [
+        "1/2",
+        "2/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 19/38 = 1/2।\nP(E) = favorable/total = 1/2."
+    },
+    {
+      "id": "C10MAT-15-019",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 20 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 20, what is P(E)?",
+      "options": [
+        "20/39",
+        "39/20",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 20/39 = 20/39।\nP(E) = favorable/total = 20/39."
+    },
+    {
+      "id": "C10MAT-15-020",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 21 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 21, what is P(E)?",
+      "options": [
+        "21/40",
+        "40/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 21/40 = 21/40।\nP(E) = favorable/total = 21/40."
+    },
+    {
+      "id": "C10MAT-15-021",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 22, what is P(E)?",
+      "options": [
+        "22/41",
+        "41/22",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/41 = 22/41।\nP(E) = favorable/total = 22/41."
+    },
+    {
+      "id": "C10MAT-15-022",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 23 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 23, what is P(E)?",
+      "options": [
+        "23/42",
+        "42/23",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 23/42 = 23/42।\nP(E) = favorable/total = 23/42."
+    },
+    {
+      "id": "C10MAT-15-023",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/43",
+        "43/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/43 = 24/43।\nP(E) = favorable/total = 24/43."
+    },
+    {
+      "id": "C10MAT-15-024",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 25 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 25, what is P(E)?",
+      "options": [
+        "25/44",
+        "44/25",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 25/44 = 25/44।\nP(E) = favorable/total = 25/44."
+    },
+    {
+      "id": "C10MAT-15-025",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 26 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 26, what is P(E)?",
+      "options": [
+        "26/45",
+        "45/26",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 26/45 = 26/45।\nP(E) = favorable/total = 26/45."
+    },
+    {
+      "id": "C10MAT-15-026",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 27, what is P(E)?",
+      "options": [
+        "27/46",
+        "46/27",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/46 = 27/46।\nP(E) = favorable/total = 27/46."
+    },
+    {
+      "id": "C10MAT-15-027",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 28 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 28, what is P(E)?",
+      "options": [
+        "28/47",
+        "47/28",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 28/47 = 28/47।\nP(E) = favorable/total = 28/47."
+    },
+    {
+      "id": "C10MAT-15-028",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 29 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 29, what is P(E)?",
+      "options": [
+        "29/48",
+        "48/29",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 29/48 = 29/48।\nP(E) = favorable/total = 29/48."
+    },
+    {
+      "id": "C10MAT-15-029",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 30, what is P(E)?",
+      "options": [
+        "30/49",
+        "49/30",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/49 = 30/49।\nP(E) = favorable/total = 30/49."
+    },
+    {
+      "id": "C10MAT-15-030",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 12, what is P(E)?",
+      "options": [
+        "3/5",
+        "5/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/20 = 3/5।\nP(E) = favorable/total = 3/5."
+    },
+    {
+      "id": "C10MAT-15-031",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/7",
+        "7/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/21 = 4/7।\nP(E) = favorable/total = 4/7."
+    },
+    {
+      "id": "C10MAT-15-032",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/11",
+        "11/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/22 = 6/11।\nP(E) = favorable/total = 6/11."
+    },
+    {
+      "id": "C10MAT-15-033",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/23",
+        "23/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/23 = 12/23।\nP(E) = favorable/total = 12/23."
+    },
+    {
+      "id": "C10MAT-15-034",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 12, what is P(E)?",
+      "options": [
+        "1/2",
+        "2/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/24 = 1/2।\nP(E) = favorable/total = 1/2."
+    },
+    {
+      "id": "C10MAT-15-035",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/25",
+        "25/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/25 = 12/25।\nP(E) = favorable/total = 12/25."
+    },
+    {
+      "id": "C10MAT-15-036",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/13",
+        "13/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/26 = 6/13।\nP(E) = favorable/total = 6/13."
+    },
+    {
+      "id": "C10MAT-15-037",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/9",
+        "9/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/27 = 4/9।\nP(E) = favorable/total = 4/9."
+    },
+    {
+      "id": "C10MAT-15-038",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 12, what is P(E)?",
+      "options": [
+        "3/7",
+        "7/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/28 = 3/7।\nP(E) = favorable/total = 3/7."
+    },
+    {
+      "id": "C10MAT-15-039",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/29",
+        "29/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/29 = 12/29।\nP(E) = favorable/total = 12/29."
+    },
+    {
+      "id": "C10MAT-15-040",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 12, what is P(E)?",
+      "options": [
+        "2/5",
+        "5/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/30 = 2/5।\nP(E) = favorable/total = 2/5."
+    },
+    {
+      "id": "C10MAT-15-041",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-042",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 12, what is P(E)?",
+      "options": [
+        "3/8",
+        "8/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/32 = 3/8।\nP(E) = favorable/total = 3/8."
+    },
+    {
+      "id": "C10MAT-15-043",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/11",
+        "11/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/33 = 4/11।\nP(E) = favorable/total = 4/11."
+    },
+    {
+      "id": "C10MAT-15-044",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/17",
+        "17/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/34 = 6/17।\nP(E) = favorable/total = 6/17."
+    },
+    {
+      "id": "C10MAT-15-045",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/35",
+        "35/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/35 = 12/35।\nP(E) = favorable/total = 12/35."
+    },
+    {
+      "id": "C10MAT-15-046",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 12, what is P(E)?",
+      "options": [
+        "1/3",
+        "3/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/36 = 1/3।\nP(E) = favorable/total = 1/3."
+    },
+    {
+      "id": "C10MAT-15-047",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/37",
+        "37/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/37 = 12/37।\nP(E) = favorable/total = 12/37."
+    },
+    {
+      "id": "C10MAT-15-048",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/19",
+        "19/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/38 = 6/19।\nP(E) = favorable/total = 6/19."
+    },
+    {
+      "id": "C10MAT-15-049",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/13",
+        "13/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/39 = 4/13।\nP(E) = favorable/total = 4/13."
+    },
+    {
+      "id": "C10MAT-15-050",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 12, what is P(E)?",
+      "options": [
+        "3/10",
+        "10/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/40 = 3/10।\nP(E) = favorable/total = 3/10."
+    },
+    {
+      "id": "C10MAT-15-051",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/41",
+        "41/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/41 = 12/41।\nP(E) = favorable/total = 12/41."
+    },
+    {
+      "id": "C10MAT-15-052",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 12, what is P(E)?",
+      "options": [
+        "2/7",
+        "7/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/42 = 2/7।\nP(E) = favorable/total = 2/7."
+    },
+    {
+      "id": "C10MAT-15-053",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/43",
+        "43/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/43 = 12/43।\nP(E) = favorable/total = 12/43."
+    },
+    {
+      "id": "C10MAT-15-054",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 12, what is P(E)?",
+      "options": [
+        "3/11",
+        "11/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/44 = 3/11।\nP(E) = favorable/total = 3/11."
+    },
+    {
+      "id": "C10MAT-15-055",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/15",
+        "15/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/45 = 4/15।\nP(E) = favorable/total = 4/15."
+    },
+    {
+      "id": "C10MAT-15-056",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/23",
+        "23/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/46 = 6/23।\nP(E) = favorable/total = 6/23."
+    },
+    {
+      "id": "C10MAT-15-057",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/47",
+        "47/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/47 = 12/47।\nP(E) = favorable/total = 12/47."
+    },
+    {
+      "id": "C10MAT-15-058",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 12, what is P(E)?",
+      "options": [
+        "1/4",
+        "4/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/48 = 1/4।\nP(E) = favorable/total = 1/4."
+    },
+    {
+      "id": "C10MAT-15-059",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/49",
+        "49/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/49 = 12/49।\nP(E) = favorable/total = 12/49."
+    },
+    {
+      "id": "C10MAT-15-060",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 4 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 4, what is P(E)?",
+      "options": [
+        "1/5",
+        "5/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 4/20 = 1/5।\nP(E) = favorable/total = 1/5."
+    },
+    {
+      "id": "C10MAT-15-061",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/21",
+        "21/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/21 = 2/21।\nP(E) = favorable/total = 2/21."
+    },
+    {
+      "id": "C10MAT-15-062",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 21 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 21, what is P(E)?",
+      "options": [
+        "21/22",
+        "22/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 21/22 = 21/22।\nP(E) = favorable/total = 21/22."
+    },
+    {
+      "id": "C10MAT-15-063",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 20 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 20, what is P(E)?",
+      "options": [
+        "20/23",
+        "23/20",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 20/23 = 20/23।\nP(E) = favorable/total = 20/23."
+    },
+    {
+      "id": "C10MAT-15-064",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 19 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 19, what is P(E)?",
+      "options": [
+        "19/24",
+        "24/19",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 19/24 = 19/24।\nP(E) = favorable/total = 19/24."
+    },
+    {
+      "id": "C10MAT-15-065",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/25",
+        "25/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/25 = 18/25।\nP(E) = favorable/total = 18/25."
+    },
+    {
+      "id": "C10MAT-15-066",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/26",
+        "26/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/26 = 17/26।\nP(E) = favorable/total = 17/26."
+    },
+    {
+      "id": "C10MAT-15-067",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 16, what is P(E)?",
+      "options": [
+        "16/27",
+        "27/16",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/27 = 16/27।\nP(E) = favorable/total = 16/27."
+    },
+    {
+      "id": "C10MAT-15-068",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 15 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 15, what is P(E)?",
+      "options": [
+        "15/28",
+        "28/15",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 15/28 = 15/28।\nP(E) = favorable/total = 15/28."
+    },
+    {
+      "id": "C10MAT-15-069",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 14, what is P(E)?",
+      "options": [
+        "14/29",
+        "29/14",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/29 = 14/29।\nP(E) = favorable/total = 14/29."
+    },
+    {
+      "id": "C10MAT-15-070",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 13 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 13, what is P(E)?",
+      "options": [
+        "13/30",
+        "30/13",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 13/30 = 13/30।\nP(E) = favorable/total = 13/30."
+    },
+    {
+      "id": "C10MAT-15-071",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-072",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 11 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 11, what is P(E)?",
+      "options": [
+        "11/32",
+        "32/11",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 11/32 = 11/32।\nP(E) = favorable/total = 11/32."
+    },
+    {
+      "id": "C10MAT-15-073",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 10, what is P(E)?",
+      "options": [
+        "10/33",
+        "33/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/33 = 10/33।\nP(E) = favorable/total = 10/33."
+    },
+    {
+      "id": "C10MAT-15-074",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 9 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 9, what is P(E)?",
+      "options": [
+        "9/34",
+        "34/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 9/34 = 9/34।\nP(E) = favorable/total = 9/34."
+    },
+    {
+      "id": "C10MAT-15-075",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 8, what is P(E)?",
+      "options": [
+        "8/35",
+        "35/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/35 = 8/35।\nP(E) = favorable/total = 8/35."
+    },
+    {
+      "id": "C10MAT-15-076",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/36",
+        "36/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/36 = 7/36।\nP(E) = favorable/total = 7/36."
+    },
+    {
+      "id": "C10MAT-15-077",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/37",
+        "37/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/37 = 6/37।\nP(E) = favorable/total = 6/37."
+    },
+    {
+      "id": "C10MAT-15-078",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 5 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 5, what is P(E)?",
+      "options": [
+        "5/38",
+        "38/5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 5/38 = 5/38।\nP(E) = favorable/total = 5/38."
+    },
+    {
+      "id": "C10MAT-15-079",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 4 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 4, what is P(E)?",
+      "options": [
+        "4/39",
+        "39/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 4/39 = 4/39।\nP(E) = favorable/total = 4/39."
+    },
+    {
+      "id": "C10MAT-15-080",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 3 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 3, what is P(E)?",
+      "options": [
+        "3/40",
+        "40/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 3/40 = 3/40।\nP(E) = favorable/total = 3/40."
+    },
+    {
+      "id": "C10MAT-15-081",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/41",
+        "41/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/41 = 2/41।\nP(E) = favorable/total = 2/41."
+    },
+    {
+      "id": "C10MAT-15-082",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 1 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 1, what is P(E)?",
+      "options": [
+        "1/42",
+        "42/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 1/42 = 1/42।\nP(E) = favorable/total = 1/42."
+    },
+    {
+      "id": "C10MAT-15-083",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 42, what is P(E)?",
+      "options": [
+        "42/43",
+        "43/42",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/43 = 42/43।\nP(E) = favorable/total = 42/43."
+    },
+    {
+      "id": "C10MAT-15-084",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 42, what is P(E)?",
+      "options": [
+        "21/22",
+        "22/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/44 = 21/22।\nP(E) = favorable/total = 21/22."
+    },
+    {
+      "id": "C10MAT-15-085",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 42, what is P(E)?",
+      "options": [
+        "14/15",
+        "15/14",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/45 = 14/15।\nP(E) = favorable/total = 14/15."
+    },
+    {
+      "id": "C10MAT-15-086",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 42, what is P(E)?",
+      "options": [
+        "21/23",
+        "23/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/46 = 21/23।\nP(E) = favorable/total = 21/23."
+    },
+    {
+      "id": "C10MAT-15-087",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 42, what is P(E)?",
+      "options": [
+        "42/47",
+        "47/42",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/47 = 42/47।\nP(E) = favorable/total = 42/47."
+    },
+    {
+      "id": "C10MAT-15-088",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 42, what is P(E)?",
+      "options": [
+        "7/8",
+        "8/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/48 = 7/8।\nP(E) = favorable/total = 7/8."
+    },
+    {
+      "id": "C10MAT-15-089",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 42, what is P(E)?",
+      "options": [
+        "6/7",
+        "7/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/49 = 6/7।\nP(E) = favorable/total = 6/7."
+    },
+    {
+      "id": "C10MAT-15-090",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 15 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 15, what is P(E)?",
+      "options": [
+        "3/4",
+        "4/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 15/20 = 3/4।\nP(E) = favorable/total = 3/4."
+    },
+    {
+      "id": "C10MAT-15-091",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/7",
+        "7/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/21 = 4/7।\nP(E) = favorable/total = 4/7."
+    },
+    {
+      "id": "C10MAT-15-092",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 9 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 9, what is P(E)?",
+      "options": [
+        "9/22",
+        "22/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 9/22 = 9/22।\nP(E) = favorable/total = 9/22."
+    },
+    {
+      "id": "C10MAT-15-093",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/23",
+        "23/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/23 = 6/23।\nP(E) = favorable/total = 6/23."
+    },
+    {
+      "id": "C10MAT-15-094",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 3 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 3, what is P(E)?",
+      "options": [
+        "1/8",
+        "8/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 3/24 = 1/8।\nP(E) = favorable/total = 1/8."
+    },
+    {
+      "id": "C10MAT-15-095",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/25",
+        "25/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/25 = 24/25।\nP(E) = favorable/total = 24/25."
+    },
+    {
+      "id": "C10MAT-15-096",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 22, what is P(E)?",
+      "options": [
+        "11/13",
+        "13/11",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/26 = 11/13।\nP(E) = favorable/total = 11/13."
+    },
+    {
+      "id": "C10MAT-15-097",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 20 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 20, what is P(E)?",
+      "options": [
+        "20/27",
+        "27/20",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 20/27 = 20/27।\nP(E) = favorable/total = 20/27."
+    },
+    {
+      "id": "C10MAT-15-098",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 18, what is P(E)?",
+      "options": [
+        "9/14",
+        "14/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/28 = 9/14।\nP(E) = favorable/total = 9/14."
+    },
+    {
+      "id": "C10MAT-15-099",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 16, what is P(E)?",
+      "options": [
+        "16/29",
+        "29/16",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/29 = 16/29।\nP(E) = favorable/total = 16/29."
+    },
+    {
+      "id": "C10MAT-15-100",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 14, what is P(E)?",
+      "options": [
+        "7/15",
+        "15/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/30 = 7/15।\nP(E) = favorable/total = 7/15."
+    },
+    {
+      "id": "C10MAT-15-101",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-102",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 10, what is P(E)?",
+      "options": [
+        "5/16",
+        "16/5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/32 = 5/16।\nP(E) = favorable/total = 5/16."
+    },
+    {
+      "id": "C10MAT-15-103",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 8, what is P(E)?",
+      "options": [
+        "8/33",
+        "33/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/33 = 8/33।\nP(E) = favorable/total = 8/33."
+    },
+    {
+      "id": "C10MAT-15-104",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 6, what is P(E)?",
+      "options": [
+        "3/17",
+        "17/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/34 = 3/17।\nP(E) = favorable/total = 3/17."
+    },
+    {
+      "id": "C10MAT-15-105",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 4 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 4, what is P(E)?",
+      "options": [
+        "4/35",
+        "35/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 4/35 = 4/35।\nP(E) = favorable/total = 4/35."
+    },
+    {
+      "id": "C10MAT-15-106",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 2, what is P(E)?",
+      "options": [
+        "1/18",
+        "18/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/36 = 1/18।\nP(E) = favorable/total = 1/18."
+    },
+    {
+      "id": "C10MAT-15-107",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 36 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 36, what is P(E)?",
+      "options": [
+        "36/37",
+        "37/36",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 36/37 = 36/37।\nP(E) = favorable/total = 36/37."
+    },
+    {
+      "id": "C10MAT-15-108",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 35 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 35, what is P(E)?",
+      "options": [
+        "35/38",
+        "38/35",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 35/38 = 35/38।\nP(E) = favorable/total = 35/38."
+    },
+    {
+      "id": "C10MAT-15-109",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 34 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 34, what is P(E)?",
+      "options": [
+        "34/39",
+        "39/34",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 34/39 = 34/39।\nP(E) = favorable/total = 34/39."
+    },
+    {
+      "id": "C10MAT-15-110",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 33 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 33, what is P(E)?",
+      "options": [
+        "33/40",
+        "40/33",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 33/40 = 33/40।\nP(E) = favorable/total = 33/40."
+    },
+    {
+      "id": "C10MAT-15-111",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 32 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 32, what is P(E)?",
+      "options": [
+        "32/41",
+        "41/32",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 32/41 = 32/41।\nP(E) = favorable/total = 32/41."
+    },
+    {
+      "id": "C10MAT-15-112",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 31 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 31, what is P(E)?",
+      "options": [
+        "31/42",
+        "42/31",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 31/42 = 31/42।\nP(E) = favorable/total = 31/42."
+    },
+    {
+      "id": "C10MAT-15-113",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 30, what is P(E)?",
+      "options": [
+        "30/43",
+        "43/30",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/43 = 30/43।\nP(E) = favorable/total = 30/43."
+    },
+    {
+      "id": "C10MAT-15-114",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 29 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 29, what is P(E)?",
+      "options": [
+        "29/44",
+        "44/29",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 29/44 = 29/44।\nP(E) = favorable/total = 29/44."
+    },
+    {
+      "id": "C10MAT-15-115",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 28 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 28, what is P(E)?",
+      "options": [
+        "28/45",
+        "45/28",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 28/45 = 28/45।\nP(E) = favorable/total = 28/45."
+    },
+    {
+      "id": "C10MAT-15-116",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 27, what is P(E)?",
+      "options": [
+        "27/46",
+        "46/27",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/46 = 27/46।\nP(E) = favorable/total = 27/46."
+    },
+    {
+      "id": "C10MAT-15-117",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 26 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 26, what is P(E)?",
+      "options": [
+        "26/47",
+        "47/26",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 26/47 = 26/47।\nP(E) = favorable/total = 26/47."
+    },
+    {
+      "id": "C10MAT-15-118",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 25 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 25, what is P(E)?",
+      "options": [
+        "25/48",
+        "48/25",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 25/48 = 25/48।\nP(E) = favorable/total = 25/48."
+    },
+    {
+      "id": "C10MAT-15-119",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/49",
+        "49/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/49 = 24/49।\nP(E) = favorable/total = 24/49."
+    },
+    {
+      "id": "C10MAT-15-120",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/20",
+        "20/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/20 = 7/20।\nP(E) = favorable/total = 7/20."
+    },
+    {
+      "id": "C10MAT-15-121",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/21",
+        "21/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/21 = 2/21।\nP(E) = favorable/total = 2/21."
+    },
+    {
+      "id": "C10MAT-15-122",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 18, what is P(E)?",
+      "options": [
+        "9/11",
+        "11/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/22 = 9/11।\nP(E) = favorable/total = 9/11."
+    },
+    {
+      "id": "C10MAT-15-123",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 14, what is P(E)?",
+      "options": [
+        "14/23",
+        "23/14",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/23 = 14/23।\nP(E) = favorable/total = 14/23."
+    },
+    {
+      "id": "C10MAT-15-124",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 10, what is P(E)?",
+      "options": [
+        "5/12",
+        "12/5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/24 = 5/12।\nP(E) = favorable/total = 5/12."
+    },
+    {
+      "id": "C10MAT-15-125",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/25",
+        "25/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/25 = 6/25।\nP(E) = favorable/total = 6/25."
+    },
+    {
+      "id": "C10MAT-15-126",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 2, what is P(E)?",
+      "options": [
+        "1/13",
+        "13/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/26 = 1/13।\nP(E) = favorable/total = 1/13."
+    },
+    {
+      "id": "C10MAT-15-127",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 24, what is P(E)?",
+      "options": [
+        "8/9",
+        "9/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/27 = 8/9।\nP(E) = favorable/total = 8/9."
+    },
+    {
+      "id": "C10MAT-15-128",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 21 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 21, what is P(E)?",
+      "options": [
+        "3/4",
+        "4/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 21/28 = 3/4।\nP(E) = favorable/total = 3/4."
+    },
+    {
+      "id": "C10MAT-15-129",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/29",
+        "29/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/29 = 18/29।\nP(E) = favorable/total = 18/29."
+    },
+    {
+      "id": "C10MAT-15-130",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 15 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 15, what is P(E)?",
+      "options": [
+        "1/2",
+        "2/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 15/30 = 1/2।\nP(E) = favorable/total = 1/2."
+    },
+    {
+      "id": "C10MAT-15-131",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-132",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 9 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 9, what is P(E)?",
+      "options": [
+        "9/32",
+        "32/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 9/32 = 9/32।\nP(E) = favorable/total = 9/32."
+    },
+    {
+      "id": "C10MAT-15-133",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 6, what is P(E)?",
+      "options": [
+        "2/11",
+        "11/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/33 = 2/11।\nP(E) = favorable/total = 2/11."
+    },
+    {
+      "id": "C10MAT-15-134",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 3 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 3, what is P(E)?",
+      "options": [
+        "3/34",
+        "34/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 3/34 = 3/34।\nP(E) = favorable/total = 3/34."
+    },
+    {
+      "id": "C10MAT-15-135",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 34 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 34, what is P(E)?",
+      "options": [
+        "34/35",
+        "35/34",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 34/35 = 34/35।\nP(E) = favorable/total = 34/35."
+    },
+    {
+      "id": "C10MAT-15-136",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 32 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 32, what is P(E)?",
+      "options": [
+        "8/9",
+        "9/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 32/36 = 8/9।\nP(E) = favorable/total = 8/9."
+    },
+    {
+      "id": "C10MAT-15-137",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 30, what is P(E)?",
+      "options": [
+        "30/37",
+        "37/30",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/37 = 30/37।\nP(E) = favorable/total = 30/37."
+    },
+    {
+      "id": "C10MAT-15-138",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 28 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 28, what is P(E)?",
+      "options": [
+        "14/19",
+        "19/14",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 28/38 = 14/19।\nP(E) = favorable/total = 14/19."
+    },
+    {
+      "id": "C10MAT-15-139",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 26 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 26, what is P(E)?",
+      "options": [
+        "2/3",
+        "3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 26/39 = 2/3।\nP(E) = favorable/total = 2/3."
+    },
+    {
+      "id": "C10MAT-15-140",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 24, what is P(E)?",
+      "options": [
+        "3/5",
+        "5/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/40 = 3/5।\nP(E) = favorable/total = 3/5."
+    },
+    {
+      "id": "C10MAT-15-141",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 22, what is P(E)?",
+      "options": [
+        "22/41",
+        "41/22",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/41 = 22/41।\nP(E) = favorable/total = 22/41."
+    },
+    {
+      "id": "C10MAT-15-142",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 20 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 20, what is P(E)?",
+      "options": [
+        "10/21",
+        "21/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 20/42 = 10/21।\nP(E) = favorable/total = 10/21."
+    },
+    {
+      "id": "C10MAT-15-143",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/43",
+        "43/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/43 = 18/43।\nP(E) = favorable/total = 18/43."
+    },
+    {
+      "id": "C10MAT-15-144",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 16, what is P(E)?",
+      "options": [
+        "4/11",
+        "11/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/44 = 4/11।\nP(E) = favorable/total = 4/11."
+    },
+    {
+      "id": "C10MAT-15-145",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 14, what is P(E)?",
+      "options": [
+        "14/45",
+        "45/14",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/45 = 14/45।\nP(E) = favorable/total = 14/45."
+    },
+    {
+      "id": "C10MAT-15-146",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/23",
+        "23/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/46 = 6/23।\nP(E) = favorable/total = 6/23."
+    },
+    {
+      "id": "C10MAT-15-147",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 10, what is P(E)?",
+      "options": [
+        "10/47",
+        "47/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/47 = 10/47।\nP(E) = favorable/total = 10/47."
+    },
+    {
+      "id": "C10MAT-15-148",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 8, what is P(E)?",
+      "options": [
+        "1/6",
+        "6/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/48 = 1/6।\nP(E) = favorable/total = 1/6."
+    },
+    {
+      "id": "C10MAT-15-149",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/49",
+        "49/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/49 = 6/49।\nP(E) = favorable/total = 6/49."
+    },
+    {
+      "id": "C10MAT-15-150",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 18, what is P(E)?",
+      "options": [
+        "9/10",
+        "10/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/20 = 9/10।\nP(E) = favorable/total = 9/10."
+    },
+    {
+      "id": "C10MAT-15-151",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/7",
+        "7/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/21 = 4/7।\nP(E) = favorable/total = 4/7."
+    },
+    {
+      "id": "C10MAT-15-152",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 6, what is P(E)?",
+      "options": [
+        "3/11",
+        "11/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/22 = 3/11।\nP(E) = favorable/total = 3/11."
+    },
+    {
+      "id": "C10MAT-15-153",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 22, what is P(E)?",
+      "options": [
+        "22/23",
+        "23/22",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/23 = 22/23।\nP(E) = favorable/total = 22/23."
+    },
+    {
+      "id": "C10MAT-15-154",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/24",
+        "24/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/24 = 17/24।\nP(E) = favorable/total = 17/24."
+    },
+    {
+      "id": "C10MAT-15-155",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/25",
+        "25/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/25 = 12/25।\nP(E) = favorable/total = 12/25."
+    },
+    {
+      "id": "C10MAT-15-156",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/26",
+        "26/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/26 = 7/26।\nP(E) = favorable/total = 7/26."
+    },
+    {
+      "id": "C10MAT-15-157",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/27",
+        "27/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/27 = 2/27।\nP(E) = favorable/total = 2/27."
+    },
+    {
+      "id": "C10MAT-15-158",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 24, what is P(E)?",
+      "options": [
+        "6/7",
+        "7/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/28 = 6/7।\nP(E) = favorable/total = 6/7."
+    },
+    {
+      "id": "C10MAT-15-159",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 20 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 20, what is P(E)?",
+      "options": [
+        "20/29",
+        "29/20",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 20/29 = 20/29।\nP(E) = favorable/total = 20/29."
+    },
+    {
+      "id": "C10MAT-15-160",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 16, what is P(E)?",
+      "options": [
+        "8/15",
+        "15/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/30 = 8/15।\nP(E) = favorable/total = 8/15."
+    },
+    {
+      "id": "C10MAT-15-161",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-162",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 8, what is P(E)?",
+      "options": [
+        "1/4",
+        "4/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/32 = 1/4।\nP(E) = favorable/total = 1/4."
+    },
+    {
+      "id": "C10MAT-15-163",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 4 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 4, what is P(E)?",
+      "options": [
+        "4/33",
+        "33/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 4/33 = 4/33।\nP(E) = favorable/total = 4/33."
+    },
+    {
+      "id": "C10MAT-15-164",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 33 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 33, what is P(E)?",
+      "options": [
+        "33/34",
+        "34/33",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 33/34 = 33/34।\nP(E) = favorable/total = 33/34."
+    },
+    {
+      "id": "C10MAT-15-165",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 30, what is P(E)?",
+      "options": [
+        "6/7",
+        "7/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/35 = 6/7।\nP(E) = favorable/total = 6/7."
+    },
+    {
+      "id": "C10MAT-15-166",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 27, what is P(E)?",
+      "options": [
+        "3/4",
+        "4/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/36 = 3/4।\nP(E) = favorable/total = 3/4."
+    },
+    {
+      "id": "C10MAT-15-167",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/37",
+        "37/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/37 = 24/37।\nP(E) = favorable/total = 24/37."
+    },
+    {
+      "id": "C10MAT-15-168",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 21 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 21, what is P(E)?",
+      "options": [
+        "21/38",
+        "38/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 21/38 = 21/38।\nP(E) = favorable/total = 21/38."
+    },
+    {
+      "id": "C10MAT-15-169",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 18, what is P(E)?",
+      "options": [
+        "6/13",
+        "13/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/39 = 6/13।\nP(E) = favorable/total = 6/13."
+    },
+    {
+      "id": "C10MAT-15-170",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 15 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 15, what is P(E)?",
+      "options": [
+        "3/8",
+        "8/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 15/40 = 3/8।\nP(E) = favorable/total = 3/8."
+    },
+    {
+      "id": "C10MAT-15-171",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/41",
+        "41/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/41 = 12/41।\nP(E) = favorable/total = 12/41."
+    },
+    {
+      "id": "C10MAT-15-172",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 9 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 9, what is P(E)?",
+      "options": [
+        "3/14",
+        "14/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 9/42 = 3/14।\nP(E) = favorable/total = 3/14."
+    },
+    {
+      "id": "C10MAT-15-173",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/43",
+        "43/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/43 = 6/43।\nP(E) = favorable/total = 6/43."
+    },
+    {
+      "id": "C10MAT-15-174",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 3 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 3, what is P(E)?",
+      "options": [
+        "3/44",
+        "44/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 3/44 = 3/44।\nP(E) = favorable/total = 3/44."
+    },
+    {
+      "id": "C10MAT-15-175",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 44 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 44, what is P(E)?",
+      "options": [
+        "44/45",
+        "45/44",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 44/45 = 44/45।\nP(E) = favorable/total = 44/45."
+    },
+    {
+      "id": "C10MAT-15-176",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 42, what is P(E)?",
+      "options": [
+        "21/23",
+        "23/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/46 = 21/23।\nP(E) = favorable/total = 21/23."
+    },
+    {
+      "id": "C10MAT-15-177",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 40 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 40, what is P(E)?",
+      "options": [
+        "40/47",
+        "47/40",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 40/47 = 40/47।\nP(E) = favorable/total = 40/47."
+    },
+    {
+      "id": "C10MAT-15-178",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 38 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 38, what is P(E)?",
+      "options": [
+        "19/24",
+        "24/19",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 38/48 = 19/24।\nP(E) = favorable/total = 19/24."
+    },
+    {
+      "id": "C10MAT-15-179",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 36 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 36, what is P(E)?",
+      "options": [
+        "36/49",
+        "49/36",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 36/49 = 36/49।\nP(E) = favorable/total = 36/49."
+    },
+    {
+      "id": "C10MAT-15-180",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 10, what is P(E)?",
+      "options": [
+        "1/2",
+        "2/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/20 = 1/2।\nP(E) = favorable/total = 1/2."
+    },
+    {
+      "id": "C10MAT-15-181",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/21",
+        "21/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/21 = 2/21।\nP(E) = favorable/total = 2/21."
+    },
+    {
+      "id": "C10MAT-15-182",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 15 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 15, what is P(E)?",
+      "options": [
+        "15/22",
+        "22/15",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 15/22 = 15/22।\nP(E) = favorable/total = 15/22."
+    },
+    {
+      "id": "C10MAT-15-183",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 8, what is P(E)?",
+      "options": [
+        "8/23",
+        "23/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/23 = 8/23।\nP(E) = favorable/total = 8/23."
+    },
+    {
+      "id": "C10MAT-15-184",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 1 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 1, what is P(E)?",
+      "options": [
+        "1/24",
+        "24/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 1/24 = 1/24।\nP(E) = favorable/total = 1/24."
+    },
+    {
+      "id": "C10MAT-15-185",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/25",
+        "25/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/25 = 18/25।\nP(E) = favorable/total = 18/25."
+    },
+    {
+      "id": "C10MAT-15-186",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/13",
+        "13/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/26 = 6/13।\nP(E) = favorable/total = 6/13."
+    },
+    {
+      "id": "C10MAT-15-187",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 6, what is P(E)?",
+      "options": [
+        "2/9",
+        "9/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/27 = 2/9।\nP(E) = favorable/total = 2/9."
+    },
+    {
+      "id": "C10MAT-15-188",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 27, what is P(E)?",
+      "options": [
+        "27/28",
+        "28/27",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/28 = 27/28।\nP(E) = favorable/total = 27/28."
+    },
+    {
+      "id": "C10MAT-15-189",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 22, what is P(E)?",
+      "options": [
+        "22/29",
+        "29/22",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/29 = 22/29।\nP(E) = favorable/total = 22/29."
+    },
+    {
+      "id": "C10MAT-15-190",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/30",
+        "30/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/30 = 17/30।\nP(E) = favorable/total = 17/30."
+    },
+    {
+      "id": "C10MAT-15-191",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-192",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/32",
+        "32/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/32 = 7/32।\nP(E) = favorable/total = 7/32."
+    },
+    {
+      "id": "C10MAT-15-193",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/33",
+        "33/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/33 = 2/33।\nP(E) = favorable/total = 2/33."
+    },
+    {
+      "id": "C10MAT-15-194",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 30, what is P(E)?",
+      "options": [
+        "15/17",
+        "17/15",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/34 = 15/17।\nP(E) = favorable/total = 15/17."
+    },
+    {
+      "id": "C10MAT-15-195",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 26 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 26, what is P(E)?",
+      "options": [
+        "26/35",
+        "35/26",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 26/35 = 26/35।\nP(E) = favorable/total = 26/35."
+    },
+    {
+      "id": "C10MAT-15-196",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 22, what is P(E)?",
+      "options": [
+        "11/18",
+        "18/11",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/36 = 11/18।\nP(E) = favorable/total = 11/18."
+    },
+    {
+      "id": "C10MAT-15-197",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/37",
+        "37/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/37 = 18/37।\nP(E) = favorable/total = 18/37."
+    },
+    {
+      "id": "C10MAT-15-198",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 14, what is P(E)?",
+      "options": [
+        "7/19",
+        "19/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/38 = 7/19।\nP(E) = favorable/total = 7/19."
+    },
+    {
+      "id": "C10MAT-15-199",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 10, what is P(E)?",
+      "options": [
+        "10/39",
+        "39/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/39 = 10/39।\nP(E) = favorable/total = 10/39."
+    },
+    {
+      "id": "C10MAT-15-200",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 6, what is P(E)?",
+      "options": [
+        "3/20",
+        "20/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/40 = 3/20।\nP(E) = favorable/total = 3/20."
+    },
+    {
+      "id": "C10MAT-15-201",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/41",
+        "41/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/41 = 2/41।\nP(E) = favorable/total = 2/41."
+    },
+    {
+      "id": "C10MAT-15-202",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 39 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 39, what is P(E)?",
+      "options": [
+        "13/14",
+        "14/13",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 39/42 = 13/14।\nP(E) = favorable/total = 13/14."
+    },
+    {
+      "id": "C10MAT-15-203",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 36 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 36, what is P(E)?",
+      "options": [
+        "36/43",
+        "43/36",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 36/43 = 36/43।\nP(E) = favorable/total = 36/43."
+    },
+    {
+      "id": "C10MAT-15-204",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 33 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 33, what is P(E)?",
+      "options": [
+        "3/4",
+        "4/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 33/44 = 3/4।\nP(E) = favorable/total = 3/4."
+    },
+    {
+      "id": "C10MAT-15-205",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 30, what is P(E)?",
+      "options": [
+        "2/3",
+        "3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/45 = 2/3।\nP(E) = favorable/total = 2/3."
+    },
+    {
+      "id": "C10MAT-15-206",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 27, what is P(E)?",
+      "options": [
+        "27/46",
+        "46/27",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/46 = 27/46।\nP(E) = favorable/total = 27/46."
+    },
+    {
+      "id": "C10MAT-15-207",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/47",
+        "47/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/47 = 24/47।\nP(E) = favorable/total = 24/47."
+    },
+    {
+      "id": "C10MAT-15-208",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 21 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 21, what is P(E)?",
+      "options": [
+        "7/16",
+        "16/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 21/48 = 7/16।\nP(E) = favorable/total = 7/16."
+    },
+    {
+      "id": "C10MAT-15-209",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/49",
+        "49/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/49 = 18/49।\nP(E) = favorable/total = 18/49."
+    },
+    {
+      "id": "C10MAT-15-210",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 2, what is P(E)?",
+      "options": [
+        "1/10",
+        "10/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/20 = 1/10।\nP(E) = favorable/total = 1/10."
+    },
+    {
+      "id": "C10MAT-15-211",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/7",
+        "7/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/21 = 4/7।\nP(E) = favorable/total = 4/7."
+    },
+    {
+      "id": "C10MAT-15-212",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 3 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 3, what is P(E)?",
+      "options": [
+        "3/22",
+        "22/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 3/22 = 3/22।\nP(E) = favorable/total = 3/22."
+    },
+    {
+      "id": "C10MAT-15-213",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 16, what is P(E)?",
+      "options": [
+        "16/23",
+        "23/16",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/23 = 16/23।\nP(E) = favorable/total = 16/23."
+    },
+    {
+      "id": "C10MAT-15-214",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 8, what is P(E)?",
+      "options": [
+        "1/3",
+        "3/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/24 = 1/3।\nP(E) = favorable/total = 1/3."
+    },
+    {
+      "id": "C10MAT-15-215",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/25",
+        "25/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/25 = 24/25।\nP(E) = favorable/total = 24/25."
+    },
+    {
+      "id": "C10MAT-15-216",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/26",
+        "26/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/26 = 17/26।\nP(E) = favorable/total = 17/26."
+    },
+    {
+      "id": "C10MAT-15-217",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 10, what is P(E)?",
+      "options": [
+        "10/27",
+        "27/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/27 = 10/27।\nP(E) = favorable/total = 10/27."
+    },
+    {
+      "id": "C10MAT-15-218",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 3 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 3, what is P(E)?",
+      "options": [
+        "3/28",
+        "28/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 3/28 = 3/28।\nP(E) = favorable/total = 3/28."
+    },
+    {
+      "id": "C10MAT-15-219",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/29",
+        "29/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/29 = 24/29।\nP(E) = favorable/total = 24/29."
+    },
+    {
+      "id": "C10MAT-15-220",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 18, what is P(E)?",
+      "options": [
+        "3/5",
+        "5/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/30 = 3/5।\nP(E) = favorable/total = 3/5."
+    },
+    {
+      "id": "C10MAT-15-221",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-222",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 6, what is P(E)?",
+      "options": [
+        "3/16",
+        "16/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/32 = 3/16।\nP(E) = favorable/total = 3/16."
+    },
+    {
+      "id": "C10MAT-15-223",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 32 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 32, what is P(E)?",
+      "options": [
+        "32/33",
+        "33/32",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 32/33 = 32/33।\nP(E) = favorable/total = 32/33."
+    },
+    {
+      "id": "C10MAT-15-224",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 27, what is P(E)?",
+      "options": [
+        "27/34",
+        "34/27",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/34 = 27/34।\nP(E) = favorable/total = 27/34."
+    },
+    {
+      "id": "C10MAT-15-225",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 22, what is P(E)?",
+      "options": [
+        "22/35",
+        "35/22",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/35 = 22/35।\nP(E) = favorable/total = 22/35."
+    },
+    {
+      "id": "C10MAT-15-226",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/36",
+        "36/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/36 = 17/36।\nP(E) = favorable/total = 17/36."
+    },
+    {
+      "id": "C10MAT-15-227",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/37",
+        "37/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/37 = 12/37।\nP(E) = favorable/total = 12/37."
+    },
+    {
+      "id": "C10MAT-15-228",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/38",
+        "38/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/38 = 7/38।\nP(E) = favorable/total = 7/38."
+    },
+    {
+      "id": "C10MAT-15-229",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/39",
+        "39/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/39 = 2/39।\nP(E) = favorable/total = 2/39."
+    },
+    {
+      "id": "C10MAT-15-230",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 36 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 36, what is P(E)?",
+      "options": [
+        "9/10",
+        "10/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 36/40 = 9/10।\nP(E) = favorable/total = 9/10."
+    },
+    {
+      "id": "C10MAT-15-231",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 32 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 32, what is P(E)?",
+      "options": [
+        "32/41",
+        "41/32",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 32/41 = 32/41।\nP(E) = favorable/total = 32/41."
+    },
+    {
+      "id": "C10MAT-15-232",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 28 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 28, what is P(E)?",
+      "options": [
+        "2/3",
+        "3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 28/42 = 2/3।\nP(E) = favorable/total = 2/3."
+    },
+    {
+      "id": "C10MAT-15-233",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 24, what is P(E)?",
+      "options": [
+        "24/43",
+        "43/24",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/43 = 24/43।\nP(E) = favorable/total = 24/43."
+    },
+    {
+      "id": "C10MAT-15-234",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 20 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 20, what is P(E)?",
+      "options": [
+        "5/11",
+        "11/5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 20/44 = 5/11।\nP(E) = favorable/total = 5/11."
+    },
+    {
+      "id": "C10MAT-15-235",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 16, what is P(E)?",
+      "options": [
+        "16/45",
+        "45/16",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/45 = 16/45।\nP(E) = favorable/total = 16/45."
+    },
+    {
+      "id": "C10MAT-15-236",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/23",
+        "23/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/46 = 6/23।\nP(E) = favorable/total = 6/23."
+    },
+    {
+      "id": "C10MAT-15-237",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 8 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 8, what is P(E)?",
+      "options": [
+        "8/47",
+        "47/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 8/47 = 8/47।\nP(E) = favorable/total = 8/47."
+    },
+    {
+      "id": "C10MAT-15-238",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 4 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 4, what is P(E)?",
+      "options": [
+        "1/12",
+        "12/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 4/48 = 1/12।\nP(E) = favorable/total = 1/12."
+    },
+    {
+      "id": "C10MAT-15-239",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 48 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 48, what is P(E)?",
+      "options": [
+        "48/49",
+        "49/48",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 48/49 = 48/49।\nP(E) = favorable/total = 48/49."
+    },
+    {
+      "id": "C10MAT-15-240",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 13 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 13, what is P(E)?",
+      "options": [
+        "13/20",
+        "20/13",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 13/20 = 13/20।\nP(E) = favorable/total = 13/20."
+    },
+    {
+      "id": "C10MAT-15-241",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/21",
+        "21/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/21 = 2/21।\nP(E) = favorable/total = 2/21."
+    },
+    {
+      "id": "C10MAT-15-242",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 12, what is P(E)?",
+      "options": [
+        "6/11",
+        "11/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/22 = 6/11।\nP(E) = favorable/total = 6/11."
+    },
+    {
+      "id": "C10MAT-15-243",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/23",
+        "23/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/23 = 2/23।\nP(E) = favorable/total = 2/23."
+    },
+    {
+      "id": "C10MAT-15-244",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 15 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 15, what is P(E)?",
+      "options": [
+        "5/8",
+        "8/5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 15/24 = 5/8।\nP(E) = favorable/total = 5/8."
+    },
+    {
+      "id": "C10MAT-15-245",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/25",
+        "25/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/25 = 6/25।\nP(E) = favorable/total = 6/25."
+    },
+    {
+      "id": "C10MAT-15-246",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 22, what is P(E)?",
+      "options": [
+        "11/13",
+        "13/11",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/26 = 11/13।\nP(E) = favorable/total = 11/13."
+    },
+    {
+      "id": "C10MAT-15-247",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 14, what is P(E)?",
+      "options": [
+        "14/27",
+        "27/14",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/27 = 14/27।\nP(E) = favorable/total = 14/27."
+    },
+    {
+      "id": "C10MAT-15-248",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 6, what is P(E)?",
+      "options": [
+        "3/14",
+        "14/3",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/28 = 3/14।\nP(E) = favorable/total = 3/14."
+    },
+    {
+      "id": "C10MAT-15-249",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 26 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 26, what is P(E)?",
+      "options": [
+        "26/29",
+        "29/26",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 26/29 = 26/29।\nP(E) = favorable/total = 26/29."
+    },
+    {
+      "id": "C10MAT-15-250",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 19 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 19, what is P(E)?",
+      "options": [
+        "19/30",
+        "30/19",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 19/30 = 19/30।\nP(E) = favorable/total = 19/30."
+    },
+    {
+      "id": "C10MAT-15-251",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-252",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 5 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 5, what is P(E)?",
+      "options": [
+        "5/32",
+        "32/5",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 5/32 = 5/32।\nP(E) = favorable/total = 5/32."
+    },
+    {
+      "id": "C10MAT-15-253",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 30, what is P(E)?",
+      "options": [
+        "10/11",
+        "11/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/33 = 10/11।\nP(E) = favorable/total = 10/11."
+    },
+    {
+      "id": "C10MAT-15-254",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 24, what is P(E)?",
+      "options": [
+        "12/17",
+        "17/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/34 = 12/17।\nP(E) = favorable/total = 12/17."
+    },
+    {
+      "id": "C10MAT-15-255",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 18, what is P(E)?",
+      "options": [
+        "18/35",
+        "35/18",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/35 = 18/35।\nP(E) = favorable/total = 18/35."
+    },
+    {
+      "id": "C10MAT-15-256",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 12, what is P(E)?",
+      "options": [
+        "1/3",
+        "3/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/36 = 1/3।\nP(E) = favorable/total = 1/3."
+    },
+    {
+      "id": "C10MAT-15-257",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 6, what is P(E)?",
+      "options": [
+        "6/37",
+        "37/6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/37 = 6/37।\nP(E) = favorable/total = 6/37."
+    },
+    {
+      "id": "C10MAT-15-258",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 37 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 37, what is P(E)?",
+      "options": [
+        "37/38",
+        "38/37",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 37/38 = 37/38।\nP(E) = favorable/total = 37/38."
+    },
+    {
+      "id": "C10MAT-15-259",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 32 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 32, what is P(E)?",
+      "options": [
+        "32/39",
+        "39/32",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 32/39 = 32/39।\nP(E) = favorable/total = 32/39."
+    },
+    {
+      "id": "C10MAT-15-260",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 27, what is P(E)?",
+      "options": [
+        "27/40",
+        "40/27",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/40 = 27/40।\nP(E) = favorable/total = 27/40."
+    },
+    {
+      "id": "C10MAT-15-261",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 22, what is P(E)?",
+      "options": [
+        "22/41",
+        "41/22",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/41 = 22/41।\nP(E) = favorable/total = 22/41."
+    },
+    {
+      "id": "C10MAT-15-262",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/42",
+        "42/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/42 = 17/42।\nP(E) = favorable/total = 17/42."
+    },
+    {
+      "id": "C10MAT-15-263",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/43",
+        "43/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/43 = 12/43।\nP(E) = favorable/total = 12/43."
+    },
+    {
+      "id": "C10MAT-15-264",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/44",
+        "44/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/44 = 7/44।\nP(E) = favorable/total = 7/44."
+    },
+    {
+      "id": "C10MAT-15-265",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 2, what is P(E)?",
+      "options": [
+        "2/45",
+        "45/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/45 = 2/45।\nP(E) = favorable/total = 2/45."
+    },
+    {
+      "id": "C10MAT-15-266",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 42, what is P(E)?",
+      "options": [
+        "21/23",
+        "23/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/46 = 21/23।\nP(E) = favorable/total = 21/23."
+    },
+    {
+      "id": "C10MAT-15-267",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 38 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 38, what is P(E)?",
+      "options": [
+        "38/47",
+        "47/38",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 38/47 = 38/47।\nP(E) = favorable/total = 38/47."
+    },
+    {
+      "id": "C10MAT-15-268",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 34 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 34, what is P(E)?",
+      "options": [
+        "17/24",
+        "24/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 34/48 = 17/24।\nP(E) = favorable/total = 17/24."
+    },
+    {
+      "id": "C10MAT-15-269",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 30, what is P(E)?",
+      "options": [
+        "30/49",
+        "49/30",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/49 = 30/49।\nP(E) = favorable/total = 30/49."
+    },
+    {
+      "id": "C10MAT-15-270",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 5 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 5, what is P(E)?",
+      "options": [
+        "1/4",
+        "4/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 5/20 = 1/4।\nP(E) = favorable/total = 1/4."
+    },
+    {
+      "id": "C10MAT-15-271",
+      "q": "यदि कुल संभावित परिणाम 21 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 21 and favorable = 12, what is P(E)?",
+      "options": [
+        "4/7",
+        "7/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/21 = 4/7।\nP(E) = favorable/total = 4/7."
+    },
+    {
+      "id": "C10MAT-15-272",
+      "q": "यदि कुल संभावित परिणाम 22 और अनुकूल परिणाम 21 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 22 and favorable = 21, what is P(E)?",
+      "options": [
+        "21/22",
+        "22/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 21/22 = 21/22।\nP(E) = favorable/total = 21/22."
+    },
+    {
+      "id": "C10MAT-15-273",
+      "q": "यदि कुल संभावित परिणाम 23 और अनुकूल परिणाम 10 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 23 and favorable = 10, what is P(E)?",
+      "options": [
+        "10/23",
+        "23/10",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 10/23 = 10/23।\nP(E) = favorable/total = 10/23."
+    },
+    {
+      "id": "C10MAT-15-274",
+      "q": "यदि कुल संभावित परिणाम 24 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 24 and favorable = 22, what is P(E)?",
+      "options": [
+        "11/12",
+        "12/11",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/24 = 11/12।\nP(E) = favorable/total = 11/12."
+    },
+    {
+      "id": "C10MAT-15-275",
+      "q": "यदि कुल संभावित परिणाम 25 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 25 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/25",
+        "25/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/25 = 12/25।\nP(E) = favorable/total = 12/25."
+    },
+    {
+      "id": "C10MAT-15-276",
+      "q": "यदि कुल संभावित परिणाम 26 और अनुकूल परिणाम 2 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 26 and favorable = 2, what is P(E)?",
+      "options": [
+        "1/13",
+        "13/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 2/26 = 1/13।\nP(E) = favorable/total = 1/13."
+    },
+    {
+      "id": "C10MAT-15-277",
+      "q": "यदि कुल संभावित परिणाम 27 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 27 and favorable = 18, what is P(E)?",
+      "options": [
+        "2/3",
+        "3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/27 = 2/3।\nP(E) = favorable/total = 2/3."
+    },
+    {
+      "id": "C10MAT-15-278",
+      "q": "यदि कुल संभावित परिणाम 28 और अनुकूल परिणाम 9 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 28 and favorable = 9, what is P(E)?",
+      "options": [
+        "9/28",
+        "28/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 9/28 = 9/28।\nP(E) = favorable/total = 9/28."
+    },
+    {
+      "id": "C10MAT-15-279",
+      "q": "यदि कुल संभावित परिणाम 29 और अनुकूल परिणाम 28 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 29 and favorable = 28, what is P(E)?",
+      "options": [
+        "28/29",
+        "29/28",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 28/29 = 28/29।\nP(E) = favorable/total = 28/29."
+    },
+    {
+      "id": "C10MAT-15-280",
+      "q": "यदि कुल संभावित परिणाम 30 और अनुकूल परिणाम 20 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 30 and favorable = 20, what is P(E)?",
+      "options": [
+        "2/3",
+        "3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 20/30 = 2/3।\nP(E) = favorable/total = 2/3."
+    },
+    {
+      "id": "C10MAT-15-281",
+      "q": "यदि कुल संभावित परिणाम 31 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 31 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/31",
+        "31/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/31 = 12/31।\nP(E) = favorable/total = 12/31."
+    },
+    {
+      "id": "C10MAT-15-282",
+      "q": "यदि कुल संभावित परिणाम 32 और अनुकूल परिणाम 4 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 32 and favorable = 4, what is P(E)?",
+      "options": [
+        "1/8",
+        "8/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 4/32 = 1/8।\nP(E) = favorable/total = 1/8."
+    },
+    {
+      "id": "C10MAT-15-283",
+      "q": "यदि कुल संभावित परिणाम 33 और अनुकूल परिणाम 28 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 33 and favorable = 28, what is P(E)?",
+      "options": [
+        "28/33",
+        "33/28",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 28/33 = 28/33।\nP(E) = favorable/total = 28/33."
+    },
+    {
+      "id": "C10MAT-15-284",
+      "q": "यदि कुल संभावित परिणाम 34 और अनुकूल परिणाम 21 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 34 and favorable = 21, what is P(E)?",
+      "options": [
+        "21/34",
+        "34/21",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 21/34 = 21/34।\nP(E) = favorable/total = 21/34."
+    },
+    {
+      "id": "C10MAT-15-285",
+      "q": "यदि कुल संभावित परिणाम 35 और अनुकूल परिणाम 14 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 35 and favorable = 14, what is P(E)?",
+      "options": [
+        "2/5",
+        "5/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 14/35 = 2/5।\nP(E) = favorable/total = 2/5."
+    },
+    {
+      "id": "C10MAT-15-286",
+      "q": "यदि कुल संभावित परिणाम 36 और अनुकूल परिणाम 7 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 36 and favorable = 7, what is P(E)?",
+      "options": [
+        "7/36",
+        "36/7",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 7/36 = 7/36।\nP(E) = favorable/total = 7/36."
+    },
+    {
+      "id": "C10MAT-15-287",
+      "q": "यदि कुल संभावित परिणाम 37 और अनुकूल परिणाम 36 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 37 and favorable = 36, what is P(E)?",
+      "options": [
+        "36/37",
+        "37/36",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 36/37 = 36/37।\nP(E) = favorable/total = 36/37."
+    },
+    {
+      "id": "C10MAT-15-288",
+      "q": "यदि कुल संभावित परिणाम 38 और अनुकूल परिणाम 30 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 38 and favorable = 30, what is P(E)?",
+      "options": [
+        "15/19",
+        "19/15",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 30/38 = 15/19।\nP(E) = favorable/total = 15/19."
+    },
+    {
+      "id": "C10MAT-15-289",
+      "q": "यदि कुल संभावित परिणाम 39 और अनुकूल परिणाम 24 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 39 and favorable = 24, what is P(E)?",
+      "options": [
+        "8/13",
+        "13/8",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 24/39 = 8/13।\nP(E) = favorable/total = 8/13."
+    },
+    {
+      "id": "C10MAT-15-290",
+      "q": "यदि कुल संभावित परिणाम 40 और अनुकूल परिणाम 18 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 40 and favorable = 18, what is P(E)?",
+      "options": [
+        "9/20",
+        "20/9",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 18/40 = 9/20।\nP(E) = favorable/total = 9/20."
+    },
+    {
+      "id": "C10MAT-15-291",
+      "q": "यदि कुल संभावित परिणाम 41 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 41 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/41",
+        "41/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/41 = 12/41।\nP(E) = favorable/total = 12/41."
+    },
+    {
+      "id": "C10MAT-15-292",
+      "q": "यदि कुल संभावित परिणाम 42 और अनुकूल परिणाम 6 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 42 and favorable = 6, what is P(E)?",
+      "options": [
+        "1/7",
+        "7/1",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 6/42 = 1/7।\nP(E) = favorable/total = 1/7."
+    },
+    {
+      "id": "C10MAT-15-293",
+      "q": "यदि कुल संभावित परिणाम 43 और अनुकूल परिणाम 42 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 43 and favorable = 42, what is P(E)?",
+      "options": [
+        "42/43",
+        "43/42",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 42/43 = 42/43।\nP(E) = favorable/total = 42/43."
+    },
+    {
+      "id": "C10MAT-15-294",
+      "q": "यदि कुल संभावित परिणाम 44 और अनुकूल परिणाम 37 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 44 and favorable = 37, what is P(E)?",
+      "options": [
+        "37/44",
+        "44/37",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 37/44 = 37/44।\nP(E) = favorable/total = 37/44."
+    },
+    {
+      "id": "C10MAT-15-295",
+      "q": "यदि कुल संभावित परिणाम 45 और अनुकूल परिणाम 32 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 45 and favorable = 32, what is P(E)?",
+      "options": [
+        "32/45",
+        "45/32",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 32/45 = 32/45।\nP(E) = favorable/total = 32/45."
+    },
+    {
+      "id": "C10MAT-15-296",
+      "q": "यदि कुल संभावित परिणाम 46 और अनुकूल परिणाम 27 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 46 and favorable = 27, what is P(E)?",
+      "options": [
+        "27/46",
+        "46/27",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 27/46 = 27/46।\nP(E) = favorable/total = 27/46."
+    },
+    {
+      "id": "C10MAT-15-297",
+      "q": "यदि कुल संभावित परिणाम 47 और अनुकूल परिणाम 22 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 47 and favorable = 22, what is P(E)?",
+      "options": [
+        "22/47",
+        "47/22",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 22/47 = 22/47।\nP(E) = favorable/total = 22/47."
+    },
+    {
+      "id": "C10MAT-15-298",
+      "q": "यदि कुल संभावित परिणाम 48 और अनुकूल परिणाम 17 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 48 and favorable = 17, what is P(E)?",
+      "options": [
+        "17/48",
+        "48/17",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 17/48 = 17/48।\nP(E) = favorable/total = 17/48."
+    },
+    {
+      "id": "C10MAT-15-299",
+      "q": "यदि कुल संभावित परिणाम 49 और अनुकूल परिणाम 12 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 49 and favorable = 12, what is P(E)?",
+      "options": [
+        "12/49",
+        "49/12",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 12/49 = 12/49।\nP(E) = favorable/total = 12/49."
+    },
+    {
+      "id": "C10MAT-15-300",
+      "q": "यदि कुल संभावित परिणाम 20 और अनुकूल परिणाम 16 हैं, तो प्रायिकता P(E) क्या होगी? / If total outcomes = 20 and favorable = 16, what is P(E)?",
+      "options": [
+        "4/5",
+        "5/4",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "P(E) = अनुकूल/कुल = 16/20 = 4/5।\nP(E) = favorable/total = 4/5."
+    }
+  ]
+}
