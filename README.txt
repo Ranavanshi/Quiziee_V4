@@ -12,3 +12,5 @@ OPTION A - build from your phone (no computer), using GitHub:
 OPTION B - on a computer: open this folder in Android Studio > Build > Build APK(s).
 
 Questions and pictures are inside the app. Internet is needed only for login, dashboard and syncing.
+
+[![Build APK](https://github.com/Ranavanshi/Quiziee_V4/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/Ranavanshi/Quiziee_V4/actions/workflows/build.yml)
