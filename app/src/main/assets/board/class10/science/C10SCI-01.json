@@ -1,0 +1,2707 @@
+{
+  "chapter": 1,
+  "chapterName": "रासायनिक अभिक्रियाएँ एवं समीकरण / Chemical Reactions and Equations",
+  "subject": "Science",
+  "questions": [
+    {
+      "id": "C10SCI-01-001",
+      "q": "रासायनिक अभिक्रिया किसे कहते हैं? / What is a chemical reaction?",
+      "options": [
+        "एक या अधिक नए पदार्थ बनने की प्रक्रिया / A process in which one or more new substances are formed",
+        "पदार्थों में केवल भौतिक परिवर्तन / Only physical changes in substances",
+        "पदार्थ का केवल आकार बदलना / Only a change in the shape of a substance",
+        "पदार्थ का केवल रंग बदलना / Only a change in the colour of a substance"
+      ],
+      "answer": 0,
+      "explanation": "रासायनिक अभिक्रिया में एक या अधिक नए पदार्थ बनते हैं, जिनके गुण मूल पदार्थों से भिन्न होते हैं।\nIn a chemical reaction, one or more new substances are formed whose properties differ from those of the original substances."
+    },
+    {
+      "id": "C10SCI-01-002",
+      "q": "मैग्नीशियम रिबन को हवा में जलाने से पहले रेगमाल से क्यों साफ किया जाता है? / Why is a magnesium ribbon cleaned with sandpaper before burning in air?",
+      "options": [
+        "इसकी चमक बढ़ाने के लिए / To increase its shine",
+        "ऊपरी मैग्नीशियम ऑक्साइड की परत हटाने के लिए / To remove the upper layer of magnesium oxide",
+        "इसे पतला बनाने के लिए / To make it thinner",
+        "इसे ठंडा करने के लिए / To cool it down"
+      ],
+      "answer": 1,
+      "explanation": "वायु के संपर्क में रहने से मैग्नीशियम पर मैग्नीशियम ऑक्साइड की परत जम जाती है, जो इसे जलने से रोकती है।\nOn exposure to air, a protective layer of magnesium oxide forms on magnesium ribbon, which prevents it from burning easily."
+    },
+    {
+      "id": "C10SCI-01-003",
+      "q": "मैग्नीशियम रिबन को ऑक्सीजन में जलाने पर किस रंग की ज्वाला उत्पन्न होती है? / What colour flame is produced when a magnesium ribbon burns in oxygen?",
+      "options": [
+        "पीली ज्वाला / Yellow flame",
+        "नीली ज्वाला / Blue flame",
+        "चमकदार श्वेत ज्वाला / Dazzling white flame",
+        "हरी ज्वाला / Green flame"
+      ],
+      "answer": 2,
+      "explanation": "मैग्नीशियम रिबन ऑक्सीजन में चमकदार श्वेत ज्वाला के साथ जलता है और सफेद चूर्ण (MgO) बनाता है।\nMagnesium ribbon burns with a dazzling white flame in oxygen and forms a white powder of magnesium oxide (MgO)."
+    },
+    {
+      "id": "C10SCI-01-004",
+      "q": "मैग्नीशियम रिबन के दहन से प्राप्त सफेद चूर्ण का रासायनिक नाम क्या है? / What is the chemical name of the white powder obtained by burning magnesium ribbon?",
+      "options": [
+        "मैग्नीशियम कार्बोनेट / Magnesium carbonate",
+        "मैग्नीशियम हाइड्रॉक्साइड / Magnesium hydroxide",
+        "मैग्नीशियम क्लोराइड / Magnesium chloride",
+        "मैग्नीशियम ऑक्साइड / Magnesium oxide"
+      ],
+      "answer": 3,
+      "explanation": "2Mg + O₂ → 2MgO अभिक्रिया के फलस्वरूप मैग्नीशियम ऑक्साइड का सफेद चूर्ण प्राप्त होता है।\nIn the reaction 2Mg + O₂ → 2MgO, a white powder of magnesium oxide is formed."
+    },
+    {
+      "id": "C10SCI-01-005",
+      "q": "लेड नाइट्रेट के विलयन में पोटैशियम आयोडाइड का विलयन मिलाने पर किस रंग का अवक्षेप बनता है? / What colour precipitate is formed when potassium iodide solution is added to lead nitrate solution?",
+      "options": [
+        "पीला / Yellow",
+        "हरा / Green",
+        "नीला / Blue",
+        "सफेद / White"
+      ],
+      "answer": 0,
+      "explanation": "लेड नाइट्रेट और पोटैशियम आयोडाइड की अभिक्रिया से लेड आयोडाइड (PbI₂) का पीला अवक्षेप बनता है।\nThe reaction between lead nitrate and potassium iodide produces a yellow precipitate of lead iodide (PbI₂)."
+    },
+    {
+      "id": "C10SCI-01-006",
+      "q": "जिंक के दानों पर तनु सल्फ्यूरिक अम्ल डालने पर कौन-सी गैस निकलती है? / Which gas is evolved when dilute sulphuric acid is poured over zinc granules?",
+      "options": [
+        "ऑक्सीजन / Oxygen",
+        "हाइड्रोजन / Hydrogen",
+        "कार्बन डाइऑक्साइड / Carbon dioxide",
+        "नाइट्रोजन / Nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "जिंक तनु सल्फ्यूरिक अम्ल से अभिक्रिया कर जिंक सल्फेट और हाइड्रोजन गैस (H₂) बनाता है।\nZinc reacts with dilute sulphuric acid to form zinc sulphate and hydrogen gas (H₂)."
+    },
+    {
+      "id": "C10SCI-01-007",
+      "q": "दानेदार जिंक और तनु HCl की अभिक्रिया के दौरान शंक्वाकार फ्लास्क को छूने पर कैसा अनुभव होता है? / How does the conical flask feel when touched during the reaction between zinc granules and dilute HCl?",
+      "options": [
+        "ठंडा / Cold",
+        "कोई परिवर्तन नहीं / No change",
+        "गर्म / Hot",
+        "बर्फ जैसा ठंडा / Ice-cold"
+      ],
+      "answer": 2,
+      "explanation": "यह एक ऊष्माक्षेपी अभिक्रिया है जिसमें ऊष्मा निकलती है, इसलिए फ्लास्क गर्म हो जाता है।\nThis is an exothermic reaction that releases heat, so the conical flask feels hot."
+    },
+    {
+      "id": "C10SCI-01-008",
+      "q": "निम्नलिखित में से कौन-सा रासायनिक अभिक्रिया होने का संकेत नहीं है? / Which of the following is NOT an indicator of a chemical reaction?",
+      "options": [
+        "अवस्था में परिवर्तन / Change in state",
+        "रंग में परिवर्तन / Change in colour",
+        "गैस का निकास / Evolution of a gas",
+        "केवल पदार्थ का पिघलना / Mere melting of a substance"
+      ],
+      "answer": 3,
+      "explanation": "पिघलना केवल भौतिक परिवर्तन है, इसमें कोई नया पदार्थ नहीं बनता।\nMelting is only a physical change; no new substance is formed."
+    },
+    {
+      "id": "C10SCI-01-009",
+      "q": "निम्न में से कौन-सा एक रासायनिक परिवर्तन है? / Which of the following is a chemical change?",
+      "options": [
+        "दूध से दही बनना / Curdling of milk",
+        "जल का उबलना / Boiling of water",
+        "बर्फ का पिघलना / Melting of ice",
+        "चीनी का जल में घुलना / Dissolution of sugar in water"
+      ],
+      "answer": 0,
+      "explanation": "दूध से दही बनना एक अनुत्क्रमणीय रासायनिक परिवर्तन है जिसमें नया पदार्थ लैक्टिक अम्ल बनता है।\nCurdling of milk is an irreversible chemical change in which a new substance, lactic acid, is formed."
+    },
+    {
+      "id": "C10SCI-01-010",
+      "q": "निम्न में से कौन-सा भौतिक परिवर्तन का उदाहरण है? / Which of the following is an example of a physical change?",
+      "options": [
+        "लोहे पर जंग लगना / Rusting of iron",
+        "मोम का पिघलना / Melting of wax",
+        "भोजन का पचना / Digestion of food",
+        "अंगूर का किण्वन / Fermentation of grapes"
+      ],
+      "answer": 1,
+      "explanation": "मोम का पिघलना भौतिक अवस्था में परिवर्तन है, जबकि अन्य सभी रासायनिक परिवर्तन हैं।\nMelting of wax is a change in physical state, whereas all the others are chemical changes."
+    },
+    {
+      "id": "C10SCI-01-011",
+      "q": "हाइड्रोजन गैस की उपस्थिति की जाँच कैसे की जाती है? / How is the presence of hydrogen gas tested?",
+      "options": [
+        "यह चूने के पानी को दूधिया कर देती है / It turns lime water milky",
+        "यह आग बुझा देती है / It extinguishes fire",
+        "जलती मोमबत्ती पास लाने पर 'पॉप' ध्वनि के साथ जलती है / It burns with a 'pop' sound near a burning candle",
+        "इसमें सड़े अंडे जैसी गंध आती है / It smells like rotten eggs"
+      ],
+      "answer": 2,
+      "explanation": "हाइड्रोजन गैस एक दहनशील गैस है जो जलती तीली या मोमबत्ती के पास लाने पर 'पॉप' की ध्वनि के साथ जलती है।\nHydrogen is a combustible gas that burns with a characteristic 'pop' sound when a burning splinter or candle is brought near it."
+    },
+    {
+      "id": "C10SCI-01-012",
+      "q": "मैग्नीशियम रिबन के दहन के लिए कौन-सा रासायनिक समीकरण सही है? / Which chemical equation is correct for the combustion of magnesium ribbon?",
+      "options": [
+        "Mg + O → MgO",
+        "2Mg + O → Mg₂O",
+        "Mg + O₂ → MgO₂",
+        "2Mg + O₂ → 2MgO"
+      ],
+      "answer": 3,
+      "explanation": "ऑक्सीजन द्विपरमाणुक अणु (O₂) है, अतः संतुलित समीकरण 2Mg + O₂ → 2MgO है।\nOxygen is a diatomic molecule (O₂), so the balanced equation is 2Mg + O₂ → 2MgO."
+    },
+    {
+      "id": "C10SCI-01-013",
+      "q": "लेड नाइट्रेट का रासायनिक सूत्र क्या है? / What is the chemical formula of lead nitrate?",
+      "options": [
+        "Pb(NO₃)₂",
+        "PbNO₃",
+        "Pb₂NO₃",
+        "Pb(NO₂)₂"
+      ],
+      "answer": 0,
+      "explanation": "लेड (Pb²⁺) की संयोजकता 2 और नाइट्रेट (NO₃⁻) की संयोजकता 1 होती है, अतः सूत्र Pb(NO₃)₂ है।\nLead (Pb²⁺) has a valency of 2 and nitrate (NO₃⁻) has a valency of 1, so the formula is Pb(NO₃)₂."
+    },
+    {
+      "id": "C10SCI-01-014",
+      "q": "पोटैशियम आयोडाइड और लेड नाइट्रेट की अभिक्रिया से बनने वाला पीला अवक्षेप किसका है? / The yellow precipitate formed by the reaction of potassium iodide and lead nitrate is of:",
+      "options": [
+        "पोटैशियम नाइट्रेट / Potassium nitrate",
+        "लेड आयोडाइड / Lead iodide",
+        "लेड ऑक्साइड / Lead oxide",
+        "पोटैशियम ऑक्साइड / Potassium oxide"
+      ],
+      "answer": 1,
+      "explanation": "Pb(NO₃)₂ + 2KI → PbI₂↓ + 2KNO₃। यहाँ PbI₂ पीले रंग का अवक्षेप है।\nPb(NO₃)₂ + 2KI → PbI₂↓ + 2KNO₃. Here, PbI₂ is the yellow precipitate."
+    },
+    {
+      "id": "C10SCI-01-015",
+      "q": "रासायनिक अभिक्रिया में भाग लेने वाले पदार्थ क्या कहलाते हैं? / What are the substances that take part in a chemical reaction called?",
+      "options": [
+        "उत्पाद / Products",
+        "उत्प्रेरक / Catalysts",
+        "अभिकारक / Reactants",
+        "अवक्षेप / Precipitates"
+      ],
+      "answer": 2,
+      "explanation": "जो पदार्थ रासायनिक अभिक्रिया में भाग लेते हैं उन्हें अभिकारक (Reactants) कहते हैं।\nSubstances that undergo a chemical change in a reaction are called reactants."
+    },
+    {
+      "id": "C10SCI-01-016",
+      "q": "रासायनिक अभिक्रिया के फलस्वरूप बनने वाले नए पदार्थ क्या कहलाते हैं? / What are the new substances formed as a result of a chemical reaction called?",
+      "options": [
+        "अभिकारक / Reactants",
+        "उत्प्रेरक / Catalysts",
+        "विलयन / Solutions",
+        "उत्पाद / Products"
+      ],
+      "answer": 3,
+      "explanation": "अभिक्रिया के दौरान उत्पन्न नए पदार्थों को उत्पाद (Products) कहा जाता है।\nThe new substances formed during a chemical reaction are called products."
+    },
+    {
+      "id": "C10SCI-01-017",
+      "q": "शब्द समीकरण में अभिकारक किस ओर लिखे जाते हैं? / On which side are the reactants written in a word equation?",
+      "options": [
+        "बाईं ओर / On the left-hand side",
+        "दाईं ओर / On the right-hand side",
+        "तीर के ऊपर / Above the arrow",
+        "तीर के नीचे / Below the arrow"
+      ],
+      "answer": 0,
+      "explanation": "रासायनिक समीकरण में अभिकारकों को हमेशा बाईं ओर (LHS) और उत्पादों को दाईं ओर (RHS) लिखा जाता है।\nIn a chemical equation, reactants are always written on the left-hand side (LHS) and products on the right-hand side (RHS)."
+    },
+    {
+      "id": "C10SCI-01-018",
+      "q": "एक ही तरफ एक से अधिक अभिकारक होने पर उनके बीच कौन-सा चिह्न लगाया जाता है? / Which sign is placed between two or more reactants on the same side?",
+      "options": [
+        "ऋण (–) / Minus (–)",
+        "योग (+) / Plus (+)",
+        "बराबर (=) / Equal (=)",
+        "तीर (→) / Arrow (→)"
+      ],
+      "answer": 1,
+      "explanation": "दो या अधिक अभिकारकों अथवा उत्पादों के बीच योग (+) का चिह्न लगाया जाता है।\nA plus (+) sign is placed between two or more reactants or products."
+    },
+    {
+      "id": "C10SCI-01-019",
+      "q": "गर्मियों में कमरे के ताप पर दूध को खुला छोड़ देने पर क्या होता है? / What happens when milk is left open at room temperature during summers?",
+      "options": [
+        "दूध मीठा हो जाता है / Milk becomes sweet",
+        "कोई परिवर्तन नहीं होता / No change occurs",
+        "दूध फट जाता है (रासायनिक परिवर्तन) / Milk sours (chemical change)",
+        "दूध बर्फ बन जाता है / Milk turns into ice"
+      ],
+      "answer": 2,
+      "explanation": "गर्मी में बैक्टीरिया की क्रिया से दूध खट्टा हो जाता है और फट जाता है, जो एक रासायनिक अभिक्रिया है।\nIn summer, bacterial action causes milk to sour and curdle, which is a chemical reaction."
+    },
+    {
+      "id": "C10SCI-01-020",
+      "q": "भोजन के पकाने की प्रक्रिया किस प्रकार का परिवर्तन है? / Cooking of food is what type of change?",
+      "options": [
+        "भौतिक परिवर्तन / Physical change",
+        "अस्थायी परिवर्तन / Temporary change",
+        "केवल अवस्था परिवर्तन / Only change of state",
+        "रासायनिक परिवर्तन / Chemical change"
+      ],
+      "answer": 3,
+      "explanation": "भोजन पकने पर नए रासायनिक गुणों वाले पदार्थ बनते हैं और इसे पुनः कच्चे भोजन में नहीं बदला जा सकता।\nWhen food is cooked, substances with new chemical properties are formed and it cannot be reverted to raw food."
+    },
+    {
+      "id": "C10SCI-01-021",
+      "q": "निम्न में से किसमें रासायनिक अभिक्रिया होती है? / In which of the following does a chemical reaction take place?",
+      "options": [
+        "शरीर में भोजन का पाचन / Digestion of food in the body",
+        "पानी में नमक घोलना / Dissolving salt in water",
+        "काँच का टूटना / Breaking of glass",
+        "कपड़ों का सूखना / Drying of clothes"
+      ],
+      "answer": 0,
+      "explanation": "भोजन का पाचन एक जटिल रासायनिक अभिक्रिया है जिसमें एंजाइम भोजन को सरल अणुओं में तोड़ते हैं।\nDigestion of food is a complex chemical reaction in which enzymes break down food into simpler molecules."
+    },
+    {
+      "id": "C10SCI-01-022",
+      "q": "श्वसन किस प्रकार की रासायनिक प्रक्रिया है? / What type of chemical process is respiration?",
+      "options": [
+        "ऊष्माशोषी / Endothermic",
+        "ऊष्माक्षेपी / Exothermic",
+        "अवक्षेपण / Precipitation",
+        "द्विविस्थापन / Double displacement"
+      ],
+      "answer": 1,
+      "explanation": "श्वसन में ग्लूकोज का ऑक्सीकरण होता है और ऊर्जा मुक्त होती है, इसलिए यह ऊष्माक्षेपी अभिक्रिया है।\nIn respiration, glucose is oxidised releasing energy; therefore, it is an exothermic process."
+    },
+    {
+      "id": "C10SCI-01-023",
+      "q": "कच्चे लोहे के तवे या कील को आर्द्र वायुमंडल में खुला छोड़ देने पर क्या होता है? / What happens when an iron tawa or nail is left exposed to a humid atmosphere?",
+      "options": [
+        "यह चमकने लगता है / It starts shining",
+        "यह पिघल जाता है / It melts",
+        "इस पर जंग लग जाती है / It gets rusted",
+        "इस पर हरे रंग की परत चढ़ जाती है / It gets a green coating"
+      ],
+      "answer": 2,
+      "explanation": "आर्द्र वायु में लोहा ऑक्सीजन और जल से अभिक्रिया कर जंग (भूरा पदार्थ) बनाता है।\nIn humid air, iron reacts with oxygen and water to form rust (a reddish-brown substance)."
+    },
+    {
+      "id": "C10SCI-01-024",
+      "q": "रासायनिक समीकरण में तीर का सिरा (→) किस दिशा को दर्शाता है? / What does the arrowhead (→) point towards in a chemical equation?",
+      "options": [
+        "अभिकारकों की ओर / Towards the reactants",
+        "तापमान की ओर / Towards the temperature",
+        "उत्प्रेरक की ओर / Towards the catalyst",
+        "उत्पादों की ओर / Towards the products"
+      ],
+      "answer": 3,
+      "explanation": "तीर का सिरा हमेशा अभिक्रिया की दिशा अर्थात् उत्पादों (Products) की ओर संकेत करता है।\nThe arrowhead always points in the direction of the reaction, i.e., towards the products."
+    },
+    {
+      "id": "C10SCI-01-025",
+      "q": "अभिकथन (A): मैग्नीशियम रिबन का दहन एक रासायनिक परिवर्तन है। कारण (R): इसमें नया पदार्थ मैग्नीशियम ऑक्साइड बनता है। / Assertion (A): Burning of magnesium ribbon is a chemical change. Reason (R): A new substance magnesium oxide is formed.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सत्य है किंतु R असत्य है / A is true but R is false",
+        "A असत्य है किंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "मैग्नीशियम रिबन जलने पर नया सफेद चूर्ण (MgO) बनाता है, इसीलिए यह रासायनिक परिवर्तन है।\nBurning of magnesium ribbon produces a new white powder (MgO), which is why it is a chemical change."
+    },
+    {
+      "id": "C10SCI-01-026",
+      "q": "क्रियाकलाप 1.2 में किस दो विलयनों को मिलाया जाता है? / Which two solutions are mixed in Activity 1.2 of NCERT?",
+      "options": [
+        "कॉपर सल्फेट और जिंक / Copper sulphate and zinc",
+        "लेड नाइट्रेट और पोटैशियम आयोडाइड / Lead nitrate and potassium iodide",
+        "सोडियम सल्फेट और बेरियम क्लोराइड / Sodium sulphate and barium chloride",
+        "जिंक और सल्फ्यूरिक अम्ल / Zinc and sulphuric acid"
+      ],
+      "answer": 1,
+      "explanation": "NCERT क्रियाकलाप 1.2 में लेड नाइट्रेट और पोटैशियम आयोडाइड के विलयनों को मिलाकर पीला अवक्षेप (PbI₂) देखा जाता है।\nIn NCERT Activity 1.2, lead nitrate and potassium iodide solutions are mixed to observe a yellow precipitate (PbI₂)."
+    },
+    {
+      "id": "C10SCI-01-027",
+      "q": "निम्न में से किस अभिक्रिया में रंग परिवर्तन देखा जाता है? / In which of the following reactions is a colour change observed?",
+      "options": [
+        "जब चीनी को पानी में घोला जाता है / When sugar is dissolved in water",
+        "जब पानी को उबाला जाता है / When water is boiled",
+        "जब लोहे की कील को कॉपर सल्फेट विलयन में डाला जाता है / When an iron nail is dipped in copper sulphate solution",
+        "जब बर्फ को गर्म किया जाता है / When ice is heated"
+      ],
+      "answer": 2,
+      "explanation": "Fe + CuSO₄ → FeSO₄ + Cu में विलयन का नीला रंग बदलकर हल्का हरा हो जाता है।\nIn Fe + CuSO₄ → FeSO₄ + Cu, the blue colour of the solution changes to pale green."
+    },
+    {
+      "id": "C10SCI-01-028",
+      "q": "दानेदार जिंक की तनु H₂SO₄ से अभिक्रिया में कौन-सा उत्पाद बनता है? / Which product is formed in the reaction of zinc granules with dilute H₂SO₄?",
+      "options": [
+        "जिंक ऑक्साइड / Zinc oxide",
+        "जिंक क्लोराइड / Zinc chloride",
+        "जिंक कार्बोनेट / Zinc carbonate",
+        "जिंक सल्फेट / Zinc sulphate"
+      ],
+      "answer": 3,
+      "explanation": "Zn + H₂SO₄ → ZnSO₄ + H₂↑। इसमें जिंक सल्फेट और हाइड्रोजन गैस बनती है।\nZn + H₂SO₄ → ZnSO₄ + H₂↑. It produces zinc sulphate and hydrogen gas."
+    },
+    {
+      "id": "C10SCI-01-029",
+      "q": "क्या अंगूर का किण्वन एक रासायनिक अभिक्रिया है? / Is the fermentation of grapes a chemical reaction?",
+      "options": [
+        "हाँ, इसमें शर्करा एल्कोहल में बदल जाती है / Yes, sugar is converted into alcohol",
+        "नहीं, यह केवल भौतिक परिवर्तन है / No, it is only a physical change",
+        "नहीं, यह केवल वाष्पीकरण है / No, it is only evaporation",
+        "हाँ, क्योंकि इसमें पानी बर्फ बनता है / Yes, because water turns into ice"
+      ],
+      "answer": 0,
+      "explanation": "किण्वन में खमीर द्वारा अंगूर की शर्करा को एथेनॉल और कार्बन डाइऑक्साइड में बदल दिया जाता है।\nIn fermentation, yeast converts grape sugar into ethanol and carbon dioxide."
+    },
+    {
+      "id": "C10SCI-01-030",
+      "q": "जब किसी रासायनिक अभिक्रिया में अघुलनशील ठोस बनता है, तो उसे क्या कहते हैं? / When an insoluble solid is formed in a chemical reaction, what is it called?",
+      "options": [
+        "विलयन / Solution",
+        "अवक्षेप / Precipitate",
+        "गैस / Gas",
+        "मिश्रण / Mixture"
+      ],
+      "answer": 1,
+      "explanation": "अभिक्रिया के दौरान विलयन से पृथक होने वाले अघुलनशील पदार्थ को अवक्षेप (Precipitate) कहते हैं।\nAn insoluble solid that separates out from a solution during a chemical reaction is called a precipitate."
+    },
+    {
+      "id": "C10SCI-01-031",
+      "q": "रासायनिक समीकरण को संतुलित करने का आधार कौन-सा नियम है? / Which law forms the basis for balancing a chemical equation?",
+      "options": [
+        "स्थिर अनुपात का नियम / Law of constant proportions",
+        "ऊर्जा संरक्षण का नियम / Law of conservation of energy",
+        "द्रव्यमान संरक्षण का नियम / Law of conservation of mass",
+        "गुणित अनुपात का नियम / Law of multiple proportions"
+      ],
+      "answer": 2,
+      "explanation": "द्रव्यमान संरक्षण के नियम के अनुसार किसी रासायनिक अभिक्रिया में द्रव्यमान का न तो निर्माण होता है और न ही विनाश।\nAccording to the law of conservation of mass, mass can neither be created nor destroyed in a chemical reaction."
+    },
+    {
+      "id": "C10SCI-01-032",
+      "q": "असंतुलित रासायनिक समीकरण को क्या कहते हैं? / What is an unbalanced chemical equation called?",
+      "options": [
+        "पूर्ण समीकरण / Complete equation",
+        "ऊष्मीय समीकरण / Thermal equation",
+        "शब्द समीकरण / Word equation",
+        "कंकाली रासायनिक समीकरण / Skeletal chemical equation"
+      ],
+      "answer": 3,
+      "explanation": "जिस समीकरण में दोनों ओर के तत्वों के परमाणुओं की संख्या समान नहीं होती, उसे कंकाली समीकरण कहते हैं।\nAn equation in which the number of atoms of each element is not equal on both sides is called a skeletal chemical equation."
+    },
+    {
+      "id": "C10SCI-01-033",
+      "q": "रासायनिक समीकरण में '(aq)' प्रतीक का क्या अर्थ है? / What does the symbol '(aq)' represent in a chemical equation?",
+      "options": [
+        "जलीय विलयन / Aqueous solution",
+        "द्रव अवस्था / Liquid state",
+        "ठोस अवस्था / Solid state",
+        "गैसीय अवस्था / Gaseous state"
+      ],
+      "answer": 0,
+      "explanation": "(aq) का अर्थ जल में बना विलयन अर्थात् जलीय विलयन (Aqueous solution) होता है।\n(aq) stands for aqueous, meaning the reactant or product is present as a solution in water."
+    },
+    {
+      "id": "C10SCI-01-034",
+      "q": "रासायनिक समीकरण में '(s)' प्रतीक क्या दर्शाता है? / What does the symbol '(s)' indicate in a chemical equation?",
+      "options": [
+        "द्रव / Liquid",
+        "ठोस / Solid",
+        "गैस / Gas",
+        "जलीय / Aqueous"
+      ],
+      "answer": 1,
+      "explanation": "(s) प्रतीक पदार्थ की ठोस (Solid) भौतिक अवस्था को दर्शाता है।\nThe symbol (s) indicates that the substance is in the solid state."
+    },
+    {
+      "id": "C10SCI-01-035",
+      "q": "भाप (Steam) की भौतिक अवस्था को समीकरण में किस प्रतीक से दर्शाते हैं? / Which symbol represents the physical state of steam in a chemical equation?",
+      "options": [
+        "H₂O(l)",
+        "H₂O(s)",
+        "H₂O(g)",
+        "H₂O(aq)"
+      ],
+      "answer": 2,
+      "explanation": "भाप जल का गैसीय रूप है, इसलिए इसे H₂O(g) के रूप में लिखा जाता है।\nSteam is the gaseous form of water, so it is written as H₂O(g)."
+    },
+    {
+      "id": "C10SCI-01-036",
+      "q": "रासायनिक समीकरण को संतुलित करने की सामान्य विधि का क्या नाम है? / What is the common method of balancing chemical equations called?",
+      "options": [
+        "विद्युत अपघटन विधि / Electrolysis method",
+        "छानन विधि / Filtration method",
+        "आसवन विधि / Distillation method",
+        "हिट एंड ट्रायल विधि / Hit-and-trial method"
+      ],
+      "answer": 3,
+      "explanation": "NCERT के अनुसार रासायनिक समीकरणों को संतुलित करने के लिए हिट एंड ट्रायल (Hit-and-trial) विधि प्रयुक्त होती है।\nAccording to NCERT, the hit-and-trial method is used to balance chemical equations."
+    },
+    {
+      "id": "C10SCI-01-037",
+      "q": "समीकरण Fe + H₂O → Fe₃O₄ + H₂ को संतुलित करने पर Fe और H₂O के गुणांक क्या होंगे? / On balancing Fe + H₂O → Fe₃O₄ + H₂, what will be the coefficients of Fe and H₂O?",
+      "options": [
+        "3 और 4 / 3 and 4",
+        "2 और 3 / 2 and 3",
+        "4 और 3 / 4 and 3",
+        "3 और 2 / 3 and 2"
+      ],
+      "answer": 0,
+      "explanation": "संतुलित समीकरण: 3Fe + 4H₂O → Fe₃O₄ + 4H₂। अतः Fe का गुणांक 3 और H₂O का गुणांक 4 है।\nBalanced equation: 3Fe + 4H₂O → Fe₃O₄ + 4H₂. Thus, coefficients of Fe and H₂O are 3 and 4."
+    },
+    {
+      "id": "C10SCI-01-038",
+      "q": "CO(g) + 2H₂(g) → CH₃OH(l) अभिक्रिया किस दाब पर होती है? / At what pressure does the reaction CO(g) + 2H₂(g) → CH₃OH(l) take place?",
+      "options": [
+        "100 atm",
+        "340 atm",
+        "200 atm",
+        "500 atm"
+      ],
+      "answer": 1,
+      "explanation": "NCERT के अनुसार कार्बन मोनोऑक्साइड और हाइड्रोजन से मेथनॉल का निर्माण 340 atm दाब पर होता है।\nAccording to NCERT, methanol is synthesised from carbon monoxide and hydrogen at 340 atm pressure."
+    },
+    {
+      "id": "C10SCI-01-039",
+      "q": "संतुलित प्रकाश-संश्लेषण समीकरण में 6CO₂ के साथ जल के कितने अणु भाग लेते हैं? / How many molecules of water react with 6CO₂ in the balanced photosynthesis equation?",
+      "options": [
+        "6H₂O",
+        "3H₂O",
+        "12H₂O",
+        "8H₂O"
+      ],
+      "answer": 2,
+      "explanation": "सही समीकरण: 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (सूर्यप्रकाश और क्लोरोफिल की उपस्थिति में)।\nCorrect equation: 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in presence of sunlight and chlorophyll)."
+    },
+    {
+      "id": "C10SCI-01-040",
+      "q": "निम्न में से कौन-सा समीकरण संतुलित है? / Which of the following equations is balanced?",
+      "options": [
+        "H₂ + O₂ → H₂O",
+        "Na + O₂ → Na₂O",
+        "Fe + H₂O → Fe₃O₄ + H₂",
+        "CaCO₃ → CaO + CO₂"
+      ],
+      "answer": 3,
+      "explanation": "CaCO₃ → CaO + CO₂ में दोनों ओर Ca=1, C=1, O=3 परमाणु हैं, अतः यह संतुलित है।\nIn CaCO₃ → CaO + CO₂, both sides have Ca=1, C=1, O=3 atoms, so it is balanced."
+    },
+    {
+      "id": "C10SCI-01-041",
+      "q": "निम्न में से कौन-सा समीकरण असंतुलित है? / Which of the following equations is unbalanced?",
+      "options": [
+        "KClO₃ → KCl + O₂",
+        "CH₄ + 2O₂ → CO₂ + 2H₂O",
+        "Zn + H₂SO₄ → ZnSO₄ + H₂",
+        "2H₂ + O₂ → 2H₂O"
+      ],
+      "answer": 0,
+      "explanation": "KClO₃ → KCl + O₂ में बाईं ओर 3 ऑक्सीजन परमाणु हैं और दाईं ओर 2, अतः यह असंतुलित है।\nIn KClO₃ → KCl + O₂, there are 3 oxygen atoms on the left and 2 on the right, so it is unbalanced."
+    },
+    {
+      "id": "C10SCI-01-042",
+      "q": "संतुलित समीकरण aH₂ + bO₂ → cH₂O में a, b, c के न्यूनतम पूर्णांक मान क्या हैं? / What are the smallest integer values of a, b, c in aH₂ + bO₂ → cH₂O?",
+      "options": [
+        "1, 2, 1",
+        "2, 1, 2",
+        "2, 2, 2",
+        "1, 1, 2"
+      ],
+      "answer": 1,
+      "explanation": "2H₂ + O₂ → 2H₂O संतुलित समीकरण है, इसलिए a=2, b=1, c=2।\n2H₂ + O₂ → 2H₂O is the balanced equation, so a=2, b=1, c=2."
+    },
+    {
+      "id": "C10SCI-01-043",
+      "q": "समीकरण N₂ + 3H₂ → 2NH₃ में हाइड्रोजन के कुल कितने परमाणु दोनों ओर हैं? / How many total hydrogen atoms are on each side in N₂ + 3H₂ → 2NH₃?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "3H₂ में 3×2 = 6 और 2NH₃ में 2×3 = 6 हाइड्रोजन परमाणु हैं।\nThere are 3×2 = 6 hydrogen atoms in 3H₂ and 2×3 = 6 in 2NH₃."
+    },
+    {
+      "id": "C10SCI-01-044",
+      "q": "अभिक्रिया की परिस्थितियाँ (ताप, दाब, उत्प्रेरक) समीकरण में कहाँ लिखी जाती हैं? / Where are reaction conditions (temperature, pressure, catalyst) written in an equation?",
+      "options": [
+        "अभिकारकों के पहले / Before reactants",
+        "उत्पादों के बाद / After products",
+        "कोष्ठक में सबसे अंत में / In brackets at the very end",
+        "तीर के ऊपर और/या नीचे / Above and/or below the arrow"
+      ],
+      "answer": 3,
+      "explanation": "ताप, दाब, प्रकाश या उत्प्रेरक जैसी परिस्थितियाँ तीर के निशान के ऊपर या नीचे लिखी जाती हैं।\nConditions such as temperature, pressure, light, or catalyst are written above and/or below the arrow."
+    },
+    {
+      "id": "C10SCI-01-045",
+      "q": "संतुलित समीकरण में Fe₃O₄ में ऑक्सीजन के कितने परमाणु हैं? / How many oxygen atoms are in one formula unit of Fe₃O₄?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Fe₃O₄ में आयरन (Fe) के 3 और ऑक्सीजन (O) के 4 परमाणु हैं।\nFe₃O₄ contains 3 iron (Fe) atoms and 4 oxygen (O) atoms."
+    },
+    {
+      "id": "C10SCI-01-046",
+      "q": "BaCl₂ + Al₂(SO₄)₃ → BaSO₄ + AlCl₃ को संतुलित करने पर BaCl₂ और AlCl₃ के गुणांक क्या होंगे? / On balancing BaCl₂ + Al₂(SO₄)₃ → BaSO₄ + AlCl₃, the coefficients of BaCl₂ and AlCl₃ are:",
+      "options": [
+        "2 और 3 / 2 and 3",
+        "3 और 2 / 3 and 2",
+        "3 और 3 / 3 and 3",
+        "2 और 2 / 2 and 2"
+      ],
+      "answer": 1,
+      "explanation": "संतुलित समीकरण: 3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃।\nBalanced equation: 3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃."
+    },
+    {
+      "id": "C10SCI-01-047",
+      "q": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) समीकरण में कौन-सा उत्पाद गैस रूप में निकलता है? / Which product is evolved as a gas in 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)?",
+      "options": [
+        "सोडियम / Sodium",
+        "सोडियम हाइड्रॉक्साइड / Sodium hydroxide",
+        "हाइड्रोजन / Hydrogen",
+        "जल / Water"
+      ],
+      "answer": 2,
+      "explanation": "H₂(g) में (g) प्रतीक दर्शाता है कि हाइड्रोजन गैस निकलती है।\nThe symbol (g) in H₂(g) shows that hydrogen is evolved as a gas."
+    },
+    {
+      "id": "C10SCI-01-048",
+      "q": "संतुलित समीकरण 2Pb(NO₃)₂ → 2PbO + xNO₂ + O₂ में x का मान क्या है? / What is the value of x in the balanced equation 2Pb(NO₃)₂ → 2PbO + xNO₂ + O₂?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "बाईं ओर 2×2 = 4 नाइट्रोजन परमाणु हैं, इसलिए दाईं ओर 4NO₂ होना चाहिए (x = 4)।\nThere are 2×2 = 4 nitrogen atoms on the left, so there must be 4NO₂ on the right (x = 4)."
+    },
+    {
+      "id": "C10SCI-01-049",
+      "q": "समीकरण CH₄ + 2O₂ → CO₂ + 2H₂O में कुल ऑक्सीजन परमाणु प्रत्येक पक्ष में कितने हैं? / How many total oxygen atoms are on each side in CH₄ + 2O₂ → CO₂ + 2H₂O?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "बाईं ओर 2O₂ = 4 ऑक्सीजन परमाणु; दाईं ओर CO₂(2) + 2H₂O(2) = 4 ऑक्सीजन परमाणु।\nLeft side: 2O₂ = 4 oxygen atoms; Right side: CO₂(2) + 2H₂O(2) = 4 oxygen atoms."
+    },
+    {
+      "id": "C10SCI-01-050",
+      "q": "किसी रासायनिक सूत्र के पादांक (subscript) को समीकरण संतुलित करते समय बदलना क्यों मना है? / Why should subscripts in chemical formulas NOT be changed while balancing an equation?",
+      "options": [
+        "इससे समीकरण लंबा हो जाता है / It makes the equation longer",
+        "इससे पदार्थ की रासायनिक पहचान बदल जाती है / It changes the chemical identity of the substance",
+        "इससे ताप बढ़ जाता है / It increases the temperature",
+        "इससे रंग बदल जाता है / It changes the colour"
+      ],
+      "answer": 1,
+      "explanation": "उदाहरणार्थ H₂O को H₂O₂ करने से जल के बजाय हाइड्रोजन परॉक्साइड बन जाएगा।\nFor example, changing H₂O to H₂O₂ changes water into a completely different substance, hydrogen peroxide."
+    },
+    {
+      "id": "C10SCI-01-051",
+      "q": "निम्न में से कौन-सा समीकरण Ca(OH)₂ + CO₂ → CaCO₃ + H₂O के लिए सही भौतिक अवस्थाएँ दर्शाता है? / Which shows correct physical states for Ca(OH)₂ + CO₂ → CaCO₃ + H₂O?",
+      "options": [
+        "Ca(OH)₂(l) + CO₂(s) → CaCO₃(aq) + H₂O(g)",
+        "Ca(OH)₂(s) + CO₂(g) → CaCO₃(g) + H₂O(l)",
+        "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+        "Ca(OH)₂(g) + CO₂(aq) → CaCO₃(s) + H₂O(s)"
+      ],
+      "answer": 2,
+      "explanation": "बुझा चूना जलीय विलयन (aq), CO₂ गैस (g), कैल्शियम कार्बोनेट ठोस (s) तथा जल द्रव (l) है।\nSlaked lime is aqueous (aq), CO₂ is gas (g), calcium carbonate is solid (s), and water is liquid (l)."
+    },
+    {
+      "id": "C10SCI-01-052",
+      "q": "HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + H₂O को संतुलित करने पर H₂O का गुणांक क्या होगा? / What is the coefficient of H₂O when HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + H₂O is balanced?",
+      "options": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "संतुलित समीकरण: 2HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2H₂O।\nBalanced equation: 2HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2H₂O."
+    },
+    {
+      "id": "C10SCI-01-053",
+      "q": "2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂ में अभिकारक पक्ष पर कुल हाइड्रोजन परमाणु कितने हैं? / How many H atoms are on the reactant side of 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂?",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "3H₂SO₄ में 3×2 = 6 हाइड्रोजन परमाणु हैं।\nThere are 3×2 = 6 hydrogen atoms in 3H₂SO₄."
+    },
+    {
+      "id": "C10SCI-01-054",
+      "q": "रासायनिक समीकरण में '(l)' प्रतीक का उपयोग किसके लिए होता है? / What is the symbol '(l)' used for in a chemical equation?",
+      "options": [
+        "हल्का पदार्थ / Light substance",
+        "द्रव अवस्था / Liquid state",
+        "कम दाब / Low pressure",
+        "सीमित मात्रा / Limited quantity"
+      ],
+      "answer": 1,
+      "explanation": "(l) प्रतीक शुद्ध द्रव अवस्था (Liquid state) को दर्शाता है, जैसे H₂O(l)।\nThe symbol (l) represents the pure liquid state, e.g., H₂O(l)."
+    },
+    {
+      "id": "C10SCI-01-055",
+      "q": "4Fe + 3O₂ → 2Fe₂O₃ समीकरण में ऑक्सीजन के कितने अणु भाग लेते हैं? / How many molecules of oxygen participate in 4Fe + 3O₂ → 2Fe₂O₃?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "O₂ का गुणांक 3 है, अतः ऑक्सीजन के 3 अणु (और 6 परमाणु) भाग लेते हैं।\nThe coefficient of O₂ is 3, so 3 molecules (and 6 atoms) of oxygen participate."
+    },
+    {
+      "id": "C10SCI-01-056",
+      "q": "संतुलित समीकरण 2KBr + BaI₂ → 2KI + BaBr₂ किसका सही उदाहरण है? / The balanced equation 2KBr + BaI₂ → 2KI + BaBr₂ is a correct example of:",
+      "options": [
+        "संयोजन / Combination",
+        "वियोजन / Decomposition",
+        "विस्थापन / Displacement",
+        "द्विविस्थापन / Double displacement"
+      ],
+      "answer": 3,
+      "explanation": "यहाँ K⁺ और Ba²⁺ आयनों का परस्पर आदान-प्रदान हुआ है, अतः यह द्विविस्थापन अभिक्रिया है।\nHere, K⁺ and Ba²⁺ ions are mutually exchanged, so it is a double displacement reaction."
+    },
+    {
+      "id": "C10SCI-01-057",
+      "q": "रासायनिक समीकरण के दोनों पक्षों पर परमाणुओं की संख्या बराबर करना क्या कहलाता है? / What is making the number of atoms equal on both sides of a chemical equation called?",
+      "options": [
+        "समीकरण संतुलित करना / Balancing an equation",
+        "समीकरण लिखना / Writing an equation",
+        "समीकरण विघटन / Decomposing an equation",
+        "समीकरण संक्षारण / Corroding an equation"
+      ],
+      "answer": 0,
+      "explanation": "द्रव्यमान संरक्षण नियम के पालन हेतु दोनों पक्षों पर परमाणुओं की संख्या समान करना समीकरण संतुलित करना कहलाता है।\nEqualising the number of atoms on both sides to obey the law of conservation of mass is called balancing an equation."
+    },
+    {
+      "id": "C10SCI-01-058",
+      "q": "निम्न में से कौन-सा समीकरण 2AgBr → 2Ag + Br₂ के लिए सही परिस्थिति दर्शाता है? / Which condition is correct for 2AgBr → 2Ag + Br₂?",
+      "options": [
+        "विद्युत धारा / Electric current",
+        "सूर्य का प्रकाश / Sunlight",
+        "केवल ठंडा करना / Only cooling",
+        "उच्च दाब / High pressure"
+      ],
+      "answer": 1,
+      "explanation": "सिल्वर ब्रोमाइड सूर्य के प्रकाश की उपस्थिति में अपघटित होता है।\nSilver bromide decomposes in the presence of sunlight."
+    },
+    {
+      "id": "C10SCI-01-059",
+      "q": "NaOH + H₂SO₄ → Na₂SO₄ + H₂O को संतुलित करने के लिए NaOH और H₂O के गुणांक क्या होंगे? / To balance NaOH + H₂SO₄ → Na₂SO₄ + H₂O, what are the coefficients of NaOH and H₂O?",
+      "options": [
+        "1 और 1 / 1 and 1",
+        "2 और 1 / 2 and 1",
+        "2 और 2 / 2 and 2",
+        "1 और 2 / 1 and 2"
+      ],
+      "answer": 2,
+      "explanation": "संतुलित समीकरण: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O।\nBalanced equation: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O."
+    },
+    {
+      "id": "C10SCI-01-060",
+      "q": "H₂(g) + Cl₂(g) → 2HCl(g) समीकरण में अभिकारक और उत्पाद के अणुओं का अनुपात क्या है? / What is the ratio of reactant molecules to product molecules in H₂(g) + Cl₂(g) → 2HCl(g)?",
+      "options": [
+        "1 : 2",
+        "3 : 2",
+        "2 : 1",
+        "2 : 2 (या 1 : 1)"
+      ],
+      "answer": 3,
+      "explanation": "बाईं ओर 1 H₂ + 1 Cl₂ = 2 अणु और दाईं ओर 2 HCl = 2 अणु हैं, अतः अनुपात 1:1 है।\nLeft side has 1 H₂ + 1 Cl₂ = 2 molecules and right side has 2 HCl = 2 molecules, so the ratio is 1:1."
+    },
+    {
+      "id": "C10SCI-01-061",
+      "q": "निम्न में से कौन-सा समीकरण BaCl₂ + H₂SO₄ → BaSO₄ + 2HCl के बारे में सत्य है? / Which is true about BaCl₂ + H₂SO₄ → BaSO₄ + 2HCl?",
+      "options": [
+        "यह संतुलित है / It is balanced",
+        "यह असंतुलित है / It is unbalanced",
+        "इसमें O₂ निकलती है / It evolves O₂",
+        "इसमें H₂ निकलती है / It evolves H₂"
+      ],
+      "answer": 0,
+      "explanation": "दोनों पक्षों पर Ba=1, Cl=2, H=2, S=1, O=4 परमाणु हैं, अतः यह पूरी तरह संतुलित है।\nBoth sides have Ba=1, Cl=2, H=2, S=1, O=4 atoms, so it is completely balanced."
+    },
+    {
+      "id": "C10SCI-01-062",
+      "q": "तीर के ऊपर 'Δ' (डेल्टा) चिह्न का क्या अर्थ होता है? / What does the symbol 'Δ' (delta) above an arrow mean?",
+      "options": [
+        "विद्युत धारा / Electric current",
+        "ऊष्मा / गर्म करना / Heat / Heating",
+        "प्रकाश / Light",
+        "जल / Water"
+      ],
+      "answer": 1,
+      "explanation": "रासायनिक समीकरण में Δ चिह्न अभिक्रिया के लिए ऊष्मा दिए जाने को दर्शाता है।\nIn a chemical equation, the symbol Δ indicates that heat is supplied for the reaction."
+    },
+    {
+      "id": "C10SCI-01-063",
+      "q": "निम्न समीकरण में x क्या है: 2FeSO₄(s) --(ऊष्मा)--> Fe₂O₃(s) + x(g) + SO₃(g)? / What is x in 2FeSO₄(s) --(Heat)--> Fe₂O₃(s) + x(g) + SO₃(g)?",
+      "options": [
+        "O₂",
+        "H₂S",
+        "SO₂",
+        "CO₂"
+      ],
+      "answer": 2,
+      "explanation": "फेरस सल्फेट के ऊष्मीय वियोजन से Fe₂O₃, SO₂ और SO₃ प्राप्त होते हैं।\nThermal decomposition of ferrous sulphate produces Fe₂O₃, SO₂, and SO₃."
+    },
+    {
+      "id": "C10SCI-01-064",
+      "q": "Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag में दोनों पक्षों पर नाइट्रोजन के कितने परमाणु हैं? / How many nitrogen atoms are on each side in Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag?",
+      "options": [
+        "1",
+        "6",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "2AgNO₃ में 2 और Zn(NO₃)₂ में भी 2 नाइट्रोजन परमाणु हैं।\nThere are 2 nitrogen atoms in 2AgNO₃ and 2 in Zn(NO₃)₂."
+    },
+    {
+      "id": "C10SCI-01-065",
+      "q": "शब्द समीकरण की तुलना में रासायनिक सूत्र समीकरण का क्या लाभ है? / What is the advantage of a symbolic chemical equation over a word equation?",
+      "options": [
+        "यह अधिक संक्षिप्त और उपयोगी होता है / It is more concise and useful",
+        "यह लंबा होता है / It is longer",
+        "इसमें परमाणुओं की संख्या नहीं दिखती / It hides the number of atoms",
+        "इसे संतुलित नहीं किया जा सकता / It cannot be balanced"
+      ],
+      "answer": 0,
+      "explanation": "रासायनिक सूत्रों से बना समीकरण संक्षिप्त होता है और परमाणुओं की सटीक संख्या दर्शाता है।\nA symbolic equation is concise and shows the exact number of atoms involved."
+    },
+    {
+      "id": "C10SCI-01-066",
+      "q": "ऐसी अभिक्रिया जिसमें दो या अधिक अभिकारक मिलकर एकल उत्पाद बनाते हैं, क्या कहलाती है? / A reaction in which two or more reactants combine to form a single product is called:",
+      "options": [
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "संयोजन अभिक्रिया / Combination reaction",
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction"
+      ],
+      "answer": 1,
+      "explanation": "संयोजन अभिक्रिया में दो या दो से अधिक पदार्थ संयोग कर एक ही उत्पाद बनाते हैं।\nIn a combination reaction, two or more substances combine to form a single product."
+    },
+    {
+      "id": "C10SCI-01-067",
+      "q": "बिना बुझे चूने (Quick lime) का रासायनिक सूत्र क्या है? / What is the chemical formula of quick lime?",
+      "options": [
+        "Ca(OH)₂",
+        "CaCO₃",
+        "CaO",
+        "CaCl₂"
+      ],
+      "answer": 2,
+      "explanation": "बिना बुझा चूना कैल्शियम ऑक्साइड (CaO) होता है।\nQuick lime is calcium oxide (CaO)."
+    },
+    {
+      "id": "C10SCI-01-068",
+      "q": "बुझे हुए चूने (Slaked lime) का रासायनिक सूत्र क्या है? / What is the chemical formula of slaked lime?",
+      "options": [
+        "CaO",
+        "CaSO₄",
+        "CaCO₃",
+        "Ca(OH)₂"
+      ],
+      "answer": 3,
+      "explanation": "बिना बुझे चूने (CaO) की जल से अभिक्रिया पर बुझा हुआ चूना Ca(OH)₂ बनता है।\nWhen quick lime (CaO) reacts with water, slaked lime Ca(OH)₂ is formed."
+    },
+    {
+      "id": "C10SCI-01-069",
+      "q": "CaO(s) + H₂O(l) → Ca(OH)₂(aq) + ऊष्मा किस प्रकार की अभिक्रिया है? / What type of reaction is CaO(s) + H₂O(l) → Ca(OH)₂(aq) + Heat?",
+      "options": [
+        "संयोजन एवं ऊष्माक्षेपी / Combination and exothermic",
+        "वियोजन एवं ऊष्माशोषी / Decomposition and endothermic",
+        "विस्थापन एवं ऊष्माक्षेपी / Displacement and exothermic",
+        "द्विविस्थापन एवं ऊष्माशोषी / Double displacement and endothermic"
+      ],
+      "answer": 0,
+      "explanation": "इसमें दो अभिकारक मिलकर एक उत्पाद बनाते हैं और अत्यधिक ऊष्मा मुक्त होती है, अतः यह संयोजन एवं ऊष्माक्षेपी है।\nTwo reactants combine to form one product and large heat is released, so it is combination and exothermic."
+    },
+    {
+      "id": "C10SCI-01-070",
+      "q": "दीवारों पर सफेदी करने के दो-तीन दिन बाद दीवारों पर चमक किस पदार्थ के बनने से आती है? / Which substance forms on walls 2–3 days after whitewashing, giving them a shiny finish?",
+      "options": [
+        "कैल्शियम ऑक्साइड / Calcium oxide",
+        "कैल्शियम कार्बोनेट / Calcium carbonate",
+        "कैल्शियम हाइड्रॉक्साइड / Calcium hydroxide",
+        "कैल्शियम क्लोराइड / Calcium chloride"
+      ],
+      "answer": 1,
+      "explanation": "बुझा चूना वायु की CO₂ से धीरे-धीरे अभिक्रिया कर CaCO₃ की पतली परत बनाता है जिससे दीवारों पर चमक आती है।\nSlaked lime reacts slowly with CO₂ in air to form a thin shiny layer of calcium carbonate (CaCO₃)."
+    },
+    {
+      "id": "C10SCI-01-071",
+      "q": "संगमरमर (Marble) का रासायनिक सूत्र क्या है? / What is the chemical formula of marble?",
+      "options": [
+        "CaO",
+        "Ca(OH)₂",
+        "CaCO₃",
+        "CaOCl₂"
+      ],
+      "answer": 2,
+      "explanation": "संगमरमर, चूना पत्थर और खड़िया (Chalk) सभी का रासायनिक सूत्र CaCO₃ होता है।\nMarble, limestone, and chalk all have the chemical formula CaCO₃."
+    },
+    {
+      "id": "C10SCI-01-072",
+      "q": "कोयले का दहन: C(s) + O₂(g) → CO₂(g) किस प्रकार की अभिक्रिया है? / Burning of coal: C(s) + O₂(g) → CO₂(g) is what type of reaction?",
+      "options": [
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction",
+        "संयोजन अभिक्रिया / Combination reaction"
+      ],
+      "answer": 3,
+      "explanation": "इसमें कार्बन और ऑक्सीजन मिलकर एकल उत्पाद कार्बन डाइऑक्साइड बनाते हैं।\nHere, carbon and oxygen combine to form a single product, carbon dioxide."
+    },
+    {
+      "id": "C10SCI-01-073",
+      "q": "प्राकृतिक गैस (मीथेन) के दहन से कौन-से उत्पाद बनते हैं? / Which products are formed by the combustion of natural gas (methane)?",
+      "options": [
+        "CO₂ और H₂O / CO₂ and H₂O",
+        "CO और H₂ / CO and H₂",
+        "C और H₂O / C and H₂O",
+        "CO₂ और O₂ / CO₂ and O₂"
+      ],
+      "answer": 0,
+      "explanation": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) + ऊष्मा।\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) + Heat."
+    },
+    {
+      "id": "C10SCI-01-074",
+      "q": "साक-सब्जियों (वनस्पति द्रव्य) का विघटित होकर कंपोस्ट बनना किस प्रकार की अभिक्रिया है? / Decomposition of vegetable matter into compost is an example of:",
+      "options": [
+        "ऊष्माशोषी अभिक्रिया / Endothermic reaction",
+        "ऊष्माक्षेपी अभिक्रिया / Exothermic reaction",
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "विद्युत अपघटन / Electrolysis"
+      ],
+      "answer": 1,
+      "explanation": "वनस्पति द्रव्य के विघटन से कंपोस्ट बनते समय ऊष्मा मुक्त होती है, अतः यह ऊष्माक्षेपी अभिक्रिया है।\nHeat is released during the decomposition of vegetable matter into compost, making it an exothermic reaction."
+    },
+    {
+      "id": "C10SCI-01-075",
+      "q": "जिन अभिक्रियाओं में उत्पाद के साथ ऊष्मा भी उत्पन्न होती है, उन्हें क्या कहते हैं? / Reactions in which heat is released along with the formation of products are called:",
+      "options": [
+        "ऊष्माशोषी अभिक्रियाएँ / Endothermic reactions",
+        "प्रकाश रासायनिक अभिक्रियाएँ / Photochemical reactions",
+        "ऊष्माक्षेपी अभिक्रियाएँ / Exothermic reactions",
+        "उदासीनीकरण अभिक्रियाएँ / Neutralisation reactions"
+      ],
+      "answer": 2,
+      "explanation": "ऊष्माक्षेपी (Exothermic) अभिक्रियाओं में ऊष्मा का उत्सर्जन होता है।\nExothermic reactions release heat energy during product formation."
+    },
+    {
+      "id": "C10SCI-01-076",
+      "q": "श्वसन अभिक्रिया में ग्लूकोज (C₆H₁₂O₆) किसके साथ अभिक्रिया करता है? / With what does glucose (C₆H₁₂O₆) react during respiration?",
+      "options": [
+        "कार्बन डाइऑक्साइड / Carbon dioxide",
+        "नाइट्रोजन / Nitrogen",
+        "हाइड्रोजन / Hydrogen",
+        "ऑक्सीजन / Oxygen"
+      ],
+      "answer": 3,
+      "explanation": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा।\nC₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy."
+    },
+    {
+      "id": "C10SCI-01-077",
+      "q": "हाइड्रोजन और ऑक्सीजन से जल का बनना (2H₂ + O₂ → 2H₂O) कौन-सी अभिक्रिया है? / Formation of water from hydrogen and oxygen (2H₂ + O₂ → 2H₂O) is a:",
+      "options": [
+        "संयोजन अभिक्रिया / Combination reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "अवक्षेपण अभिक्रिया / Precipitation reaction"
+      ],
+      "answer": 0,
+      "explanation": "दो तत्व H₂ और O₂ जुड़कर एक ही यौगिक H₂O बनाते हैं।\nTwo elements H₂ and O₂ combine to form a single compound H₂O."
+    },
+    {
+      "id": "C10SCI-01-078",
+      "q": "सफेदी करने के लिए प्रयुक्त विलयन किस पदार्थ को जल में मिलाकर बनाया जाता है? / The solution used for whitewashing is made by mixing which substance in water?",
+      "options": [
+        "कैल्शियम कार्बोनेट (CaCO₃) / Calcium carbonate",
+        "कैल्शियम ऑक्साइड (CaO) / Calcium oxide",
+        "सोडियम क्लोराइड (NaCl) / Sodium chloride",
+        "पोटैशियम हाइड्रॉक्साइड (KOH) / Potassium hydroxide"
+      ],
+      "answer": 1,
+      "explanation": "बिना बुझे चूने (CaO) को पानी में डालने पर कैल्शियम हाइड्रॉक्साइड Ca(OH)₂ का विलयन बनता है।\nAdding quick lime (CaO) to water produces calcium hydroxide Ca(OH)₂ solution."
+    },
+    {
+      "id": "C10SCI-01-079",
+      "q": "कैल्शियम हाइड्रॉक्साइड वायु की किस गैस से अभिक्रिया कर CaCO₃ बनाता है? / Calcium hydroxide reacts with which gas in air to form CaCO₃?",
+      "options": [
+        "O₂",
+        "N₂",
+        "CO₂",
+        "H₂"
+      ],
+      "answer": 2,
+      "explanation": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)।\nCa(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)."
+    },
+    {
+      "id": "C10SCI-01-080",
+      "q": "बिना बुझे चूने और जल की अभिक्रिया जिस बीकर में होती है, वह कैसा हो जाता है? / How does the beaker feel when quick lime reacts with water?",
+      "options": [
+        "बर्फ जैसा ठंडा / Ice-cold",
+        "रंगहीन / Colourless",
+        "सामान्य ताप पर / At normal temperature",
+        "अत्यधिक गर्म / Very hot"
+      ],
+      "answer": 3,
+      "explanation": "यह प्रबल ऊष्माक्षेपी अभिक्रिया है, इसलिए बीकर अत्यधिक गर्म हो जाता है।\nIt is a strongly exothermic reaction, so the beaker becomes very hot."
+    },
+    {
+      "id": "C10SCI-01-081",
+      "q": "निम्न में से कौन-सी संयोजन अभिक्रिया है? / Which of the following is a combination reaction?",
+      "options": [
+        "CaO + H₂O → Ca(OH)₂",
+        "2FeSO₄ → Fe₂O₃ + SO₂ + SO₃",
+        "Zn + CuSO₄ → ZnSO₄ + Cu",
+        "AgNO₃ + NaCl → AgCl + NaNO₃"
+      ],
+      "answer": 0,
+      "explanation": "CaO और H₂O जुड़कर एकल उत्पाद Ca(OH)₂ बनाते हैं।\nCaO and H₂O combine to form a single product, Ca(OH)₂."
+    },
+    {
+      "id": "C10SCI-01-082",
+      "q": "निम्न में से कौन-सा ऊष्माक्षेपी अभिक्रिया का उदाहरण नहीं है? / Which of the following is NOT an example of an exothermic reaction?",
+      "options": [
+        "प्राकृतिक गैस का दहन / Burning of natural gas",
+        "चूना पत्थर का ऊष्मीय वियोजन / Thermal decomposition of limestone",
+        "श्वसन / Respiration",
+        "बिना बुझे चूने का जल से संयोजन / Slaking of quick lime"
+      ],
+      "answer": 1,
+      "explanation": "चूना पत्थर (CaCO₃) को तोड़ने के लिए ऊष्मा देनी पड़ती है, अतः यह ऊष्माशोषी अभिक्रिया है।\nHeat must be supplied to break limestone (CaCO₃), so it is an endothermic reaction."
+    },
+    {
+      "id": "C10SCI-01-083",
+      "q": "कार्बन मोनोऑक्साइड और हाइड्रोजन के संयोग से कौन-सा उत्पाद बनता है (340 atm पर)? / What product is formed by the combination of carbon monoxide and hydrogen at 340 atm?",
+      "options": [
+        "एथेनॉल / Ethanol",
+        "मीथेन / Methane",
+        "मेथनॉल / Methanol",
+        "एथेनोइक अम्ल / Ethanoic acid"
+      ],
+      "answer": 2,
+      "explanation": "CO(g) + 2H₂(g) → CH₃OH(l) (मेथनॉल)।\nCO(g) + 2H₂(g) → CH₃OH(l) (methanol)."
+    },
+    {
+      "id": "C10SCI-01-084",
+      "q": "अमोनिया गैस का निर्माण (N₂ + 3H₂ → 2NH₃) किस प्रकार की अभिक्रिया है? / Formation of ammonia (N₂ + 3H₂ → 2NH₃) is what type of reaction?",
+      "options": [
+        "वियोजन / Decomposition",
+        "द्विविस्थापन / Double displacement",
+        "विस्थापन / Displacement",
+        "संयोजन / Combination"
+      ],
+      "answer": 3,
+      "explanation": "नाइट्रोजन और हाइड्रोजन जुड़कर एकल उत्पाद अमोनिया बनाते हैं।\nNitrogen and hydrogen combine to form a single product, ammonia."
+    },
+    {
+      "id": "C10SCI-01-085",
+      "q": "क्या सभी संयोजन अभिक्रियाएँ ऊष्माक्षेपी होती हैं? / Are all combination reactions exothermic?",
+      "options": [
+        "नहीं, कुछ संयोजन अभिक्रियाएँ ऊष्माशोषी भी होती हैं / No, some combination reactions are endothermic",
+        "हाँ, सभी संयोजन अभिक्रियाएँ ऊष्माक्षेपी हैं / Yes, all combination reactions are exothermic",
+        "सभी संयोजन अभिक्रियाएँ ऊष्माशोषी हैं / All combination reactions are endothermic",
+        "कोई भी नहीं / None of these"
+      ],
+      "answer": 0,
+      "explanation": "अधिकांश संयोजन अभिक्रियाएँ ऊष्माक्षेपी होती हैं, लेकिन कुछ (जैसे N₂ + O₂ → 2NO) ऊष्माशोषी भी होती हैं।\nMost combination reactions are exothermic, though some (like N₂ + O₂ → 2NO) are endothermic."
+    },
+    {
+      "id": "C10SCI-01-086",
+      "q": "पाचन के दौरान चावल, आलू तथा ब्रेड में मौजूद कार्बोहाइड्रेट टूटकर क्या बनता है? / During digestion, carbohydrates in rice, potatoes, and bread break down into:",
+      "options": [
+        "प्रोटीन / Proteins",
+        "ग्लूकोज / Glucose",
+        "वसा / Fats",
+        "विटामिन / Vitamins"
+      ],
+      "answer": 1,
+      "explanation": "कार्बोहाइड्रेट पाचन के दौरान ग्लूकोज में टूटते हैं, जो श्वसन में ऑक्सीजन से मिलकर ऊर्जा देते हैं।\nCarbohydrates break down into glucose during digestion, which combines with oxygen in respiration to give energy."
+    },
+    {
+      "id": "C10SCI-01-087",
+      "q": "मैग्नीशियम और ऑक्सीजन की अभिक्रिया (2Mg + O₂ → 2MgO) किस श्रेणी में आती है? / Which category does 2Mg + O₂ → 2MgO belong to?",
+      "options": [
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "संयोजन अभिक्रिया / Combination reaction",
+        "अवक्षेपण अभिक्रिया / Precipitation reaction"
+      ],
+      "answer": 2,
+      "explanation": "दो अभिकारक Mg और O₂ मिलकर एकल उत्पाद MgO बनाते हैं।\nTwo reactants Mg and O₂ combine to form a single product MgO."
+    },
+    {
+      "id": "C10SCI-01-088",
+      "q": "सल्फर का हवा में जलना (S + O₂ → SO₂) किस प्रकार की अभिक्रिया है? / Burning of sulphur in air (S + O₂ → SO₂) is a:",
+      "options": [
+        "अपचयन अभिक्रिया / Reduction reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "संयोजन अभिक्रिया / Combination reaction"
+      ],
+      "answer": 3,
+      "explanation": "सल्फर और ऑक्सीजन संयोग कर सल्फर डाइऑक्साइड गैस बनाते हैं।\nSulphur and oxygen combine to form sulphur dioxide gas."
+    },
+    {
+      "id": "C10SCI-01-089",
+      "q": "हाइड्रोजन और क्लोरीन की अभिक्रिया (H₂ + Cl₂ → 2HCl) में कितने उत्पाद बनते हैं? / How many types of products are formed in H₂ + Cl₂ → 2HCl?",
+      "options": [
+        "एक (केवल HCl) / One (only HCl)",
+        "दो / Two",
+        "तीन / Three",
+        "शून्य / Zero"
+      ],
+      "answer": 0,
+      "explanation": "संयोजन अभिक्रिया में हमेशा एक ही प्रकार का उत्पाद बनता है।\nIn a combination reaction, only one type of product is formed."
+    },
+    {
+      "id": "C10SCI-01-090",
+      "q": "अभिकथन (A): दीवारों पर सफेदी के लिए Ca(OH)₂ का उपयोग होता है। कारण (R): यह वायु की CO₂ से मिलकर CaCO₃ बनाता है। / Assertion (A): Ca(OH)₂ is used for whitewashing walls. Reason (R): It reacts with CO₂ in air to form CaCO₃.",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है किंतु R असत्य है / A is true but R is false",
+        "A असत्य है किंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 1,
+      "explanation": "Ca(OH)₂ वायुमंडलीय CO₂ से अभिक्रिया कर चमकदार CaCO₃ परत बनाता है।\nCa(OH)₂ reacts with atmospheric CO₂ to form a shiny layer of CaCO₃."
+    },
+    {
+      "id": "C10SCI-01-091",
+      "q": "काली मिट्टी के घरों में चूना पोतने पर पहले दिन चमक क्यों नहीं दिखती? / Why does whitewashed wall not shine immediately on the first day?",
+      "options": [
+        "क्योंकि CaO रंगीन है / Because CaO is coloured",
+        "क्योंकि पानी सूखता नहीं / Because water never dries",
+        "क्योंकि Ca(OH)₂ की CO₂ से अभिक्रिया धीमी होती है / Because the reaction of Ca(OH)₂ with CO₂ is slow",
+        "क्योंकि यह वियोजन अभिक्रिया है / Because it is a decomposition reaction"
+      ],
+      "answer": 2,
+      "explanation": "Ca(OH)₂ और CO₂ की अभिक्रिया होकर CaCO₃ बनने में 2–3 दिन का समय लगता है।\nThe reaction between Ca(OH)₂ and CO₂ to form CaCO₃ takes 2–3 days."
+    },
+    {
+      "id": "C10SCI-01-092",
+      "q": "2NO + O₂ → 2NO₂ अभिक्रिया का उदाहरण है: / 2NO + O₂ → 2NO₂ is an example of:",
+      "options": [
+        "द्विविस्थापन / Double displacement",
+        "वियोजन / Decomposition",
+        "विस्थापन / Displacement",
+        "संयोजन / Combination"
+      ],
+      "answer": 3,
+      "explanation": "इसमें दो अभिकारक NO और O₂ मिलकर एकल उत्पाद NO₂ बनाते हैं।\nTwo reactants NO and O₂ combine to form a single product NO₂."
+    },
+    {
+      "id": "C10SCI-01-093",
+      "q": "सोडियम और क्लोरीन से नमक (NaCl) बनने की अभिक्रिया है: / Formation of salt (NaCl) from sodium and chlorine is:",
+      "options": [
+        "2Na + Cl₂ → 2NaCl (संयोजन)",
+        "2NaCl → 2Na + Cl₂ (वियोजन)",
+        "Na + HCl → NaCl + H₂ (विस्थापन)",
+        "NaOH + HCl → NaCl + H₂O (उदासीनीकरण)"
+      ],
+      "answer": 0,
+      "explanation": "2Na(s) + Cl₂(g) → 2NaCl(s) एक संयोजन अभिक्रिया है।\n2Na(s) + Cl₂(g) → 2NaCl(s) is a combination reaction."
+    },
+    {
+      "id": "C10SCI-01-094",
+      "q": "कैल्शियम ऑक्साइड को सामान्य भाषा में क्या कहते हैं? / What is calcium oxide commonly called?",
+      "options": [
+        "बुझा हुआ चूना / Slaked lime",
+        "बिना बुझा चूना / Quick lime",
+        "चूना पत्थर / Limestone",
+        "जिप्सम / Gypsum"
+      ],
+      "answer": 1,
+      "explanation": "CaO को बिना बुझा चूना (Quick lime) कहा जाता है।\nCaO is commonly known as quick lime."
+    },
+    {
+      "id": "C10SCI-01-095",
+      "q": "निम्न में से कौन-सा समीकरण ऊष्माक्षेपी प्रक्रिया को दर्शाता है? / Which equation represents an exothermic process?",
+      "options": [
+        "2AgCl --(सूर्यप्रकाश)--> 2Ag + Cl₂",
+        "CaCO₃ + ऊष्मा → CaO + CO₂",
+        "CH₄ + 2O₂ → CO₂ + 2H₂O + ऊष्मा",
+        "2H₂O --(विद्युत)--> 2H₂ + O₂"
+      ],
+      "answer": 2,
+      "explanation": "मीथेन के दहन में उत्पाद के साथ ऊष्मा निकलती है।\nIn the combustion of methane, heat is released along with the products."
+    },
+    {
+      "id": "C10SCI-01-096",
+      "q": "ऐसी अभिक्रिया जिसमें एकल अभिकारक टूटकर दो या अधिक छोटे उत्पाद बनाता है, क्या कहलाती है? / A reaction in which a single reactant breaks down to give two or more simpler products is called:",
+      "options": [
+        "संयोजन अभिक्रिया / Combination reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction",
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "वियोजन (अपघटन) अभिक्रिया / Decomposition reaction"
+      ],
+      "answer": 3,
+      "explanation": "वियोजन अभिक्रिया संयोजन अभिक्रिया के विपरीत होती है।\nA decomposition reaction is the opposite of a combination reaction."
+    },
+    {
+      "id": "C10SCI-01-097",
+      "q": "फेरस सल्फेट क्रिस्टल (FeSO₄·7H₂O) का मूल रंग क्या होता है? / What is the original colour of ferrous sulphate crystals (FeSO₄·7H₂O)?",
+      "options": [
+        "हरा / Green",
+        "नीला / Blue",
+        "पीला / Yellow",
+        "सफेद / White"
+      ],
+      "answer": 0,
+      "explanation": "फेरस सल्फेट के क्रिस्टल हरे रंग के होते हैं।\nFerrous sulphate crystals are green in colour."
+    },
+    {
+      "id": "C10SCI-01-098",
+      "q": "फेरस सल्फेट को गर्म करने पर कौन-सी गंध आती है? / What smell is produced on heating ferrous sulphate crystals?",
+      "options": [
+        "मीठी गंध / Sweet smell",
+        "जलते हुए गंधक (सल्फर) जैसी गंध / Smell of burning sulphur",
+        "सिरके जैसी गंध / Smell of vinegar",
+        "कोई गंध नहीं / No smell"
+      ],
+      "answer": 1,
+      "explanation": "गर्म करने पर SO₂ और SO₃ गैसें निकलती हैं जिनमें जलते सल्फर जैसी गंध आती है।\nOn heating, SO₂ and SO₃ gases are evolved, which have the characteristic odour of burning sulphur."
+    },
+    {
+      "id": "C10SCI-01-099",
+      "q": "फेरस सल्फेट के ऊष्मीय वियोजन से प्राप्त ठोस Fe₂O₃ का रंग क्या होता है? / What is the colour of the solid Fe₂O₃ obtained by thermal decomposition of ferrous sulphate?",
+      "options": [
+        "पीला / Yellow",
+        "हरा / Green",
+        "भूरा-लाल / Reddish-brown",
+        "नीला / Blue"
+      ],
+      "answer": 2,
+      "explanation": "फेरिक ऑक्साइड (Fe₂O₃) लाल-भूरे रंग का ठोस पदार्थ है।\nFerric oxide (Fe₂O₃) is a reddish-brown solid substance."
+    },
+    {
+      "id": "C10SCI-01-100",
+      "q": "चूना पत्थर (CaCO₃) को गर्म करने पर कौन-सी गैस निकलती है? / Which gas is evolved when limestone (CaCO₃) is heated?",
+      "options": [
+        "O₂",
+        "NO₂",
+        "H₂",
+        "CO₂"
+      ],
+      "answer": 3,
+      "explanation": "CaCO₃(s) --(ऊष्मा)--> CaO(s) + CO₂(g)।\nCaCO₃(s) --(Heat)--> CaO(s) + CO₂(g)."
+    },
+    {
+      "id": "C10SCI-01-101",
+      "q": "सीमेंट के निर्माण में किस यौगिक (CaO) का व्यापक उपयोग होता है? / Which compound obtained by heating limestone is widely used in cement manufacture?",
+      "options": [
+        "कैल्शियम ऑक्साइड (CaO) / Calcium oxide",
+        "फेरिक ऑक्साइड / Ferric oxide",
+        "लेड ऑक्साइड / Lead oxide",
+        "सिल्वर क्लोराइड / Silver chloride"
+      ],
+      "answer": 0,
+      "explanation": "चूना पत्थर के ऊष्मीय वियोजन से प्राप्त CaO (बिना बुझा चूना) का उपयोग सीमेंट निर्माण में होता है।\nCaO (quick lime) obtained by thermal decomposition of limestone is used in manufacturing cement."
+    },
+    {
+      "id": "C10SCI-01-102",
+      "q": "लेड नाइट्रेट Pb(NO₃)₂ को गर्म करने पर निकलने वाली भूरे रंग की गैस कौन-सी है? / What is the brown-coloured gas evolved on heating lead nitrate Pb(NO₃)₂?",
+      "options": [
+        "ऑक्सीजन (O₂) / Oxygen",
+        "नाइट्रोजन डाइऑक्साइड (NO₂) / Nitrogen dioxide",
+        "सल्फर डाइऑक्साइड (SO₂) / Sulphur dioxide",
+        "कार्बन डाइऑक्साइड (CO₂) / Carbon dioxide"
+      ],
+      "answer": 1,
+      "explanation": "2Pb(NO₃)₂(s) --(ऊष्मा)--> 2PbO(s) + 4NO₂(g) + O₂(g)। यहाँ NO₂ का रंग भूरा होता है।\n2Pb(NO₃)₂(s) --(Heat)--> 2PbO(s) + 4NO₂(g) + O₂(g). Here, NO₂ is a brown fume gas."
+    },
+    {
+      "id": "C10SCI-01-103",
+      "q": "लेड नाइट्रेट के ऊष्मीय वियोजन के बाद शेष बचा ठोस उत्पाद PbO किस रंग का होता है? / What is the colour of the solid residue PbO left after heating lead nitrate?",
+      "options": [
+        "हरा / Green",
+        "नीला / Blue",
+        "पीला / Yellow",
+        "काला / Black"
+      ],
+      "answer": 2,
+      "explanation": "लेड ऑक्साइड (PbO) पीले रंग का ठोस अवशेष है।\nLead oxide (PbO) is a yellow solid residue."
+    },
+    {
+      "id": "C10SCI-01-104",
+      "q": "जल के विद्युत अपघटन में कैथोड और एनोड पर क्रमशः कौन-सी गैसें एकत्र होती हैं? / During electrolysis of water, which gases are collected at the cathode and anode respectively?",
+      "options": [
+        "ऑक्सीजन और हाइड्रोजन / Oxygen and hydrogen",
+        "दोनों पर ऑक्सीजन / Oxygen at both",
+        "दोनों पर हाइड्रोजन / Hydrogen at both",
+        "हाइड्रोजन और ऑक्सीजन / Hydrogen and oxygen"
+      ],
+      "answer": 3,
+      "explanation": "ऋण इलेक्ट्रोड (कैथोड) पर हाइड्रोजन (H₂) तथा धन इलेक्ट्रोड (एनोड) पर ऑक्सीजन (O₂) गैस एकत्र होती है।\nHydrogen (H₂) is collected at the cathode (negative electrode) and oxygen (O₂) at the anode (positive electrode)."
+    },
+    {
+      "id": "C10SCI-01-105",
+      "q": "जल के विद्युत अपघटन में प्राप्त हाइड्रोजन और ऑक्सीजन के आयतन का अनुपात कितना होता है? / What is the ratio of the volume of hydrogen to oxygen obtained during electrolysis of water?",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 1",
+        "4 : 1"
+      ],
+      "answer": 0,
+      "explanation": "2H₂O → 2H₂ + O₂। अतः हाइड्रोजन गैस का आयतन ऑक्सीजन गैस से दोगुना (2:1) होता है।\n2H₂O → 2H₂ + O₂. Therefore, the volume of hydrogen gas is twice that of oxygen gas (2:1)."
+    },
+    {
+      "id": "C10SCI-01-106",
+      "q": "जल के विद्युत अपघटन के दौरान जल में तनु सल्फ्यूरिक अम्ल की कुछ बूँदें क्यों डाली जाती हैं? / Why are a few drops of dilute sulphuric acid added to water during its electrolysis?",
+      "options": [
+        "जल को रंगीन बनाने के लिए / To colour the water",
+        "जल की विद्युत चालकता बढ़ाने के लिए / To increase the electrical conductivity of water",
+        "जल को ठंडा करने के लिए / To cool the water",
+        "ऑक्सीजन को रोकने के लिए / To stop oxygen evolution"
+      ],
+      "answer": 1,
+      "explanation": "शुद्ध जल विद्युत का कुचालक होता है, अतः अम्ल की बूँदें मिलाने से वह सुचालक बन जाता है।\nPure water is a poor conductor of electricity; adding acid makes it a good conductor."
+    },
+    {
+      "id": "C10SCI-01-107",
+      "q": "सूर्य के प्रकाश में रखने पर सफेद सिल्वर क्लोराइड (AgCl) किस रंग का हो जाता है? / What colour does white silver chloride (AgCl) turn when placed in sunlight?",
+      "options": [
+        "नीला / Blue",
+        "लाल / Red",
+        "धूसर (ग्रे) / Grey",
+        "हरा / Green"
+      ],
+      "answer": 2,
+      "explanation": "सूर्यप्रकाश की उपस्थिति में 2AgCl → 2Ag + Cl₂ अभिक्रिया होकर धूसर रंग की सिल्वर बनती है।\nIn sunlight, AgCl decomposes into grey-coloured silver metal and chlorine gas."
+    },
+    {
+      "id": "C10SCI-01-108",
+      "q": "श्याम-श्वेत फोटोग्राफी (Black and white photography) में किस यौगिक का उपयोग होता है? / Which compound is used in black and white photography?",
+      "options": [
+        "कॉपर सल्फेट (CuSO₄) / Copper sulphate",
+        "कैल्शियम कार्बोनेट (CaCO₃) / Calcium carbonate",
+        "सोडियम क्लोराइड (NaCl) / Sodium chloride",
+        "सिल्वर ब्रोमाइड (AgBr) / Silver bromide"
+      ],
+      "answer": 3,
+      "explanation": "सिल्वर ब्रोमाइड (AgBr) प्रकाश संवेदनशील होता है और श्याम-श्वेत फोटोग्राफी में प्रयुक्त होता है।\nSilver bromide (AgBr) is light-sensitive and is used in black and white photography."
+    },
+    {
+      "id": "C10SCI-01-109",
+      "q": "जिन अभिक्रियाओं में ऊर्जा अवशोषित होती है, उन्हें क्या कहते हैं? / Reactions in which energy is absorbed are known as:",
+      "options": [
+        "ऊष्माशोषी अभिक्रियाएँ / Endothermic reactions",
+        "ऊष्माक्षेपी अभिक्रियाएँ / Exothermic reactions",
+        "संयोजन अभिक्रियाएँ / Combination reactions",
+        "विस्थापन अभिक्रियाएँ / Displacement reactions"
+      ],
+      "answer": 0,
+      "explanation": "ऊष्माशोषी (Endothermic) अभिक्रियाओं को संपन्न होने के लिए ऊष्मा, प्रकाश या विद्युत ऊर्जा की आवश्यकता होती है।\nEndothermic reactions require energy in the form of heat, light, or electricity to proceed."
+    },
+    {
+      "id": "C10SCI-01-110",
+      "q": "बेरियम हाइड्रॉक्साइड Ba(OH)₂ और अमोनियम क्लोराइड NH₄Cl की अभिक्रिया के दौरान परखनली कैसी हो जाती है? / How does the test tube feel during the reaction between Ba(OH)₂ and NH₄Cl?",
+      "options": [
+        "गर्म / Hot",
+        "ठंडी / Cold",
+        "सामान्य / Normal",
+        "आग पकड़ लेती है / Catches fire"
+      ],
+      "answer": 1,
+      "explanation": "यह ऊष्माशोषी अभिक्रिया है जो आसपास से ऊष्मा सोखती है, जिससे परखनली ठंडी हो जाती है।\nThis is an endothermic reaction that absorbs heat from surroundings, making the test tube feel cold."
+    },
+    {
+      "id": "C10SCI-01-111",
+      "q": "2AgCl(s) --(सूर्यप्रकाश)--> 2Ag(s) + Cl₂(g) किस प्रकार का वियोजन है? / What type of decomposition is 2AgCl(s) --(Sunlight)--> 2Ag(s) + Cl₂(g)?",
+      "options": [
+        "ऊष्मीय वियोजन / Thermal decomposition",
+        "विद्युत वियोजन / Electrolytic decomposition",
+        "प्रकाश रासायनिक वियोजन / Photolytic decomposition",
+        "द्विविस्थापन / Double displacement"
+      ],
+      "answer": 2,
+      "explanation": "यह वियोजन सूर्य के प्रकाश द्वारा होता है, इसलिए इसे प्रकाश वियोजन कहते हैं।\nThis decomposition is caused by sunlight, so it is called photolytic decomposition."
+    },
+    {
+      "id": "C10SCI-01-112",
+      "q": "ऊष्मा के द्वारा किया गया वियोजन क्या कहलाता है? / Decomposition carried out by heating is called:",
+      "options": [
+        "विद्युत अपघटन / Electrolysis",
+        "संक्षारण / Corrosion",
+        "प्रकाश अपघटन / Photolysis",
+        "ऊष्मीय वियोजन / Thermal decomposition"
+      ],
+      "answer": 3,
+      "explanation": "ऊष्मा की मदद से होने वाले अपघटन को ऊष्मीय वियोजन (Thermal decomposition) कहते हैं।\nDecomposition brought about by heat energy is called thermal decomposition."
+    },
+    {
+      "id": "C10SCI-01-113",
+      "q": "विद्युत धारा द्वारा होने वाला वियोजन है: / Which of the following is an example of electrolytic decomposition?",
+      "options": [
+        "2H₂O → 2H₂ + O₂",
+        "CaCO₃ → CaO + CO₂",
+        "2AgBr → 2Ag + Br₂",
+        "2FeSO₄ → Fe₂O₃ + SO₂ + SO₃"
+      ],
+      "answer": 0,
+      "explanation": "जल का हाइड्रोजन और ऑक्सीजन में टूटना विद्युत धारा के कारण होता है।\nBreaking down of water into hydrogen and oxygen is caused by electric current."
+    },
+    {
+      "id": "C10SCI-01-114",
+      "q": "फेरस सल्फेट क्रिस्टल को गर्म करने पर सबसे पहले क्या होता है? / What happens first when green ferrous sulphate crystals are heated?",
+      "options": [
+        "वे विस्फोट करते हैं / They explode",
+        "वे जल का त्याग करते हैं / They lose water of crystallisation",
+        "वे नीले हो जाते हैं / They turn blue",
+        "वे तरल बन जाते हैं / They turn liquid"
+      ],
+      "answer": 1,
+      "explanation": "गर्म करने पर FeSO₄·7H₂O पहले क्रिस्टलन का जल खोकर सफेद निर्जल FeSO₄ बनाता है।\nOn heating, FeSO₄·7H₂O first loses water of crystallisation to form white anhydrous FeSO₄."
+    },
+    {
+      "id": "C10SCI-01-115",
+      "q": "निम्न में से कौन-सा ऊष्माशोषी अभिक्रिया का उदाहरण है? / Which of the following is an example of an endothermic reaction?",
+      "options": [
+        "श्वसन / Respiration",
+        "प्राकृतिक गैस का जलना / Burning of natural gas",
+        "कैल्शियम कार्बोनेट का टूटना / Decomposition of calcium carbonate",
+        "कंपोस्ट का बनना / Formation of compost"
+      ],
+      "answer": 2,
+      "explanation": "CaCO₃ को तोड़ने के लिए ऊष्मा देनी पड़ती है।\nHeat must be supplied to decompose CaCO₃."
+    },
+    {
+      "id": "C10SCI-01-116",
+      "q": "लेड नाइट्रेट को गर्म करने पर उत्पन्न होने वाली दो गैसें कौन-सी हैं? / Which two gases are evolved on heating lead nitrate?",
+      "options": [
+        "H₂ और Cl₂",
+        "SO₂ और SO₃",
+        "CO₂ और O₂",
+        "NO₂ और O₂"
+      ],
+      "answer": 3,
+      "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂↑ + O₂↑।\n2Pb(NO₃)₂ → 2PbO + 4NO₂↑ + O₂↑."
+    },
+    {
+      "id": "C10SCI-01-117",
+      "q": "वियोजन अभिक्रियाएँ सामान्यतः किस प्रकृति की होती हैं? / What is the general energetic nature of decomposition reactions?",
+      "options": [
+        "ऊष्माशोषी / Endothermic",
+        "ऊष्माक्षेपी / Exothermic",
+        "न तो ऊष्माक्षेपी न ऊष्माशोषी / Neither",
+        "केवल अवक्षेपण / Only precipitation"
+      ],
+      "answer": 0,
+      "explanation": "अभिकारकों के बंध तोड़ने के लिए ऊर्जा की आवश्यकता होती है, अतः अधिकांश वियोजन अभिक्रियाएँ ऊष्माशोषी हैं।\nEnergy is needed to break bonds in reactants, so most decomposition reactions are endothermic."
+    },
+    {
+      "id": "C10SCI-01-118",
+      "q": "वियोजन अभिक्रिया में अभिकारकों की संख्या कितनी होती है? / How many reactants are involved in a decomposition reaction?",
+      "options": [
+        "दो / Two",
+        "केवल एक / Only one",
+        "तीन / Three",
+        "चार / Four"
+      ],
+      "answer": 1,
+      "explanation": "एक ही अभिकारक टूटकर दो या अधिक उत्पाद बनाता है।\nA single reactant breaks down into two or more products."
+    },
+    {
+      "id": "C10SCI-01-119",
+      "q": "2H₂O(l) --(विद्युत)--> 2H₂(g) + O₂(g) में एनोड पर एकत्र गैस की पहचान कैसे होती है? / How is the gas collected at the anode identified in electrolysis of water?",
+      "options": [
+        "यह चूने के पानी को दूधिया करती है / It turns lime water milky",
+        "यह पॉप ध्वनि करती है / It gives a pop sound",
+        "यह जलती मोमबत्ती को अधिक तेज जलाती है / It makes a burning candle burn more brightly",
+        "इसमें सल्फर की गंध आती है / It smells of sulphur"
+      ],
+      "answer": 2,
+      "explanation": "एनोड पर ऑक्सीजन (O₂) बनती है, जो दहन में सहायक होती है।\nOxygen (O₂) is formed at the anode, which supports combustion."
+    },
+    {
+      "id": "C10SCI-01-120",
+      "q": "2AgBr(s) --(सूर्यप्रकाश)--> 2Ag(s) + Br₂(g) किस प्रकार की अभिक्रिया है? / What type of reaction is 2AgBr(s) --(Sunlight)--> 2Ag(s) + Br₂(g)?",
+      "options": [
+        "संयोजन / Combination",
+        "द्विविस्थापन / Double displacement",
+        "विस्थापन / Displacement",
+        "प्रकाश वियोजन / Photolytic decomposition"
+      ],
+      "answer": 3,
+      "explanation": "यह सूर्य के प्रकाश की उपस्थिति में होने वाली वियोजन अभिक्रिया है।\nIt is a decomposition reaction occurring in the presence of sunlight."
+    },
+    {
+      "id": "C10SCI-01-121",
+      "q": "सूर्य के प्रकाश से बचने के लिए AgCl को किस रंग की बोतलों में रखा जाता है? / In what coloured bottles is AgCl stored to protect it from sunlight?",
+      "options": [
+        "गहरी भूरी/काली बोतल / Dark brown/black bottles",
+        "पारदर्शी सफेद बोतल / Transparent white bottles",
+        "हल्की हरी बोतल / Light green bottles",
+        "खुले काँच के बर्तन / Open glass jars"
+      ],
+      "answer": 0,
+      "explanation": "गहरी रंगीन बोतलें सूर्य के प्रकाश को अंदर नहीं जाने देतीं जिससे AgCl अपघटित नहीं होता।\nDark coloured bottles block sunlight so AgCl does not undergo photolytic decomposition."
+    },
+    {
+      "id": "C10SCI-01-122",
+      "q": "ऊष्मीय वियोजन अभिक्रिया का एक सही उदाहरण चुनिए: / Choose a correct example of thermal decomposition:",
+      "options": [
+        "C(s) + O₂(g) → CO₂(g)",
+        "CaCO₃(s) --(ऊष्मा)--> CaO(s) + CO₂(g)",
+        "Zn + CuSO₄ → ZnSO₄ + Cu",
+        "Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl"
+      ],
+      "answer": 1,
+      "explanation": "चूना पत्थर को गर्म करने पर CaO और CO₂ बनता है।\nHeating limestone produces CaO and CO₂."
+    },
+    {
+      "id": "C10SCI-01-123",
+      "q": "वियोजन अभिक्रिया में उत्पाद के रूप में हमें क्या मिलता है? / What do we get as products in a decomposition reaction?",
+      "options": [
+        "एकल बड़ा अणु / A single large molecule",
+        "हमेशा केवल जल / Always only water",
+        "दो या अधिक सरल पदार्थ / Two or more simpler substances",
+        "हमेशा केवल गैस / Always only gas"
+      ],
+      "answer": 2,
+      "explanation": "एक जटिल अभिकारक दो या अधिक सरल उत्पादों में टूट जाता है।\nA single reactant breaks down into two or more simpler substances."
+    },
+    {
+      "id": "C10SCI-01-124",
+      "q": "कैल्शियम कार्बोनेट को सामान्यतः किस नाम से जाना जाता है? / What is calcium carbonate commonly known as?",
+      "options": [
+        "बिना बुझा चूना / Quick lime",
+        "धोवन सोडा / Washing soda",
+        "बुझा हुआ चूना / Slaked lime",
+        "चूना पत्थर / Limestone"
+      ],
+      "answer": 3,
+      "explanation": "चूना पत्थर, संगमरमर और खड़िया CaCO₃ के रूप हैं।\nLimestone, marble, and chalk are forms of CaCO₃."
+    },
+    {
+      "id": "C10SCI-01-125",
+      "q": "2FeSO₄(s) --(ऊष्मा)--> Fe₂O₃(s) + SO₂(g) + SO₃(g) में कितनी गैसें उत्पन्न होती हैं? / How many different gases are produced in 2FeSO₄(s) --(Heat)--> Fe₂O₃(s) + SO₂(g) + SO₃(g)?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "SO₂ और SO₃ दो गैसें उत्पन्न होती हैं।\nTwo gases, SO₂ and SO₃, are produced."
+    },
+    {
+      "id": "C10SCI-01-126",
+      "q": "अभिकथन (A): वियोजन अभिक्रिया संयोजन अभिक्रिया के विपरीत है। कारण (R): वियोजन में एक अभिकारक टूटकर अनेक उत्पाद बनाता है। / Assertion (A): Decomposition is opposite to combination. Reason (R): A single reactant breaks into multiple products.",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है किंतु R असत्य है / A is true but R is false",
+        "A असत्य है किंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 1,
+      "explanation": "संयोजन में जुड़कर एक उत्पाद बनता है जबकि वियोजन में एक टूटकर अनेक उत्पाद बनाता है।\nCombination forms one product while decomposition breaks one reactant into multiple products."
+    },
+    {
+      "id": "C10SCI-01-127",
+      "q": "फोटोग्राफिक फिल्म पर AgCl के टूटने से क्या बचता है? / What remains on photographic film after AgCl decomposes?",
+      "options": [
+        "क्लोरीन गैस / Chlorine gas",
+        "जल / Water",
+        "धूसर सिल्वर धातु / Grey silver metal",
+        "ऑक्सीजन / Oxygen"
+      ],
+      "answer": 2,
+      "explanation": "क्लोरीन गैस उड़ जाती है और धूसर रंग की सिल्वर (Ag) शेष रह जाती है।\nChlorine gas escapes and grey silver metal (Ag) remains behind."
+    },
+    {
+      "id": "C10SCI-01-128",
+      "q": "निम्न में से किस यौगिक का वियोजन भूरे रंग की NO₂ गैस देता है? / Decomposition of which compound gives brown NO₂ gas?",
+      "options": [
+        "AgCl",
+        "FeSO₄",
+        "CaCO₃",
+        "Pb(NO₃)₂"
+      ],
+      "answer": 3,
+      "explanation": "लेड नाइट्रेट Pb(NO₃)₂ गर्म करने पर भूरे रंग की NO₂ गैस देता है।\nHeating lead nitrate Pb(NO₃)₂ yields brown NO₂ gas."
+    },
+    {
+      "id": "C10SCI-01-129",
+      "q": "जल के विद्युत अपघटन में प्रयुक्त परखनली में कौन-सी गैस अधिक मात्रा में जमा होती है? / Which gas collects in greater volume during electrolysis of water?",
+      "options": [
+        "हाइड्रोजन / Hydrogen",
+        "ऑक्सीजन / Oxygen",
+        "नाइट्रोजन / Nitrogen",
+        "कार्बन डाइऑक्साइड / Carbon dioxide"
+      ],
+      "answer": 0,
+      "explanation": "हाइड्रोजन गैस (H₂) का आयतन ऑक्सीजन (O₂) से दोगुना होता है।\nHydrogen gas (H₂) collects in double the volume of oxygen gas (O₂)."
+    },
+    {
+      "id": "C10SCI-01-130",
+      "q": "जब किसी परखनली में CaCO₃ को गर्म किया जाए और निकलती गैस को चूने के पानी से गुजारें तो क्या होगा? / What happens if the gas evolved on heating CaCO₃ is passed through lime water?",
+      "options": [
+        "चूने का पानी नीला हो जाएगा / Lime water turns blue",
+        "चूने का पानी दूधिया हो जाएगा / Lime water turns milky",
+        "चूने का पानी हरा हो जाएगा / Lime water turns green",
+        "कोई परिवर्तन नहीं होगा / No change occurs"
+      ],
+      "answer": 1,
+      "explanation": "CO₂ गैस चूने के पानी Ca(OH)₂ के साथ मिलकर सफेद CaCO₃ बनाती है, जिससे वह दूधिया हो जाता है।\nCO₂ gas reacts with lime water Ca(OH)₂ to form insoluble white CaCO₃, turning it milky."
+    },
+    {
+      "id": "C10SCI-01-131",
+      "q": "ऐसी अभिक्रिया जिसमें अधिक अभिक्रियाशील तत्व कम अभिक्रियाशील तत्व को उसके यौगिक से विस्थापित कर दे, क्या कहलाती है? / A reaction in which a more reactive element displaces a less reactive element from its compound is called:",
+      "options": [
+        "संयोजन अभिक्रिया / Combination reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction"
+      ],
+      "answer": 2,
+      "explanation": "यह विस्थापन (Displacement) अभिक्रिया की मानक परिभाषा है।\nThis is the standard definition of a displacement reaction."
+    },
+    {
+      "id": "C10SCI-01-132",
+      "q": "कॉपर सल्फेट (CuSO₄) के जलीय विलयन का रंग कैसा होता है? / What is the colour of an aqueous solution of copper sulphate (CuSO₄)?",
+      "options": [
+        "हरा / Green",
+        "रंगहीन / Colourless",
+        "पीला / Yellow",
+        "नीला / Blue"
+      ],
+      "answer": 3,
+      "explanation": "कॉपर सल्फेट विलयन का रंग नीला होता है।\nAqueous copper sulphate solution is blue in colour."
+    },
+    {
+      "id": "C10SCI-01-133",
+      "q": "लोहे की कील को कॉपर सल्फेट विलयन में डुबोने पर विलयन का रंग नीले से बदलकर कैसा हो जाता है? / When an iron nail is dipped in copper sulphate solution, the colour changes from blue to:",
+      "options": [
+        "हल्का हरा / Pale green",
+        "लाल / Red",
+        "पीला / Yellow",
+        "काला / Black"
+      ],
+      "answer": 0,
+      "explanation": "Fe + CuSO₄ → FeSO₄ + Cu। फेरस सल्फेट (FeSO₄) बनने के कारण विलयन हल्का हरा हो जाता है।\nFe + CuSO₄ → FeSO₄ + Cu. The solution turns pale green due to the formation of ferrous sulphate (FeSO₄)."
+    },
+    {
+      "id": "C10SCI-01-134",
+      "q": "कॉपर सल्फेट विलयन में डूबी लोहे की कील पर किस रंग की परत चढ़ जाती है? / What colour coating deposits on the iron nail dipped in copper sulphate solution?",
+      "options": [
+        "सफेद / White",
+        "भूरा-लाल / Reddish-brown",
+        "हरा / Green",
+        "काला / Black"
+      ],
+      "answer": 1,
+      "explanation": "विस्थापित ताँबा (Cu) लोहे की कील पर भूरे-लाल रंग की परत के रूप में जमा हो जाता है।\nDisplaced copper (Cu) deposits as a reddish-brown coating on the iron nail."
+    },
+    {
+      "id": "C10SCI-01-135",
+      "q": "लोहा, कॉपर, जिंक और लेड में सबसे कम अभिक्रियाशील धातु कौन-सी है? / Among iron, copper, zinc, and lead, which metal is the LEAST reactive?",
+      "options": [
+        "लोहा (Fe) / Iron",
+        "जिंक (Zn) / Zinc",
+        "कॉपर (Cu) / Copper",
+        "लेड (Pb) / Lead"
+      ],
+      "answer": 2,
+      "explanation": "दी गई धातुओं में अभिक्रियाशीलता का क्रम Zn > Fe > Pb > Cu है। अतः कॉपर सबसे कम अभिक्रियाशील है।\nThe reactivity order among these metals is Zn > Fe > Pb > Cu. Hence copper is the least reactive."
+    },
+    {
+      "id": "C10SCI-01-136",
+      "q": "Zn + CuSO₄ → ZnSO₄ + Cu अभिक्रिया में विलयन का रंग नीले से क्या हो जाता है? / In Zn + CuSO₄ → ZnSO₄ + Cu, the blue solution becomes:",
+      "options": [
+        "हरा / Green",
+        "काला / Black",
+        "पीला / Yellow",
+        "रंगहीन / Colourless"
+      ],
+      "answer": 3,
+      "explanation": "जिंक सल्फेट (ZnSO₄) का जलीय विलयन रंगहीन होता है।\nAqueous zinc sulphate (ZnSO₄) solution is colourless."
+    },
+    {
+      "id": "C10SCI-01-137",
+      "q": "Pb(s) + CuCl₂(aq) → PbCl₂(s) + Cu(s) किस प्रकार की अभिक्रिया है? / What type of reaction is Pb(s) + CuCl₂(aq) → PbCl₂(s) + Cu(s)?",
+      "options": [
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "संयोजन अभिक्रिया / Combination reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction"
+      ],
+      "answer": 0,
+      "explanation": "लेड (Pb), कॉपर (Cu) से अधिक अभिक्रियाशील है, इसलिए वह कॉपर को विस्थापित कर देता है।\nLead (Pb) is more reactive than copper (Cu), so it displaces copper from its chloride."
+    },
+    {
+      "id": "C10SCI-01-138",
+      "q": "क्या कॉपर (Cu) फेरस सल्फेट विलयन से लोहे (Fe) को विस्थापित कर सकता है? / Can copper (Cu) displace iron (Fe) from ferrous sulphate solution?",
+      "options": [
+        "हाँ / Yes",
+        "नहीं, क्योंकि Cu, Fe से कम अभिक्रियाशील है / No, because Cu is less reactive than Fe",
+        "केवल ठंडे जल में / Only in cold water",
+        "केवल अंधेरे में / Only in the dark"
+      ],
+      "answer": 1,
+      "explanation": "कॉपर लोहे से कम अभिक्रियाशील है, इसलिए Cu + FeSO₄ में कोई अभिक्रिया नहीं होती।\nCopper is less reactive than iron, so no reaction occurs in Cu + FeSO₄."
+    },
+    {
+      "id": "C10SCI-01-139",
+      "q": "निम्न में से कौन-सी अभिक्रिया संभव नहीं है? / Which of the following reactions is NOT possible?",
+      "options": [
+        "Zn + CuSO₄ → ZnSO₄ + Cu",
+        "Fe + CuSO₄ → FeSO₄ + Cu",
+        "Cu + ZnSO₄ → CuSO₄ + Zn",
+        "Pb + CuCl₂ → PbCl₂ + Cu"
+      ],
+      "answer": 2,
+      "explanation": "कॉपर, जिंक से कम अभिक्रियाशील है, अतः वह ZnSO₄ से जिंक को विस्थापित नहीं कर सकता।\nCopper is less reactive than zinc, so it cannot displace zinc from ZnSO₄."
+    },
+    {
+      "id": "C10SCI-01-140",
+      "q": "Fe + CuSO₄ → FeSO₄ + Cu में कौन-सा तत्व विस्थापित होता है? / Which element is displaced in Fe + CuSO₄ → FeSO₄ + Cu?",
+      "options": [
+        "आयरन (Fe) / Iron",
+        "सल्फर (S) / Sulphur",
+        "ऑक्सीजन (O) / Oxygen",
+        "कॉपर (Cu) / Copper"
+      ],
+      "answer": 3,
+      "explanation": "अधिक अभिक्रियाशील लोहा (Fe) कम अभिक्रियाशील कॉपर (Cu) को विस्थापित करता है।\nMore reactive iron (Fe) displaces less reactive copper (Cu)."
+    },
+    {
+      "id": "C10SCI-01-141",
+      "q": "अभिक्रियाशीलता के आधार पर सही घटता क्रम चुनिए: / Choose the correct decreasing order of reactivity:",
+      "options": [
+        "Zn > Fe > Cu",
+        "Cu > Fe > Zn",
+        "Fe > Zn > Cu",
+        "Cu > Zn > Fe"
+      ],
+      "answer": 0,
+      "explanation": "सक्रियता श्रेणी में जिंक सबसे ऊपर, फिर आयरन और फिर कॉपर आता है।\nIn the reactivity series, zinc is above iron, and iron is above copper."
+    },
+    {
+      "id": "C10SCI-01-142",
+      "q": "जिंक की तनु H₂SO₄ से अभिक्रिया (Zn + H₂SO₄ → ZnSO₄ + H₂) है: / The reaction Zn + H₂SO₄ → ZnSO₄ + H₂ is a:",
+      "options": [
+        "संयोजन / Combination",
+        "विस्थापन / Displacement",
+        "वियोजन / Decomposition",
+        "द्विविस्थापन / Double displacement"
+      ],
+      "answer": 1,
+      "explanation": "यहाँ जिंक ने अम्ल से हाइड्रोजन को विस्थापित किया है।\nHere, zinc displaces hydrogen from sulphuric acid."
+    },
+    {
+      "id": "C10SCI-01-143",
+      "q": "Fe₂O₃ + 2Al → Al₂O₃ + 2Fe दी गई अभिक्रिया किस प्रकार की है? / What type of reaction is Fe₂O₃ + 2Al → Al₂O₃ + 2Fe?",
+      "options": [
+        "संयोजन अभिक्रिया / Combination reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction",
+        "विस्थापन अभिक्रिया / Displacement reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction"
+      ],
+      "answer": 2,
+      "explanation": "अधिक अभिक्रियाशील एल्यूमीनियम, आयरन को उसके ऑक्साइड से विस्थापित कर देता है।\nMore reactive aluminium displaces iron from its oxide."
+    },
+    {
+      "id": "C10SCI-01-144",
+      "q": "कॉपर (Cu) को सिल्वर नाइट्रेट (AgNO₃) विलयन में डालने पर क्या होता है? / What happens when copper (Cu) is added to silver nitrate (AgNO₃) solution?",
+      "options": [
+        "हाइड्रोजन गैस निकलती है / Hydrogen gas evolves",
+        "कोई अभिक्रिया नहीं होती / No reaction occurs",
+        "हरा अवक्षेप बनता है / Green precipitate forms",
+        "सिल्वर विस्थापित होता है और विलयन नीला हो जाता है / Silver is displaced and solution turns blue"
+      ],
+      "answer": 3,
+      "explanation": "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag। कॉपर नाइट्रेट बनने से विलयन नीला हो जाता है।\nCu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. The solution turns blue due to copper nitrate formation."
+    },
+    {
+      "id": "C10SCI-01-145",
+      "q": "निम्न में से कौन-सी धातु सबसे अधिक अभिक्रियाशील है? / Which of the following metals is the MOST reactive?",
+      "options": [
+        "Zn",
+        "Cu",
+        "Fe",
+        "Ag"
+      ],
+      "answer": 0,
+      "explanation": "Ag, Cu, Fe, Zn में जिंक (Zn) सर्वाधिक अभिक्रियाशील है।\nAmong Ag, Cu, Fe, and Zn, zinc (Zn) is the most reactive."
+    },
+    {
+      "id": "C10SCI-01-146",
+      "q": "विस्थापन अभिक्रिया में एकल तत्व हमेशा किस प्रकार का होना चाहिए? / In a displacement reaction, the free element must be:",
+      "options": [
+        "कम अभिक्रियाशील / Less reactive",
+        "अधिक अभिक्रियाशील / More reactive",
+        "गैस / A gas",
+        "अधातु / A non-metal"
+      ],
+      "answer": 1,
+      "explanation": "केवल अधिक अभिक्रियाशील तत्व ही कम अभिक्रियाशील तत्व को उसके यौगिक से हटा सकता है।\nOnly a more reactive element can displace a less reactive element from its compound."
+    },
+    {
+      "id": "C10SCI-01-147",
+      "q": "कॉपर क्लोराइड (CuCl₂) के विलयन का रंग कैसा होता है? / What is the colour of copper chloride (CuCl₂) solution?",
+      "options": [
+        "पीला / Yellow",
+        "सफेद / White",
+        "नीला-हरा / Blue-green",
+        "गुलाबी / Pink"
+      ],
+      "answer": 2,
+      "explanation": "जलीय CuCl₂ विलयन नीला-हरा होता है।\nAqueous CuCl₂ solution is blue-green."
+    },
+    {
+      "id": "C10SCI-01-148",
+      "q": "फेरस सल्फेट विलयन का हरा रंग किस आयन की उपस्थिति के कारण होता है? / The green colour of ferrous sulphate solution is due to the presence of:",
+      "options": [
+        "SO₄²⁻ आयन / SO₄²⁻ ions",
+        "Cu²⁺ आयन / Cu²⁺ ions",
+        "Zn²⁺ आयन / Zn²⁺ ions",
+        "Fe²⁺ आयन / Fe²⁺ ions"
+      ],
+      "answer": 3,
+      "explanation": "Fe²⁺ आयनों के कारण FeSO₄ विलयन हल्का हरा दिखता है।\nFeSO₄ solution appears pale green due to Fe²⁺ ions."
+    },
+    {
+      "id": "C10SCI-01-149",
+      "q": "क्या लोहे की कील को ZnSO₄ विलयन में डालने पर विस्थापन होगा? / Will displacement occur if an iron nail is dipped in ZnSO₄ solution?",
+      "options": [
+        "नहीं / No",
+        "हाँ / Yes",
+        "तेजी से होगा / Yes, rapidly",
+        "विस्फोट होगा / It will explode"
+      ],
+      "answer": 0,
+      "explanation": "आयरन, जिंक से कम अभिक्रियाशील है इसलिए कोई अभिक्रिया नहीं होगी।\nIron is less reactive than zinc, so no reaction will take place."
+    },
+    {
+      "id": "C10SCI-01-150",
+      "q": "निम्न में से कौन-सा धातु युग्म विस्थापन अभिक्रिया देगा? / Which pair will undergo a displacement reaction?",
+      "options": [
+        "NaCl विलयन एवं कॉपर धातु / NaCl solution and copper metal",
+        "AgNO₃ विलयन एवं कॉपर धातु / AgNO₃ solution and copper metal",
+        "FeSO₄ विलयन एवं सिल्वर धातु / FeSO₄ solution and silver metal",
+        "MgCl₂ विलयन एवं एल्यूमीनियम धातु / MgCl₂ solution and aluminium metal"
+      ],
+      "answer": 1,
+      "explanation": "कॉपर (Cu), सिल्वर (Ag) से अधिक अभिक्रियाशील है, अतः AgNO₃ से Ag को विस्थापित कर देगा।\nCopper (Cu) is more reactive than silver (Ag), so it displaces Ag from AgNO₃."
+    },
+    {
+      "id": "C10SCI-01-151",
+      "q": "लौह-चूर्ण पर तनु हाइड्रोक्लोरिक अम्ल डालने से क्या होता है? / What happens when dilute hydrochloric acid is added to iron filings?",
+      "options": [
+        "कोई अभिक्रिया नहीं होती / No reaction takes place",
+        "क्लोरीन गैस एवं आयरन हाइड्रॉक्साइड बनता है / Chlorine gas and iron hydroxide are produced",
+        "हाइड्रोजन गैस एवं आयरन क्लोराइड बनता है / Hydrogen gas and iron chloride are produced",
+        "आयरन लवण एवं जल बनता है / Iron salt and water are produced"
+      ],
+      "answer": 2,
+      "explanation": "Fe + 2HCl → FeCl₂ + H₂↑। इसमें आयरन क्लोराइड और हाइड्रोजन गैस बनती है।\nFe + 2HCl → FeCl₂ + H₂↑. Iron chloride and hydrogen gas are produced."
+    },
+    {
+      "id": "C10SCI-01-152",
+      "q": "Mg + CuSO₄ → MgSO₄ + Cu में Mg की भूमिका क्या है? / What is the role of Mg in Mg + CuSO₄ → MgSO₄ + Cu?",
+      "options": [
+        "यह गैस है / It is a gas",
+        "यह विस्थापित होता है / It gets displaced",
+        "यह उत्प्रेरक है / It is a catalyst",
+        "यह कॉपर को विस्थापित करता है / It displaces copper"
+      ],
+      "answer": 3,
+      "explanation": "मैग्नीशियम कॉपर से अधिक अभिक्रियाशील है अतः उसे विस्थापित करता है।\nMagnesium is more reactive than copper and hence displaces it."
+    },
+    {
+      "id": "C10SCI-01-153",
+      "q": "निम्न में से कौन हाइड्रोजन को तनु अम्ल से विस्थापित नहीं कर सकता? / Which metal cannot displace hydrogen from dilute acid?",
+      "options": [
+        "Cu",
+        "Fe",
+        "Zn",
+        "Mg"
+      ],
+      "answer": 0,
+      "explanation": "कॉपर सक्रियता श्रेणी में हाइड्रोजन से नीचे है, इसलिए वह अम्ल से H₂ विस्थापित नहीं करता।\nCopper lies below hydrogen in the reactivity series, so it cannot displace H₂ from dilute acids."
+    },
+    {
+      "id": "C10SCI-01-154",
+      "q": "CuSO₄ विलयन में दो कीलों को डुबोने पर उनका रंग भूरा होने का क्या कारण है? / What causes the brown colour on iron nails dipped in CuSO₄ solution?",
+      "options": [
+        "जंग लगना / Rusting",
+        "ताँबे का जमाव / Deposition of copper",
+        "लोहे का घुलना / Melting of iron",
+        "तेल की परत / Oil layer"
+      ],
+      "answer": 1,
+      "explanation": "विस्थापित ताँबा (Cu) कीलों की सतह पर जमा हो जाता है।\nDisplaced copper (Cu) deposits onto the surface of the iron nails."
+    },
+    {
+      "id": "C10SCI-01-155",
+      "q": "सक्रियता श्रेणी में Pb का स्थान Cu से कहाँ है? / Where is Pb positioned relative to Cu in the reactivity series?",
+      "options": [
+        "नीचे / Below",
+        "समान स्थान पर / At the same position",
+        "ऊपर / Above",
+        "शामिल नहीं है / Not included"
+      ],
+      "answer": 2,
+      "explanation": "लेड (Pb) कॉपर (Cu) से ऊपर स्थित है, अतः अधिक अभिक्रियाशील है।\nLead (Pb) is placed above copper (Cu), hence it is more reactive."
+    },
+    {
+      "id": "C10SCI-01-156",
+      "q": "जिन अभिक्रियाओं में अभिकारकों के बीच आयनों का आदान-प्रदान होता है, उन्हें क्या कहते हैं? / Reactions in which there is an exchange of ions between the reactants are called:",
+      "options": [
+        "संयोजन अभिक्रियाएँ / Combination reactions",
+        "वियोजन अभिक्रियाएँ / Decomposition reactions",
+        "विस्थापन अभिक्रियाएँ / Displacement reactions",
+        "द्विविस्थापन अभिक्रियाएँ / Double displacement reactions"
+      ],
+      "answer": 3,
+      "explanation": "द्विविस्थापन अभिक्रिया में दो यौगिक अपने आयनों का परस्पर आदान-प्रदान करते हैं।\nIn a double displacement reaction, two compounds exchange their ions mutually."
+    },
+    {
+      "id": "C10SCI-01-157",
+      "q": "सोडियम सल्फेट और बेरियम क्लोराइड की अभिक्रिया से किस रंग का अवक्षेप बनता है? / What colour precipitate is formed by the reaction of sodium sulphate and barium chloride?",
+      "options": [
+        "सफेद / White",
+        "पीला / Yellow",
+        "नीला / Blue",
+        "हरा / Green"
+      ],
+      "answer": 0,
+      "explanation": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq)। यहाँ बेरियम सल्फेट सफेद अवक्षेप है।\nNa₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq). Here, barium sulphate is a white precipitate."
+    },
+    {
+      "id": "C10SCI-01-158",
+      "q": "बेरियम सल्फेट का रासायनिक सूत्र क्या है? / What is the chemical formula of barium sulphate?",
+      "options": [
+        "BaS",
+        "BaSO₄",
+        "BaSO₃",
+        "Ba₂SO₄"
+      ],
+      "answer": 1,
+      "explanation": "Ba²⁺ और SO₄²⁻ आयनों से मिलकर BaSO₄ बनता है।\nBa²⁺ and SO₄²⁻ ions combine to form BaSO₄."
+    },
+    {
+      "id": "C10SCI-01-159",
+      "q": "जिस अभिक्रिया में अवक्षेप का निर्माण होता है, उसे क्या कहते हैं? / A reaction that produces a precipitate is called a:",
+      "options": [
+        "दहन अभिक्रिया / Combustion reaction",
+        "संयोजन अभिक्रिया / Combination reaction",
+        "अवक्षेपण अभिक्रिया / Precipitation reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction"
+      ],
+      "answer": 2,
+      "explanation": "अघुलनशील ठोस (अवक्षेप) उत्पन्न करने वाली अभिक्रिया को अवक्षेपण अभिक्रिया कहते हैं।\nAny reaction that produces an insoluble solid (precipitate) is called a precipitation reaction."
+    },
+    {
+      "id": "C10SCI-01-160",
+      "q": "Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl में कौन-सा पदार्थ जल में घुलनशील रहता है? / In Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl, which product remains soluble in water?",
+      "options": [
+        "BaSO₄",
+        "कोई नहीं / None",
+        "दोनों / Both",
+        "NaCl"
+      ],
+      "answer": 3,
+      "explanation": "सोडियम क्लोराइड (NaCl) जल में विलेय रहता है जबकि BaSO₄ अवक्षेपित हो जाता है।\nSodium chloride (NaCl) remains soluble in water while BaSO₄ precipitates out."
+    },
+    {
+      "id": "C10SCI-01-161",
+      "q": "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq) में सफेद अवक्षेप किसका है? / In AgNO₃ + NaCl → AgCl + NaNO₃, which substance is the white precipitate?",
+      "options": [
+        "AgCl",
+        "NaNO₃",
+        "AgNO₃",
+        "NaCl"
+      ],
+      "answer": 0,
+      "explanation": "सिल्वर क्लोराइड (AgCl) जल में अघुलनशील सफेद अवक्षेप है।\nSilver chloride (AgCl) is an insoluble white precipitate in water."
+    },
+    {
+      "id": "C10SCI-01-162",
+      "q": "बेरियम सल्फेट का सफेद अवक्षेप किन आयनों की अभिक्रिया से बनता है? / The white precipitate of BaSO₄ is formed by the reaction of which ions?",
+      "options": [
+        "Na⁺ और Cl⁻",
+        "Ba²⁺ और SO₄²⁻",
+        "Ba²⁺ और Cl⁻",
+        "Na⁺ और SO₄²⁻"
+      ],
+      "answer": 1,
+      "explanation": "SO₄²⁻ और Ba²⁺ आयनों की अभिक्रिया से BaSO₄ बनता है।\nThe reaction of SO₄²⁻ and Ba²⁺ ions forms BaSO₄."
+    },
+    {
+      "id": "C10SCI-01-163",
+      "q": "निम्न में से कौन-सी द्विविस्थापन अभिक्रिया है? / Which of the following is a double displacement reaction?",
+      "options": [
+        "CaCO₃ → CaO + CO₂",
+        "2Mg + O₂ → 2MgO",
+        "Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃",
+        "Fe + CuSO₄ → FeSO₄ + Cu"
+      ],
+      "answer": 2,
+      "explanation": "इसमें Pb²⁺ और K⁺ आयनों का परस्पर आदान-प्रदान हुआ है।\nHere, Pb²⁺ and K⁺ ions are mutually exchanged."
+    },
+    {
+      "id": "C10SCI-01-164",
+      "q": "अम्ल और क्षारक के बीच होने वाली उदासीनीकरण अभिक्रिया (HCl + NaOH → NaCl + H₂O) है: / Neutralisation reaction (HCl + NaOH → NaCl + H₂O) is a:",
+      "options": [
+        "संक्षारण अभिक्रिया / Corrosion reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "संयोजन अभिक्रिया / Combination reaction",
+        "द्विविस्थापन अभिक्रिया / Double displacement reaction"
+      ],
+      "answer": 3,
+      "explanation": "उदासीनीकरण में आयनों का आदान-प्रदान होता है, अतः यह द्विविस्थापन अभिक्रिया है।\nIons are exchanged during neutralisation, so it is a double displacement reaction."
+    },
+    {
+      "id": "C10SCI-01-165",
+      "q": "द्विविस्थापन अभिक्रिया में कम से कम कितने यौगिक भाग लेते हैं? / At least how many compounds react in a double displacement reaction?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "दो आयनिक यौगिक आपस में अपने आयन बदलते हैं।\nTwo ionic compounds exchange their ions with each other."
+    },
+    {
+      "id": "C10SCI-01-166",
+      "q": "अवक्षेपण अभिक्रिया से क्या प्राप्त होता है? / What is obtained from a precipitation reaction?",
+      "options": [
+        "केवल गैस / Only gas",
+        "अविलेय लवण / Insoluble salt",
+        "केवल ऊर्जा / Only energy",
+        "शुद्ध जल / Pure water"
+      ],
+      "answer": 1,
+      "explanation": "अवक्षेपण अभिक्रिया में एक अविलेय ठोस लवण बनता है।\nAn insoluble solid salt is produced in a precipitation reaction."
+    },
+    {
+      "id": "C10SCI-01-167",
+      "q": "CuSO₄(aq) + H₂S(g) → CuS(s) + H₂SO₄(aq) किस प्रकार की अभिक्रिया है? / What type of reaction is CuSO₄ + H₂S → CuS + H₂SO₄?",
+      "options": [
+        "वियोजन / Decomposition",
+        "संयोजन / Combination",
+        "द्विविस्थापन और अवक्षेपण / Double displacement and precipitation",
+        "विस्थापन / Displacement"
+      ],
+      "answer": 2,
+      "explanation": "इसमें Cu²⁺ और H⁺ आयनों का विनिमय होकर CuS का काला अवक्षेप बनता है।\nHere, Cu²⁺ and H⁺ ions exchange to form a black precipitate of CuS."
+    },
+    {
+      "id": "C10SCI-01-168",
+      "q": "सोडियम सल्फेट का रासायनिक सूत्र क्या है? / What is the chemical formula of sodium sulphate?",
+      "options": [
+        "NaSO₄",
+        "Na₂S",
+        "Na(SO₄)₂",
+        "Na₂SO₄"
+      ],
+      "answer": 3,
+      "explanation": "Na⁺ और SO₄²⁻ की संयोजकताओं को संतुलित करने पर सूत्र Na₂SO₄ बनता है।\nBalancing valencies of Na⁺ and SO₄²⁻ gives Na₂SO₄."
+    },
+    {
+      "id": "C10SCI-01-169",
+      "q": "बेरियम क्लोराइड का रासायनिक सूत्र है: / What is the chemical formula of barium chloride?",
+      "options": [
+        "BaCl₂",
+        "BaCl",
+        "Ba₂Cl",
+        "BaCl₃"
+      ],
+      "answer": 0,
+      "explanation": "Ba²⁺ और Cl⁻ से BaCl₂ बनता है।\nBa²⁺ and Cl⁻ combine to form BaCl₂."
+    },
+    {
+      "id": "C10SCI-01-170",
+      "q": "PbI₂ का अवक्षेप जल में कैसा होता है? / How is PbI₂ precipitate in water?",
+      "options": [
+        "घुलनशील / Soluble",
+        "अघुलनशील पीला ठोस / Insoluble yellow solid",
+        "रंगहीन गैस / Colourless gas",
+        "नीला द्रव / Blue liquid"
+      ],
+      "answer": 1,
+      "explanation": "लेड आयोडाइड (PbI₂) जल में अघुलनशील पीला ठोस है।\nLead iodide (PbI₂) is an insoluble yellow solid in water."
+    },
+    {
+      "id": "C10SCI-01-171",
+      "q": "अवक्षेप को समीकरण में किस तीर से दर्शाते हैं? / Which arrow denotes a precipitate in a chemical equation?",
+      "options": [
+        "ऊपर की ओर (↑) / Upward arrow (↑)",
+        "बाईं ओर (←) / Left arrow (←)",
+        "नीचे की ओर (↓) / Downward arrow (↓)",
+        "दोनों ओर (⇌) / Double arrow (⇌)"
+      ],
+      "answer": 2,
+      "explanation": "अवक्षेप नीचे बैठ जाता है, इसलिए उसे नीचे की ओर तीर (↓) से दर्शाते हैं।\nA precipitate settles at the bottom, so it is shown with a downward arrow (↓)."
+    },
+    {
+      "id": "C10SCI-01-172",
+      "q": "गैस के निकलने को समीकरण में किस तीर से दर्शाया जाता है? / Which arrow indicates evolution of a gas in a chemical equation?",
+      "options": [
+        "गोल / Circular",
+        "नीचे की ओर (↓) / Downward arrow (↓)",
+        "तिरछा / Diagonal",
+        "ऊपर की ओर (↑) / Upward arrow (↑)"
+      ],
+      "answer": 3,
+      "explanation": "गैस ऊपर की ओर उड़ जाती है, अतः उसे (↑) चिह्न से दर्शाते हैं।\nGas escapes upwards, so it is indicated by an upward arrow (↑)."
+    },
+    {
+      "id": "C10SCI-01-173",
+      "q": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ किस अभिक्रिया का एक रूप है? / Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ involves:",
+      "options": [
+        "द्विविस्थापन एवं गैस निकास / Double displacement and gas evolution",
+        "संयोजन / Combination",
+        "विद्युत अपघटन / Electrolysis",
+        "संक्षारण / Corrosion"
+      ],
+      "answer": 0,
+      "explanation": "इसमें पहले Na⁺ और H⁺ आयनों का विनिमय होकर H₂CO₃ बनता है जो H₂O और CO₂ में टूट जाता है।\nNa⁺ and H⁺ ions exchange first to form H₂CO₃, which decomposes into H₂O and CO₂."
+    },
+    {
+      "id": "C10SCI-01-174",
+      "q": "द्विविस्थापन अभिक्रिया में कितने नए यौगिक बनते हैं? / How many new compounds are typically formed in a double displacement reaction?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "दो अभिकारक यौगिक अपने आयन बदलकर दो नए यौगिक बनाते हैं।\nTwo reactant compounds exchange ions to form two new compounds."
+    },
+    {
+      "id": "C10SCI-01-175",
+      "q": "NaCl + AgNO₃ → AgCl↓ + NaNO₃ में अभिकारकों के बीच क्या बदला? / What was exchanged between reactants in NaCl + AgNO₃ → AgCl↓ + NaNO₃?",
+      "options": [
+        "केवल इलेक्ट्रॉन / Only electrons",
+        "केवल जल / Only water",
+        "आयन (Na⁺, Ag⁺, Cl⁻, NO₃⁻) / Ions",
+        "केवल तापमान / Only temperature"
+      ],
+      "answer": 2,
+      "explanation": "द्विविस्थापन में धनायनों और ऋणायनों का परस्पर विनिमय होता है।\nIn double displacement, cations and anions are mutually exchanged."
+    },
+    {
+      "id": "C10SCI-01-176",
+      "q": "किसी अभिक्रिया में ऑक्सीजन की वृद्धि या हाइड्रोजन का ह्रास क्या कहलाता है? / Gain of oxygen or loss of hydrogen in a reaction is called:",
+      "options": [
+        "अपचयन (Reduction) / Reduction",
+        "अवक्षेपण / Precipitation",
+        "विस्थापन / Displacement",
+        "उपचयन/ऑक्सीकरण (Oxidation) / Oxidation"
+      ],
+      "answer": 3,
+      "explanation": "ऑक्सीजन जुड़ना या हाइड्रोजन निकलना उपचयन (Oxidation) कहलाता है।\nGain of oxygen or loss of hydrogen is called oxidation."
+    },
+    {
+      "id": "C10SCI-01-177",
+      "q": "किसी अभिक्रिया में ऑक्सीजन का ह्रास या हाइड्रोजन की वृद्धि क्या कहलाती है? / Loss of oxygen or gain of hydrogen in a reaction is called:",
+      "options": [
+        "अपचयन / Reduction",
+        "उपचयन / Oxidation",
+        "संयोजन / Combination",
+        "संक्षारण / Corrosion"
+      ],
+      "answer": 0,
+      "explanation": "ऑक्सीजन निकलना या हाइड्रोजन जुड़ना अपचयन (Reduction) कहलाता है।\nLoss of oxygen or gain of hydrogen is called reduction."
+    },
+    {
+      "id": "C10SCI-01-178",
+      "q": "कॉपर चूर्ण (भूरे रंग का) को हवा में गर्म करने पर उसकी सतह पर किस रंग की परत जम जाती है? / When brown copper powder is heated in air, its surface gets coated with which colour?",
+      "options": [
+        "हरी / Green",
+        "काली (CuO) / Black (CuO)",
+        "नीली / Blue",
+        "पीली / Yellow"
+      ],
+      "answer": 1,
+      "explanation": "2Cu + O₂ --(ऊष्मा)--> 2CuO। कॉपर ऑक्साइड काले रंग का होता है।\n2Cu + O₂ --(Heat)--> 2CuO. Copper oxide is black in colour."
+    },
+    {
+      "id": "C10SCI-01-179",
+      "q": "गर्म कॉपर ऑक्साइड (CuO) पर हाइड्रोजन गैस प्रवाहित करने पर सतह का काला रंग बदलकर कैसा हो जाता है? / When hydrogen gas is passed over heated CuO, the black coating turns:",
+      "options": [
+        "हरा / Green",
+        "सफेद / White",
+        "भूरा (Cu) / Brown (Cu)",
+        "नीला / Blue"
+      ],
+      "answer": 2,
+      "explanation": "CuO + H₂ --(ऊष्मा)--> Cu + H₂O। पुनः भूरे रंग का कॉपर प्राप्त हो जाता है।\nCuO + H₂ --(Heat)--> Cu + H₂O. Brown copper metal is obtained back."
+    },
+    {
+      "id": "C10SCI-01-180",
+      "q": "ऐसी अभिक्रिया जिसमें एक अभिकारक उपचयित तथा दूसरा अपचयित होता है, क्या कहलाती है? / A reaction in which one reactant gets oxidised while the other gets reduced is called:",
+      "options": [
+        "अवक्षेपण अभिक्रिया / Precipitation reaction",
+        "संयोजन अभिक्रिया / Combination reaction",
+        "वियोजन अभिक्रिया / Decomposition reaction",
+        "रेडॉक्स (उपचयन-अपचयन) अभिक्रिया / Redox reaction"
+      ],
+      "answer": 3,
+      "explanation": "रेडॉक्स (Redox) शब्द Reduction + Oxidation से मिलकर बना है।\nThe term redox is formed from Reduction + Oxidation."
+    },
+    {
+      "id": "C10SCI-01-181",
+      "q": "2PbO(s) + C(s) → 2Pb(s) + CO₂(g) अभिक्रिया के विषय में कौन-सा कथन असत्य है? / Which statement about 2PbO(s) + C(s) → 2Pb(s) + CO₂(g) is INCORRECT?",
+      "options": [
+        "कार्बन का उपचयन होकर CO₂ बन रहा है / Carbon is getting oxidised to CO₂",
+        "लेड ऑक्साइड का अपचयन होकर Pb बन रहा है / Lead oxide is getting reduced to Pb",
+        "कार्बन डाइऑक्साइड का उपचयन हो रहा है / Carbon dioxide is getting oxidised",
+        "यह एक उपचयन-अपचयन (रेडॉक्स) अभिक्रिया है / It is an oxidation-reduction (redox) reaction"
+      ],
+      "answer": 2,
+      "explanation": "इस अभिक्रिया में PbO का अपचयन होकर Pb बनता है और C का उपचयन होकर CO₂ बनता है; CO₂ का उपचयन नहीं हो रहा है।\nIn this reaction, PbO is reduced to Pb and C is oxidised to CO₂; CO₂ is not being oxidised."
+    },
+    {
+      "id": "C10SCI-01-182",
+      "q": "ZnO + C → Zn + CO में किस पदार्थ का उपचयन (Oxidation) हो रहा है? / Which substance is oxidised in ZnO + C → Zn + CO?",
+      "options": [
+        "ZnO",
+        "C",
+        "Zn",
+        "CO"
+      ],
+      "answer": 1,
+      "explanation": "कार्बन (C) ने ऑक्सीजन ग्रहण कर CO बनाया है, अतः C का उपचयन हुआ है।\nCarbon (C) gains oxygen to form CO, so C is oxidised."
+    },
+    {
+      "id": "C10SCI-01-183",
+      "q": "ZnO + C → Zn + CO में किस पदार्थ का अपचयन (Reduction) हो रहा है? / Which substance is reduced in ZnO + C → Zn + CO?",
+      "options": [
+        "Zn",
+        "C",
+        "ZnO",
+        "CO"
+      ],
+      "answer": 2,
+      "explanation": "ZnO से ऑक्सीजन निकलकर Zn बना है, अतः ZnO का अपचयन हुआ है।\nZnO loses oxygen to form Zn, so ZnO is reduced."
+    },
+    {
+      "id": "C10SCI-01-184",
+      "q": "MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ में किस पदार्थ का उपचयन हुआ है? / In MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, which substance is oxidised?",
+      "options": [
+        "MnO₂",
+        "H₂O",
+        "MnCl₂",
+        "HCl"
+      ],
+      "answer": 3,
+      "explanation": "HCl से हाइड्रोजन निकलकर Cl₂ बना है, अतः HCl का उपचयन हुआ है।\nHCl loses hydrogen to form Cl₂, so HCl is oxidised."
+    },
+    {
+      "id": "C10SCI-01-185",
+      "q": "MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ में किस पदार्थ का अपचयन हुआ है? / In MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, which substance is reduced?",
+      "options": [
+        "MnO₂",
+        "HCl",
+        "Cl₂",
+        "H₂O"
+      ],
+      "answer": 0,
+      "explanation": "MnO₂ से ऑक्सीजन हटकर MnCl₂ बना है, अतः MnO₂ का अपचयन हुआ है।\nMnO₂ loses oxygen to form MnCl₂, so MnO₂ is reduced."
+    },
+    {
+      "id": "C10SCI-01-186",
+      "q": "CuO + H₂ → Cu + H₂O में उपचायक (ऑक्सीकारक / Oxidising agent) कौन है? / Who is the oxidising agent in CuO + H₂ → Cu + H₂O?",
+      "options": [
+        "H₂",
+        "CuO",
+        "Cu",
+        "H₂O"
+      ],
+      "answer": 1,
+      "explanation": "जो पदार्थ ऑक्सीजन देता है (स्वयं अपचयित होता है) वह उपचायक है। यहाँ CuO उपचायक है।\nThe substance that supplies oxygen (gets reduced itself) is the oxidising agent. Here, CuO is the oxidising agent."
+    },
+    {
+      "id": "C10SCI-01-187",
+      "q": "CuO + H₂ → Cu + H₂O में अपचायक (Reducing agent) कौन है? / Who is the reducing agent in CuO + H₂ → Cu + H₂O?",
+      "options": [
+        "CuO",
+        "Cu",
+        "H₂",
+        "H₂O"
+      ],
+      "answer": 2,
+      "explanation": "H₂ स्वयं उपचयित होकर H₂O बनाता है और CuO को अपचयित करता है, अतः H₂ अपचायक है।\nH₂ gets oxidised to H₂O and reduces CuO, so H₂ is the reducing agent."
+    },
+    {
+      "id": "C10SCI-01-188",
+      "q": "मैग्नीशियम के दहन (2Mg + O₂ → 2MgO) में किसका उपचयन होता है? / What is oxidised in 2Mg + O₂ → 2MgO?",
+      "options": [
+        "किसी का नहीं / None",
+        "ऑक्सीजन (O₂) / Oxygen",
+        "MgO",
+        "मैग्नीशियम (Mg) / Magnesium"
+      ],
+      "answer": 3,
+      "explanation": "Mg में ऑक्सीजन जुड़ रहा है, इसलिए Mg का उपचयन होता है।\nMg gains oxygen to form MgO, so Mg is oxidised."
+    },
+    {
+      "id": "C10SCI-01-189",
+      "q": "4Na + O₂ → 2Na₂O में कौन-सा पदार्थ अपचयित होता है? / Which substance is reduced in 4Na + O₂ → 2Na₂O?",
+      "options": [
+        "O₂",
+        "Na",
+        "Na₂O",
+        "कोई नहीं / None"
+      ],
+      "answer": 0,
+      "explanation": "ऑक्सीजन (O₂) अपचयित होकर सोडियम ऑक्साइड (Na₂O) बनाता है।\nOxygen (O₂) is reduced to form sodium oxide (Na₂O)."
+    },
+    {
+      "id": "C10SCI-01-190",
+      "q": "निम्न में से कौन-सा एक रेडॉक्स अभिक्रिया का उदाहरण है? / Which of the following is an example of a redox reaction?",
+      "options": [
+        "NaOH + HCl → NaCl + H₂O",
+        "CuO + H₂ → Cu + H₂O",
+        "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+        "CaCO₃ → CaO + CO₂"
+      ],
+      "answer": 1,
+      "explanation": "CuO + H₂ → Cu + H₂O में उपचयन और अपचयन दोनों एक साथ होते हैं।\nBoth oxidation and reduction take place simultaneously in CuO + H₂ → Cu + H₂O."
+    },
+    {
+      "id": "C10SCI-01-191",
+      "q": "इलेक्ट्रॉन की हानि क्या कहलाती है? / Loss of electrons is called:",
+      "options": [
+        "अपचयन / Reduction",
+        "विस्थापन / Displacement",
+        "उपचयन / ऑक्सीकरण / Oxidation",
+        "उदासीनीकरण / Neutralisation"
+      ],
+      "answer": 2,
+      "explanation": "किसी परमाणु या आयन द्वारा इलेक्ट्रॉन त्यागना उपचयन (Oxidation) है।\nLoss of electrons by an atom or ion is oxidation."
+    },
+    {
+      "id": "C10SCI-01-192",
+      "q": "इलेक्ट्रॉन की प्राप्ति क्या कहलाती है? / Gain of electrons is called:",
+      "options": [
+        "उपचयन / Oxidation",
+        "दहन / Combustion",
+        "संक्षारण / Corrosion",
+        "अपचयन / Reduction"
+      ],
+      "answer": 3,
+      "explanation": "इलेक्ट्रॉन ग्रहण करना अपचयन (Reduction) कहलाता है।\nGain of electrons is called reduction."
+    },
+    {
+      "id": "C10SCI-01-193",
+      "q": "H₂S + Cl₂ → 2HCl + S में किस पदार्थ का उपचयन हुआ है? / Which substance is oxidised in H₂S + Cl₂ → 2HCl + S?",
+      "options": [
+        "H₂S",
+        "Cl₂",
+        "HCl",
+        "S"
+      ],
+      "answer": 0,
+      "explanation": "H₂S से हाइड्रोजन निकलकर S बना है, अतः H₂S का उपचयन हुआ है।\nH₂S loses hydrogen to form S, so H₂S is oxidised."
+    },
+    {
+      "id": "C10SCI-01-194",
+      "q": "H₂S + Cl₂ → 2HCl + S में Cl₂ किस रूप में कार्य करता है? / How does Cl₂ act in H₂S + Cl₂ → 2HCl + S?",
+      "options": [
+        "अपचायक (Reducing agent)",
+        "उपचायक (Oxidising agent)",
+        "उत्प्रेरक (Catalyst)",
+        "अवक्षेप (Precipitate)"
+      ],
+      "answer": 1,
+      "explanation": "Cl₂ स्वयं हाइड्रोजन ग्रहण कर अपचयित होता है, अतः यह उपचायक है।\nCl₂ gains hydrogen and gets reduced itself, so it acts as an oxidising agent."
+    },
+    {
+      "id": "C10SCI-01-195",
+      "q": "किसी पदार्थ में ऑक्सीजन का जुड़ना किस प्रक्रिया की पहचान है? / Addition of oxygen to a substance identifies:",
+      "options": [
+        "विस्थापन / Displacement",
+        "अपचयन / Reduction",
+        "उपचयन / Oxidation",
+        "वियोजन / Decomposition"
+      ],
+      "answer": 2,
+      "explanation": "ऑक्सीजन का जुड़ना उपचयन (Oxidation) कहलाता है।\nAddition of oxygen to a substance is oxidation."
+    },
+    {
+      "id": "C10SCI-01-196",
+      "q": "2Cu(s) + O₂(g) --(ऊष्मा)--> 2CuO(s) में काला पदार्थ क्या है? / What is the black substance in 2Cu(s) + O₂(g) --(heat)--> 2CuO(s)?",
+      "options": [
+        "कॉपर कार्बोनेट / Copper carbonate",
+        "कॉपर सल्फाइड / Copper sulphide",
+        "कॉपर क्लोराइड / Copper chloride",
+        "कॉपर(II) ऑक्साइड / Copper(II) oxide"
+      ],
+      "answer": 3,
+      "explanation": "CuO को कॉपर(II) ऑक्साइड कहते हैं जो काले रंग का होता है।\nCuO is copper(II) oxide, which is black in colour."
+    },
+    {
+      "id": "C10SCI-01-197",
+      "q": "Fe₂O₃ + 3CO → 2Fe + 3CO₂ में अपचायक कौन है? / Who is the reducing agent in Fe₂O₃ + 3CO → 2Fe + 3CO₂?",
+      "options": [
+        "CO",
+        "Fe₂O₃",
+        "Fe",
+        "CO₂"
+      ],
+      "answer": 0,
+      "explanation": "CO ऑक्सीजन ग्रहण कर CO₂ बनाता है और Fe₂O₃ को Fe में अपचयित करता है।\nCO gains oxygen to become CO₂ and reduces Fe₂O₃ to Fe."
+    },
+    {
+      "id": "C10SCI-01-198",
+      "q": "SO₂ + 2H₂S → 3S + 2H₂O में किसका अपचयन होता है? / Which substance is reduced in SO₂ + 2H₂S → 3S + 2H₂O?",
+      "options": [
+        "H₂S",
+        "SO₂",
+        "S",
+        "H₂O"
+      ],
+      "answer": 1,
+      "explanation": "SO₂ से ऑक्सीजन निकलकर S बनता है, अतः SO₂ अपचयित होता है।\nSO₂ loses oxygen to form S, so SO₂ is reduced."
+    },
+    {
+      "id": "C10SCI-01-199",
+      "q": "क्या उपचयन और अपचयन हमेशा साथ-साथ होते हैं? / Do oxidation and reduction always occur simultaneously?",
+      "options": [
+        "केवल ठोस में / Only in solids",
+        "नहीं / No",
+        "हाँ / Yes",
+        "केवल गैस में / Only in gases"
+      ],
+      "answer": 2,
+      "explanation": "रेडॉक्स अभिक्रियाओं में जब एक पदार्थ इलेक्ट्रॉन/ऑक्सीजन खोता है तो दूसरा उसे ग्रहण करता है।\nIn redox reactions, when one substance loses oxygen/electrons, another gains them."
+    },
+    {
+      "id": "C10SCI-01-200",
+      "q": "C + O₂ → CO₂ में कार्बन का क्या हो रहा है? / What is happening to carbon in C + O₂ → CO₂?",
+      "options": [
+        "विस्थापन / Displacement",
+        "अपचयन / Reduction",
+        "वियोजन / Decomposition",
+        "उपचयन / Oxidation"
+      ],
+      "answer": 3,
+      "explanation": "कार्बन में ऑक्सीजन जुड़ रहा है, अतः कार्बन उपचयित हो रहा है।\nCarbon gains oxygen, so carbon is being oxidised."
+    },
+    {
+      "id": "C10SCI-01-201",
+      "q": "निम्न में से कौन-सा समीकरण अपचयन अभिक्रिया दर्शाता है? / Which half-equation represents reduction?",
+      "options": [
+        "Cu²⁺ + 2e⁻ → Cu",
+        "Zn → Zn²⁺ + 2e⁻",
+        "Na → Na⁺ + e⁻",
+        "Mg → Mg²⁺ + 2e⁻"
+      ],
+      "answer": 0,
+      "explanation": "Cu²⁺ आयन दो इलेक्ट्रॉन ग्रहण कर Cu में अपचयित हो रहा है।\nCu²⁺ ion gains two electrons to get reduced to Cu."
+    },
+    {
+      "id": "C10SCI-01-202",
+      "q": "2Mg + O₂ → 2MgO में उपचायक (ऑक्सीकारक) कौन है? / Who is the oxidising agent in 2Mg + O₂ → 2MgO?",
+      "options": [
+        "Mg",
+        "O₂",
+        "MgO",
+        "कोई नहीं / None"
+      ],
+      "answer": 1,
+      "explanation": "ऑक्सीजन (O₂) मैग्नीशियम को उपचयित करता है, अतः यह उपचायक है।\nOxygen (O₂) oxidises magnesium, so it is the oxidising agent."
+    },
+    {
+      "id": "C10SCI-01-203",
+      "q": "H₂ + Cl₂ → 2HCl में किसका अपचयन होता है? / Which substance is reduced in H₂ + Cl₂ → 2HCl?",
+      "options": [
+        "H₂",
+        "HCl",
+        "Cl₂",
+        "कोई नहीं / None"
+      ],
+      "answer": 2,
+      "explanation": "Cl₂ हाइड्रोजन ग्रहण कर HCl बनाता है, अतः Cl₂ का अपचयन होता है।\nCl₂ gains hydrogen to form HCl, so Cl₂ is reduced."
+    },
+    {
+      "id": "C10SCI-01-204",
+      "q": "2Cu + O₂ → 2CuO की विपरीत अभिक्रिया कौन-सी है? / Which is the reverse reaction of 2Cu + O₂ → 2CuO?",
+      "options": [
+        "Cu + S → CuS",
+        "CuO + O₂ → CuO₂",
+        "Cu + H₂O → CuO + H₂",
+        "CuO + H₂ → Cu + H₂O"
+      ],
+      "answer": 3,
+      "explanation": "काले CuO पर हाइड्रोजन प्रवाहित करने पर वह पुनः भूरे Cu में अपचयित हो जाता है।\nPassing hydrogen over black CuO reduces it back to brown Cu."
+    },
+    {
+      "id": "C10SCI-01-205",
+      "q": "किसी अभिक्रिया में हाइड्रोजन का निकलना कहलाता है: / Removal of hydrogen in a reaction is called:",
+      "options": [
+        "उपचयन / Oxidation",
+        "अपचयन / Reduction",
+        "संयोजन / Combination",
+        "विस्थापन / Displacement"
+      ],
+      "answer": 0,
+      "explanation": "हाइड्रोजन की हानि उपचयन (Oxidation) कहलाती है।\nLoss of hydrogen is known as oxidation."
+    },
+    {
+      "id": "C10SCI-01-206",
+      "q": "जब कोई धातु अपने आसपास अम्ल, आर्द्रता आदि के संपर्क में आती है और क्षरित होने लगती है, तो इसे क्या कहते हैं? / When a metal is attacked by substances around it such as moisture, acids, etc., it is said to corrode and the process is called:",
+      "options": [
+        "विकृतगंधिता / Rancidity",
+        "संक्षारण / Corrosion",
+        "विस्थापन / Displacement",
+        "किण्वन / Fermentation"
+      ],
+      "answer": 1,
+      "explanation": "अम्ल, नमी आदि के कारण धातुओं के नष्ट होने की प्रक्रिया को संक्षारण (Corrosion) कहते हैं।\nThe deterioration of metals due to action of moisture, air, or acids is called corrosion."
+    },
+    {
+      "id": "C10SCI-01-207",
+      "q": "चाँदी (Silver) के ऊपर संक्षारण के कारण किस रंग की परत चढ़ जाती है? / What colour coating forms on silver due to corrosion?",
+      "options": [
+        "हरी / Green",
+        "लाल-भूरी / Reddish-brown",
+        "काली / Black",
+        "नीली / Blue"
+      ],
+      "answer": 2,
+      "explanation": "वायु में मौजूद सल्फर यौगिकों (H₂S) से अभिक्रिया कर चाँदी पर सिल्वर सल्फाइड की काली परत बन जाती है।\nSilver reacts with sulphur compounds in air to form a black coating of silver sulphide."
+    },
+    {
+      "id": "C10SCI-01-208",
+      "q": "ताँबे (Copper) के ऊपर संक्षारण के कारण किस रंग की परत चढ़ती है? / What colour coating forms on copper due to corrosion?",
+      "options": [
+        "काली / Black",
+        "पीली / Yellow",
+        "सफेद / White",
+        "हरी / Green"
+      ],
+      "answer": 3,
+      "explanation": "आर्द्र वायु में ताँबे पर कॉपर कार्बोनेट की हरी परत चढ़ जाती है।\nIn moist air, copper develops a green coating of basic copper carbonate."
+    },
+    {
+      "id": "C10SCI-01-209",
+      "q": "लोहे पर जंग लगना किसका उदाहरण है? / Rusting of iron is an example of:",
+      "options": [
+        "संक्षारण / Corrosion",
+        "विकृतगंधिता / Rancidity",
+        "वियोजन / Decomposition",
+        "द्विविस्थापन / Double displacement"
+      ],
+      "answer": 0,
+      "explanation": "लोहे पर लाल-भूरी जंग लगना संक्षारण का सबसे प्रमुख उदाहरण है।\nFormation of reddish-brown rust on iron is the most common example of corrosion."
+    },
+    {
+      "id": "C10SCI-01-210",
+      "q": "लोहे पर जंग लगने के लिए क्या आवश्यक है? / What is essential for the rusting of iron?",
+      "options": [
+        "केवल ऑक्सीजन / Only oxygen",
+        "ऑक्सीजन और जल (नमी) दोनों / Both oxygen and water (moisture)",
+        "केवल जल / Only water",
+        "केवल कार्बन डाइऑक्साइड / Only carbon dioxide"
+      ],
+      "answer": 1,
+      "explanation": "जंग लगने के लिए वायु (ऑक्सीजन) और नमी (जल) दोनों की उपस्थिति आवश्यक है।\nBoth air (oxygen) and moisture (water) are essential for iron to rust."
+    },
+    {
+      "id": "C10SCI-01-211",
+      "q": "वसायुक्त तथा तैलीय खाद्य सामग्री का उपचयन होने से स्वाद और गंध बदलना क्या कहलाता है? / The change in taste and smell of fats and oils when oxidised is called:",
+      "options": [
+        "संक्षारण / Corrosion",
+        "किण्वन / Fermentation",
+        "विकृतगंधिता / Rancidity",
+        "उदासीनीकरण / Neutralisation"
+      ],
+      "answer": 2,
+      "explanation": "तेल और वसा के उपचयन से उनका स्वाद व गंध खराब होने को विकृतगंधिता (Rancidity) कहते हैं।\nWhen fats and oils are oxidised, they become rancid and their smell and taste change; this is rancidity."
+    },
+    {
+      "id": "C10SCI-01-212",
+      "q": "चिप्स की थैली में कौन-सी गैस भरी जाती है ताकि चिप्स का उपचयन न हो? / Which gas is flushed into packets of chips to prevent oxidation?",
+      "options": [
+        "ऑक्सीजन / Oxygen",
+        "क्लोरीन / Chlorine",
+        "हाइड्रोजन / Hydrogen",
+        "नाइट्रोजन / Nitrogen"
+      ],
+      "answer": 3,
+      "explanation": "नाइट्रोजन कम सक्रिय (अक्रिय) गैस है, इसलिए यह चिप्स को विकृतगंधी होने से बचाती है।\nNitrogen is a less reactive (inert) gas that prevents chips from getting oxidised and rancid."
+    },
+    {
+      "id": "C10SCI-01-213",
+      "q": "तैलीय खाद्य पदार्थों में उपचयन रोकने के लिए मिलाए जाने वाले पदार्थ क्या कहलाते हैं? / Substances added to foods containing fats and oils to prevent oxidation are called:",
+      "options": [
+        "प्रति-ऑक्सीकारक (Antioxidants) / Antioxidants",
+        "उपचायक / Oxidants",
+        "अम्ल / Acids",
+        "उत्प्रेरक / Catalysts"
+      ],
+      "answer": 0,
+      "explanation": "प्रति-ऑक्सीकारक (Antioxidants) खाद्य पदार्थों को लंबे समय तक सुरक्षित रखते हैं।\nAntioxidants prevent oxidation of fats and oils, preserving food for longer."
+    },
+    {
+      "id": "C10SCI-01-214",
+      "q": "निम्न में से कौन-सा विकृतगंधिता को रोकने का उपाय नहीं है? / Which is NOT a method to prevent rancidity?",
+      "options": [
+        "वायुरोधी बर्तन में रखना / Storing in airtight containers",
+        "खुली धूप में रखना / Keeping in open sunlight",
+        "नाइट्रोजन गैस भरना / Flushing with nitrogen",
+        "प्रति-ऑक्सीकारक मिलाना / Adding antioxidants"
+      ],
+      "answer": 1,
+      "explanation": "खुली हवा और धूप में रखने से उपचयन और विकृतगंधिता की गति बढ़ जाती है।\nKeeping food in open sunlight accelerates oxidation and rancidity."
+    },
+    {
+      "id": "C10SCI-01-215",
+      "q": "लोहे की वस्तुओं को संक्षारण से बचाने का सबसे सामान्य तरीका क्या है? / What is the most common way to protect iron articles from corrosion?",
+      "options": [
+        "उन्हें नमक के घोल में रखना / Keeping them in salt solution",
+        "उन्हें पानी में डुबोकर रखना / Keeping them submerged in water",
+        "उन पर पेंट करना / Painting them",
+        "उन्हें खुली हवा में छोड़ना / Leaving them in open air"
+      ],
+      "answer": 2,
+      "explanation": "पेंट, तेल या ग्रीस की परत लगाने से लोहा वायु और नमी के संपर्क में नहीं आता।\nApplying paint, oil, or grease prevents iron from coming into contact with air and moisture."
+    },
+    {
+      "id": "C10SCI-01-216",
+      "q": "यशदलेपन (Galvanisation) में लोहे पर किस धातु की परत चढ़ाई जाती है? / In galvanisation, iron is coated with a thin layer of which metal?",
+      "options": [
+        "कॉपर / Copper",
+        "सोना / Gold",
+        "चाँदी / Silver",
+        "जिंक (जस्ता) / Zinc"
+      ],
+      "answer": 3,
+      "explanation": "लोहे को जंग से बचाने के लिए उस पर जस्ते (Zn) की परत चढ़ाना यशदलेपन कहलाता है।\nCoating iron with a thin layer of zinc (Zn) to prevent rusting is called galvanisation."
+    },
+    {
+      "id": "C10SCI-01-217",
+      "q": "वायुरोधी (Airtight) बर्तनों में भोजन रखने से क्या लाभ होता है? / What is the advantage of storing food in airtight containers?",
+      "options": [
+        "उपचयन की गति धीमी हो जाती है / The rate of oxidation slows down",
+        "भोजन जल्दी खराब हो जाता है / Food spoils faster",
+        "भोजन का रंग उड़ जाता है / Food loses colour",
+        "ताप बढ़ जाता है / Temperature increases"
+      ],
+      "answer": 0,
+      "explanation": "वायुरोधी बर्तन ऑक्सीजन के संपर्क को कम कर विकृतगंधिता को रोकते हैं।\nAirtight containers reduce oxygen exposure, slowing down oxidation and rancidity."
+    },
+    {
+      "id": "C10SCI-01-218",
+      "q": "जंग का सामान्य रासायनिक सूत्र क्या होता है? / What is the general chemical formula of rust?",
+      "options": [
+        "FeO",
+        "Fe₂O₃·xH₂O",
+        "FeCl₃",
+        "FeSO₄"
+      ],
+      "answer": 1,
+      "explanation": "जंग जलयोजित फेरिक ऑक्साइड (Fe₂O₃·xH₂O) होती है।\nRust is hydrated ferric oxide (Fe₂O₃·xH₂O)."
+    },
+    {
+      "id": "C10SCI-01-219",
+      "q": "विकृतगंधिता का मुख्य कारण कौन-सी रासायनिक अभिक्रिया है? / Which chemical reaction is the main cause of rancidity?",
+      "options": [
+        "अपचयन / Reduction",
+        "विस्थापन / Displacement",
+        "उपचयन (ऑक्सीकरण) / Oxidation",
+        "द्विविस्थापन / Double displacement"
+      ],
+      "answer": 2,
+      "explanation": "वसा और तेल के वायुमंडलीय ऑक्सीजन द्वारा उपचयन से विकृतगंधिता होती है।\nRancidity is caused by the oxidation of fats and oils by atmospheric oxygen."
+    },
+    {
+      "id": "C10SCI-01-220",
+      "q": "रेफ्रिजरेटर में भोजन रखने से वह देर से क्यों खराब होता है? / Why does food spoil slowly when kept in a refrigerator?",
+      "options": [
+        "तापमान अधिक होता है / Temperature is high",
+        "वहाँ ऑक्सीजन नहीं होती / There is no oxygen inside",
+        "वहाँ नाइट्रोजन भरी होती है / It is filled with nitrogen",
+        "कम तापमान पर उपचयन व जीवाणु क्रिया धीमी हो जाती है / Low temperature slows down oxidation and microbial growth"
+      ],
+      "answer": 3,
+      "explanation": "कम तापमान रासायनिक और जैविक अभिक्रियाओं की दर को धीमा कर देता है।\nLow temperature slows down the rate of oxidation and bacterial activity."
+    },
+    {
+      "id": "C10SCI-01-221",
+      "q": "ताँबे के पुराने बर्तन पर हरी परत बनने में वायु की कौन-सी गैसें भाग लेती हैं? / Which gases in air take part in forming the green coating on copper?",
+      "options": [
+        "CO₂, O₂ और जलवाष्प / CO₂, O₂ and water vapour",
+        "केवल N₂ / Only N₂",
+        "केवल H₂ / Only H₂",
+        "केवल Cl₂ / Only Cl₂"
+      ],
+      "answer": 0,
+      "explanation": "ताँबा आर्द्र वायु के CO₂ और O₂ से अभिक्रिया कर क्षारकीय कॉपर कार्बोनेट बनाता है।\nCopper reacts with CO₂, O₂, and moisture in air to form basic copper carbonate."
+    },
+    {
+      "id": "C10SCI-01-222",
+      "q": "चाँदी के गहने कुछ समय बाद काले क्यों पड़ जाते हैं? / Why do silver ornaments turn black after some time?",
+      "options": [
+        "विकृतगंधिता / Rancidity",
+        "संक्षारण (Ag₂S बनने के कारण) / Corrosion (formation of Ag₂S)",
+        "पिघलने के कारण / Due to melting",
+        "प्रकाश के कारण / Due to light"
+      ],
+      "answer": 1,
+      "explanation": "वायु में मौजूद H₂S से अभिक्रिया कर चाँदी की सतह पर काला Ag₂S बन जाता है।\nSilver reacts with H₂S in air to form a black layer of Ag₂S."
+    },
+    {
+      "id": "C10SCI-01-223",
+      "q": "जंग से प्रतिवर्ष किन वस्तुओं को भारी क्षति होती है? / Which objects suffer severe damage every year due to rusting?",
+      "options": [
+        "काँच के गिलास / Glass tumblers",
+        "प्लास्टिक की बोतलें / Plastic bottles",
+        "कार के ढाँचे, पुल और लोहे की रेलिंग / Car bodies, bridges, and iron railings",
+        "लकड़ी की मेजें / Wooden tables"
+      ],
+      "answer": 2,
+      "explanation": "संक्षारण के कारण कार के ढाँचे, पुल, लोहे की रेलिंग और जहाज जैसी वस्तुओं को बहुत क्षति होती है।\nCorrosion causes serious damage to car bodies, bridges, iron railings, ships, and all iron objects."
+    },
+    {
+      "id": "C10SCI-01-224",
+      "q": "निम्न में से कौन-सा संक्षारण का उदाहरण नहीं है? / Which is NOT an example of corrosion?",
+      "options": [
+        "लोहे पर जंग लगना / Rusting of iron",
+        "चाँदी का काला पड़ना / Blackening of silver",
+        "ताँबे पर हरी परत / Green coating on copper",
+        "दूध का दही बनना / Curdling of milk"
+      ],
+      "answer": 3,
+      "explanation": "दूध का दही बनना किण्वन/रासायनिक परिवर्तन है, धातु संक्षारण नहीं।\nCurdling of milk is fermentation/chemical change, not metal corrosion."
+    },
+    {
+      "id": "C10SCI-01-225",
+      "q": "अभिकथन (A): चिप्स के पैकेट में नाइट्रोजन गैस भरी जाती है। कारण (R): यह चिप्स के उपचयन को रोकती है। / Assertion (A): Chips packets are flushed with nitrogen. Reason (R): It prevents oxidation of chips.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सत्य है किंतु R असत्य है / A is true but R is false",
+        "A असत्य है किंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "नाइट्रोजन एक अक्रिय/कम अभिक्रियाशील गैस है जो चिप्स के तेल व वसा का उपचयन रोककर उन्हें ताजा रखती है।\nNitrogen is a less reactive gas that prevents the oxidation of oils and fats in chips, keeping them fresh."
+    }
+  ]
+}
