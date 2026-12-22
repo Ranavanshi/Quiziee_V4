@@ -1,0 +1,2983 @@
+{
+ "chapter": 9,
+ "chapterName": "आनुवंशिकता एवं जैव विकास / Heredity and Evolution",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "C10SCI-09-001",
+   "q": "जीवों में लक्षणों की वंशागति और विभिन्नताओं के अध्ययन को क्या कहते हैं? / What is the study of inheritance of traits and variations in organisms called?",
+   "options": [
+    "जैव विकास / Evolution",
+    "आनुवंशिकी / Genetics",
+    "पारिस्थितिकी / Ecology",
+    "शरीर क्रिया विज्ञान / Physiology"
+   ],
+   "answer": 1,
+   "explanation": "जीवों में लक्षणों के वंशागत होने तथा विभिन्नताओं के अध्ययन को आनुवंशिकी कहते हैं।\nThe study of the inheritance of traits and variations in organisms is called genetics."
+  },
+  {
+   "id": "C10SCI-09-002",
+   "q": "जनकों के लक्षणों का उनकी संतानों में पहुँचना क्या कहलाता है? / The passing of traits from parents to their offspring is called what?",
+   "options": [
+    "विभिन्नता / Variation",
+    "आनुवंशिकता / Heredity",
+    "चयन / Selection",
+    "अनुकूलन / Adaptation"
+   ],
+   "answer": 1,
+   "explanation": "जनकों के लक्षणों के संतानों में स्थानांतरित होने को आनुवंशिकता कहते हैं।\nThe transmission of parental traits to offspring is called heredity."
+  },
+  {
+   "id": "C10SCI-09-003",
+   "q": "एक ही जाति के जीवों के बीच पाए जाने वाले अंतर को क्या कहते हैं? / The differences found among individuals of the same species are called what?",
+   "options": [
+    "उत्परिवर्तन / Mutation",
+    "आनुवंशिकता / Heredity",
+    "जाति-उद्भवन / Speciation",
+    "विभिन्नता / Variation"
+   ],
+   "answer": 3,
+   "explanation": "एक ही जाति के जीवों के आकार, रंग या अन्य लक्षणों में दिखने वाले अंतर विभिन्नता कहलाते हैं।\nDifferences in size, colour or other traits among individuals of the same species are called variations."
+  },
+  {
+   "id": "C10SCI-09-004",
+   "q": "जनन में शरीर की रचना की सूचना संतान तक पहुँचाने वाली मूल घटना क्या है? / What is the basic event in reproduction that carries the information of body design to the offspring?",
+   "options": [
+    "ऑक्सीजन का उपयोग / Use of oxygen",
+    "भोजन का पाचन / Digestion of food",
+    "DNA की प्रतिलिपि बनाना / Copying of DNA",
+    "जल का अवशोषण / Absorption of water"
+   ],
+   "answer": 2,
+   "explanation": "जनन की मूल घटना DNA की प्रतिलिपि बनाना है, जिससे संतान को शरीर की रचना की सूचना मिलती है।\nThe basic event in reproduction is copying of DNA, which gives the offspring information for body design."
+  },
+  {
+   "id": "C10SCI-09-005",
+   "q": "DNA प्रतिलिपि बनाते समय विभिन्नताएँ मुख्यतः क्यों उत्पन्न होती हैं? / Why do variations mainly arise during DNA copying?",
+   "options": [
+    "प्रतिलिपि बनने में छोटी-छोटी त्रुटियाँ हो जाती हैं / Small inaccuracies occur during copying",
+    "DNA में जल मिल जाता है / Water mixes with DNA",
+    "कोशिका का तापमान बढ़ जाता है / The cell temperature rises",
+    "प्रोटीन का रंग बदल जाता है / The colour of proteins changes"
+   ],
+   "answer": 0,
+   "explanation": "DNA की प्रतिलिपि पूर्णतः त्रुटिरहित नहीं होती, इसलिए छोटी-छोटी त्रुटियों से विभिन्नताएँ बनती हैं।\nDNA copying is not perfectly error-free, so small errors produce variations."
+  },
+  {
+   "id": "C10SCI-09-006",
+   "q": "अलैंगिक जनन करने वाले जीवों की संतानों में विभिन्नता कितनी होती है? / How much variation is present among offspring of asexually reproducing organisms?",
+   "options": [
+    "सदैव शून्य / Always zero",
+    "बहुत अधिक / Very much",
+    "बहुत कम / Very little",
+    "केवल रंग में पूर्ण परिवर्तन / A complete change only in colour"
+   ],
+   "answer": 2,
+   "explanation": "अलैंगिक जनन में केवल DNA प्रतिलिपि की छोटी त्रुटियों से थोड़ी विभिन्नता आती है।\nIn asexual reproduction, only small errors in DNA copying produce minor variation."
+  },
+  {
+   "id": "C10SCI-09-007",
+   "q": "लैंगिक जनन में अलैंगिक जनन की तुलना में विभिन्नता कैसी होती है? / How is variation in sexual reproduction compared with asexual reproduction?",
+   "options": [
+    "सदैव शून्य / Always zero",
+    "बहुत कम / Much less",
+    "बिल्कुल समान / Exactly the same",
+    "बहुत अधिक / Much greater"
+   ],
+   "answer": 3,
+   "explanation": "लैंगिक जनन में दो जनकों के DNA मिलते हैं, इसलिए संतानों में अधिक विभिन्नता होती है।\nIn sexual reproduction, DNA from two parents combines, so offspring show much greater variation."
+  },
+  {
+   "id": "C10SCI-09-008",
+   "q": "गन्ने के खेत में पौधों में बहुत कम विभिन्नता दिखती है, क्योंकि? / A sugarcane field shows very little variation because?",
+   "options": [
+    "गन्ने में DNA नहीं होता / Sugarcane has no DNA",
+    "गन्ना मुख्यतः कायिक जनन से उगाया जाता है / Sugarcane is mainly grown by vegetative propagation",
+    "गन्ना प्रकाश संश्लेषण नहीं करता / Sugarcane does not photosynthesise",
+    "गन्ने में गुणसूत्र नहीं होते / Sugarcane has no chromosomes"
+   ],
+   "answer": 1,
+   "explanation": "गन्ना कायिक जनन से उगाया जाता है, इसलिए सभी पौधे लगभग एक जैसे होते हैं।\nSugarcane is grown by vegetative propagation, so the plants are almost identical."
+  },
+  {
+   "id": "C10SCI-09-009",
+   "q": "एक जीवाणु से अलैंगिक जनन द्वारा चार जीवाणु बनते हैं। ये चारों कैसे होते हैं? / One bacterium gives rise to four bacteria by asexual reproduction. How are these four bacteria?",
+   "options": [
+    "लगभग एक जैसे / Almost identical",
+    "पूरी तरह अलग जातियों के / Of completely different species",
+    "सभी में भिन्न शरीर रचना / All with different body designs",
+    "सभी बहुकोशिकीय / All multicellular"
+   ],
+   "answer": 0,
+   "explanation": "अलैंगिक जनन में DNA प्रतिलिपि की त्रुटियाँ बहुत कम होती हैं, इसलिए चारों जीवाणु लगभग एक जैसे होते हैं।\nDNA copying has very few errors in asexual reproduction, so the four bacteria are almost identical."
+  },
+  {
+   "id": "C10SCI-09-010",
+   "q": "विभिन्नता जाति के जीवित रहने में कैसे मदद करती है? / How do variations help a species survive?",
+   "options": [
+    "सभी जीव एक साथ नष्ट हो जाते हैं / All individuals die together",
+    "सभी जीवों का भोजन बढ़ जाता है / Food increases for all individuals",
+    "जीवों की संख्या सदैव घटती है / The population always decreases",
+    "बदलते वातावरण में कुछ जीवों को अधिक अनुकूलता मिल सकती है / In a changing environment, some individuals may be better suited"
+   ],
+   "answer": 3,
+   "explanation": "विभिन्नता के कारण कुछ जीव बदली परिस्थितियों में जीवित रह पाते हैं, जिससे जाति बनी रहती है।\nVariation allows some individuals to survive in changed conditions, so the species continues."
+  },
+  {
+   "id": "C10SCI-09-011",
+   "q": "विभिन्नता के बारे में कौन-सा कथन सही है? / Which statement about variation is correct?",
+   "options": [
+    "विभिन्नता केवल मनुष्यों में होती है / Variation occurs only in human beings",
+    "हर विभिन्नता सभी जीवों के लिए सदैव लाभदायक होती है / Every variation is always useful to all individuals",
+    "विभिन्नता का जीवित रहने से कोई संबंध नहीं है / Variation has no relation to survival",
+    "हर विभिन्नता हर जीव के लिए लाभदायक नहीं होती / Not every variation is useful to every individual"
+   ],
+   "answer": 3,
+   "explanation": "किसी परिस्थिति में कुछ विभिन्नताएँ लाभ देती हैं, पर हर विभिन्नता हर जीव के लिए लाभदायक नहीं होती।\nSome variations are useful in a particular situation, but not every variation benefits every individual."
+  },
+  {
+   "id": "C10SCI-09-012",
+   "q": "गर्मी सहने वाले जीवाणुओं का तेज गर्मी में बच जाना किसका उदाहरण है? / Heat-tolerant bacteria surviving a heat wave is an example of what?",
+   "options": [
+    "पर्यावरण द्वारा विभिन्नताओं का चयन / Selection of variants by the environment",
+    "सभी जीवाणुओं का एक जैसा होना / All bacteria being identical",
+    "जीवाणुओं में DNA का अभाव / Absence of DNA in bacteria",
+    "जीवाणुओं में लैंगिक जनन / Sexual reproduction in bacteria"
+   ],
+   "answer": 0,
+   "explanation": "तेज गर्मी में गर्मी सहने वाली विभिन्नता वाले जीवाणु जीवित रहते हैं; यही पर्यावरणीय चयन है।\nBacteria with heat-tolerant variation survive the heat wave; this is selection by the environment."
+  },
+  {
+   "id": "C10SCI-09-013",
+   "q": "एक अलैंगिक जनन करने वाली जाति में लक्षण A 10% जीवों में और लक्षण B 60% जीवों में है। कौन-सा लक्षण पहले उत्पन्न हुआ होगा? / In an asexually reproducing species, trait A is in 10% of individuals and trait B in 60%. Which trait most likely arose earlier?",
+   "options": [
+    "लक्षण B / Trait B",
+    "लक्षण A / Trait A",
+    "दोनों एक ही समय पर / Both at the same time",
+    "कहा नहीं जा सकता / It cannot be said"
+   ],
+   "answer": 0,
+   "explanation": "अलैंगिक जनन में कोई लक्षण केवल वंशागति से फैलता है, इसलिए अधिक जीवों में मौजूद लक्षण B पहले उत्पन्न हुआ होगा।\nIn asexual reproduction a trait spreads only by descent, so trait B, present in more individuals, most likely arose earlier."
+  },
+  {
+   "id": "C10SCI-09-014",
+   "q": "उपरोक्त अलैंगिक जनसंख्या में लक्षण B को पहले उत्पन्न हुआ मानने का मुख्य कारण क्या है? / What is the main reason for saying trait B arose earlier in the asexual population?",
+   "options": [
+    "लक्षण B का रंग अधिक चमकीला होता है / Trait B has a brighter colour",
+    "लक्षण B को अधिक पीढ़ियों तक फैलने का समय मिला / Trait B had more generations to spread",
+    "लक्षण A सदैव हानिकारक होता है / Trait A is always harmful",
+    "लक्षण B केवल नरों में होता है / Trait B occurs only in males"
+   ],
+   "answer": 1,
+   "explanation": "जो लक्षण पहले उत्पन्न हुआ, उसे अधिक समय और पीढ़ियाँ मिलीं, इसलिए वह अधिक जीवों में फैल गया।\nA trait that arose earlier had more time and generations to spread, so it is present in more individuals."
+  },
+  {
+   "id": "C10SCI-09-015",
+   "q": "पीढ़ियों तक विभिन्नताओं के जुड़ते जाने को क्या कहते हैं? / The building up of variations over generations is called what?",
+   "options": [
+    "विभिन्नताओं का संचय / Accumulation of variations",
+    "विभिन्नताओं का लोप / Loss of variations",
+    "जनन का बंद होना / Stopping of reproduction",
+    "DNA का नष्ट होना / Destruction of DNA"
+   ],
+   "answer": 0,
+   "explanation": "प्रत्येक पीढ़ी में पुरानी विभिन्नताएँ वंशागत होती हैं और नई विभिन्नताएँ जुड़ती हैं; इसे विभिन्नताओं का संचय कहते हैं।\nEach generation inherits old variations and adds new ones; this is called accumulation of variations."
+  },
+  {
+   "id": "C10SCI-09-016",
+   "q": "जैव विकास का आधार क्या है? / What is the basis of evolution?",
+   "options": [
+    "जीवों में जनन का पूर्ण अभाव / Complete absence of reproduction",
+    "सभी जीवों का समान होना / All organisms being identical",
+    "पर्यावरण द्वारा विभिन्नताओं का चयन / Selection of variants by the environment",
+    "जीवों में DNA का न होना / Absence of DNA in organisms"
+   ],
+   "answer": 2,
+   "explanation": "पर्यावरण जिन विभिन्नताओं को लाभ देता है, वे अधिक संतानें छोड़ती हैं; यही चयन जैव विकास का आधार है।\nThe environment favours some variants, which leave more offspring; this selection is the basis of evolution."
+  },
+  {
+   "id": "C10SCI-09-017",
+   "q": "जीव के शरीर की रचना और कार्यों की सूचना किसमें संचित रहती है? / Where is the information for an organism's body design and functions stored?",
+   "options": [
+    "DNA में / In DNA",
+    "कोशिका भित्ति में / In the cell wall",
+    "केवल रक्त में / Only in blood",
+    "केवल त्वचा में / Only in skin"
+   ],
+   "answer": 0,
+   "explanation": "DNA में प्रोटीन बनाने और शरीर की रचना तय करने की सूचना रहती है।\nDNA stores the information for making proteins and determining body design."
+  },
+  {
+   "id": "C10SCI-09-018",
+   "q": "यदि किसी जाति में कोई विभिन्नता न हो और उसका वातावरण अचानक बदल जाए, तो क्या हो सकता है? / If a species has no variation and its environment changes suddenly, what may happen?",
+   "options": [
+    "पूरी जाति नष्ट हो सकती है / The whole species may die out",
+    "जाति स्वयं नई विभिन्नता बना लेगी / The species will create variation by itself",
+    "सभी जीव तुरंत नई जाति बन जाएँगे / All individuals will at once become a new species",
+    "वातावरण का जीवों पर कोई प्रभाव नहीं पड़ेगा / The environment will have no effect on the organisms"
+   ],
+   "answer": 0,
+   "explanation": "बिना विभिन्नता के सभी जीवों की प्रतिक्रिया समान होगी, इसलिए प्रतिकूल बदलाव में पूरी जाति नष्ट हो सकती है।\nWithout variation all individuals respond alike, so a harmful change may wipe out the whole species."
+  },
+  {
+   "id": "C10SCI-09-019",
+   "q": "मनुष्यों में मुक्त और जुड़ी कर्णपालि का होना किसका उदाहरण है? / Free and attached earlobes in human beings are an example of what?",
+   "options": [
+    "आनुवंशिक विभिन्नता / Inherited variation",
+    "उपार्जित लक्षण / Acquired trait",
+    "जाति-उद्भवन / Speciation",
+    "जीवाश्म / Fossil"
+   ],
+   "answer": 0,
+   "explanation": "कर्णपालि का मुक्त या जुड़ा होना जनकों से संतान में पहुँचने वाला लक्षण है, इसलिए यह आनुवंशिक विभिन्नता है।\nFree or attached earlobes are passed from parents to offspring, so this is inherited variation."
+  },
+  {
+   "id": "C10SCI-09-020",
+   "q": "लैंगिक जनन में अधिक विभिन्नता का मुख्य कारण क्या है? / What is the main reason for greater variation in sexual reproduction?",
+   "options": [
+    "दो जनकों के DNA का मिश्रण / Mixing of DNA from two parents",
+    "केवल एक जनक का DNA / DNA from only one parent",
+    "भोजन की मात्रा / The amount of food",
+    "शरीर के तापमान में वृद्धि / A rise in body temperature"
+   ],
+   "answer": 0,
+   "explanation": "लैंगिक जनन में दो जनकों के युग्मक मिलते हैं, जिससे संतानों में नए DNA संयोजन और अधिक विभिन्नता आती है।\nIn sexual reproduction, gametes from two parents fuse, giving new DNA combinations and greater variation."
+  },
+  {
+   "id": "C10SCI-09-021",
+   "q": "जनन कोशिकाओं के DNA में उपस्थित और संतान में जाने वाला लक्षण क्या कहलाता है? / A trait present in the DNA of germ cells and passed to offspring is called what?",
+   "options": [
+    "व्यावसायिक कौशल / Occupational skill",
+    "उपार्जित लक्षण / Acquired trait",
+    "आनुवंशिक लक्षण / Inherited trait",
+    "पोषण की स्थिति / Nutritional state"
+   ],
+   "answer": 2,
+   "explanation": "जनन कोशिकाओं के DNA में स्थित लक्षण संतान में स्थानांतरित होता है, इसलिए उसे आनुवंशिक लक्षण कहते हैं।\nA trait carried in the DNA of germ cells is passed to offspring, so it is called an inherited trait."
+  },
+  {
+   "id": "C10SCI-09-022",
+   "q": "जीवन के दौरान अर्जित वह लक्षण जो संतान में नहीं जाता, क्या कहलाता है? / A trait gained during life that does not pass to offspring is called what?",
+   "options": [
+    "उपार्जित लक्षण / Acquired trait",
+    "आनुवंशिक लक्षण / Inherited trait",
+    "आनुवंशिक विभिन्नता / Inherited variation",
+    "जनन कोशिका लक्षण / Germ-cell trait"
+   ],
+   "answer": 0,
+   "explanation": "जीवन के दौरान शरीर की कायिक कोशिकाओं में आए परिवर्तन उपार्जित लक्षण कहलाते हैं और संतान में नहीं जाते।\nChanges in body cells during life are acquired traits and are not passed to offspring."
+  },
+  {
+   "id": "C10SCI-09-023",
+   "q": "मुक्त कर्णपालि वाले माता-पिता से मुक्त कर्णपालि वाला शिशु जन्म लेता है। यह कैसा लक्षण है? / Parents with free earlobes have a baby with free earlobes. What kind of trait is this?",
+   "options": [
+    "केवल पोषण से आया / Caused only by nutrition",
+    "उपार्जित / Acquired",
+    "संक्रमण से आया / Caused by infection",
+    "आनुवंशिक / Inherited"
+   ],
+   "answer": 3,
+   "explanation": "कर्णपालि का आकार जनकों के DNA से संतान में आता है, इसलिए यह आनुवंशिक लक्षण है।\nEarlobe shape comes from parental DNA, so it is an inherited trait."
+  },
+  {
+   "id": "C10SCI-09-024",
+   "q": "साइकिल चलाना सीखना किस प्रकार का लक्षण है? / Learning to ride a bicycle is what kind of trait?",
+   "options": [
+    "उपार्जित / Acquired",
+    "आनुवंशिक / Inherited",
+    "जनन कोशिका में स्थित / Present in germ cells",
+    "गुणसूत्र से सीधे आया / Directly inherited through chromosomes"
+   ],
+   "answer": 0,
+   "explanation": "साइकिल चलाना जीवन के दौरान सीखा जाता है, इसलिए यह उपार्जित कौशल है; यह संतान की DNA में नहीं जाता।\nRiding a bicycle is learnt during life, so it is an acquired skill; it does not enter the offspring's DNA."
+  },
+  {
+   "id": "C10SCI-09-025",
+   "q": "कई पीढ़ियों तक चूहों की पूँछ काटने पर भी पूँछविहीन चूहे नहीं पैदा हुए। इसका कारण क्या है? / Even after cutting the tails of mice for many generations, tailless mice are not born. What is the reason?",
+   "options": [
+    "चूहों की पूँछ का DNA में कोई स्थान नहीं होता / A mouse tail has no place in DNA",
+    "चूहों में जनन नहीं होता / Mice do not reproduce",
+    "पूँछ काटना कायिक ऊतक को बदलता है, जनन कोशिकाओं के DNA को नहीं / Cutting the tail changes body tissue, not the DNA of germ cells",
+    "पूँछ काटने से गुणसूत्र बढ़ जाते हैं / Cutting the tail increases chromosomes"
+   ],
+   "answer": 2,
+   "explanation": "पूँछ काटना केवल कायिक ऊतक को प्रभावित करता है; जनन कोशिकाओं का DNA नहीं बदलता, इसलिए संतान में यह लक्षण नहीं आता।\nTail cutting affects only body tissue; the DNA of germ cells does not change, so the trait is not inherited."
+  },
+  {
+   "id": "C10SCI-09-026",
+   "q": "शरीर की किसी कोशिका में आए परिवर्तन के संतान में न जाने का सही वैज्ञानिक कारण क्या है? / What is the correct scientific reason why a change in a body cell does not pass to offspring?",
+   "options": [
+    "संतान में DNA नहीं होता / Offspring have no DNA",
+    "कायिक कोशिका में DNA होता ही नहीं / Body cells have no DNA at all",
+    "वह परिवर्तन जनन कोशिकाओं के DNA में नहीं पहुँचता / The change does not reach the DNA of germ cells",
+    "शरीर की कोशिकाएँ जनन करती हैं / Body cells reproduce sexually"
+   ],
+   "answer": 2,
+   "explanation": "कायिक ऊतक में हुआ परिवर्तन जनन कोशिकाओं के DNA में नहीं जाता, इसलिए वह अगली पीढ़ी में नहीं आता।\nA change in body tissue does not reach the DNA of germ cells, so it is not passed to the next generation."
+  },
+  {
+   "id": "C10SCI-09-027",
+   "q": "किस प्रकार का परिवर्तन संतान को वंशागत मिल सकता है? / Which type of change can be inherited by offspring?",
+   "options": [
+    "त्वचा पर लगा घाव / A wound on the skin",
+    "जनन कोशिकाओं के DNA में हुआ परिवर्तन / A change in the DNA of germ cells",
+    "सिर के बाल काटना / Cutting the hair",
+    "व्यायाम से बढ़ी मांसपेशियाँ / Muscles built by exercise"
+   ],
+   "answer": 1,
+   "explanation": "केवल जनन कोशिकाओं के DNA में हुआ परिवर्तन संतान में जा सकता है; बाहरी शारीरिक परिवर्तन नहीं।\nOnly a change in the DNA of germ cells can pass to offspring; external body changes cannot."
+  },
+  {
+   "id": "C10SCI-09-028",
+   "q": "किसी जीव की सामान्य कायिक कोशिका में गुणसूत्रों के कितने सेट होते हैं? / How many sets of chromosomes are present in a normal body cell of an organism that reproduces sexually?",
+   "options": [
+    "आधा सेट / Half a set",
+    "एक सेट / One set",
+    "तीन सेट / Three sets",
+    "दो सेट / Two sets"
+   ],
+   "answer": 3,
+   "explanation": "लैंगिक जनन करने वाले जीव की कायिक कोशिका में प्रत्येक गुणसूत्र के दो सेट होते हैं, एक माता से और एक पिता से।\nA body cell of a sexually reproducing organism has two sets of chromosomes, one from the mother and one from the father."
+  },
+  {
+   "id": "C10SCI-09-029",
+   "q": "परिपक्व जनन कोशिका में गुणसूत्रों के कितने सेट होते हैं? / How many sets of chromosomes are present in a mature germ cell?",
+   "options": [
+    "चार सेट / Four sets",
+    "दो सेट / Two sets",
+    "एक सेट / One set",
+    "गुणसूत्र नहीं होते / No chromosomes"
+   ],
+   "answer": 2,
+   "explanation": "जनन कोशिका बनते समय गुणसूत्रों की संख्या आधी रह जाती है, इसलिए उसमें प्रत्येक गुणसूत्र का एक सेट होता है।\nWhen a germ cell forms, the chromosome number is halved, so it has one set of each chromosome."
+  },
+  {
+   "id": "C10SCI-09-030",
+   "q": "उपार्जित लक्षण जैव विकास की दिशा क्यों नहीं तय कर सकते? / Why cannot acquired traits direct the course of evolution?",
+   "options": [
+    "वे DNA को तुरंत बदल देते हैं / They change DNA at once",
+    "वे सदैव लाभदायक होते हैं / They are always beneficial",
+    "वे हर संतान में अवश्य जाते हैं / They always pass to every offspring",
+    "वे जनन कोशिकाओं के DNA में नहीं पहुँचते / They do not reach the DNA of germ cells"
+   ],
+   "answer": 3,
+   "explanation": "उपार्जित लक्षण जनन कोशिकाओं के DNA में नहीं पहुँचते, इसलिए वे अगली पीढ़ी में नहीं जाते और विकास को दिशा नहीं दे सकते।\nAcquired traits do not reach the DNA of germ cells, so they are not inherited and cannot direct evolution."
+  },
+  {
+   "id": "C10SCI-09-031",
+   "q": "संतान में आनुवंशिक पदार्थ की मात्रा के बारे में कौन-सा कथन सही है? / Which statement about the amount of genetic material in a child is correct?",
+   "options": [
+    "किसी से नहीं मिलती / It comes from neither parent",
+    "केवल माता देती है / Only the mother gives it",
+    "केवल पिता देता है / Only the father gives it",
+    "माता और पिता दोनों लगभग समान मात्रा देते हैं / Both mother and father give practically equal amounts"
+   ],
+   "answer": 3,
+   "explanation": "माता और पिता दोनों से संतान को लगभग समान मात्रा में आनुवंशिक पदार्थ मिलता है।\nA child receives practically equal amounts of genetic material from both mother and father."
+  },
+  {
+   "id": "C10SCI-09-032",
+   "q": "लैंगिक जनन करने वाले जीव में किसी एक लक्षण के लिए कितनी प्रतियाँ होती हैं? / How many copies of a factor for a trait are present in a sexually reproducing organism?",
+   "options": [
+    "दो, एक प्रत्येक जनक से / Two, one from each parent",
+    "केवल एक / Only one",
+    "केवल चार / Only four",
+    "लक्षण के अनुसार शून्य / Zero, depending on the trait"
+   ],
+   "answer": 0,
+   "explanation": "चूँकि दोनों जनक आनुवंशिक पदार्थ देते हैं, इसलिए प्रत्येक लक्षण के लिए दो प्रतियाँ होती हैं, एक प्रत्येक जनक से।\nBecause both parents contribute genetic material, each trait has two copies, one from each parent."
+  },
+  {
+   "id": "C10SCI-09-033",
+   "q": "एक ही माता-पिता की संतानें पूरी तरह एक जैसी क्यों नहीं होतीं? / Why are the children of the same parents not completely identical?",
+   "options": [
+    "उनकी आयु सदैव भिन्न होती है / Their ages are always different",
+    "उन्हें DNA बिल्कुल नहीं मिलता / They receive no DNA at all",
+    "उन्हें जनकों के गुणों के भिन्न संयोजन और विभिन्नताएँ मिलती हैं / They receive different combinations of parental traits and variations",
+    "उनके गुणसूत्र सदैव नष्ट हो जाते हैं / Their chromosomes always break down"
+   ],
+   "answer": 2,
+   "explanation": "प्रत्येक संतान को जनकों के DNA का भिन्न संयोजन मिलता है और प्रतिलिपि में छोटी विभिन्नताएँ भी जुड़ती हैं।\nEach child receives a different combination of parental DNA, and small copying differences also arise."
+  },
+  {
+   "id": "C10SCI-09-034",
+   "q": "मनुष्य में आँखों का रंग किसका उदाहरण है? / Eye colour in human beings is an example of what?",
+   "options": [
+    "उपार्जित लक्षण / Acquired trait",
+    "आनुवंशिक लक्षण / Inherited trait",
+    "जीवन में सीखा कौशल / A skill learnt in life",
+    "पोषण से बना लक्षण / A trait caused by nutrition"
+   ],
+   "answer": 1,
+   "explanation": "आँखों का रंग जनकों से मिलने वाले DNA द्वारा तय होता है, इसलिए यह आनुवंशिक लक्षण है।\nEye colour is determined by DNA received from parents, so it is an inherited trait."
+  },
+  {
+   "id": "C10SCI-09-035",
+   "q": "शरीर पर बनने वाला निशान किस प्रकार का लक्षण है? / A scar formed on the body is what kind of trait?",
+   "options": [
+    "उपार्जित / Acquired",
+    "आनुवंशिक / Inherited",
+    "जनन कोशिका में स्थित / Present in germ cells",
+    "गुणसूत्र द्वारा मिला / Received through chromosomes"
+   ],
+   "answer": 0,
+   "explanation": "निशान जीवन के दौरान चोट या किसी घटना से बनता है, इसलिए यह उपार्जित लक्षण है और संतान में नहीं जाता।\nA scar forms during life because of injury or an event, so it is acquired and is not inherited."
+  },
+  {
+   "id": "C10SCI-09-036",
+   "q": "रक्त समूह किस प्रकार का लक्षण है? / Blood group is what kind of trait?",
+   "options": [
+    "आनुवंशिक / Inherited",
+    "उपार्जित / Acquired",
+    "केवल भोजन से निर्धारित / Determined only by food",
+    "केवल व्यायाम से निर्धारित / Determined only by exercise"
+   ],
+   "answer": 0,
+   "explanation": "रक्त समूह जन्म से जनकों के DNA द्वारा निर्धारित होता है, इसलिए यह आनुवंशिक लक्षण है।\nBlood group is determined from birth by parental DNA, so it is an inherited trait."
+  },
+  {
+   "id": "C10SCI-09-037",
+   "q": "सिलाई सीखना किस प्रकार का लक्षण है? / Learning sewing is what kind of trait?",
+   "options": [
+    "आनुवंशिक / Inherited",
+    "उपार्जित / Acquired",
+    "DNA में जन्म से उपस्थित / Present in DNA from birth",
+    "लिंग गुणसूत्र से मिला / Received through sex chromosomes"
+   ],
+   "answer": 1,
+   "explanation": "सिलाई अभ्यास से सीखी जाती है, इसलिए यह उपार्जित कौशल है और संतान में नहीं जाता।\nSewing is learnt by practice, so it is an acquired skill and is not inherited."
+  },
+  {
+   "id": "C10SCI-09-038",
+   "q": "जनकों के लक्षण संतान तक किस माध्यम से पहुँचते हैं? / Through which structure do parental traits reach the offspring?",
+   "options": [
+    "केवल श्वसन के माध्यम से / Only through breathing",
+    "केवल त्वचा के संपर्क से / Only by skin contact",
+    "केवल भोजन के माध्यम से / Only through food",
+    "जनन कोशिका में उपस्थित गुणसूत्रों के DNA द्वारा / Through DNA in chromosomes of germ cells"
+   ],
+   "answer": 3,
+   "explanation": "जनन कोशिका के गुणसूत्रों में स्थित DNA जनकों के लक्षणों की सूचना संतान तक पहुँचाता है।\nDNA in the chromosomes of germ cells carries parental trait information to the offspring."
+  },
+  {
+   "id": "C10SCI-09-039",
+   "q": "एक व्यक्ति के जीवन के अनुभव उसकी संतान के लक्षण क्यों नहीं बदल सकते? / Why cannot a person's life experiences change the traits of the offspring?",
+   "options": [
+    "अनुभव केवल बच्चों में जाते हैं / Experiences pass only to children",
+    "अनुभव कायिक कोशिकाओं को प्रभावित करते हैं, जनन कोशिकाओं के DNA को नहीं / Experiences affect body cells, not the DNA of germ cells",
+    "अनुभव DNA को सदैव बढ़ा देते हैं / Experiences always increase DNA",
+    "अनुभव केवल पौधों में होते हैं / Experiences occur only in plants"
+   ],
+   "answer": 1,
+   "explanation": "जीवन के अनुभव कायिक ऊतकों में परिवर्तन लाते हैं; यदि जनन कोशिकाओं का DNA नहीं बदलता, तो संतान में यह परिवर्तन नहीं आता।\nLife experiences change body tissues; if the DNA of germ cells does not change, the change does not pass to offspring."
+  },
+  {
+   "id": "C10SCI-09-040",
+   "q": "आनुवंशिक और उपार्जित लक्षण के बीच सही अंतर कौन-सा है? / Which is the correct difference between inherited and acquired traits?",
+   "options": [
+    "उपार्जित लक्षण DNA में जन्म से होते हैं / Acquired traits are present in DNA from birth",
+    "दोनों सदैव संतान में जाते हैं / Both always pass to offspring",
+    "आनुवंशिक लक्षण जनन कोशिकाओं के DNA से आता है, उपार्जित लक्षण जीवन में बनता है / Inherited traits come through germ-cell DNA, acquired traits develop during life",
+    "आनुवंशिक लक्षण केवल पोषण से बनते हैं / Inherited traits form only through nutrition"
+   ],
+   "answer": 2,
+   "explanation": "आनुवंशिक लक्षण जनन कोशिकाओं के DNA में रहते हैं और संतान में जाते हैं; उपार्जित लक्षण जीवन के दौरान बनते हैं और सामान्यतः वंशागत नहीं होते।\nInherited traits lie in germ-cell DNA and pass to offspring; acquired traits develop during life and are generally not inherited."
+  },
+  {
+   "id": "C10SCI-09-041",
+   "q": "ग्रेगर जॉन मेंडल ने आनुवंशिकता के प्रयोग किस पौधे पर किए? / On which plant did Gregor Johann Mendel carry out his experiments on inheritance?",
+   "options": [
+    "आलू / Potato",
+    "गुलाब / Rose",
+    "आम / Mango",
+    "मटर / Garden pea"
+   ],
+   "answer": 3,
+   "explanation": "मेंडल ने मटर के पौधों पर संकरण करके लक्षणों की वंशागति के नियम खोजे।\nMendel crossed garden pea plants and discovered the rules of inheritance of traits."
+  },
+  {
+   "id": "C10SCI-09-042",
+   "q": "आनुवंशिकी के जनक किसे कहा जाता है? / Who is called the father of genetics?",
+   "options": [
+    "जीन बैप्टिस्ट लैमार्क / Jean Baptiste Lamarck",
+    "चार्ल्स डार्विन / Charles Darwin",
+    "ग्रेगर जॉन मेंडल / Gregor Johann Mendel",
+    "ह्यूगो डी व्रीज / Hugo de Vries"
+   ],
+   "answer": 2,
+   "explanation": "मेंडल ने मटर में लक्षणों की वंशागति के नियम दिए, इसलिए उन्हें आनुवंशिकी का जनक कहा जाता है।\nMendel gave the laws of inheritance of traits in pea plants, so he is called the father of genetics."
+  },
+  {
+   "id": "C10SCI-09-043",
+   "q": "मेंडल की उस विशेषता को क्या माना जाता है जिसने उन्हें नियम खोजने में मदद की? / Which special practice of Mendel is considered to have helped him discover the rules?",
+   "options": [
+    "केवल पौधों को जल देना / Only watering the plants",
+    "प्रत्येक पीढ़ी में प्रत्येक लक्षण वाले जीवों की गिनती करना / Counting the individuals showing each trait in every generation",
+    "केवल सबसे ऊँचे पौधे चुनना / Selecting only the tallest plants",
+    "पौधों को अंधेरे में उगाना / Growing plants in the dark"
+   ],
+   "answer": 1,
+   "explanation": "मेंडल ने प्रत्येक पीढ़ी में प्रत्येक लक्षण वाले पौधों की गिनती की, जिससे उन्हें अनुपात और नियम पता चले।\nMendel counted plants showing each trait in every generation, which revealed the ratios and rules."
+  },
+  {
+   "id": "C10SCI-09-044",
+   "q": "मेंडल ने मटर में निम्न में से कौन-सा विपरीत लक्षणों का युग्म अध्ययन किया? / Which pair of contrasting traits did Mendel study in pea plants?",
+   "options": [
+    "काला और भूरा बाल / Black and brown hair",
+    "नीली और हरी आँख / Blue and green eye",
+    "लंबा और बौना पौधा / Tall and short plant",
+    "लाल और नीला रक्त / Red and blue blood"
+   ],
+   "answer": 2,
+   "explanation": "मेंडल ने लंबे और बौने पौधों, गोल और झुर्रीदार बीजों तथा बैंगनी और सफेद फूलों जैसे विपरीत लक्षण पढ़े।\nMendel studied contrasting traits such as tall and short plants, round and wrinkled seeds, and violet and white flowers."
+  },
+  {
+   "id": "C10SCI-09-045",
+   "q": "मेंडल के मटर प्रयोगों में निम्न में से कौन-सा लक्षण नहीं था? / Which of the following was not a trait in Mendel's pea experiments?",
+   "options": [
+    "बीज का गोल या झुर्रीदार होना / Round or wrinkled seeds",
+    "आँखों का नीला रंग / Blue colour of eyes",
+    "फूल का बैंगनी या सफेद होना / Violet or white flowers",
+    "पौधे का लंबा या बौना होना / Tall or short plants"
+   ],
+   "answer": 1,
+   "explanation": "मेंडल ने बीज का आकार, फूल का रंग और पौधे की ऊँचाई पढ़ी; आँखों का रंग मटर का लक्षण नहीं है।\nMendel studied seed shape, flower colour and plant height; eye colour is not a pea trait."
+  },
+  {
+   "id": "C10SCI-09-046",
+   "q": "शुद्ध लंबे (TT) और शुद्ध बौने (tt) मटर के संकरण से F1 संतति का जीनप्ररूप क्या होगा? / What will be the genotype of the F1 progeny from a cross between pure tall (TT) and pure short (tt) pea plants?",
+   "options": [
+    "सभी tt / All tt",
+    "सभी TT / All TT",
+    "सभी Tt / All Tt",
+    "आधे TT और आधे tt / Half TT and half tt"
+   ],
+   "answer": 2,
+   "explanation": "TT पौधा केवल T युग्मक और tt पौधा केवल t युग्मक देता है, इसलिए सभी F1 संतान Tt होती हैं।\nThe TT plant gives only T gametes and the tt plant gives only t gametes, so all F1 offspring are Tt."
+  },
+  {
+   "id": "C10SCI-09-047",
+   "q": "शुद्ध लंबे और शुद्ध बौने मटर के संकरण से प्राप्त F1 पौधे कैसे होते हैं? / How do the F1 plants from a cross between pure tall and pure short pea plants appear?",
+   "options": [
+    "सभी मध्यम ऊँचाई के / All of medium height",
+    "सभी बौने / All short",
+    "आधे लंबे और आधे बौने / Half tall and half short",
+    "सभी लंबे / All tall"
+   ],
+   "answer": 3,
+   "explanation": "F1 पौधों में Tt जीनप्ररूप होता है और T प्रभावी है, इसलिए सभी पौधे लंबे दिखते हैं।\nThe F1 plants have genotype Tt and T is dominant, so all plants appear tall."
+  },
+  {
+   "id": "C10SCI-09-048",
+   "q": "F1 पीढ़ी में लंबाई का कोई मध्यवर्ती (मध्यम) पौधा नहीं मिलता, क्योंकि? / No medium-height plant appears in the F1 generation because?",
+   "options": [
+    "बौनापन प्रभावी है / Shortness is dominant",
+    "लंबाई का लक्षण प्रभावी है और एक T पर्याप्त है / Tallness is dominant and one T is enough",
+    "F1 में केवल tt जीन होता है / F1 has only tt genes",
+    "मटर में लंबाई का कोई जीन नहीं होता / Pea has no gene for height"
+   ],
+   "answer": 1,
+   "explanation": "T लक्षण प्रभावी है, इसलिए Tt पौधे लंबे होते हैं और लंबाई मध्यम नहीं होती।\nT is dominant, so Tt plants are tall and do not show a medium height."
+  },
+  {
+   "id": "C10SCI-09-049",
+   "q": "F1 लंबे मटर पौधों (Tt) को स्वपरागण कराने पर F2 पीढ़ी में ऊँचाई का लक्षणप्ररूप अनुपात क्या होता है? / When F1 tall pea plants (Tt) are self-pollinated, what is the phenotype ratio for height in the F2 generation?",
+   "options": [
+    "सभी लंबे / All tall",
+    "1 लंबा : 3 बौने / 1 tall : 3 short",
+    "1 लंबा : 1 बौना / 1 tall : 1 short",
+    "3 लंबे : 1 बौना / 3 tall : 1 short"
+   ],
+   "answer": 3,
+   "explanation": "Tt × Tt से TT, Tt, Tt और tt मिलते हैं; TT और दोनों Tt लंबे तथा tt बौना होता है, इसलिए अनुपात 3 : 1 है।\nTt × Tt gives TT, Tt, Tt and tt; TT and both Tt are tall while tt is short, so the ratio is 3 : 1."
+  },
+  {
+   "id": "C10SCI-09-050",
+   "q": "F1 (Tt) के स्वपरागण से F2 पीढ़ी में जीनप्ररूपों का अनुपात क्या होता है? / What is the genotype ratio in the F2 generation after self-pollination of F1 (Tt)?",
+   "options": [
+    "1 TT : 2 Tt : 1 tt / 1 TT : 2 Tt : 1 tt",
+    "3 TT : 1 tt / 3 TT : 1 tt",
+    "1 TT : 1 Tt : 2 tt / 1 TT : 1 Tt : 2 tt",
+    "2 TT : 1 Tt : 1 tt / 2 TT : 1 Tt : 1 tt"
+   ],
+   "answer": 0,
+   "explanation": "Tt × Tt से एक TT, दो Tt और एक tt बनता है, इसलिए जीनप्ररूप अनुपात 1 : 2 : 1 है।\nTt × Tt produces one TT, two Tt and one tt, so the genotype ratio is 1 : 2 : 1."
+  },
+  {
+   "id": "C10SCI-09-051",
+   "q": "F2 पीढ़ी का बौना मटर पौधा किस जीनप्ररूप का होगा? / What will be the genotype of a short pea plant in the F2 generation?",
+   "options": [
+    "Tt / Tt",
+    "TT / TT",
+    "tt / tt",
+    "Tt या tt / Tt or tt"
+   ],
+   "answer": 2,
+   "explanation": "बौनापन अप्रभावी है, इसलिए बौना पौधा तभी होता है जब दोनों प्रतियाँ t हों; इसका जीनप्ररूप tt होता है।\nShortness is recessive, so a short plant appears only when both copies are t; its genotype is tt."
+  },
+  {
+   "id": "C10SCI-09-052",
+   "q": "F2 पीढ़ी में कौन-से जीनप्ररूप वाले पौधे लंबे होंगे? / Which genotypes in the F2 generation will produce tall plants?",
+   "options": [
+    "केवल tt / Only tt",
+    "केवल TT / Only TT",
+    "केवल Tt / Only Tt",
+    "TT और Tt / TT and Tt"
+   ],
+   "answer": 3,
+   "explanation": "एक भी T प्रभावी लक्षण देता है, इसलिए TT और Tt दोनों पौधे लंबे होते हैं।\nEven one T gives the dominant trait, so both TT and Tt plants are tall."
+  },
+  {
+   "id": "C10SCI-09-053",
+   "q": "प्रभावी लक्षण की सही परिभाषा क्या है? / What is the correct definition of a dominant trait?",
+   "options": [
+    "जो कभी प्रकट न हो / One that never appears",
+    "जो केवल दोनों प्रतियाँ होने पर प्रकट हो / One that appears only when both copies are present",
+    "जो विषमयुग्मजी अवस्था में भी एक प्रति के साथ प्रकट हो / One that appears even in the heterozygous state with a single copy",
+    "जो केवल उपार्जित हो / One that is only acquired"
+   ],
+   "answer": 2,
+   "explanation": "प्रभावी लक्षण एक प्रति रहने पर भी दिखाई देता है, जैसे Tt में T के कारण लंबाई।\nA dominant trait shows even with one copy, as tallness appears in Tt because of T."
+  },
+  {
+   "id": "C10SCI-09-054",
+   "q": "अप्रभावी लक्षण की सही परिभाषा क्या है? / What is the correct definition of a recessive trait?",
+   "options": [
+    "जो एक प्रति के साथ भी प्रकट हो / One that appears even with a single copy",
+    "जो केवल दोनों प्रतियाँ अप्रभावी होने पर प्रकट हो / One that appears only when both copies are recessive",
+    "जो सदैव प्रभावी से अधिक दिखे / One that always appears more than the dominant trait",
+    "जो केवल जनन कोशिका में दिखे / One that appears only in germ cells"
+   ],
+   "answer": 1,
+   "explanation": "अप्रभावी लक्षण तभी दिखता है जब दोनों प्रतियाँ उसी की हों, जैसे tt में बौनापन।\nA recessive trait appears only when both copies are of the same recessive type, as shortness in tt."
+  },
+  {
+   "id": "C10SCI-09-055",
+   "q": "F1 पीढ़ी में बौनापन दिखाई नहीं देता, फिर भी F2 में बौने पौधे क्यों आते हैं? / Shortness does not appear in F1, yet short plants appear in F2. Why?",
+   "options": [
+    "F1 में t प्रतियाँ छिपी रहती हैं और स्वपरागण पर tt बनता है / F1 carries hidden t copies, and self-pollination produces tt",
+    "F1 में बौनेपन का DNA नष्ट हो जाता है / The DNA for shortness is destroyed in F1",
+    "F2 में सभी पौधे बौने होते हैं / All F2 plants are short",
+    "बौनापन F2 में नया उत्परिवर्तन है / Shortness is a new mutation in F2"
+   ],
+   "answer": 0,
+   "explanation": "F1 के Tt पौधों में t बना रहता है; स्वपरागण से tt संतान बनने पर बौनापन फिर प्रकट होता है।\nThe t copy remains in F1 Tt plants; self-pollination can produce tt offspring, so shortness reappears."
+  },
+  {
+   "id": "C10SCI-09-056",
+   "q": "Tt मटर पौधा किन प्रकार के युग्मक बनाता है? / What types of gametes does a Tt pea plant produce?",
+   "options": [
+    "केवल T / Only T",
+    "T और t, दोनों / Both T and t",
+    "केवल t / Only t",
+    "केवल Tt / Only Tt"
+   ],
+   "answer": 1,
+   "explanation": "विषमयुग्मजी Tt पौधे के युग्मक बनते समय T और t अलग होते हैं, इसलिए दोनों प्रकार के युग्मक बनते हैं।\nDuring gamete formation in a heterozygous Tt plant, T and t separate, so both types of gametes form."
+  },
+  {
+   "id": "C10SCI-09-057",
+   "q": "Tt × Tt संकरण में बौनी संतान बनने की प्रायिकता कितनी है? / In the cross Tt × Tt, what is the probability of getting a short offspring?",
+   "options": [
+    "1/2 या 50% / 1/2 or 50%",
+    "1/4 या 25% / 1/4 or 25%",
+    "3/4 या 75% / 3/4 or 75%",
+    "1 या 100% / 1 or 100%"
+   ],
+   "answer": 1,
+   "explanation": "चार संभावित संयोजनों में से केवल tt बौना होता है, इसलिए प्रायिकता 1/4 या 25% है।\nOut of four possible combinations only tt is short, so the probability is 1/4 or 25%."
+  },
+  {
+   "id": "C10SCI-09-058",
+   "q": "F2 पीढ़ी में कुल पौधों का कितना भाग शुद्ध लंबा (TT) होता है? / What fraction of the total F2 plants is pure tall (TT)?",
+   "options": [
+    "1/2 / 1/2",
+    "1/4 / 1/4",
+    "3/4 / 3/4",
+    "2/3 / 2/3"
+   ],
+   "answer": 1,
+   "explanation": "F2 के जीनप्ररूप 1 TT : 2 Tt : 1 tt होते हैं, इसलिए कुल का 1/4 भाग TT होता है।\nThe F2 genotypes are 1 TT : 2 Tt : 1 tt, so 1/4 of the total is TT."
+  },
+  {
+   "id": "C10SCI-09-059",
+   "q": "निम्न में से कौन-सा जीनप्ररूप विषमयुग्मजी है? / Which of the following genotypes is heterozygous?",
+   "options": [
+    "TT / TT",
+    "Tt / Tt",
+    "tt / tt",
+    "TT और tt दोनों / Both TT and tt"
+   ],
+   "answer": 1,
+   "explanation": "विषमयुग्मजी में किसी लक्षण की दोनों प्रतियाँ भिन्न होती हैं, इसलिए Tt विषमयुग्मजी है।\nA heterozygous genotype has two different copies for a trait, so Tt is heterozygous."
+  },
+  {
+   "id": "C10SCI-09-060",
+   "q": "निम्न में से कौन-सा जीनप्ररूप शुद्ध प्रभावी है? / Which of the following genotypes is homozygous dominant?",
+   "options": [
+    "T और t का मिश्रण / A mixture of T and t",
+    "Tt / Tt",
+    "tt / tt",
+    "TT / TT"
+   ],
+   "answer": 3,
+   "explanation": "शुद्ध प्रभावी में प्रभावी लक्षण की दो समान प्रतियाँ होती हैं, इसलिए TT शुद्ध प्रभावी है।\nA homozygous dominant genotype has two identical dominant copies, so TT is homozygous dominant."
+  },
+  {
+   "id": "C10SCI-09-061",
+   "q": "यह जानने के लिए कि लंबा मटर पौधा TT है या Tt, उसका संकरण किस पौधे से करना चाहिए? / To find out whether a tall pea plant is TT or Tt, with which plant should it be crossed?",
+   "options": [
+    "बौने पौधे (tt) से / With a short plant (tt)",
+    "किसी भी लंबे पौधे से / With any tall plant",
+    "TT पौधे से / With a TT plant",
+    "Tt पौधे से / With a Tt plant"
+   ],
+   "answer": 0,
+   "explanation": "बौने पौधे (tt) से संकरण करने पर यदि संतानों में बौने पौधे आते हैं, तो परीक्षित लंबा पौधा Tt था; यदि सभी लंबे हों, तो वह TT था।\nWhen crossed with a short plant (tt), appearance of short offspring shows the tested tall plant was Tt; all tall offspring show it was TT."
+  },
+  {
+   "id": "C10SCI-09-062",
+   "q": "एक लंबे मटर पौधे का बौने पौधे (tt) से संकरण करने पर आधे संतान बौने निकले। लंबे जनक का जीनप्ररूप क्या था? / A tall pea plant crossed with a short plant (tt) gives half short offspring. What was the genotype of the tall parent?",
+   "options": [
+    "TT या tt / TT or tt",
+    "TT / TT",
+    "tt / tt",
+    "Tt / Tt"
+   ],
+   "answer": 3,
+   "explanation": "बौने जनक से t युग्मक मिलता है; बौनी संतान tt तभी बन सकती है जब लंबा जनक भी t दे, इसलिए वह Tt था।\nThe short parent gives t; a short offspring tt can form only if the tall parent also gives t, so it was Tt."
+  },
+  {
+   "id": "C10SCI-09-063",
+   "q": "Tt मटर पौधे का tt मटर पौधे से संकरण करने पर संतानों में लंबे और बौने का अनुपात क्या होगा? / What will be the ratio of tall to short offspring when a Tt pea plant is crossed with a tt pea plant?",
+   "options": [
+    "3 : 1 / 3 : 1",
+    "1 : 1 / 1 : 1",
+    "1 : 3 / 1 : 3",
+    "सभी लंबे / All tall"
+   ],
+   "answer": 1,
+   "explanation": "Tt से T और t युग्मक तथा tt से केवल t युग्मक बनता है; Tt लंबा और tt बौना होता है, इसलिए अनुपात 1 : 1 है।\nTt gives T and t gametes while tt gives only t; Tt is tall and tt is short, so the ratio is 1 : 1."
+  },
+  {
+   "id": "C10SCI-09-064",
+   "q": "TT मटर पौधे और Tt मटर पौधे के संकरण से संतानों के जीनप्ररूप क्या होंगे? / What will be the genotypes of offspring from a cross between TT and Tt pea plants?",
+   "options": [
+    "TT और Tt, दोनों लंबे / TT and Tt, both tall",
+    "केवल tt, सभी बौने / Only tt, all short",
+    "आधे TT और आधे tt / Half TT and half tt",
+    "केवल Tt, सभी बौने / Only Tt, all short"
+   ],
+   "answer": 0,
+   "explanation": "TT से T और Tt से T या t युग्मक बनते हैं, इसलिए संतान TT या Tt होती है और सभी लंबी दिखती हैं।\nTT gives T and Tt gives T or t, so offspring are TT or Tt and all appear tall."
+  },
+  {
+   "id": "C10SCI-09-065",
+   "q": "किसी जीव के देखे जा सकने वाले लक्षणों को क्या कहते हैं? / The observable traits of an organism are called what?",
+   "options": [
+    "गुणसूत्र / Chromosome",
+    "जीनप्ररूप / Genotype",
+    "युग्मविकल्पी / Allele",
+    "लक्षणप्ररूप / Phenotype"
+   ],
+   "answer": 3,
+   "explanation": "जैसे लंबाई, रंग और बीज का आकार, ये देखे जा सकने वाले लक्षण लक्षणप्ररूप कहलाते हैं।\nVisible traits such as height, colour and seed shape make up the phenotype."
+  },
+  {
+   "id": "C10SCI-09-066",
+   "q": "किसी जीव के जीनों की कुल रचना को क्या कहते हैं? / The complete genetic make-up of an organism is called what?",
+   "options": [
+    "जीवाश्म / Fossil",
+    "लक्षणप्ररूप / Phenotype",
+    "जीनप्ररूप / Genotype",
+    "आनुवंशिक विचलन / Genetic drift"
+   ],
+   "answer": 2,
+   "explanation": "TT, Tt या tt जैसी जीनों की रचना जीनप्ररूप कहलाती है, जो देखे जा सकने वाले लक्षणप्ररूप को निर्धारित करती है।\nThe gene combination such as TT, Tt or tt is the genotype, which determines the visible phenotype."
+  },
+  {
+   "id": "C10SCI-09-067",
+   "q": "किसी लक्षण के लिए दो समान युग्मविकल्पियों वाला जीव क्या कहलाता है? / An organism with two identical alleles for a trait is called what?",
+   "options": [
+    "विषमयुग्मजी / Heterozygous",
+    "समयुग्मजी / Homozygous",
+    "संकर / Hybrid",
+    "अप्रभावी / Recessive"
+   ],
+   "answer": 1,
+   "explanation": "TT या tt जैसे दो समान युग्मविकल्पियों वाले जीव को समयुग्मजी कहते हैं।\nAn organism with two identical alleles such as TT or tt is called homozygous."
+  },
+  {
+   "id": "C10SCI-09-068",
+   "q": "किसी लक्षण के लिए दो भिन्न युग्मविकल्पियों वाला जीव क्या कहलाता है? / An organism with two different alleles for a trait is called what?",
+   "options": [
+    "समयुग्मजी / Homozygous",
+    "विषमयुग्मजी / Heterozygous",
+    "शुद्ध वंशक / Pure line",
+    "अनुकूलित / Adapted"
+   ],
+   "answer": 1,
+   "explanation": "Tt जैसे दो भिन्न युग्मविकल्पियों वाले जीव को विषमयुग्मजी कहते हैं।\nAn organism with two different alleles such as Tt is called heterozygous."
+  },
+  {
+   "id": "C10SCI-09-069",
+   "q": "किसी एक जीन के वैकल्पिक रूपों को क्या कहते हैं? / Alternative forms of a gene are called what?",
+   "options": [
+    "युग्मक / Gametes",
+    "गुणसूत्र / Chromosomes",
+    "जीवाश्म / Fossils",
+    "युग्मविकल्पी / Alleles"
+   ],
+   "answer": 3,
+   "explanation": "लंबाई के लिए T और t जैसे एक ही जीन के वैकल्पिक रूप युग्मविकल्पी कहलाते हैं।\nAlternative forms of one gene, such as T and t for height, are called alleles."
+  },
+  {
+   "id": "C10SCI-09-070",
+   "q": "मेंडल का प्रभाविता का नियम क्या बताता है? / What does Mendel's law of dominance state?",
+   "options": [
+    "दोनों युग्मविकल्पी सदैव मिश्रित लक्षण देते हैं / Both alleles always give a blended trait",
+    "विषमयुग्मजी में दोनों में से प्रभावी युग्मविकल्पी लक्षण प्रकट करता है / In a heterozygote, the dominant allele expresses the trait",
+    "सभी जीव समयुग्मजी होते हैं / All organisms are homozygous",
+    "युग्मविकल्पी कभी अलग नहीं होते / Alleles never separate"
+   ],
+   "answer": 1,
+   "explanation": "प्रभाविता के नियम से Tt जैसे विषमयुग्मजी में प्रभावी T लक्षण प्रकट होता है और अप्रभावी t छिपा रहता है।\nBy the law of dominance, in a heterozygote such as Tt the dominant T expresses while recessive t stays hidden."
+  },
+  {
+   "id": "C10SCI-09-071",
+   "q": "मेंडल का पृथक्करण का नियम क्या बताता है? / What does Mendel's law of segregation state?",
+   "options": [
+    "दो भिन्न लक्षण सदैव एक साथ जाते हैं / Two different traits always travel together",
+    "युग्मक बनते समय एक लक्षण की दोनों प्रतियाँ अलग हो जाती हैं / The two copies of a trait separate during gamete formation",
+    "प्रभावी लक्षण सदैव नष्ट हो जाता है / The dominant trait is always destroyed",
+    "संतान में DNA नहीं जाता / DNA does not pass to offspring"
+   ],
+   "answer": 1,
+   "explanation": "पृथक्करण के नियम से किसी लक्षण की दो प्रतियाँ युग्मक निर्माण के समय अलग होती हैं, इसलिए प्रत्येक युग्मक को एक प्रति मिलती है।\nBy the law of segregation, the two copies of a trait separate during gamete formation, so each gamete gets one copy."
+  },
+  {
+   "id": "C10SCI-09-072",
+   "q": "एकसंकर संकरण में F2 की 3 : 1 और 1 : 2 : 1 संख्याएँ क्रमशः क्या दर्शाती हैं? / In a monohybrid cross, what do the F2 ratios 3 : 1 and 1 : 2 : 1 represent respectively?",
+   "options": [
+    "लक्षणप्ररूप और जीनप्ररूप / Phenotype and genotype",
+    "जीनप्ररूप और लक्षणप्ररूप / Genotype and phenotype",
+    "दोनों जीनप्ररूप / Both genotype",
+    "दोनों लक्षणप्ररूप / Both phenotype"
+   ],
+   "answer": 0,
+   "explanation": "3 : 1 लंबे और बौने पौधों का दृश्य अनुपात है, जबकि 1 : 2 : 1 TT, Tt और tt का जीनप्ररूप अनुपात है।\n3 : 1 is the visible ratio of tall to short plants, while 1 : 2 : 1 is the genotype ratio of TT, Tt and tt."
+  },
+  {
+   "id": "C10SCI-09-073",
+   "q": "केवल लंबा दिखने से ही किसी मटर पौधे का जीनप्ररूप TT या Tt निश्चित क्यों नहीं होता? / Why can a pea plant's genotype not be fixed as TT or Tt just by seeing that it is tall?",
+   "options": [
+    "TT और Tt दोनों लंबे दिखते हैं / Both TT and Tt appear tall",
+    "केवल Tt लंबा दिखता है / Only Tt appears tall",
+    "केवल TT लंबा दिखता है / Only TT appears tall",
+    "बौनापन प्रभावी होता है / Shortness is dominant"
+   ],
+   "answer": 0,
+   "explanation": "प्रभावी T के कारण TT और Tt दोनों लंबे होते हैं, इसलिए जीनप्ररूप जानने के लिए संकरण जरूरी है।\nBecause T is dominant, both TT and Tt are tall, so a cross is needed to know the genotype."
+  },
+  {
+   "id": "C10SCI-09-074",
+   "q": "बैंगनी फूल वाले मटर और सफेद फूल वाले मटर के संकरण से F1 में सभी पौधे बैंगनी फूल वाले निकले। इससे क्या निष्कर्ष निकलता है? / A cross between violet-flowered and white-flowered pea plants gives all violet-flowered F1 plants. What does this show?",
+   "options": [
+    "दोनों लक्षण सहप्रभावी हैं / Both traits are codominant",
+    "सफेद फूल प्रभावी है / White flower colour is dominant",
+    "बैंगनी फूल प्रभावी है / Violet flower colour is dominant",
+    "फूल का रंग विभिन्नता नहीं है / Flower colour is not a variation"
+   ],
+   "answer": 2,
+   "explanation": "F1 में केवल बैंगनी रंग प्रकट हुआ, इसलिए बैंगनी लक्षण प्रभावी और सफेद लक्षण अप्रभावी है।\nOnly violet appeared in F1, so violet is the dominant trait and white is recessive."
+  },
+  {
+   "id": "C10SCI-09-075",
+   "q": "दो विषमयुग्मजी लंबे मटर पौधों (Tt × Tt) से प्राप्त संतानों में लंबे होने की प्रायिकता कितनी है? / What is the probability that offspring from two heterozygous tall pea plants (Tt × Tt) will be tall?",
+   "options": [
+    "3/4 या 75% / 3/4 or 75%",
+    "1/4 या 25% / 1/4 or 25%",
+    "1/2 या 50% / 1/2 or 50%",
+    "1 या 100% / 1 or 100%"
+   ],
+   "answer": 0,
+   "explanation": "Tt × Tt से चार में से तीन संयोजन TT या Tt होते हैं, जो लंबे हैं; इसलिए प्रायिकता 3/4 है।\nThree of the four combinations from Tt × Tt are TT or Tt and are tall, so the probability is 3/4."
+  },
+  {
+   "id": "C10SCI-09-076",
+   "q": "शुद्ध लंबा मटर पौधा (TT) कितने प्रकार के युग्मक बनाता है? / How many types of gametes does a pure tall pea plant (TT) produce?",
+   "options": [
+    "तीन प्रकार / Three types",
+    "दो प्रकार (T और t) / Two types (T and t)",
+    "केवल एक प्रकार (T) / Only one type (T)",
+    "चार प्रकार / Four types"
+   ],
+   "answer": 2,
+   "explanation": "TT में दोनों प्रतियाँ T हैं, इसलिए सभी युग्मक T प्रकार के होते हैं।\nBoth copies in TT are T, so all its gametes are of type T."
+  },
+  {
+   "id": "C10SCI-09-077",
+   "q": "दो लंबे मटर पौधों के संकरण से बौना पौधा प्राप्त हो सकता है। उनका सबसे संभावित संकरण कौन-सा है? / Two tall pea plants can produce a short plant. Which cross is most likely?",
+   "options": [
+    "Tt × Tt / Tt × Tt",
+    "TT × TT / TT × TT",
+    "TT × tt / TT × tt",
+    "TT × Tt / TT × Tt"
+   ],
+   "answer": 0,
+   "explanation": "दोनों लंबे जनक यदि विषमयुग्मजी Tt हों, तो दोनों t युग्मक दे सकते हैं और tt संतान बौना हो सकता है।\nIf both tall parents are heterozygous Tt, each can give a t gamete and a tt short offspring can form."
+  },
+  {
+   "id": "C10SCI-09-078",
+   "q": "जनकों (P पीढ़ी) के संकरण से प्राप्त पहली संतति पीढ़ी को क्या कहते हैं? / The first generation of offspring obtained by crossing the parents (P generation) is called what?",
+   "options": [
+    "F2 पीढ़ी / F2 generation",
+    "F1 पीढ़ी / F1 generation",
+    "P पीढ़ी / P generation",
+    "युग्मक पीढ़ी / Gamete generation"
+   ],
+   "answer": 1,
+   "explanation": "जनकों के संकरण से बनने वाली पहली संतति पीढ़ी F1 या प्रथम संतति पीढ़ी कहलाती है।\nThe first offspring generation produced by crossing the parents is called the F1 or first filial generation."
+  },
+  {
+   "id": "C10SCI-09-079",
+   "q": "मेंडल ने लक्षणों के लिए जिन कारकों की कल्पना की, उन्हें आज क्या कहते हैं? / The factors that Mendel proposed for traits are now called what?",
+   "options": [
+    "जीवाश्म / Fossils",
+    "जीन / Genes",
+    "ऊतक / Tissues",
+    "अंग / Organs"
+   ],
+   "answer": 1,
+   "explanation": "मेंडल के आनुवंशिक कारकों को आज जीन कहा जाता है, जो DNA का वह भाग है जो एक प्रोटीन की सूचना देता है।\nMendel's hereditary factors are now called genes, sections of DNA that give information for a protein."
+  },
+  {
+   "id": "C10SCI-09-080",
+   "q": "विषमयुग्मजी लंबे मटर पौधे (Tt) के स्वपरागण में उसके कितने भाग युग्मक t प्रकार के होते हैं? / In a self-pollinated heterozygous tall pea plant (Tt), what fraction of its gametes are of type t?",
+   "options": [
+    "1/4 / 1/4",
+    "1/2 / 1/2",
+    "3/4 / 3/4",
+    "1 / 1"
+   ],
+   "answer": 1,
+   "explanation": "Tt पौधा T और t दोनों प्रकार के युग्मक लगभग बराबर मात्रा में बनाता है, इसलिए t वाले युग्मक 1/2 भाग होते हैं।\nA Tt plant produces T and t gametes in roughly equal numbers, so 1/2 of its gametes are type t."
+  },
+  {
+   "id": "C10SCI-09-081",
+   "q": "द्विसंकर संकरण में एक साथ कितने लक्षणों का अध्ययन किया जाता है? / How many traits are studied together in a dihybrid cross?",
+   "options": [
+    "तीन / Three",
+    "एक / One",
+    "दो / Two",
+    "चार / Four"
+   ],
+   "answer": 2,
+   "explanation": "द्विसंकर संकरण में दो भिन्न लक्षणों, जैसे बीज का आकार और बीज का रंग, को एक साथ पढ़ा जाता है।\nA dihybrid cross studies two different traits together, such as seed shape and seed colour."
+  },
+  {
+   "id": "C10SCI-09-082",
+   "q": "केवल एक लक्षण के दो विपरीत रूपों के बीच किए गए संकरण को क्या कहते हैं? / A cross between two contrasting forms of only one trait is called what?",
+   "options": [
+    "एकसंकर संकरण / Monohybrid cross",
+    "द्विसंकर संकरण / Dihybrid cross",
+    "जाति-उद्भवन / Speciation",
+    "कृत्रिम चयन / Artificial selection"
+   ],
+   "answer": 0,
+   "explanation": "एक लक्षण, जैसे केवल पौधे की ऊँचाई, का संकरण एकसंकर संकरण कहलाता है।\nA cross involving one trait, such as plant height only, is a monohybrid cross."
+  },
+  {
+   "id": "C10SCI-09-083",
+   "q": "गोल हरे बीज वाले मटर (RRyy) और झुर्रीदार पीले बीज वाले मटर (rrYY) के संकरण से F1 का जीनप्ररूप क्या होगा? / What will be the F1 genotype from a cross between round green pea seeds (RRyy) and wrinkled yellow pea seeds (rrYY)?",
+   "options": [
+    "RrYy / RrYy",
+    "RRYY / RRYY",
+    "RRyy / RRyy",
+    "rryy / rryy"
+   ],
+   "answer": 0,
+   "explanation": "RRyy से Ry युग्मक और rrYY से rY युग्मक मिलकर RrYy F1 बनाते हैं।\nRy gametes from RRyy and rY gametes from rrYY unite to form RrYy F1."
+  },
+  {
+   "id": "C10SCI-09-084",
+   "q": "गोल हरे बीज (RRyy) और झुर्रीदार पीले बीज (rrYY) के संकरण से F1 बीजों का लक्षणप्ररूप क्या होता है? / What is the phenotype of F1 seeds from a cross between round green (RRyy) and wrinkled yellow (rrYY) seeds?",
+   "options": [
+    "झुर्रीदार और पीले / Wrinkled and yellow",
+    "झुर्रीदार और हरे / Wrinkled and green",
+    "गोल और हरे / Round and green",
+    "गोल और पीले / Round and yellow"
+   ],
+   "answer": 3,
+   "explanation": "F1 का जीनप्ररूप RrYy होता है; R और Y प्रभावी हैं, इसलिए सभी F1 बीज गोल और पीले होते हैं।\nF1 has genotype RrYy; R and Y are dominant, so all F1 seeds are round and yellow."
+  },
+  {
+   "id": "C10SCI-09-085",
+   "q": "मटर के बीजों में मेंडल के द्विसंकर प्रयोग में कौन-से दो लक्षण प्रभावी थे? / Which two seed traits were dominant in Mendel's dihybrid pea experiment?",
+   "options": [
+    "गोल आकार और हरा रंग / Round shape and green colour",
+    "झुर्रीदार आकार और हरा रंग / Wrinkled shape and green colour",
+    "गोल आकार और पीला रंग / Round shape and yellow colour",
+    "झुर्रीदार आकार और पीला रंग / Wrinkled shape and yellow colour"
+   ],
+   "answer": 2,
+   "explanation": "F1 में गोल और पीले बीज प्रकट हुए, इसलिए गोलाई तथा पीलापन प्रभावी लक्षण हैं।\nRound and yellow seeds appeared in F1, so round shape and yellow colour are the dominant traits."
+  },
+  {
+   "id": "C10SCI-09-086",
+   "q": "द्विसंकर संकरण की F2 पीढ़ी में लक्षणप्ररूप अनुपात क्या होता है? / What is the phenotype ratio in the F2 generation of a dihybrid cross?",
+   "options": [
+    "9 : 3 : 3 : 1 / 9 : 3 : 3 : 1",
+    "3 : 1 / 3 : 1",
+    "1 : 2 : 1 / 1 : 2 : 1",
+    "1 : 1 : 1 : 1 / 1 : 1 : 1 : 1"
+   ],
+   "answer": 0,
+   "explanation": "दो लक्षणों के स्वतंत्र वंशागति से F2 में चार लक्षणप्ररूप 9 : 3 : 3 : 1 के अनुपात में मिलते हैं।\nIndependent inheritance of two traits gives four phenotypes in F2 in the ratio 9 : 3 : 3 : 1."
+  },
+  {
+   "id": "C10SCI-09-087",
+   "q": "मेंडल के द्विसंकर प्रयोग में F2 पीढ़ी में कुल कितने बीज गिने गए? / In Mendel's dihybrid experiment, how many seeds were counted in the F2 generation?",
+   "options": [
+    "108 / 108",
+    "315 / 315",
+    "556 / 556",
+    "32 / 32"
+   ],
+   "answer": 2,
+   "explanation": "मेंडल ने F2 पीढ़ी में कुल 556 बीजों की गिनती की, जो 9 : 3 : 3 : 1 के अनुपात के करीब थे।\nMendel counted 556 seeds in F2, close to the 9 : 3 : 3 : 1 ratio."
+  },
+  {
+   "id": "C10SCI-09-088",
+   "q": "556 F2 बीजों में से कितने बीज झुर्रीदार और हरे थे? / Out of 556 F2 seeds, how many were wrinkled and green?",
+   "options": [
+    "101 / 101",
+    "32 / 32",
+    "108 / 108",
+    "315 / 315"
+   ],
+   "answer": 1,
+   "explanation": "झुर्रीदार और हरा लक्षण दोहरा अप्रभावी है, जो 9 : 3 : 3 : 1 का अंतिम 1 भाग है; इसलिए 556 में से 32 बीज ऐसे थे।\nWrinkled and green is the double-recessive class, the final 1 of 9 : 3 : 3 : 1, so 32 of the 556 seeds were of this type."
+  },
+  {
+   "id": "C10SCI-09-089",
+   "q": "गोल हरे (RRyy) और झुर्रीदार पीले (rrYY) बीजों के संकरण से F2 में कौन-से नए संयोजन बनते हैं? / Which new combinations appear in F2 from a cross of round green (RRyy) and wrinkled yellow (rrYY) seeds?",
+   "options": [
+    "केवल झुर्रीदार पीले / Only wrinkled yellow",
+    "गोल हरे और झुर्रीदार पीले / Round green and wrinkled yellow",
+    "केवल गोल हरे / Only round green",
+    "गोल पीले और झुर्रीदार हरे / Round yellow and wrinkled green"
+   ],
+   "answer": 3,
+   "explanation": "जनकों में गोल हरा और झुर्रीदार पीला था; F2 में गोल पीला और झुर्रीदार हरा नए संयोजन हैं।\nThe parents were round green and wrinkled yellow; round yellow and wrinkled green are the new combinations in F2."
+  },
+  {
+   "id": "C10SCI-09-090",
+   "q": "गोल हरे (RRyy) और झुर्रीदार पीले (rrYY) बीजों के संकरण में जनकों के लक्षणप्ररूप कौन-से थे? / In the cross of round green (RRyy) and wrinkled yellow (rrYY) seeds, what were the parental phenotypes?",
+   "options": [
+    "गोल हरा और झुर्रीदार पीला / Round green and wrinkled yellow",
+    "गोल पीला और झुर्रीदार हरा / Round yellow and wrinkled green",
+    "दोनों गोल पीले / Both round yellow",
+    "दोनों झुर्रीदार हरे / Both wrinkled green"
+   ],
+   "answer": 0,
+   "explanation": "RRyy में गोलाई और हरा रंग तथा rrYY में झुर्रीदार और पीला रंग है, इसलिए जनक गोल हरा और झुर्रीदार पीला थे।\nRRyy is round green and rrYY is wrinkled yellow, so the parents were round green and wrinkled yellow."
+  },
+  {
+   "id": "C10SCI-09-091",
+   "q": "यह तथ्य कि बीज के आकार और रंग के लक्षण अलग-अलग वंशागत होते हैं, क्या दर्शाता है? / The fact that seed shape and seed colour are inherited separately shows what?",
+   "options": [
+    "केवल प्रभाविता / Only dominance",
+    "लक्षणों का सदैव साथ जाना / Traits always being inherited together",
+    "लक्षणों की स्वतंत्र वंशागति / Independent inheritance of traits",
+    "उपार्जित लक्षणों की वंशागति / Inheritance of acquired traits"
+   ],
+   "answer": 2,
+   "explanation": "दोनों लक्षणों के नए संयोजन F2 में दिखने से सिद्ध होता है कि इनकी वंशागति एक-दूसरे से स्वतंत्र है।\nThe new combinations of the two traits in F2 show that their inheritance is independent of each other."
+  },
+  {
+   "id": "C10SCI-09-092",
+   "q": "द्विसंकर F2 पीढ़ी में दोहरे अप्रभावी लक्षण वाले बीजों का कितना भाग होता है? / What fraction of the dihybrid F2 generation shows the double-recessive phenotype?",
+   "options": [
+    "1/4 / 1/4",
+    "3/16 / 3/16",
+    "9/16 / 9/16",
+    "1/16 / 1/16"
+   ],
+   "answer": 3,
+   "explanation": "9 : 3 : 3 : 1 में दोहरा अप्रभावी वर्ग 1 भाग है, और कुल 16 भागों में यह 1/16 होता है।\nIn 9 : 3 : 3 : 1 the double-recessive class is 1 part out of 16, so it is 1/16."
+  },
+  {
+   "id": "C10SCI-09-093",
+   "q": "द्विसंकर F2 पीढ़ी में गोल और पीले बीजों का कितना भाग होता है? / What fraction of the dihybrid F2 generation has round yellow seeds?",
+   "options": [
+    "1/16 / 1/16",
+    "3/16 / 3/16",
+    "9/16 / 9/16",
+    "1/4 / 1/4"
+   ],
+   "answer": 2,
+   "explanation": "दोनों प्रभावी लक्षण एक साथ दोहरे प्रभावी वर्ग 9 में आते हैं, इसलिए गोल पीले बीज 9/16 भाग होते हैं।\nBoth dominant traits together form the double-dominant class of 9, so round yellow seeds are 9/16."
+  },
+  {
+   "id": "C10SCI-09-094",
+   "q": "द्विसंकर F2 पीढ़ी में झुर्रीदार पीले बीजों का कितना भाग होता है? / What fraction of the dihybrid F2 generation has wrinkled yellow seeds?",
+   "options": [
+    "9/16 / 9/16",
+    "3/16 / 3/16",
+    "1/16 / 1/16",
+    "1/4 / 1/4"
+   ],
+   "answer": 1,
+   "explanation": "झुर्रीदार (अप्रभावी) और पीला (प्रभावी) लक्षण 3 : 3 में से एक वर्ग में आता है, इसलिए यह 3/16 भाग है।\nWrinkled (recessive) and yellow (dominant) form one of the two 3 classes, so this is 3/16."
+  },
+  {
+   "id": "C10SCI-09-095",
+   "q": "दो या अधिक लक्षणों के स्वतंत्र रूप से वंशागत होने का नियम किस नाम से जाना जाता है? / The law that two or more traits are inherited independently is known by what name?",
+   "options": [
+    "उपार्जित लक्षण का नियम / Law of acquired traits",
+    "प्रभाविता का नियम / Law of dominance",
+    "पृथक्करण का नियम / Law of segregation",
+    "स्वतंत्र अपव्यूहन का नियम / Law of independent assortment"
+   ],
+   "answer": 3,
+   "explanation": "मेंडल का स्वतंत्र अपव्यूहन का नियम बताता है कि दो भिन्न लक्षणों के कारक स्वतंत्र रूप से वंशागत होते हैं।\nMendel's law of independent assortment states that factors for two different traits are inherited independently."
+  },
+  {
+   "id": "C10SCI-09-096",
+   "q": "द्विसंकर F1 पौधा (RrYy) किन प्रकार के युग्मक बनाता है? / What types of gametes does a dihybrid F1 plant (RrYy) produce?",
+   "options": [
+    "केवल Ry और rY / Only Ry and rY",
+    "केवल RY और ry / Only RY and ry",
+    "RY, Ry, rY और ry / RY, Ry, rY and ry",
+    "केवल RrYy / Only RrYy"
+   ],
+   "answer": 2,
+   "explanation": "R और r तथा Y और y अलग-अलग स्वतंत्र रूप से युग्मकों में जाते हैं, इसलिए चार प्रकार के युग्मक बनते हैं।\nR and r, and Y and y, separate independently into gametes, so four types of gametes form."
+  },
+  {
+   "id": "C10SCI-09-097",
+   "q": "शुद्ध गोल हरे बीज वाले मटर पौधे का जीनप्ररूप क्या है? / What is the genotype of a pure round green seeded pea plant?",
+   "options": [
+    "RRyy / RRyy",
+    "RRYY / RRYY",
+    "rrYY / rrYY",
+    "RrYy / RrYy"
+   ],
+   "answer": 0,
+   "explanation": "गोलाई प्रभावी (RR) और हरा रंग अप्रभावी (yy) है, इसलिए शुद्ध गोल हरा पौधा RRyy होता है।\nRoundness is dominant (RR) and green colour is recessive (yy), so a pure round green plant is RRyy."
+  },
+  {
+   "id": "C10SCI-09-098",
+   "q": "शुद्ध झुर्रीदार पीले बीज वाले मटर पौधे का जीनप्ररूप क्या है? / What is the genotype of a pure wrinkled yellow seeded pea plant?",
+   "options": [
+    "RRYY / RRYY",
+    "rryy / rryy",
+    "rrYY / rrYY",
+    "RrYy / RrYy"
+   ],
+   "answer": 2,
+   "explanation": "झुर्रीदार होना अप्रभावी (rr) और पीला रंग प्रभावी (YY) है, इसलिए शुद्ध झुर्रीदार पीला पौधा rrYY होता है।\nWrinkled shape is recessive (rr) and yellow colour is dominant (YY), so a pure wrinkled yellow plant is rrYY."
+  },
+  {
+   "id": "C10SCI-09-099",
+   "q": "मेंडल के द्विसंकर प्रयोग में स्वतंत्र वंशागति किस कारण संभव हुई? / Why was independent inheritance possible in Mendel's dihybrid experiment?",
+   "options": [
+    "दोनों जनक एक ही पौधे के भाग थे / Both parents were parts of the same plant",
+    "दोनों लक्षणों का जीन एक ही गुणसूत्र पर था / The genes for both traits were on the same chromosome",
+    "पौधे में केवल एक ही गुणसूत्र था / The plant had only one chromosome",
+    "दोनों लक्षणों के जीन अलग-अलग गुणसूत्रों पर थे / The genes for the two traits were on separate chromosomes"
+   ],
+   "answer": 3,
+   "explanation": "जब दो लक्षणों के जीन अलग-अलग गुणसूत्रों पर होते हैं, तो वे युग्मक बनते समय स्वतंत्र रूप से अलग होते हैं।\nWhen the genes for two traits lie on separate chromosomes, they separate independently during gamete formation."
+  },
+  {
+   "id": "C10SCI-09-100",
+   "q": "द्विसंकर संकरण में F1 पीढ़ी के पौधों को स्वपरागण कराने पर कितने प्रकार के लक्षणप्ररूप मिलते हैं? / When F1 dihybrid plants are self-pollinated, how many phenotypes appear in F2?",
+   "options": [
+    "चार / Four",
+    "दो / Two",
+    "तीन / Three",
+    "आठ / Eight"
+   ],
+   "answer": 0,
+   "explanation": "F2 में गोल पीला, गोल हरा, झुर्रीदार पीला और झुर्रीदार हरा, ये चार लक्षणप्ररूप मिलते हैं।\nF2 shows four phenotypes: round yellow, round green, wrinkled yellow and wrinkled green."
+  },
+  {
+   "id": "C10SCI-09-101",
+   "q": "DNA का वह भाग जो एक प्रोटीन बनाने की सूचना देता है, क्या कहलाता है? / The section of DNA that gives information for making one protein is called what?",
+   "options": [
+    "जीन / Gene",
+    "गुणसूत्र / Chromosome",
+    "युग्मक / Gamete",
+    "केंद्रक झिल्ली / Nuclear membrane"
+   ],
+   "answer": 0,
+   "explanation": "DNA का वह खंड जो एक प्रोटीन संश्लेषण की सूचना रखता है, जीन कहलाता है।\nThe segment of DNA carrying information for the synthesis of one protein is called a gene."
+  },
+  {
+   "id": "C10SCI-09-102",
+   "q": "कोशिका में प्रोटीन बनाने की सूचना का मुख्य स्रोत क्या है? / What is the main source of information for making proteins in a cell?",
+   "options": [
+    "रसधानी / Vacuole",
+    "कोशिका झिल्ली / Cell membrane",
+    "केंद्रक झिल्ली / Nuclear membrane",
+    "DNA / DNA"
+   ],
+   "answer": 3,
+   "explanation": "DNA में प्रोटीन बनाने की सूचना होती है, और प्रोटीन ही शरीर के लक्षणों को प्रभावित करते हैं।\nDNA contains the information for making proteins, and proteins influence the traits of the body."
+  },
+  {
+   "id": "C10SCI-09-103",
+   "q": "सुकेंद्रकी कोशिका में DNA मुख्यतः कहाँ उपस्थित रहता है? / In a eukaryotic cell, where is DNA mainly present?",
+   "options": [
+    "केवल लाइसोसोम में / Only in lysosomes",
+    "केवल रसधानी में / Only in the vacuole",
+    "केवल कोशिका भित्ति में / Only in the cell wall",
+    "केंद्रक के गुणसूत्रों में / In the chromosomes of the nucleus"
+   ],
+   "answer": 3,
+   "explanation": "सुकेंद्रकी कोशिका में DNA केंद्रक के गुणसूत्रों में होता है, जहाँ आनुवंशिक सूचना सुरक्षित रहती है।\nIn a eukaryotic cell, DNA is present in the chromosomes of the nucleus, where genetic information is stored."
+  },
+  {
+   "id": "C10SCI-09-104",
+   "q": "गुणसूत्र मुख्यतः किन दो पदार्थों से बने होते हैं? / Chromosomes are mainly made of which two substances?",
+   "options": [
+    "केवल खनिज लवण / Only mineral salts",
+    "केवल वसा और जल / Only fat and water",
+    "DNA और प्रोटीन / DNA and protein",
+    "केवल शर्करा और वसा / Only sugar and fat"
+   ],
+   "answer": 2,
+   "explanation": "गुणसूत्र DNA और प्रोटीन से बने होते हैं और उनमें जीन के रूप में आनुवंशिक सूचना रहती है।\nChromosomes are made of DNA and protein and carry genetic information in the form of genes."
+  },
+  {
+   "id": "C10SCI-09-105",
+   "q": "मटर में तने की लंबाई मुख्यतः किसकी मात्रा से नियंत्रित होती है? / Stem height in pea is mainly controlled by the amount of what?",
+   "options": [
+    "स्टार्च / Starch",
+    "क्लोरोफिल / Chlorophyll",
+    "जल / Water",
+    "वृद्धि हार्मोन / Growth hormone"
+   ],
+   "answer": 3,
+   "explanation": "पौधे की ऊँचाई उसके द्वारा बनाए गए वृद्धि हार्मोन की मात्रा से प्रभावित होती है।\nPlant height is affected by the amount of growth hormone produced by the plant."
+  },
+  {
+   "id": "C10SCI-09-106",
+   "q": "मटर के पौधे में लंबाई का लक्षण किस क्रम से तय होता है? / By which sequence is the trait of height determined in a pea plant?",
+   "options": [
+    "वृद्धि हार्मोन, फिर जीन, फिर एंजाइम / Growth hormone, then gene, then enzyme",
+    "जीन, फिर एंजाइम, फिर वृद्धि हार्मोन / Gene, then enzyme, then growth hormone",
+    "एंजाइम, फिर जल, फिर जीन / Enzyme, then water, then gene",
+    "केवल जल और प्रकाश / Only water and light"
+   ],
+   "answer": 1,
+   "explanation": "जीन एक एंजाइम की सूचना देता है; एंजाइम वृद्धि हार्मोन की मात्रा तय करता है, जो पौधे की लंबाई निर्धारित करती है।\nA gene codes for an enzyme; the enzyme controls the amount of growth hormone, which determines plant height."
+  },
+  {
+   "id": "C10SCI-09-107",
+   "q": "यदि लंबाई का जीन बदल जाए और कम सक्षम एंजाइम बने, तो मटर का पौधा कैसा होगा? / If the height gene changes and a less efficient enzyme is made, how will the pea plant be?",
+   "options": [
+    "पौधे में फूल नहीं बनेंगे / No flowers will form on the plant",
+    "अधिक हार्मोन बनेगा और पौधा और लंबा होगा / More hormone will form and the plant will be taller",
+    "हार्मोन का कोई प्रभाव नहीं पड़ेगा / Hormone will have no effect",
+    "कम हार्मोन बनेगा और पौधा बौना होगा / Less hormone will form and the plant will be short"
+   ],
+   "answer": 3,
+   "explanation": "कम सक्षम एंजाइम से कम वृद्धि हार्मोन बनता है, इसलिए तना कम बढ़ता है और पौधा बौना रहता है।\nA less efficient enzyme makes less growth hormone, so the stem grows less and the plant remains short."
+  },
+  {
+   "id": "C10SCI-09-108",
+   "q": "लंबे मटर पौधे में ऊँचाई से जुड़ा एंजाइम कैसा होता है? / What is the height-related enzyme like in a tall pea plant?",
+   "options": [
+    "अधिक कुशल, जिससे अधिक वृद्धि हार्मोन बनता है / More efficient, so more growth hormone forms",
+    "पूरी तरह अनुपस्थित / Completely absent",
+    "कम कुशल, जिससे कम हार्मोन बनता है / Less efficient, so less hormone forms",
+    "केवल जड़ में सक्रिय / Active only in the root"
+   ],
+   "answer": 0,
+   "explanation": "लंबे पौधे में अधिक कुशल एंजाइम अधिक वृद्धि हार्मोन बनाता है, जिससे तना अधिक लंबा होता है।\nA more efficient enzyme in a tall plant makes more growth hormone, so the stem grows taller."
+  },
+  {
+   "id": "C10SCI-09-109",
+   "q": "जनन कोशिका बनते समय गुणसूत्रों की संख्या आधी करने वाली प्रक्रिया क्या है? / Which process halves the number of chromosomes during germ cell formation?",
+   "options": [
+    "अर्धसूत्री विभाजन / Meiosis",
+    "समसूत्री विभाजन / Mitosis",
+    "निषेचन / Fertilisation",
+    "श्वसन / Respiration"
+   ],
+   "answer": 0,
+   "explanation": "अर्धसूत्री विभाजन में गुणसूत्रों की संख्या आधी रह जाती है, इसलिए जनन कोशिका में एक सेट होता है।\nMeiosis halves the chromosome number, so a germ cell has one set of chromosomes."
+  },
+  {
+   "id": "C10SCI-09-110",
+   "q": "नर और मादा युग्मकों के मिलने की प्रक्रिया को क्या कहते हैं? / The process in which male and female gametes unite is called what?",
+   "options": [
+    "निषेचन / Fertilisation",
+    "अर्धसूत्री विभाजन / Meiosis",
+    "उत्परिवर्तन / Mutation",
+    "वाष्पोत्सर्जन / Transpiration"
+   ],
+   "answer": 0,
+   "explanation": "नर और मादा युग्मकों के मिलकर युग्मनज बनाने को निषेचन कहते हैं।\nThe fusion of male and female gametes to form a zygote is called fertilisation."
+  },
+  {
+   "id": "C10SCI-09-111",
+   "q": "निषेचन के बाद गुणसूत्रों की सामान्य संख्या क्यों बहाल हो जाती है? / Why is the normal chromosome number restored after fertilisation?",
+   "options": [
+    "गुणसूत्र नष्ट हो जाते हैं / Chromosomes are destroyed",
+    "गुणसूत्र दोगुने होकर चार सेट बन जाते हैं / Chromosomes double to four sets",
+    "दोनों युग्मकों के एक-एक सेट गुणसूत्र मिल जाते हैं / One set of chromosomes from each gamete joins",
+    "केवल माता के गुणसूत्र रहते हैं / Only maternal chromosomes remain"
+   ],
+   "answer": 2,
+   "explanation": "प्रत्येक युग्मक एक सेट लाता है; दोनों के मिलने से दो सेट बनते हैं और गुणसूत्रों की सामान्य संख्या बहाल हो जाती है।\nEach gamete brings one set; their fusion restores two sets and the normal chromosome number."
+  },
+  {
+   "id": "C10SCI-09-112",
+   "q": "मनुष्य की सामान्य कायिक कोशिका में गुणसूत्रों के कितने युग्म होते हैं? / How many pairs of chromosomes are present in a normal human body cell?",
+   "options": [
+    "22 युग्म / 22 pairs",
+    "23 युग्म / 23 pairs",
+    "46 युग्म / 46 pairs",
+    "44 युग्म / 44 pairs"
+   ],
+   "answer": 1,
+   "explanation": "मनुष्य की सामान्य कायिक कोशिका में 23 युग्म, यानी कुल 46 गुणसूत्र होते हैं; इनमें 22 युग्म अलिंगसूत्र और एक युग्म लिंग गुणसूत्र हैं।\nA normal human body cell has 23 pairs, that is, 46 chromosomes in total: 22 pairs of autosomes and one pair of sex chromosomes."
+  },
+  {
+   "id": "C10SCI-09-113",
+   "q": "मनुष्य के युग्मक (शुक्राणु या अंडाणु) में गुणसूत्रों की संख्या कितनी होती है? / How many chromosomes are present in a human gamete (sperm or egg)?",
+   "options": [
+    "46 / 46",
+    "23 / 23",
+    "22 / 22",
+    "92 / 92"
+   ],
+   "answer": 1,
+   "explanation": "अर्धसूत्री विभाजन से युग्मक में गुणसूत्रों की संख्या आधी, यानी 23 रह जाती है।\nMeiosis halves the chromosome number in a gamete to 23."
+  },
+  {
+   "id": "C10SCI-09-114",
+   "q": "मनुष्य में अलिंगसूत्रों (कायिक गुणसूत्रों) के कितने जोड़े होते हैं? / How many pairs of autosomes are present in human beings?",
+   "options": [
+    "1 जोड़ा / 1 pair",
+    "23 जोड़े / 23 pairs",
+    "22 जोड़े / 22 pairs",
+    "46 जोड़े / 46 pairs"
+   ],
+   "answer": 2,
+   "explanation": "मनुष्य के 23 जोड़ों में से 22 जोड़े अलिंगसूत्र होते हैं और एक जोड़ा लिंग गुणसूत्रों का।\nOf the 23 human pairs, 22 pairs are autosomes and one pair is sex chromosomes."
+  },
+  {
+   "id": "C10SCI-09-115",
+   "q": "मनुष्य में लिंग गुणसूत्रों के कितने जोड़े होते हैं? / How many pairs of sex chromosomes are present in human beings?",
+   "options": [
+    "23 जोड़े / 23 pairs",
+    "22 जोड़े / 22 pairs",
+    "1 जोड़ा / 1 pair",
+    "2 जोड़े / 2 pairs"
+   ],
+   "answer": 2,
+   "explanation": "मनुष्य में लिंग गुणसूत्रों का एक ही जोड़ा होता है, जो स्त्री में XX और पुरुष में XY होता है।\nHuman beings have one pair of sex chromosomes, XX in females and XY in males."
+  },
+  {
+   "id": "C10SCI-09-116",
+   "q": "किसी कायिक कोशिका में गुणसूत्रों के एक जोड़े की दो प्रतियाँ कहाँ से आती हैं? / In a body cell, where do the two copies of a chromosome pair come from?",
+   "options": [
+    "एक जनक से तथा एक मिट्टी से / One from a parent and one from the soil",
+    "दोनों माता से / Both from the mother",
+    "दोनों पिता से / Both from the father",
+    "एक माता से और एक पिता से / One from the mother and one from the father"
+   ],
+   "answer": 3,
+   "explanation": "कायिक कोशिका में प्रत्येक गुणसूत्र की दो प्रतियाँ होती हैं, एक माता के युग्मक से और एक पिता के युग्मक से।\nA body cell has two copies of each chromosome, one from the mother's gamete and one from the father's gamete."
+  },
+  {
+   "id": "C10SCI-09-117",
+   "q": "युग्मक बनते समय प्रत्येक गुणसूत्र जोड़े से क्या होता है? / What happens to each chromosome pair during gamete formation?",
+   "options": [
+    "दोनों गुणसूत्र एक ही युग्मक में जाते हैं / Both chromosomes go into the same gamete",
+    "एक गुणसूत्र युग्मक में जाता है / One chromosome of the pair goes into the gamete",
+    "गुणसूत्र जोड़े नष्ट हो जाते हैं / Chromosome pairs are destroyed",
+    "जोड़े चार गुणसूत्रों में बदल जाते हैं / Pairs change into four chromosomes"
+   ],
+   "answer": 1,
+   "explanation": "युग्मक में प्रत्येक जोड़े से केवल एक गुणसूत्र जाता है, जो माता या पिता में से किसी का भी हो सकता है।\nOnly one chromosome from each pair enters a gamete, and it may be the maternal or the paternal copy."
+  },
+  {
+   "id": "C10SCI-09-118",
+   "q": "एक ही जीन के दो भिन्न रूपों को क्या कहते हैं? / Two different forms of the same gene are called what?",
+   "options": [
+    "गुणसूत्र / Chromosomes",
+    "युग्मविकल्पी / Alleles",
+    "जीनप्ररूप / Genotypes",
+    "केंद्रक / Nuclei"
+   ],
+   "answer": 1,
+   "explanation": "लंबाई देने वाला T और बौनापन देने वाला t एक ही जीन के दो युग्मविकल्पी हैं।\nT for tallness and t for shortness are two alleles of the same gene."
+  },
+  {
+   "id": "C10SCI-09-119",
+   "q": "निम्न में से कौन-सा जीनप्ररूप और उसका विवरण सही रूप से मेल खाता है? / Which of the following correctly pairs a genotype with its description?",
+   "options": [
+    "TT — विषमयुग्मजी / TT — heterozygous",
+    "Tt — समयुग्मजी / Tt — homozygous",
+    "tt — विषमयुग्मजी / tt — heterozygous",
+    "TT — समयुग्मजी प्रभावी / TT — homozygous dominant"
+   ],
+   "answer": 3,
+   "explanation": "TT में दोनों युग्मविकल्पी समान और प्रभावी हैं, इसलिए यह समयुग्मजी प्रभावी है; Tt विषमयुग्मजी और tt समयुग्मजी अप्रभावी होता है।\nIn TT both alleles are identical and dominant, so it is homozygous dominant; Tt is heterozygous and tt is homozygous recessive."
+  },
+  {
+   "id": "C10SCI-09-120",
+   "q": "किसी लक्षण के युग्मविकल्पी कहाँ स्थित होते हैं? / Where are the alleles for a trait located?",
+   "options": [
+    "केवल राइबोसोम में / Only in ribosomes",
+    "केवल कोशिका द्रव्य में / Only in the cytoplasm",
+    "समजात गुणसूत्रों पर समान स्थान पर / At corresponding positions on homologous chromosomes",
+    "केवल कोशिका भित्ति में / Only in the cell wall"
+   ],
+   "answer": 2,
+   "explanation": "एक ही जीन के वैकल्पिक रूप युग्मविकल्पी समजात गुणसूत्रों पर समान स्थान पर होते हैं।\nAlternative forms of the same gene, alleles, lie at corresponding positions on homologous chromosomes."
+  },
+  {
+   "id": "C10SCI-09-121",
+   "q": "मनुष्य की स्त्री में लिंग गुणसूत्रों का कौन-सा जोड़ा पाया जाता है? / Which pair of sex chromosomes is present in a human female?",
+   "options": [
+    "XX / XX",
+    "XY / XY",
+    "YY / YY",
+    "XO / XO"
+   ],
+   "answer": 0,
+   "explanation": "स्त्री में लिंग गुणसूत्रों का जोड़ा XX होता है, यानी दोनों गुणसूत्र एक जैसे होते हैं।\nA human female has the sex chromosome pair XX, meaning both chromosomes are alike."
+  },
+  {
+   "id": "C10SCI-09-122",
+   "q": "मनुष्य के पुरुष में लिंग गुणसूत्रों का कौन-सा जोड़ा पाया जाता है? / Which pair of sex chromosomes is present in a human male?",
+   "options": [
+    "XO / XO",
+    "XX / XX",
+    "YY / YY",
+    "XY / XY"
+   ],
+   "answer": 3,
+   "explanation": "पुरुष में एक X और एक छोटा Y गुणसूत्र होता है, इसलिए उसका जोड़ा XY होता है।\nA human male has one X and one short Y chromosome, so his pair is XY."
+  },
+  {
+   "id": "C10SCI-09-123",
+   "q": "मनुष्य में संतान का लिंग मुख्यतः किसके द्वारा निर्धारित होता है? / In human beings, the sex of a child is mainly determined by what?",
+   "options": [
+    "माता के अंडाणु में X गुणसूत्र / The X chromosome in the mother's egg",
+    "पिता के शुक्राणु में X या Y गुणसूत्र / The X or Y chromosome in the father's sperm",
+    "माता के भोजन से / The mother's food",
+    "बच्चे के जन्म के महीने से / The month of the child's birth"
+   ],
+   "answer": 1,
+   "explanation": "माता सदैव X देती है; पिता का शुक्राणु X दे तो कन्या और Y दे तो पुत्र होता है, इसलिए लिंग पिता के शुक्राणु से तय होता है।\nThe mother always gives X; the father's sperm gives X for a girl or Y for a boy, so the father's sperm decides the sex."
+  },
+  {
+   "id": "C10SCI-09-124",
+   "q": "मनुष्य में प्रत्येक संतान को माता से कौन-सा लिंग गुणसूत्र मिलता है? / Which sex chromosome does every human child receive from the mother?",
+   "options": [
+    "YY / YY",
+    "Y / Y",
+    "XY / XY",
+    "X / X"
+   ],
+   "answer": 3,
+   "explanation": "महिला में केवल X लिंग गुणसूत्र होते हैं, इसलिए प्रत्येक संतान को माता से X मिलता है।\nA woman has only X sex chromosomes, so every child receives an X from the mother."
+  },
+  {
+   "id": "C10SCI-09-125",
+   "q": "यदि किसी शिशु को पिता से Y गुणसूत्र मिलता है, तो वह क्या होगा? / If a baby receives a Y chromosome from the father, what will the baby be?",
+   "options": [
+    "लिंग निर्धारित नहीं होगा / Sex will not be determined",
+    "कन्या / A girl",
+    "दोनों में से कोई नहीं / Neither",
+    "पुत्र / A boy"
+   ],
+   "answer": 3,
+   "explanation": "माता से X और पिता से Y मिलने पर संतान में XY जोड़ा बनता है, इसलिए वह पुत्र होता है।\nAn X from the mother and a Y from the father make an XY pair, so the child is a boy."
+  },
+  {
+   "id": "C10SCI-09-126",
+   "q": "यदि किसी शिशु को पिता से X गुणसूत्र मिलता है, तो वह क्या होगा? / If a baby receives an X chromosome from the father, what will the baby be?",
+   "options": [
+    "कन्या / A girl",
+    "पुत्र / A boy",
+    "दोनों की संभावना समान, पर लिंग अनिश्चित / Equally likely to be either, with no fixed sex",
+    "केवल Y गुणसूत्र वाला / Having only Y chromosomes"
+   ],
+   "answer": 0,
+   "explanation": "माता से X और पिता से X मिलने पर संतान में XX जोड़ा बनता है, इसलिए वह कन्या होती है।\nAn X from the mother and an X from the father make an XX pair, so the child is a girl."
+  },
+  {
+   "id": "C10SCI-09-127",
+   "q": "मनुष्य में प्रत्येक गर्भावस्था में पुत्र होने की प्रायिकता कितनी होती है? / In humans, what is the probability of a boy in each pregnancy?",
+   "options": [
+    "1/2 या 50% / 1/2 or 50%",
+    "1/4 या 25% / 1/4 or 25%",
+    "3/4 या 75% / 3/4 or 75%",
+    "1 या 100% / 1 or 100%"
+   ],
+   "answer": 0,
+   "explanation": "पुरुष के आधे शुक्राणु X और आधे Y गुणसूत्र लाते हैं, इसलिए पुत्र और कन्या की प्रायिकता लगभग बराबर, 1/2 होती है।\nHalf of a man's sperms carry X and half carry Y, so the chance of a boy or a girl is about equal, 1/2."
+  },
+  {
+   "id": "C10SCI-09-128",
+   "q": "मनुष्यों में जन्म के समय लड़के और लड़कियों का अनुपात लगभग 1 : 1 क्यों होता है? / Why is the sex ratio at birth in humans close to 1 : 1?",
+   "options": [
+    "सभी अंडाणु केवल Y लाते हैं / All eggs carry only Y",
+    "महिला X और Y दोनों प्रकार के अंडाणु बनाती है / A woman produces both X and Y eggs",
+    "सभी शुक्राणु केवल Y लाते हैं / All sperms carry only Y",
+    "पुरुष X और Y दोनों प्रकार के शुक्राणु लगभग बराबर बनाता है / A man produces X and Y sperms in nearly equal numbers"
+   ],
+   "answer": 3,
+   "explanation": "पुरुष के आधे शुक्राणु X और आधे Y होते हैं; दोनों की संभावना लगभग समान होने से लड़का और लड़की का अनुपात 1 : 1 के करीब रहता है।\nHalf the sperms carry X and half carry Y; nearly equal chances keep the boy to girl ratio close to 1 : 1."
+  },
+  {
+   "id": "C10SCI-09-129",
+   "q": "मनुष्य के Y गुणसूत्र के बारे में कौन-सा कथन सही है? / Which statement about the human Y chromosome is correct?",
+   "options": [
+    "यह X गुणसूत्र से बहुत बड़ा होता है / It is much larger than the X chromosome",
+    "यह X गुणसूत्र से छोटा होता है / It is shorter than the X chromosome",
+    "यह स्त्रियों में पाया जाता है / It is present in women",
+    "यह सभी अंडाणु में पाया जाता है / It is present in all eggs"
+   ],
+   "answer": 1,
+   "explanation": "पुरुष में एक सामान्य आकार का X और एक छोटा Y गुणसूत्र होता है; इसलिए Y, X से छोटा होता है।\nA man has one normal-sized X and one short Y chromosome, so Y is shorter than X."
+  },
+  {
+   "id": "C10SCI-09-130",
+   "q": "पुरुष में लिंग गुणसूत्रों को असंगत जोड़ा क्यों कहा जाता है? / Why are the sex chromosomes in a male called a mismatched pair?",
+   "options": [
+    "दोनों गुणसूत्र X होते हैं / Both chromosomes are X",
+    "उनमें से कोई भी गुणसूत्र नहीं होता / Neither chromosome is present",
+    "दोनों गुणसूत्र Y होते हैं / Both chromosomes are Y",
+    "X और Y गुणसूत्र आकार और रचना में भिन्न हैं / X and Y chromosomes differ in size and structure"
+   ],
+   "answer": 3,
+   "explanation": "पुरुष के X और Y गुणसूत्र एक-दूसरे से भिन्न होते हैं, इसलिए उन्हें असंगत जोड़ा कहा जाता है।\nThe X and Y chromosomes in a male differ from each other, so they are called a mismatched pair."
+  },
+  {
+   "id": "C10SCI-09-131",
+   "q": "मनुष्य के अंडाणु में कौन-सा लिंग गुणसूत्र होता है? / Which sex chromosome is present in a human egg?",
+   "options": [
+    "XX और Y / XX and Y",
+    "केवल Y / Only Y",
+    "X या Y / X or Y",
+    "केवल X / Only X"
+   ],
+   "answer": 3,
+   "explanation": "महिला में केवल X लिंग गुणसूत्र होते हैं, इसलिए सभी अंडाणु केवल X लाते हैं।\nA woman has only X sex chromosomes, so all eggs carry only X."
+  },
+  {
+   "id": "C10SCI-09-132",
+   "q": "मनुष्य के शुक्राणु में कौन-सा लिंग गुणसूत्र हो सकता है? / Which sex chromosome can be present in a human sperm?",
+   "options": [
+    "X या Y / X or Y",
+    "केवल X / Only X",
+    "केवल Y / Only Y",
+    "केवल XX / Only XX"
+   ],
+   "answer": 0,
+   "explanation": "पुरुष XY होता है, इसलिए उसके आधे शुक्राणु X और आधे Y लाते हैं।\nA man is XY, so half his sperms carry X and half carry Y."
+  },
+  {
+   "id": "C10SCI-09-133",
+   "q": "मनुष्य में लिंग निर्धारण के बारे में सही कथन कौन-सा है? / Which statement about human sex determination is correct?",
+   "options": [
+    "इसमें गुणसूत्रों की कोई भूमिका नहीं होती / Chromosomes play no role in it",
+    "यह केवल माता के भोजन से तय होता है / It is decided only by the mother's food",
+    "यह जन्म के बाद तय होता है / It is decided after birth",
+    "यह मुख्यतः आनुवंशिक रूप से निर्धारित होता है / It is largely genetically determined"
+   ],
+   "answer": 3,
+   "explanation": "मनुष्य में लिंग मुख्यतः पिता से मिलने वाले X या Y गुणसूत्र द्वारा आनुवंशिक रूप से निर्धारित होता है।\nIn humans, sex is largely genetically determined by the X or Y chromosome received from the father."
+  },
+  {
+   "id": "C10SCI-09-134",
+   "q": "कुछ सरीसृपों में नर और मादा संतान का लिंग किससे निर्धारित होता है? / In some reptiles, what determines whether the young are male or female?",
+   "options": [
+    "शुक्राणु की संख्या / The number of sperms",
+    "अंडे का रंग / The colour of the egg",
+    "माता का भार / The weight of the mother",
+    "निषेचित अंडों को रखे जाने वाला तापमान / The temperature at which fertilised eggs are kept"
+   ],
+   "answer": 3,
+   "explanation": "कुछ सरीसृपों में निषेचित अंडों के ऊष्मायन का तापमान संतान का लिंग तय करता है।\nIn some reptiles, the incubation temperature of fertilised eggs determines the sex of the young."
+  },
+  {
+   "id": "C10SCI-09-135",
+   "q": "घोंघों में लिंग के बारे में क्या विशेष बात है? / What is special about sex in snails?",
+   "options": [
+    "उनमें लिंग केवल गुणसूत्रों से तय होता है / Their sex is fixed only by chromosomes",
+    "वे अपना लिंग बदल सकते हैं / They can change their sex",
+    "उनमें केवल नर होते हैं / They are all males",
+    "उनमें लिंग नहीं होता / They have no sex"
+   ],
+   "answer": 1,
+   "explanation": "घोंघे अपना लिंग बदल सकते हैं, जो दर्शाता है कि उनमें लिंग पूर्णतः आनुवंशिक रूप से निर्धारित नहीं है।\nSnails can change their sex, showing that sex in them is not completely determined by genes."
+  },
+  {
+   "id": "C10SCI-09-136",
+   "q": "एक दंपत्ति की तीन बेटियाँ हैं। अगली संतान के लड़का होने की प्रायिकता कितनी है? / A couple has three daughters. What is the probability that their next child will be a boy?",
+   "options": [
+    "शून्य / Zero",
+    "1/8 या 12.5% / 1/8 or 12.5%",
+    "1/4 या 25% / 1/4 or 25%",
+    "1/2 या 50% / 1/2 or 50%"
+   ],
+   "answer": 3,
+   "explanation": "प्रत्येक गर्भावस्था में पिता के X या Y शुक्राणु के मिलने की संभावना स्वतंत्र रूप से लगभग आधी होती है, इसलिए पिछली संतानों से अगली की प्रायिकता नहीं बदलती।\nIn each pregnancy the chance of an X or Y sperm is independently about half, so earlier children do not change the next child's probability."
+  },
+  {
+   "id": "C10SCI-09-137",
+   "q": "मनुष्य में पुत्र और पुत्री दोनों को माता से कौन-सा लिंग गुणसूत्र मिलता है? / Which sex chromosome do both sons and daughters receive from their mother in humans?",
+   "options": [
+    "पुत्री को Y और पुत्र को X / Y to daughter and X to son",
+    "Y / Y",
+    "पुत्र को Y और पुत्री को X / Y to son and X to daughter",
+    "X / X"
+   ],
+   "answer": 3,
+   "explanation": "माता के सभी अंडाणु X लाते हैं, इसलिए पुत्र और पुत्री दोनों को माता से X ही मिलता है।\nAll eggs carry X, so both sons and daughters receive an X from the mother."
+  },
+  {
+   "id": "C10SCI-09-138",
+   "q": "पुरुष में कितने प्रकार के लिंग गुणसूत्र वाले शुक्राणु बनते हैं? / How many types of sperms, based on sex chromosomes, are formed in a male?",
+   "options": [
+    "दो प्रकार: X और Y / Two types: X and Y",
+    "केवल एक प्रकार: X / Only one type: X",
+    "केवल एक प्रकार: Y / Only one type: Y",
+    "चार प्रकार / Four types"
+   ],
+   "answer": 0,
+   "explanation": "पुरुष के XY जोड़े से आधे शुक्राणु X और आधे Y गुणसूत्र प्राप्त करते हैं।\nFrom the male XY pair, half the sperms receive X and half receive Y."
+  },
+  {
+   "id": "C10SCI-09-139",
+   "q": "महिला में कितने प्रकार के लिंग गुणसूत्र वाले अंडाणु बनते हैं? / How many types of eggs, based on sex chromosomes, are formed in a female?",
+   "options": [
+    "तीन प्रकार / Three types",
+    "दो प्रकार: X और Y / Two types: X and Y",
+    "केवल एक प्रकार: Y / Only one type: Y",
+    "केवल एक प्रकार: X / Only one type: X"
+   ],
+   "answer": 3,
+   "explanation": "महिला के XX जोड़े के कारण सभी अंडाणु X गुणसूत्र लाते हैं, इसलिए केवल एक प्रकार का अंडाणु बनता है।\nBecause a woman is XX, all eggs carry X, so only one type of egg is formed."
+  },
+  {
+   "id": "C10SCI-09-140",
+   "q": "मनुष्य में बच्चे का लिंग किस क्षण निर्धारित हो जाता है? / At which moment is a human child's sex determined?",
+   "options": [
+    "निषेचन के समय, जब शुक्राणु अंडाणु से मिलता है / At fertilisation, when a sperm fuses with an egg",
+    "जन्म के समय / At birth",
+    "जन्म के एक वर्ष बाद / One year after birth",
+    "केवल यौवन के समय / Only at puberty"
+   ],
+   "answer": 0,
+   "explanation": "शुक्राणु X या Y लाता है; निषेचन के समय युग्मनज में XX या XY बनते ही बच्चे का लिंग निर्धारित हो जाता है।\nThe sperm brings X or Y; when fertilisation forms XX or XY in the zygote, the child's sex is fixed."
+  },
+  {
+   "id": "C10SCI-09-141",
+   "q": "जैव विकास से आप क्या समझते हैं? / What do you understand by evolution?",
+   "options": [
+    "पीढ़ियों में आनुवंशिक लक्षणों में धीरे-धीरे होने वाला परिवर्तन / Gradual change in inherited traits over generations",
+    "एक ही जीव में कुछ दिनों में हुआ परिवर्तन / A change in one organism within a few days",
+    "किसी जीव का भार बढ़ना / Increase in the weight of an organism",
+    "किसी जीव का जन्म स्थान बदलना / Change in the birth place of an organism"
+   ],
+   "answer": 0,
+   "explanation": "जैव विकास का अर्थ है कि पीढ़ियों तक आनुवंशिक लक्षणों में धीरे-धीरे परिवर्तन होते रहते हैं।\nEvolution means gradual change in inherited traits over generations."
+  },
+  {
+   "id": "C10SCI-09-142",
+   "q": "जैव विकास किस स्तर पर होता है? / At what level does evolution occur?",
+   "options": [
+    "जनसंख्या या जाति के स्तर पर / At the level of a population or species",
+    "केवल एक जीव के शरीर के एक अंग में / Only in one organ of one individual",
+    "केवल एक कोशिका के भीतर एक दिन में / Only inside one cell in one day",
+    "केवल जीव के जन्म के समय / Only at the birth of an organism"
+   ],
+   "answer": 0,
+   "explanation": "विकास में पीढ़ियों तक जनसंख्या में लक्षणों की आवृत्ति बदलती है, इसलिए यह जनसंख्या या जाति के स्तर पर होता है।\nEvolution changes the frequency of traits in a population over generations, so it occurs at the population or species level."
+  },
+  {
+   "id": "C10SCI-09-143",
+   "q": "प्राकृतिक चयन क्या है? / What is natural selection?",
+   "options": [
+    "जीवों में DNA के न होने की स्थिति / A condition in which organisms have no DNA",
+    "मनुष्य द्वारा पसंदीदा पौधे चुनना / Humans choosing preferred plants",
+    "सभी जीवों का समान रूप से नष्ट होना / All organisms being destroyed equally",
+    "पर्यावरण के अनुकूल जीवों का अधिक जीवित रहकर संतान बनाना / Better-suited individuals surviving and reproducing more in their environment"
+   ],
+   "answer": 3,
+   "explanation": "जो जीव अपने वातावरण के लिए अधिक अनुकूल होते हैं, वे अधिक संतानें छोड़ते हैं; इसी को प्राकृतिक चयन कहते हैं।\nIndividuals better suited to their environment leave more offspring; this is natural selection."
+  },
+  {
+   "id": "C10SCI-09-144",
+   "q": "हरे पौधों पर बैठे लाल भृंगों में एक हरा भृंग कौवों से बच जाता है और उसकी संख्या बढ़ जाती है। यह किसका उदाहरण है? / Among red beetles on green plants, a green beetle escapes crows and its numbers increase. This is an example of what?",
+   "options": [
+    "कृत्रिम चयन / Artificial selection",
+    "प्राकृतिक चयन / Natural selection",
+    "आनुवंशिक विचलन / Genetic drift",
+    "उपार्जित लक्षणों की वंशागति / Inheritance of acquired traits"
+   ],
+   "answer": 1,
+   "explanation": "हरे पृष्ठभूमि पर हरा भृंग कौवों को दिखाई नहीं देता, इसलिए वह बचता है और अधिक संतान छोड़ता है; यह प्राकृतिक चयन है।\nOn green plants a green beetle is hidden from crows, so it survives and leaves more offspring; this is natural selection."
+  },
+  {
+   "id": "C10SCI-09-145",
+   "q": "लाल और हरे भृंगों के उदाहरण में प्राकृतिक चयन कौन कर रहा है? / In the story of red and green beetles, who is exerting natural selection?",
+   "options": [
+    "भृंग स्वयं / The beetles themselves",
+    "मनुष्य / Humans",
+    "पौधे / Plants",
+    "कौवे / Crows"
+   ],
+   "answer": 3,
+   "explanation": "कौवे लाल भृंगों को आसानी से देखकर खा जाते हैं, पर हरे भृंग नहीं दिखते; इसलिए कौवे चयन दबाव बनाते हैं।\nCrows easily see and eat red beetles but not green ones, so crows exert the selective pressure."
+  },
+  {
+   "id": "C10SCI-09-146",
+   "q": "हरे भृंगों की संख्या बढ़ने का मुख्य कारण क्या है? / What is the main reason for the increase in green beetles?",
+   "options": [
+    "उनमें शिकारियों से बचने का चयनात्मक लाभ है / They have a selective advantage in escaping predators",
+    "वे अधिक भोजन नहीं लेते / They do not take more food",
+    "वे प्रकाश संश्लेषण करते हैं / They carry out photosynthesis",
+    "वे अपना रंग इच्छा से बदल लेते हैं / They change colour by will"
+   ],
+   "answer": 0,
+   "explanation": "हरे भृंग हरे पौधों पर छिपे रहते हैं, इसलिए कम शिकार होते हैं और उनकी संतानें अधिक बचती हैं।\nGreen beetles are hidden on green plants, so they are preyed on less and more of their offspring survive."
+  },
+  {
+   "id": "C10SCI-09-147",
+   "q": "एक नीला भृंग अचानक दिखाई देता है और हाथी द्वारा अधिकांश लाल भृंग कुचल दिए जाते हैं, जिससे नीले भृंगों की संख्या बढ़ जाती है। यह किसका उदाहरण है? / A blue beetle appears and an elephant crushes most red beetles, so blue beetles become common. This is an example of what?",
+   "options": [
+    "आनुवंशिक विचलन / Genetic drift",
+    "प्राकृतिक चयन / Natural selection",
+    "कृत्रिम चयन / Artificial selection",
+    "जाति-उद्भवन / Speciation"
+   ],
+   "answer": 0,
+   "explanation": "यहाँ नीले रंग ने कोई अनुकूलन लाभ नहीं दिया; केवल संयोग से लाल भृंग कुचले गए और जीन आवृत्ति बदली, जो आनुवंशिक विचलन है।\nThe blue colour gave no adaptive advantage; red beetles were crushed by chance and gene frequency changed, which is genetic drift."
+  },
+  {
+   "id": "C10SCI-09-148",
+   "q": "आनुवंशिक विचलन की सही परिभाषा क्या है? / What is the correct definition of genetic drift?",
+   "options": [
+    "मनुष्य द्वारा पौधों का चयन / Selection of plants by humans",
+    "अनुकूल लक्षण वालों का अधिक संतान छोड़ना / Better-adapted individuals leaving more offspring",
+    "छोटी जनसंख्या में संयोगवश जीन आवृत्तियों का बदल जाना / Random change in gene frequencies in a small population",
+    "गुणसूत्रों का आधा होना / Halving of chromosomes"
+   ],
+   "answer": 2,
+   "explanation": "जब छोटी जनसंख्या में दुर्घटना या संयोग से कुछ जीनों की आवृत्ति बदल जाती है, तो उसे आनुवंशिक विचलन कहते हैं।\nWhen chance events change the frequency of some genes in a small population, it is called genetic drift."
+  },
+  {
+   "id": "C10SCI-09-149",
+   "q": "आनुवंशिक विचलन के बारे में कौन-सा कथन सही है? / Which statement about genetic drift is correct?",
+   "options": [
+    "यह केवल मनुष्य द्वारा किया जाता है / It is done only by humans",
+    "यह सदैव अनुकूल लक्षणों को ही चुनता है / It always selects only useful traits",
+    "यह बिना किसी अनुकूलन लाभ के भी विविधता दे सकता है / It can provide diversity without any adaptive advantage",
+    "इससे जीन आवृत्ति कभी नहीं बदलती / It never changes gene frequency"
+   ],
+   "answer": 2,
+   "explanation": "आनुवंशिक विचलन संयोग से जीन आवृत्ति बदलता है, इसलिए वह बिना अनुकूलन लाभ के भी जनसंख्या में विविधता ला सकता है।\nGenetic drift changes gene frequencies by chance, so it can add diversity without adaptive advantage."
+  },
+  {
+   "id": "C10SCI-09-150",
+   "q": "पौधों की बीमारी से भृंगों का भोजन कम होने पर उनका भार घट जाता है। इससे जैव विकास क्यों नहीं होता? / When a plant disease reduces beetle food and their weight falls, why does this not cause evolution?",
+   "options": [
+    "यह भार में कमी कायिक कोशिकाओं का उपार्जित परिवर्तन है, जनन कोशिकाओं के DNA का नहीं / This weight loss is an acquired change in body cells, not in germ-cell DNA",
+    "भृंगों में DNA ही नहीं होता / Beetles have no DNA",
+    "भार में कमी से गुणसूत्र बढ़ जाते हैं / Weight loss increases chromosomes",
+    "सभी भृंग तुरंत नई जाति बन जाते हैं / All beetles immediately become a new species"
+   ],
+   "answer": 0,
+   "explanation": "भोजन की कमी से हुआ भार घटना शरीर का उपार्जित परिवर्तन है; यह जनन कोशिकाओं के DNA में नहीं जाता, इसलिए संतान में नहीं आता।\nWeight loss due to less food is an acquired body change; it does not enter germ-cell DNA, so it is not inherited."
+  },
+  {
+   "id": "C10SCI-09-151",
+   "q": "जैव विकास में किस प्रकार की विभिन्नता अधिक महत्वपूर्ण है? / Which type of variation is more important for evolution?",
+   "options": [
+    "केवल जीवन के अनुभवों से मिला कौशल / Skill gained only from life experiences",
+    "केवल मांसपेशियों के व्यायाम से आई वृद्धि / Increase in muscles only from exercise",
+    "जनन कोशिकाओं के DNA में आई और वंशागत होने योग्य विभिन्नता / Variation in germ-cell DNA that can be inherited",
+    "केवल त्वचा का घाव / A wound on the skin"
+   ],
+   "answer": 2,
+   "explanation": "विकास के लिए वही विभिन्नता महत्वपूर्ण है जो जनन कोशिकाओं के DNA में हो और संतान तक पहुँच सके।\nFor evolution, the important variation is one present in germ-cell DNA and able to pass to offspring."
+  },
+  {
+   "id": "C10SCI-09-152",
+   "q": "प्राकृतिक चयन द्वारा जैव विकास का सिद्धांत किस वैज्ञानिक ने दिया? / Which scientist proposed the theory of evolution by natural selection?",
+   "options": [
+    "चार्ल्स डार्विन / Charles Darwin",
+    "ग्रेगर मेंडल / Gregor Mendel",
+    "लुई पाश्चर / Louis Pasteur",
+    "रॉबर्ट हुक / Robert Hooke"
+   ],
+   "answer": 0,
+   "explanation": "चार्ल्स डार्विन ने प्राकृतिक चयन के आधार पर जैव विकास की व्याख्या की।\nCharles Darwin explained evolution on the basis of natural selection."
+  },
+  {
+   "id": "C10SCI-09-153",
+   "q": "डार्विन की प्रसिद्ध पुस्तक कौन-सी है? / Which is Darwin's famous book?",
+   "options": [
+    "द ऑरिजिन ऑफ स्पीशीज / The Origin of Species",
+    "द स्टडी ऑफ हेरिडिटी / The Study of Heredity",
+    "द सिस्टम ऑफ नेचर / The System of Nature",
+    "द सिक्रेट ऑफ लाइफ / The Secret of Life"
+   ],
+   "answer": 0,
+   "explanation": "चार्ल्स डार्विन ने द ऑरिजिन ऑफ स्पीशीज में प्राकृतिक चयन द्वारा जातियों के विकास को समझाया।\nCharles Darwin explained the evolution of species by natural selection in The Origin of Species."
+  },
+  {
+   "id": "C10SCI-09-154",
+   "q": "डार्विन ने किस जहाज पर की गई लगभग पाँच वर्ष की यात्रा से विकास के प्रमाण एकत्र किए? / Darwin collected evidence for evolution during a voyage of about five years on which ship?",
+   "options": [
+    "एचएमएस विक्ट्री / HMS Victory",
+    "एचएमएस बीगल / HMS Beagle",
+    "टाइटेनिक / Titanic",
+    "एचएमएस एंडेवर / HMS Endeavour"
+   ],
+   "answer": 1,
+   "explanation": "डार्विन ने एचएमएस बीगल पर लगभग पाँच वर्ष की यात्रा में विभिन्न द्वीपों और महाद्वीपों से विकास के प्रमाण एकत्र किए।\nDarwin collected evidence for evolution from different islands and continents during a voyage of about five years on HMS Beagle."
+  },
+  {
+   "id": "C10SCI-09-155",
+   "q": "डार्विन के समय की एक बड़ी कमी क्या थी? / What was a major limitation of Darwin's explanation?",
+   "options": [
+    "वे नहीं जानते थे कि विभिन्नताएँ किस प्रकार उत्पन्न होती हैं / He did not know how variations arise",
+    "वे यह नहीं मानते थे कि जीव बदलते हैं / He did not believe that organisms change",
+    "वे जीवों का अध्ययन नहीं करते थे / He did not study organisms",
+    "वे पृथ्वी पर जीवन को मानते नहीं थे / He did not accept life on Earth"
+   ],
+   "answer": 0,
+   "explanation": "डार्विन प्राकृतिक चयन तो समझाने में सफल रहे, पर उस समय आनुवंशिकता और विभिन्नता के तंत्र की जानकारी नहीं थी।\nDarwin could explain natural selection, but the mechanism of heredity and variation was not known in his time."
+  },
+  {
+   "id": "C10SCI-09-156",
+   "q": "उपार्जित लक्षणों के वंशागति का सिद्धांत किससे जुड़ा है? / The theory of inheritance of acquired characters is associated with whom?",
+   "options": [
+    "ग्रेगर मेंडल / Gregor Mendel",
+    "चार्ल्स डार्विन / Charles Darwin",
+    "जीन बैप्टिस्ट लैमार्क / Jean Baptiste Lamarck",
+    "स्टैनली मिलर / Stanley Miller"
+   ],
+   "answer": 2,
+   "explanation": "लैमार्क ने प्रस्तावित किया था कि जीवन के दौरान अर्जित लक्षण संतान में जा सकते हैं, पर आनुवंशिकी इस विचार का समर्थन नहीं करती।\nLamarck proposed that traits acquired during life can pass to offspring, but genetics does not support this idea."
+  },
+  {
+   "id": "C10SCI-09-157",
+   "q": "प्राकृतिक चयन में किसी जीव की फिटनेस का क्या अर्थ है? / What does fitness of an organism mean in natural selection?",
+   "options": [
+    "सबसे अधिक शारीरिक शक्ति / The greatest physical strength",
+    "केवल शरीर का सबसे बड़ा आकार / Only the largest body size",
+    "जीवित रहने और अधिक संतान छोड़ने की क्षमता / The ability to survive and leave more offspring",
+    "सबसे लंबी आयु के बाद भी संतान न होना / Living long without producing offspring"
+   ],
+   "answer": 2,
+   "explanation": "विकासीय फिटनेस का अर्थ शक्ति नहीं, बल्कि जीवित रहकर अधिक संतानों में अपने जीन पहुँचाने की क्षमता है।\nEvolutionary fitness does not mean strength; it means surviving and passing genes to more offspring."
+  },
+  {
+   "id": "C10SCI-09-158",
+   "q": "प्राकृतिक चयन और कृत्रिम चयन में मुख्य अंतर क्या है? / What is the main difference between natural selection and artificial selection?",
+   "options": [
+    "प्राकृतिक चयन मनुष्य करता है, कृत्रिम चयन पर्यावरण / Natural selection is done by humans, artificial selection by the environment",
+    "प्राकृतिक चयन पर्यावरण करता है, कृत्रिम चयन मनुष्य / Natural selection is done by the environment, artificial selection by humans",
+    "दोनों एक ही प्रक्रिया हैं / Both are the same process",
+    "कृत्रिम चयन केवल सूक्ष्मजीवों में होता है / Artificial selection occurs only in microbes"
+   ],
+   "answer": 1,
+   "explanation": "प्राकृतिक चयन में पर्यावरण अनुकूल जीवों को चुनता है; कृत्रिम चयन में मनुष्य अपनी पसंद के लक्षण चुनता है।\nIn natural selection the environment favours suited individuals; in artificial selection humans choose desired traits."
+  },
+  {
+   "id": "C10SCI-09-159",
+   "q": "जनसंख्या में लंबे समय तक छोटे-छोटे लाभदायक परिवर्तन जमा होने से क्या होता है? / What happens when small useful changes accumulate in a population over a long time?",
+   "options": [
+    "जीवों की संख्या शून्य हो जाती है / The population becomes zero",
+    "जैव विकास होता है / Evolution occurs",
+    "सभी जीव तुरंत मर जाते हैं / All organisms die at once",
+    "DNA नष्ट हो जाता है / DNA is destroyed"
+   ],
+   "answer": 1,
+   "explanation": "छोटे-छोटे लाभदायक परिवर्तन कई पीढ़ियों तक जमा होकर जनसंख्या के लक्षणों को बदलते हैं, यही जैव विकास है।\nSmall useful changes accumulating over many generations alter the population's traits; this is evolution."
+  },
+  {
+   "id": "C10SCI-09-160",
+   "q": "प्राकृतिक चयन में किन जीवों को अधिक लाभ मिलता है? / Which individuals get more advantage in natural selection?",
+   "options": [
+    "जिनमें कोई विभिन्नता नहीं होती / Those with no variation",
+    "जिनमें उपयोगी विभिन्नताएँ होती हैं / Those with useful variations",
+    "जो सबसे कम संतानें पैदा करते हैं / Those that produce the fewest offspring",
+    "जिनका DNA नष्ट हो गया है / Those whose DNA is destroyed"
+   ],
+   "answer": 1,
+   "explanation": "उपयोगी विभिन्नताएँ वाले जीव पर्यावरण में अधिक सफल होते हैं और अधिक संतानों में अपने लक्षण पहुँचाते हैं।\nIndividuals with useful variations are more successful in the environment and pass their traits to more offspring."
+  },
+  {
+   "id": "C10SCI-09-161",
+   "q": "जब एक जनसंख्या से नई जाति बनती है, तो इस प्रक्रिया को क्या कहते हैं? / When a new species arises from a population, the process is called what?",
+   "options": [
+    "जाति-उद्भवन / Speciation",
+    "प्राकृतिक चयन / Natural selection",
+    "कृत्रिम चयन / Artificial selection",
+    "निषेचन / Fertilisation"
+   ],
+   "answer": 0,
+   "explanation": "एक जनसंख्या से अलग जाति बनने की प्रक्रिया जाति-उद्भवन या स्पीशीकरण कहलाती है।\nThe process by which a new species arises from a population is called speciation."
+  },
+  {
+   "id": "C10SCI-09-162",
+   "q": "एक ही जनसंख्या में पीढ़ियों तक होने वाले छोटे परिवर्तनों को क्या कहते हैं? / Small changes within a single population over generations are called what?",
+   "options": [
+    "कृत्रिम चयन / Artificial selection",
+    "जाति-उद्भवन / Speciation",
+    "सूक्ष्म विकास / Microevolution",
+    "उपार्जित लक्षण / Acquired trait"
+   ],
+   "answer": 2,
+   "explanation": "एक ही जनसंख्या के भीतर पीढ़ियों तक होने वाले छोटे आनुवंशिक परिवर्तन सूक्ष्म विकास कहलाते हैं।\nSmall genetic changes within one population over generations are called microevolution."
+  },
+  {
+   "id": "C10SCI-09-163",
+   "q": "जैविक जाति की सबसे उपयुक्त पहचान क्या है? / What is the most suitable description of a biological species?",
+   "options": [
+    "ऐसे जीव जो एक ही स्थान पर रहते हैं / Organisms that live in the same place",
+    "ऐसे जीव जो एक जैसे दिखते हैं / Organisms that look alike",
+    "ऐसे जीव जो आपस में प्रजनन करके उपजाऊ संतान दे सकें / Organisms that can interbreed and produce fertile offspring",
+    "ऐसे जीव जिनका भार समान होता है / Organisms that have the same weight"
+   ],
+   "answer": 2,
+   "explanation": "एक जाति के जीव आपस में प्रजनन करके उपजाऊ संतान उत्पन्न कर सकते हैं, जबकि भिन्न जातियाँ सामान्यतः ऐसा नहीं करतीं।\nMembers of a species can interbreed and produce fertile offspring, while different species generally cannot."
+  },
+  {
+   "id": "C10SCI-09-164",
+   "q": "नई जाति बनने के लिए दो जनसंख्या समूहों के बीच कौन-सी स्थिति आवश्यक है? / What condition is necessary between two population groups for a new species to form?",
+   "options": [
+    "दोनों का आपस में प्रजनन करते रहना / Both continuing to interbreed",
+    "दोनों का एक ही स्थान पर रहना / Both living at the same place",
+    "प्रजननात्मक पृथक्करण / Reproductive isolation",
+    "दोनों का बिल्कुल समान DNA रखना / Both having exactly the same DNA"
+   ],
+   "answer": 2,
+   "explanation": "नई जाति तब बनती है जब दो समूह आपस में प्रजनन नहीं कर पाते, यानी उनमें प्रजननात्मक पृथक्करण हो जाता है।\nA new species forms when two groups can no longer interbreed, that is, reproductive isolation develops."
+  },
+  {
+   "id": "C10SCI-09-165",
+   "q": "निम्न में से कौन भौगोलिक पृथक्करण का उदाहरण है? / Which of the following is an example of geographical isolation?",
+   "options": [
+    "एक ही जीव में दो आँखों का होना / Two eyes in one organism",
+    "एक ही पौधे पर दो फूलों का होना / Two flowers on the same plant",
+    "एक ही कोशिका में दो केंद्रक का होना / Two nuclei in one cell",
+    "एक बड़ी नदी द्वारा एक जनसंख्या के दो भागों का अलग होना / A population being split into two by a large river"
+   ],
+   "answer": 3,
+   "explanation": "नदी, पर्वत या समुद्र जैसी भौगोलिक बाधा से जनसंख्या के भाग अलग होकर एक-दूसरे से प्रजनन नहीं कर पाते; यह भौगोलिक पृथक्करण है।\nA geographical barrier such as a river, mountain or sea separates parts of a population so they cannot interbreed; this is geographical isolation."
+  },
+  {
+   "id": "C10SCI-09-166",
+   "q": "जनसंख्या के भागों के बीच युग्मकों के आवागमन और प्रजनन को क्या कहते हैं? / The movement of gametes and interbreeding between parts of a population is called what?",
+   "options": [
+    "जीन प्रवाह / Gene flow",
+    "आनुवंशिक विचलन / Genetic drift",
+    "प्राकृतिक चयन / Natural selection",
+    "उत्परिवर्तन / Mutation"
+   ],
+   "answer": 0,
+   "explanation": "जब एक जनसंख्या के भाग आपस में प्रजनन करते हैं, तो जीन एक भाग से दूसरे भाग में जाते हैं; इसे जीन प्रवाह कहते हैं।\nWhen parts of a population interbreed, genes move from one part to another; this is gene flow."
+  },
+  {
+   "id": "C10SCI-09-167",
+   "q": "छोटी जनसंख्या में कौन-सी प्रक्रिया संयोगवश जीन आवृत्ति बदल सकती है? / Which process can change gene frequency by chance in a small population?",
+   "options": [
+    "कृत्रिम चयन / Artificial selection",
+    "आनुवंशिक विचलन / Genetic drift",
+    "समसूत्री विभाजन / Mitosis",
+    "प्रकाश संश्लेषण / Photosynthesis"
+   ],
+   "answer": 1,
+   "explanation": "छोटी जनसंख्या में दुर्घटना या संयोग से कुछ जीनों की आवृत्ति बदल सकती है, जिसे आनुवंशिक विचलन कहते हैं।\nIn a small population, chance events can change the frequency of some genes; this is genetic drift."
+  },
+  {
+   "id": "C10SCI-09-168",
+   "q": "एक जनसंख्या के दो अलग भागों में पर्यावरण भिन्न हो, तो प्राकृतिक चयन का क्या प्रभाव पड़ सकता है? / If two separated parts of a population have different environments, what can natural selection do?",
+   "options": [
+    "दोनों भागों में सदैव एक ही लक्षण चुनता है / It always selects the same trait in both parts",
+    "दोनों भागों में अलग-अलग लक्षण चुन सकता है / It can select different traits in the two parts",
+    "प्राकृतिक चयन का कोई प्रभाव नहीं पड़ता / Natural selection has no effect",
+    "दोनों भागों को तुरंत एक जाति बना देता है / It immediately makes both parts one species"
+   ],
+   "answer": 1,
+   "explanation": "भिन्न वातावरण में भिन्न विभिन्नताएँ लाभ देती हैं, इसलिए प्राकृतिक चयन उन दोनों समूहों में अलग-अलग लक्षणों को बढ़ा सकता है।\nDifferent environments favour different variations, so natural selection may increase different traits in the two groups."
+  },
+  {
+   "id": "C10SCI-09-169",
+   "q": "प्रजननात्मक पृथक्करण का क्या अर्थ है? / What does reproductive isolation mean?",
+   "options": [
+    "दो जनसंख्या आपस में प्रजनन करके संतान उत्पन्न नहीं कर सकतीं / Two populations cannot interbreed to produce offspring",
+    "दो जनसंख्या एक ही स्थान पर रहती हैं / Two populations live at the same place",
+    "दो जनसंख्या का भोजन समान है / Two populations have the same food",
+    "दो जनसंख्या में समान गुणसूत्र हैं / Two populations have identical chromosomes"
+   ],
+   "answer": 0,
+   "explanation": "जब दो जनसंख्या आपस में मिलने पर भी प्रजनन नहीं कर पातीं, तो उनमें प्रजननात्मक पृथक्करण है और वे अलग जातियाँ बन जाती हैं।\nWhen two populations cannot interbreed even if they meet, they have reproductive isolation and become separate species."
+  },
+  {
+   "id": "C10SCI-09-170",
+   "q": "स्वपरागण करने वाले पौधे में भौगोलिक पृथक्करण जाति-उद्भवन में प्रमुख कारक क्यों नहीं होता? / Why is geographical isolation not a major factor in speciation of a self-pollinating plant?",
+   "options": [
+    "उसमें DNA नहीं होता / It has no DNA",
+    "उसके बीज उड़ नहीं सकते / Its seeds cannot fly",
+    "उसे दूसरे पौधे से परागण की आवश्यकता ही नहीं होती / It does not need another plant for pollination",
+    "वह केवल पानी में उगता है / It grows only in water"
+   ],
+   "answer": 2,
+   "explanation": "स्वपरागण वाले पौधे अपने ही फूलों से परागण करते हैं, इसलिए भौगोलिक दूरी से अलग समूहों के बीच जीन प्रवाह पहले से ही नहीं होता; पृथक्करण की भूमिका कम होती है।\nA self-pollinating plant pollinates its own flowers, so separated groups already lack gene flow; isolation plays a smaller role."
+  },
+  {
+   "id": "C10SCI-09-171",
+   "q": "अलैंगिक जनन करने वाले जीव में भौगोलिक पृथक्करण जाति-उद्भवन का प्रमुख कारक क्यों नहीं है? / Why is geographical isolation not a major factor in speciation of an asexually reproducing organism?",
+   "options": [
+    "उसमें विभिन्नता कभी नहीं होती / It never shows variation",
+    "उसके गुणसूत्र नहीं होते / It has no chromosomes",
+    "वह पर्यावरण से प्रभावित नहीं होता / It is not affected by the environment",
+    "उसमें लैंगिक प्रजनन और जीन प्रवाह नहीं होता / It has no sexual reproduction or gene flow"
+   ],
+   "answer": 3,
+   "explanation": "अलैंगिक जनन में दो जनकों के बीच जीन प्रवाह नहीं होता, इसलिए भौगोलिक दूरी से रुकने वाला जीन प्रवाह मुख्य कारक नहीं बनता।\nIn asexual reproduction there is no gene flow between two parents, so distance does not stop a gene flow that is already absent."
+  },
+  {
+   "id": "C10SCI-09-172",
+   "q": "जंगली बंदगोभी से बंदगोभी, फूलगोभी, ब्रोकली और केल जैसी सब्जियाँ कितने वर्षों में विकसित की गईं? / Over how many years were vegetables such as cabbage, cauliflower, broccoli and kale developed from wild cabbage?",
+   "options": [
+    "लगभग बीस वर्षों में / In about twenty years",
+    "लगभग दो वर्षों में / In about two years",
+    "लगभग दो हज़ार वर्षों में / Over about two thousand years",
+    "लगभग दस हज़ार वर्षों में / In about ten thousand years"
+   ],
+   "answer": 2,
+   "explanation": "किसानों ने लगभग दो हज़ार वर्षों तक जंगली बंदगोभी से चयन करके अलग-अलग सब्जियाँ विकसित कीं।\nFarmers selected wild cabbage over about two thousand years to develop these different vegetables."
+  },
+  {
+   "id": "C10SCI-09-173",
+   "q": "किस सब्जी को पत्तियों के बीच बहुत कम दूरी वाले जंगली बंदगोभी पौधों के चयन से विकसित किया गया? / Which vegetable was developed by selecting wild cabbage plants with very short distances between leaves?",
+   "options": [
+    "फूलगोभी / Cauliflower",
+    "ब्रोकली / Broccoli",
+    "बंदगोभी / Cabbage",
+    "नोलखोल / Kohlrabi"
+   ],
+   "answer": 2,
+   "explanation": "बंदगोभी में पत्तियाँ एक-दूसरे के बहुत पास होती हैं, इसलिए इसे पत्तियों के बीच कम दूरी वाले लक्षण के लिए चुना गया।\nCabbage has leaves very close together, so it was selected for very short distances between leaves."
+  },
+  {
+   "id": "C10SCI-09-174",
+   "q": "ब्रोकली में जंगली बंदगोभी की किस विशेषता का चयन किया गया? / Which feature of wild cabbage was selected to produce broccoli?",
+   "options": [
+    "पत्तियों के बीच बहुत कम दूरी / Very short distances between leaves",
+    "बहुत बड़ी पत्तियाँ / Very large leaves",
+    "बंध्य फूल / Sterile flowers",
+    "फूलों का विकास रुक जाना / Arrested flower development"
+   ],
+   "answer": 3,
+   "explanation": "ब्रोकली में फूलों का विकास अवरुद्ध रहता है, इसलिए इसे इसी लक्षण के लिए चुना गया।\nBroccoli has arrested flower development, so it was selected for that trait."
+  },
+  {
+   "id": "C10SCI-09-175",
+   "q": "बंध्य फूलों का घना समूह किस विकसित सब्जी में देखा जाता है? / A dense head of sterile flowers is seen in which developed vegetable?",
+   "options": [
+    "नोलखोल / Kohlrabi",
+    "ब्रोकली / Broccoli",
+    "बंदगोभी / Cabbage",
+    "फूलगोभी / Cauliflower"
+   ],
+   "answer": 3,
+   "explanation": "फूलगोभी में बंध्य फूलों का घना समूह होता है; इसे जंगली बंदगोभी से बंध्य फूलों के चयन से विकसित किया गया।\nCauliflower has a dense head of sterile flowers and was developed from wild cabbage by selecting sterile flowers."
+  },
+  {
+   "id": "C10SCI-09-176",
+   "q": "किस सब्जी का तना जैसा भाग फूला हुआ होता है और वह जंगली बंदगोभी से चयनित है? / Which vegetable has a swollen stem-like part and was selected from wild cabbage?",
+   "options": [
+    "नोलखोल / Kohlrabi",
+    "केल / Kale",
+    "फूलगोभी / Cauliflower",
+    "ब्रोकली / Broccoli"
+   ],
+   "answer": 0,
+   "explanation": "नोलखोल में तने जैसा भाग फूला हुआ होता है, इसलिए इसे फूले हुए भागों के चयन से विकसित किया गया।\nKohlrabi has a swollen stem-like part, so it was developed by selecting for swollen parts."
+  },
+  {
+   "id": "C10SCI-09-177",
+   "q": "केल में जंगली बंदगोभी की तुलना में कौन-सा लक्षण अलग है? / Which trait differs in kale compared with wild cabbage?",
+   "options": [
+    "फूला हुआ तना / Swollen stem",
+    "बंध्य फूल / Sterile flowers",
+    "थोड़ी बड़ी पत्तियाँ / Slightly larger leaves",
+    "फूलों का विकास रुक जाना / Arrested flower development"
+   ],
+   "answer": 2,
+   "explanation": "केल में जंगली बंदगोभी की तुलना में थोड़ी बड़ी पत्तियाँ होती हैं, इसलिए इसका चयन बड़े पत्तों के लिए हुआ।\nKale has slightly larger leaves than wild cabbage, so it was selected for larger leaves."
+  },
+  {
+   "id": "C10SCI-09-178",
+   "q": "जंगली बंदगोभी से विभिन्न सब्जियाँ बनाने में किस प्रकार का चयन हुआ? / Which type of selection produced the different vegetables from wild cabbage?",
+   "options": [
+    "उपार्जित लक्षणों की वंशागति / Inheritance of acquired traits",
+    "प्राकृतिक चयन / Natural selection",
+    "आनुवंशिक विचलन / Genetic drift",
+    "कृत्रिम चयन / Artificial selection"
+   ],
+   "answer": 3,
+   "explanation": "किसानों ने अपनी पसंद के लक्षण वाले पौधे चुनकर प्रजनन कराया, इसलिए यह मानव द्वारा किया गया कृत्रिम चयन है।\nFarmers chose plants with desired traits and bred them, so this is artificial selection by humans."
+  },
+  {
+   "id": "C10SCI-09-179",
+   "q": "प्राकृतिक चयन में चयन का दबाव कौन बनाता है? / Who creates the selection pressure in natural selection?",
+   "options": [
+    "केवल किसान / Only farmers",
+    "पर्यावरण और उसकी परिस्थितियाँ / The environment and its conditions",
+    "केवल पशुपालक / Only animal breeders",
+    "केवल प्रयोगशाला वैज्ञानिक / Only laboratory scientists"
+   ],
+   "answer": 1,
+   "explanation": "प्राकृतिक चयन में पर्यावरण की परिस्थितियाँ तय करती हैं कि कौन-सी विभिन्नताएँ लाभदायक हैं और अधिक संतान छोड़ेंगी।\nIn natural selection, environmental conditions decide which variations are useful and leave more offspring."
+  },
+  {
+   "id": "C10SCI-09-180",
+   "q": "जाति-उद्भवन में बहुत लंबा समय क्यों लगता है? / Why does speciation take a very long time?",
+   "options": [
+    "एक ही पीढ़ी में सभी जीव नई जाति बन जाते हैं / All individuals become a new species in one generation",
+    "अनेक पीढ़ियों तक विभिन्नताओं के संचय और प्रजननात्मक पृथक्करण की आवश्यकता होती है / Many generations of accumulating variations and developing reproductive isolation are needed",
+    "जाति-उद्भवन में DNA की कोई भूमिका नहीं होती / DNA has no role in speciation",
+    "जाति-उद्भवन केवल प्रयोगशाला में होता है / Speciation occurs only in laboratories"
+   ],
+   "answer": 1,
+   "explanation": "नई जाति तब बनती है जब कई पीढ़ियों तक अलग-अलग विभिन्नताएँ जमा हों और अंततः दोनों समूह आपस में प्रजनन न कर सकें; इसमें लंबा समय लगता है।\nA new species forms after variations accumulate over many generations and the groups finally cannot interbreed; this takes a long time."
+  },
+  {
+   "id": "C10SCI-09-181",
+   "q": "जीवों का वर्गीकरण उनके विकासीय संबंधों को कैसे दर्शाता है? / How does classification of organisms reflect their evolutionary relationships?",
+   "options": [
+    "सभी जीव एक-दूसरे से समान दूरी पर होते हैं / All organisms are equally related to one another",
+    "आपस में अधिक समान लक्षण वाले जीव अधिक निकट संबंधी होते हैं / Organisms sharing more characteristics are more closely related",
+    "वर्गीकरण का विकास से कोई संबंध नहीं है / Classification has no relation to evolution",
+    "केवल रंग के आधार पर सभी संबंध तय होते हैं / All relationships are decided only by colour"
+   ],
+   "answer": 1,
+   "explanation": "जिन जीवों में अधिक समान लक्षण होते हैं, उनका सामान्य पूर्वज अधिक निकट काल में रहा होता है, इसलिए वर्गीकरण विकासीय संबंध दर्शाता है।\nOrganisms with more shared characteristics had a more recent common ancestor, so classification reflects evolutionary relationships."
+  },
+  {
+   "id": "C10SCI-09-182",
+   "q": "दो जातियों में समान लक्षणों की संख्या अधिक होने का क्या अर्थ है? / What does a greater number of shared characteristics between two species mean?",
+   "options": [
+    "वे विकासीय रूप से अधिक निकट संबंधी हैं / They are more closely related in evolutionary terms",
+    "वे विकासीय रूप से बिल्कुल असंबंधित हैं / They are completely unrelated in evolutionary terms",
+    "उनका कोई सामान्य पूर्वज नहीं है / They have no common ancestor",
+    "वे एक ही जीव हैं / They are the same individual"
+   ],
+   "answer": 0,
+   "explanation": "अधिक समान लक्षण सामान्यतः अधिक निकट साझा पूर्वज को दर्शाते हैं, जिससे दोनों जातियाँ विकासीय रूप से करीब मानी जाती हैं।\nMore shared characteristics generally indicate a more recent shared ancestor, so the two species are considered closer in evolution."
+  },
+  {
+   "id": "C10SCI-09-183",
+   "q": "समजात अंग किन्हें कहते हैं? / What are homologous organs?",
+   "options": [
+    "जो केवल पौधों में हों / Organs found only in plants",
+    "जिनकी संरचना भिन्न हो पर कार्य समान हो / Organs with different structures but the same function",
+    "जो पूरी तरह अनुपस्थित हों / Organs that are completely absent",
+    "जिनकी मूल संरचना समान हो पर कार्य भिन्न हों / Organs with the same basic structure but different functions"
+   ],
+   "answer": 3,
+   "explanation": "समजात अंगों में मूल संरचना और उत्पत्ति समान होती है, भले ही उनके कार्य भिन्न हों।\nHomologous organs have the same basic structure and origin even though their functions differ."
+  },
+  {
+   "id": "C10SCI-09-184",
+   "q": "मनुष्य का हाथ और कुत्ते का अग्रपाद किस प्रकार के अंग हैं? / The human arm and the forelimb of a dog are what type of organs?",
+   "options": [
+    "समवृत्ति अंग / Analogous organs",
+    "समजात अंग / Homologous organs",
+    "अवशेषी अंग / Vestigial organs",
+    "केवल पौधों के अंग / Plant organs only"
+   ],
+   "answer": 1,
+   "explanation": "मनुष्य के हाथ और कुत्ते के अग्रपाद में समान मूल अस्थि संरचना होती है, इसलिए ये समजात अंग हैं।\nThe human arm and dog forelimb share the same basic bone structure, so they are homologous organs."
+  },
+  {
+   "id": "C10SCI-09-185",
+   "q": "मनुष्य के हाथ और चमगादड़ के पंख को समजात क्यों माना जाता है? / Why are the human arm and bat wing considered homologous?",
+   "options": [
+    "दोनों का कार्य बिल्कुल समान है / Both have exactly the same function",
+    "दोनों की मूल अस्थि संरचना समान है, भले कार्य भिन्न हैं / Both have a similar basic bone structure, though their functions differ",
+    "दोनों में कोई अस्थि नहीं होती / Neither has bones",
+    "दोनों केवल हवा में चलते हैं / Both move only in air"
+   ],
+   "answer": 1,
+   "explanation": "हाथ पकड़ने का कार्य करता है और चमगादड़ का पंख उड़ता है, पर दोनों के अग्रपाद की मूल अस्थि योजना समान है; इसलिए ये समजात हैं।\nThe arm grasps and the bat wing flies, but both forelimbs share the same basic bone plan; so they are homologous."
+  },
+  {
+   "id": "C10SCI-09-186",
+   "q": "समजात अंग किस बात का प्रमाण देते हैं? / What do homologous organs provide evidence for?",
+   "options": [
+    "केवल समान वातावरण / Only a similar environment",
+    "साझा पूर्वज का पूर्ण अभाव / Complete absence of a common ancestor",
+    "साझा पूर्वज / Common ancestry",
+    "जीवों का अलैंगिक जनन / Asexual reproduction of organisms"
+   ],
+   "answer": 2,
+   "explanation": "भिन्न कार्य करने वाले अंगों में समान मूल संरचना उनके साझा पूर्वज से विकसित होने का संकेत देती है।\nA similar basic structure in organs with different functions indicates that they evolved from a common ancestor."
+  },
+  {
+   "id": "C10SCI-09-187",
+   "q": "समवृत्ति (अनुरूप) अंग किन्हें कहते हैं? / What are analogous organs?",
+   "options": [
+    "जो केवल जीवाश्म में मिलें / Organs found only in fossils",
+    "जिनकी मूल संरचना समान हो पर कार्य भिन्न हो / Organs with the same basic structure but different functions",
+    "जिनका कोई कार्य न हो / Organs with no function",
+    "जिनकी संरचना भिन्न हो पर कार्य समान हो / Organs with different structures but the same function"
+   ],
+   "answer": 3,
+   "explanation": "समवृत्ति अंगों की उत्पत्ति और संरचना भिन्न होती है, पर वे समान कार्य करते हैं।\nAnalogous organs differ in origin and structure but perform the same function."
+  },
+  {
+   "id": "C10SCI-09-188",
+   "q": "तितली के पंख और पक्षी के पंख किस प्रकार के अंग हैं? / The wings of a butterfly and the wings of a bird are what type of organs?",
+   "options": [
+    "समजात अंग / Homologous organs",
+    "समवृत्ति अंग / Analogous organs",
+    "अवशेषी अंग / Vestigial organs",
+    "जनन अंग / Reproductive organs"
+   ],
+   "answer": 1,
+   "explanation": "दोनों पंख उड़ने का समान कार्य करते हैं, पर तितली के पंख और पक्षी के पंख की संरचना व उत्पत्ति भिन्न है; इसलिए ये समवृत्ति हैं।\nBoth wings are used for flight, but a butterfly wing and a bird wing differ in structure and origin; so they are analogous."
+  },
+  {
+   "id": "C10SCI-09-189",
+   "q": "चमगादड़ और पक्षी के पंख समवृत्ति अंग क्यों हैं? / Why are the wings of a bat and a bird analogous organs?",
+   "options": [
+    "दोनों की अस्थि संरचना बिल्कुल समान है / Both have exactly the same bone structure",
+    "दोनों उड़ान के लिए हैं, पर उनकी संरचना और उत्पत्ति भिन्न है / Both are for flight, but their structure and origin differ",
+    "दोनों केवल चलने के लिए हैं / Both are used only for walking",
+    "दोनों का कोई कार्य नहीं है / Both have no function"
+   ],
+   "answer": 1,
+   "explanation": "चमगादड़ का पंख अंगुलियों के बीच त्वचा का झिल्ली है और पक्षी का पंख परों से बना है; कार्य समान पर उत्पत्ति भिन्न है, इसलिए ये समवृत्ति हैं।\nA bat wing is skin stretched between fingers and a bird wing is made of feathers; the function is similar but the origin differs, so they are analogous."
+  },
+  {
+   "id": "C10SCI-09-190",
+   "q": "ऑक्टोपस और स्तनधारी की आँखें किस प्रकार की होती हैं? / The eyes of an octopus and a mammal are what type of organs?",
+   "options": [
+    "अवशेषी अंग / Vestigial organs",
+    "समजात अंग / Homologous organs",
+    "समवृत्ति अंग / Analogous organs",
+    "पादप अंग / Plant organs"
+   ],
+   "answer": 2,
+   "explanation": "दोनों आँखों का कार्य देखना है, पर उनकी रचना भिन्न है और वे अलग-अलग विकासीय मार्गों से बनीं; इसलिए ये समवृत्ति अंग हैं।\nBoth eyes perform vision, but their structure differs and they evolved along separate paths; so they are analogous organs."
+  },
+  {
+   "id": "C10SCI-09-191",
+   "q": "शकरकंद और आलू किस प्रकार के अंग हैं? / Sweet potato and potato are what type of organs?",
+   "options": [
+    "लिंग अंग / Sex organs",
+    "समजात अंग / Homologous organs",
+    "अवशेषी अंग / Vestigial organs",
+    "समवृत्ति अंग / Analogous organs"
+   ],
+   "answer": 3,
+   "explanation": "दोनों भोजन संचय करते हैं, पर शकरकंद जड़ है और आलू तना; कार्य समान पर उत्पत्ति भिन्न होने से ये समवृत्ति अंग हैं।\nBoth store food, but sweet potato is a root and potato is a stem; similar function with different origin makes them analogous."
+  },
+  {
+   "id": "C10SCI-09-192",
+   "q": "निम्न में से कौन समजात अंगों का उदाहरण है? / Which of the following is an example of homologous organs?",
+   "options": [
+    "चमगादड़ और पक्षी के पंख / Wings of a bat and a bird",
+    "शकरकंद और आलू / Sweet potato and potato",
+    "आलू और घास के उपरिभूस्तारी / Potato and runners of grass",
+    "ऑक्टोपस और स्तनधारी की आँख / Eyes of an octopus and a mammal"
+   ],
+   "answer": 2,
+   "explanation": "आलू और घास की उपरिभूस्तारी दोनों तने के रूपांतरण हैं, इसलिए उनकी मूल उत्पत्ति समान और वे समजात अंग हैं।\nPotato and grass runners are both modified stems, so they share the same basic origin and are homologous."
+  },
+  {
+   "id": "C10SCI-09-193",
+   "q": "समजात अंग किस विकासीय प्रक्रिया को दर्शाते हैं? / Homologous organs indicate which evolutionary process?",
+   "options": [
+    "केवल कृत्रिम चयन / Only artificial selection",
+    "अभिसारी विकास / Convergent evolution",
+    "जाति-उत्पादन का पूर्ण अभाव / Complete absence of speciation",
+    "अपसारी विकास / Divergent evolution"
+   ],
+   "answer": 3,
+   "explanation": "एक साझा पूर्व संरचना से भिन्न-भिन्न कार्यों वाले अंगों का विकसित होना अपसारी विकास कहलाता है, जो समजात अंगों में दिखता है।\nDevelopment of different functions from a shared ancestral structure is divergent evolution, seen in homologous organs."
+  },
+  {
+   "id": "C10SCI-09-194",
+   "q": "समवृत्ति अंग किस विकासीय प्रक्रिया को दर्शाते हैं? / Analogous organs indicate which evolutionary process?",
+   "options": [
+    "केवल उपार्जित लक्षण / Only acquired traits",
+    "अपसारी विकास / Divergent evolution",
+    "अभिसारी विकास / Convergent evolution",
+    "जीवाश्म का पूर्ण अभाव / Complete absence of fossils"
+   ],
+   "answer": 2,
+   "explanation": "भिन्न पूर्वजों वाले जीवों में समान कार्य के लिए समान दिखने वाले अंगों का विकसित होना अभिसारी विकास कहलाता है।\nEvolution of similar-looking organs for the same function in organisms with different ancestors is convergent evolution."
+  },
+  {
+   "id": "C10SCI-09-195",
+   "q": "अवशेषी अंग किन्हें कहते हैं? / What are vestigial organs?",
+   "options": [
+    "जो केवल नए जीवों में बनते हैं / Organs that form only in new organisms",
+    "जो सदैव सबसे अधिक सक्रिय रहते हैं / Organs that always remain most active",
+    "जो पूर्वजों में उपयोगी थे, पर अब कम या बिना कार्य के रह गए हैं / Organs that were useful in ancestors but are now reduced or functionless",
+    "जो जीवाश्म में कभी नहीं मिले / Organs never found in fossils"
+   ],
+   "answer": 2,
+   "explanation": "अवशेषी अंग वे अवशेष हैं जो पूर्वजों में उपयोगी होते थे, पर वर्तमान जीवों में कम या बिना कार्य के रह गए हैं।\nVestigial organs are remnants that were useful in ancestors but are now reduced or functionless."
+  },
+  {
+   "id": "C10SCI-09-196",
+   "q": "मनुष्य में निम्न में से कौन अवशेषी अंग है? / Which of the following is a vestigial organ in human beings?",
+   "options": [
+    "वर्मीफॉर्म अपेंडिक्स / Vermiform appendix",
+    "हृदय / Heart",
+    "गुर्दा / Kidney",
+    "यकृत / Liver"
+   ],
+   "answer": 0,
+   "explanation": "मनुष्य में वर्मीफॉर्म अपेंडिक्स का शरीर के सामान्य पाचन में बहुत कम या कोई आवश्यक कार्य नहीं है, इसलिए इसे अवशेषी अंग माना जाता है।\nThe human vermiform appendix has little or no essential digestive function, so it is regarded as a vestigial organ."
+  },
+  {
+   "id": "C10SCI-09-197",
+   "q": "अवशेषी अंग जैव विकास का प्रमाण कैसे हैं? / How are vestigial organs evidence of evolution?",
+   "options": [
+    "वे दर्शाते हैं कि जीव किसी ऐसे पूर्वज से विकसित हुए जिनमें वे अंग कार्यशील थे / They show that the organism evolved from an ancestor in which those organs were functional",
+    "वे दर्शाते हैं कि जीव कभी बदलते नहीं / They show that organisms never change",
+    "वे दर्शाते हैं कि सभी जीव एक जैसे हैं / They show that all organisms are identical",
+    "वे दर्शाते हैं कि जीवाश्म नहीं बनते / They show that fossils do not form"
+   ],
+   "answer": 0,
+   "explanation": "अवशेषी अंग पूर्वजों की शरीर रचना के अवशेष हैं, इसलिए वे जीवों के विकास और साझा पूर्वजता का प्रमाण देते हैं।\nVestigial organs are remnants of ancestral body design, so they provide evidence of evolution and common ancestry."
+  },
+  {
+   "id": "C10SCI-09-198",
+   "q": "समवृत्ति अंग यह क्यों नहीं दर्शाते कि दो जातियाँ निकट संबंधी हैं? / Why do analogous organs not show that two species are closely related?",
+   "options": [
+    "उनकी समानता समान कार्य से आई है, साझा पूर्वज से नहीं / Their similarity comes from the same function, not from a common ancestor",
+    "उनकी संरचना सदैव समान होती है / Their structure is always identical",
+    "वे सदैव एक ही जाति के होते हैं / They always belong to the same species",
+    "उनमें DNA समान होता है / Their DNA is identical"
+   ],
+   "answer": 0,
+   "explanation": "समवृत्ति अंगों की समानता समान कार्य या वातावरण के कारण होती है; उनके पूर्वज अलग हो सकते हैं, इसलिए ये निकट संबंध नहीं दिखाते।\nSimilarity in analogous organs comes from the same function or environment; their ancestors may differ, so they do not show close relationship."
+  },
+  {
+   "id": "C10SCI-09-199",
+   "q": "समवृत्ति अंगों का विकास मुख्यतः किस कारण होता है? / Development of analogous organs is mainly due to what?",
+   "options": [
+    "अवशेषी अंगों का लोप / Loss of vestigial organs",
+    "एक ही पूर्वज से समान अंगों का विभाजन / Division of similar organs from one common ancestor",
+    "भिन्न पूर्वजों का समान कार्य या वातावरण के लिए अनुकूलन / Adaptation of different ancestors to a similar function or environment",
+    "गुणसूत्रों की संख्या का आधा होना / Halving of chromosome number"
+   ],
+   "answer": 2,
+   "explanation": "भिन्न पूर्वजों वाले जीव जब समान कार्य या वातावरण के लिए अनुकूलित होते हैं, तो उनमें समान दिखने वाले समवृत्ति अंग बन सकते हैं।\nWhen organisms with different ancestors adapt to a similar function or environment, they may develop similar-looking analogous organs."
+  },
+  {
+   "id": "C10SCI-09-200",
+   "q": "जीवाश्म किन्हें कहते हैं? / What are fossils?",
+   "options": [
+    "वर्तमान में जीवित सभी जीव / All organisms living at present",
+    "पुराने जीवों के सुरक्षित अवशेष या उनके छोड़े हुए चिह्न / Preserved remains or traces of ancient organisms",
+    "किसी जीव के केवल कोमल अंग / Only the soft organs of an organism",
+    "चट्टानों में उपस्थित केवल खनिज / Only minerals present in rocks"
+   ],
+   "answer": 1,
+   "explanation": "पुराने जीवों के शरीर के अवशेष, छाप या अन्य चिह्न जो चट्टानों आदि में सुरक्षित रह जाते हैं, जीवाश्म कहलाते हैं।\nPreserved remains, impressions or other traces of ancient organisms in rocks are called fossils."
+  },
+  {
+   "id": "C10SCI-09-201",
+   "q": "जीवाश्म सामान्यतः किस प्रकार की चट्टानों में पाए जाते हैं? / Fossils are generally found in which type of rocks?",
+   "options": [
+    "आग्नेय चट्टानों / Igneous rocks",
+    "अवसादी चट्टानों / Sedimentary rocks",
+    "केवल रूपांतरित चट्टानों / Only metamorphic rocks",
+    "केवल बर्फ में / Only in ice"
+   ],
+   "answer": 1,
+   "explanation": "जीवों के अवशेष सामान्यतः अवसादी चट्टानों की परतों में दबकर सुरक्षित रहते हैं, इसलिए जीवाश्म वहीं मिलते हैं।\nRemains of organisms are usually buried and preserved in layers of sedimentary rocks, where fossils are found."
+  },
+  {
+   "id": "C10SCI-09-202",
+   "q": "चट्टानों की निचली परतों में मिलने वाले जीवाश्म कैसे होते हैं? / Fossils found in deeper layers of rock are what?",
+   "options": [
+    "अधिक नए / Younger",
+    "अधिक पुराने / Older",
+    "सदैव आधुनिक / Always modern",
+    "जीवाश्म ही नहीं होते / Not fossils at all"
+   ],
+   "answer": 1,
+   "explanation": "अवसादी परतें नीचे से ऊपर बनती हैं, इसलिए गहरी परतों के जीवाश्म अधिक पुराने और ऊपरी परतों के अपेक्षाकृत नए होते हैं।\nSedimentary layers form from bottom to top, so fossils in deeper layers are older and those above are younger."
+  },
+  {
+   "id": "C10SCI-09-203",
+   "q": "जीवाश्मों की आयु अधिक सटीक रूप से किस विधि से ज्ञात की जा सकती है? / By which method can the age of fossils be found more accurately?",
+   "options": [
+    "केवल उनके भार से / Only by their weight",
+    "केवल उनके रंग से / Only by their colour",
+    "उनमें उपस्थित तत्वों के समस्थानिकों के अनुपात मापकर / By measuring the ratios of isotopes of elements present in them",
+    "केवल उनके नाम से / Only by their names"
+   ],
+   "answer": 2,
+   "explanation": "जीवाश्म में उपस्थित तत्वों के विभिन्न समस्थानिकों का अनुपात मापकर उसकी आयु का अधिक सटीक अनुमान लगाया जाता है।\nThe age of a fossil can be estimated more accurately by measuring the ratio of isotopes of elements present in it."
+  },
+  {
+   "id": "C10SCI-09-204",
+   "q": "आर्कियोप्टेरिक्स किन दो समूहों के बीच संयोजक कड़ी माना जाता है? / Archaeopteryx is considered a connecting link between which two groups?",
+   "options": [
+    "मछली और उभयचर / Fish and amphibians",
+    "सरीसृप और पक्षी / Reptiles and birds",
+    "स्तनधारी और पक्षी / Mammals and birds",
+    "पौधे और जंतु / Plants and animals"
+   ],
+   "answer": 1,
+   "explanation": "आर्कियोप्टेरिक्स में सरीसृप और पक्षी दोनों के लक्षण मिलते हैं, इसलिए इसे इन दो समूहों के बीच संयोजक कड़ी माना जाता है।\nArchaeopteryx shows features of both reptiles and birds, so it is considered a connecting link between these two groups."
+  },
+  {
+   "id": "C10SCI-09-205",
+   "q": "आर्कियोप्टेरिक्स में कौन-से लक्षण पाए जाते हैं? / Which features are found in Archaeopteryx?",
+   "options": [
+    "केवल पौधे जैसे पत्ते / Only plant-like leaves",
+    "केवल स्तनधारी जैसे बाल / Only mammal-like hair",
+    "केवल मछली जैसे शल्क / Only fish-like scales",
+    "पक्षी जैसे पंख और सरीसृप जैसे दाँत तथा पूँछ / Bird-like feathers and reptile-like teeth and tail"
+   ],
+   "answer": 3,
+   "explanation": "आर्कियोप्टेरिक्स में पक्षियों जैसे पंख होते थे, पर सरीसृपों जैसे दाँत और लंबी पूँछ भी थी; यह उसकी दोहरी समानता दर्शाता है।\nArchaeopteryx had bird-like feathers but also reptile-like teeth and a long tail, showing its dual similarity."
+  },
+  {
+   "id": "C10SCI-09-206",
+   "q": "भारत में डायनासोर की खोपड़ी का प्रसिद्ध जीवाश्म कहाँ मिला? / Where was the famous dinosaur skull fossil found in India?",
+   "options": [
+    "नर्मदा घाटी में / In the Narmada valley",
+    "गंगा के मैदान में / In the Gangetic plain",
+    "थार मरुस्थल में / In the Thar desert",
+    "केवल कश्मीर में / Only in Kashmir"
+   ],
+   "answer": 0,
+   "explanation": "नर्मदा घाटी में डायनासोर की खोपड़ी का जीवाश्म मिला है, जो भारत में जीवाश्मों के अध्ययन का महत्वपूर्ण प्रमाण है।\nA dinosaur skull fossil has been found in the Narmada valley, an important fossil find for study in India."
+  },
+  {
+   "id": "C10SCI-09-207",
+   "q": "जीवाश्म जैव विकास के किस प्रकार के प्रमाण हैं? / Fossils are what kind of evidence for evolution?",
+   "options": [
+    "विकास के विरुद्ध प्रमाण / Evidence against evolution",
+    "केवल काल्पनिक प्रमाण / Only imaginary evidence",
+    "प्रत्यक्ष प्रमाण / Direct evidence",
+    "केवल आनुवंशिकता के प्रमाण / Evidence only for heredity"
+   ],
+   "answer": 2,
+   "explanation": "जीवाश्म प्राचीन जीवों के सुरक्षित अवशेष हैं, इसलिए वे जैव विकास के प्रत्यक्ष प्रमाण माने जाते हैं।\nFossils are preserved remains of ancient organisms, so they are considered direct evidence of evolution."
+  },
+  {
+   "id": "C10SCI-09-208",
+   "q": "निम्न में से क्या जीवाश्म के रूप में सुरक्षित रह सकता है? / Which of the following can be preserved as a fossil?",
+   "options": [
+    "किसी जीव की केवल आवाज / Only the sound of an organism",
+    "कीचड़ में पड़े जीव के पैरों की छाप / Footprints of an organism in mud",
+    "किसी जीव की केवल गंध / Only the smell of an organism",
+    "किसी जीव का केवल तापमान / Only the temperature of an organism"
+   ],
+   "answer": 1,
+   "explanation": "जीव के पैरों की छाप या शरीर की छाप कीचड़ में बनकर कठोर हो जाती है और जीवाश्म के रूप में सुरक्षित रह सकती है।\nFootprints or body impressions made in mud can harden and be preserved as fossils."
+  },
+  {
+   "id": "C10SCI-09-209",
+   "q": "जटिल अंगों का विकास अचानक एक ही चरण में नहीं, बल्कि कैसे होता है? / Complex organs do not evolve all at once; how do they evolve?",
+   "options": [
+    "एक ही पीढ़ी में पूर्ण रूप से / Completely in one generation",
+    "कई छोटे चरणों में / In many small stages",
+    "बिना किसी परिवर्तन के / Without any change",
+    "केवल जीवाश्म में / Only in fossils"
+   ],
+   "answer": 1,
+   "explanation": "जटिल अंग कई पीढ़ियों तक छोटे-छोटे उपयोगी परिवर्तनों के जुड़ने से विकसित होते हैं, न कि एक ही बार में।\nComplex organs evolve through small useful changes added over many generations, not all at once."
+  },
+  {
+   "id": "C10SCI-09-210",
+   "q": "प्लैनेरिया में पाए जाने वाले सरल प्रकाशग्राही धब्बे किसका उदाहरण हैं? / The simple light-sensitive spots in Planaria are an example of what?",
+   "options": [
+    "जीवाश्म / A fossil",
+    "पूर्ण विकसित मानव आँख / A fully developed human eye",
+    "अवशेषी हृदय / A vestigial heart",
+    "आँख जैसे जटिल अंग के विकास का प्रारंभिक चरण / An early stage in the evolution of a complex eye-like organ"
+   ],
+   "answer": 3,
+   "explanation": "प्लैनेरिया के सरल धब्बे केवल प्रकाश का पता लगाते हैं; ये दिखाते हैं कि जटिल प्रकाशग्राही अंग सरल रूपों से चरणों में विकसित हो सकते हैं।\nPlanaria's simple spots only detect light; they show that complex light-sensing organs can evolve in stages from simpler forms."
+  },
+  {
+   "id": "C10SCI-09-211",
+   "q": "पक्षियों के पंखों का प्रारंभिक विकास किस कार्य के लिए हुआ माना जाता है? / The early evolution of feathers in birds is thought to have been for what function?",
+   "options": [
+    "भोजन पकाने के लिए / For cooking food",
+    "तैरने के लिए / For swimming",
+    "श्वसन के लिए / For breathing",
+    "गर्मी बचाने या ऊष्मारोधन के लिए / For insulation or keeping warm"
+   ],
+   "answer": 3,
+   "explanation": "पंख पहले ठंड में ऊष्मारोधन के लिए विकसित हुए होंगे और बाद में उड़ने में सहायक बने; यह अंगों के चरणबद्ध विकास का उदाहरण है।\nFeathers may first have evolved for insulation in cold and later helped in flight; this is an example of evolution of organs in stages."
+  },
+  {
+   "id": "C10SCI-09-212",
+   "q": "पंखों वाले डायनासोरों के जीवाश्म किस संबंध का संकेत देते हैं? / Fossils of feathered dinosaurs indicate which relationship?",
+   "options": [
+    "पक्षियों का कोई पूर्वज नहीं था / Birds had no ancestor",
+    "पक्षी और स्तनधारी एक ही जाति हैं / Birds and mammals are the same species",
+    "डायनासोर आज भी जीवित हैं / Dinosaurs are still alive today",
+    "पक्षी सरीसृपों से निकटता से संबंधित हैं / Birds are closely related to reptiles"
+   ],
+   "answer": 3,
+   "explanation": "पंखों वाले डायनासोर और पक्षियों की समानता दर्शाती है कि पक्षी सरीसृप वंश से निकटता से जुड़े हैं।\nFeathered dinosaurs and their similarity to birds show that birds are closely linked to the reptile line."
+  },
+  {
+   "id": "C10SCI-09-213",
+   "q": "आणविक विकासवाद (मॉलिक्यूलर फाइलोजेनी) में विकासीय संबंध किस आधार पर ज्ञात किए जाते हैं? / In molecular phylogeny, how are evolutionary relationships traced?",
+   "options": [
+    "केवल उनके रंग से / Only by their colour",
+    "केवल जीवों के भार से / Only by the weight of organisms",
+    "DNA और प्रोटीन की संरचना की तुलना से / By comparing DNA and protein sequences",
+    "केवल उनकी आयु से / Only by their age"
+   ],
+   "answer": 2,
+   "explanation": "विभिन्न जीवों के DNA और प्रोटीन के अनुक्रमों की तुलना करके उनके विकासीय संबंधों का पता लगाया जाता है।\nEvolutionary relationships are traced by comparing the sequences of DNA and proteins in different organisms."
+  },
+  {
+   "id": "C10SCI-09-214",
+   "q": "अगर दो जीव विकासीय रूप से अधिक दूर संबंधी हैं, तो उनके DNA में क्या अपेक्षित है? / If two organisms are more distantly related in evolution, what is expected in their DNA?",
+   "options": [
+    "कोई अंतर नहीं / No difference",
+    "अधिक अंतर / More differences",
+    "बिल्कुल समान DNA / Exactly the same DNA",
+    "DNA की जगह केवल RNA / Only RNA in place of DNA"
+   ],
+   "answer": 1,
+   "explanation": "DNA में परिवर्तन पीढ़ियों तक जमा होते हैं, इसलिए अधिक दूर संबंधी जीवों के DNA में अधिक अंतर मिलता है।\nDNA changes accumulate over generations, so more distantly related organisms show more differences in DNA."
+  },
+  {
+   "id": "C10SCI-09-215",
+   "q": "जे.बी.एस. हाल्डेन ने जीवन की उत्पत्ति के बारे में क्या सुझाया? / What did J.B.S. Haldane suggest about the origin of life?",
+   "options": [
+    "जीवन कभी उत्पन्न नहीं हुआ / Life never originated",
+    "जीवन सदैव पृथ्वी पर पहले से था / Life was always present on Earth",
+    "जीवन केवल अंतरिक्ष से आया / Life came only from space",
+    "जीवन सरल अजैविक अणुओं से विकसित हुआ / Life developed from simple inorganic molecules"
+   ],
+   "answer": 3,
+   "explanation": "हाल्डेन ने 1929 में सुझाया कि जीवन सरल अजैविक अणुओं से रासायनिक परिवर्तनों द्वारा विकसित हुआ होगा।\nIn 1929 Haldane suggested that life must have developed from simple inorganic molecules through chemical changes."
+  },
+  {
+   "id": "C10SCI-09-216",
+   "q": "मिलर और यूरे के 1953 के प्रयोग में बिजली की झलक द्वारा क्या बनाया गया? / In Miller and Urey's 1953 experiment, what was formed by electric sparks?",
+   "options": [
+    "केवल जल / Only water",
+    "पूर्ण विकसित मछली / A fully developed fish",
+    "केवल ऑक्सीजन गैस / Only oxygen gas",
+    "अमीनो अम्ल जैसे सरल कार्बन यौगिक / Simple carbon compounds such as amino acids"
+   ],
+   "answer": 3,
+   "explanation": "मिलर और यूरे ने प्रारंभिक पृथ्वी जैसा वातावरण बनाकर बिजली की झलक दी और कुछ दिनों में अमीनो अम्ल सहित सरल कार्बन यौगिक प्राप्त किए।\nMiller and Urey created an early-Earth-like atmosphere and passed electric sparks; within days they obtained simple carbon compounds including amino acids."
+  },
+  {
+   "id": "C10SCI-09-217",
+   "q": "जीवन की उत्पत्ति से पहले पृथ्वी के प्रारंभिक वातावरण में कौन-सी गैस मुख्यतः अनुपस्थित मानी जाती है? / Which gas is believed to have been mainly absent from Earth's early atmosphere before the origin of life?",
+   "options": [
+    "अमोनिया / Ammonia",
+    "मीथेन / Methane",
+    "ऑक्सीजन / Oxygen",
+    "जल वाष्प / Water vapour"
+   ],
+   "answer": 2,
+   "explanation": "प्रारंभिक पृथ्वी के वातावरण में मुख्यतः ऑक्सीजन नहीं थी; ऑक्सीजन बाद में प्रकाश संश्लेषण करने वाले जीवों के कारण बढ़ी।\nEarth's early atmosphere is believed to have lacked oxygen; oxygen increased later because of photosynthetic organisms."
+  },
+  {
+   "id": "C10SCI-09-218",
+   "q": "संतान में ऐसा लक्षण प्रकट होना जो जनकों में नहीं था, पर पूर्वजों में था, क्या कहलाता है? / The appearance in an offspring of a trait absent in the parents but present in ancestors is called what?",
+   "options": [
+    "एटाविज्म (पूर्वजगत लक्षण) / Atavism",
+    "उपार्जित लक्षण / Acquired trait",
+    "जाति-उद्भवन / Speciation",
+    "कृत्रिम चयन / Artificial selection"
+   ],
+   "answer": 0,
+   "explanation": "पूर्वजों का लक्षण जनकों में छिपे रहने के बाद संतान में फिर प्रकट होना एटाविज्म कहलाता है।\nReappearance of an ancestral trait in an offspring after being hidden in the parents is called atavism."
+  },
+  {
+   "id": "C10SCI-09-219",
+   "q": "जीन शब्द किस वैज्ञानिक ने दिया? / Which scientist introduced the term gene?",
+   "options": [
+    "जीन बैप्टिस्ट लैमार्क / Jean Baptiste Lamarck",
+    "चार्ल्स डार्विन / Charles Darwin",
+    "ग्रेगर मेंडल / Gregor Mendel",
+    "विल्हेम जोहानसन / Wilhelm Johannsen"
+   ],
+   "answer": 3,
+   "explanation": "मेंडल ने आनुवंशिक कारकों की कल्पना की थी; बाद में विल्हेम जोहानसन ने इन्हें जीन कहा।\nMendel proposed hereditary factors; later Wilhelm Johannsen called them genes."
+  },
+  {
+   "id": "C10SCI-09-220",
+   "q": "मानव का उद्भव स्थान किस महाद्वीप को माना जाता है? / Which continent is considered the place of origin of human beings?",
+   "options": [
+    "यूरोप / Europe",
+    "ऑस्ट्रेलिया / Australia",
+    "अफ्रीका / Africa",
+    "दक्षिण अमेरिका / South America"
+   ],
+   "answer": 2,
+   "explanation": "जीवाश्म और आनुवंशिक प्रमाण दर्शाते हैं कि आधुनिक मनुष्य का उद्भव अफ्रीका में हुआ और वहाँ से अन्य महाद्वीपों में फैला।\nFossil and genetic evidence shows that modern humans originated in Africa and spread to other continents."
+  },
+  {
+   "id": "C10SCI-09-221",
+   "q": "मनुष्य और चिंपैंजी आपस में किस प्रकार संबंधित हैं? / How are humans and chimpanzees related to each other?",
+   "options": [
+    "मनुष्य आधुनिक चिंपैंजी से सीधे विकसित हुआ / Humans evolved directly from modern chimpanzees",
+    "दोनों का एक साझा पूर्वज था / Both share a common ancestor",
+    "चिंपैंजी आधुनिक मनुष्य से सीधे विकसित हुआ / Chimpanzees evolved directly from modern humans",
+    "दोनों का कोई संबंध नहीं है / They are not related at all"
+   ],
+   "answer": 1,
+   "explanation": "मनुष्य और चिंपैंजी दोनों किसी प्राचीन साझा पूर्वज से अलग-अलग शाखाओं में विकसित हुए, इसलिए एक-दूसरे से सीधे वंशज नहीं हैं।\nHumans and chimpanzees evolved along separate branches from an ancient common ancestor, so neither is directly descended from the other."
+  },
+  {
+   "id": "C10SCI-09-222",
+   "q": "मानव विकास के बारे में निम्न में से कौन-सी गलत धारणा है? / Which of the following is a misconception about human evolution?",
+   "options": [
+    "मनुष्य का उद्भव अफ्रीका में हुआ / Humans originated in Africa",
+    "मनुष्य और चिंपैंजी का साझा पूर्वज था / Humans and chimpanzees shared a common ancestor",
+    "मनुष्य आधुनिक चिंपैंजी से सीधे विकसित हुआ / Humans evolved directly from modern chimpanzees",
+    "मनुष्य एक ही जाति होमो सेपियंस के हैं / All humans belong to the single species Homo sapiens"
+   ],
+   "answer": 2,
+   "explanation": "आधुनिक चिंपैंजी मनुष्य का पूर्वज नहीं, बल्कि दोनों की अलग-अलग शाखाएँ एक साझा पूर्वज से निकली हैं; इसलिए सीधे चिंपैंजी से मनुष्य बनने की धारणा गलत है।\nModern chimpanzees are not human ancestors; both lineages branched from a common ancestor, so the idea that humans evolved directly from chimpanzees is wrong."
+  },
+  {
+   "id": "C10SCI-09-223",
+   "q": "मनुष्य का निकटतम जीवित संबंधी निम्न में से कौन माना जाता है? / Which of the following is considered the closest living relative of human beings?",
+   "options": [
+    "चिंपैंजी / Chimpanzee",
+    "कुत्ता / Dog",
+    "मछली / Fish",
+    "जीवाणु / Bacterium"
+   ],
+   "answer": 0,
+   "explanation": "आनुवंशिक और शारीरिक समानताओं के कारण चिंपैंजी को मनुष्य का निकटतम जीवित संबंधी माना जाता है।\nBecause of genetic and bodily similarities, the chimpanzee is considered the closest living relative of humans."
+  },
+  {
+   "id": "C10SCI-09-224",
+   "q": "वर्तमान के सभी मनुष्य किस जाति से संबंधित हैं? / All present-day human beings belong to which species?",
+   "options": [
+    "होमो इरेक्टस / Homo erectus",
+    "होमो सेपियंस / Homo sapiens",
+    "पैन ट्रोग्लोडाइटिस / Pan troglodytes",
+    "होमो हैबिलिस / Homo habilis"
+   ],
+   "answer": 1,
+   "explanation": "संसार के सभी मनुष्य एक ही जैविक जाति होमो सेपियंस के सदस्य हैं और आपस में प्रजनन कर सकते हैं।\nAll human beings in the world belong to the single biological species Homo sapiens and can interbreed."
+  },
+  {
+   "id": "C10SCI-09-225",
+   "q": "मानव नस्लों के बारे में विज्ञान क्या कहता है? / What does science say about human races?",
+   "options": [
+    "प्रत्येक नस्ल एक अलग जैविक जाति है / Each race is a separate biological species",
+    "मानव नस्लों का कोई जैविक आधार नहीं है / There is no biological basis for human races",
+    "नस्लों में प्रजनन संभव नहीं है / Different races cannot interbreed",
+    "नस्लों का DNA पूरी तरह भिन्न होता है / Different races have completely different DNA"
+   ],
+   "answer": 1,
+   "explanation": "सभी मनुष्य एक ही जाति के हैं और मानव समूहों के बीच आनुवंशिक अंतर छोटे हैं, इसलिए अलग-अलग मानव नस्लों का कोई जैविक आधार नहीं है।\nAll humans belong to one species and genetic differences among human groups are small, so there is no biological basis for separate human races."
+  },
+  {
+   "id": "C10SCI-09-226",
+   "q": "दिखने में भिन्न मनुष्य भी एक ही जाति क्यों माने जाते हैं? / Why are human beings who look different still considered one species?",
+   "options": [
+    "उनका रंग सदैव समान होता है / Their colour is always the same",
+    "वे आपस में प्रजनन करके उपजाऊ संतान उत्पन्न कर सकते हैं / They can interbreed and produce fertile offspring",
+    "उनका भार समान होता है / Their weight is the same",
+    "वे एक ही गाँव में रहते हैं / They live in the same village"
+   ],
+   "answer": 1,
+   "explanation": "दिखावटी अंतरों के बावजूद सभी मनुष्य आपस में प्रजनन करके उपजाऊ संतान दे सकते हैं, इसलिए वे एक ही जाति होमो सेपियंस के हैं।\nDespite differences in appearance, all humans can interbreed and produce fertile offspring, so they belong to the one species Homo sapiens."
+  },
+  {
+   "id": "C10SCI-09-227",
+   "q": "आधुनिक मनुष्य के पूर्वज लगभग कितने समय पहले अफ्रीका से बाहर फैले? / About how long ago did ancestors of modern humans spread out of Africa?",
+   "options": [
+    "लगभग दो लाख वर्ष पहले / About two hundred thousand years ago",
+    "लगभग दो हज़ार वर्ष पहले / About two thousand years ago",
+    "लगभग दस वर्ष पहले / About ten years ago",
+    "लगभग दस लाख वर्ष पहले / About ten million years ago"
+   ],
+   "answer": 0,
+   "explanation": "अध्ययनों के अनुसार लगभग दो लाख वर्ष पहले हमारे कुछ पूर्वज अफ्रीका से बाहर निकले और धीरे-धीरे अन्य महाद्वीपों में फैल गए।\nStudies indicate that about two hundred thousand years ago some of our ancestors left Africa and gradually spread to other continents."
+  },
+  {
+   "id": "C10SCI-09-228",
+   "q": "मानव विकास को सीढ़ी के रूप में नहीं, बल्कि किस रूप में दर्शाया जाता है? / Human evolution is shown not as a ladder but as what?",
+   "options": [
+    "एक ही बिंदु के रूप में / As a single point",
+    "एक सीधी सरल रेखा के रूप में / As a single straight line",
+    "शाखाओं वाले वृक्ष के रूप में / As a branching tree",
+    "बिना किसी शाखा वाले वृत्त के रूप में / As a circle with no branches"
+   ],
+   "answer": 2,
+   "explanation": "मानव विकास में कई शाखाएँ बनीं और कई रूप विलुप्त हो गए, इसलिए इसे एक सीधी सीढ़ी के बजाय शाखाओं वाले वृक्ष से दर्शाया जाता है।\nHuman evolution produced many branches and several forms became extinct, so it is shown as a branching tree rather than a straight ladder."
+  },
+  {
+   "id": "C10SCI-09-229",
+   "q": "जैव विकास को प्रगति के समान क्यों नहीं मानना चाहिए? / Why should evolution not be equated with progress?",
+   "options": [
+    "विकास में कोई विविधता नहीं होती / Evolution produces no diversity",
+    "विकास केवल मनुष्यों में होता है / Evolution occurs only in humans",
+    "विकास से भिन्न जीव बने, पर अधिक जटिल होना सदैव बेहतर नहीं होता / Evolution produced diverse organisms, but greater complexity is not always better",
+    "विकास केवल आकार बढ़ाता है / Evolution only increases size"
+   ],
+   "answer": 2,
+   "explanation": "विकास का अर्थ विविधता और पर्यावरणीय चयन है; अधिक जटिल जीव सदैव अधिक उन्नत या श्रेष्ठ नहीं होते।\nEvolution means diversity shaped by environmental selection; more complex organisms are not always more advanced or superior."
+  },
+  {
+   "id": "C10SCI-09-230",
+   "q": "सरल जीवाणु आज भी गर्म झरनों और बर्फीले क्षेत्रों में जीवित रहते हैं। यह क्या दर्शाता है? / Simple bacteria still live in hot springs and icy regions. What does this show?",
+   "options": [
+    "जीवाणु विकसित नहीं होते / Bacteria do not evolve",
+    "सभी जटिल जीव विलुप्त हो गए हैं / All complex organisms have become extinct",
+    "सरल जीव भी सफल हो सकते हैं और विकास प्रगति नहीं है / Simple organisms can also be successful, and evolution is not progress",
+    "गर्म झरनों में केवल मनुष्य रहते हैं / Only humans live in hot springs"
+   ],
+   "answer": 2,
+   "explanation": "जीवाणु सरल होने पर भी कठोर वातावरण में सफल हैं; इसलिए विकास को सरल से जटिल की ओर एक प्रगति-सीढ़ी नहीं मानना चाहिए।\nBacteria are successful in harsh environments despite being simple, so evolution should not be seen as a ladder of progress from simple to complex."
+  },
+  {
+   "id": "C10SCI-09-231",
+   "q": "क्या अधिक जटिल शरीर रचना वाला जीव सदैव अधिक सफल होता है? / Is an organism with a more complex body design always more successful?",
+   "options": [
+    "नहीं, क्योंकि जटिल जीव जीवित नहीं रह सकते / No, because complex organisms cannot survive",
+    "हाँ, जटिलता ही सफलता की एकमात्र कसौटी है / Yes, complexity alone is the only measure of success",
+    "नहीं, सफलता पर्यावरण के अनुकूलन पर निर्भर करती है / No, success depends on adaptation to the environment",
+    "हाँ, सरल जीव सदैव नष्ट हो जाते हैं / Yes, simple organisms always die out"
+   ],
+   "answer": 2,
+   "explanation": "जीव की सफलता उसके पर्यावरण में जीवित रहने और प्रजनन करने पर निर्भर है, केवल शरीर की जटिलता पर नहीं।\nAn organism's success depends on surviving and reproducing in its environment, not only on body complexity."
+  },
+  {
+   "id": "C10SCI-09-232",
+   "q": "क्या मनुष्य को जैव विकास का सर्वोच्च शिखर माना जाता है? / Are human beings considered the pinnacle of evolution?",
+   "options": [
+    "हाँ, मनुष्य ही अंतिम जीव हैं / Yes, humans are the final organisms",
+    "नहीं, मनुष्य विकास की एक शाखा मात्र हैं / No, humans are only one branch of evolution",
+    "हाँ, अन्य सभी जीव नष्ट हो गए हैं / Yes, all other organisms have died out",
+    "नहीं, क्योंकि मनुष्य विकसित नहीं हुए / No, because humans did not evolve"
+   ],
+   "answer": 1,
+   "explanation": "मनुष्य विकास वृक्ष की एक शाखा हैं, उसका शिखर नहीं; अनेक सरल और जटिल जीव आज भी सफल हैं।\nHumans are one branch of the evolutionary tree, not its summit; many simple and complex organisms still thrive."
+  },
+  {
+   "id": "C10SCI-09-233",
+   "q": "जैव विकास की सबसे उपयुक्त व्याख्या क्या है? / What is the most suitable description of evolution?",
+   "options": [
+    "केवल शरीर के आकार का बड़ा होना / Only an increase in body size",
+    "सभी जीवों का एकसमान हो जाना / All organisms becoming identical",
+    "विविधता का उत्पन्न होना और पर्यावरणीय चयन द्वारा उसका आकार मिलना / Generation of diversity and its shaping by environmental selection",
+    "केवल एक पीढ़ी में नया जीव बनना / A new organism forming in one generation only"
+   ],
+   "answer": 2,
+   "explanation": "जैव विकास में विभिन्नताओं से विविधता बनती है और पर्यावरणीय चयन उस विविधता को दिशा देता है।\nIn evolution, variations produce diversity and environmental selection shapes that diversity."
+  },
+  {
+   "id": "C10SCI-09-234",
+   "q": "मानव विकास के अध्ययन में किन प्रमाणों का उपयोग होता है? / Which evidence is used to study human evolution?",
+   "options": [
+    "केवल पौधों की पत्तियाँ / Only plant leaves",
+    "केवल मौसम का तापमान / Only the temperature of the weather",
+    "केवल वर्तमान मनुष्यों के कपड़े / Only the clothes of present humans",
+    "जीवाश्म, औजार और आनुवंशिक अध्ययन / Fossils, tools and genetic studies"
+   ],
+   "answer": 3,
+   "explanation": "मानव विकास को समझने के लिए जीवाश्म, प्राचीन मानवों के औजार तथा DNA और अन्य आनुवंशिक प्रमाणों का अध्ययन किया जाता है।\nFossils, tools of ancient humans and DNA and other genetic evidence are studied to understand human evolution."
+  },
+  {
+   "id": "C10SCI-09-235",
+   "q": "मनुष्यों और अन्य वानरों के विकासीय संबंध को कौन-सा प्रमाण सबसे अधिक समर्थन देता है? / Which evidence best supports the evolutionary relationship of humans with other apes?",
+   "options": [
+    "DNA अनुक्रमों में समानताएँ / Similarities in DNA sequences",
+    "उनके रहने का स्थान / Their place of living",
+    "उनके भोजन की मात्रा / The amount of their food",
+    "उनकी आयु / Their age"
+   ],
+   "answer": 0,
+   "explanation": "मनुष्य और अन्य वानरों के DNA अनुक्रमों में अधिक समानता उनके निकट साझा पूर्वज का मजबूत प्रमाण है।\nGreater similarity in DNA sequences of humans and other apes is strong evidence of their close shared ancestor."
+  },
+  {
+   "id": "C10SCI-09-236",
+   "q": "विभिन्न मानव समूहों के बीच आनुवंशिक अंतर के बारे में कौन-सा कथन सही है? / Which statement about genetic differences among human groups is correct?",
+   "options": [
+    "मानव समूह भिन्न जातियाँ हैं / Human groups are different species",
+    "हर मानव समूह का DNA पूरी तरह अलग है / Every human group has completely different DNA",
+    "मानव समूहों में कोई DNA समानता नहीं है / Human groups have no DNA similarity",
+    "ये अंतर भिन्न जातियों के बीच के अंतरों की तुलना में बहुत छोटे हैं / These differences are much smaller than differences between species"
+   ],
+   "answer": 3,
+   "explanation": "सभी मनुष्य एक ही जाति होमो सेपियंस के हैं; मानव समूहों के बीच आनुवंशिक अंतर भिन्न जातियों के अंतर से बहुत कम है।\nAll humans belong to Homo sapiens; genetic differences among human groups are much smaller than differences between species."
+  },
+  {
+   "id": "C10SCI-09-237",
+   "q": "जीवाश्मों के अध्ययन को क्या कहते हैं? / The study of fossils is called what?",
+   "options": [
+    "पारिस्थितिकी / Ecology",
+    "आनुवंशिकी / Genetics",
+    "जीवाश्म विज्ञान / Palaeontology",
+    "कोशिका विज्ञान / Cytology"
+   ],
+   "answer": 2,
+   "explanation": "जीवाश्मों के रूप, आयु और वितरण का अध्ययन जीवाश्म विज्ञान या पैलियंटोलॉजी कहलाता है।\nThe study of the form, age and distribution of fossils is called palaeontology."
+  },
+  {
+   "id": "C10SCI-09-238",
+   "q": "मानव विकास को प्रभावित करने वाले प्रमुख कारक कौन-से हैं? / Which are the main factors that affect human evolution?",
+   "options": [
+    "विभिन्नता, प्राकृतिक चयन और पृथक्करण / Variation, natural selection and isolation",
+    "केवल भोजन का रंग / Only the colour of food",
+    "केवल कपड़ों का प्रकार / Only the type of clothes",
+    "केवल भाषा का परिवर्तन / Only change of language"
+   ],
+   "answer": 0,
+   "explanation": "जनसंख्या में विभिन्नताएँ, प्राकृतिक चयन और भौगोलिक या प्रजननात्मक पृथक्करण मिलकर मानव विकास को आकार देते हैं।\nVariation in populations, natural selection and geographical or reproductive isolation together shape human evolution."
+  },
+  {
+   "id": "C10SCI-09-239",
+   "q": "मानव में पूँछ के अवशेष के रूप में कौन-सी संरचना पाई जाती है? / Which structure is present in humans as a remnant of a tail?",
+   "options": [
+    "कंठ की अस्थि / Hyoid bone",
+    "कोक्सिक्स (पूँछ की हड्डी) / Coccyx (tail bone)",
+    "कॉलरबोन / Collarbone",
+    "घुटने की चक्की / Kneecap"
+   ],
+   "answer": 1,
+   "explanation": "मानव में कोक्सिक्स या पूँछ की हड्डी पूर्वजों की पूँछ का अवशेष है, जो साझा पूर्वजता और विकास का संकेत देती है।\nThe human coccyx or tail bone is a remnant of the ancestral tail, indicating common ancestry and evolution."
+  },
+  {
+   "id": "C10SCI-09-240",
+   "q": "प्राकृतिक चयन द्वारा जीवों के विकास के सिद्धांत को क्या कहा जाता है? / What is the theory of evolution of organisms by natural selection called?",
+   "options": [
+    "सूक्ष्म विकास / Microevolution",
+    "लामार्कवाद / Lamarckism",
+    "मेंडलवाद / Mendelism",
+    "डार्विनवाद / Darwinism"
+   ],
+   "answer": 3,
+   "explanation": "डार्विन ने प्राकृतिक चयन द्वारा जीवों के विकास को समझाया, इसलिए इस सिद्धांत को डार्विनवाद कहते हैं।\nDarwin explained the evolution of organisms by natural selection, so this theory is called Darwinism."
+  },
+  {
+   "id": "C10SCI-09-241",
+   "q": "मेंडल ने मटर में विपरीत लक्षणों के कितने युग्मों का अध्ययन किया? / How many pairs of contrasting traits in pea did Mendel study?",
+   "options": [
+    "5 युग्म / 5 pairs",
+    "3 युग्म / 3 pairs",
+    "7 युग्म / 7 pairs",
+    "9 युग्म / 9 pairs"
+   ],
+   "answer": 2,
+   "explanation": "मेंडल ने मटर में लंबाई, बीज के आकार और रंग जैसे सात विपरीत लक्षणों के युग्मों का अध्ययन किया।\nMendel studied seven pairs of contrasting traits in pea, such as height, seed shape and seed colour."
+  },
+  {
+   "id": "C10SCI-09-242",
+   "q": "मनुष्य में XX और XY गुणसूत्रों के जोड़े को क्या कहते हैं? / What are the XX and XY chromosome pairs in humans called?",
+   "options": [
+    "वृद्धि गुणसूत्र / Growth chromosomes",
+    "अलिंगसूत्र / Autosomes",
+    "कायिक गुणसूत्र / Somatic chromosomes",
+    "लिंग गुणसूत्र / Sex chromosomes"
+   ],
+   "answer": 3,
+   "explanation": "XX और XY लिंग का निर्धारण करते हैं, इसलिए इन्हें लिंग गुणसूत्र कहते हैं; शेष 22 जोड़े अलिंगसूत्र हैं।\nXX and XY determine sex and are called sex chromosomes; the remaining 22 pairs are autosomes."
+  },
+  {
+   "id": "C10SCI-09-243",
+   "q": "जीन किस पर स्थित होते हैं? / Genes are located on what?",
+   "options": [
+    "केवल राइबोसोम पर / Only on ribosomes",
+    "केवल कोशिका झिल्ली पर / Only on the cell membrane",
+    "गुणसूत्रों पर / Chromosomes",
+    "केवल कोशिका भित्ति पर / Only on the cell wall"
+   ],
+   "answer": 2,
+   "explanation": "जीन DNA के खंड हैं और DNA गुणसूत्रों में संगठित रहता है, इसलिए जीन गुणसूत्रों पर स्थित होते हैं।\nGenes are segments of DNA, and DNA is organised in chromosomes, so genes are located on chromosomes."
+  },
+  {
+   "id": "C10SCI-09-244",
+   "q": "डायनासोर किस जीव समूह के उदाहरण हैं? / Dinosaurs are examples of which group of organisms?",
+   "options": [
+    "सरीसृप / Reptiles",
+    "स्तनधारी / Mammals",
+    "पक्षी / Birds",
+    "उभयचर / Amphibians"
+   ],
+   "answer": 0,
+   "explanation": "डायनासोर सरीसृप समूह के प्राचीन जीव थे; कुछ डायनासोरों में पंख भी मिले हैं, जो पक्षियों से उनके संबंध को दर्शाते हैं।\nDinosaurs were ancient reptiles; some dinosaurs had feathers, showing their link to birds."
+  },
+  {
+   "id": "C10SCI-09-245",
+   "q": "मनुष्य में निम्न में से कौन-सी संरचना अभी भी उपयोगी है और अवशेषी नहीं मानी जाती? / Which of the following human structures is still useful and is not considered vestigial?",
+   "options": [
+    "बाहरी कान / External ear",
+    "अर्धचंद्रक झिल्ली / Nictitating membrane",
+    "वर्मीफॉर्म अपेंडिक्स / Vermiform appendix",
+    "कान की पेशियाँ / Ear muscles"
+   ],
+   "answer": 0,
+   "explanation": "बाहरी कान ध्वनि सुनने में काम आता है, इसलिए वह अवशेषी नहीं है; अर्धचंद्रक झिल्ली, अपेंडिक्स और कान की पेशियाँ अवशेषी मानी जाती हैं।\nThe external ear helps in hearing, so it is not vestigial; the nictitating membrane, appendix and ear muscles are regarded as vestigial."
+  },
+  {
+   "id": "C10SCI-09-246",
+   "q": "एक लंबे मटर पौधे (बैंगनी फूल) का संकरण बौने पौधे (सफेद फूल) से कराया गया। सभी संतानों में बैंगनी फूल थे, पर लगभग आधे पौधे बौने थे। लंबे जनक का जीनप्ररूप क्या था? / A tall pea plant with violet flowers was crossed with a short plant with white flowers. All progeny had violet flowers, but about half were short. What was the genotype of the tall parent?",
+   "options": [
+    "TTWW / TTWW",
+    "TtWW / TtWW",
+    "TTww / TTww",
+    "TtWw / TtWw"
+   ],
+   "answer": 1,
+   "explanation": "सभी संतान बैंगनी होने का अर्थ है कि जनक में W की दोनों प्रतियाँ थीं (WW); लगभग आधे बौने होने का अर्थ है कि लंबे जनक में एक t प्रति थी (Tt)। इसलिए जीनप्ररूप TtWW है।\nAll violet progeny mean the parent had two W copies (WW); about half short progeny mean the tall parent carried one t (Tt). So the genotype is TtWW."
+  },
+  {
+   "id": "C10SCI-09-247",
+   "q": "विकासीय दृष्टिकोण से मनुष्य में सबसे अधिक समानता किससे है? / In evolutionary terms, a human being has the most in common with which of the following?",
+   "options": [
+    "मकड़ी से / A spider",
+    "चिंपैंजी से / A chimpanzee",
+    "दूसरे मनुष्य (किसी भी देश का) से / Another human being (from any country)",
+    "जीवाणु से / A bacterium"
+   ],
+   "answer": 2,
+   "explanation": "सभी मनुष्य एक ही जाति होमो सेपियंस के हैं, इसलिए किसी भी देश का मनुष्य चिंपैंजी या अन्य जीवों की तुलना में आपस में अधिक समान होता है।\nAll humans belong to the same species Homo sapiens, so any human from any country is more similar to another human than to a chimpanzee or other organisms."
+  },
+  {
+   "id": "C10SCI-09-248",
+   "q": "जीवन की उत्पत्ति सबसे पहले किस वातावरण में हुई मानी जाती है? / In which environment is life believed to have originated first?",
+   "options": [
+    "अग्नि में / In fire",
+    "स्थल पर / On land",
+    "वायु में / In air",
+    "जल में / In water"
+   ],
+   "answer": 3,
+   "explanation": "प्राचीन महासागरों और जीवन की उत्पत्ति से जुड़े प्रमाण बताते हैं कि जीवन सबसे पहले जल में उत्पन्न हुआ; प्रारंभिक जीव सरल और एककोशिकीय रहे होंगे।\nAncient oceans and evidence about the origin of life indicate that life arose first in water; early organisms were likely simple and unicellular."
+  }
+ ]
+}

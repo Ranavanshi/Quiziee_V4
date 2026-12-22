@@ -1,0 +1,2659 @@
+{
+ "chapter": 13,
+ "chapterName": "विद्युत धारा का चुम्बकीय प्रभाव / Magnetic Effects of Electric Current",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "C10SCI-13-001",
+   "q": "विद्युत धारा और चुम्बकत्व के बीच संबंध की खोज किसने की? / Who discovered the relation between electric current and magnetism?",
+   "options": [
+    "न्यूटन ने / Newton",
+    "फैराडे ने / Faraday",
+    "एम्पियर ने / Ampere",
+    "ओस्टेड ने / Oersted"
+   ],
+   "answer": 3,
+   "explanation": "1820 में ओस्टेड ने विद्युत धारा का चुम्बकीय प्रभाव खोजा।\nIn 1820, Oersted discovered the magnetic effect of electric current."
+  },
+  {
+   "id": "C10SCI-13-002",
+   "q": "विद्युत धारा का चुम्बकीय प्रभाव किस बात को दर्शाता है? / What does the magnetic effect of electric current show?",
+   "options": [
+    "विद्युत धारा प्रकाश उत्पन्न करती है / Electric current produces light",
+    "विद्युत धारा ऊष्मा उत्पन्न करती है / Electric current produces heat",
+    "विद्युत धारा चुम्बकीय क्षेत्र उत्पन्न करती है / Electric current produces a magnetic field",
+    "विद्युत धारा ध्वनि उत्पन्न करती है / Electric current produces sound"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत धारा प्रवाहित होने पर चालक के चारों ओर चुम्बकीय क्षेत्र बनता है।\nWhen current flows, a magnetic field is produced around the conductor."
+  },
+  {
+   "id": "C10SCI-13-003",
+   "q": "चुम्बकीय क्षेत्र का वर्णन किससे किया जाता है? / How is a magnetic field described?",
+   "options": [
+    "ऊष्मा रेखाओं द्वारा / By heat lines",
+    "विद्युत रेखाओं द्वारा / By electric lines",
+    "बल रेखाओं द्वारा / By force lines",
+    "चुम्बकीय क्षेत्र रेखाओं द्वारा / By magnetic field lines"
+   ],
+   "answer": 3,
+   "explanation": "चुम्बकीय क्षेत्र को काल्पनिक चुम्बकीय क्षेत्र रेखाओं द्वारा दर्शाया जाता है।\nA magnetic field is represented by imaginary magnetic field lines."
+  },
+  {
+   "id": "C10SCI-13-004",
+   "q": "चुम्बकीय क्षेत्र रेखाएँ कहाँ से निकलती हैं? / Where do magnetic field lines emerge from?",
+   "options": [
+    "उत्तर ध्रुव से / From the north pole",
+    "दक्षिण ध्रुव से / From the south pole",
+    "मध्य से / From the middle",
+    "दोनों ध्रुवों से / From both poles"
+   ],
+   "answer": 0,
+   "explanation": "चुम्बकीय क्षेत्र रेखाएँ उत्तर ध्रुव से निकलती हैं और दक्षिण ध्रुव पर समाप्त होती हैं।\nMagnetic field lines emerge from the north pole and end at the south pole."
+  },
+  {
+   "id": "C10SCI-13-005",
+   "q": "चुम्बकीय क्षेत्र रेखाएँ आपस में क्यों नहीं मिलती? / Why do magnetic field lines not intersect?",
+   "options": [
+    "एक बिंदु पर दो दिशाएँ नहीं हो सकती / Two directions cannot exist at one point",
+    "वे बहुत कमजोर होती हैं / They are too weak",
+    "वे टूट जाती हैं / They break",
+    "वे समाप्त हो जाती हैं / They end"
+   ],
+   "answer": 0,
+   "explanation": "एक बिंदु पर चुम्बकीय क्षेत्र की एक ही दिशा हो सकती है, इसलिए रेखाएँ नहीं मिलती।\nAt a point there can be only one direction of the magnetic field, so lines cannot intersect."
+  },
+  {
+   "id": "C10SCI-13-006",
+   "q": "चुम्बकीय क्षेत्र रेखाओं की घनत्व किससे संबंधित है? / What does the density of magnetic field lines relate to?",
+   "options": [
+    "क्षेत्र की तीव्रता से / With the strength of the field",
+    "धारा की दिशा से / With the direction of current",
+    "ताप से / With temperature",
+    "द्रव्यमान से / With mass"
+   ],
+   "answer": 0,
+   "explanation": "जितनी अधिक रेखाएँ एक बिंदु से गुजरती हैं, क्षेत्र उतना तीव्र होता है।\nThe more field lines through a point, the stronger the field."
+  },
+  {
+   "id": "C10SCI-13-007",
+   "q": "सीधे लंबे धारावाही तार के चारों ओर चुम्बकीय क्षेत्र रेखाएँ कैसी होती हैं? / What shape are field lines around a long straight current-carrying wire?",
+   "options": [
+    "संकेंद्री वृत्त / Concentric circles",
+    "सीधी रेखाएँ / Straight lines",
+    "अण्डाकार / Elliptical",
+    "वर्गाकार / Square"
+   ],
+   "answer": 0,
+   "explanation": "धारावाही तार के चारों ओर चुम्बकीय क्षेत्र रेखाएँ संकेंद्री वृत्त होती हैं।\nAround a current-carrying wire, field lines are concentric circles."
+  },
+  {
+   "id": "C10SCI-13-008",
+   "q": "धारावाही तार के चारों ओर चुम्बकीय क्षेत्र की दिशा किस नियम से ज्ञात की जाती है? / Which rule gives the direction of the field around a current-carrying wire?",
+   "options": [
+    "लेंज का नियम / Lenz's law",
+    "फ्लेमिंग का वाम-हस्त नियम / Fleming's left-hand rule",
+    "ओम का नियम / Ohm's law",
+    "दक्षिण-हस्त अंगूठा नियम / Right-hand thumb rule"
+   ],
+   "answer": 3,
+   "explanation": "दक्षिण-हस्त अंगूठा नियम से धारा और क्षेत्र की दिशा ज्ञात होती है।\nThe right-hand thumb rule relates current direction to field direction."
+  },
+  {
+   "id": "C10SCI-13-009",
+   "q": "दक्षिण-हस्त अंगूठा नियम में अंगूठा क्या दर्शाता है? / In the right-hand thumb rule, what does the thumb show?",
+   "options": [
+    "वेग की दिशा / Direction of velocity",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field",
+    "बल की दिशा / Direction of force",
+    "विद्युत धारा की दिशा / Direction of current"
+   ],
+   "answer": 3,
+   "explanation": "दक्षिण-हस्त नियम में अंगूठा धारा की दिशा दर्शाता है।\nIn the right-hand thumb rule, the thumb points along the current."
+  },
+  {
+   "id": "C10SCI-13-010",
+   "q": "दक्षिण-हस्त अंगूठा नियम में बाकी उंगलियाँ क्या दर्शाती हैं? / In the right-hand thumb rule, what do the other fingers show?",
+   "options": [
+    "विभवांतर की दिशा / Direction of potential difference",
+    "विद्युत धारा की दिशा / Direction of current",
+    "बल की दिशा / Direction of force",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field"
+   ],
+   "answer": 3,
+   "explanation": "बाकी उंगलियाँ चुम्बकीय क्षेत्र रेखाओं की दिशा दर्शाती हैं।\nThe other fingers curl along the magnetic field lines."
+  },
+  {
+   "id": "C10SCI-13-011",
+   "q": "परिनालिका (सोलेनॉइड) क्या होता है? / What is a solenoid?",
+   "options": [
+    "सीधा तार / A straight wire",
+    "सिलेंडर आकार में लिपटा तार का कुंडल / A coil of wire wound in a cylinder",
+    "एक छड़ चुम्बक / A bar magnet",
+    "एक बैटरी / A battery"
+   ],
+   "answer": 1,
+   "explanation": "परिनालिका इन्सुलेटेड तार के कई चक्करों का सिलेंडर आकार में लिपटा कुंडल है।\nA solenoid is many turns of insulated wire wound in a cylinder."
+  },
+  {
+   "id": "C10SCI-13-012",
+   "q": "परिनालिका के भीतर चुम्बकीय क्षेत्र कैसा होता है? / What is the magnetic field inside a solenoid?",
+   "options": [
+    "केवल सिरे पर / Only at the ends",
+    "शून्य / Zero",
+    "बहुत कमजोर / Very weak",
+    "समान और एकसमान / Uniform and same everywhere"
+   ],
+   "answer": 3,
+   "explanation": "लंबी परिनालिका के भीतर चुम्बकीय क्षेत्र एकसमान और मजबूत होता है।\nInside a long solenoid the magnetic field is uniform and strong."
+  },
+  {
+   "id": "C10SCI-13-013",
+   "q": "परिनालिका के बाहर चुम्बकीय क्षेत्र कैसा होता है? / What is the field outside a solenoid?",
+   "options": [
+    "छड़ चुम्बक जैसा / Like a bar magnet",
+    "शून्य / Zero",
+    "बहुत मजबूत / Very strong",
+    "केवल भीतर जैसा / Same as inside"
+   ],
+   "answer": 0,
+   "explanation": "परिनालिका का बाहरी क्षेत्र छड़ चुम्बक जैसा होता है।\nThe external field of a solenoid resembles that of a bar magnet."
+  },
+  {
+   "id": "C10SCI-13-014",
+   "q": "परिनालिका के किस सिरे को उत्तर ध्रुव माना जाता है? / Which end of a solenoid is the north pole?",
+   "options": [
+    "दोनों सिरे / Both ends",
+    "जिस ओर रेखाएँ समाप्त होती हैं / Where lines end",
+    "जिस ओर चुम्बकीय रेखाएँ निकलती हैं / Where field lines emerge",
+    "कोई नहीं / None"
+   ],
+   "answer": 2,
+   "explanation": "जिस सिरे से चुम्बकीय रेखाएँ निकलती हैं, वह उत्तर ध्रुव होता है।\nThe end from which field lines emerge is the north pole."
+  },
+  {
+   "id": "C10SCI-13-015",
+   "q": "विद्युत चुम्बक किससे बनता है? / What is an electromagnet made of?",
+   "options": [
+    "पीतल का छड़ / Brass core",
+    "इस्पात का छड़ / Steel core",
+    "ताँबे का छड़ / Copper core",
+    "नरम लोहे का छड़ और कुंडली / Soft iron core and coil"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत चुम्बक में नरम लोहे का छड़ होता है जिस पर तार लिपटा होता है।\nAn electromagnet has a soft iron core with wire wound around it."
+  },
+  {
+   "id": "C10SCI-13-016",
+   "q": "विद्युत चुम्बक का चुम्बकत्व कब समाप्त हो जाता है? / When does an electromagnet lose its magnetism?",
+   "options": [
+    "जब धारा बढ़े / When current increases",
+    "जब धारा बंद हो / When current stops",
+    "जब ताप बढ़े / When temperature rises",
+    "कभी नहीं / Never"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत चुम्बक में चुम्बकत्व धारा पर निर्भर है; धारा बंद होने पर समाप्त हो जाता है।\nAn electromagnet's magnetism depends on current; it stops when current stops."
+  },
+  {
+   "id": "C10SCI-13-017",
+   "q": "स्थायी चुम्बक बनाने के लिए किस सामग्री का उपयोग होता है? / What material is used to make permanent magnets?",
+   "options": [
+    "नरम लोहा / Soft iron",
+    "इस्पात / Steel",
+    "ताँबा / Copper",
+    "पीतल / Brass"
+   ],
+   "answer": 1,
+   "explanation": "स्थायी चुम्बक इस्पात से बनाए जाते हैं क्योंकि वह चुम्बकत्व धारण करता है।\nPermanent magnets are made of steel because it retains magnetism."
+  },
+  {
+   "id": "C10SCI-13-018",
+   "q": "अस्थायी चुम्बक बनाने के लिए किस सामग्री का उपयोग होता है? / What material is used for temporary magnets?",
+   "options": [
+    "चाँदी / Silver",
+    "इस्पात / Steel",
+    "ताँबा / Copper",
+    "नरम लोहा / Soft iron"
+   ],
+   "answer": 3,
+   "explanation": "अस्थायी चुम्बक नरम लोहे से बनाए जाते हैं।\nTemporary magnets are made of soft iron."
+  },
+  {
+   "id": "C10SCI-13-019",
+   "q": "चुम्बकीय क्षेत्र की तीव्रता का SI मात्रक क्या है? / What is the SI unit of magnetic field strength?",
+   "options": [
+    "एम्पियर / Ampere",
+    "गौस / Gauss",
+    "वेबर / Weber",
+    "टेसला / Tesla"
+   ],
+   "answer": 3,
+   "explanation": "चुम्बकीय क्षेत्र की तीव्रता का SI मात्रक टेसला है।\nThe SI unit of magnetic field strength is the tesla."
+  },
+  {
+   "id": "C10SCI-13-020",
+   "q": "1 टेसला किसके बराबर होता है? / 1 tesla is equal to what?",
+   "options": [
+    "1 वोल्ट/मीटर / 1 V/m",
+    "1 न्यूटन/मीटर / 1 N/m",
+    "1 जूल/मीटर / 1 J/m",
+    "1 न्यूटन/(ऐम्पियर·मीटर) / 1 N/(A·m)"
+   ],
+   "answer": 3,
+   "explanation": "1 टेसला = 1 न्यूटन/(ऐम्पियर·मीटर)।\n1 tesla = 1 newton per ampere-metre."
+  },
+  {
+   "id": "C10SCI-13-021",
+   "q": "फ्लेमिंग का वाम-हस्त नियम किसके लिए उपयोग होता है? / What is Fleming's left-hand rule used for?",
+   "options": [
+    "धारा की दिशा / Direction of current",
+    "धारावाही चालक पर बल की दिशा / Direction of force on a current-carrying conductor",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field",
+    "प्रतिरोध का मान / Value of resistance"
+   ],
+   "answer": 1,
+   "explanation": "फ्लेमिंग का वाम-हस्त नियम चुम्बकीय क्षेत्र में धारावाही चालक पर बल की दिशा बताता है।\nFleming's left-hand rule gives the direction of force on a current-carrying conductor in a magnetic field."
+  },
+  {
+   "id": "C10SCI-13-022",
+   "q": "फ्लेमिंग का वाम-हस्त नियम में अंगूठा क्या दर्शाता है? / In Fleming's left-hand rule, what does the thumb show?",
+   "options": [
+    "विभवांतर की दिशा / Direction of potential difference",
+    "धारा की दिशा / Direction of current",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field",
+    "बल (गति) की दिशा / Direction of force (motion)"
+   ],
+   "answer": 3,
+   "explanation": "वाम-हस्त नियम में अंगूठा बल या गति की दिशा दर्शाता है।\nIn the left-hand rule, the thumb shows the direction of force or motion."
+  },
+  {
+   "id": "C10SCI-13-023",
+   "q": "फ्लेमिंग का वाम-हस्त नियम में तर्जनी (पहली उंगली) क्या दर्शाती है? / In Fleming's left-hand rule, what does the forefinger show?",
+   "options": [
+    "वेग की दिशा / Direction of velocity",
+    "धारा की दिशा / Direction of current",
+    "बल की दिशा / Direction of force",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field"
+   ],
+   "answer": 3,
+   "explanation": "तर्जनी चुम्बकीय क्षेत्र (उत्तर से दक्षिण) की दिशा दर्शाती है।\nThe forefinger points in the direction of the magnetic field (north to south)."
+  },
+  {
+   "id": "C10SCI-13-024",
+   "q": "फ्लेमिंग का वाम-हस्त नियम में मध्यमा (बीच वाली उंगली) क्या दर्शाती है? / In Fleming's left-hand rule, what does the middle finger show?",
+   "options": [
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field",
+    "धारा की दिशा / Direction of current",
+    "बल की दिशा / Direction of force",
+    "विभवांतर की दिशा / Direction of potential difference"
+   ],
+   "answer": 1,
+   "explanation": "मध्यमा धारा की दिशा (धनात्मक से ऋणात्मक) दर्शाती है।\nThe middle finger points in the direction of current (positive to negative)."
+  },
+  {
+   "id": "C10SCI-13-025",
+   "q": "चुम्बकीय क्षेत्र में धारावाही चालक पर बल कब अधिकतम होता है? / When is the force on a current-carrying conductor in a magnetic field maximum?",
+   "options": [
+    "जब धारा क्षेत्र के समांतर हो / When current is parallel to field",
+    "जब धारा क्षेत्र के लंबवत हो / When current is perpendicular to field",
+    "जब धारा शून्य हो / When current is zero",
+    "जब क्षेत्र शून्य हो / When field is zero"
+   ],
+   "answer": 1,
+   "explanation": "जब धारा चुम्बकीय क्षेत्र के लंबवत हो, तब बल अधिकतम (F = BIL) होता है।\nForce is maximum (F = BIL) when current is perpendicular to the field."
+  },
+  {
+   "id": "C10SCI-13-026",
+   "q": "चुम्बकीय क्षेत्र में धारावाही चालक पर बल कब शून्य होता है? / When is the force on a current-carrying conductor in a magnetic field zero?",
+   "options": [
+    "जब धारा क्षेत्र के समांतर हो / When current is parallel to field",
+    "जब धारा लंबवत हो / When current is perpendicular",
+    "जब धारा बहुत बड़ी हो / When current is very large",
+    "जब तार मोटा हो / When wire is thick"
+   ],
+   "answer": 0,
+   "explanation": "जब धारा चुम्बकीय क्षेत्र के समांतर हो, तो बल शून्य होता है।\nForce is zero when current is parallel to the magnetic field."
+  },
+  {
+   "id": "C10SCI-13-027",
+   "q": "विद्युत मोटर का सिद्धांत किस पर आधारित है? / What is the principle of an electric motor?",
+   "options": [
+    "ओम का नियम / Ohm's law",
+    "विद्युत चुम्बकीय प्रेरण / Electromagnetic induction",
+    "धारावाही चालक पर चुम्बकीय बल / Magnetic force on a current-carrying conductor",
+    "जूल का नियम / Joule's law"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत मोटर चुम्बकीय क्षेत्र में धारावाही चालक पर लगने वाले बल पर आधारित है।\nAn electric motor works on the force on a current-carrying conductor in a magnetic field."
+  },
+  {
+   "id": "C10SCI-13-028",
+   "q": "विद्युत मोटर किस ऊर्जा को किस ऊर्जा में बदलता है? / What energy conversion does an electric motor do?",
+   "options": [
+    "विद्युत ऊर्जा को यांत्रिक ऊर्जा में / Electrical to mechanical energy",
+    "यांत्रिक ऊर्जा को विद्युत ऊर्जा में / Mechanical to electrical energy",
+    "ऊष्मीय ऊर्जा को विद्युत ऊर्जा में / Thermal to electrical energy",
+    "रासायनिक ऊर्जा को विद्युत ऊर्जा में / Chemical to electrical energy"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत मोटर विद्युत ऊर्जा को यांत्रिक (गतिज) ऊर्जा में बदलता है।\nAn electric motor converts electrical energy into mechanical energy."
+  },
+  {
+   "id": "C10SCI-13-029",
+   "q": "विद्युत मोटर में आमेचर क्या होता है? / What is the armature in an electric motor?",
+   "options": [
+    "बैटरी / Battery",
+    "स्थायी चुम्बक / Permanent magnet",
+    "चुम्बकीय क्षेत्र में घूमने वाला कुंडल / Coil that rotates in magnetic field",
+    "स्विच / Switch"
+   ],
+   "answer": 2,
+   "explanation": "आमेचर वह कुंडल है जो चुम्बकीय क्षेत्र में घूमता है।\nThe armature is the coil that rotates in the magnetic field."
+  },
+  {
+   "id": "C10SCI-13-030",
+   "q": "विद्युत मोटर में विभक्त वलय (कम्युटेटर) का काम क्या है? / What is the function of the commutator in a motor?",
+   "options": [
+    "प्रतिरोध बढ़ाना / To increase resistance",
+    "धारा बढ़ाना / To increase current",
+    "धारा की दिशा बदलना / To reverse current direction",
+    "वोल्टता बढ़ाना / To increase voltage"
+   ],
+   "answer": 2,
+   "explanation": "विभक्त वलय प्रत्येक आधे चक्कर पर आमेचर में धारा की दिशा बदलता है।\nThe commutator reverses current direction in the armature every half turn."
+  },
+  {
+   "id": "C10SCI-13-031",
+   "q": "विद्युत मोटर में ब्रश का काम क्या है? / What is the function of brushes in a motor?",
+   "options": [
+    "आमेचर से धारा लेना-देना / To supply/take current from armature",
+    "चुम्बक बनाना / To make magnet",
+    "प्रतिरोध बढ़ाना / To increase resistance",
+    "ताप घटाना / To reduce heat"
+   ],
+   "answer": 0,
+   "explanation": "ब्रश आमेचर और बाहरी परिपथ के बीच धारा का संपर्क बनाते हैं।\nBrushes maintain electrical contact between armature and external circuit."
+  },
+  {
+   "id": "C10SCI-13-032",
+   "q": "विद्युत मोटर किस प्रकार की धारा पर चल सकता है? / On what type of current can an electric motor run?",
+   "options": [
+    "केवल प्रत्यावर्ती / Only AC",
+    "केवल दिष्ट / Only DC",
+    "दिष्ट और प्रत्यावर्ती दोनों / Both DC and AC",
+    "किसी पर नहीं / None"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत मोटर दिष्ट और प्रत्यावर्ती दोनों धारा पर चल सकता है।\nAn electric motor can run on both DC and AC."
+  },
+  {
+   "id": "C10SCI-13-033",
+   "q": "विद्युत मोटर का उपयोग कहाँ होता है? / Where is an electric motor used?",
+   "options": [
+    "केवल रेडियो में / Only in radios",
+    "केवल बल्ब में / Only in bulbs",
+    "केवल हीटर में / Only in heaters",
+    "पंखा, पंप, ट्रेन आदि में / In fans, pumps, trains etc."
+   ],
+   "answer": 3,
+   "explanation": "विद्युत मोटर पंखा, पंप, ट्रेन, मिक्सर आदि में उपयोग होता है।\nElectric motors are used in fans, pumps, trains, mixers etc."
+  },
+  {
+   "id": "C10SCI-13-034",
+   "q": "विद्युत चुम्बकीय प्रेरण किसे कहते हैं? / What is electromagnetic induction?",
+   "options": [
+    "ऊष्मा से धारा बनाना / Making current from heat",
+    "धारा से चुम्बक बनाना / Making magnet from current",
+    "चुम्बक और कुंडली की सापेक्ष गति से धारा उत्पन्न होना / Current produced by relative motion of magnet and coil",
+    "प्रकाश से धारा बनाना / Making current from light"
+   ],
+   "answer": 2,
+   "explanation": "जब कुंडली और चुम्बक के बीच सापेक्ष गति हो, तो कुंडली में धारा प्रेरित होती है।\nWhen there is relative motion between a coil and a magnet, current is induced in the coil."
+  },
+  {
+   "id": "C10SCI-13-035",
+   "q": "विद्युत चुम्बकीय प्रेरण की खोज किसने की? / Who discovered electromagnetic induction?",
+   "options": [
+    "ओस्टेड ने / Oersted",
+    "फैराडे ने / Faraday",
+    "एम्पियर ने / Ampere",
+    "मैक्सवेल ने / Maxwell"
+   ],
+   "answer": 1,
+   "explanation": "फैराडे ने 1831 में विद्युत चुम्बकीय प्रेरण की खोज की।\nFaraday discovered electromagnetic induction in 1831."
+  },
+  {
+   "id": "C10SCI-13-036",
+   "q": "विद्युत चुम्बकीय प्रेरण का मूल सिद्धांत क्या है? / What is the basic principle of electromagnetic induction?",
+   "options": [
+    "द्रव्यमान का परिवर्तन / Change in mass",
+    "धारा का परिवर्तन / Change in current",
+    "ताप का परिवर्तन / Change in temperature",
+    "चुम्बकीय फ्लक्स का परिवर्तन / Change in magnetic flux"
+   ],
+   "answer": 3,
+   "explanation": "जब कुंडली से गुजरने वाला चुम्बकीय फ्लक्स बदलता है, तो धारा प्रेरित होती है।\nWhen magnetic flux through a coil changes, current is induced."
+  },
+  {
+   "id": "C10SCI-13-037",
+   "q": "लेंज का नियम क्या बताता है? / What does Lenz's law state?",
+   "options": [
+    "प्रेरित धारा बदलाव का विरोध करती है / Induced current opposes the change",
+    "प्रेरित धारा बदलाव को बढ़ाती है / Induced current increases the change",
+    "प्रेरित धारा हमेशा शून्य होती है / Induced current is always zero",
+    "प्रेरित धारा दिशा-हीन होती है / Induced current has no direction"
+   ],
+   "answer": 0,
+   "explanation": "लेंज का नियम: प्रेरित धारा उस कारण का विरोध करती है जिससे वह उत्पन्न हुई।\nLenz's law: induced current opposes the cause that produced it."
+  },
+  {
+   "id": "C10SCI-13-038",
+   "q": "प्रेरित धारा की दिशा किस नियम से ज्ञात होती है? / Which rule gives the direction of induced current?",
+   "options": [
+    "दक्षिण-हस्त अंगूठा नियम / Right-hand thumb rule",
+    "फ्लेमिंग का वाम-हस्त नियम / Fleming's left-hand rule",
+    "फ्लेमिंग का दक्षिण-हस्त नियम / Fleming's right-hand rule",
+    "ओम का नियम / Ohm's law"
+   ],
+   "answer": 2,
+   "explanation": "प्रेरित धारा की दिशा फ्लेमिंग के दक्षिण-हस्त नियम से ज्ञात होती है।\nThe direction of induced current is given by Fleming's right-hand rule."
+  },
+  {
+   "id": "C10SCI-13-039",
+   "q": "फ्लेमिंग का दक्षिण-हस्त नियम में अंगूठा क्या दर्शाता है? / In Fleming's right-hand rule, what does the thumb show?",
+   "options": [
+    "गति (चालक/क्षेत्र) की दिशा / Direction of motion",
+    "धारा की दिशा / Direction of current",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field",
+    "बल की दिशा / Direction of force"
+   ],
+   "answer": 0,
+   "explanation": "दक्षिण-हस्त नियम में अंगूठा गति (चालक या क्षेत्र) की दिशा दर्शाता है।\nIn the right-hand rule, the thumb shows the direction of motion."
+  },
+  {
+   "id": "C10SCI-13-040",
+   "q": "फ्लेमिंग का दक्षिण-हस्त नियम में तर्जनी क्या दर्शाती है? / In Fleming's right-hand rule, what does the forefinger show?",
+   "options": [
+    "गति की दिशा / Direction of motion",
+    "धारा की दिशा / Direction of current",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field",
+    "बल की दिशा / Direction of force"
+   ],
+   "answer": 2,
+   "explanation": "तर्जनी चुम्बकीय क्षेत्र की दिशा दर्शाती है।\nThe forefinger points along the magnetic field."
+  },
+  {
+   "id": "C10SCI-13-041",
+   "q": "घरेलू विद्युत परिपथ में कितने तार होते हैं? / How many wires are there in a domestic circuit?",
+   "options": [
+    "तीन / Three",
+    "दो / Two",
+    "चार / Four",
+    "एक / One"
+   ],
+   "answer": 0,
+   "explanation": "घरेलू परिपथ में तीन तार होते हैं: जीवित (लाल), उदासीन (काला), अर्थ (हरा)।\nA domestic circuit has three wires: live (red), neutral (black), earth (green)."
+  },
+  {
+   "id": "C10SCI-13-042",
+   "q": "घरेलू वायरिंग में जीवित (लाइव) तार का रंग क्या होता है? / What is the color of the live wire in domestic wiring?",
+   "options": [
+    "काला / Black",
+    "लाल / Red",
+    "हरा / Green",
+    "पीला / Yellow"
+   ],
+   "answer": 1,
+   "explanation": "जीवित तार लाल रंग का होता है।\nThe live wire is red."
+  },
+  {
+   "id": "C10SCI-13-043",
+   "q": "घरेलू वायरिंग में उदासीन (न्यूट्रल) तार का रंग क्या होता है? / What is the color of the neutral wire in domestic wiring?",
+   "options": [
+    "लाल / Red",
+    "काला / Black",
+    "हरा / Green",
+    "पीला / Yellow"
+   ],
+   "answer": 1,
+   "explanation": "उदासीन तार काला रंग का होता है।\nThe neutral wire is black."
+  },
+  {
+   "id": "C10SCI-13-044",
+   "q": "घरेलू वायरिंग में अर्थ (अर्थिंग) तार का रंग क्या होता है? / What is the color of the earth wire in domestic wiring?",
+   "options": [
+    "हरा / Green",
+    "लाल / Red",
+    "काला / Black",
+    "पीला / Yellow"
+   ],
+   "answer": 0,
+   "explanation": "अर्थ तार हरा रंग का होता है।\nThe earth wire is green."
+  },
+  {
+   "id": "C10SCI-13-045",
+   "q": "स्विच किस तार में लगाया जाता है? / In which wire is a switch connected?",
+   "options": [
+    "जीवित (लाइव) तार में / In the live wire",
+    "उदासीन तार में / In the neutral wire",
+    "अर्थ तार में / In the earth wire",
+    "किसी भी तार में / In any wire"
+   ],
+   "answer": 0,
+   "explanation": "स्विच जीवित तार में लगाया जाता है ताकि बंद होने पर उपकरण में धारा न पहुँचे।\nThe switch is connected in the live wire so that no current reaches the appliance when off."
+  },
+  {
+   "id": "C10SCI-13-046",
+   "q": "विद्युत फ्यूज किस प्रभाव पर आधारित है? / What effect is an electric fuse based on?",
+   "options": [
+    "धारा का प्रकाश प्रभाव / Light effect of current",
+    "धारा का चुम्बकीय प्रभाव / Magnetic effect of current",
+    "धारा का रासायनिक प्रभाव / Chemical effect of current",
+    "धारा का ऊष्मीय प्रभाव / Heating effect of current"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत फ्यूज धारा के ऊष्मीय प्रभाव पर आधारित है।\nAn electric fuse is based on the heating effect of current."
+  },
+  {
+   "id": "C10SCI-13-047",
+   "q": "विद्युत फ्यूज का उपयोग क्या है? / What is the use of an electric fuse?",
+   "options": [
+    "धारा बढ़ाना / To increase current",
+    "अतिभारण और लघुपथन से सुरक्षा / Protection from overload and short circuit",
+    "वोल्टता बढ़ाना / To increase voltage",
+    "प्रतिरोध घटाना / To reduce resistance"
+   ],
+   "answer": 1,
+   "explanation": "फ्यूज अतिभारण और लघुपथन के समय परिपथ तोड़कर सुरक्षा देता है।\nA fuse breaks the circuit during overload or short circuit to protect it."
+  },
+  {
+   "id": "C10SCI-13-048",
+   "q": "विद्युत फ्यूज में किस मिश्रधातु का तार उपयोग होता है? / What alloy wire is used in an electric fuse?",
+   "options": [
+    "पीतल और कांसा / Brass and bronze",
+    "ताँबा और चाँदी / Copper and silver",
+    "लोहा और निकल / Iron and nickel",
+    "टिन और सीसा / Tin and lead"
+   ],
+   "answer": 3,
+   "explanation": "फ्यूज तार टिन और सीसा का मिश्रधातु होता है जिसका गलनांक कम होता है।\nFuse wire is an alloy of tin and lead with a low melting point."
+  },
+  {
+   "id": "C10SCI-13-049",
+   "q": "लघुपथन (शॉर्ट सर्किट) क्या है? / What is a short circuit?",
+   "options": [
+    "बैटरी खत्म होना / Battery exhausted",
+    "परिपथ खुला रहना / Circuit remaining open",
+    "स्विच बंद होना / Switch being off",
+    "जीवित और उदासीन तार का सीधा संपर्क / Direct contact of live and neutral wires"
+   ],
+   "answer": 3,
+   "explanation": "जब जीवित और उदासीन तार आपस में मिल जाते हैं, तो लघुपथन होता है।\nWhen live and neutral wires come into direct contact, a short circuit occurs."
+  },
+  {
+   "id": "C10SCI-13-050",
+   "q": "लघुपथन के समय परिपथ में धारा का मान कैसा होता है? / What happens to current during a short circuit?",
+   "options": [
+    "शून्य हो जाता है / Becomes zero",
+    "बहुत कम हो जाता है / Decreases",
+    "अपरिवर्तित रहता है / Remains unchanged",
+    "बहुत अधिक बढ़ जाता है / Increases enormously"
+   ],
+   "answer": 3,
+   "explanation": "लघुपथन में प्रतिरोध बहुत कम हो जाता है, इसलिए धारा बहुत अधिक बढ़ जाती है।\nIn a short circuit, resistance becomes very small, so current increases enormously."
+  },
+  {
+   "id": "C10SCI-13-051",
+   "q": "अतिभारण (ओवरलोडिंग) क्या है? / What is overloading?",
+   "options": [
+    "परिपथ खुला रहना / Circuit open",
+    "परिपथ में अधिक उपकरण जोड़ना / Connecting too many appliances",
+    "स्विच बंद होना / Switch off",
+    "बैटरी नया होना / New battery"
+   ],
+   "answer": 1,
+   "explanation": "जब परिपथ में अधिक उपकरण जोड़े जाते हैं और धारा सुरक्षित मान से अधिक हो जाती है, तो अतिभारण होता है।\nWhen too many appliances are connected and current exceeds safe value, overloading occurs."
+  },
+  {
+   "id": "C10SCI-13-052",
+   "q": "अर्थिंग (भू-संपर्क) का उद्देश्य क्या है? / What is the purpose of earthing?",
+   "options": [
+    "धारा बढ़ाना / To increase current",
+    "विद्युत झटके से सुरक्षा / Protection from electric shock",
+    "वोल्टता बढ़ाना / To increase voltage",
+    "प्रतिरोध बढ़ाना / To increase resistance"
+   ],
+   "answer": 1,
+   "explanation": "अर्थिंग उपकरण के धातु आवरण को भूमि से जोड़ता है ताकि लीकेज धारा भूमि में चली जाए।\nEarthing connects the metal body to ground so leakage current flows to earth."
+  },
+  {
+   "id": "C10SCI-13-053",
+   "q": "MCB (मिनिएचर सर्किट ब्रेकर) का उपयोग क्या है? / What is the use of an MCB?",
+   "options": [
+    "प्रतिरोध घटाना / To reduce resistance",
+    "धारा बढ़ाना / To increase current",
+    "वोल्टता बढ़ाना / To increase voltage",
+    "फ्यूज का आधुनिक विकल्प / Modern alternative to fuse"
+   ],
+   "answer": 3,
+   "explanation": "MCB फ्यूज का आधुनिक विकल्प है जो अतिभारण/लघुपथन पर स्वतः बंद हो जाता है और फिर से चालू किया जा सकता है।\nMCB is a modern fuse alternative that trips automatically and can be reset."
+  },
+  {
+   "id": "C10SCI-13-054",
+   "q": "घरेलू परिपथ में उपकरण कैसे जुड़े होते हैं? / How are appliances connected in a domestic circuit?",
+   "options": [
+    "श्रेणीक्रम (सीरीज) / In series",
+    "समांतर (पैरेलल) / In parallel",
+    "मिश्रित / Mixed",
+    "बिना जोड़ / Without connection"
+   ],
+   "answer": 1,
+   "explanation": "घरेलू उपकरण समांतर क्रम में जुड़े होते हैं ताकि प्रत्येक को पूरा वोल्टता मिले।\nDomestic appliances are connected in parallel so each gets full voltage."
+  },
+  {
+   "id": "C10SCI-13-055",
+   "q": "घरेलू परिपथ में उपकरण समांतर क्यों जुड़े होते हैं? / Why are appliances connected in parallel at home?",
+   "options": [
+    "प्रतिरोध बढ़े / To increase resistance",
+    "धारा बढ़े / To increase current",
+    "प्रत्येक को पूरा वोल्टता मिले और स्वतंत्र रूप से चलें / Each gets full voltage and works independently",
+    "ताप बढ़े / To increase heat"
+   ],
+   "answer": 2,
+   "explanation": "समांतर संयोजन में प्रत्येक उपकरण को पूरा वोल्टता मिलता है और एक बंद होने पर दूसरा चलता रहता है।\nIn parallel, each appliance gets full voltage and works independently."
+  },
+  {
+   "id": "C10SCI-13-056",
+   "q": "विद्युत फ्यूज जोड़ा जाता है: / Where is an electric fuse connected?",
+   "options": [
+    "अर्थ तार में / In the earth wire",
+    "उदासीन तार में / In the neutral wire",
+    "जीवित तार में / In the live wire",
+    "उपकरण के बाद / After the appliance"
+   ],
+   "answer": 2,
+   "explanation": "फ्यूज जीवित तार में लगाया जाता है।\nThe fuse is connected in the live wire."
+  },
+  {
+   "id": "C10SCI-13-057",
+   "q": "प्रत्यावर्ती धारा (AC) का उपयोग घरों में क्यों होता है? / Why is AC used in homes?",
+   "options": [
+    "यह केवल बैटरी से मिलती है / It comes only from batteries",
+    "इसे बनाना मुश्किल है / It is hard to produce",
+    "इसका वोल्टता बदला नहीं जा सकता / Its voltage cannot be changed",
+    "इसे लंबी दूरी तक आसानी से भेजा जा सकता है / It can be transmitted over long distances easily"
+   ],
+   "answer": 3,
+   "explanation": "AC का वोल्टता ट्रांसफार्मर द्वारा बदला जा सकता है, इसलिए लंबी दूरी तक भेजना आसान है।\nAC voltage can be changed by transformers, making long-distance transmission easy."
+  },
+  {
+   "id": "C10SCI-13-058",
+   "q": "बिजली घंटी (इलेक्ट्रिक बेल) किस प्रभाव पर काम करती है? / What effect does an electric bell work on?",
+   "options": [
+    "धारा का प्रकाश प्रभाव / Light effect of current",
+    "धारा का ऊष्मीय प्रभाव / Heating effect of current",
+    "धारा का रासायनिक प्रभाव / Chemical effect of current",
+    "धारा का चुम्बकीय प्रभाव / Magnetic effect of current"
+   ],
+   "answer": 3,
+   "explanation": "इलेक्ट्रिक बेल विद्युत चुम्बक के चुम्बकीय प्रभाव पर काम करती है।\nAn electric bell works on the magnetic effect of current (electromagnet)."
+  },
+  {
+   "id": "C10SCI-13-059",
+   "q": "विद्युत चुम्बक (इलेक्ट्रोमैग्नेट) का उपयोग कहाँ होता है? / Where is an electromagnet used?",
+   "options": [
+    "इलेक्ट्रिक बेल, रिले, क्रेन आदि में / In electric bells, relays, cranes etc.",
+    "केवल बल्ब में / Only in bulbs",
+    "केवल हीटर में / Only in heaters",
+    "केवल बैटरी में / Only in batteries"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत चुम्बक इलेक्ट्रिक बेल, रिले, क्रेन, चुम्बकीय लिफ्टिंग आदि में उपयोग होता है।\nElectromagnets are used in electric bells, relays, cranes, magnetic lifting etc."
+  },
+  {
+   "id": "C10SCI-13-060",
+   "q": "विद्युत चुम्बक की शक्ति किस पर निर्भर करती है? / What does the strength of an electromagnet depend on?",
+   "options": [
+    "केवल तार का रंग / Only wire color",
+    "धारा, चक्करों की संख्या और कोर / Current, number of turns and core",
+    "केवल तार की लंबाई / Only wire length",
+    "केवल ताप / Only temperature"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत चुम्बक की शक्ति धारा, चक्करों की संख्या और कोर सामग्री पर निर्भर है।\nElectromagnet strength depends on current, number of turns and core material."
+  },
+  {
+   "id": "C10SCI-13-061",
+   "q": "पश्चिम की ओर प्रक्षेपित धनावेशित कण (अल्फा-कण) चुम्बकीय क्षेत्र द्वारा उत्तर की ओर विक्षेपित होता है। चुम्बकीय क्षेत्र की दिशा क्या है? / A positively charged particle projected west is deflected north by a magnetic field. What is the field direction?",
+   "options": [
+    "पूर्व / East",
+    "अधोमुखी / Downwards",
+    "उपरिमुखी / Upwards",
+    "दक्षिण / South"
+   ],
+   "answer": 2,
+   "explanation": "फ्लेमिंग के वाम-हस्त नियम से चुम्बकीय क्षेत्र की दिशा उपरिमुखी होती है।\nBy Fleming's left-hand rule, the field direction is upwards."
+  },
+  {
+   "id": "C10SCI-13-062",
+   "q": "किस युक्ति में विभक्त वलय दिक् परिवर्तन का कार्य करता है? / In which device does a split ring act as a commutator?",
+   "options": [
+    "वोल्टमीटर / Voltmeter",
+    "विद्युत जनित्र / Electric generator",
+    "गैल्वेनोमीटर / Galvanometer",
+    "विद्युत मोटर / Electric motor"
+   ],
+   "answer": 3,
+   "explanation": "विभक्त वलय विद्युत मोटर में दिक् परिवर्तन (कम्युटेटर) का कार्य करता है।\nThe split ring acts as a commutator in an electric motor."
+  },
+  {
+   "id": "C10SCI-13-063",
+   "q": "किसी विद्युत धारावाही सीधी लंबी परिनालिका के भीतर चुम्बकीय क्षेत्र: / What is the magnetic field inside a long straight solenoid?",
+   "options": [
+    "सभी बिंदुओं पर समान / Same at all points",
+    "शून्य / Zero",
+    "सिरे की ओर बढ़ता है / Increases towards ends",
+    "सिरे की ओर घटता है / Decreases towards ends"
+   ],
+   "answer": 0,
+   "explanation": "लंबी परिनालिका के भीतर चुम्बकीय क्षेत्र सभी बिंदुओं पर समान होता है।\nInside a long solenoid the field is the same at all points."
+  },
+  {
+   "id": "C10SCI-13-064",
+   "q": "लघुपथन के समय परिपथ में विद्युत धारा: / What is the current in the circuit during a short circuit?",
+   "options": [
+    "शून्य हो जाता है / Becomes zero",
+    "बहुत कम हो जाता है / Decreases",
+    "अपरिवर्तित रहता है / Unchanged",
+    "बहुत अधिक बढ़ जाता है / Increases enormously"
+   ],
+   "answer": 3,
+   "explanation": "लघुपथन में प्रतिरोध बहुत कम हो जाता है, इसलिए धारा बहुत अधिक बढ़ जाती है।\nIn a short circuit, resistance is very small, so current rises enormously."
+  },
+  {
+   "id": "C10SCI-13-065",
+   "q": "ताँबे की तार की एक आयताकार कुंडली चुम्बकीय क्षेत्र में घूर्णी गति कर रही है। प्रेरित धारा की दिशा में कितने परिभ्रमण के पश्चात परिवर्तन होता है? / A rectangular coil rotating in a magnetic field: after how many rotations does induced current direction change?",
+   "options": [
+    "दो / Two",
+    "एक / One",
+    "आधे / Half",
+    "चौथाई / Quarter"
+   ],
+   "answer": 2,
+   "explanation": "प्रेरित धारा की दिशा प्रति आधे चक्कर में बदलती है।\nThe induced current direction changes every half rotation."
+  },
+  {
+   "id": "C10SCI-13-066",
+   "q": "छड़ चुम्बक के अंदर चुम्बकीय क्षेत्र रेखाओं की दिशा क्या होती है? / What is the direction of field lines inside a bar magnet?",
+   "options": [
+    "उत्तर ध्रुव से दक्षिण ध्रुव / From north to south pole",
+    "दक्षिण ध्रुव से उत्तर ध्रुव / From south to north pole",
+    "पश्चिम से पूर्व / From west to east",
+    "ऊपर से नीचे / From up to down"
+   ],
+   "answer": 1,
+   "explanation": "छड़ चुम्बक के अंदर चुम्बकीय रेखाएँ दक्षिण ध्रुव से उत्तर ध्रुव की ओर जाती हैं।\nInside a bar magnet, field lines go from south to north pole."
+  },
+  {
+   "id": "C10SCI-13-067",
+   "q": "विद्युत जनित्र का सिद्धांत आधारित है: / The principle of an electric generator is based on:",
+   "options": [
+    "विद्युत चुम्बकीय प्रेरण / Electromagnetic induction",
+    "धारा का ऊष्मीय प्रभाव / Heating effect of current",
+    "प्रेरित चुम्बकत्व / Induced magnetism",
+    "प्रेरित विद्युत / Induced electricity"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत जनित्र विद्युत चुम्बकीय प्रेरण पर आधारित है।\nAn electric generator is based on electromagnetic induction."
+  },
+  {
+   "id": "C10SCI-13-068",
+   "q": "विद्युत इस्त्री विद्युत धारा के किस प्रभाव पर कार्य करती है? / An electric iron works on which effect of electric current?",
+   "options": [
+    "ऊष्मीय प्रभाव / Heating effect",
+    "चुम्बकीय प्रभाव / Magnetic effect",
+    "रासायनिक प्रभाव / Chemical effect",
+    "प्रकाश प्रभाव / Light effect"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत इस्त्री में धारा के ऊष्मीय प्रभाव से ताप पैदा होता है।\nAn electric iron produces heat by the heating effect of electric current."
+  },
+  {
+   "id": "C10SCI-13-069",
+   "q": "डायनेमो से किस प्रकार की धारा प्राप्त होती है? / What type of current is obtained from a dynamo?",
+   "options": [
+    "केवल प्रत्यावर्ती / Only AC",
+    "केवल दिष्ट / Only DC",
+    "दोनों धाराएँ / Both currents",
+    "कोई नहीं / None"
+   ],
+   "answer": 2,
+   "explanation": "डायनेमो से दिष्ट और प्रत्यावर्ती दोनों प्रकार की धारा प्राप्त हो सकती है (डिज़ाइन पर निर्भर)।\nA dynamo can produce both DC and AC depending on design."
+  },
+  {
+   "id": "C10SCI-13-070",
+   "q": "किसी कुण्डली का प्रतिरोध ज्ञात करने का सूत्र क्या है? / Formula for resistance of a coil?",
+   "options": [
+    "R = I/V / R = I/V",
+    "R = V × I / R = V × I",
+    "R = V/I / R = V/I",
+    "R = V – I / R = V – I"
+   ],
+   "answer": 2,
+   "explanation": "ओम का नियम: R = V/I।\nOhm's law: R = V/I."
+  },
+  {
+   "id": "C10SCI-13-071",
+   "q": "जब चालक को चुम्बकीय क्षेत्र में रखा जाता है, तो गतिशील इलेक्ट्रॉन पर लगने वाले बल को क्या कहते हैं? / Force on moving electrons in a magnetic field is called:",
+   "options": [
+    "चुम्बकीय फ्लक्स / Magnetic flux",
+    "विद्युत चुम्बकीय प्रेरण / Electromagnetic induction",
+    "लॉरेंट्ज बल / Lorentz force",
+    "विद्युत जनित्र / Generator"
+   ],
+   "answer": 2,
+   "explanation": "चुम्बकीय क्षेत्र में गतिशील आवेश पर लगने वाला बल लॉरेंट्ज बल है।\nThe force on a moving charge in a magnetic field is the Lorentz force."
+  },
+  {
+   "id": "C10SCI-13-072",
+   "q": "निम्न में से कौन विद्युत परिपथ में विद्युत शक्ति निरूपित नहीं करता? / Which does NOT represent electric power in a circuit?",
+   "options": [
+    "IR² / IR²",
+    "I²R / I²R",
+    "VI / VI",
+    "V²/R / V²/R"
+   ],
+   "answer": 0,
+   "explanation": "IR² विद्युत शक्ति का सूत्र नहीं है (सही सूत्र I²R, VI, V²/R हैं)।\nIR² is not a power formula (correct ones are I²R, VI, V²/R)."
+  },
+  {
+   "id": "C10SCI-13-073",
+   "q": "विद्युत फ्यूज विद्युत धारा के किस प्रभाव पर कार्य करता है? / What effect does an electric fuse work on?",
+   "options": [
+    "रासायनिक / Chemical",
+    "चुम्बकीय / Magnetic",
+    "ऊष्मीय / Thermal",
+    "कोई नहीं / None"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत फ्यूज धारा के ऊष्मीय प्रभाव पर कार्य करता है।\nAn electric fuse works on the heating effect of current."
+  },
+  {
+   "id": "C10SCI-13-074",
+   "q": "विद्युत चुम्बक बनाने के लिए प्रायः किस पदार्थ का छड़ उपयोग होता है? / What core is usually used for an electromagnet?",
+   "options": [
+    "नरम लोहा / Soft iron",
+    "इस्पात / Steel",
+    "पीतल / Brass",
+    "चाँदी / Silver"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत चुम्बक बनाने के लिए नरम लोहे का छड़ उपयोग होता है।\nSoft iron core is used for an electromagnet."
+  },
+  {
+   "id": "C10SCI-13-075",
+   "q": "हमारे घरों में जो विद्युत आपूर्ति होती है, वह: / The electricity supplied to our homes is:",
+   "options": [
+    "220 V पर प्रत्यावर्ती धारा / AC at 220 V",
+    "220 V पर दिष्ट धारा / DC at 220 V",
+    "12 V पर दिष्ट धारा / DC at 12 V",
+    "12 V पर प्रत्यावर्ती धारा / AC at 12 V"
+   ],
+   "answer": 0,
+   "explanation": "घरों में 220 V पर प्रत्यावर्ती धारा (AC) आपूर्ति होती है।\nHomes are supplied with AC at 220 V."
+  },
+  {
+   "id": "C10SCI-13-076",
+   "q": "किसी सीधे चालक में धारा की दिशा और चुम्बकीय क्षेत्र की दिशा जिस नियम से ज्ञात की जाती है, वह है: / Rule relating current direction and magnetic field direction around a straight conductor:",
+   "options": [
+    "मैक्सवेल का वाम-हस्त नियम / Maxwell's left-hand rule",
+    "फ्लेमिंग का वाम-हस्त नियम / Fleming's left-hand rule",
+    "फ्लेमिंग का दक्षिण-हस्त नियम / Fleming's right-hand rule",
+    "मैक्सवेल का दक्षिण-हस्त नियम / Maxwell's right-hand rule"
+   ],
+   "answer": 3,
+   "explanation": "सीधे चालक के चारों ओर क्षेत्र की दिशा मैक्सवेल के दक्षिण-हस्त नियम से ज्ञात होती है।\nThe field around a straight conductor is given by Maxwell's right-hand rule."
+  },
+  {
+   "id": "C10SCI-13-077",
+   "q": "फ्लेमिंग के वाम-हस्त नियम में अंगूठा किसकी दिशा का संकेत करता है? / In Fleming's left-hand rule, thumb indicates:",
+   "options": [
+    "कोई नहीं / None",
+    "धारा का / Current",
+    "चुम्बकीय क्षेत्र का / Magnetic field",
+    "बल का / Force"
+   ],
+   "answer": 3,
+   "explanation": "वाम-हस्त नियम में अंगूठा बल की दिशा दर्शाता है।\nIn the left-hand rule, the thumb shows force direction."
+  },
+  {
+   "id": "C10SCI-13-078",
+   "q": "घरेलू उपयोग के लिए विद्युत की आपूर्ति होती है: / Domestic electricity supply is:",
+   "options": [
+    "220 V, 50 Hz / 220 V, 50 Hz",
+    "110 V, 100 Hz / 110 V, 100 Hz",
+    "220 V, 100 Hz / 220 V, 100 Hz",
+    "110 V, 50 Hz / 110 V, 50 Hz"
+   ],
+   "answer": 0,
+   "explanation": "घरेलू आपूर्ति 220 V, 50 Hz पर होती है।\nDomestic supply is 220 V, 50 Hz."
+  },
+  {
+   "id": "C10SCI-13-079",
+   "q": "एक सीधे चालक में 5 A धारा प्रवाहित है। यदि चालक लंबाई 2 m और चुम्बकीय क्षेत्र 0.5 T हो, और धारा क्षेत्र के लंबवत हो, तो बल का मान क्या होगा? / A straight conductor carries 5 A in a 0.5 T field, length 2 m, perpendicular. What is the force?",
+   "options": [
+    "10 N / 10 N",
+    "2.5 N / 2.5 N",
+    "5 N / 5 N",
+    "1 N / 1 N"
+   ],
+   "answer": 2,
+   "explanation": "F = BIL = 0.5 × 5 × 2 = 5 N।\nF = BIL = 0.5 × 5 × 2 = 5 N."
+  },
+  {
+   "id": "C10SCI-13-080",
+   "q": "एक वृत्ताकार कुंडली का त्रिज्या 0.1 m है और इसमें 10 A धारा प्रवाहित है। केंद्र पर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Circular coil radius 0.1 m, current 10 A. Field at center?",
+   "options": [
+    "8π×10⁻⁵ T / 8π×10⁻⁵ T",
+    "4π×10⁻⁵ T / 4π×10⁻⁵ T",
+    "π×10⁻⁵ T / π×10⁻⁵ T",
+    "2π×10⁻⁵ T / 2π×10⁻⁵ T"
+   ],
+   "answer": 3,
+   "explanation": "B = μ0 I/(2R) = (4π×10⁻⁷ × 10)/(2×0.1) = 2π×10⁻⁵ T।\nB = μ0 I/(2R) = (4π×10⁻⁷ × 10)/(2×0.1) = 2π×10⁻⁵ T."
+  },
+  {
+   "id": "C10SCI-13-081",
+   "q": "एक सोलेनॉइड में प्रति मीटर 1000 चक्कर हैं और धारा 2 A है। भीतर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Solenoid has 1000 turns/m, current 2 A. Internal field?",
+   "options": [
+    "8π×10⁻⁴ T / 8π×10⁻⁴ T",
+    "4π×10⁻⁴ T / 4π×10⁻⁴ T",
+    "2π×10⁻⁴ T / 2π×10⁻⁴ T",
+    "16π×10⁻⁴ T / 16π×10⁻⁴ T"
+   ],
+   "answer": 0,
+   "explanation": "B = μ0 n I = 4π×10⁻⁷ × 1000 × 2 = 8π×10⁻⁴ T।\nB = μ0 n I = 4π×10⁻⁷ × 1000 × 2 = 8π×10⁻⁴ T."
+  },
+  {
+   "id": "C10SCI-13-082",
+   "q": "एक धारावाही तार के चारों ओर 0.05 m दूरी पर चुम्बकीय क्षेत्र 2×10⁻⁵ T है। धारा (μ0 = 4π×10⁻⁷) क्या होगी? / Field 2×10⁻⁵ T at 0.05 m. Current?",
+   "options": [
+    "5 A / 5 A",
+    "10 A / 10 A",
+    "2.5 A / 2.5 A",
+    "20 A / 20 A"
+   ],
+   "answer": 0,
+   "explanation": "I = 2πrB/μ0 = 2π×0.05×2×10⁻⁵/(4π×10⁻⁷) = 5 A।\nI = 2πrB/μ0 = 2π×0.05×2×10⁻⁵/(4π×10⁻⁷) = 5 A."
+  },
+  {
+   "id": "C10SCI-13-083",
+   "q": "एक मोटर 220 V पर 5 A धारा लेता है। इसकी शक्ति क्या होगी? / A motor draws 5 A at 220 V. Its power?",
+   "options": [
+    "1100 W / 1100 W",
+    "44 W / 44 W",
+    "2200 W / 2200 W",
+    "110 W / 110 W"
+   ],
+   "answer": 0,
+   "explanation": "P = VI = 220 × 5 = 1100 W।\nP = VI = 220 × 5 = 1100 W."
+  },
+  {
+   "id": "C10SCI-13-084",
+   "q": "एक हीटर 220 V, 1000 W अंकित है। इसमें प्रवाहित धारा क्या होगी? / A 220 V, 1000 W heater. Current?",
+   "options": [
+    "10 A / 10 A",
+    "0.22 A / 0.22 A",
+    "4.55 A / 4.55 A",
+    "100 A / 100 A"
+   ],
+   "answer": 2,
+   "explanation": "I = P/V = 1000/220 ≈ 4.55 A।\nI = P/V = 1000/220 ≈ 4.55 A."
+  },
+  {
+   "id": "C10SCI-13-085",
+   "q": "एक फ्यूज 5 A रेटेड है। यदि 220 V पर 1000 W हीटर जोड़ा जाए, तो क्या फ्यूज टूटेगा? / Fuse 5 A rated. 220 V, 1000 W heater. Will fuse blow?",
+   "options": [
+    "हाँ, धारा > 5 A / Yes, current > 5 A",
+    "नहीं, धारा ≈4.55 A < 5 A / No, current ≈4.55 A < 5 A",
+    "निश्चित नहीं / Uncertain",
+    "फ्यूज टूटेगा ही / Fuse will always blow"
+   ],
+   "answer": 1,
+   "explanation": "I = P/V = 1000/220 ≈ 4.55 A < 5 A, इसलिए फ्यूज नहीं टूटेगा।\nI = P/V = 1000/220 ≈ 4.55 A < 5 A, so fuse will not blow."
+  },
+  {
+   "id": "C10SCI-13-086",
+   "q": "एक घर में 5 बल्ब (60 W, 220 V) और 2 पंखे (80 W, 220 V) समांतर में जुड़े हैं। कुल धारा क्या होगी? / 5 bulbs (60 W) and 2 fans (80 W) in parallel at 220 V. Total current?",
+   "options": [
+    "≈ 2.09 A / ≈ 2.09 A",
+    "≈ 1.36 A / ≈ 1.36 A",
+    "≈ 4.55 A / ≈ 4.55 A",
+    "≈ 3.0 A / ≈ 3.0 A"
+   ],
+   "answer": 0,
+   "explanation": "कुल शक्ति = 5×60 + 2×80 = 460 W। I = P/V = 460/220 ≈ 2.09 A।\nTotal power = 5×60 + 2×80 = 460 W. I = P/V = 460/220 ≈ 2.09 A."
+  },
+  {
+   "id": "C10SCI-13-087",
+   "q": "एक जनित्र 100 चक्कर/सेकंड घूमता है। यदि चुम्बकीय क्षेत्र 0.4 T और कुंडली का क्षेत्रफल 0.05 m² हो (N=50), तो अधिकतम EMF क्या होगा? / Generator max EMF (N=50, B=0.4 T, A=0.05 m2, f=100 Hz)?",
+   "options": [
+    "≈ 314 V / ≈ 314 V",
+    "≈ 628 V / ≈ 628 V",
+    "≈ 1256 V / ≈ 1256 V",
+    "≈ 157 V / ≈ 157 V"
+   ],
+   "answer": 1,
+   "explanation": "εmax = NBAω = 50 × 0.4 × 0.05 × (2π×100) ≈ 628 V।\nεmax = NBAω = 50 × 0.4 × 0.05 × (2π×100) ≈ 628 V."
+  },
+  {
+   "id": "C10SCI-13-088",
+   "q": "एक धारावाही तार के चारों ओर 0.1 m दूरी पर चुम्बकीय क्षेत्र 4×10⁻⁵ T है। धारा (μ0 = 4π×10⁻⁷) क्या होगी? / Field 4×10⁻⁵ T at 0.1 m. Current?",
+   "options": [
+    "40 A / 40 A",
+    "10 A / 10 A",
+    "5 A / 5 A",
+    "20 A / 20 A"
+   ],
+   "answer": 3,
+   "explanation": "I = 2πrB/μ0 = 2π×0.1×4×10⁻⁵/(4π×10⁻⁷) = 20 A।\nI = 2πrB/μ0 = 2π×0.1×4×10⁻⁵/(4π×10⁻⁷) = 20 A."
+  },
+  {
+   "id": "C10SCI-13-089",
+   "q": "एक सोलेनॉइड में प्रति मीटर 500 चक्कर हैं और धारा 4 A है। भीतर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Solenoid 500 turns/m, 4 A. Internal field?",
+   "options": [
+    "2π×10⁻⁴ T / 2π×10⁻⁴ T",
+    "8π×10⁻⁴ T / 8π×10⁻⁴ T",
+    "4π×10⁻⁴ T / 4π×10⁻⁴ T",
+    "16π×10⁻⁴ T / 16π×10⁻⁴ T"
+   ],
+   "answer": 1,
+   "explanation": "B = μ0 n I = 4π×10⁻⁷ × 500 × 4 = 8π×10⁻⁴ T।\nB = μ0 n I = 4π×10⁻⁷ × 500 × 4 = 8π×10⁻⁴ T."
+  },
+  {
+   "id": "C10SCI-13-090",
+   "q": "एक वृत्ताकार कुंडली का त्रिज्या 0.2 m है और इसमें 5 A धारा प्रवाहित है। केंद्र पर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Coil radius 0.2 m, 5 A. Field at center?",
+   "options": [
+    "5π×10⁻⁶ T / 5π×10⁻⁶ T",
+    "10π×10⁻⁶ T / 10π×10⁻⁶ T",
+    "2.5π×10⁻⁶ T / 2.5π×10⁻⁶ T",
+    "20π×10⁻⁶ T / 20π×10⁻⁶ T"
+   ],
+   "answer": 0,
+   "explanation": "B = μ0 I/(2R) = (4π×10⁻⁷ × 5)/(2×0.2) = 5π×10⁻⁶ T।\nB = μ0 I/(2R) = (4π×10⁻⁷ × 5)/(2×0.2) = 5π×10⁻⁶ T."
+  },
+  {
+   "id": "C10SCI-13-091",
+   "q": "एक सीधा चालक 1 m लंबा है और 3 A धारा प्रवाहित है। 0.2 T चुम्बकीय क्षेत्र में लंबवत रखा है। बल क्या होगा? / 1 m conductor, 3 A, 0.2 T perpendicular. Force?",
+   "options": [
+    "6 N / 6 N",
+    "0.3 N / 0.3 N",
+    "1.5 N / 1.5 N",
+    "0.6 N / 0.6 N"
+   ],
+   "answer": 3,
+   "explanation": "F = BIL = 0.2 × 3 × 1 = 0.6 N।\nF = BIL = 0.2 × 3 × 1 = 0.6 N."
+  },
+  {
+   "id": "C10SCI-13-092",
+   "q": "एक फ्यूज 10 A रेटेड है। यदि 220 V पर 2000 W हीटर जोड़ा जाए, तो क्या फ्यूज टूटेगा? / Fuse 10 A. 220 V, 2000 W heater. Will fuse blow?",
+   "options": [
+    "हाँ, धारा > 10 A / Yes, current > 10 A",
+    "नहीं, धारा ≈9.09 A < 10 A / No, current ≈9.09 A < 10 A",
+    "निश्चित नहीं / Uncertain",
+    "फ्यूज टूटेगा ही / Fuse will always blow"
+   ],
+   "answer": 1,
+   "explanation": "I = P/V = 2000/220 ≈ 9.09 A < 10 A, इसलिए फ्यूज नहीं टूटेगा।\nI = P/V = 2000/220 ≈ 9.09 A < 10 A, so fuse will not blow."
+  },
+  {
+   "id": "C10SCI-13-093",
+   "q": "एक घर में 10 बल्ब (100 W, 220 V) समांतर में जुड़े हैं। कुल धारा क्या होगी? / 10 bulbs (100 W) in parallel at 220 V. Total current?",
+   "options": [
+    "≈ 4.55 A / ≈ 4.55 A",
+    "≈ 2.27 A / ≈ 2.27 A",
+    "≈ 9.09 A / ≈ 9.09 A",
+    "≈ 1.0 A / ≈ 1.0 A"
+   ],
+   "answer": 0,
+   "explanation": "कुल शक्ति = 10×100 = 1000 W। I = P/V = 1000/220 ≈ 4.55 A।\nTotal power = 10×100 = 1000 W. I = P/V = 1000/220 ≈ 4.55 A."
+  },
+  {
+   "id": "C10SCI-13-094",
+   "q": "एक जनित्र 60 चक्कर/सेकंड घूमता है। यदि चुम्बकीय क्षेत्र 0.3 T और कुंडली का क्षेत्रफल 0.1 m² हो (N=200), तो अधिकतम EMF क्या होगा? / Generator max EMF (N=200, B=0.3 T, A=0.1 m2, f=60 Hz)?",
+   "options": [
+    "≈ 565 V / ≈ 565 V",
+    "≈ 1131 V / ≈ 1131 V",
+    "≈ 4524 V / ≈ 4524 V",
+    "≈ 2262 V / ≈ 2262 V"
+   ],
+   "answer": 3,
+   "explanation": "εmax = NBAω = 200 × 0.3 × 0.1 × (2π×60) ≈ 2262 V।\nεmax = NBAω = 200 × 0.3 × 0.1 × (2π×60) ≈ 2262 V."
+  },
+  {
+   "id": "C10SCI-13-095",
+   "q": "एक धारावाही तार के चारों ओर 0.02 m दूरी पर चुम्बकीय क्षेत्र 1×10⁻⁴ T है। धारा (μ0 = 4π×10⁻⁷) क्या होगी? / Field 1×10⁻⁴ T at 0.02 m. Current?",
+   "options": [
+    "5 A / 5 A",
+    "10 A / 10 A",
+    "20 A / 20 A",
+    "2.5 A / 2.5 A"
+   ],
+   "answer": 1,
+   "explanation": "I = 2πrB/μ0 = 2π×0.02×1×10⁻⁴/(4π×10⁻⁷) = 10 A।\nI = 2πrB/μ0 = 2π×0.02×1×10⁻⁴/(4π×10⁻⁷) = 10 A."
+  },
+  {
+   "id": "C10SCI-13-096",
+   "q": "एक सोलेनॉइड में प्रति मीटर 2000 चक्कर हैं और धारा 1 A है। भीतर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Solenoid 2000 turns/m, 1 A. Internal field?",
+   "options": [
+    "16π×10⁻⁴ T / 16π×10⁻⁴ T",
+    "4π×10⁻⁴ T / 4π×10⁻⁴ T",
+    "2π×10⁻⁴ T / 2π×10⁻⁴ T",
+    "8π×10⁻⁴ T / 8π×10⁻⁴ T"
+   ],
+   "answer": 3,
+   "explanation": "B = μ0 n I = 4π×10⁻⁷ × 2000 × 1 = 8π×10⁻⁴ T।\nB = μ0 n I = 4π×10⁻⁷ × 2000 × 1 = 8π×10⁻⁴ T."
+  },
+  {
+   "id": "C10SCI-13-097",
+   "q": "एक वृत्ताकार कुंडली का त्रिज्या 0.05 m है और इसमें 20 A धारा प्रवाहित है। केंद्र पर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Coil radius 0.05 m, 20 A. Field at center?",
+   "options": [
+    "8π×10⁻⁵ T / 8π×10⁻⁵ T",
+    "4π×10⁻⁵ T / 4π×10⁻⁵ T",
+    "2π×10⁻⁵ T / 2π×10⁻⁵ T",
+    "16π×10⁻⁵ T / 16π×10⁻⁵ T"
+   ],
+   "answer": 0,
+   "explanation": "B = μ0 I/(2R) = (4π×10⁻⁷ × 20)/(2×0.05) = 8π×10⁻⁵ T।\nB = μ0 I/(2R) = (4π×10⁻⁷ × 20)/(2×0.05) = 8π×10⁻⁵ T."
+  },
+  {
+   "id": "C10SCI-13-098",
+   "q": "एक सीधा चालक 0.5 m लंबा है और 4 A धारा प्रवाहित है। 0.5 T चुम्बकीय क्षेत्र में लंबवत रखा है। बल क्या होगा? / 0.5 m conductor, 4 A, 0.5 T perpendicular. Force?",
+   "options": [
+    "0.5 N / 0.5 N",
+    "1 N / 1 N",
+    "2 N / 2 N",
+    "4 N / 4 N"
+   ],
+   "answer": 1,
+   "explanation": "F = BIL = 0.5 × 4 × 0.5 = 1 N।\nF = BIL = 0.5 × 4 × 0.5 = 1 N."
+  },
+  {
+   "id": "C10SCI-13-099",
+   "q": "क्या एक स्थिर आवेश (चल न रहा) चुम्बकीय क्षेत्र उत्पन्न करता है? / Does a stationary charge produce a magnetic field?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "केवल बड़े आवेश में / Only for large charge"
+   ],
+   "answer": 1,
+   "explanation": "केवल गतिमान आवेश (धारा) चुम्बकीय क्षेत्र उत्पन्न करता है।\nOnly moving charges (current) produce a magnetic field."
+  },
+  {
+   "id": "C10SCI-13-100",
+   "q": "क्या विद्युत चुम्बक का चुम्बकत्व स्थायी है? / Is an electromagnet's magnetism permanent?",
+   "options": [
+    "नहीं, धारा बंद होने पर समाप्त हो जाता है / No, it ceases when current stops",
+    "हाँ, हमेशा रहता है / Yes, always",
+    "कभी-कभी / Sometimes",
+    "केवल इस्पात कोर में / Only with steel core"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत चुम्बक का चुम्बकत्व धारा पर निर्भर है।\nAn electromagnet's magnetism depends on current."
+  },
+  {
+   "id": "C10SCI-13-101",
+   "q": "क्या एक चुम्बक का एकल ध्रुव (monopole) अस्तित्व में है? / Does a magnetic monopole exist?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं, हमेशा दो ध्रुव होते हैं / No, always two poles",
+    "केवल छोटे चुम्बक में / Only in small magnets",
+    "कभी-कभी / Sometimes"
+   ],
+   "answer": 1,
+   "explanation": "चुम्बक हमेशा द्विध्रुवी होता है; एकल ध्रुव नहीं होता।\nMagnets are always dipoles; monopoles do not exist."
+  },
+  {
+   "id": "C10SCI-13-102",
+   "q": "क्या चुम्बक को तोड़ने पर एकल ध्रुव मिलता है? / Does breaking a magnet give a single pole?",
+   "options": [
+    "टूट नहीं सकता / Cannot break",
+    "हाँ, एक ध्रुव मिलता है / Yes, one pole",
+    "कभी-कभी / Sometimes",
+    "नहीं, दो छोटे चुम्बक मिलते हैं / No, two smaller magnets result"
+   ],
+   "answer": 3,
+   "explanation": "चुम्बक तोड़ने पर दो छोटे चुम्बक मिलते हैं, प्रत्येक में दो ध्रुव होते हैं।\nBreaking a magnet gives two smaller magnets, each with two poles."
+  },
+  {
+   "id": "C10SCI-13-103",
+   "q": "क्या फ्लेमिंग का वाम-हस्त नियम और दक्षिण-हस्त नियम एक ही उद्देश्य के लिए उपयोग होते हैं? / Are Fleming's left-hand and right-hand rules used for the same purpose?",
+   "options": [
+    "हाँ, एक ही / Yes, same",
+    "नहीं, अलग-अलग उपयोग / No, different uses",
+    "कभी-कभी / Sometimes",
+    "दोनों नियम एक जैसे हैं / Both are identical"
+   ],
+   "answer": 1,
+   "explanation": "वाम-हस्त नियम मोटर (बल) के लिए और दक्षिण-हस्त नियम जनित्र (प्रेरित धारा) के लिए उपयोग होता है।\nLeft-hand rule is for motor (force); right-hand rule is for generator (induced current)."
+  },
+  {
+   "id": "C10SCI-13-104",
+   "q": "क्या विद्युत मोटर और जनित्र एक ही उपकरण हैं? / Are electric motor and generator the same device?",
+   "options": [
+    "कभी-कभी / Sometimes",
+    "हाँ, एक ही / Yes, same",
+    "नहीं, ऊर्जा रूपांतरण विपरीत है / No, energy conversion is opposite",
+    "केवल नाम अलग / Only names differ"
+   ],
+   "answer": 2,
+   "explanation": "मोटर विद्युत→यांत्रिक और जनित्र यांत्रिक→विद्युत ऊर्जा बदलता है।\nMotor converts electrical→mechanical; generator converts mechanical→electrical."
+  },
+  {
+   "id": "C10SCI-13-105",
+   "q": "क्या विद्युत फ्यूज बार-बार उपयोग किया जा सकता है? / Can an electric fuse be reused?",
+   "options": [
+    "नहीं, एक बार टूटने पर बदलना पड़ता है / No, must be replaced after blowing",
+    "हाँ, बार-बार / Yes, repeatedly",
+    "कभी-कभी / Sometimes",
+    "केवल MCB से / Only with MCB"
+   ],
+   "answer": 0,
+   "explanation": "फ्यूज एक बार टूटने पर बदला जाता है; MCB रीसेट किया जा सकता है।\nA fuse must be replaced after blowing; MCB can be reset."
+  },
+  {
+   "id": "C10SCI-13-106",
+   "q": "क्या घरेलू उपकरण श्रेणीक्रम में जुड़े होते हैं? / Are domestic appliances connected in series?",
+   "options": [
+    "हाँ, श्रेणी में / Yes, in series",
+    "नहीं, समांतर में / No, in parallel",
+    "कभी-कभी / Sometimes",
+    "मिश्रित / Mixed"
+   ],
+   "answer": 1,
+   "explanation": "घरेलू उपकरण समांतर में जुड़े होते हैं।\nDomestic appliances are connected in parallel."
+  },
+  {
+   "id": "C10SCI-13-107",
+   "q": "क्या फ्यूज अर्थ तार में लगाया जाता है? / Is a fuse connected in the earth wire?",
+   "options": [
+    "उदासीन तार में / In neutral wire",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "नहीं, जीवित तार में / No, in live wire"
+   ],
+   "answer": 3,
+   "explanation": "फ्यूज जीवित (लाइव) तार में लगाया जाता है, अर्थ तार में नहीं।\nFuse is connected in the live wire, not earth wire."
+  },
+  {
+   "id": "C10SCI-13-108",
+   "q": "क्या स्विच उदासीन तार में लगाया जाता है? / Is a switch connected in the neutral wire?",
+   "options": [
+    "अर्थ तार में / In earth wire",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "नहीं, जीवित तार में / No, in live wire"
+   ],
+   "answer": 3,
+   "explanation": "स्विच जीवित तार में लगाया जाता है।\nSwitch is connected in the live wire."
+  },
+  {
+   "id": "C10SCI-13-109",
+   "q": "क्या पृथ्वी का चुम्बकीय क्षेत्र शून्य है? / Is Earth's magnetic field zero?",
+   "options": [
+    "केवल ध्रुवों पर / Only at poles",
+    "हाँ / Yes",
+    "नहीं / No",
+    "केवल भूमध्य रेखा पर / Only at equator"
+   ],
+   "answer": 2,
+   "explanation": "पृथ्वी का अपना चुम्बकीय क्षेत्र है।\nEarth has its own magnetic field."
+  },
+  {
+   "id": "C10SCI-13-110",
+   "q": "क्या चुम्बकीय क्षेत्र रेखाएँ बंद लूप बनाती हैं? / Do magnetic field lines form closed loops?",
+   "options": [
+    "केवल भीतर / Only inside",
+    "नहीं / No",
+    "केवल बाहर / Only outside",
+    "हाँ / Yes"
+   ],
+   "answer": 3,
+   "explanation": "चुम्बकीय क्षेत्र रेखाएँ बंद लूप बनाती हैं (बाहर उत्तर→दक्षिण, भीतर दक्षिण→उत्तर)।\nMagnetic field lines form closed loops (outside N→S, inside S→N)."
+  },
+  {
+   "id": "C10SCI-13-111",
+   "q": "क्या एक चुम्बक के दो समान ध्रुव (उत्तर-उत्तर) आकर्षित होते हैं? / Do two like poles (N-N) attract?",
+   "options": [
+    "नहीं, विकर्षित होते हैं / No, they repel",
+    "हाँ, आकर्षित होते हैं / Yes, they attract",
+    "कभी-कभी / Sometimes",
+    "कोई बल नहीं / No force"
+   ],
+   "answer": 0,
+   "explanation": "समान ध्रुव विकर्षित होते हैं, विपरीत ध्रुव आकर्षित होते हैं।\nLike poles repel; opposite poles attract."
+  },
+  {
+   "id": "C10SCI-13-112",
+   "q": "क्या विद्युत चुम्बकीय प्रेरण में चुम्बक और कुंडली के बीच गति आवश्यक है? / Is relative motion between magnet and coil necessary for electromagnetic induction?",
+   "options": [
+    "केवल AC में / Only in AC",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "हाँ / Yes"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत चुम्बकीय प्रेरण के लिए चुम्बकीय फ्लक्स में परिवर्तन आवश्यक है, जो गति से होता है।\nElectromagnetic induction requires change in magnetic flux, which needs relative motion."
+  },
+  {
+   "id": "C10SCI-13-113",
+   "q": "क्या लेंज का नियम ऊर्जा संरक्षण का परिणाम है? / Is Lenz's law a consequence of energy conservation?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "अज्ञात / Unknown"
+   ],
+   "answer": 1,
+   "explanation": "लेंज का नियम ऊर्जा संरक्षण का परिणाम है।\nLenz's law is a consequence of conservation of energy."
+  },
+  {
+   "id": "C10SCI-13-114",
+   "q": "क्या एक धारावाही लूप चुम्बक की तरह व्यवहार करता है? / Does a current-carrying loop behave like a magnet?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "केवल बड़े लूप में / Only for large loops"
+   ],
+   "answer": 1,
+   "explanation": "धारावाही लूप चुम्बक की तरह व्यवहार करता है (चुम्बकीय द्विध्रुव)।\nA current-carrying loop behaves like a magnet (magnetic dipole)."
+  },
+  {
+   "id": "C10SCI-13-115",
+   "q": "क्या विद्युत चुम्बक का चुम्बकत्व धारा की दिशा बदलने से बदल जाता है? / Does reversing current reverse an electromagnet's polarity?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "केवल AC में / Only in AC"
+   ],
+   "answer": 1,
+   "explanation": "धारा की दिशा बदलने से विद्युत चुम्बक के ध्रुव बदल जाते हैं।\nReversing current reverses the poles of an electromagnet."
+  },
+  {
+   "id": "C10SCI-13-116",
+   "q": "क्या विद्युत जनित्र बिना यांत्रिक ऊर्जा के विद्युत ऊर्जा उत्पन्न कर सकता है? / Can a generator produce electrical energy without mechanical energy?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "केवल सौर से / Only from solar"
+   ],
+   "answer": 1,
+   "explanation": "जनित्र को विद्युत ऊर्जा उत्पन्न करने के लिए यांत्रिक ऊर्जा चाहिए।\nA generator needs mechanical energy to produce electrical energy."
+  },
+  {
+   "id": "C10SCI-13-117",
+   "q": "क्या मोटर बिना विद्युत ऊर्जा के चल सकता है? / Can a motor run without electrical energy?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "केवल बैटरी से / Only from battery"
+   ],
+   "answer": 0,
+   "explanation": "मोटर चलाने के लिए विद्युत ऊर्जा चाहिए।\nA motor needs electrical energy to run."
+  },
+  {
+   "id": "C10SCI-13-118",
+   "q": "चुम्बकीय क्षेत्र की तीव्रता का CGS मात्रक क्या है? / What is the CGS unit of magnetic field strength?",
+   "options": [
+    "वेबर / Weber",
+    "टेसला / Tesla",
+    "गौस / Gauss",
+    "एम्पियर / Ampere"
+   ],
+   "answer": 2,
+   "explanation": "CGS में चुम्बकीय क्षेत्र का मात्रक गौस है।\nIn CGS, the unit of magnetic field is gauss."
+  },
+  {
+   "id": "C10SCI-13-119",
+   "q": "1 टेसला कितने गौस के बराबर है? / 1 tesla is equal to how many gauss?",
+   "options": [
+    "10⁵ गौस / 10⁵ gauss",
+    "10³ गौस / 10³ gauss",
+    "10⁴ गौस / 10⁴ gauss",
+    "10² गौस / 10² gauss"
+   ],
+   "answer": 2,
+   "explanation": "1 टेसला = 10⁴ गौस।\n1 tesla = 10⁴ gauss."
+  },
+  {
+   "id": "C10SCI-13-120",
+   "q": "विद्युत चुम्बक बनाने के लिए किस कोर का उपयोग होता है? / What core is used in an electromagnet?",
+   "options": [
+    "नरम लोहा / Soft iron",
+    "इस्पात / Steel",
+    "ताँबा / Copper",
+    "पीतल / Brass"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत चुम्बक में नरम लोहे का कोर होता है।\nAn electromagnet uses a soft iron core."
+  },
+  {
+   "id": "C10SCI-13-121",
+   "q": "विद्युत चुम्बक के क्रोड के लिए नरम लोहा क्यों उपयोग किया जाता है? / Why is soft iron used as the core of an electromagnet?",
+   "options": [
+    "यह विद्युत का कुचालक है / It is a poor conductor of electricity",
+    "यह अपना चुम्बकत्व स्थायी रूप से बनाए रखता है / It keeps its magnetism permanently",
+    "कुंडली में रखने पर यह चुम्बकित नहीं होता / It does not become a magnet in a coil",
+    "यह आसानी से चुम्बकित होता है और धारा रुकने पर अचुम्बकित हो जाता है / It is easily magnetised and loses magnetism when the current stops"
+   ],
+   "answer": 3,
+   "explanation": "नरम लोहा आसानी से चुम्बकित होता है और धारा रुकने पर अचुम्बकित हो जाता है, इसलिए इसे विद्युत चुम्बक के क्रोड में उपयोग करते हैं।\nSoft iron is easily magnetised and loses its magnetism when the current stops, so it is used as the core of an electromagnet."
+  },
+  {
+   "id": "C10SCI-13-122",
+   "q": "निम्न में से कौन चुम्बकीय पदार्थ है? / Which of the following is a magnetic material?",
+   "options": [
+    "लोहा / Iron",
+    "ताँबा / Copper",
+    "पीतल / Brass",
+    "चाँदी / Silver"
+   ],
+   "answer": 0,
+   "explanation": "लोहा चुम्बकीय पदार्थ है।\nIron is a magnetic material."
+  },
+  {
+   "id": "C10SCI-13-123",
+   "q": "निम्न में से कौन अचुम्बकीय पदार्थ है? / Which of the following is a non-magnetic material?",
+   "options": [
+    "निकल / Nickel",
+    "लोहा / Iron",
+    "पीतल / Brass",
+    "कोबाल्ट / Cobalt"
+   ],
+   "answer": 2,
+   "explanation": "पीतल अचुम्बकीय पदार्थ है।\nBrass is a non-magnetic material."
+  },
+  {
+   "id": "C10SCI-13-124",
+   "q": "निकल और कोबाल्ट क्या हैं? / What are nickel and cobalt?",
+   "options": [
+    "अचुम्बकीय पदार्थ / Non-magnetic",
+    "चुम्बकीय पदार्थ / Magnetic materials",
+    "अर्धचालक / Semiconductors",
+    "अचालक / Insulators"
+   ],
+   "answer": 1,
+   "explanation": "निकल और कोबाल्ट चुम्बकीय पदार्थ हैं।\nNickel and cobalt are magnetic materials."
+  },
+  {
+   "id": "C10SCI-13-125",
+   "q": "विद्युत चुम्बकीय प्रेरण का SI मात्रक क्या है? / SI unit of magnetic flux?",
+   "options": [
+    "गौस / Gauss",
+    "टेसला / Tesla",
+    "वेबर / Weber",
+    "हेनरी / Henry"
+   ],
+   "answer": 2,
+   "explanation": "चुम्बकीय फ्लक्स का SI मात्रक वेबर है।\nSI unit of magnetic flux is weber."
+  },
+  {
+   "id": "C10SCI-13-126",
+   "q": "इंडक्टेंस का SI मात्रक क्या है? / SI unit of inductance?",
+   "options": [
+    "वेबर / Weber",
+    "हेनरी / Henry",
+    "टेसला / Tesla",
+    "ओम / Ohm"
+   ],
+   "answer": 1,
+   "explanation": "इंडक्टेंस का SI मात्रक हेनरी है।\nSI unit of inductance is henry."
+  },
+  {
+   "id": "C10SCI-13-127",
+   "q": "फ्लेमिंग का वाम-हस्त नियम किस उपकरण के सिद्धांत में उपयोग होता है? / Fleming's left-hand rule is used in which device?",
+   "options": [
+    "ट्रांसफार्मर / Transformer",
+    "विद्युत जनित्र / Electric generator",
+    "विद्युत मोटर / Electric motor",
+    "बैटरी / Battery"
+   ],
+   "answer": 2,
+   "explanation": "फ्लेमिंग का वाम-हस्त नियम विद्युत मोटर के सिद्धांत में उपयोग होता है।\nFleming's left-hand rule is used in electric motor."
+  },
+  {
+   "id": "C10SCI-13-128",
+   "q": "फ्लेमिंग का दक्षिण-हस्त नियम किस उपकरण के सिद्धांत में उपयोग होता है? / Fleming's right-hand rule is used in which device?",
+   "options": [
+    "विद्युत जनित्र / Electric generator",
+    "विद्युत मोटर / Electric motor",
+    "ट्रांसफार्मर / Transformer",
+    "बैटरी / Battery"
+   ],
+   "answer": 0,
+   "explanation": "फ्लेमिंग का दक्षिण-हस्त नियम विद्युत जनित्र के सिद्धांत में उपयोग होता है।\nFleming's right-hand rule is used in electric generator."
+  },
+  {
+   "id": "C10SCI-13-129",
+   "q": "विद्युत जनित्र में उपयोग होने वाली धारा किस प्रकार की होती है? / What type of current is produced by an AC generator?",
+   "options": [
+    "दिष्ट धारा / Direct current",
+    "प्रत्यावर्ती धारा / Alternating current",
+    "दोनों / Both",
+    "कोई नहीं / None"
+   ],
+   "answer": 1,
+   "explanation": "AC जनित्र प्रत्यावर्ती धारा उत्पन्न करता है।\nAn AC generator produces alternating current."
+  },
+  {
+   "id": "C10SCI-13-130",
+   "q": "डायनेमो में उपयोग होने वाला कम्युटेटर क्या करता है? / What does the commutator in a dynamo do?",
+   "options": [
+    "प्रत्यावर्ती धारा को दिष्ट धारा में बदलता है / Converts AC to DC",
+    "दिष्ट धारा को प्रत्यावर्ती में बदलता है / Converts DC to AC",
+    "धारा बढ़ाता है / Increases current",
+    "वोल्टता बढ़ाता है / Increases voltage"
+   ],
+   "answer": 0,
+   "explanation": "कम्युटेटर प्रत्यावर्ती धारा को दिष्ट धारा में बदलता है।\nThe commutator converts AC to DC."
+  },
+  {
+   "id": "C10SCI-13-131",
+   "q": "स्लिप रिंग का उपयोग किसमें होता है? / Where are slip rings used?",
+   "options": [
+    "AC जनित्र में / In AC generator",
+    "DC जनित्र में / In DC generator",
+    "मोटर में / In motor",
+    "बैटरी में / In battery"
+   ],
+   "answer": 0,
+   "explanation": "स्लिप रिंग AC जनित्र में उपयोग होते हैं।\nSlip rings are used in AC generators."
+  },
+  {
+   "id": "C10SCI-13-132",
+   "q": "ब्रश का उपयोग किसमें होता है? / Where are brushes used?",
+   "options": [
+    "जनित्र और मोटर दोनों में / In both generator and motor",
+    "केवल बैटरी में / Only in battery",
+    "केवल ट्रांसफार्मर में / Only in transformer",
+    "केवल फ्यूज में / Only in fuse"
+   ],
+   "answer": 0,
+   "explanation": "ब्रश जनित्र और मोटर दोनों में धारा संपर्क के लिए उपयोग होते हैं।\nBrushes are used in both generators and motors for current contact."
+  },
+  {
+   "id": "C10SCI-13-133",
+   "q": "आमेचर का उपयोग किसमें होता है? / Where is an armature used?",
+   "options": [
+    "मोटर और जनित्र दोनों में / In both motor and generator",
+    "केवल बैटरी में / Only in battery",
+    "केवल फ्यूज में / Only in fuse",
+    "केवल स्विच में / Only in switch"
+   ],
+   "answer": 0,
+   "explanation": "आमेचर मोटर और जनित्र दोनों में उपयोग होता है।\nArmature is used in both motor and generator."
+  },
+  {
+   "id": "C10SCI-13-134",
+   "q": "विद्युत चुम्बकीय प्रेरण में क्या बदलता है? / What changes in electromagnetic induction?",
+   "options": [
+    "धारा का मान / Current value",
+    "चुम्बकीय फ्लक्स / Magnetic flux",
+    "प्रतिरोध / Resistance",
+    "ताप / Temperature"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत चुम्बकीय प्रेरण में चुम्बकीय फ्लक्स बदलता है।\nIn electromagnetic induction, magnetic flux changes."
+  },
+  {
+   "id": "C10SCI-13-135",
+   "q": "फैराडे का नियम क्या बताता है? / What does Faraday's law state?",
+   "options": [
+    "प्रेरित EMF अनंत है / Induced EMF is infinite",
+    "प्रेरित EMF फ्लक्स के समानुपाती है / Induced EMF proportional to flux",
+    "प्रेरित EMF शून्य है / Induced EMF is zero",
+    "प्रेरित EMF फ्लक्स परिवर्तन की दर के समानुपाती है / Induced EMF is proportional to rate of flux change"
+   ],
+   "answer": 3,
+   "explanation": "फैराडे का नियम: प्रेरित EMF चुम्बकीय फ्लक्स परिवर्तन की दर के समानुपाती है।\nFaraday's law: induced EMF is proportional to rate of change of magnetic flux."
+  },
+  {
+   "id": "C10SCI-13-136",
+   "q": "लेंज का नियम किस नियम का हिस्सा है? / Lenz's law is part of which law?",
+   "options": [
+    "न्यूटन का नियम / Newton's law",
+    "ओम का नियम / Ohm's law",
+    "फैराडे का नियम / Faraday's law",
+    "जूल का नियम / Joule's law"
+   ],
+   "answer": 2,
+   "explanation": "लेंज का नियम फैराडे के नियम का हिस्सा है (चिह्न निर्धारित करता है)।\nLenz's law is part of Faraday's law (determines sign)."
+  },
+  {
+   "id": "C10SCI-13-137",
+   "q": "विद्युत चुम्बकीय प्रेरण में उत्पन्न धारा को क्या कहते हैं? / What is the current produced in electromagnetic induction called?",
+   "options": [
+    "प्रत्यावर्ती धारा / Alternating current",
+    "अभ्यस्त धारा / Conventional current",
+    "प्रेरित धारा / Induced current",
+    "दिष्ट धारा / Direct current"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत चुम्बकीय प्रेरण में उत्पन्न धारा प्रेरित धारा कहलाती है।\nThe current produced in electromagnetic induction is called induced current."
+  },
+  {
+   "id": "C10SCI-13-138",
+   "q": "किसने 1820 में विद्युत और चुम्बकत्व के बीच संबंध आकस्मिक रूप से खोजा? / Who accidentally discovered the relation between electricity and magnetism in 1820?",
+   "options": [
+    "माइकल फैराडे / Michael Faraday",
+    "हैंस क्रिश्चियन ओस्टेड / Hans Christian Oersted",
+    "आइजैक न्यूटन / Isaac Newton",
+    "आंद्रे-मैरी एम्पियर / Andre-Marie Ampere"
+   ],
+   "answer": 1,
+   "explanation": "ओस्टेड ने 1820 में विद्युत धारा का चुम्बकीय प्रभाव खोजा।\nOersted discovered the magnetic effect of electric current in 1820."
+  },
+  {
+   "id": "C10SCI-13-139",
+   "q": "दक्षिण-हस्त अंगूठा नियम किसे निर्धारित करने में मदद करता है? / What does the right-hand thumb rule help determine?",
+   "options": [
+    "विद्युत धारा का मान / Value of current",
+    "चुम्बकीय क्षेत्र की दिशा / Direction of magnetic field",
+    "प्रतिरोध / Resistance",
+    "इलेक्ट्रॉन का वेग / Electron velocity"
+   ],
+   "answer": 1,
+   "explanation": "दक्षिण-हस्त अंगूठा नियम धारावाही चालक के चारों ओर चुम्बकीय क्षेत्र की दिशा बताता है।\nThe right-hand thumb rule determines the direction of the magnetic field around a current-carrying conductor."
+  },
+  {
+   "id": "C10SCI-13-140",
+   "q": "चुम्बक के चारों ओर चुम्बकीय क्षेत्र को क्या दर्शाता है? / What represents the magnetic field around a magnet?",
+   "options": [
+    "बेतरतीब पैटर्न / Random patterns",
+    "सीधी रेखाएँ / Straight lines",
+    "संकेंद्री वर्ग / Concentric squares",
+    "चुम्बकीय क्षेत्र रेखाएँ / Magnetic field lines"
+   ],
+   "answer": 3,
+   "explanation": "चुम्बक के चारों ओर चुम्बकीय क्षेत्र रेखाएँ होती हैं।\nMagnetic field around a magnet is represented by magnetic field lines."
+  },
+  {
+   "id": "C10SCI-13-141",
+   "q": "एक गैल्वेनोमीटर से जुड़ी कुंडली में छड़ चुम्बक डालने पर क्या होता है? / What happens when a bar magnet is inserted into a coil connected to a galvanometer?",
+   "options": [
+    "कुंडली टूट जाती है / Coil breaks",
+    "कुछ नहीं होता / Nothing happens",
+    "गैल्वेनोमीटर में विक्षेपण होता है / Galvanometer shows deflection",
+    "चुम्बक गरम हो जाता है / Magnet heats up"
+   ],
+   "answer": 2,
+   "explanation": "छड़ चुम्बक डालने से फ्लक्स बदलता है और धारा प्रेरित होती है, जिससे गैल्वेनोमीटर में विक्षेपण होता है।\nInserting a magnet changes flux and induces current, causing galvanometer deflection."
+  },
+  {
+   "id": "C10SCI-13-142",
+   "q": "दो वृत्ताकार कुंडलियाँ A और B एक-दूसरे के निकट रखी हैं। यदि कुंडली A में धारा बढ़ाई जाए, तो कुंडली B में क्या होता है? / If current in coil A is increased, what happens in nearby coil B?",
+   "options": [
+    "B में कुछ नहीं होता / Nothing in B",
+    "B में प्रेरित धारा उत्पन्न होती है / Induced current in B",
+    "B टूट जाती है / B breaks",
+    "B गरम हो जाती है / B heats up"
+   ],
+   "answer": 1,
+   "explanation": "A में धारा बढ़ाने से फ्लक्स बदलता है और B में प्रेरित धारा उत्पन्न होती है।\nIncreasing current in A changes flux, inducing current in B."
+  },
+  {
+   "id": "C10SCI-13-143",
+   "q": "किस नियम से धारावाही चालक पर चुम्बकीय बल की दिशा ज्ञात की जाती है? / Which rule determines force direction on a current-carrying conductor?",
+   "options": [
+    "दक्षिण-हस्त अंगूठा नियम / Right-hand thumb rule",
+    "फ्लेमिंग का दक्षिण-हस्त नियम / Fleming's right-hand rule",
+    "फ्लेमिंग का वाम-हस्त नियम / Fleming's left-hand rule",
+    "ओम का नियम / Ohm's law"
+   ],
+   "answer": 2,
+   "explanation": "धारावाही चालक पर बल की दिशा फ्लेमिंग के वाम-हस्त नियम से ज्ञात होती है।\nForce direction on a current-carrying conductor is given by Fleming's left-hand rule."
+  },
+  {
+   "id": "C10SCI-13-144",
+   "q": "किस नियम से प्रेरित धारा की दिशा ज्ञात की जाती है? / Which rule determines direction of induced current?",
+   "options": [
+    "ओम का नियम / Ohm's law",
+    "फ्लेमिंग का वाम-हस्त नियम / Fleming's left-hand rule",
+    "दक्षिण-हस्त अंगूठा नियम / Right-hand thumb rule",
+    "फ्लेमिंग का दक्षिण-हस्त नियम / Fleming's right-hand rule"
+   ],
+   "answer": 3,
+   "explanation": "प्रेरित धारा की दिशा फ्लेमिंग के दक्षिण-हस्त नियम से ज्ञात होती है।\nDirection of induced current is given by Fleming's right-hand rule."
+  },
+  {
+   "id": "C10SCI-13-145",
+   "q": "विद्युत मोटर का उपयोग किन उपकरणों में होता है? / In which devices are electric motors used?",
+   "options": [
+    "पंखा, पंप, ट्रेन, मिक्सर / Fan, pump, train, mixer",
+    "केवल बल्ब / Only bulb",
+    "केवल हीटर / Only heater",
+    "केवल बैटरी / Only battery"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत मोटर पंखा, पंप, ट्रेन, मिक्सर आदि में उपयोग होता है।\nElectric motors are used in fans, pumps, trains, mixers etc."
+  },
+  {
+   "id": "C10SCI-13-146",
+   "q": "विद्युत जनित्र का उपयोग किस ऊर्जा रूपांतरण में होता है? / Energy conversion in a generator?",
+   "options": [
+    "ऊष्मीय → विद्युत / Thermal → electrical",
+    "विद्युत → यांत्रिक / Electrical → mechanical",
+    "यांत्रिक → विद्युत / Mechanical → electrical",
+    "रासायनिक → विद्युत / Chemical → electrical"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत जनित्र यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलता है।\nA generator converts mechanical energy to electrical energy."
+  },
+  {
+   "id": "C10SCI-13-147",
+   "q": "एक विद्युत चुम्बक की शक्ति बढ़ाने के लिए क्या किया जा सकता है? / How can electromagnet strength be increased?",
+   "options": [
+    "धारा घटाएँ / Decrease current",
+    "धारा बढ़ाएँ, चक्कर बढ़ाएँ, नरम लोहा कोर / Increase current, turns, soft iron core",
+    "चक्कर घटाएँ / Decrease turns",
+    "कोर हटाएँ / Remove core"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत चुम्बक की शक्ति धारा, चक्करों की संख्या और नरम लोहा कोर बढ़ाकर बढ़ाई जा सकती है।\nElectromagnet strength can be increased by more current, more turns, soft iron core."
+  },
+  {
+   "id": "C10SCI-13-148",
+   "q": "परिनालिका में चुम्बकीय क्षेत्र की दिशा किस नियम से ज्ञात की जाती है? / Rule for field direction in a solenoid?",
+   "options": [
+    "फ्लेमिंग का दक्षिण-हस्त नियम / Fleming's right-hand rule",
+    "फ्लेमिंग का वाम-हस्त नियम / Fleming's left-hand rule",
+    "दक्षिण-हस्त अंगूठा नियम / Right-hand thumb rule",
+    "ओम का नियम / Ohm's law"
+   ],
+   "answer": 2,
+   "explanation": "परिनालिका में चुम्बकीय क्षेत्र की दिशा दक्षिण-हस्त अंगूठा नियम से ज्ञात होती है।\nField direction in a solenoid is found by right-hand thumb rule."
+  },
+  {
+   "id": "C10SCI-13-149",
+   "q": "विद्युत चुम्बक और स्थायी चुम्बक में मुख्य अंतर क्या है? / Main difference between electromagnet and permanent magnet?",
+   "options": [
+    "कोई अंतर नहीं / No difference",
+    "स्थायी चुम्बक धारा पर निर्भर है / Permanent magnet depends on current",
+    "विद्युत चुम्बक का चुम्बकत्व धारा पर निर्भर है / Electromagnet depends on current",
+    "दोनों एक जैसे हैं / Both are same"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत चुम्बक का चुम्बकत्व धारा पर निर्भर है, स्थायी चुम्बक का नहीं।\nElectromagnet's magnetism depends on current; permanent magnet's does not."
+  },
+  {
+   "id": "C10SCI-13-150",
+   "q": "भारत में AC की आवृत्ति क्या है? / Frequency of AC in India?",
+   "options": [
+    "25 Hz / 25 Hz",
+    "60 Hz / 60 Hz",
+    "100 Hz / 100 Hz",
+    "50 Hz / 50 Hz"
+   ],
+   "answer": 3,
+   "explanation": "भारत में AC की आवृत्ति 50 Hz है।\nFrequency of AC in India is 50 Hz."
+  },
+  {
+   "id": "C10SCI-13-151",
+   "q": "घरेलू विद्युत आपूर्ति का वोल्टता क्या है? / Voltage of domestic electricity supply?",
+   "options": [
+    "12 V / 12 V",
+    "110 V / 110 V",
+    "220 V / 220 V",
+    "24 V / 24 V"
+   ],
+   "answer": 2,
+   "explanation": "घरेलू विद्युत आपूर्ति 220 V है।\nDomestic electricity supply is 220 V."
+  },
+  {
+   "id": "C10SCI-13-152",
+   "q": "विद्युत फ्यूज का कार्य क्या है? / Function of an electric fuse?",
+   "options": [
+    "प्रतिरोध घटाना / Decrease resistance",
+    "धारा बढ़ाना / Increase current",
+    "वोल्टता बढ़ाना / Increase voltage",
+    "अतिभारण/लघुपथन से सुरक्षा / Protection from overload/short circuit"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत फ्यूज अतिभारण और लघुपथन से सुरक्षा देता है।\nElectric fuse protects from overload and short circuit."
+  },
+  {
+   "id": "C10SCI-13-153",
+   "q": "अर्थिंग का मुख्य उद्देश्य क्या है? / Main purpose of earthing?",
+   "options": [
+    "विद्युत झटके से सुरक्षा / Protection from electric shock",
+    "धारा बढ़ाना / Increase current",
+    "वोल्टता बढ़ाना / Increase voltage",
+    "प्रतिरोध बढ़ाना / Increase resistance"
+   ],
+   "answer": 0,
+   "explanation": "अर्थिंग विद्युत झटके से सुरक्षा देता है।\nEarthing protects from electric shock."
+  },
+  {
+   "id": "C10SCI-13-154",
+   "q": "MCB का पूरा नाम क्या है? / Full form of MCB?",
+   "options": [
+    "मिनिएचर सर्किट ब्रेकर / Miniature Circuit Breaker",
+    "मेन सर्किट ब्रेकर / Main Circuit Breaker",
+    "मैक्सिमम करंट ब्रेकर / Maximum Current Breaker",
+    "मैनुअल कंट्रोल ब्रेकर / Manual Control Breaker"
+   ],
+   "answer": 0,
+   "explanation": "MCB = Miniature Circuit Breaker।\nMCB stands for Miniature Circuit Breaker."
+  },
+  {
+   "id": "C10SCI-13-155",
+   "q": "विद्युत चुम्बकीय प्रेरण का मूल कारण क्या है? / Basic cause of electromagnetic induction?",
+   "options": [
+    "दबाव में परिवर्तन / Change in pressure",
+    "धारा में परिवर्तन / Change in current",
+    "ताप में परिवर्तन / Change in temperature",
+    "चुम्बकीय फ्लक्स में परिवर्तन / Change in magnetic flux"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत चुम्बकीय प्रेरण का मूल कारण चुम्बकीय फ्लक्स में परिवर्तन है।\nThe basic cause of electromagnetic induction is change in magnetic flux."
+  },
+  {
+   "id": "C10SCI-13-156",
+   "q": "विद्युत फ्यूज तार में मिश्रण होता है: / Fuse wire is an alloy of:",
+   "options": [
+    "चाँदी और सीसा / Silver and lead",
+    "ताँबा और सीसा / Copper and lead",
+    "टिन और सीसा / Tin and lead",
+    "ताँबा और चाँदी / Copper and silver"
+   ],
+   "answer": 2,
+   "explanation": "फ्यूज तार टिन और सीसा का मिश्रधातु होता है।\nFuse wire is an alloy of tin and lead."
+  },
+  {
+   "id": "C10SCI-13-157",
+   "q": "पृथ्वी का विभव कितना होता है? / What is the potential of Earth?",
+   "options": [
+    "अनंत / Infinite",
+    "धनात्मक / Positive",
+    "ऋणात्मक / Negative",
+    "शून्य / Zero"
+   ],
+   "answer": 3,
+   "explanation": "पृथ्वी का विभव शून्य माना जाता है।\nEarth's potential is taken as zero."
+  },
+  {
+   "id": "C10SCI-13-158",
+   "q": "विद्युत धारा के प्रवाह का पता लगाने के लिए किस उपकरण का उपयोग होता है? / Which device is used to detect the flow of electric current?",
+   "options": [
+    "गैल्वेनोमीटर / Galvanometer",
+    "वोल्टमीटर / Voltmeter",
+    "ओममीटर / Ohmmeter",
+    "कैपेसिटर / Capacitor"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत धारा के प्रवाह का पता लगाने के लिए गैल्वेनोमीटर का उपयोग होता है।\nA galvanometer is used to detect the flow of electric current."
+  },
+  {
+   "id": "C10SCI-13-159",
+   "q": "धारा निर्धारित मान से अधिक होने पर फ्यूज तार के साथ क्या होता है? / What happens to the fuse wire when current exceeds its rated value?",
+   "options": [
+    "यह चुम्बक बन जाता है / It becomes a magnet",
+    "यह पिघलकर परिपथ तोड़ देता है / It melts and breaks the circuit",
+    "यह धारा को और बढ़ा देता है / It increases the current",
+    "यह विद्युत आवेश संचित करता है / It stores electric charge"
+   ],
+   "answer": 1,
+   "explanation": "अधिक धारा से फ्यूज तार गर्म होकर पिघल जाता है और परिपथ टूट जाता है।\nWith excess current the fuse wire heats up, melts and breaks the circuit."
+  },
+  {
+   "id": "C10SCI-13-160",
+   "q": "एक विद्युत हीटर की कुंडली जिसका प्रतिरोध 55 Ω है, 220 V के स्रोत से जो धारा लेगी, उसका मान होगा: / A heater coil of 55 Ω connected to 220 V. Current?",
+   "options": [
+    "40 A / 40 A",
+    "4 A / 4 A",
+    "2.5 A / 2.5 A",
+    "25 A / 25 A"
+   ],
+   "answer": 1,
+   "explanation": "I = V/R = 220/55 = 4 A।\nI = V/R = 220/55 = 4 A."
+  },
+  {
+   "id": "C10SCI-13-161",
+   "q": "1 किलोवाट-घंटा निम्नलिखित में किसके बराबर होता है? / 1 kWh is equal to:",
+   "options": [
+    "3.6 × 10⁶ जूल / 3.6 × 10⁶ J",
+    "0.36 × 10¹⁰ जूल / 0.36 × 10¹⁰ J",
+    "1.6 × 10⁻¹⁹ जूल / 1.6 × 10⁻¹⁹ J",
+    "कोई नहीं / None"
+   ],
+   "answer": 0,
+   "explanation": "1 kWh = 3.6 × 10⁶ J।\n1 kWh = 3.6 × 10⁶ J."
+  },
+  {
+   "id": "C10SCI-13-162",
+   "q": "220 V तथा 1 kW अंकित हीटर के लिए कैसा फ्यूज अधिक उचित होगा? / For a 220 V, 1 kW heater, suitable fuse rating?",
+   "options": [
+    "3 A / 3 A",
+    "5 A / 5 A",
+    "10 A / 10 A",
+    "15 A / 15 A"
+   ],
+   "answer": 1,
+   "explanation": "I = P/V = 1000/220 ≈ 4.55 A, इसलिए 5 A फ्यूज उचित है।\nI = P/V = 1000/220 ≈ 4.55 A, so a 5 A fuse is suitable."
+  },
+  {
+   "id": "C10SCI-13-163",
+   "q": "विद्युत चुम्बक बनाए जाते हैं: / Electromagnets are made of:",
+   "options": [
+    "नरम लोहा / Soft iron",
+    "इस्पात / Steel",
+    "ताँबा / Copper",
+    "पीतल / Brass"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत चुम्बक नरम लोहे से बनाए जाते हैं।\nElectromagnets are made of soft iron."
+  },
+  {
+   "id": "C10SCI-13-164",
+   "q": "स्थायी चुम्बक बनाए जाते हैं: / Permanent magnets are made of:",
+   "options": [
+    "नरम लोहा / Soft iron",
+    "इस्पात / Steel",
+    "ताँबा / Copper",
+    "पीतल / Brass"
+   ],
+   "answer": 1,
+   "explanation": "स्थायी चुम्बक इस्पात से बनाए जाते हैं।\nPermanent magnets are made of steel."
+  },
+  {
+   "id": "C10SCI-13-165",
+   "q": "बिजली घंटी विद्युत धारा के किस प्रभाव पर कार्य करती है? / Electric bell works on which effect?",
+   "options": [
+    "रासायनिक प्रभाव / Chemical effect",
+    "ऊष्मीय प्रभाव / Heating effect",
+    "चुम्बकीय प्रभाव / Magnetic effect",
+    "प्रकाश प्रभाव / Light effect"
+   ],
+   "answer": 2,
+   "explanation": "बिजली घंटी विद्युत धारा के चुम्बकीय प्रभाव पर कार्य करती है।\nElectric bell works on magnetic effect of current."
+  },
+  {
+   "id": "C10SCI-13-166",
+   "q": "विद्युत फ्यूज दुर्घटना से रक्षा कर सकता है: / Electric fuse can protect from:",
+   "options": [
+    "केवल लघुपथन / Only short circuit",
+    "केवल अतिभारण / Only overload",
+    "लघुपथन और अतिभारण दोनों / Both short circuit and overload",
+    "कोई नहीं / None"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत फ्यूज लघुपथन और अतिभारण दोनों से रक्षा करता है।\nElectric fuse protects from both short circuit and overload."
+  },
+  {
+   "id": "C10SCI-13-167",
+   "q": "विद्युत फ्यूज आधारित है: / Electric fuse is based on:",
+   "options": [
+    "धारा का चुम्बकीय प्रभाव / Magnetic effect of current",
+    "धारा का ऊष्मीय प्रभाव / Heating effect of current",
+    "धारा का रासायनिक प्रभाव / Chemical effect of current",
+    "विद्युत चुम्बकीय प्रभाव / Electromagnetic effect"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत फ्यूज धारा के ऊष्मीय प्रभाव पर आधारित है।\nElectric fuse is based on heating effect of current."
+  },
+  {
+   "id": "C10SCI-13-168",
+   "q": "घरेलू विद्युत परिपथ में उदासीन तार का रंग होता है: / Color of neutral wire in domestic circuit:",
+   "options": [
+    "काला / Black",
+    "लाल / Red",
+    "हरा / Green",
+    "पीला / Yellow"
+   ],
+   "answer": 0,
+   "explanation": "उदासीन तार काला रंग का होता है।\nNeutral wire is black."
+  },
+  {
+   "id": "C10SCI-13-169",
+   "q": "घरेलू वायरिंग में जीवित तार का रंग होता है: / Color of live wire:",
+   "options": [
+    "हरा / Green",
+    "काला / Black",
+    "लाल / Red",
+    "पीला / Yellow"
+   ],
+   "answer": 2,
+   "explanation": "जीवित तार लाल रंग का होता है।\nLive wire is red."
+  },
+  {
+   "id": "C10SCI-13-170",
+   "q": "घरेलू वायरिंग में अर्थ तार का रंग होता है: / Color of earth wire:",
+   "options": [
+    "पीला / Yellow",
+    "लाल / Red",
+    "काला / Black",
+    "हरा / Green"
+   ],
+   "answer": 3,
+   "explanation": "अर्थ तार हरा रंग का होता है।\nEarth wire is green."
+  },
+  {
+   "id": "C10SCI-13-171",
+   "q": "स्विच लगाए जाते हैं: / Switches are connected in:",
+   "options": [
+    "अर्थ तार में / In earth wire",
+    "ठंडा (उदासीन) तार में / In neutral wire",
+    "गर्म (जीवित) तार में / In live (hot) wire",
+    "कभी ठंडे तो कभी अर्थ तार में / Sometimes neutral sometimes earth"
+   ],
+   "answer": 2,
+   "explanation": "स्विच जीवित (गर्म) तार में लगाया जाता है।\nSwitches are connected in the live (hot) wire."
+  },
+  {
+   "id": "C10SCI-13-172",
+   "q": "विद्युत चुम्बक बनाने के लिए प्रायः किस पदार्थ के छड़ का उपयोग होता है? / Material for electromagnet core?",
+   "options": [
+    "चाँदी / Silver",
+    "इस्पात / Steel",
+    "पीतल / Brass",
+    "नरम लोहा / Soft iron"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत चुम्बक बनाने के लिए नरम लोहे का छड़ उपयोग होता है।\nSoft iron rod is used to make electromagnet."
+  },
+  {
+   "id": "C10SCI-13-173",
+   "q": "एक चालक में 2 A धारा प्रवाहित है और इसे 0.4 T चुम्बकीय क्षेत्र में 0.5 m लंबाई तक रखा गया है (लंबवत)। बल क्या होगा? / Conductor 2 A, 0.4 T, 0.5 m perpendicular. Force?",
+   "options": [
+    "0.8 N / 0.8 N",
+    "0.2 N / 0.2 N",
+    "0.4 N / 0.4 N",
+    "0.1 N / 0.1 N"
+   ],
+   "answer": 2,
+   "explanation": "F = BIL = 0.4 × 2 × 0.5 = 0.4 N।\nF = BIL = 0.4 × 2 × 0.5 = 0.4 N."
+  },
+  {
+   "id": "C10SCI-13-174",
+   "q": "एक वृत्ताकार कुंडली का त्रिज्या 0.15 m है और इसमें 8 A धारा प्रवाहित है। केंद्र पर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Coil radius 0.15 m, 8 A. Field at center?",
+   "options": [
+    "(16π/3)×10⁻⁶ T / (16π/3)×10⁻⁶ T",
+    "(8π/3)×10⁻⁶ T / (8π/3)×10⁻⁶ T",
+    "(32π/3)×10⁻⁶ T / (32π/3)×10⁻⁶ T",
+    "(4π/3)×10⁻⁶ T / (4π/3)×10⁻⁶ T"
+   ],
+   "answer": 2,
+   "explanation": "B = μ0 I/(2R) = (4π×10⁻⁷ × 8)/(2×0.15) = (32π/3)×10⁻⁶ T।\nB = μ0 I/(2R) = (4π×10⁻⁷ × 8)/(2×0.15) = (32π/3)×10⁻⁶ T."
+  },
+  {
+   "id": "C10SCI-13-175",
+   "q": "एक सोलेनॉइड में प्रति मीटर 800 चक्कर हैं और धारा 3 A है। भीतर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Solenoid 800 turns/m, 3 A. Internal field?",
+   "options": [
+    "9.6π×10⁻⁴ T / 9.6π×10⁻⁴ T",
+    "4.8π×10⁻⁴ T / 4.8π×10⁻⁴ T",
+    "19.2π×10⁻⁴ T / 19.2π×10⁻⁴ T",
+    "2.4π×10⁻⁴ T / 2.4π×10⁻⁴ T"
+   ],
+   "answer": 0,
+   "explanation": "B = μ0 n I = 4π×10⁻⁷ × 800 × 3 = 9.6π×10⁻⁴ T।\nB = μ0 n I = 4π×10⁻⁷ × 800 × 3 = 9.6π×10⁻⁴ T."
+  },
+  {
+   "id": "C10SCI-13-176",
+   "q": "एक धारावाही तार के चारों ओर 0.25 m दूरी पर चुम्बकीय क्षेत्र 8×10⁻⁶ T है। धारा (μ0 = 4π×10⁻⁷) क्या होगी? / Field 8×10⁻⁶ T at 0.25 m. Current?",
+   "options": [
+    "10 A / 10 A",
+    "5 A / 5 A",
+    "20 A / 20 A",
+    "2.5 A / 2.5 A"
+   ],
+   "answer": 0,
+   "explanation": "I = 2πrB/μ0 = 2π×0.25×8×10⁻⁶/(4π×10⁻⁷) = 10 A।\nI = 2πrB/μ0 = 2π×0.25×8×10⁻⁶/(4π×10⁻⁷) = 10 A."
+  },
+  {
+   "id": "C10SCI-13-177",
+   "q": "एक फ्यूज 15 A रेटेड है। यदि 220 V पर 3000 W हीटर जोड़ा जाए, तो क्या फ्यूज टूटेगा? / Fuse 15 A. 220 V, 3000 W heater. Will fuse blow?",
+   "options": [
+    "निश्चित नहीं / Uncertain",
+    "हाँ, धारा > 15 A / Yes, current > 15 A",
+    "नहीं, धारा ≈13.64 A < 15 A / No, current ≈13.64 A < 15 A",
+    "फ्यूज टूटेगा ही / Fuse will always blow"
+   ],
+   "answer": 2,
+   "explanation": "I = P/V = 3000/220 ≈ 13.64 A < 15 A, इसलिए फ्यूज नहीं टूटेगा।\nI = P/V = 3000/220 ≈ 13.64 A < 15 A, so fuse will not blow."
+  },
+  {
+   "id": "C10SCI-13-178",
+   "q": "एक घर में 8 बल्ब (60 W, 220 V) समांतर में जुड़े हैं। कुल धारा क्या होगी? / 8 bulbs (60 W) in parallel at 220 V. Total current?",
+   "options": [
+    "≈ 1.09 A / ≈ 1.09 A",
+    "≈ 2.18 A / ≈ 2.18 A",
+    "≈ 4.36 A / ≈ 4.36 A",
+    "≈ 0.55 A / ≈ 0.55 A"
+   ],
+   "answer": 1,
+   "explanation": "कुल शक्ति = 8×60 = 480 W। I = P/V = 480/220 ≈ 2.18 A।\nTotal power = 8×60 = 480 W. I = P/V = 480/220 ≈ 2.18 A."
+  },
+  {
+   "id": "C10SCI-13-179",
+   "q": "एक जनित्र 120 चक्कर/सेकंड घूमता है। यदि चुम्बकीय क्षेत्र 0.25 T और कुंडली का क्षेत्रफल 0.04 m² हो (N=100), तो अधिकतम EMF क्या होगा? / Generator max EMF (N=100, B=0.25 T, A=0.04 m2, f=120 Hz)?",
+   "options": [
+    "≈ 377 V / ≈ 377 V",
+    "≈ 754 V / ≈ 754 V",
+    "≈ 1508 V / ≈ 1508 V",
+    "≈ 188.5 V / ≈ 188.5 V"
+   ],
+   "answer": 1,
+   "explanation": "εmax = NBAω = 100 × 0.25 × 0.04 × (2π×120) ≈ 754 V।\nεmax = NBAω = 100 × 0.25 × 0.04 × (2π×120) ≈ 754 V."
+  },
+  {
+   "id": "C10SCI-13-180",
+   "q": "एक सीधा चालक 1.5 m लंबा है और 6 A धारा प्रवाहित है। 0.3 T चुम्बकीय क्षेत्र में लंबवत रखा है। बल क्या होगा? / 1.5 m conductor, 6 A, 0.3 T perpendicular. Force?",
+   "options": [
+    "5.4 N / 5.4 N",
+    "1.35 N / 1.35 N",
+    "2.7 N / 2.7 N",
+    "0.9 N / 0.9 N"
+   ],
+   "answer": 2,
+   "explanation": "F = BIL = 0.3 × 6 × 1.5 = 2.7 N।\nF = BIL = 0.3 × 6 × 1.5 = 2.7 N."
+  },
+  {
+   "id": "C10SCI-13-181",
+   "q": "एक वृत्ताकार कुंडली का त्रिज्या 0.25 m है और इसमें 4 A धारा प्रवाहित है। केंद्र पर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Coil radius 0.25 m, 4 A. Field at center?",
+   "options": [
+    "1.6π×10⁻⁶ T / 1.6π×10⁻⁶ T",
+    "3.2π×10⁻⁶ T / 3.2π×10⁻⁶ T",
+    "6.4π×10⁻⁶ T / 6.4π×10⁻⁶ T",
+    "0.8π×10⁻⁶ T / 0.8π×10⁻⁶ T"
+   ],
+   "answer": 1,
+   "explanation": "B = μ0 I/(2R) = (4π×10⁻⁷ × 4)/(2×0.25) = 3.2π×10⁻⁶ T।\nB = μ0 I/(2R) = (4π×10⁻⁷ × 4)/(2×0.25) = 3.2π×10⁻⁶ T."
+  },
+  {
+   "id": "C10SCI-13-182",
+   "q": "एक सोलेनॉइड में प्रति मीटर 1500 चक्कर हैं और धारा 1.5 A है। भीतर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Solenoid 1500 turns/m, 1.5 A. Internal field?",
+   "options": [
+    "2.25π×10⁻⁴ T / 2.25π×10⁻⁴ T",
+    "4.5π×10⁻⁴ T / 4.5π×10⁻⁴ T",
+    "18π×10⁻⁴ T / 18π×10⁻⁴ T",
+    "9π×10⁻⁴ T / 9π×10⁻⁴ T"
+   ],
+   "answer": 3,
+   "explanation": "B = μ0 n I = 4π×10⁻⁷ × 1500 × 1.5 = 9π×10⁻⁴ T।\nB = μ0 n I = 4π×10⁻⁷ × 1500 × 1.5 = 9π×10⁻⁴ T."
+  },
+  {
+   "id": "C10SCI-13-183",
+   "q": "एक धारावाही तार के चारों ओर 0.4 m दूरी पर चुम्बकीय क्षेत्र 5×10⁻⁶ T है। धारा (μ0 = 4π×10⁻⁷) क्या होगी? / Field 5×10⁻⁶ T at 0.4 m. Current?",
+   "options": [
+    "10 A / 10 A",
+    "5 A / 5 A",
+    "20 A / 20 A",
+    "2.5 A / 2.5 A"
+   ],
+   "answer": 0,
+   "explanation": "I = 2πrB/μ0 = 2π×0.4×5×10⁻⁶/(4π×10⁻⁷) = 10 A।\nI = 2πrB/μ0 = 2π×0.4×5×10⁻⁶/(4π×10⁻⁷) = 10 A."
+  },
+  {
+   "id": "C10SCI-13-184",
+   "q": "एक फ्यूज 20 A रेटेड है। यदि 220 V पर 4000 W हीटर जोड़ा जाए, तो क्या फ्यूज टूटेगा? / Fuse 20 A. 220 V, 4000 W heater. Will fuse blow?",
+   "options": [
+    "निश्चित नहीं / Uncertain",
+    "हाँ, धारा > 20 A / Yes, current > 20 A",
+    "नहीं, धारा ≈18.18 A < 20 A / No, current ≈18.18 A < 20 A",
+    "फ्यूज टूटेगा ही / Fuse will always blow"
+   ],
+   "answer": 2,
+   "explanation": "I = P/V = 4000/220 ≈ 18.18 A < 20 A, इसलिए फ्यूज नहीं टूटेगा।\nI = P/V = 4000/220 ≈ 18.18 A < 20 A, so fuse will not blow."
+  },
+  {
+   "id": "C10SCI-13-185",
+   "q": "एक घर में 12 बल्ब (40 W, 220 V) समांतर में जुड़े हैं। कुल धारा क्या होगी? / 12 bulbs (40 W) in parallel at 220 V. Total current?",
+   "options": [
+    "≈ 2.18 A / ≈ 2.18 A",
+    "≈ 1.09 A / ≈ 1.09 A",
+    "≈ 4.36 A / ≈ 4.36 A",
+    "≈ 0.55 A / ≈ 0.55 A"
+   ],
+   "answer": 0,
+   "explanation": "कुल शक्ति = 12×40 = 480 W। I = P/V = 480/220 ≈ 2.18 A।\nTotal power = 12×40 = 480 W. I = P/V = 480/220 ≈ 2.18 A."
+  },
+  {
+   "id": "C10SCI-13-186",
+   "q": "एक जनित्र 90 चक्कर/सेकंड घूमता है। यदि चुम्बकीय क्षेत्र 0.2 T और कुंडली का क्षेत्रफल 0.06 m² हो (N=80), तो अधिकतम EMF क्या होगा? / Generator max EMF (N=80, B=0.2 T, A=0.06 m2, f=90 Hz)?",
+   "options": [
+    "≈ 271.4 V / ≈ 271.4 V",
+    "≈ 542.9 V / ≈ 542.9 V",
+    "≈ 1085.7 V / ≈ 1085.7 V",
+    "≈ 135.7 V / ≈ 135.7 V"
+   ],
+   "answer": 1,
+   "explanation": "εmax = NBAω = 80 × 0.2 × 0.06 × (2π×90) ≈ 542.9 V।\nεmax = NBAω = 80 × 0.2 × 0.06 × (2π×90) ≈ 542.9 V."
+  },
+  {
+   "id": "C10SCI-13-187",
+   "q": "एक सीधा चालक 2 m लंबा है और 10 A धारा प्रवाहित है। 0.1 T चुम्बकीय क्षेत्र में लंबवत रखा है। बल क्या होगा? / 2 m conductor, 10 A, 0.1 T perpendicular. Force?",
+   "options": [
+    "0.5 N / 0.5 N",
+    "1 N / 1 N",
+    "4 N / 4 N",
+    "2 N / 2 N"
+   ],
+   "answer": 3,
+   "explanation": "F = BIL = 0.1 × 10 × 2 = 2 N।\nF = BIL = 0.1 × 10 × 2 = 2 N."
+  },
+  {
+   "id": "C10SCI-13-188",
+   "q": "एक वृत्ताकार कुंडली का त्रिज्या 0.3 m है और इसमें 12 A धारा प्रवाहित है। केंद्र पर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Coil radius 0.3 m, 12 A. Field at center?",
+   "options": [
+    "2π×10⁻⁶ T / 2π×10⁻⁶ T",
+    "4π×10⁻⁶ T / 4π×10⁻⁶ T",
+    "16π×10⁻⁶ T / 16π×10⁻⁶ T",
+    "8π×10⁻⁶ T / 8π×10⁻⁶ T"
+   ],
+   "answer": 3,
+   "explanation": "B = μ0 I/(2R) = (4π×10⁻⁷ × 12)/(2×0.3) = 8π×10⁻⁶ T।\nB = μ0 I/(2R) = (4π×10⁻⁷ × 12)/(2×0.3) = 8π×10⁻⁶ T."
+  },
+  {
+   "id": "C10SCI-13-189",
+   "q": "एक सोलेनॉइड में प्रति मीटर 600 चक्कर हैं और धारा 5 A है। भीतर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Solenoid 600 turns/m, 5 A. Internal field?",
+   "options": [
+    "6π×10⁻⁴ T / 6π×10⁻⁴ T",
+    "12π×10⁻⁴ T / 12π×10⁻⁴ T",
+    "24π×10⁻⁴ T / 24π×10⁻⁴ T",
+    "3π×10⁻⁴ T / 3π×10⁻⁴ T"
+   ],
+   "answer": 1,
+   "explanation": "B = μ0 n I = 4π×10⁻⁷ × 600 × 5 = 12π×10⁻⁴ T।\nB = μ0 n I = 4π×10⁻⁷ × 600 × 5 = 12π×10⁻⁴ T."
+  },
+  {
+   "id": "C10SCI-13-190",
+   "q": "एक धारावाही तार के चारों ओर 0.5 m दूरी पर चुम्बकीय क्षेत्र 2×10⁻⁶ T है। धारा (μ0 = 4π×10⁻⁷) क्या होगी? / Field 2×10⁻⁶ T at 0.5 m. Current?",
+   "options": [
+    "2.5 A / 2.5 A",
+    "5 A / 5 A",
+    "10 A / 10 A",
+    "1 A / 1 A"
+   ],
+   "answer": 1,
+   "explanation": "I = 2πrB/μ0 = 2π×0.5×2×10⁻⁶/(4π×10⁻⁷) = 5 A।\nI = 2πrB/μ0 = 2π×0.5×2×10⁻⁶/(4π×10⁻⁷) = 5 A."
+  },
+  {
+   "id": "C10SCI-13-191",
+   "q": "एक फ्यूज 25 A रेटेड है। यदि 220 V पर 5000 W हीटर जोड़ा जाए, तो क्या फ्यूज टूटेगा? / Fuse 25 A. 220 V, 5000 W heater. Will fuse blow?",
+   "options": [
+    "फ्यूज टूटेगा ही / Fuse will always blow",
+    "हाँ, धारा > 25 A / Yes, current > 25 A",
+    "निश्चित नहीं / Uncertain",
+    "नहीं, धारा ≈22.73 A < 25 A / No, current ≈22.73 A < 25 A"
+   ],
+   "answer": 3,
+   "explanation": "I = P/V = 5000/220 ≈ 22.73 A < 25 A, इसलिए फ्यूज नहीं टूटेगा।\nI = P/V = 5000/220 ≈ 22.73 A < 25 A, so fuse will not blow."
+  },
+  {
+   "id": "C10SCI-13-192",
+   "q": "एक घर में 15 बल्ब (60 W, 220 V) समांतर में जुड़े हैं। कुल धारा क्या होगी? / 15 bulbs (60 W) in parallel at 220 V. Total current?",
+   "options": [
+    "≈ 1.02 A / ≈ 1.02 A",
+    "≈ 2.05 A / ≈ 2.05 A",
+    "≈ 8.18 A / ≈ 8.18 A",
+    "≈ 4.09 A / ≈ 4.09 A"
+   ],
+   "answer": 3,
+   "explanation": "कुल शक्ति = 15×60 = 900 W। I = P/V = 900/220 ≈ 4.09 A।\nTotal power = 15×60 = 900 W. I = P/V = 900/220 ≈ 4.09 A."
+  },
+  {
+   "id": "C10SCI-13-193",
+   "q": "क्या विद्युत धारा का चुम्बकीय प्रभाव केवल धातुओं में होता है? / Does magnetic effect of current occur only in metals?",
+   "options": [
+    "कभी-कभी / Sometimes",
+    "हाँ, केवल धातुओं में / Yes, only metals",
+    "नहीं, किसी भी चालक में / No, in any conductor",
+    "केवल ताँबे में / Only in copper"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत धारा का चुम्बकीय प्रभाव किसी भी चालक (धातु या विलयन) में होता है।\nMagnetic effect of current occurs in any conductor, metal or electrolyte."
+  },
+  {
+   "id": "C10SCI-13-194",
+   "q": "क्या एक धारावाही तार का चुम्बकीय क्षेत्र तार के भीतर होता है? / Is magnetic field inside a current-carrying wire?",
+   "options": [
+    "हाँ, भीतर और बाहर दोनों / Yes, both inside and outside",
+    "नहीं, केवल बाहर / No, only outside",
+    "केवल भीतर / Only inside",
+    "कोई नहीं / None"
+   ],
+   "answer": 0,
+   "explanation": "धारावाही तार का चुम्बकीय क्षेत्र तार के भीतर और बाहर दोनों होता है।\nMagnetic field of a current-carrying wire exists both inside and outside."
+  },
+  {
+   "id": "C10SCI-13-195",
+   "q": "क्या चुम्बकीय क्षेत्र रेखाएँ खुली हो सकती हैं? / Can magnetic field lines be open?",
+   "options": [
+    "केवल बाहर / Only outside",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "नहीं, हमेशा बंद लूप / No, always closed loops"
+   ],
+   "answer": 3,
+   "explanation": "चुम्बकीय क्षेत्र रेखाएँ हमेशा बंद लूप बनाती हैं।\nMagnetic field lines always form closed loops."
+  },
+  {
+   "id": "C10SCI-13-196",
+   "q": "क्या विद्युत मोटर AC और DC दोनों पर चल सकता है? / Can an electric motor run on both AC and DC?",
+   "options": [
+    "केवल AC / Only AC",
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल DC / Only DC"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत मोटर दिष्ट और प्रत्यावर्ती दोनों धारा पर चल सकता है।\nAn electric motor can run on both DC and AC."
+  },
+  {
+   "id": "C10SCI-13-197",
+   "q": "क्या विद्युत जनित्र DC और AC दोनों धारा उत्पन्न कर सकता है? / Can a generator produce both DC and AC?",
+   "options": [
+    "नहीं / No",
+    "हाँ, डिज़ाइन पर निर्भर / Yes, depends on design",
+    "केवल AC / Only AC",
+    "केवल DC / Only DC"
+   ],
+   "answer": 1,
+   "explanation": "जनित्र डिज़ाइन के अनुसार DC या AC धारा उत्पन्न कर सकता है।\nA generator can produce DC or AC depending on design."
+  },
+  {
+   "id": "C10SCI-13-198",
+   "q": "क्या फ्यूज तार का गलनांक उच्च होता है? / Is fuse wire's melting point high?",
+   "options": [
+    "नहीं, कम होता है / No, it is low",
+    "हाँ, उच्च होता है / Yes, high",
+    "मध्यम / Medium",
+    "अज्ञात / Unknown"
+   ],
+   "answer": 0,
+   "explanation": "फ्यूज तार का गलनांक कम होता है ताकि अधिक धारा पर वह पिघल जाए।\nFuse wire has a low melting point so it melts under excess current."
+  },
+  {
+   "id": "C10SCI-13-199",
+   "q": "क्या विद्युत चुम्बकीय प्रेरण में आवेशित कण आवश्यक है? / Are charged particles necessary in electromagnetic induction?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं, फ्लक्स परिवर्तन आवश्यक है / No, flux change is necessary",
+    "कभी-कभी / Sometimes",
+    "केवल धातुओं में / Only in metals"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत चुम्बकीय प्रेरण के लिए चुम्बकीय फ्लक्स में परिवर्तन आवश्यक है।\nElectromagnetic induction requires change in magnetic flux."
+  },
+  {
+   "id": "C10SCI-13-200",
+   "q": "क्या लेंज का नियम बताता है कि प्रेरित धारा बदलाव को बढ़ाती है? / Does Lenz's law say induced current increases the change?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं, विरोध करती है / No, it opposes the change",
+    "कभी-कभी / Sometimes",
+    "अज्ञात / Unknown"
+   ],
+   "answer": 1,
+   "explanation": "लेंज का नियम: प्रेरित धारा बदलाव का विरोध करती है।\nLenz's law: induced current opposes the change."
+  },
+  {
+   "id": "C10SCI-13-201",
+   "q": "क्या ओस्टेड का प्रयोग विद्युत धारा का चुम्बकीय प्रभाव दर्शाता है? / Does Oersted's experiment show magnetic effect of current?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "केवल AC में / Only in AC"
+   ],
+   "answer": 1,
+   "explanation": "ओस्टेड का प्रयोग विद्युत धारा का चुम्बकीय प्रभाव दर्शाता है।\nOersted's experiment demonstrates magnetic effect of current."
+  },
+  {
+   "id": "C10SCI-13-202",
+   "q": "क्या एक धारावाही सोलेनॉइड छड़ चुम्बक की तरह व्यवहार करता है? / Does a current-carrying solenoid behave like a bar magnet?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "केवल DC में / Only in DC"
+   ],
+   "answer": 0,
+   "explanation": "धारावाही सोलेनॉइड छड़ चुम्बक की तरह व्यवहार करता है।\nA current-carrying solenoid behaves like a bar magnet."
+  },
+  {
+   "id": "C10SCI-13-203",
+   "q": "क्या विद्युत चुम्बक का चुम्बकत्व बढ़ाने के लिए धारा बढ़ाई जा सकती है? / Can current be increased to strengthen an electromagnet?",
+   "options": [
+    "कभी-कभी / Sometimes",
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल AC में / Only in AC"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत चुम्बक का चुम्बकत्व धारा बढ़ाकर मजबूत किया जा सकता है।\nElectromagnet strength can be increased by increasing current."
+  },
+  {
+   "id": "C10SCI-13-204",
+   "q": "क्या विद्युत चुम्बक का चुम्बकत्व चक्करों की संख्या बढ़ाकर मजबूत किया जा सकता है? / Can more turns strengthen an electromagnet?",
+   "options": [
+    "कभी-कभी / Sometimes",
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल DC में / Only in DC"
+   ],
+   "answer": 2,
+   "explanation": "चक्करों की संख्या बढ़ाकर विद्युत चुम्बक मजबूत होता है।\nMore turns strengthen an electromagnet."
+  },
+  {
+   "id": "C10SCI-13-205",
+   "q": "क्या विद्युत चुम्बक का चुम्बकत्व नरम लोहा कोर बढ़ाकर मजबूत होता है? / Does soft iron core strengthen an electromagnet?",
+   "options": [
+    "कभी-कभी / Sometimes",
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल AC में / Only in AC"
+   ],
+   "answer": 2,
+   "explanation": "नरम लोहा कोर विद्युत चुम्बक को मजबूत बनाता है।\nSoft iron core strengthens an electromagnet."
+  },
+  {
+   "id": "C10SCI-13-206",
+   "q": "क्या विद्युत चुम्बक का चुम्बकत्व धारा बंद होने पर समाप्त होता है? / Does electromagnet magnetism cease when current stops?",
+   "options": [
+    "कभी-कभी / Sometimes",
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल AC में / Only in AC"
+   ],
+   "answer": 2,
+   "explanation": "धारा बंद होने पर विद्युत चुम्बक का चुम्बकत्व समाप्त हो जाता है।\nElectromagnet magnetism ceases when current stops."
+  },
+  {
+   "id": "C10SCI-13-207",
+   "q": "क्या फ्लेमिंग का वाम-हस्त नियम बल की दिशा बताता है? / Does Fleming's left-hand rule give force direction?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "केवल AC में / Only in AC"
+   ],
+   "answer": 1,
+   "explanation": "फ्लेमिंग का वाम-हस्त नियम बल (गति) की दिशा बताता है।\nFleming's left-hand rule gives force (motion) direction."
+  },
+  {
+   "id": "C10SCI-13-208",
+   "q": "क्या फ्लेमिंग का दक्षिण-हस्त नियम प्रेरित धारा की दिशा बताता है? / Does Fleming's right-hand rule give induced current direction?",
+   "options": [
+    "कभी-कभी / Sometimes",
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल DC में / Only in DC"
+   ],
+   "answer": 2,
+   "explanation": "फ्लेमिंग का दक्षिण-हस्त नियम प्रेरित धारा की दिशा बताता है।\nFleming's right-hand rule gives induced current direction."
+  },
+  {
+   "id": "C10SCI-13-209",
+   "q": "क्या विद्युत चुम्बकीय प्रेरण में चुम्बक और कुंडली की सापेक्ष गति आवश्यक है? / Is relative motion necessary in electromagnetic induction?",
+   "options": [
+    "केवल AC में / Only in AC",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "हाँ / Yes"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत चुम्बकीय प्रेरण के लिए चुम्बक और कुंडली की सापेक्ष गति आवश्यक है।\nRelative motion between magnet and coil is necessary for electromagnetic induction."
+  },
+  {
+   "id": "C10SCI-13-210",
+   "q": "क्या फैराडे ने विद्युत चुम्बकीय प्रेरण की खोज की? / Did Faraday discover electromagnetic induction?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "ओस्टेड ने / Oersted did",
+    "एम्पियर ने / Ampere did"
+   ],
+   "answer": 0,
+   "explanation": "फैराडे ने विद्युत चुम्बकीय प्रेरण की खोज की।\nFaraday discovered electromagnetic induction."
+  },
+  {
+   "id": "C10SCI-13-211",
+   "q": "एक फ्यूज 5 A रेटेड 220 V पर जुड़ा है। बिना फ्यूज टूटे अधिकतम शक्ति कितनी ली जा सकती है? / A 5 A fuse at 220 V. Max power without blowing?",
+   "options": [
+    "2200 W / 2200 W",
+    "550 W / 550 W",
+    "1100 W / 1100 W",
+    "440 W / 440 W"
+   ],
+   "answer": 2,
+   "explanation": "P = VI = 220 × 5 = 1100 W।\nP = VI = 220 × 5 = 1100 W."
+  },
+  {
+   "id": "C10SCI-13-212",
+   "q": "220 V, 100 W बल्ब 110 V पर जोड़ा जाए, तो शक्ति खपत क्या होगी? / A 220 V, 100 W bulb at 110 V. Power consumed?",
+   "options": [
+    "25 W / 25 W",
+    "50 W / 50 W",
+    "100 W / 100 W",
+    "200 W / 200 W"
+   ],
+   "answer": 0,
+   "explanation": "R = 220²/100 = 484 Ω। P = 110²/484 = 25 W।\nR = 220²/100 = 484 Ω. P = 110²/484 = 25 W."
+  },
+  {
+   "id": "C10SCI-13-213",
+   "q": "एक सोलेनॉइड 0.5 m लंबा है, इसमें 500 चक्कर हैं और 2 A धारा प्रवाहित है। भीतर चुम्बकीय क्षेत्र (μ0 = 4π×10⁻⁷) क्या होगा? / Solenoid length 0.5 m, 500 turns, 2 A. Internal field?",
+   "options": [
+    "4π×10⁻⁴ T / 4π×10⁻⁴ T",
+    "8π×10⁻⁴ T / 8π×10⁻⁴ T",
+    "2π×10⁻⁴ T / 2π×10⁻⁴ T",
+    "16π×10⁻⁴ T / 16π×10⁻⁴ T"
+   ],
+   "answer": 1,
+   "explanation": "n = 500/0.5 = 1000 turns/m। B = μ0 n I = 4π×10⁻⁷ × 1000 × 2 = 8π×10⁻⁴ T।\nn = 500/0.5 = 1000 turns/m. B = μ0 n I = 4π×10⁻⁷ × 1000 × 2 = 8π×10⁻⁴ T."
+  },
+  {
+   "id": "C10SCI-13-214",
+   "q": "एक कुंडली (100 चक्कर, क्षेत्रफल 0.05 m²) 60 rpm पर 0.5 T क्षेत्र में घूमती है। अधिकतम EMF क्या होगा? / Coil (100 turns, 0.05 m²) rotates at 60 rpm in 0.5 T. Max EMF?",
+   "options": [
+    "≈ 62.8 V / ≈ 62.8 V",
+    "≈ 31.4 V / ≈ 31.4 V",
+    "≈ 7.85 V / ≈ 7.85 V",
+    "≈ 15.7 V / ≈ 15.7 V"
+   ],
+   "answer": 3,
+   "explanation": "ω = 2π×1 = 2π rad/s। εmax = NBAω = 100 × 0.5 × 0.05 × 2π ≈ 15.7 V।\nω = 2π×1 = 2π rad/s. εmax = NBAω = 100 × 0.5 × 0.05 × 2π ≈ 15.7 V."
+  },
+  {
+   "id": "C10SCI-13-215",
+   "q": "BSEB शैली: विद्युत मोटर किस ऊर्जा को किस ऊर्जा में बदलता है? / Electric motor converts which energy to which?",
+   "options": [
+    "ऊष्मीय → विद्युत / Thermal → electrical",
+    "यांत्रिक → विद्युत / Mechanical → electrical",
+    "विद्युत → यांत्रिक / Electrical → mechanical",
+    "रासायनिक → विद्युत / Chemical → electrical"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत मोटर विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदलता है।\nElectric motor converts electrical energy to mechanical energy."
+  },
+  {
+   "id": "C10SCI-13-216",
+   "q": "BSEB शैली: विद्युत जनित्र किस ऊर्जा को किस ऊर्जा में बदलता है? / Generator converts which energy to which?",
+   "options": [
+    "रासायनिक → विद्युत / Chemical → electrical",
+    "विद्युत → यांत्रिक / Electrical → mechanical",
+    "ऊष्मीय → विद्युत / Thermal → electrical",
+    "यांत्रिक → विद्युत / Mechanical → electrical"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत जनित्र यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलता है।\nGenerator converts mechanical energy to electrical energy."
+  },
+  {
+   "id": "C10SCI-13-217",
+   "q": "BSEB शैली: विद्युत चुम्बकीय प्रेरण का सिद्धांत किस उपकरण में उपयोग होता है? / Electromagnetic induction principle is used in which device?",
+   "options": [
+    "बैटरी / Battery",
+    "मोटर / Motor",
+    "जनित्र / Generator",
+    "फ्यूज / Fuse"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत चुम्बकीय प्रेरण का सिद्धांत जनित्र में उपयोग होता है।\nElectromagnetic induction principle is used in generator."
+  },
+  {
+   "id": "C10SCI-13-218",
+   "q": "BSEB शैली: विद्युत धारा का चुम्बकीय प्रभाव किस उपकरण में उपयोग होता है? / Magnetic effect of current is used in which device?",
+   "options": [
+    "विद्युत मोटर / Electric motor",
+    "जनित्र / Generator",
+    "बैटरी / Battery",
+    "फ्यूज / Fuse"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत धारा का चुम्बकीय प्रभाव विद्युत मोटर में उपयोग होता है।\nMagnetic effect of current is used in electric motor."
+  },
+  {
+   "id": "C10SCI-13-219",
+   "q": "BSEB शैली: विद्युत चुम्बक बनाने के लिए किस सामग्री का उपयोग होता है? / Material to make electromagnet?",
+   "options": [
+    "इस्पात / Steel",
+    "नरम लोहा / Soft iron",
+    "ताँबा / Copper",
+    "पीतल / Brass"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत चुम्बक नरम लोहे से बनाया जाता है।\nElectromagnet is made of soft iron."
+  },
+  {
+   "id": "C10SCI-13-220",
+   "q": "BSEB शैली: घरेलू वायरिंग में उदासीन तार का रंग क्या है? / Color of neutral wire?",
+   "options": [
+    "हरा / Green",
+    "लाल / Red",
+    "काला / Black",
+    "पीला / Yellow"
+   ],
+   "answer": 2,
+   "explanation": "उदासीन तार काला रंग का है।\nNeutral wire is black."
+  },
+  {
+   "id": "C10SCI-13-221",
+   "q": "BSEB शैली: घरेलू विद्युत आपूर्ति का वोल्टता और आवृत्ति क्या है? / Domestic supply voltage and frequency?",
+   "options": [
+    "110 V, 50 Hz / 110 V, 50 Hz",
+    "110 V, 60 Hz / 110 V, 60 Hz",
+    "220 V, 60 Hz / 220 V, 60 Hz",
+    "220 V, 50 Hz / 220 V, 50 Hz"
+   ],
+   "answer": 3,
+   "explanation": "घरेलू आपूर्ति 220 V, 50 Hz पर होती है।\nDomestic supply is 220 V, 50 Hz."
+  }
+ ]
+}

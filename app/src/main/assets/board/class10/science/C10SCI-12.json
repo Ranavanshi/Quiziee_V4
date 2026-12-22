@@ -1,0 +1,2899 @@
+{
+ "chapter": 12,
+ "chapterName": "विद्युत / Electricity",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "C10SCI-12-001",
+   "q": "विद्युत धारा क्या है? / What is electric current?",
+   "options": [
+    "आवेश का कुल मान / The total amount of charge",
+    "आवेश के प्रवाह की दर / The rate of flow of electric charge",
+    "प्रतिरोध का मान / The value of resistance",
+    "विभवांतर का मान / The value of potential difference"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत धारा किसी चालक में आवेश के प्रवाह की दर है।\nElectric current is the rate of flow of electric charge through a conductor."
+  },
+  {
+   "id": "C10SCI-12-002",
+   "q": "विद्युत धारा की प्रबलता का SI मात्रक क्या है? / What is the SI unit of electric current?",
+   "options": [
+    "कूलॉम / Coulomb",
+    "वोल्ट / Volt",
+    "ओम / Ohm",
+    "ऐम्पियर / Ampere"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत धारा की प्रबलता को ऐम्पियर में मापा जाता है।\nThe strength of electric current is measured in ampere."
+  },
+  {
+   "id": "C10SCI-12-003",
+   "q": "विद्युत आवेश का SI मात्रक कौन-सा है? / Which is the SI unit of electric charge?",
+   "options": [
+    "ओम / Ohm",
+    "वोल्ट / Volt",
+    "कूलॉम / Coulomb",
+    "जूल / Joule"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत आवेश का SI मात्रक कूलॉम है।\nThe SI unit of electric charge is the coulomb."
+  },
+  {
+   "id": "C10SCI-12-004",
+   "q": "परिपथ में अभ्यस्त धारा की दिशा क्या होती है? / What is the direction of conventional current in a circuit?",
+   "options": [
+    "धनात्मक छोर से ऋणात्मक छोर की ओर / From the positive terminal to the negative terminal",
+    "ऋणात्मक छोर से धनात्मक छोर की ओर / From the negative terminal to the positive terminal",
+    "इलेक्ट्रॉनों के प्रवाह की दिशा में / In the direction of electron flow",
+    "दोनों छोरों से मध्य की ओर / From both terminals towards the middle"
+   ],
+   "answer": 0,
+   "explanation": "अभ्यस्त धारा की दिशा धनात्मक छोर से ऋणात्मक छोर की ओर मानी जाती है, जो इलेक्ट्रॉनों के प्रवाह के विपरीत है।\nConventional current is taken from the positive terminal to the negative terminal, opposite to the flow of electrons."
+  },
+  {
+   "id": "C10SCI-12-005",
+   "q": "धातुओं में विद्युत धारा के वाहक कौन होते हैं? / What are the charge carriers in metals?",
+   "options": [
+    "धनात्मक आयन / Positive ions",
+    "प्रोटॉन / Protons",
+    "न्यूट्रॉन / Neutrons",
+    "मुक्त इलेक्ट्रॉन / Free electrons"
+   ],
+   "answer": 3,
+   "explanation": "धातुओं में मुक्त इलेक्ट्रॉन विद्युत धारा के वाहक होते हैं।\nIn metals, free electrons are the charge carriers of electric current."
+  },
+  {
+   "id": "C10SCI-12-006",
+   "q": "वैद्युत अपघट्य के विलयन में विद्युत धारा के वाहक कौन होते हैं? / What are the charge carriers in an electrolyte solution?",
+   "options": [
+    "मुक्त इलेक्ट्रॉन / Free electrons",
+    "आयन / Ions",
+    "न्यूट्रॉन / Neutrons",
+    "परमाणु / Atoms"
+   ],
+   "answer": 1,
+   "explanation": "वैद्युत अपघट्य के विलयन में विद्युत धारा आयनों के प्रवाह से बहती है।\nIn an electrolyte solution, electric current flows by the movement of ions."
+  },
+  {
+   "id": "C10SCI-12-007",
+   "q": "एक ऐम्पियर की परिभाषा क्या है? / What is the definition of one ampere?",
+   "options": [
+    "1 वोल्ट विभवांतर प्रति सेकंड / 1 volt of potential difference per second",
+    "1 जूल ऊर्जा प्रति सेकंड / 1 joule of energy per second",
+    "1 कूलॉम आवेश प्रति सेकंड का प्रवाह / Flow of 1 coulomb of charge per second",
+    "1 ओम प्रतिरोध पर 1 वोल्ट / 1 volt across 1 ohm"
+   ],
+   "answer": 2,
+   "explanation": "जब चालक से प्रति सेकंड 1 कूलॉम आवेश प्रवाहित होता है, तो धारा 1 ऐम्पियर होती है।\nWhen 1 coulomb of charge flows through a conductor per second, the current is 1 ampere."
+  },
+  {
+   "id": "C10SCI-12-008",
+   "q": "एक माइक्रोऐम्पियर किसके बराबर होता है? / One microampere is equal to what?",
+   "options": [
+    "10⁻³ ऐम्पियर / 10⁻³ A",
+    "10⁻⁶ ऐम्पियर / 10⁻⁶ A",
+    "10⁻⁹ ऐम्पियर / 10⁻⁹ A",
+    "10⁶ ऐम्पियर / 10⁶ A"
+   ],
+   "answer": 1,
+   "explanation": "माइक्रो का अर्थ 10⁻⁶ होता है, इसलिए 1 माइक्रोऐम्पियर = 10⁻⁶ ऐम्पियर।\nMicro means 10⁻⁶, so 1 microampere = 10⁻⁶ ampere."
+  },
+  {
+   "id": "C10SCI-12-009",
+   "q": "एक मिलीऐम्पियर किसके बराबर होता है? / One milliampere is equal to what?",
+   "options": [
+    "10⁻⁶ ऐम्पियर / 10⁻⁶ A",
+    "10⁻³ ऐम्पियर / 10⁻³ A",
+    "10⁻² ऐम्पियर / 10⁻² A",
+    "10³ ऐम्पियर / 10³ A"
+   ],
+   "answer": 1,
+   "explanation": "मिली का अर्थ 10⁻³ होता है, इसलिए 1 मिलीऐम्पियर = 10⁻³ ऐम्पियर।\nMilli means 10⁻³, so 1 milliampere = 10⁻³ ampere."
+  },
+  {
+   "id": "C10SCI-12-010",
+   "q": "एक इलेक्ट्रॉन पर आवेश का मान कितना होता है? / What is the charge on one electron?",
+   "options": [
+    "1.6 × 10⁻¹⁹ किलोग्राम / 1.6 × 10⁻¹⁹ kg",
+    "1.6 × 10⁻¹⁹ कूलॉम / 1.6 × 10⁻¹⁹ C",
+    "6.25 × 10¹⁸ कूलॉम / 6.25 × 10¹⁸ C",
+    "1.6 × 10⁻²⁷ कूलॉम / 1.6 × 10⁻²⁷ C"
+   ],
+   "answer": 1,
+   "explanation": "एक इलेक्ट्रॉन पर ऋणावेश का परिमाण 1.6 × 10⁻¹⁹ कूलॉम होता है।\nThe magnitude of charge on one electron is 1.6 × 10⁻¹⁹ C."
+  },
+  {
+   "id": "C10SCI-12-011",
+   "q": "1 कूलॉम आवेश में लगभग कितने इलेक्ट्रॉनों का आवेश होता है? / About how many electrons make a charge of 1 coulomb?",
+   "options": [
+    "1.6 × 10¹⁹ इलेक्ट्रॉन / 1.6 × 10¹⁹ electrons",
+    "1.6 × 10⁻¹⁹ इलेक्ट्रॉन / 1.6 × 10⁻¹⁹ electrons",
+    "6.25 × 10⁻¹⁸ इलेक्ट्रॉन / 6.25 × 10⁻¹⁸ electrons",
+    "6.25 × 10¹⁸ इलेक्ट्रॉन / 6.25 × 10¹⁸ electrons"
+   ],
+   "answer": 3,
+   "explanation": "1 कूलॉम को इलेक्ट्रॉन आवेश से भाग देने पर लगभग 6.25 × 10¹⁸ इलेक्ट्रॉन मिलते हैं।\nDividing 1 coulomb by the electron charge gives about 6.25 × 10¹⁸ electrons."
+  },
+  {
+   "id": "C10SCI-12-012",
+   "q": "विद्युत परिपथ में धारा की माप किस यंत्र से की जाती है? / Which instrument measures current in an electric circuit?",
+   "options": [
+    "वोल्टमीटर / Voltmeter",
+    "ऐमीटर / Ammeter",
+    "गैल्वेनोमीटर / Galvanometer",
+    "ओममीटर / Ohmmeter"
+   ],
+   "answer": 1,
+   "explanation": "ऐमीटर से परिपथ में विद्युत धारा की माप की जाती है।\nAn ammeter measures the electric current in a circuit."
+  },
+  {
+   "id": "C10SCI-12-013",
+   "q": "ऐमीटर को विद्युत परिपथ में कैसे जोड़ा जाता है? / How is an ammeter connected in an electric circuit?",
+   "options": [
+    "बिना किसी संबंध के / Without any connection",
+    "समांतर क्रम में / In parallel",
+    "केवल धातु के सिरों पर / Only at the metal ends",
+    "श्रेणीक्रम में / In series"
+   ],
+   "answer": 3,
+   "explanation": "धारा मापने के लिए ऐमीटर को परिपथ में श्रेणीक्रम में जोड़ा जाता है।\nAn ammeter is connected in series so that the same current passes through it."
+  },
+  {
+   "id": "C10SCI-12-014",
+   "q": "आदर्श ऐमीटर का प्रतिरोध कैसा होना चाहिए? / What should the resistance of an ideal ammeter be?",
+   "options": [
+    "परिपथ के बराबर / Equal to the circuit resistance",
+    "अत्यधिक अनंत / Infinitely large",
+    "बहुत अधिक / Very large",
+    "लगभग शून्य / Nearly zero"
+   ],
+   "answer": 3,
+   "explanation": "आदर्श ऐमीटर का प्रतिरोध लगभग शून्य होता है ताकि वह परिपथ की धारा को प्रभावित न करे।\nAn ideal ammeter has nearly zero resistance so that it does not change the current in the circuit."
+  },
+  {
+   "id": "C10SCI-12-015",
+   "q": "श्रेणीक्रम में जुड़े प्रतिरोधों से होकर कौन-सी धारा बहती है? / What current flows through resistors connected in series?",
+   "options": [
+    "सबसे छोटे प्रतिरोध में सबसे कम धारा / Smallest current in the smallest resistor",
+    "सबसे बड़े प्रतिरोध में सबसे अधिक धारा / Largest current in the largest resistor",
+    "प्रत्येक प्रतिरोध में समान धारा / The same current in every resistor",
+    "प्रत्येक प्रतिरोध में अलग-अलग धारा / A different current in every resistor"
+   ],
+   "answer": 2,
+   "explanation": "श्रेणीक्रम संयोजन में प्रत्येक प्रतिरोध से समान धारा प्रवाहित होती है।\nIn a series combination, the same current flows through each resistor."
+  },
+  {
+   "id": "C10SCI-12-016",
+   "q": "समांतर क्रम में जुड़े प्रतिरोधों के बीच कौन-सी राशि समान रहती है? / Which quantity remains the same across resistors in parallel?",
+   "options": [
+    "प्रतिरोध / Resistance",
+    "धारा / Current",
+    "विभवांतर / Potential difference",
+    "आवेश / Charge"
+   ],
+   "answer": 2,
+   "explanation": "समांतर क्रम में प्रत्येक प्रतिरोध के सिरों पर विभवांतर समान रहता है।\nIn a parallel combination, the potential difference across each resistor is the same."
+  },
+  {
+   "id": "C10SCI-12-017",
+   "q": "बैटरी के बाहर अभ्यस्त धारा की दिशा क्या होती है? / What is the direction of conventional current outside a battery?",
+   "options": [
+    "ऋणात्मक सिरे से धनात्मक सिरे की ओर / From negative terminal to positive terminal",
+    "धनात्मक सिरे से ऋणात्मक सिरे की ओर / From positive terminal to negative terminal",
+    "केवल धनात्मक सिरे की ओर / Only towards the positive terminal",
+    "दोनों सिरों से बाहर की ओर / Outwards from both terminals"
+   ],
+   "answer": 1,
+   "explanation": "बैटरी के बाहर अभ्यस्त धारा धनात्मक सिरे से ऋणात्मक सिरे की ओर प्रवाहित होती है।\nOutside a battery, conventional current flows from the positive terminal to the negative terminal."
+  },
+  {
+   "id": "C10SCI-12-018",
+   "q": "बैटरी के भीतर अभ्यस्त धारा की दिशा क्या मानी जाती है? / What is the direction of conventional current inside a battery?",
+   "options": [
+    "दोनों दिशाओं में एक साथ / In both directions at once",
+    "धनात्मक सिरे से ऋणात्मक सिरे की ओर / From positive terminal to negative terminal",
+    "केवल बाहर की ओर / Only outwards",
+    "ऋणात्मक सिरे से धनात्मक सिरे की ओर / From negative terminal to positive terminal"
+   ],
+   "answer": 3,
+   "explanation": "बैटरी के भीतर धारा ऋणात्मक सिरे से धनात्मक सिरे की ओर जाती है, जिससे परिपथ पूरा होता है।\nInside a battery, current goes from the negative terminal to the positive terminal, completing the circuit."
+  },
+  {
+   "id": "C10SCI-12-019",
+   "q": "विद्युत परिपथ में धारा कब प्रवाहित होती है? / When does current flow in an electric circuit?",
+   "options": [
+    "जब कोई स्रोत न हो / When there is no source",
+    "जब परिपथ खुला हो / When the circuit is open",
+    "जब स्विच खुला हो / When the switch is open",
+    "जब परिपथ बंद हो / When the circuit is closed"
+   ],
+   "answer": 3,
+   "explanation": "परिपथ बंद होने पर ही उसमें विद्युत धारा प्रवाहित होती है।\nCurrent flows in a circuit only when the circuit is closed."
+  },
+  {
+   "id": "C10SCI-12-020",
+   "q": "विद्युत परिपथ किसे कहते हैं? / What is an electric circuit?",
+   "options": [
+    "केवल एक स्विच / Only a switch",
+    "केवल एक तार का टुकड़ा / Only a piece of wire",
+    "केवल एक बैटरी / Only a battery",
+    "विद्युत घटकों का बंद मार्ग / A closed path of electrical components"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत घटकों को जोड़कर बनाए गए बंद मार्ग को विद्युत परिपथ कहते हैं।\nAn electric circuit is a closed path formed by connecting electrical components."
+  },
+  {
+   "id": "C10SCI-12-021",
+   "q": "यदि किसी चालक से 0.5 A धारा 10 मिनट तक प्रवाहित हो, तो कुल आवेश कितना होगा? / If a current of 0.5 A flows through a conductor for 10 minutes, what total charge flows?",
+   "options": [
+    "30 कूलॉम / 30 C",
+    "300 कूलॉम / 300 C",
+    "5 कूलॉम / 5 C",
+    "3000 कूलॉम / 3000 C"
+   ],
+   "answer": 1,
+   "explanation": "Q = It = 0.5 × (10 × 60) = 300 कूलॉम।\nQ = It = 0.5 × (10 × 60) = 300 coulomb."
+  },
+  {
+   "id": "C10SCI-12-022",
+   "q": "2 A धारा 5 मिनट तक बहने पर कितना आवेश प्रवाहित होगा? / How much charge flows when 2 A of current flows for 5 minutes?",
+   "options": [
+    "10 कूलॉम / 10 C",
+    "600 कूलॉम / 600 C",
+    "120 कूलॉम / 120 C",
+    "1200 कूलॉम / 1200 C"
+   ],
+   "answer": 1,
+   "explanation": "Q = It = 2 × 300 = 600 कूलॉम।\nQ = It = 2 × 300 = 600 coulomb."
+  },
+  {
+   "id": "C10SCI-12-023",
+   "q": "किसी बल्ब से 1 मिनट में 120 कूलॉम आवेश प्रवाहित होता है। धारा का मान कितना है? / If 120 coulombs of charge flow through a bulb in 1 minute, what is the current?",
+   "options": [
+    "1 ऐम्पियर / 1 A",
+    "2 ऐम्पियर / 2 A",
+    "3 ऐम्पियर / 3 A",
+    "4 ऐम्पियर / 4 A"
+   ],
+   "answer": 1,
+   "explanation": "I = Q/t = 120/60 = 2 ऐम्पियर।\nI = Q/t = 120/60 = 2 ampere."
+  },
+  {
+   "id": "C10SCI-12-024",
+   "q": "किसी चालक से 1 A धारा 2 मिनट तक प्रवाहित होने पर आवेश का मान कितना होगा? / What charge flows through a conductor when 1 A flows for 2 minutes?",
+   "options": [
+    "160 कूलॉम / 160 C",
+    "100 कूलॉम / 100 C",
+    "140 कूलॉम / 140 C",
+    "120 कूलॉम / 120 C"
+   ],
+   "answer": 3,
+   "explanation": "Q = It = 1 × 120 = 120 कूलॉम।\nQ = It = 1 × 120 = 120 coulomb."
+  },
+  {
+   "id": "C10SCI-12-025",
+   "q": "यदि 30 सेकंड में 60 कूलॉम आवेश प्रवाहित हो, तो धारा कितनी होगी? / If 60 coulombs of charge flow in 30 seconds, what is the current?",
+   "options": [
+    "2 ऐम्पियर / 2 A",
+    "0.5 ऐम्पियर / 0.5 A",
+    "30 ऐम्पियर / 30 A",
+    "1800 ऐम्पियर / 1800 A"
+   ],
+   "answer": 0,
+   "explanation": "I = Q/t = 60/30 = 2 ऐम्पियर।\nI = Q/t = 60/30 = 2 ampere."
+  },
+  {
+   "id": "C10SCI-12-026",
+   "q": "3 A धारा 4 मिनट तक प्रवाहित होने पर कितना आवेश प्रवाहित होगा? / How much charge flows when 3 A flows for 4 minutes?",
+   "options": [
+    "432 कूलॉम / 432 C",
+    "12 कूलॉम / 12 C",
+    "720 कूलॉम / 720 C",
+    "72 कूलॉम / 72 C"
+   ],
+   "answer": 2,
+   "explanation": "Q = It = 3 × 240 = 720 कूलॉम।\nQ = It = 3 × 240 = 720 coulomb."
+  },
+  {
+   "id": "C10SCI-12-027",
+   "q": "2 सेकंड में 10 कूलॉम आवेश प्रवाहित होने पर धारा कितनी होगी? / What is the current when 10 coulombs flow in 2 seconds?",
+   "options": [
+    "5 ऐम्पियर / 5 A",
+    "2 ऐम्पियर / 2 A",
+    "20 ऐम्पियर / 20 A",
+    "0.2 ऐम्पियर / 0.2 A"
+   ],
+   "answer": 0,
+   "explanation": "I = Q/t = 10/2 = 5 ऐम्पियर।\nI = Q/t = 10/2 = 5 ampere."
+  },
+  {
+   "id": "C10SCI-12-028",
+   "q": "8 सेकंड में 1.6 कूलॉम आवेश प्रवाहित होने पर धारा कितनी होगी? / What is the current when 1.6 coulombs flow in 8 seconds?",
+   "options": [
+    "0.8 ऐम्पियर / 0.8 A",
+    "2 ऐम्पियर / 2 A",
+    "0.2 ऐम्पियर / 0.2 A",
+    "12.8 ऐम्पियर / 12.8 A"
+   ],
+   "answer": 2,
+   "explanation": "I = Q/t = 1.6/8 = 0.2 ऐम्पियर।\nI = Q/t = 1.6/8 = 0.2 ampere."
+  },
+  {
+   "id": "C10SCI-12-029",
+   "q": "0.2 A धारा 50 सेकंड तक प्रवाहित होने पर कितना आवेश प्रवाहित होगा? / How much charge flows when 0.2 A flows for 50 seconds?",
+   "options": [
+    "250 कूलॉम / 250 C",
+    "0.1 कूलॉम / 0.1 C",
+    "100 कूलॉम / 100 C",
+    "10 कूलॉम / 10 C"
+   ],
+   "answer": 3,
+   "explanation": "Q = It = 0.2 × 50 = 10 कूलॉम।\nQ = It = 0.2 × 50 = 10 coulomb."
+  },
+  {
+   "id": "C10SCI-12-030",
+   "q": "5 A धारा 2 मिनट तक प्रवाहित होने पर कितना आवेश प्रवाहित होगा? / How much charge flows when 5 A flows for 2 minutes?",
+   "options": [
+    "600 कूलॉम / 600 C",
+    "10 कूलॉम / 10 C",
+    "120 कूलॉम / 120 C",
+    "300 कूलॉम / 300 C"
+   ],
+   "answer": 0,
+   "explanation": "Q = It = 5 × 120 = 600 कूलॉम।\nQ = It = 5 × 120 = 600 coulomb."
+  },
+  {
+   "id": "C10SCI-12-031",
+   "q": "3 सेकंड में 12 कूलॉम आवेश प्रवाहित होने पर धारा का मान कितना होगा? / What is the current when 12 coulombs flow in 3 seconds?",
+   "options": [
+    "4 ऐम्पियर / 4 A",
+    "3 ऐम्पियर / 3 A",
+    "12 ऐम्पियर / 12 A",
+    "0.25 ऐम्पियर / 0.25 A"
+   ],
+   "answer": 0,
+   "explanation": "I = Q/t = 12/3 = 4 ऐम्पियर।\nI = Q/t = 12/3 = 4 ampere."
+  },
+  {
+   "id": "C10SCI-12-032",
+   "q": "0.5 कूलॉम प्रति सेकंड का आवेश प्रवाह कितनी धारा के बराबर है? / A charge flow of 0.5 coulomb per second equals what current?",
+   "options": [
+    "0.05 ऐम्पियर / 0.05 A",
+    "5 ऐम्पियर / 5 A",
+    "0.5 ऐम्पियर / 0.5 A",
+    "2 ऐम्पियर / 2 A"
+   ],
+   "answer": 2,
+   "explanation": "1 कूलॉम प्रति सेकंड = 1 A, इसलिए 0.5 कूलॉम प्रति सेकंड = 0.5 A।\n1 coulomb per second = 1 A, so 0.5 coulomb per second = 0.5 A."
+  },
+  {
+   "id": "C10SCI-12-033",
+   "q": "एक ऐमीटर के स्केल पर 0 और 2 A के बीच 20 विभाजन हैं। उसका अल्पतमांक कितना है? / An ammeter scale has 20 divisions between 0 and 2 A. What is its least count?",
+   "options": [
+    "0.2 ऐम्पियर / 0.2 A",
+    "0.01 ऐम्पियर / 0.01 A",
+    "0.1 ऐम्पियर / 0.1 A",
+    "0.02 ऐम्पियर / 0.02 A"
+   ],
+   "answer": 2,
+   "explanation": "अल्पतमांक = 2/20 = 0.1 A।\nLeast count = 2/20 = 0.1 A."
+  },
+  {
+   "id": "C10SCI-12-034",
+   "q": "एक वोल्टमीटर के स्केल पर 0 और 1 V के बीच 20 विभाजन हैं। उसका अल्पतमांक कितना है? / A voltmeter scale has 20 divisions between 0 and 1 V. What is its least count?",
+   "options": [
+    "0.05 वोल्ट / 0.05 V",
+    "0.5 वोल्ट / 0.5 V",
+    "0.005 वोल्ट / 0.005 V",
+    "0.0005 वोल्ट / 0.0005 V"
+   ],
+   "answer": 0,
+   "explanation": "अल्पतमांक = 1/20 = 0.05 V।\nLeast count = 1/20 = 0.05 V."
+  },
+  {
+   "id": "C10SCI-12-035",
+   "q": "1 A धारा 1 घंटे तक प्रवाहित होने पर कितना आवेश प्रवाहित होगा? / How much charge flows when 1 A flows for 1 hour?",
+   "options": [
+    "60 कूलॉम / 60 C",
+    "3600 कूलॉम / 3600 C",
+    "360 कूलॉम / 360 C",
+    "1 कूलॉम / 1 C"
+   ],
+   "answer": 1,
+   "explanation": "Q = It = 1 × 3600 = 3600 कूलॉम।\nQ = It = 1 × 3600 = 3600 coulomb."
+  },
+  {
+   "id": "C10SCI-12-036",
+   "q": "2.5 A धारा 4 सेकंड तक प्रवाहित होने पर कितना आवेश प्रवाहित होगा? / How much charge flows when 2.5 A flows for 4 seconds?",
+   "options": [
+    "0.625 कूलॉम / 0.625 C",
+    "6.5 कूलॉम / 6.5 C",
+    "10 कूलॉम / 10 C",
+    "100 कूलॉम / 100 C"
+   ],
+   "answer": 2,
+   "explanation": "Q = It = 2.5 × 4 = 10 कूलॉम।\nQ = It = 2.5 × 4 = 10 coulomb."
+  },
+  {
+   "id": "C10SCI-12-037",
+   "q": "यदि प्रति सेकंड 6.25 × 10¹⁸ इलेक्ट्रॉन किसी चालक से गुजरें, तो धारा लगभग कितनी होगी? / If 6.25 × 10¹⁸ electrons pass through a conductor per second, what is the approximate current?",
+   "options": [
+    "6.25 ऐम्पियर / 6.25 A",
+    "1.6 ऐम्पियर / 1.6 A",
+    "1 ऐम्पियर / 1 A",
+    "0.16 ऐम्पियर / 0.16 A"
+   ],
+   "answer": 2,
+   "explanation": "6.25 × 10¹⁸ इलेक्ट्रॉनों का आवेश 1 कूलॉम होता है, इसलिए धारा 1 A है।\nThe charge of 6.25 × 10¹⁸ electrons is 1 coulomb, so the current is 1 A."
+  },
+  {
+   "id": "C10SCI-12-038",
+   "q": "3.2 × 10⁻¹⁹ कूलॉम आवेश कितने इलेक्ट्रॉनों के आवेश के बराबर है? / The charge 3.2 × 10⁻¹⁹ coulomb equals the charge of how many electrons?",
+   "options": [
+    "1 इलेक्ट्रॉन / 1 electron",
+    "2 इलेक्ट्रॉन / 2 electrons",
+    "4 इलेक्ट्रॉन / 4 electrons",
+    "3.2 इलेक्ट्रॉन / 3.2 electrons"
+   ],
+   "answer": 1,
+   "explanation": "3.2 × 10⁻¹⁹ को 1.6 × 10⁻¹⁹ से भाग देने पर 2 इलेक्ट्रॉन मिलते हैं।\nDividing 3.2 × 10⁻¹⁹ by 1.6 × 10⁻¹⁹ gives 2 electrons."
+  },
+  {
+   "id": "C10SCI-12-039",
+   "q": "1 कूलॉम आवेश में इलेक्ट्रॉनों की संख्या लगभग कितनी होती है? / What is the approximate number of electrons in 1 coulomb of charge?",
+   "options": [
+    "1.6 × 10⁻¹⁹ / 1.6 × 10⁻¹⁹",
+    "1.6 × 10¹⁹ / 1.6 × 10¹⁹",
+    "6.25 × 10⁻¹⁸ / 6.25 × 10⁻¹⁸",
+    "6.25 × 10¹⁸ / 6.25 × 10¹⁸"
+   ],
+   "answer": 3,
+   "explanation": "1 C में इलेक्ट्रॉनों की संख्या = 1/(1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸।\nNumber of electrons in 1 C = 1/(1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸."
+  },
+  {
+   "id": "C10SCI-12-040",
+   "q": "2 × 10² सेकंड में 4 × 10³ कूलॉम आवेश प्रवाहित होने पर धारा कितनी होगी? / What is the current when 4 × 10³ coulombs flow in 2 × 10² seconds?",
+   "options": [
+    "2 ऐम्पियर / 2 A",
+    "20 ऐम्पियर / 20 A",
+    "200 ऐम्पियर / 200 A",
+    "0.05 ऐम्पियर / 0.05 A"
+   ],
+   "answer": 1,
+   "explanation": "I = Q/t = (4 × 10³)/(2 × 10²) = 20 ऐम्पियर।\nI = Q/t = (4 × 10³)/(2 × 10²) = 20 ampere."
+  },
+  {
+   "id": "C10SCI-12-041",
+   "q": "दो बिंदुओं के बीच विद्युत विभवांतर क्या होता है? / What is electric potential difference between two points?",
+   "options": [
+    "चालक द्वारा रोका गया प्रवाह / The opposition offered by a conductor",
+    "एकांक समय में प्रवाहित आवेश / Charge flowing in unit time",
+    "एकांक धनावेश को एक बिंदु से दूसरे तक ले जाने में किया गया कार्य / Work done to move unit positive charge from one point to the other",
+    "एकांक समय में उपभुक्त ऊर्जा / Energy used in unit time"
+   ],
+   "answer": 2,
+   "explanation": "विभवांतर एकांक धनावेश को दो बिंदुओं के बीच ले जाने में किए गए कार्य के बराबर होता है।\nPotential difference equals the work done in moving unit positive charge between two points."
+  },
+  {
+   "id": "C10SCI-12-042",
+   "q": "विभवांतर का SI मात्रक कौन-सा है? / What is the SI unit of potential difference?",
+   "options": [
+    "वोल्ट / Volt",
+    "ऐम्पियर / Ampere",
+    "ओम / Ohm",
+    "वाट / Watt"
+   ],
+   "answer": 0,
+   "explanation": "विभवांतर का SI मात्रक वोल्ट है।\nThe SI unit of potential difference is the volt."
+  },
+  {
+   "id": "C10SCI-12-043",
+   "q": "1 वोल्ट किसके बराबर होता है? / One volt is equal to what?",
+   "options": [
+    "1 ओम प्रति कूलॉम / 1 ohm per coulomb",
+    "1 जूल प्रति सेकंड / 1 joule per second",
+    "1 कूलॉम प्रति सेकंड / 1 coulomb per second",
+    "1 जूल प्रति कूलॉम / 1 joule per coulomb"
+   ],
+   "answer": 3,
+   "explanation": "1 वोल्ट = 1 जूल/कूलॉम, क्योंकि V = W/Q।\n1 volt = 1 joule/coulomb, because V = W/Q."
+  },
+  {
+   "id": "C10SCI-12-044",
+   "q": "विद्युत विभवांतर, कार्य और आवेश में सही संबंध कौन-सा है? / Which is the correct relation between potential difference, work and charge?",
+   "options": [
+    "V = W/Q / V = W/Q",
+    "V = WQ / V = WQ",
+    "V = Q/W / V = Q/W",
+    "V = W + Q / V = W + Q"
+   ],
+   "answer": 0,
+   "explanation": "विभवांतर V = W/Q होता है, जहाँ W किया गया कार्य और Q आवेश है।\nPotential difference V = W/Q, where W is work done and Q is charge."
+  },
+  {
+   "id": "C10SCI-12-045",
+   "q": "विभवांतर मापने के लिए किस यंत्र का उपयोग किया जाता है? / Which instrument is used to measure potential difference?",
+   "options": [
+    "वोल्टमीटर / Voltmeter",
+    "ऐमीटर / Ammeter",
+    "गैल्वेनोमीटर / Galvanometer",
+    "थर्मामीटर / Thermometer"
+   ],
+   "answer": 0,
+   "explanation": "दो बिंदुओं के बीच विभवांतर मापने के लिए वोल्टमीटर का उपयोग होता है।\nA voltmeter is used to measure the potential difference between two points."
+  },
+  {
+   "id": "C10SCI-12-046",
+   "q": "वोल्टमीटर को विद्युत परिपथ में कैसे जोड़ा जाता है? / How is a voltmeter connected in an electric circuit?",
+   "options": [
+    "केवल स्विच के स्थान पर / Only in place of the switch",
+    "श्रेणीक्रम में / In series",
+    "समांतर क्रम में / In parallel",
+    "केवल बैटरी के भीतर / Only inside the battery"
+   ],
+   "answer": 2,
+   "explanation": "विभवांतर मापने के लिए वोल्टमीटर को उन दो बिंदुओं के बीच समांतर क्रम में जोड़ा जाता है।\nA voltmeter is connected in parallel between the two points whose potential difference is to be measured."
+  },
+  {
+   "id": "C10SCI-12-047",
+   "q": "आदर्श वोल्टमीटर का प्रतिरोध कैसा होना चाहिए? / What should the resistance of an ideal voltmeter be?",
+   "options": [
+    "ऋणात्मक / Negative",
+    "लगभग शून्य / Nearly zero",
+    "परिपथ के बराबर / Equal to the circuit resistance",
+    "अत्यधिक उच्च / Extremely high"
+   ],
+   "answer": 3,
+   "explanation": "आदर्श वोल्टमीटर का प्रतिरोध अत्यधिक उच्च होता है ताकि वह परिपथ से धारा न ले।\nAn ideal voltmeter has extremely high resistance so that it draws almost no current from the circuit."
+  },
+  {
+   "id": "C10SCI-12-048",
+   "q": "किसी सेल के विद्युत वाहक बल का SI मात्रक क्या है? / What is the SI unit of electromotive force of a cell?",
+   "options": [
+    "ऐम्पियर / Ampere",
+    "ओम / Ohm",
+    "वोल्ट / Volt",
+    "कूलॉम / Coulomb"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत वाहक बल का SI मात्रक भी वोल्ट होता है।\nThe SI unit of electromotive force is also the volt."
+  },
+  {
+   "id": "C10SCI-12-049",
+   "q": "बैटरी से किस प्रकार की धारा प्राप्त होती है? / What type of current is obtained from a battery?",
+   "options": [
+    "केवल उच्च आवृत्ति धारा / Only high-frequency current",
+    "प्रत्यावर्ती धारा / Alternating current",
+    "दिष्ट धारा / Direct current",
+    "कोई धारा नहीं / No current"
+   ],
+   "answer": 2,
+   "explanation": "बैटरी दिष्ट धारा देती है, जिसकी दिशा समय के साथ नहीं बदलती।\nA battery gives direct current, whose direction does not change with time."
+  },
+  {
+   "id": "C10SCI-12-050",
+   "q": "भारत में घरों में मिलने वाली प्रत्यावर्ती धारा की आवृत्ति कितनी होती है? / What is the frequency of alternating current supplied to homes in India?",
+   "options": [
+    "80 हर्ट्ज़ / 80 Hz",
+    "60 हर्ट्ज़ / 60 Hz",
+    "70 हर्ट्ज़ / 70 Hz",
+    "50 हर्ट्ज़ / 50 Hz"
+   ],
+   "answer": 3,
+   "explanation": "भारत में घरों में 50 Hz आवृत्ति की प्रत्यावर्ती धारा मिलती है।\nIn India, homes receive alternating current of frequency 50 Hz."
+  },
+  {
+   "id": "C10SCI-12-051",
+   "q": "भारत में घरों में विद्युत आपूर्ति कितने विभवांतर पर होती है? / At what potential difference is electricity supplied to homes in India?",
+   "options": [
+    "110 वोल्ट / 110 V",
+    "220 वोल्ट / 220 V",
+    "12 वोल्ट / 12 V",
+    "440 वोल्ट / 440 V"
+   ],
+   "answer": 1,
+   "explanation": "भारत में घरेलू विद्युत आपूर्ति 220 V पर प्रत्यावर्ती धारा के रूप में होती है।\nIn India, domestic electricity is supplied at 220 V as alternating current."
+  },
+  {
+   "id": "C10SCI-12-052",
+   "q": "प्रत्यावर्ती धारा उत्पन्न करने वाली युक्ति कौन-सी है? / Which device generates alternating current?",
+   "options": [
+    "प्रतिरोधक / Resistor",
+    "ऐमीटर / Ammeter",
+    "वोल्टमीटर / Voltmeter",
+    "जनित्र / Generator"
+   ],
+   "answer": 3,
+   "explanation": "जनित्र प्रत्यावर्ती धारा उत्पन्न करता है।\nA generator produces alternating current."
+  },
+  {
+   "id": "C10SCI-12-053",
+   "q": "12 V विभवांतर के दो बिंदुओं के बीच 2 कूलॉम आवेश को ले जाने में कितना कार्य होगा? / How much work is done in moving 2 coulombs of charge through a potential difference of 12 V?",
+   "options": [
+    "24 जूल / 24 J",
+    "6 जूल / 6 J",
+    "14 जूल / 14 J",
+    "10 जूल / 10 J"
+   ],
+   "answer": 0,
+   "explanation": "W = VQ = 12 × 2 = 24 जूल।\nW = VQ = 12 × 2 = 24 joule."
+  },
+  {
+   "id": "C10SCI-12-054",
+   "q": "6 V विभवांतर के दो बिंदुओं के बीच 3 कूलॉम आवेश को ले जाने में कितना कार्य होगा? / How much work is done in moving 3 coulombs of charge through a potential difference of 6 V?",
+   "options": [
+    "18 जूल / 18 J",
+    "2 जूल / 2 J",
+    "9 जूल / 9 J",
+    "3 जूल / 3 J"
+   ],
+   "answer": 0,
+   "explanation": "W = VQ = 6 × 3 = 18 जूल।\nW = VQ = 6 × 3 = 18 joule."
+  },
+  {
+   "id": "C10SCI-12-055",
+   "q": "9 V विभवांतर के दो बिंदुओं के बीच 0.5 कूलॉम आवेश को ले जाने में कितना कार्य होगा? / How much work is done in moving 0.5 coulomb of charge through a potential difference of 9 V?",
+   "options": [
+    "9.5 जूल / 9.5 J",
+    "18 जूल / 18 J",
+    "4.5 जूल / 4.5 J",
+    "0.5 जूल / 0.5 J"
+   ],
+   "answer": 2,
+   "explanation": "W = VQ = 9 × 0.5 = 4.5 जूल।\nW = VQ = 9 × 0.5 = 4.5 joule."
+  },
+  {
+   "id": "C10SCI-12-056",
+   "q": "जूल प्रति कूलॉम किस मात्रक के बराबर होता है? / Joule per coulomb is equal to which unit?",
+   "options": [
+    "वाट / Watt",
+    "ऐम्पियर / Ampere",
+    "ओम / Ohm",
+    "वोल्ट / Volt"
+   ],
+   "answer": 3,
+   "explanation": "1 जूल प्रति कूलॉम = 1 वोल्ट, क्योंकि V = W/Q।\n1 joule per coulomb = 1 volt, because V = W/Q."
+  },
+  {
+   "id": "C10SCI-12-057",
+   "q": "किस विद्युत घटक पर धनात्मक और ऋणात्मक चिह्न अंकित नहीं होता? / Which electrical component has no positive or negative signs marked on it?",
+   "options": [
+    "प्रतिरोधक / Resistor",
+    "विद्युत सेल / Electric cell",
+    "बैटरी / Battery",
+    "ऐमीटर / Ammeter"
+   ],
+   "answer": 0,
+   "explanation": "प्रतिरोधक के सिरे धनात्मक या ऋणात्मक नहीं होते, इसलिए उस पर चिह्न नहीं होते।\nA resistor has no positive or negative terminals, so no signs are marked on it."
+  },
+  {
+   "id": "C10SCI-12-058",
+   "q": "प्रत्यावर्ती धारा की क्या विशेषता है? / What is a characteristic of alternating current?",
+   "options": [
+    "इसकी आवृत्ति सदैव शून्य होती है / Its frequency is always zero",
+    "यह कभी दिशा नहीं बदलती / It never changes direction",
+    "यह केवल बैटरी से मिलती है / It is obtained only from a battery",
+    "यह समय के साथ अपनी दिशा बदलती है / It changes its direction with time"
+   ],
+   "answer": 3,
+   "explanation": "प्रत्यावर्ती धारा समय के साथ अपनी दिशा बदलती है।\nAlternating current changes its direction with time."
+  },
+  {
+   "id": "C10SCI-12-059",
+   "q": "1 किलोवोल्ट कितने वोल्ट के बराबर होता है? / One kilovolt is equal to how many volts?",
+   "options": [
+    "1000 वोल्ट / 1000 V",
+    "100 वोल्ट / 100 V",
+    "10 वोल्ट / 10 V",
+    "10000 वोल्ट / 10000 V"
+   ],
+   "answer": 0,
+   "explanation": "किलो का अर्थ 1000 होता है, इसलिए 1 kV = 1000 V।\nKilo means 1000, so 1 kV = 1000 V."
+  },
+  {
+   "id": "C10SCI-12-060",
+   "q": "जब किसी सेल से धारा ली जाती है, तो उसके सिरों का विभवांतर कैसा होता है? / When current is drawn from a cell, how does the potential difference across it compare with its emf?",
+   "options": [
+    "सदैव शून्य / Always zero",
+    "विद्युत वाहक बल से अधिक / More than the emf",
+    "विद्युत वाहक बल का दोगुना / Double the emf",
+    "विद्युत वाहक बल से कम / Less than the emf"
+   ],
+   "answer": 3,
+   "explanation": "सेल के भीतर आंतरिक प्रतिरोध के कारण धारा लेते समय सिरों का विभवांतर emf से कम होता है।\nBecause of internal resistance, the terminal potential difference is less than the emf when current is drawn."
+  },
+  {
+   "id": "C10SCI-12-061",
+   "q": "परिपथ में धारा को बिना स्रोत बदले नियंत्रित करने के लिए किस घटक का उपयोग होता है? / Which component controls current in a circuit without changing the source?",
+   "options": [
+    "प्रकाश बल्ब / Electric bulb",
+    "वोल्टमीटर / Voltmeter",
+    "रिओस्टेट / Rheostat",
+    "सेल / Cell"
+   ],
+   "answer": 2,
+   "explanation": "रिओस्टेट अपने प्रतिरोध को बदलकर परिपथ में धारा को नियंत्रित करता है।\nA rheostat controls current in a circuit by changing its resistance."
+  },
+  {
+   "id": "C10SCI-12-062",
+   "q": "परिपथ में विद्युत धारा को तुरंत रोकने या चालू करने के लिए किसका उपयोग होता है? / What is used to stop or start the current in a circuit at once?",
+   "options": [
+    "प्रतिरोधक / Resistor",
+    "स्विच या प्लग की / Switch or plug key",
+    "ऐमीटर / Ammeter",
+    "बैटरी / Battery"
+   ],
+   "answer": 1,
+   "explanation": "स्विच या प्लग की परिपथ को खोलकर या बंद करके धारा को नियंत्रित करती है।\nA switch or plug key opens or closes the circuit to control the current."
+  },
+  {
+   "id": "C10SCI-12-063",
+   "q": "खुले परिपथ में विद्युत धारा का मान कितना होता है? / What is the current in an open circuit?",
+   "options": [
+    "ऐम्पियर के बराबर / Equal to one ampere",
+    "अधिकतम / Maximum",
+    "शून्य / Zero",
+    "अनंत / Infinite"
+   ],
+   "answer": 2,
+   "explanation": "खुले परिपथ में मार्ग टूटा होता है, इसलिए धारा शून्य होती है।\nIn an open circuit the path is broken, so the current is zero."
+  },
+  {
+   "id": "C10SCI-12-064",
+   "q": "बंद परिपथ में क्या होता है? / What happens in a closed circuit?",
+   "options": [
+    "प्रतिरोध सदैव शून्य हो जाता है / Resistance always becomes zero",
+    "धारा सदैव शून्य रहती है / Current always remains zero",
+    "केवल वोल्टेज बढ़ता है / Only voltage increases",
+    "धारा प्रवाहित होती है / Current flows"
+   ],
+   "answer": 3,
+   "explanation": "बंद परिपथ में मार्ग पूरा होता है, इसलिए विद्युत धारा प्रवाहित होती है।\nIn a closed circuit the path is complete, so electric current flows."
+  },
+  {
+   "id": "C10SCI-12-065",
+   "q": "विद्युत फ्यूज को परिपथ में कैसे जोड़ा जाता है? / How is an electric fuse connected in a circuit?",
+   "options": [
+    "श्रेणीक्रम में / In series",
+    "समांतर क्रम में / In parallel",
+    "केवल न्यूट्रल तार से अलग / Separately from the neutral wire",
+    "बिना किसी तार के / Without any wire"
+   ],
+   "answer": 0,
+   "explanation": "फ्यूज को श्रेणीक्रम में जोड़ा जाता है ताकि अधिक धारा बहने पर वह परिपथ को तोड़ दे।\nA fuse is connected in series so that it breaks the circuit when too much current flows."
+  },
+  {
+   "id": "C10SCI-12-066",
+   "q": "विद्युत फ्यूज किस प्रभाव पर कार्य करता है? / On which effect does an electric fuse work?",
+   "options": [
+    "धारा के ऊष्मीय प्रभाव पर / On the heating effect of current",
+    "धारा के चुंबकीय प्रभाव पर / On the magnetic effect of current",
+    "धारा के रासायनिक प्रभाव पर / On the chemical effect of current",
+    "प्रकाश के प्रभाव पर / On the effect of light"
+   ],
+   "answer": 0,
+   "explanation": "फ्यूज धारा के ऊष्मीय प्रभाव से पिघलकर परिपथ को तोड़ता है।\nA fuse melts due to the heating effect of current and breaks the circuit."
+  },
+  {
+   "id": "C10SCI-12-067",
+   "q": "फ्यूज तार का गलनांक कैसा होना चाहिए? / What should be the melting point of a fuse wire?",
+   "options": [
+    "अधिक / High",
+    "कम / Low",
+    "बहुत अधिक / Very high",
+    "गलनांक होना आवश्यक नहीं / Melting point is not needed"
+   ],
+   "answer": 1,
+   "explanation": "फ्यूज तार का गलनांक कम होता है ताकि अधिक धारा पर वह जल्दी पिघल जाए।\nA fuse wire has a low melting point so that it melts quickly when the current is too high."
+  },
+  {
+   "id": "C10SCI-12-068",
+   "q": "निम्नलिखित में कौन सुरक्षा युक्ति नहीं है? / Which of the following is not a safety device?",
+   "options": [
+    "फ्यूज तार / Fuse wire",
+    "वोल्टमीटर / Voltmeter",
+    "मिनिएचर सर्किट ब्रेकर (MCB) / MCB",
+    "भू-संपर्क तार / Earthing wire"
+   ],
+   "answer": 1,
+   "explanation": "वोल्टमीटर विभवांतर मापता है, यह सुरक्षा युक्ति नहीं है।\nA voltmeter measures potential difference; it is not a safety device."
+  },
+  {
+   "id": "C10SCI-12-069",
+   "q": "MCB का पूरा नाम क्या है? / What is the full form of MCB?",
+   "options": [
+    "मिनिएचर सर्किट ब्रेकर / Miniature Circuit Breaker",
+    "मेन सर्किट बोर्ड / Main Circuit Board",
+    "मल्टी कंट्रोल ब्रेकर / Multi Control Breaker",
+    "मोटर कंट्रोल ब्लॉक / Motor Control Block"
+   ],
+   "answer": 0,
+   "explanation": "MCB का पूरा नाम मिनिएचर सर्किट ब्रेकर है।\nThe full form of MCB is Miniature Circuit Breaker."
+  },
+  {
+   "id": "C10SCI-12-070",
+   "q": "अधिक धारा या शॉर्ट सर्किट होने पर MCB क्या करता है? / What does an MCB do during overcurrent or a short circuit?",
+   "options": [
+    "प्रतिरोध को शून्य कर देता है / It makes resistance zero",
+    "धारा को और बढ़ा देता है / It increases the current further",
+    "परिपथ को स्वतः तोड़ देता है / It automatically breaks the circuit",
+    "बैटरी बदल देता है / It replaces the battery"
+   ],
+   "answer": 2,
+   "explanation": "MCB अधिक धारा बहने पर स्वतः परिपथ तोड़ देता है और दोबारा चालू किया जा सकता है।\nAn MCB automatically breaks the circuit when current is too high and can be switched on again."
+  },
+  {
+   "id": "C10SCI-12-071",
+   "q": "भू-संपर्क का मुख्य उद्देश्य क्या है? / What is the main purpose of earthing?",
+   "options": [
+    "धारा बढ़ाना / Increasing the current",
+    "विद्युत बिल कम करना / Reducing the electricity bill",
+    "विद्युत रिसाव से झटके से सुरक्षा / Protection from electric shock due to leakage",
+    "आवृत्ति बढ़ाना / Increasing the frequency"
+   ],
+   "answer": 2,
+   "explanation": "भू-संपर्क विद्युत रिसाव को जमीन में भेजकर झटके से सुरक्षा देता है।\nEarthing sends leaked current safely to the ground and protects from electric shock."
+  },
+  {
+   "id": "C10SCI-12-072",
+   "q": "विद्युत सेल किस ऊर्जा को विद्युत ऊर्जा में बदलता है? / What energy does an electric cell convert into electrical energy?",
+   "options": [
+    "प्रकाश ऊर्जा / Light energy",
+    "ऊष्मीय ऊर्जा / Heat energy",
+    "यांत्रिक ऊर्जा / Mechanical energy",
+    "रासायनिक ऊर्जा / Chemical energy"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत सेल अपनी रासायनिक ऊर्जा को विद्युत ऊर्जा में बदलता है।\nAn electric cell converts its chemical energy into electrical energy."
+  },
+  {
+   "id": "C10SCI-12-073",
+   "q": "बैटरी क्या है? / What is a battery?",
+   "options": [
+    "एक या अधिक सेलों का समूह / A group of one or more cells",
+    "केवल एक प्रतिरोधक / Only one resistor",
+    "केवल एक स्विच / Only one switch",
+    "एक प्रकार का वोल्टमीटर / A type of voltmeter"
+   ],
+   "answer": 0,
+   "explanation": "कई सेलों को जोड़कर बैटरी बनती है, जो अधिक विभवांतर देती है।\nA battery is made by joining cells together to give a higher potential difference."
+  },
+  {
+   "id": "C10SCI-12-074",
+   "q": "विद्युत धारा का विरोध करने वाले घटक को क्या कहते हैं? / What is a component that opposes electric current called?",
+   "options": [
+    "सेल / Cell",
+    "प्रतिरोधक / Resistor",
+    "स्विच / Switch",
+    "फ्यूज / Fuse"
+   ],
+   "answer": 1,
+   "explanation": "जो घटक धारा के प्रवाह का विरोध करता है, उसे प्रतिरोधक कहते हैं।\nA component that opposes the flow of current is called a resistor."
+  },
+  {
+   "id": "C10SCI-12-075",
+   "q": "निम्नलिखित में कौन विद्युत का चालक है? / Which of the following is a conductor of electricity?",
+   "options": [
+    "रबर / Rubber",
+    "ऐलुमिनियम / Aluminium",
+    "काँच / Glass",
+    "प्लास्टिक / Plastic"
+   ],
+   "answer": 1,
+   "explanation": "ऐलुमिनियम में मुक्त इलेक्ट्रॉन होते हैं, इसलिए यह विद्युत का चालक है।\nAluminium has free electrons, so it conducts electricity."
+  },
+  {
+   "id": "C10SCI-12-076",
+   "q": "निम्नलिखित में कौन विद्युत का कुचालक है? / Which of the following is an insulator of electricity?",
+   "options": [
+    "ऐलुमिनियम / Aluminium",
+    "ताँबा / Copper",
+    "रबर / Rubber",
+    "चाँदी / Silver"
+   ],
+   "answer": 2,
+   "explanation": "रबर में मुक्त आवेश वाहक नहीं होते, इसलिए यह विद्युत का कुचालक है।\nRubber has no free charge carriers, so it is an insulator of electricity."
+  },
+  {
+   "id": "C10SCI-12-077",
+   "q": "निम्नलिखित में कौन विद्युत का सुचालक है? / Which of the following is a good conductor of electricity?",
+   "options": [
+    "ग्रेफाइट / Graphite",
+    "सल्फर / Sulphur",
+    "आयोडीन / Iodine",
+    "प्लास्टिक / Plastic"
+   ],
+   "answer": 0,
+   "explanation": "ग्रेफाइट में मुक्त इलेक्ट्रॉन होते हैं, इसलिए यह विद्युत का सुचालक है।\nGraphite has free electrons, so it conducts electricity well."
+  },
+  {
+   "id": "C10SCI-12-078",
+   "q": "स्विच को घरेलू परिपथ में किस तार में लगाया जाता है? / In a domestic circuit, the switch is put in which wire?",
+   "options": [
+    "जीवित तार में / Live wire",
+    "न्यूट्रल तार में / Neutral wire",
+    "भू-संपर्क तार में / Earth wire",
+    "किसी भी तार में / Any wire"
+   ],
+   "answer": 0,
+   "explanation": "स्विच को जीवित तार में लगाया जाता है ताकि स्विच बंद करने पर उपकरण सुरक्षित रहे।\nThe switch is put in the live wire so that the appliance is safe when the switch is off."
+  },
+  {
+   "id": "C10SCI-12-079",
+   "q": "विद्युत बल्ब में विद्युत ऊर्जा का कौन-सा भाग मुख्य रूप से प्रकाश में बदलता है? / In an electric bulb, which part mainly converts electrical energy into light?",
+   "options": [
+    "काँच का बल्ब / Glass bulb",
+    "तंतु / Filament",
+    "धातु का आधार / Metal base",
+    "तार / Connecting wire"
+   ],
+   "answer": 1,
+   "explanation": "बल्ब का तंतु अत्यधिक गर्म होकर प्रकाश देता है।\nThe filament of a bulb becomes very hot and gives out light."
+  },
+  {
+   "id": "C10SCI-12-080",
+   "q": "विद्युत परिपथ में प्रतिरोध बदलने के लिए निम्नलिखित में किसका उपयोग किया जाता है? / Which of the following is used to change resistance in a circuit?",
+   "options": [
+    "ऐमीटर / Ammeter",
+    "रिओस्टेट / Rheostat",
+    "वोल्टमीटर / Voltmeter",
+    "सेल / Cell"
+   ],
+   "answer": 1,
+   "explanation": "रिओस्टेट एक चर प्रतिरोध है, जिससे परिपथ का प्रतिरोध बदला जाता है।\nA rheostat is a variable resistance used to change the resistance of a circuit."
+  },
+  {
+   "id": "C10SCI-12-081",
+   "q": "ओम का नियम क्या कहता है? / What does Ohm's law state?",
+   "options": [
+    "विभवांतर सदैव धारा के बराबर होता है / Potential difference always equals current",
+    "धारा सदैव विभवांतर के व्युत्क्रमानुपाती होती है / Current is always inversely proportional to potential difference",
+    "प्रतिरोध सदैव शून्य होता है / Resistance is always zero",
+    "स्थिर ताप पर धारा विभवांतर के समानुपाती होती है / At constant temperature, current is directly proportional to potential difference"
+   ],
+   "answer": 3,
+   "explanation": "ओम के नियम के अनुसार स्थिर ताप पर V ∝ I होता है।\nAccording to Ohm's law, at constant temperature V ∝ I."
+  },
+  {
+   "id": "C10SCI-12-082",
+   "q": "ओम के नियम का सूत्र कौन-सा है? / Which is the formula of Ohm's law?",
+   "options": [
+    "I = VR / I = VR",
+    "V = I/R / V = I/R",
+    "V = IR / V = IR",
+    "R = VI / R = VI"
+   ],
+   "answer": 2,
+   "explanation": "ओम के नियम के अनुसार V = IR होता है।\nAccording to Ohm's law, V = IR."
+  },
+  {
+   "id": "C10SCI-12-083",
+   "q": "ओम के नियम के अनुसार प्रतिरोध का सूत्र कौन-सा है? / According to Ohm's law, which is the formula for resistance?",
+   "options": [
+    "R = V + I / R = V + I",
+    "R = VI / R = VI",
+    "R = I/V / R = I/V",
+    "R = V/I / R = V/I"
+   ],
+   "answer": 3,
+   "explanation": "V = IR से R = V/I प्राप्त होता है।\nFrom V = IR, we get R = V/I."
+  },
+  {
+   "id": "C10SCI-12-084",
+   "q": "ओम का नियम किस शर्त पर लागू होता है? / Under which condition does Ohm's law apply?",
+   "options": [
+    "केवल धारा बदलने पर / Only when current changes",
+    "ताप बदलते रहने पर / When temperature keeps changing",
+    "ताप स्थिर रहने पर / When temperature remains constant",
+    "केवल प्रतिरोध शून्य होने पर / Only when resistance is zero"
+   ],
+   "answer": 2,
+   "explanation": "ओम का नियम तभी लागू होता है जब चालक का ताप स्थिर रहे।\nOhm's law applies when the temperature of the conductor stays constant."
+  },
+  {
+   "id": "C10SCI-12-085",
+   "q": "प्रतिरोध का SI मात्रक कौन-सा है? / What is the SI unit of resistance?",
+   "options": [
+    "ओम / Ohm",
+    "वोल्ट / Volt",
+    "ऐम्पियर / Ampere",
+    "वाट / Watt"
+   ],
+   "answer": 0,
+   "explanation": "प्रतिरोध का SI मात्रक ओम (Ω) है।\nThe SI unit of resistance is the ohm (Ω)."
+  },
+  {
+   "id": "C10SCI-12-086",
+   "q": "1 ओम की परिभाषा क्या है? / What is the definition of 1 ohm?",
+   "options": [
+    "1 J कार्य पर 1 C आवेश / Work of 1 J on 1 C charge",
+    "1 V विभवांतर पर 1 C आवेश बहने पर प्रतिरोध / Resistance when 1 C flows at 1 V",
+    "1 V विभवांतर पर 1 A धारा बहने पर प्रतिरोध / Resistance when 1 A flows at 1 V potential difference",
+    "1 W शक्ति पर 1 V विभवांतर / Power of 1 W at 1 V"
+   ],
+   "answer": 2,
+   "explanation": "यदि 1 वोल्ट विभवांतर पर 1 ऐम्पियर धारा बहे, तो प्रतिरोध 1 ओम होता है।\nIf 1 ampere flows at 1 volt, the resistance is 1 ohm."
+  },
+  {
+   "id": "C10SCI-12-087",
+   "q": "किसी चालक के लिए V/I का मान क्या दर्शाता है? / For a conductor, what does the value V/I represent?",
+   "options": [
+    "प्रतिरोध / Resistance",
+    "शक्ति / Power",
+    "आवेश / Charge",
+    "आवृत्ति / Frequency"
+   ],
+   "answer": 0,
+   "explanation": "ओम के नियम से V/I = R, अर्थात प्रतिरोध।\nFrom Ohm's law, V/I = R, that is resistance."
+  },
+  {
+   "id": "C10SCI-12-088",
+   "q": "ओमीय चालक के लिए V-I ग्राफ कैसा होता है? / What is the V-I graph for an ohmic conductor?",
+   "options": [
+    "क्षैतिज सीधी रेखा / A horizontal straight line",
+    "मूल बिंदु से न गुजरने वाला वक्र / A curve not passing through the origin",
+    "मूल बिंदु से गुजरने वाली सीधी रेखा / A straight line passing through the origin",
+    "ऊर्ध्वाधर सीधी रेखा / A vertical straight line"
+   ],
+   "answer": 2,
+   "explanation": "ओमीय चालक में V और I समानुपाती होते हैं, इसलिए ग्राफ मूल बिंदु से गुजरने वाली सीधी रेखा होती है।\nIn an ohmic conductor V and I are proportional, so the graph is a straight line through the origin."
+  },
+  {
+   "id": "C10SCI-12-089",
+   "q": "V-I ग्राफ में रेखा की प्रवणता (ढाल) क्या दर्शाती है? / What does the slope of a V-I graph represent?",
+   "options": [
+    "शक्ति / Power",
+    "धारा / Current",
+    "आवेश / Charge",
+    "प्रतिरोध / Resistance"
+   ],
+   "answer": 3,
+   "explanation": "V-I ग्राफ में ढाल = V/I = R, अर्थात प्रतिरोध।\nThe slope of a V-I graph = V/I = R, that is resistance."
+  },
+  {
+   "id": "C10SCI-12-090",
+   "q": "किसी तार का प्रतिरोध उसकी लंबाई से कैसे बदलता है? / How does the resistance of a wire depend on its length?",
+   "options": [
+    "लंबाई के समानुपाती / Directly proportional to length",
+    "लंबाई के व्युत्क्रमानुपाती / Inversely proportional to length",
+    "लंबाई से स्वतंत्र / Independent of length",
+    "लंबाई के वर्ग के समानुपाती / Proportional to square of length"
+   ],
+   "answer": 0,
+   "explanation": "तार की लंबाई बढ़ने पर उसका प्रतिरोध बढ़ता है, क्योंकि R ∝ L।\nThe resistance of a wire increases with its length, because R ∝ L."
+  },
+  {
+   "id": "C10SCI-12-091",
+   "q": "किसी तार का प्रतिरोध उसके अनुप्रस्थ काट के क्षेत्रफल से कैसे बदलता है? / How does the resistance of a wire depend on its area of cross-section?",
+   "options": [
+    "क्षेत्रफल के व्युत्क्रमानुपाती / Inversely proportional to area",
+    "क्षेत्रफल के समानुपाती / Directly proportional to area",
+    "क्षेत्रफल से स्वतंत्र / Independent of area",
+    "क्षेत्रफल के वर्ग के समानुपाती / Proportional to square of area"
+   ],
+   "answer": 0,
+   "explanation": "मोटे तार का क्षेत्रफल अधिक होता है, इसलिए उसका प्रतिरोध कम होता है, क्योंकि R ∝ 1/A।\nA thicker wire has larger area, so its resistance is smaller, because R ∝ 1/A."
+  },
+  {
+   "id": "C10SCI-12-092",
+   "q": "किसी चालक के प्रतिरोध का सूत्र कौन-सा है? / Which is the formula for the resistance of a conductor?",
+   "options": [
+    "R = ρLA / R = ρLA",
+    "R = ρA/L / R = ρA/L",
+    "R = LA/ρ / R = LA/ρ",
+    "R = ρL/A / R = ρL/A"
+   ],
+   "answer": 3,
+   "explanation": "प्रतिरोध R = ρL/A होता है, जहाँ ρ प्रतिरोधकता, L लंबाई और A क्षेत्रफल है।\nResistance R = ρL/A, where ρ is resistivity, L is length and A is area."
+  },
+  {
+   "id": "C10SCI-12-093",
+   "q": "प्रतिरोधकता का SI मात्रक कौन-सा है? / What is the SI unit of resistivity?",
+   "options": [
+    "ओम / Ohm",
+    "ओम/मीटर / Ohm per metre",
+    "ओम⁻¹ / Ohm⁻¹",
+    "ओम-मीटर / Ohm metre"
+   ],
+   "answer": 3,
+   "explanation": "प्रतिरोधकता का SI मात्रक ओम-मीटर (Ω m) है।\nThe SI unit of resistivity is ohm metre (Ω m)."
+  },
+  {
+   "id": "C10SCI-12-094",
+   "q": "प्रतिरोधकता किन कारकों पर निर्भर करती है? / On which factors does resistivity depend?",
+   "options": [
+    "पदार्थ और ताप पर / On the material and temperature",
+    "केवल लंबाई पर / Only on length",
+    "केवल क्षेत्रफल पर / Only on area",
+    "केवल धारा पर / Only on current"
+   ],
+   "answer": 0,
+   "explanation": "प्रतिरोधकता पदार्थ की प्रकृति और ताप पर निर्भर करती है, तार के आकार पर नहीं।\nResistivity depends on the nature of the material and temperature, not on the size of the wire."
+  },
+  {
+   "id": "C10SCI-12-095",
+   "q": "विद्युत का सर्वोत्तम सुचालक कौन-सा है? / Which is the best conductor of electricity?",
+   "options": [
+    "लोहा / Iron",
+    "ताँबा / Copper",
+    "ऐलुमिनियम / Aluminium",
+    "चाँदी / Silver"
+   ],
+   "answer": 3,
+   "explanation": "चाँदी सबसे कम प्रतिरोधकता वाला धातु है, इसलिए यह विद्युत का सर्वोत्तम सुचालक है।\nSilver has the lowest resistivity among metals, so it is the best conductor of electricity."
+  },
+  {
+   "id": "C10SCI-12-096",
+   "q": "विद्युत तारों में ताँबे का उपयोग मुख्यतः क्यों किया जाता है? / Why is copper mainly used in electric wires?",
+   "options": [
+    "यह चुंबकीय होता है / It is magnetic",
+    "इसकी प्रतिरोधकता बहुत अधिक होती है / It has very high resistivity",
+    "यह विद्युत का कुचालक होता है / It is an insulator of electricity",
+    "इसकी प्रतिरोधकता कम और यह खींचने योग्य होती है / It has low resistivity and is ductile"
+   ],
+   "answer": 3,
+   "explanation": "ताँबे की प्रतिरोधकता कम होती है और उसे पतले तार में खींचा जा सकता है।\nCopper has low resistivity and can be drawn into thin wires."
+  },
+  {
+   "id": "C10SCI-12-097",
+   "q": "विद्युत हीटर की कुंडली के लिए किस पदार्थ का उपयोग किया जाता है? / Which material is used for the coil of an electric heater?",
+   "options": [
+    "नाइक्रोम / Nichrome",
+    "ताँबा / Copper",
+    "टंगस्टन / Tungsten",
+    "जस्ता / Zinc"
+   ],
+   "answer": 0,
+   "explanation": "नाइक्रोम की प्रतिरोधकता अधिक होती है, इसलिए हीटर की कुंडली उससे बनती है।\nNichrome has high resistivity, so it is used for heater coils."
+  },
+  {
+   "id": "C10SCI-12-098",
+   "q": "किसी तार की लंबाई दोगुनी करने पर उसका प्रतिरोध कितना हो जाता है? / If the length of a wire is doubled, what happens to its resistance?",
+   "options": [
+    "चार गुना / It becomes four times",
+    "आधा / It becomes half",
+    "दोगुना / It becomes double",
+    "अपरिवर्तित / It remains unchanged"
+   ],
+   "answer": 2,
+   "explanation": "R ∝ L होता है, इसलिए लंबाई दोगुनी करने पर प्रतिरोध दोगुना हो जाता है।\nSince R ∝ L, doubling the length doubles the resistance."
+  },
+  {
+   "id": "C10SCI-12-099",
+   "q": "किसी तार का अनुप्रस्थ काट क्षेत्रफल दोगुना करने पर उसका प्रतिरोध कितना हो जाता है? / If the area of cross-section of a wire is doubled, what happens to its resistance?",
+   "options": [
+    "दोगुना / It becomes double",
+    "आधा / It becomes half",
+    "चार गुना / It becomes four times",
+    "अपरिवर्तित / It remains unchanged"
+   ],
+   "answer": 1,
+   "explanation": "R ∝ 1/A होता है, इसलिए क्षेत्रफल दोगुना करने पर प्रतिरोध आधा हो जाता है।\nSince R ∝ 1/A, doubling the area halves the resistance."
+  },
+  {
+   "id": "C10SCI-12-100",
+   "q": "धातु के ताप बढ़ने पर उसका प्रतिरोध कैसा होता है? / What happens to the resistance of a metal when its temperature increases?",
+   "options": [
+    "शून्य हो जाता है / It becomes zero",
+    "घटता है / It decreases",
+    "बढ़ता है / It increases",
+    "अपरिवर्तित रहता है / It remains unchanged"
+   ],
+   "answer": 2,
+   "explanation": "ताप बढ़ने पर धातु के इलेक्ट्रॉनों की गति बाधित होती है, इसलिए प्रतिरोध बढ़ता है।\nWhen temperature rises, electron motion in the metal is hindered more, so resistance increases."
+  },
+  {
+   "id": "C10SCI-12-101",
+   "q": "श्रेणीक्रम में जुड़े प्रतिरोधों का तुल्य प्रतिरोध कैसे निकालते हैं? / How is the equivalent resistance of resistors in series calculated?",
+   "options": [
+    "Rs = R1 + R2 + R3 + ... / Rs = R1 + R2 + R3 + ...",
+    "1/Rs = 1/R1 + 1/R2 + 1/R3 + ... / 1/Rs = 1/R1 + 1/R2 + 1/R3 + ...",
+    "Rs = R1 × R2 × R3 × ... / Rs = R1 × R2 × R3 × ...",
+    "Rs = R1/R2 + R3 / Rs = R1/R2 + R3"
+   ],
+   "answer": 0,
+   "explanation": "श्रेणीक्रम में तुल्य प्रतिरोध सभी प्रतिरोधों के योग के बराबर होता है।\nIn series, the equivalent resistance is the sum of all resistances."
+  },
+  {
+   "id": "C10SCI-12-102",
+   "q": "समांतर क्रम में जुड़े प्रतिरोधों का तुल्य प्रतिरोध कैसे निकालते हैं? / How is the equivalent resistance of resistors in parallel calculated?",
+   "options": [
+    "Rp = R1 - R2 - R3 / Rp = R1 - R2 - R3",
+    "Rp = R1 + R2 + R3 + ... / Rp = R1 + R2 + R3 + ...",
+    "Rp = R1 × R2 × R3 × ... / Rp = R1 × R2 × R3 × ...",
+    "1/Rp = 1/R1 + 1/R2 + 1/R3 + ... / 1/Rp = 1/R1 + 1/R2 + 1/R3 + ..."
+   ],
+   "answer": 3,
+   "explanation": "समांतर क्रम में तुल्य प्रतिरोध का व्युत्क्रम प्रत्येक प्रतिरोध के व्युत्क्रम के योग के बराबर होता है।\nIn parallel, the reciprocal of equivalent resistance equals the sum of reciprocals of individual resistances."
+  },
+  {
+   "id": "C10SCI-12-103",
+   "q": "श्रेणीक्रम संयोजन का तुल्य प्रतिरोध कैसा होता है? / How does the equivalent resistance of a series combination compare with individual resistances?",
+   "options": [
+    "सबसे बड़े प्रतिरोध से अधिक / More than the largest resistance",
+    "सबसे छोटे प्रतिरोध से कम / Less than the smallest resistance",
+    "सभी प्रतिरोधों के बराबर / Equal to every resistance",
+    "सदैव शून्य / Always zero"
+   ],
+   "answer": 0,
+   "explanation": "श्रेणीक्रम में प्रतिरोध जुड़ते हैं, इसलिए तुल्य प्रतिरोध सबसे बड़े प्रतिरोध से भी अधिक होता है।\nResistances add in series, so the equivalent resistance is more than the largest resistance."
+  },
+  {
+   "id": "C10SCI-12-104",
+   "q": "समांतर क्रम संयोजन का तुल्य प्रतिरोध कैसा होता है? / How does the equivalent resistance of a parallel combination compare with individual resistances?",
+   "options": [
+    "सभी प्रतिरोधों के बराबर / Equal to every resistance",
+    "सबसे बड़े प्रतिरोध से अधिक / More than the largest resistance",
+    "सबसे छोटे प्रतिरोध से कम / Less than the smallest resistance",
+    "सदैव अनंत / Always infinite"
+   ],
+   "answer": 2,
+   "explanation": "समांतर क्रम में अतिरिक्त मार्ग बनते हैं, इसलिए तुल्य प्रतिरोध सबसे छोटे प्रतिरोध से भी कम होता है।\nParallel paths lower the resistance, so the equivalent resistance is less than the smallest resistance."
+  },
+  {
+   "id": "C10SCI-12-105",
+   "q": "10 Ω और 10 Ω के दो प्रतिरोध श्रेणीक्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / Two 10 Ω resistors are connected in series. What is the equivalent resistance?",
+   "options": [
+    "5 ओम / 5 Ω",
+    "20 ओम / 20 Ω",
+    "10 ओम / 10 Ω",
+    "100 ओम / 100 Ω"
+   ],
+   "answer": 1,
+   "explanation": "Rs = 10 + 10 = 20 Ω।\nRs = 10 + 10 = 20 Ω."
+  },
+  {
+   "id": "C10SCI-12-106",
+   "q": "10 Ω और 10 Ω के दो प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / Two 10 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "20 ओम / 20 Ω",
+    "5 ओम / 5 Ω",
+    "10 ओम / 10 Ω",
+    "0.2 ओम / 0.2 Ω"
+   ],
+   "answer": 1,
+   "explanation": "1/Rp = 1/10 + 1/10 = 1/5, इसलिए Rp = 5 Ω।\n1/Rp = 1/10 + 1/10 = 1/5, so Rp = 5 Ω."
+  },
+  {
+   "id": "C10SCI-12-107",
+   "q": "1 Ω, 2 Ω और 3 Ω के प्रतिरोध श्रेणीक्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 1 Ω, 2 Ω and 3 Ω resistors are connected in series. What is the equivalent resistance?",
+   "options": [
+    "2 ओम / 2 Ω",
+    "1 ओम / 1 Ω",
+    "6 ओम / 6 Ω",
+    "3 ओम / 3 Ω"
+   ],
+   "answer": 2,
+   "explanation": "Rs = 1 + 2 + 3 = 6 Ω।\nRs = 1 + 2 + 3 = 6 Ω."
+  },
+  {
+   "id": "C10SCI-12-108",
+   "q": "1 Ω, 2 Ω और 3 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 1 Ω, 2 Ω and 3 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "11/6 ओम / 11/6 Ω",
+    "6/11 ओम / 6/11 Ω",
+    "6 ओम / 6 Ω",
+    "1/6 ओम / 1/6 Ω"
+   ],
+   "answer": 1,
+   "explanation": "1/Rp = 1 + 1/2 + 1/3 = 11/6, इसलिए Rp = 6/11 Ω।\n1/Rp = 1 + 1/2 + 1/3 = 11/6, so Rp = 6/11 Ω."
+  },
+  {
+   "id": "C10SCI-12-109",
+   "q": "10 Ω और 20 Ω के प्रतिरोध श्रेणीक्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 10 Ω and 20 Ω resistors are connected in series. What is the equivalent resistance?",
+   "options": [
+    "30 ओम / 30 Ω",
+    "20/3 ओम / 20/3 Ω",
+    "10 ओम / 10 Ω",
+    "200 ओम / 200 Ω"
+   ],
+   "answer": 0,
+   "explanation": "Rs = 10 + 20 = 30 Ω।\nRs = 10 + 20 = 30 Ω."
+  },
+  {
+   "id": "C10SCI-12-110",
+   "q": "10 Ω और 20 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 10 Ω and 20 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "10 ओम / 10 Ω",
+    "30 ओम / 30 Ω",
+    "20/3 ओम / 20/3 Ω",
+    "200 ओम / 200 Ω"
+   ],
+   "answer": 2,
+   "explanation": "1/Rp = 1/10 + 1/20 = 3/20, इसलिए Rp = 20/3 Ω।\n1/Rp = 1/10 + 1/20 = 3/20, so Rp = 20/3 Ω."
+  },
+  {
+   "id": "C10SCI-12-111",
+   "q": "1 Ω और 2 Ω के प्रतिरोध श्रेणीक्रम में 6 V की बैटरी से जुड़े हैं। परिपथ में धारा कितनी है? / 1 Ω and 2 Ω resistors are connected in series with a 6 V battery. What is the current?",
+   "options": [
+    "2 ऐम्पियर / 2 A",
+    "1 ऐम्पियर / 1 A",
+    "3 ऐम्पियर / 3 A",
+    "6 ऐम्पियर / 6 A"
+   ],
+   "answer": 0,
+   "explanation": "R = 1 + 2 = 3 Ω और I = V/R = 6/3 = 2 A।\nR = 1 + 2 = 3 Ω and I = V/R = 6/3 = 2 A."
+  },
+  {
+   "id": "C10SCI-12-112",
+   "q": "1 Ω, 2 Ω और 3 Ω के प्रतिरोध श्रेणीक्रम में 12 V की बैटरी से जुड़े हैं। परिपथ में धारा कितनी है? / 1 Ω, 2 Ω and 3 Ω resistors are connected in series with a 12 V battery. What is the current?",
+   "options": [
+    "1 ऐम्पियर / 1 A",
+    "2 ऐम्पियर / 2 A",
+    "3 ऐम्पियर / 3 A",
+    "4 ऐम्पियर / 4 A"
+   ],
+   "answer": 1,
+   "explanation": "R = 1 + 2 + 3 = 6 Ω और I = 12/6 = 2 A।\nR = 1 + 2 + 3 = 6 Ω and I = 12/6 = 2 A."
+  },
+  {
+   "id": "C10SCI-12-113",
+   "q": "घरों के विद्युत परिपथ में उपकरण किस क्रम में जोड़े जाते हैं? / In household wiring, how are appliances connected?",
+   "options": [
+    "श्रेणीक्रम में / In series",
+    "समांतर क्रम में / In parallel",
+    "केवल एक के बाद एक / One after another only",
+    "बिना फ्यूज के / Without a fuse"
+   ],
+   "answer": 1,
+   "explanation": "घरों में उपकरण समांतर क्रम में जुड़ते हैं ताकि हर उपकरण को पूरा विभवांतर मिले और वे स्वतंत्र रूप से काम करें।\nHome appliances are connected in parallel so that each gets full voltage and works independently."
+  },
+  {
+   "id": "C10SCI-12-114",
+   "q": "श्रेणीक्रम में जुड़े कई बल्बों में से एक बल्ब फ्यूज हो जाए, तो क्या होगा? / If one bulb in a series circuit fuses, what happens?",
+   "options": [
+    "सभी बल्ब बंद हो जाएंगे / All bulbs turn off",
+    "केवल वही बल्ब बंद होगा / Only that bulb turns off",
+    "अन्य बल्ब अधिक चमकेंगे / Other bulbs glow brighter",
+    "परिपथ में धारा बढ़ जाएगी / Current in the circuit increases"
+   ],
+   "answer": 0,
+   "explanation": "श्रेणीक्रम में एक ही मार्ग होता है, इसलिए एक बल्ब फ्यूज होने पर पूरा परिपथ टूट जाता है।\nA series circuit has one path, so if one bulb fuses, the whole circuit breaks."
+  },
+  {
+   "id": "C10SCI-12-115",
+   "q": "r Ω के n समान प्रतिरोध समांतर क्रम में जोड़ने पर तुल्य प्रतिरोध कितना होगा? / What is the equivalent resistance of n equal resistors of r Ω connected in parallel?",
+   "options": [
+    "r + n / r + n",
+    "nr / nr",
+    "n/r / n/r",
+    "r/n / r/n"
+   ],
+   "answer": 3,
+   "explanation": "समांतर क्रम में 1/Rp = n/r, इसलिए Rp = r/n होता है।\nIn parallel, 1/Rp = n/r, so Rp = r/n."
+  },
+  {
+   "id": "C10SCI-12-116",
+   "q": "r Ω के n समान प्रतिरोध श्रेणीक्रम में जोड़ने पर तुल्य प्रतिरोध कितना होगा? / What is the equivalent resistance of n equal resistors of r Ω connected in series?",
+   "options": [
+    "r/n / r/n",
+    "nr / nr",
+    "n/r / n/r",
+    "r + n / r + n"
+   ],
+   "answer": 1,
+   "explanation": "श्रेणीक्रम में n समान प्रतिरोधों का योग nr होता है।\nIn series, the sum of n equal resistors is nr."
+  },
+  {
+   "id": "C10SCI-12-117",
+   "q": "प्रतिरोध के मान को बढ़ाने के लिए प्रतिरोधों को कैसे जोड़ना चाहिए? / To increase the value of resistance, how should resistors be connected?",
+   "options": [
+    "केवल परिपथ से बाहर / Only outside the circuit",
+    "समांतर क्रम में / In parallel",
+    "दोनों में से किसी में नहीं / In neither way",
+    "श्रेणीक्रम में / In series"
+   ],
+   "answer": 3,
+   "explanation": "श्रेणीक्रम संयोजन में प्रतिरोध जुड़ते हैं, इसलिए कुल प्रतिरोध बढ़ता है।\nResistances add in series, so the total resistance increases."
+  },
+  {
+   "id": "C10SCI-12-118",
+   "q": "तुल्य प्रतिरोध को घटाने के लिए प्रतिरोधों को कैसे जोड़ना चाहिए? / To decrease the equivalent resistance, how should resistors be connected?",
+   "options": [
+    "समांतर क्रम में / In parallel",
+    "श्रेणीक्रम में / In series",
+    "केवल एक प्रतिरोध लेकर / By using only one resistor",
+    "किसी भी क्रम में / In any order"
+   ],
+   "answer": 0,
+   "explanation": "समांतर क्रम में अतिरिक्त मार्ग बनने से तुल्य प्रतिरोध घटता है।\nParallel paths reduce the equivalent resistance."
+  },
+  {
+   "id": "C10SCI-12-119",
+   "q": "4 Ω और 6 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 4 Ω and 6 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "1.5 ओम / 1.5 Ω",
+    "10 ओम / 10 Ω",
+    "24 ओम / 24 Ω",
+    "2.4 ओम / 2.4 Ω"
+   ],
+   "answer": 3,
+   "explanation": "1/Rp = 1/4 + 1/6 = 5/12, इसलिए Rp = 12/5 = 2.4 Ω।\n1/Rp = 1/4 + 1/6 = 5/12, so Rp = 12/5 = 2.4 Ω."
+  },
+  {
+   "id": "C10SCI-12-120",
+   "q": "3 Ω और 6 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 3 Ω and 6 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "2 ओम / 2 Ω",
+    "9 ओम / 9 Ω",
+    "4.5 ओम / 4.5 Ω",
+    "18 ओम / 18 Ω"
+   ],
+   "answer": 0,
+   "explanation": "1/Rp = 1/3 + 1/6 = 1/2, इसलिए Rp = 2 Ω।\n1/Rp = 1/3 + 1/6 = 1/2, so Rp = 2 Ω."
+  },
+  {
+   "id": "C10SCI-12-121",
+   "q": "R प्रतिरोध वाले तार को पाँच बराबर भागों में काटकर सभी भाग समांतर क्रम में जोड़ दिए गए हैं। नया तुल्य प्रतिरोध R' कितना होगा? / A wire of resistance R is cut into five equal parts and all parts are joined in parallel. What is the new resistance R'?",
+   "options": [
+    "25R / 25R",
+    "R/5 / R/5",
+    "5R / 5R",
+    "R/25 / R/25"
+   ],
+   "answer": 3,
+   "explanation": "प्रत्येक भाग का प्रतिरोध R/5 है; पाँच समांतर भागों का तुल्य प्रतिरोध (R/5)/5 = R/25 होता है।\nEach part has resistance R/5; five such parts in parallel give (R/5)/5 = R/25."
+  },
+  {
+   "id": "C10SCI-12-122",
+   "q": "R प्रतिरोध वाले तार को पाँच बराबर भागों में काटकर समांतर क्रम में जोड़ने पर R/R' का मान क्या होगा? / A wire of resistance R is cut into five equal parts and joined in parallel. What is R/R'?",
+   "options": [
+    "25 / 25",
+    "5 / 5",
+    "1/5 / 1/5",
+    "1/25 / 1/25"
+   ],
+   "answer": 0,
+   "explanation": "R' = R/25 है, इसलिए R/R' = 25 होता है।\nR' = R/25, so R/R' = 25."
+  },
+  {
+   "id": "C10SCI-12-123",
+   "q": "समान पदार्थ, लंबाई और व्यास वाले दो तार पहले श्रेणीक्रम में और फिर समान विभवांतर पर समांतर क्रम में जोड़े जाते हैं। दोनों स्थितियों में उत्पन्न ऊष्माओं का अनुपात क्या है? / Two identical wires are connected first in series and then in parallel across the same potential difference. What is the ratio of heat produced?",
+   "options": [
+    "1 : 4 / 1 : 4",
+    "1 : 2 / 1 : 2",
+    "2 : 1 / 2 : 1",
+    "4 : 1 / 4 : 1"
+   ],
+   "answer": 0,
+   "explanation": "श्रेणीक्रम में R = 2r और समांतर में R = r/2; समान V पर H ∝ 1/R, इसलिए अनुपात 1 : 4 है।\nIn series R = 2r and in parallel R = r/2; for the same V, H ∝ 1/R, so the ratio is 1 : 4."
+  },
+  {
+   "id": "C10SCI-12-124",
+   "q": "6 Ω के तीन प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / Three 6 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "6 ओम / 6 Ω",
+    "18 ओम / 18 Ω",
+    "3 ओम / 3 Ω",
+    "2 ओम / 2 Ω"
+   ],
+   "answer": 3,
+   "explanation": "1/Rp = 1/6 + 1/6 + 1/6 = 1/2, इसलिए Rp = 2 Ω।\n1/Rp = 1/6 + 1/6 + 1/6 = 1/2, so Rp = 2 Ω."
+  },
+  {
+   "id": "C10SCI-12-125",
+   "q": "6 Ω के तीन प्रतिरोध श्रेणीक्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / Three 6 Ω resistors are connected in series. What is the equivalent resistance?",
+   "options": [
+    "2 ओम / 2 Ω",
+    "18 ओम / 18 Ω",
+    "6 ओम / 6 Ω",
+    "3 ओम / 3 Ω"
+   ],
+   "answer": 1,
+   "explanation": "Rs = 6 + 6 + 6 = 18 Ω।\nRs = 6 + 6 + 6 = 18 Ω."
+  },
+  {
+   "id": "C10SCI-12-126",
+   "q": "3 Ω के दो प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / Two 3 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "1.5 ओम / 1.5 Ω",
+    "6 ओम / 6 Ω",
+    "3 ओम / 3 Ω",
+    "0.67 ओम / 0.67 Ω"
+   ],
+   "answer": 0,
+   "explanation": "1/Rp = 1/3 + 1/3 = 2/3, इसलिए Rp = 1.5 Ω।\n1/Rp = 1/3 + 1/3 = 2/3, so Rp = 1.5 Ω."
+  },
+  {
+   "id": "C10SCI-12-127",
+   "q": "6 Ω और 3 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 6 Ω and 3 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "3 ओम / 3 Ω",
+    "9 ओम / 9 Ω",
+    "4.5 ओम / 4.5 Ω",
+    "2 ओम / 2 Ω"
+   ],
+   "answer": 3,
+   "explanation": "1/Rp = 1/6 + 1/3 = 1/2, इसलिए Rp = 2 Ω।\n1/Rp = 1/6 + 1/3 = 1/2, so Rp = 2 Ω."
+  },
+  {
+   "id": "C10SCI-12-128",
+   "q": "5 Ω और 20 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 5 Ω and 20 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "8 ओम / 8 Ω",
+    "25 ओम / 25 Ω",
+    "5 ओम / 5 Ω",
+    "4 ओम / 4 Ω"
+   ],
+   "answer": 3,
+   "explanation": "1/Rp = 1/5 + 1/20 = 1/4, इसलिए Rp = 4 Ω।\n1/Rp = 1/5 + 1/20 = 1/4, so Rp = 4 Ω."
+  },
+  {
+   "id": "C10SCI-12-129",
+   "q": "2 Ω, 3 Ω और 6 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 2 Ω, 3 Ω and 6 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "0.5 ओम / 0.5 Ω",
+    "11 ओम / 11 Ω",
+    "6 ओम / 6 Ω",
+    "1 ओम / 1 Ω"
+   ],
+   "answer": 3,
+   "explanation": "1/Rp = 1/2 + 1/3 + 1/6 = 1, इसलिए Rp = 1 Ω।\n1/Rp = 1/2 + 1/3 + 1/6 = 1, so Rp = 1 Ω."
+  },
+  {
+   "id": "C10SCI-12-130",
+   "q": "6 Ω और 3 Ω के प्रतिरोध श्रेणीक्रम में 9 V की बैटरी से जुड़े हैं। धारा कितनी है? / 6 Ω and 3 Ω resistors are connected in series with a 9 V battery. What is the current?",
+   "options": [
+    "0.5 ऐम्पियर / 0.5 A",
+    "1 ऐम्पियर / 1 A",
+    "3 ऐम्पियर / 3 A",
+    "9 ऐम्पियर / 9 A"
+   ],
+   "answer": 1,
+   "explanation": "R = 6 + 3 = 9 Ω और I = 9/9 = 1 A।\nR = 6 + 3 = 9 Ω and I = 9/9 = 1 A."
+  },
+  {
+   "id": "C10SCI-12-131",
+   "q": "4 Ω और 8 Ω के प्रतिरोध समांतर क्रम में 12 V की बैटरी से जुड़े हैं। कुल धारा कितनी है? / 4 Ω and 8 Ω resistors are connected in parallel with a 12 V battery. What is the total current?",
+   "options": [
+    "3 ऐम्पियर / 3 A",
+    "1 ऐम्पियर / 1 A",
+    "4.5 ऐम्पियर / 4.5 A",
+    "6 ऐम्पियर / 6 A"
+   ],
+   "answer": 2,
+   "explanation": "Rp = 8/3 Ω और I = 12/(8/3) = 4.5 A।\nRp = 8/3 Ω and I = 12/(8/3) = 4.5 A."
+  },
+  {
+   "id": "C10SCI-12-132",
+   "q": "5 Ω, 10 Ω और 15 Ω के प्रतिरोध श्रेणीक्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 5 Ω, 10 Ω and 15 Ω resistors are connected in series. What is the equivalent resistance?",
+   "options": [
+    "5 ओम / 5 Ω",
+    "15 ओम / 15 Ω",
+    "10 ओम / 10 Ω",
+    "30 ओम / 30 Ω"
+   ],
+   "answer": 3,
+   "explanation": "Rs = 5 + 10 + 15 = 30 Ω।\nRs = 5 + 10 + 15 = 30 Ω."
+  },
+  {
+   "id": "C10SCI-12-133",
+   "q": "2 Ω और 2 Ω के प्रतिरोध श्रेणीक्रम में 6 V की बैटरी से जुड़े हैं। धारा कितनी है? / Two 2 Ω resistors are connected in series with a 6 V battery. What is the current?",
+   "options": [
+    "1.5 ऐम्पियर / 1.5 A",
+    "3 ऐम्पियर / 3 A",
+    "2 ऐम्पियर / 2 A",
+    "0.5 ऐम्पियर / 0.5 A"
+   ],
+   "answer": 0,
+   "explanation": "R = 2 + 2 = 4 Ω और I = 6/4 = 1.5 A।\nR = 2 + 2 = 4 Ω and I = 6/4 = 1.5 A."
+  },
+  {
+   "id": "C10SCI-12-134",
+   "q": "4 Ω के दो प्रतिरोध समांतर क्रम में जुड़े हैं और कुल धारा 2 A है। प्रत्येक प्रतिरोध से कितनी धारा बहेगी? / Two 4 Ω resistors are in parallel and the total current is 2 A. What current flows through each resistor?",
+   "options": [
+    "2 ऐम्पियर / 2 A",
+    "1 ऐम्पियर / 1 A",
+    "4 ऐम्पियर / 4 A",
+    "0.5 ऐम्पियर / 0.5 A"
+   ],
+   "answer": 1,
+   "explanation": "समान प्रतिरोधों में धारा समान रूप से बँटती है, इसलिए प्रत्येक में 2/2 = 1 A बहेगी।\nCurrent divides equally between equal resistors, so each carries 2/2 = 1 A."
+  },
+  {
+   "id": "C10SCI-12-135",
+   "q": "3 Ω और 6 Ω के प्रतिरोध समांतर क्रम में 6 V की बैटरी से जुड़े हैं। कुल धारा कितनी है? / 3 Ω and 6 Ω resistors are connected in parallel with a 6 V battery. What is the total current?",
+   "options": [
+    "3 ऐम्पियर / 3 A",
+    "2 ऐम्पियर / 2 A",
+    "1 ऐम्पियर / 1 A",
+    "9 ऐम्पियर / 9 A"
+   ],
+   "answer": 0,
+   "explanation": "धारा 3 Ω में 6/3 = 2 A और 6 Ω में 6/6 = 1 A; कुल 3 A।\nCurrent is 6/3 = 2 A in 3 Ω and 6/6 = 1 A in 6 Ω; total is 3 A."
+  },
+  {
+   "id": "C10SCI-12-136",
+   "q": "2 Ω और 3 Ω के प्रतिरोध श्रेणीक्रम में 5 V की बैटरी से जुड़े हैं। 2 Ω प्रतिरोध के सिरों पर विभवांतर कितना है? / 2 Ω and 3 Ω resistors are in series with a 5 V battery. What is the potential difference across 2 Ω?",
+   "options": [
+    "1 वोल्ट / 1 V",
+    "3 वोल्ट / 3 V",
+    "5 वोल्ट / 5 V",
+    "2 वोल्ट / 2 V"
+   ],
+   "answer": 3,
+   "explanation": "I = 5/5 = 1 A, इसलिए 2 Ω के सिरों पर V = 1 × 2 = 2 V।\nI = 5/5 = 1 A, so V across 2 Ω = 1 × 2 = 2 V."
+  },
+  {
+   "id": "C10SCI-12-137",
+   "q": "4 Ω और 6 Ω के प्रतिरोध श्रेणीक्रम में 20 V की बैटरी से जुड़े हैं। 4 Ω प्रतिरोध के सिरों पर विभवांतर कितना है? / 4 Ω and 6 Ω resistors are in series with a 20 V battery. What is the potential difference across 4 Ω?",
+   "options": [
+    "8 वोल्ट / 8 V",
+    "12 वोल्ट / 12 V",
+    "20 वोल्ट / 20 V",
+    "4 वोल्ट / 4 V"
+   ],
+   "answer": 0,
+   "explanation": "R = 10 Ω, I = 20/10 = 2 A और V = 2 × 4 = 8 V।\nR = 10 Ω, I = 20/10 = 2 A and V = 2 × 4 = 8 V."
+  },
+  {
+   "id": "C10SCI-12-138",
+   "q": "6 Ω और 3 Ω के प्रतिरोध समांतर क्रम में 6 V की बैटरी से जुड़े हैं। कुल धारा कितनी है? / 6 Ω and 3 Ω resistors are in parallel with a 6 V battery. What is the total current?",
+   "options": [
+    "0.5 ऐम्पियर / 0.5 A",
+    "1 ऐम्पियर / 1 A",
+    "2 ऐम्पियर / 2 A",
+    "3 ऐम्पियर / 3 A"
+   ],
+   "answer": 3,
+   "explanation": "Rp = 2 Ω और I = 6/2 = 3 A।\nRp = 2 Ω and I = 6/2 = 3 A."
+  },
+  {
+   "id": "C10SCI-12-139",
+   "q": "10 Ω और 15 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 10 Ω and 15 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "6 ओम / 6 Ω",
+    "25 ओम / 25 Ω",
+    "5 ओम / 5 Ω",
+    "12.5 ओम / 12.5 Ω"
+   ],
+   "answer": 0,
+   "explanation": "1/Rp = 1/10 + 1/15 = 1/6, इसलिए Rp = 6 Ω।\n1/Rp = 1/10 + 1/15 = 1/6, so Rp = 6 Ω."
+  },
+  {
+   "id": "C10SCI-12-140",
+   "q": "2 Ω और 4 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 2 Ω and 4 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "6 ओम / 6 Ω",
+    "4/3 ओम / 4/3 Ω",
+    "3 ओम / 3 Ω",
+    "8 ओम / 8 Ω"
+   ],
+   "answer": 1,
+   "explanation": "1/Rp = 1/2 + 1/4 = 3/4, इसलिए Rp = 4/3 Ω।\n1/Rp = 1/2 + 1/4 = 3/4, so Rp = 4/3 Ω."
+  },
+  {
+   "id": "C10SCI-12-141",
+   "q": "R प्रतिरोध वाले तार को दो बराबर भागों में काटकर उन्हें समांतर क्रम में जोड़ा गया है। तुल्य प्रतिरोध कितना होगा? / A wire of resistance R is cut into two equal parts and joined in parallel. What is the equivalent resistance?",
+   "options": [
+    "R/4 / R/4",
+    "R/2 / R/2",
+    "2R / 2R",
+    "4R / 4R"
+   ],
+   "answer": 0,
+   "explanation": "प्रत्येक भाग R/2 है; दोनों समांतर में जोड़ने पर (R/2)/2 = R/4 होता है।\nEach part is R/2; joining both in parallel gives (R/2)/2 = R/4."
+  },
+  {
+   "id": "C10SCI-12-142",
+   "q": "विद्युत धारा का ऊष्मीय प्रभाव क्यों होता है? / Why does the heating effect of electric current occur?",
+   "options": [
+    "प्रतिरोध के कारण विद्युत ऊर्जा का कुछ भाग ऊष्मा में बदल जाता है / Some electrical energy changes into heat due to resistance",
+    "आवेश बिना किसी बाधा के बहता है / Charge flows without any hindrance",
+    "चालक का प्रतिरोध शून्य होता है / The conductor has zero resistance",
+    "धारा केवल ऊष्मा के रूप में उत्पन्न होती है / Current is produced only as heat"
+   ],
+   "answer": 0,
+   "explanation": "चालक के प्रतिरोध के कारण धारा बहने पर विद्युत ऊर्जा का कुछ भाग ऊष्मा में बदल जाता है।\nDue to the resistance of a conductor, some electrical energy changes into heat when current flows."
+  },
+  {
+   "id": "C10SCI-12-143",
+   "q": "जूल के ऊष्मीय नियम का सूत्र कौन-सा है? / Which is the formula for Joule's law of heating?",
+   "options": [
+    "H = IRt / H = IRt",
+    "H = I²Rt / H = I²Rt",
+    "H = I²R/t / H = I²R/t",
+    "H = IR²t / H = IR²t"
+   ],
+   "answer": 1,
+   "explanation": "जूल के नियम के अनुसार उत्पन्न ऊष्मा H = I²Rt होती है।\nAccording to Joule's law, heat produced is H = I²Rt."
+  },
+  {
+   "id": "C10SCI-12-144",
+   "q": "जूल के ऊष्मीय नियम के अनुसार उत्पन्न ऊष्मा किसके समानुपाती होती है? / According to Joule's law, heat produced is proportional to what?",
+   "options": [
+    "केवल धारा के / Only current",
+    "धारा के वर्ग, प्रतिरोध और समय के गुणनफल के / The product of current squared, resistance and time",
+    "केवल प्रतिरोध के / Only resistance",
+    "केवल समय के / Only time"
+   ],
+   "answer": 1,
+   "explanation": "H = I²Rt, इसलिए ऊष्मा धारा के वर्ग, प्रतिरोध और समय के समानुपाती होती है।\nH = I²Rt, so heat is proportional to current squared, resistance and time."
+  },
+  {
+   "id": "C10SCI-12-145",
+   "q": "2 A धारा 5 Ω के प्रतिरोध से 10 सेकंड तक बहती है। उत्पन्न ऊष्मा कितनी होगी? / A current of 2 A flows through a 5 Ω resistor for 10 seconds. How much heat is produced?",
+   "options": [
+    "200 जूल / 200 J",
+    "100 जूल / 100 J",
+    "20 जूल / 20 J",
+    "400 जूल / 400 J"
+   ],
+   "answer": 0,
+   "explanation": "H = I²Rt = 2² × 5 × 10 = 200 जूल।\nH = I²Rt = 2² × 5 × 10 = 200 joule."
+  },
+  {
+   "id": "C10SCI-12-146",
+   "q": "3 A धारा 4 Ω के प्रतिरोध से 5 सेकंड तक बहती है। उत्पन्न ऊष्मा कितनी होगी? / A current of 3 A flows through a 4 Ω resistor for 5 seconds. How much heat is produced?",
+   "options": [
+    "180 जूल / 180 J",
+    "60 जूल / 60 J",
+    "120 जूल / 120 J",
+    "36 जूल / 36 J"
+   ],
+   "answer": 0,
+   "explanation": "H = I²Rt = 3² × 4 × 5 = 180 जूल।\nH = I²Rt = 3² × 4 × 5 = 180 joule."
+  },
+  {
+   "id": "C10SCI-12-147",
+   "q": "0.5 A धारा 10 Ω के प्रतिरोध से 1 मिनट तक बहती है। उत्पन्न ऊष्मा कितनी होगी? / A current of 0.5 A flows through a 10 Ω resistor for 1 minute. How much heat is produced?",
+   "options": [
+    "150 जूल / 150 J",
+    "5 जूल / 5 J",
+    "300 जूल / 300 J",
+    "30 जूल / 30 J"
+   ],
+   "answer": 0,
+   "explanation": "H = I²Rt = 0.5² × 10 × 60 = 150 जूल।\nH = I²Rt = 0.5² × 10 × 60 = 150 joule."
+  },
+  {
+   "id": "C10SCI-12-148",
+   "q": "2 A धारा 2 Ω के प्रतिरोध से 30 सेकंड तक बहती है। उत्पन्न ऊष्मा कितनी होगी? / A current of 2 A flows through a 2 Ω resistor for 30 seconds. How much heat is produced?",
+   "options": [
+    "240 जूल / 240 J",
+    "120 जूल / 120 J",
+    "60 जूल / 60 J",
+    "480 जूल / 480 J"
+   ],
+   "answer": 0,
+   "explanation": "H = I²Rt = 2² × 2 × 30 = 240 जूल।\nH = I²Rt = 2² × 2 × 30 = 240 joule."
+  },
+  {
+   "id": "C10SCI-12-149",
+   "q": "विद्युत हीटर की कुंडली के लिए नाइक्रोम क्यों चुना जाता है? / Why is nichrome chosen for the coil of an electric heater?",
+   "options": [
+    "इसकी प्रतिरोधकता बहुत कम होती है / It has very low resistivity",
+    "इसकी प्रतिरोधकता अधिक और गलनांक ऊँचा होता है / It has high resistivity and a high melting point",
+    "यह विद्युत का कुचालक होता है / It is an insulator of electricity",
+    "इसका गलनांक बहुत कम होता है / It has a very low melting point"
+   ],
+   "answer": 1,
+   "explanation": "नाइक्रोम की प्रतिरोधकता अधिक होने से अधिक ऊष्मा बनती है और ऊँचे गलनांक से कुंडली नहीं पिघलती।\nNichrome has high resistivity to produce more heat and a high melting point so the coil does not melt."
+  },
+  {
+   "id": "C10SCI-12-150",
+   "q": "विद्युत बल्ब का तंतु किस पदार्थ का बनाया जाता है? / What material is used for the filament of an electric bulb?",
+   "options": [
+    "लोहा / Iron",
+    "ताँबा / Copper",
+    "ऐलुमिनियम / Aluminium",
+    "टंगस्टन / Tungsten"
+   ],
+   "answer": 3,
+   "explanation": "बल्ब के तंतु के लिए टंगस्टन का उपयोग होता है क्योंकि इसका गलनांक बहुत ऊँचा होता है।\nTungsten is used for a bulb filament because it has a very high melting point."
+  },
+  {
+   "id": "C10SCI-12-151",
+   "q": "टंगस्टन का गलनांक लगभग कितना होता है? / What is the approximate melting point of tungsten?",
+   "options": [
+    "2500°C / 2500°C",
+    "1500°C / 1500°C",
+    "3500°C / 3500°C",
+    "4500°C / 4500°C"
+   ],
+   "answer": 2,
+   "explanation": "टंगस्टन का गलनांक लगभग 3500°C होता है, इसलिए यह तंतु के रूप में टिका रहता है।\nTungsten melts at about 3500°C, so it withstands the high temperature of a filament."
+  },
+  {
+   "id": "C10SCI-12-152",
+   "q": "विद्युत बल्ब में निष्क्रिय गैस क्यों भरी जाती है? / Why is an inert gas filled in an electric bulb?",
+   "options": [
+    "तंतु को ऑक्सीकरण से बचाने के लिए / To protect the filament from oxidation",
+    "बल्ब का रंग बदलने के लिए / To change the colour of the bulb",
+    "बल्ब का प्रतिरोध बढ़ाने के लिए / To increase the resistance of the bulb",
+    "धारा को रोकने के लिए / To stop the current"
+   ],
+   "answer": 0,
+   "explanation": "निष्क्रिय गैस तंतु को ऑक्सीजन की उपस्थिति में जलने या ऑक्सीकरण से बचाती है।\nAn inert gas protects the hot filament from burning or oxidation in air."
+  },
+  {
+   "id": "C10SCI-12-153",
+   "q": "विद्युत इस्त्री में ऊष्मा किस प्रभाव से उत्पन्न होती है? / By which effect is heat produced in an electric iron?",
+   "options": [
+    "विद्युत धारा के चुंबकीय प्रभाव से / By the magnetic effect of electric current",
+    "विद्युत धारा के ऊष्मीय प्रभाव से / By the heating effect of electric current",
+    "विद्युत धारा के रासायनिक प्रभाव से / By the chemical effect of electric current",
+    "प्रकाश के परावर्तन से / By reflection of light"
+   ],
+   "answer": 1,
+   "explanation": "इस्त्री का तत्व प्रतिरोध के कारण गर्म होता है, यह धारा का ऊष्मीय प्रभाव है।\nThe element of an iron heats due to resistance; this is the heating effect of current."
+  },
+  {
+   "id": "C10SCI-12-154",
+   "q": "फ्यूज तार में कम गलनांक वाला पदार्थ क्यों होता है? / Why is a low melting point material used in a fuse wire?",
+   "options": [
+    "धारा को बढ़ाने के लिए / To increase the current",
+    "अधिक धारा पर जल्दी पिघलकर परिपथ तोड़ने के लिए / To melt quickly at high current and break the circuit",
+    "प्रतिरोध को शून्य करने के लिए / To make resistance zero",
+    "वोल्टेज बढ़ाने के लिए / To increase the voltage"
+   ],
+   "answer": 1,
+   "explanation": "कम गलनांक के कारण फ्यूज तार अधिक धारा बहने पर पिघलकर परिपथ को सुरक्षित तोड़ देता है।\nA low melting point makes the fuse melt and break the circuit safely when current is too high."
+  },
+  {
+   "id": "C10SCI-12-155",
+   "q": "किसी प्रतिरोधक तार में ऊष्मा उत्पन्न होने का सूक्ष्म कारण क्या है? / What is the microscopic reason for heat production in a resistive wire?",
+   "options": [
+    "इलेक्ट्रॉनों का परिपथ से बाहर निकलना / Electrons leaving the circuit",
+    "इलेक्ट्रॉनों की धातु के परमाणुओं से टकराहट / Collisions of electrons with metal atoms",
+    "प्रोटॉनों का प्रवाह / Flow of protons",
+    "न्यूट्रॉनों का कंपन / Vibration of neutrons"
+   ],
+   "answer": 1,
+   "explanation": "धारा बहने पर इलेक्ट्रॉन परमाणुओं से टकराते हैं और ऊर्जा ऊष्मा के रूप में निकलती है।\nWhen current flows, electrons collide with atoms and release energy as heat."
+  },
+  {
+   "id": "C10SCI-12-156",
+   "q": "1 A धारा 1 Ω के प्रतिरोध से 1 सेकंड तक बहने पर कितनी ऊष्मा बनती है? / How much heat is produced when 1 A flows through 1 Ω for 1 second?",
+   "options": [
+    "10 जूल / 10 J",
+    "2 जूल / 2 J",
+    "0.5 जूल / 0.5 J",
+    "1 जूल / 1 J"
+   ],
+   "answer": 3,
+   "explanation": "H = I²Rt = 1² × 1 × 1 = 1 जूल।\nH = I²Rt = 1² × 1 × 1 = 1 joule."
+  },
+  {
+   "id": "C10SCI-12-157",
+   "q": "किसी प्रतिरोध में धारा दोगुनी करने पर उत्पन्न ऊष्मा कितनी गुनी हो जाती है? / If the current through a resistor is doubled, how many times does the heat produced become?",
+   "options": [
+    "आधी / Half",
+    "2 गुनी / 2 times",
+    "4 गुनी / 4 times",
+    "अपरिवर्तित / Unchanged"
+   ],
+   "answer": 2,
+   "explanation": "H ∝ I² होता है, इसलिए धारा दोगुनी करने पर ऊष्मा 2² = 4 गुनी हो जाती है।\nH ∝ I², so doubling the current makes the heat 2² = 4 times."
+  },
+  {
+   "id": "C10SCI-12-158",
+   "q": "समान धारा और समय पर प्रतिरोध दोगुना करने से उत्पन्न ऊष्मा कैसी होती है? / For the same current and time, doubling the resistance makes the heat how much?",
+   "options": [
+    "आधी / Half",
+    "दोगुनी / Double",
+    "चार गुनी / Four times",
+    "अपरिवर्तित / Unchanged"
+   ],
+   "answer": 1,
+   "explanation": "H ∝ R होता है, इसलिए प्रतिरोध दोगुना करने पर ऊष्मा दोगुनी हो जाती है।\nH ∝ R, so doubling the resistance doubles the heat."
+  },
+  {
+   "id": "C10SCI-12-159",
+   "q": "4 A धारा 5 Ω के प्रतिरोध से 2 सेकंड तक बहती है। उत्पन्न ऊष्मा कितनी होगी? / A current of 4 A flows through a 5 Ω resistor for 2 seconds. How much heat is produced?",
+   "options": [
+    "40 जूल / 40 J",
+    "80 जूल / 80 J",
+    "160 जूल / 160 J",
+    "320 जूल / 320 J"
+   ],
+   "answer": 2,
+   "explanation": "H = I²Rt = 4² × 5 × 2 = 160 जूल।\nH = I²Rt = 4² × 5 × 2 = 160 joule."
+  },
+  {
+   "id": "C10SCI-12-160",
+   "q": "10 Ω के प्रतिरोध से 2 A धारा 1 मिनट तक बहती है। उत्पन्न ऊष्मा कितनी होगी? / A current of 2 A flows through a 10 Ω resistor for 1 minute. How much heat is produced?",
+   "options": [
+    "600 जूल / 600 J",
+    "240 जूल / 240 J",
+    "1200 जूल / 1200 J",
+    "2400 जूल / 2400 J"
+   ],
+   "answer": 3,
+   "explanation": "H = I²Rt = 2² × 10 × 60 = 2400 जूल।\nH = I²Rt = 2² × 10 × 60 = 2400 joule."
+  },
+  {
+   "id": "C10SCI-12-161",
+   "q": "निम्नलिखित में कौन विद्युत धारा के ऊष्मीय प्रभाव पर कार्य करता है? / Which of the following works on the heating effect of electric current?",
+   "options": [
+    "विद्युत हीटर / Electric heater",
+    "विद्युत पंखा / Electric fan",
+    "गैल्वेनोमीटर / Galvanometer",
+    "विद्युत घंटी / Electric bell"
+   ],
+   "answer": 0,
+   "explanation": "विद्युत हीटर में धारा के ऊष्मीय प्रभाव से ऊष्मा उत्पन्न होती है।\nAn electric heater produces heat by the heating effect of electric current."
+  },
+  {
+   "id": "C10SCI-12-162",
+   "q": "विद्युत शक्ति क्या है? / What is electric power?",
+   "options": [
+    "धारा का विरोध / The opposition to current",
+    "विद्युत आवेश का प्रवाह / The flow of electric charge",
+    "विद्युत ऊर्जा के उपभोग या स्थानांतरण की दर / The rate of consumption or transfer of electrical energy",
+    "आवेश का संचित रूप / The stored form of charge"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत शक्ति विद्युत ऊर्जा के उपभोग या स्थानांतरण की दर है।\nElectric power is the rate of consumption or transfer of electrical energy."
+  },
+  {
+   "id": "C10SCI-12-163",
+   "q": "विद्युत शक्ति का SI मात्रक कौन-सा है? / What is the SI unit of electric power?",
+   "options": [
+    "वोल्ट / Volt",
+    "वाट / Watt",
+    "ऐम्पियर / Ampere",
+    "ओम / Ohm"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत शक्ति का SI मात्रक वाट (W) है।\nThe SI unit of electric power is the watt (W)."
+  },
+  {
+   "id": "C10SCI-12-164",
+   "q": "1 वाट किसके बराबर होता है? / One watt is equal to what?",
+   "options": [
+    "1 कूलॉम प्रति सेकंड / 1 coulomb per second",
+    "1 जूल प्रति कूलॉम / 1 joule per coulomb",
+    "1 जूल प्रति सेकंड / 1 joule per second",
+    "1 वोल्ट प्रति ऐम्पियर / 1 volt per ampere"
+   ],
+   "answer": 2,
+   "explanation": "1 वाट = 1 जूल प्रति सेकंड, अर्थात ऊर्जा उपभोग की दर।\n1 watt = 1 joule per second, that is the rate of energy use."
+  },
+  {
+   "id": "C10SCI-12-165",
+   "q": "विद्युत शक्ति का सूत्र कौन-सा है? / Which is the formula for electric power?",
+   "options": [
+    "P = I/V / P = I/V",
+    "P = V/I / P = V/I",
+    "P = VI / P = VI",
+    "P = V + I / P = V + I"
+   ],
+   "answer": 2,
+   "explanation": "शक्ति P = VI होती है, जहाँ V विभवांतर और I धारा है।\nPower P = VI, where V is potential difference and I is current."
+  },
+  {
+   "id": "C10SCI-12-166",
+   "q": "धारा और प्रतिरोध के पदों में विद्युत शक्ति का सूत्र कौन-सा है? / Which formula gives electric power in terms of current and resistance?",
+   "options": [
+    "P = R/I² / P = R/I²",
+    "P = IR / P = IR",
+    "P = I/R² / P = I/R²",
+    "P = I²R / P = I²R"
+   ],
+   "answer": 3,
+   "explanation": "P = VI और V = IR रखने पर P = I²R प्राप्त होता है।\nPutting V = IR in P = VI gives P = I²R."
+  },
+  {
+   "id": "C10SCI-12-167",
+   "q": "विभवांतर और प्रतिरोध के पदों में विद्युत शक्ति का सूत्र कौन-सा है? / Which formula gives electric power in terms of potential difference and resistance?",
+   "options": [
+    "P = V/R² / P = V/R²",
+    "P = VR / P = VR",
+    "P = V²/R / P = V²/R",
+    "P = R/V² / P = R/V²"
+   ],
+   "answer": 2,
+   "explanation": "I = V/R रखने पर शक्ति P = V²/R होती है।\nPutting I = V/R gives power P = V²/R."
+  },
+  {
+   "id": "C10SCI-12-168",
+   "q": "निम्नलिखित में कौन-सा पद विद्युत शक्ति को निरूपित नहीं करता? / Which of the following does not represent electric power?",
+   "options": [
+    "IR² / IR²",
+    "I²R / I²R",
+    "VI / VI",
+    "V²/R / V²/R"
+   ],
+   "answer": 0,
+   "explanation": "शक्ति के सही पद VI, I²R और V²/R हैं; IR² शक्ति नहीं दर्शाता।\nThe correct power expressions are VI, I²R and V²/R; IR² does not represent power."
+  },
+  {
+   "id": "C10SCI-12-169",
+   "q": "किलोवाट-घंटा (kWh) किस राशि का मात्रक है? / Kilowatt-hour (kWh) is the unit of which quantity?",
+   "options": [
+    "विद्युत शक्ति / Electric power",
+    "विद्युत ऊर्जा / Electrical energy",
+    "विद्युत धारा / Electric current",
+    "समय / Time"
+   ],
+   "answer": 1,
+   "explanation": "किलोवाट-घंटा विद्युत ऊर्जा का मात्रक है, शक्ति का नहीं।\nKilowatt-hour is a unit of electrical energy, not power."
+  },
+  {
+   "id": "C10SCI-12-170",
+   "q": "1 किलोवाट-घंटा कितने जूल के बराबर होता है? / One kilowatt-hour is equal to how many joules?",
+   "options": [
+    "3.6 × 10⁶ J / 3.6 × 10⁶ J",
+    "3.6 × 10³ J / 3.6 × 10³ J",
+    "1.6 × 10⁻¹⁹ J / 1.6 × 10⁻¹⁹ J",
+    "0.36 × 10¹⁰ J / 0.36 × 10¹⁰ J"
+   ],
+   "answer": 0,
+   "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ जूल।\n1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ joule."
+  },
+  {
+   "id": "C10SCI-12-171",
+   "q": "विद्युत ऊर्जा की एक व्यावसायिक इकाई कितनी होती है? / One commercial unit of electrical energy equals what?",
+   "options": [
+    "10 किलोवाट-घंटा / 10 kWh",
+    "1000 किलोवाट-घंटा / 1000 kWh",
+    "100 Wh / 100 Wh",
+    "1 किलोवाट-घंटा / 1 kWh"
+   ],
+   "answer": 3,
+   "explanation": "विद्युत ऊर्जा की एक व्यावसायिक इकाई 1 किलोवाट-घंटा के बराबर होती है।\nOne commercial unit of electrical energy equals 1 kilowatt-hour."
+  },
+  {
+   "id": "C10SCI-12-172",
+   "q": "1 अश्वशक्ति (HP) कितने वाट के बराबर होती है? / One horsepower (HP) equals how many watts?",
+   "options": [
+    "756 वाट / 756 W",
+    "946 वाट / 946 W",
+    "746 वाट / 746 W",
+    "846 वाट / 846 W"
+   ],
+   "answer": 2,
+   "explanation": "1 अश्वशक्ति लगभग 746 वाट के बराबर होती है।\nOne horsepower is approximately equal to 746 watts."
+  },
+  {
+   "id": "C10SCI-12-173",
+   "q": "1 कैलोरी कितने जूल के बराबर होती है? / One calorie equals how many joules?",
+   "options": [
+    "1 जूल / 1 J",
+    "6.2 जूल / 6.2 J",
+    "2.2 जूल / 2.2 J",
+    "4.2 जूल / 4.2 J"
+   ],
+   "answer": 3,
+   "explanation": "1 कैलोरी लगभग 4.2 जूल के बराबर होती है।\nOne calorie is approximately equal to 4.2 joules."
+  },
+  {
+   "id": "C10SCI-12-174",
+   "q": "विद्युत ऊर्जा का सूत्र कौन-सा है? / Which is the formula for electrical energy?",
+   "options": [
+    "E = P + t / E = P + t",
+    "E = P/t / E = P/t",
+    "E = t/P / E = t/P",
+    "E = Pt / E = Pt"
+   ],
+   "answer": 3,
+   "explanation": "शक्ति P और समय t दिए हों तो ऊर्जा E = Pt होती है।\nFor power P and time t, energy E = Pt."
+  },
+  {
+   "id": "C10SCI-12-175",
+   "q": "किसी बल्ब पर 100 W लिखा हो, तो इसका क्या अर्थ है? / A bulb is marked 100 W. What does this mean?",
+   "options": [
+    "यह प्रति सेकंड 100 कूलॉम आवेश बहाता है / It carries 100 coulombs of charge per second",
+    "यह प्रति सेकंड 100 जूल ऊर्जा उपभोग करता है / It uses 100 joules of energy per second",
+    "इसका प्रतिरोध 100 Ω है / Its resistance is 100 Ω",
+    "यह प्रति सेकंड 100 वोल्ट देता है / It gives 100 volts per second"
+   ],
+   "answer": 1,
+   "explanation": "100 W का अर्थ है कि बल्ब प्रति सेकंड 100 जूल विद्युत ऊर्जा उपभोग करता है।\n100 W means the bulb uses 100 joules of electrical energy per second."
+  },
+  {
+   "id": "C10SCI-12-176",
+   "q": "निम्नलिखित में कौन वाट के बराबर नहीं है? / Which of the following is not equal to a watt?",
+   "options": [
+    "J/s / J/s",
+    "V²ओम / V²Ω",
+    "V × A / V × A",
+    "A²ओम / A²Ω"
+   ],
+   "answer": 1,
+   "explanation": "J/s, V × A और A²Ω सभी वाट के बराबर हैं; V²Ω वाट नहीं है।\nJ/s, V × A and A²Ω all equal a watt; V²Ω is not equal to a watt."
+  },
+  {
+   "id": "C10SCI-12-177",
+   "q": "निम्नलिखित में कौन विद्युत शक्ति का मात्रक नहीं है? / Which of the following is not a unit of electric power?",
+   "options": [
+    "kWh / kWh",
+    "W / W",
+    "kW / kW",
+    "J/s / J/s"
+   ],
+   "answer": 0,
+   "explanation": "kWh विद्युत ऊर्जा का मात्रक है; W, kW और J/s शक्ति के मात्रक हैं।\nkWh is a unit of electrical energy; W, kW and J/s are units of power."
+  },
+  {
+   "id": "C10SCI-12-178",
+   "q": "किसी विद्युत युक्ति की शक्ति किन पर निर्भर करती है? / On what does the power of an electrical device depend?",
+   "options": [
+    "केवल इसके रंग पर / Only on its colour",
+    "इसके सिरों के विभवांतर और उसमें बहने वाली धारा पर / On the potential difference across it and the current through it",
+    "केवल इसकी लंबाई पर / Only on its length",
+    "केवल समय पर / Only on time"
+   ],
+   "answer": 1,
+   "explanation": "विद्युत शक्ति P = VI होती है, इसलिए यह विभवांतर और धारा पर निर्भर करती है।\nElectric power P = VI, so it depends on potential difference and current."
+  },
+  {
+   "id": "C10SCI-12-179",
+   "q": "किसी बल्ब पर 220 V, 100 W अंकित है। इसका क्या अर्थ है? / A bulb is marked 220 V, 100 W. What does this mean?",
+   "options": [
+    "220 V पर चलाने पर यह 100 W शक्ति लेता है / At 220 V it consumes 100 W of power",
+    "यह सदैव 100 W ही लेता है, चाहे वोल्टेज कुछ भी हो / It always takes 100 W at any voltage",
+    "इसका प्रतिरोध 220 Ω है / Its resistance is 220 Ω",
+    "यह केवल 100 V पर चलता है / It works only at 100 V"
+   ],
+   "answer": 0,
+   "explanation": "अनुमतांक 220 V, 100 W बताता है कि 220 V पर बल्ब 100 W शक्ति के साथ सामान्य रूप से चलता है।\nThe rating 220 V, 100 W means the bulb works normally at 220 V and consumes 100 W."
+  },
+  {
+   "id": "C10SCI-12-180",
+   "q": "किसी प्रतिरोधक में विद्युत ऊर्जा मुख्य रूप से किस रूप में निकलती है? / In a resistor, electrical energy is mainly released in which form?",
+   "options": [
+    "प्रकाश के रूप में / As light",
+    "ऊष्मा के रूप में / As heat",
+    "ध्वनि के रूप में / As sound",
+    "रासायनिक ऊर्जा के रूप में / As chemical energy"
+   ],
+   "answer": 1,
+   "explanation": "प्रतिरोधक में विद्युत ऊर्जा मुख्य रूप से ऊष्मा के रूप में निकलती है।\nIn a resistor, electrical energy is mainly released as heat."
+  },
+  {
+   "id": "C10SCI-12-181",
+   "q": "विद्युत ऊर्जा की व्यावसायिक इकाई का उपयोग कहाँ होता है? / Where is the commercial unit of electrical energy used?",
+   "options": [
+    "केवल धारा मापने के लिए / Only to measure current",
+    "केवल प्रतिरोध मापने के लिए / Only to measure resistance",
+    "घरों के विद्युत बिल में उपभुक्त ऊर्जा मापने के लिए / To measure energy consumed in electricity bills",
+    "केवल विभवांतर मापने के लिए / Only to measure potential difference"
+   ],
+   "answer": 2,
+   "explanation": "विद्युत बिल में उपभुक्त विद्युत ऊर्जा को kWh यानी व्यावसायिक इकाइयों में मापा जाता है।\nElectricity bills measure consumed electrical energy in kWh, that is commercial units."
+  },
+  {
+   "id": "C10SCI-12-182",
+   "q": "220 V पर एक बल्ब से 5/11 A धारा प्रवाहित होती है। बल्ब की शक्ति कितनी है? / A bulb draws 5/11 A at 220 V. What is its power?",
+   "options": [
+    "1000 वाट / 1000 W",
+    "220 वाट / 220 W",
+    "100 वाट / 100 W",
+    "60 वाट / 60 W"
+   ],
+   "answer": 2,
+   "explanation": "P = VI = 220 × 5/11 = 100 W।\nP = VI = 220 × 5/11 = 100 W."
+  },
+  {
+   "id": "C10SCI-12-183",
+   "q": "220 V पर 2 A धारा लेने वाले उपकरण की शक्ति कितनी है? / What is the power of a device that draws 2 A at 220 V?",
+   "options": [
+    "110 वाट / 110 W",
+    "440 वाट / 440 W",
+    "220 वाट / 220 W",
+    "880 वाट / 880 W"
+   ],
+   "answer": 1,
+   "explanation": "P = VI = 220 × 2 = 440 W।\nP = VI = 220 × 2 = 440 W."
+  },
+  {
+   "id": "C10SCI-12-184",
+   "q": "100 W, 220 V के विद्युत बल्ब के तंतु का प्रतिरोध कितना होगा? / What is the resistance of the filament of a 100 W, 220 V bulb?",
+   "options": [
+    "900 ओम / 900 Ω",
+    "220 ओम / 220 Ω",
+    "100 ओम / 100 Ω",
+    "484 ओम / 484 Ω"
+   ],
+   "answer": 3,
+   "explanation": "R = V²/P = 220²/100 = 484 Ω।\nR = V²/P = 220²/100 = 484 Ω."
+  },
+  {
+   "id": "C10SCI-12-185",
+   "q": "एक बल्ब 250 V की सप्लाई से जुड़ने पर 100 W व्यय करता है। इसमें धारा कितनी होगी? / A bulb consumes 100 W when connected to a 250 V supply. What current flows through it?",
+   "options": [
+    "2.5 ऐम्पियर / 2.5 A",
+    "0.1 ऐम्पियर / 0.1 A",
+    "0.4 ऐम्पियर / 0.4 A",
+    "10 ऐम्पियर / 10 A"
+   ],
+   "answer": 2,
+   "explanation": "I = P/V = 100/250 = 0.4 A।\nI = P/V = 100/250 = 0.4 A."
+  },
+  {
+   "id": "C10SCI-12-186",
+   "q": "220 V पर 2 A धारा लेने वाले बल्ब के तंतु का प्रतिरोध कितना है? / What is the filament resistance of a bulb drawing 2 A at 220 V?",
+   "options": [
+    "440 ओम / 440 Ω",
+    "55 ओम / 55 Ω",
+    "220 ओम / 220 Ω",
+    "110 ओम / 110 Ω"
+   ],
+   "answer": 3,
+   "explanation": "R = V/I = 220/2 = 110 Ω।\nR = V/I = 220/2 = 110 Ω."
+  },
+  {
+   "id": "C10SCI-12-187",
+   "q": "220 V पर 1 A धारा लेने वाले बल्ब के तंतु का प्रतिरोध कितना है? / What is the filament resistance of a bulb drawing 1 A at 220 V?",
+   "options": [
+    "55 ओम / 55 Ω",
+    "110 ओम / 110 Ω",
+    "220 ओम / 220 Ω",
+    "440 ओम / 440 Ω"
+   ],
+   "answer": 2,
+   "explanation": "R = V/I = 220/1 = 220 Ω।\nR = V/I = 220/1 = 220 Ω."
+  },
+  {
+   "id": "C10SCI-12-188",
+   "q": "55 Ω प्रतिरोध वाली हीटर कुंडली 220 V स्रोत से कितनी धारा लेगी? / What current will a 55 Ω heater coil draw from a 220 V source?",
+   "options": [
+    "25 ऐम्पियर / 25 A",
+    "40 ऐम्पियर / 40 A",
+    "2.5 ऐम्पियर / 2.5 A",
+    "4 ऐम्पियर / 4 A"
+   ],
+   "answer": 3,
+   "explanation": "I = V/R = 220/55 = 4 A।\nI = V/R = 220/55 = 4 A."
+  },
+  {
+   "id": "C10SCI-12-189",
+   "q": "55 Ω प्रतिरोध वाली हीटर कुंडली 220 V पर कितनी शक्ति लेगी? / What power will a 55 Ω heater coil take at 220 V?",
+   "options": [
+    "55 वाट / 55 W",
+    "4 वाट / 4 W",
+    "880 वाट / 880 W",
+    "220 वाट / 220 W"
+   ],
+   "answer": 2,
+   "explanation": "P = V²/R = 220²/55 = 880 W।\nP = V²/R = 220²/55 = 880 W."
+  },
+  {
+   "id": "C10SCI-12-190",
+   "q": "220 V, 100 W के बल्ब को 110 V पर चलाने पर उसकी शक्ति कितनी होगी? / A 220 V, 100 W bulb is run at 110 V. What power will it consume?",
+   "options": [
+    "75 वाट / 75 W",
+    "100 वाट / 100 W",
+    "25 वाट / 25 W",
+    "50 वाट / 50 W"
+   ],
+   "answer": 2,
+   "explanation": "प्रतिरोध स्थिर रहने पर P ∝ V², इसलिए आधे वोल्टेज पर शक्ति 100/4 = 25 W होती है।\nWith constant resistance P ∝ V², so at half voltage the power is 100/4 = 25 W."
+  },
+  {
+   "id": "C10SCI-12-191",
+   "q": "60 W के बल्ब को 5 घंटे तक जलाने पर कितनी ऊर्जा खर्च होगी? / How much energy is used by a 60 W bulb running for 5 hours?",
+   "options": [
+    "0.3 किलोवाट-घंटा / 0.3 kWh",
+    "3 किलोवाट-घंटा / 3 kWh",
+    "300 किलोवाट-घंटा / 300 kWh",
+    "0.06 किलोवाट-घंटा / 0.06 kWh"
+   ],
+   "answer": 0,
+   "explanation": "E = 60 W × 5 h = 300 Wh = 0.3 kWh।\nE = 60 W × 5 h = 300 Wh = 0.3 kWh."
+  },
+  {
+   "id": "C10SCI-12-192",
+   "q": "100 W के बल्ब को 10 घंटे तक जलाने पर कितनी ऊर्जा खर्च होगी? / How much energy is used by a 100 W bulb running for 10 hours?",
+   "options": [
+    "100 किलोवाट-घंटा / 100 kWh",
+    "10 किलोवाट-घंटा / 10 kWh",
+    "1 किलोवाट-घंटा / 1 kWh",
+    "0.1 किलोवाट-घंटा / 0.1 kWh"
+   ],
+   "answer": 2,
+   "explanation": "E = 100 W × 10 h = 1000 Wh = 1 kWh।\nE = 100 W × 10 h = 1000 Wh = 1 kWh."
+  },
+  {
+   "id": "C10SCI-12-193",
+   "q": "1000 W के हीटर को 2 घंटे तक चलाने पर कितनी ऊर्जा खर्च होगी? / How much energy is used by a 1000 W heater running for 2 hours?",
+   "options": [
+    "20 किलोवाट-घंटा / 20 kWh",
+    "0.2 किलोवाट-घंटा / 0.2 kWh",
+    "2 किलोवाट-घंटा / 2 kWh",
+    "200 किलोवाट-घंटा / 200 kWh"
+   ],
+   "answer": 2,
+   "explanation": "E = 1 kW × 2 h = 2 kWh।\nE = 1 kW × 2 h = 2 kWh."
+  },
+  {
+   "id": "C10SCI-12-194",
+   "q": "1500 W के उपकरण को 2 घंटे तक चलाने पर कितनी ऊर्जा खर्च होगी? / How much energy is used by a 1500 W appliance running for 2 hours?",
+   "options": [
+    "0.3 किलोवाट-घंटा / 0.3 kWh",
+    "3 किलोवाट-घंटा / 3 kWh",
+    "30 किलोवाट-घंटा / 30 kWh",
+    "1500 किलोवाट-घंटा / 1500 kWh"
+   ],
+   "answer": 1,
+   "explanation": "E = 1.5 kW × 2 h = 3 kWh।\nE = 1.5 kW × 2 h = 3 kWh."
+  },
+  {
+   "id": "C10SCI-12-195",
+   "q": "यदि विद्युत का दर ₹5 प्रति kWh हो, तो 1 kWh ऊर्जा का मूल्य कितना होगा? / If electricity costs ₹5 per kWh, what is the cost of 1 kWh of energy?",
+   "options": [
+    "1 रुपये / ₹1",
+    "5 रुपये / ₹5",
+    "50 रुपये / ₹50",
+    "0.5 रुपये / ₹0.5"
+   ],
+   "answer": 1,
+   "explanation": "1 kWh × ₹5 प्रति kWh = ₹5।\n1 kWh × ₹5 per kWh = ₹5."
+  },
+  {
+   "id": "C10SCI-12-196",
+   "q": "60 W के बल्ब को 10 घंटे चलाने पर ₹4 प्रति kWh की दर से कितना खर्च होगा? / What is the cost of running a 60 W bulb for 10 hours at ₹4 per kWh?",
+   "options": [
+    "24 रुपये / ₹24",
+    "2.40 रुपये / ₹2.40",
+    "0.24 रुपये / ₹0.24",
+    "4 रुपये / ₹4"
+   ],
+   "answer": 1,
+   "explanation": "E = 0.6 kWh और खर्च = 0.6 × 4 = ₹2.40।\nE = 0.6 kWh and cost = 0.6 × 4 = ₹2.40."
+  },
+  {
+   "id": "C10SCI-12-197",
+   "q": "100 W के बल्ब को 5 घंटे तक जलाने पर ऊर्जा जूल में कितनी होगी? / How much energy in joules is used by a 100 W bulb running for 5 hours?",
+   "options": [
+    "5 × 10⁶ J / 5 × 10⁶ J",
+    "1.8 × 10³ J / 1.8 × 10³ J",
+    "1.8 × 10⁶ J / 1.8 × 10⁶ J",
+    "3.6 × 10⁶ J / 3.6 × 10⁶ J"
+   ],
+   "answer": 2,
+   "explanation": "E = 100 × 5 × 3600 = 1.8 × 10⁶ जूल।\nE = 100 × 5 × 3600 = 1.8 × 10⁶ joule."
+  },
+  {
+   "id": "C10SCI-12-198",
+   "q": "5 Ω के प्रतिरोध से 2 A धारा बहने पर शक्ति कितनी होगी? / What is the power when 2 A flows through a 5 Ω resistor?",
+   "options": [
+    "10 वाट / 10 W",
+    "20 वाट / 20 W",
+    "40 वाट / 40 W",
+    "100 वाट / 100 W"
+   ],
+   "answer": 1,
+   "explanation": "P = I²R = 2² × 5 = 20 W।\nP = I²R = 2² × 5 = 20 W."
+  },
+  {
+   "id": "C10SCI-12-199",
+   "q": "220 V पर 60 W और 100 W के दो बल्ब जोड़े गए हैं। कौन अधिक धारा लेगा? / Two bulbs rated 60 W and 100 W at 220 V are connected. Which draws more current?",
+   "options": [
+    "दोनों शून्य धारा लेंगे / Both draw zero current",
+    "60 W वाला बल्ब / The 60 W bulb",
+    "दोनों समान धारा लेंगे / Both draw equal current",
+    "100 W वाला बल्ब / The 100 W bulb"
+   ],
+   "answer": 3,
+   "explanation": "P = VI से I = P/V; समान V पर 100 W बल्ब अधिक धारा लेता है।\nFrom P = VI, I = P/V; at the same V, the 100 W bulb draws more current."
+  },
+  {
+   "id": "C10SCI-12-200",
+   "q": "10 Ω के प्रतिरोध से 3 A धारा बहने पर शक्ति कितनी होगी? / What is the power when 3 A flows through a 10 Ω resistor?",
+   "options": [
+    "90 वाट / 90 W",
+    "30 वाट / 30 W",
+    "300 वाट / 300 W",
+    "9 वाट / 9 W"
+   ],
+   "answer": 0,
+   "explanation": "P = I²R = 3² × 10 = 90 W।\nP = I²R = 3² × 10 = 90 W."
+  },
+  {
+   "id": "C10SCI-12-201",
+   "q": "एक 1500 W का हीटर प्रतिदिन 2 घंटे चलता है। 30 दिनों में कितनी ऊर्जा खर्च होगी? / A 1500 W heater runs 2 hours daily. How much energy is used in 30 days?",
+   "options": [
+    "900 किलोवाट-घंटा / 900 kWh",
+    "9 किलोवाट-घंटा / 9 kWh",
+    "90 किलोवाट-घंटा / 90 kWh",
+    "60 किलोवाट-घंटा / 60 kWh"
+   ],
+   "answer": 2,
+   "explanation": "प्रतिदिन ऊर्जा = 1.5 × 2 = 3 kWh; 30 दिनों में = 3 × 30 = 90 kWh।\nDaily energy = 1.5 × 2 = 3 kWh; in 30 days = 3 × 30 = 90 kWh."
+  },
+  {
+   "id": "C10SCI-12-202",
+   "q": "शॉर्ट सर्किट कैसे होता है? / How does a short circuit occur?",
+   "options": [
+    "जब बैटरी हटा दी जाती है / When the battery is removed",
+    "जब स्विच बंद रहता है / When the switch remains closed",
+    "जब प्रतिरोध अत्यधिक बढ़ जाता है / When resistance becomes very high",
+    "जब जीवित तार और न्यूट्रल तार सीधे संपर्क में आ जाते हैं / When the live wire and neutral wire touch directly"
+   ],
+   "answer": 3,
+   "explanation": "जीवित और न्यूट्रल तार के सीधे संपर्क में आने पर प्रतिरोध लगभग शून्य हो जाता है, इसे शॉर्ट सर्किट कहते हैं।\nWhen live and neutral wires touch directly, resistance becomes nearly zero; this is a short circuit."
+  },
+  {
+   "id": "C10SCI-12-203",
+   "q": "शॉर्ट सर्किट में धारा बहुत अधिक क्यों हो जाती है? / Why does current become very large in a short circuit?",
+   "options": [
+    "बैटरी का विभवांतर शून्य हो जाता है / The voltage becomes zero",
+    "परिपथ का प्रतिरोध लगभग शून्य हो जाता है / The resistance of the circuit becomes nearly zero",
+    "आवेश बहना बंद हो जाता है / Charge stops flowing",
+    "परिपथ में केवल कुचालक रह जाते हैं / Only insulators remain in the circuit"
+   ],
+   "answer": 1,
+   "explanation": "I = V/R; शॉर्ट सर्किट में R लगभग शून्य होने से धारा अत्यधिक बढ़ जाती है।\nI = V/R; in a short circuit R is nearly zero, so the current becomes very large."
+  },
+  {
+   "id": "C10SCI-12-204",
+   "q": "अतिभारण (ओवरलोडिंग) कब होता है? / When does overloading occur?",
+   "options": [
+    "जब तार मोटा होता है / When the wire is thick",
+    "जब परिपथ में केवल एक छोटा बल्ब होता है / When only a small bulb is in the circuit",
+    "जब स्विच खुला होता है / When the switch is open",
+    "जब एक ही परिपथ में कई उच्च शक्ति वाले उपकरण चलते हैं / When many high-power appliances run on the same circuit"
+   ],
+   "answer": 3,
+   "explanation": "कई उच्च शक्ति उपकरणों को एक साथ चलाने पर कुल धारा सुरक्षित सीमा से अधिक हो जाती है, इसे अतिभारण कहते हैं।\nRunning many high-power appliances together pushes total current above the safe limit; this is overloading."
+  },
+  {
+   "id": "C10SCI-12-205",
+   "q": "शॉर्ट सर्किट और अतिभारण से बचाने के लिए किसका उपयोग होता है? / What is used to protect against short circuit and overloading?",
+   "options": [
+    "वोल्टमीटर / Voltmeter",
+    "फ्यूज या MCB / Fuse or MCB",
+    "प्रतिरोधक / Resistor",
+    "ऐमीटर / Ammeter"
+   ],
+   "answer": 1,
+   "explanation": "फ्यूज या MCB अधिक धारा बहने पर परिपथ तोड़कर सुरक्षा देता है।\nA fuse or MCB breaks the circuit when current is too high and gives protection."
+  },
+  {
+   "id": "C10SCI-12-206",
+   "q": "घरेलू विद्युत परिपथ में उपकरणों को श्रेणीक्रम में क्यों नहीं जोड़ा जाता? / Why are household appliances not connected in series?",
+   "options": [
+    "श्रेणीक्रम में केवल एक ही उपकरण चल सकता है / Only one appliance can ever run in series",
+    "श्रेणीक्रम में धारा बहुत कम होती है / Current becomes too low in series",
+    "श्रेणीक्रम में ऊर्जा खर्च नहीं होती / No energy is used in series",
+    "एक उपकरण के खराब होने पर सभी बंद हो जाएंगे और हर उपकरण को पूरा वोल्टेज नहीं मिलेगा / If one appliance fails, all stop and each would not get full voltage"
+   ],
+   "answer": 3,
+   "explanation": "श्रेणीक्रम में सभी उपकरण एक ही मार्ग पर होते हैं और विभवांतर बँट जाता है, इसलिए घरेलू संयोजन समांतर क्रम में किया जाता है।\nIn series all appliances share one path and the voltage divides, so household wiring uses parallel connection."
+  },
+  {
+   "id": "C10SCI-12-207",
+   "q": "ऐमीटर को समांतर क्रम में क्यों नहीं जोड़ा जाता? / Why is an ammeter not connected in parallel?",
+   "options": [
+    "इसका प्रतिरोध बहुत कम होता है, जिससे यह परिपथ को शॉर्ट कर देगा / Its resistance is very low, so it would short-circuit the circuit",
+    "इसका प्रतिरोध बहुत अधिक होता है / Its resistance is very high",
+    "यह केवल वोल्टेज मापता है / It measures only voltage",
+    "यह धारा नहीं माप सकता / It cannot measure current"
+   ],
+   "answer": 0,
+   "explanation": "ऐमीटर का प्रतिरोध कम होता है; समांतर में जोड़ने पर उससे बहुत अधिक धारा बहकर नुकसान हो सकता है।\nAn ammeter has low resistance; in parallel it would draw a large current and cause damage."
+  },
+  {
+   "id": "C10SCI-12-208",
+   "q": "वोल्टमीटर को श्रेणीक्रम में क्यों नहीं जोड़ा जाता? / Why is a voltmeter not connected in series?",
+   "options": [
+    "इसका प्रतिरोध शून्य होता है / Its resistance is zero",
+    "इसका प्रतिरोध बहुत अधिक होता है, जिससे परिपथ में धारा बहुत कम हो जाएगी / Its resistance is very high, so it would make the circuit current very low",
+    "यह केवल धारा मापता है / It measures only current",
+    "यह विभवांतर नहीं माप सकता / It cannot measure potential difference"
+   ],
+   "answer": 1,
+   "explanation": "वोल्टमीटर का प्रतिरोध अधिक होता है; श्रेणीक्रम में जोड़ने पर वह परिपथ में धारा को काफी घटा देता है।\nA voltmeter has high resistance; in series it reduces the circuit current greatly."
+  },
+  {
+   "id": "C10SCI-12-209",
+   "q": "जीवित तार को छूने पर विद्युत झटका क्यों लगता है? / Why do we get an electric shock on touching a live wire?",
+   "options": [
+    "तार में धारा नहीं होती / There is no current in the wire",
+    "शरीर में कोई आवेश नहीं होता / The body has no charge",
+    "शरीर विद्युत का कुचालक होता है / The body is an insulator",
+    "शरीर से होकर धारा जमीन तक जाती है / Current passes through the body to the ground"
+   ],
+   "answer": 3,
+   "explanation": "जीवित तार को छूने पर शरीर से धारा बहने लगती है, जिससे झटका लगता है।\nTouching a live wire makes current flow through the body, causing a shock."
+  },
+  {
+   "id": "C10SCI-12-210",
+   "q": "रबर के दस्ताने और जूते विद्युत सुरक्षा में कैसे मदद करते हैं? / How do rubber gloves and shoes help in electrical safety?",
+   "options": [
+    "रबर प्रतिरोध को शून्य करता है / Rubber makes resistance zero",
+    "रबर धारा को बढ़ाता है / Rubber increases current",
+    "रबर विद्युत उत्पन्न करता है / Rubber generates electricity",
+    "रबर कुचालक है, इसलिए शरीर से धारा बहना रुक जाती है / Rubber is an insulator, so it stops current from passing through the body"
+   ],
+   "answer": 3,
+   "explanation": "रबर विद्युत का कुचालक है, इसलिए यह शरीर और जमीन के बीच सुरक्षित रोक बनाता है।\nRubber is an insulator, so it forms a safe barrier between the body and the ground."
+  },
+  {
+   "id": "C10SCI-12-211",
+   "q": "विद्युत उपकरण की मरम्मत से पहले क्या करना चाहिए? / What should be done before repairing an electrical appliance?",
+   "options": [
+    "तार को नंगे हाथ से पकड़ना चाहिए / The wire should be held with bare hands",
+    "उपकरण को और अधिक भार देना चाहिए / The appliance should be loaded more",
+    "मुख्य स्विच बंद कर देना चाहिए / The main switch should be switched off",
+    "भू-संपर्क तार हटा देना चाहिए / The earth wire should be removed"
+   ],
+   "answer": 2,
+   "explanation": "मरम्मत से पहले मुख्य स्विच बंद करने पर उपकरण में धारा नहीं रहती और झटका नहीं लगता।\nSwitching off the main supply before repair removes current from the appliance and prevents shock."
+  },
+  {
+   "id": "C10SCI-12-212",
+   "q": "निम्नलिखित में कौन अर्धचालक है? / Which of the following is a semiconductor?",
+   "options": [
+    "जर्मेनियम / Germanium",
+    "ताँबा / Copper",
+    "चाँदी / Silver",
+    "ऐलुमिनियम / Aluminium"
+   ],
+   "answer": 0,
+   "explanation": "जर्मेनियम और सिलिकॉन अर्धचालक हैं, जिनकी चालकता धातु और कुचालक के बीच होती है।\nGermanium and silicon are semiconductors whose conductivity lies between metals and insulators."
+  },
+  {
+   "id": "C10SCI-12-213",
+   "q": "निम्नलिखित में कौन धातु चालक है, अर्धचालक नहीं? / Which of the following is a metallic conductor, not a semiconductor?",
+   "options": [
+    "शुद्ध जल / Pure water",
+    "सिलिकॉन / Silicon",
+    "जर्मेनियम / Germanium",
+    "पारा / Mercury"
+   ],
+   "answer": 3,
+   "explanation": "पारा एक धातु है और विद्युत का चालक है; सिलिकॉन और जर्मेनियम अर्धचालक हैं।\nMercury is a metal and conducts electricity; silicon and germanium are semiconductors."
+  },
+  {
+   "id": "C10SCI-12-214",
+   "q": "शुद्ध जल विद्युत की दृष्टि से कैसा होता है? / What kind of conductor is pure water?",
+   "options": [
+    "अर्धचालक / A semiconductor",
+    "अत्यंत सुचालक / A very good conductor",
+    "कुचालक / A bad conductor",
+    "अतिचालक / A superconductor"
+   ],
+   "answer": 2,
+   "explanation": "शुद्ध जल में स्वतंत्र आयन नहीं होते, इसलिए यह विद्युत का कुचालक है।\nPure water has no free ions, so it is a bad conductor of electricity."
+  },
+  {
+   "id": "C10SCI-12-215",
+   "q": "अर्धचालक का ताप बढ़ाने पर उसका प्रतिरोध कैसा होता है? / What happens to the resistance of a semiconductor when its temperature increases?",
+   "options": [
+    "बढ़ता है / It increases",
+    "घटता है / It decreases",
+    "अपरिवर्तित रहता है / It remains unchanged",
+    "अनंत हो जाता है / It becomes infinite"
+   ],
+   "answer": 1,
+   "explanation": "ताप बढ़ने पर अर्धचालक में अधिक आवेश वाहक मुक्त होते हैं, इसलिए प्रतिरोध घटता है।\nOn heating, more charge carriers are released in a semiconductor, so its resistance decreases."
+  },
+  {
+   "id": "C10SCI-12-216",
+   "q": "5 A के फ्यूज के स्थान पर 15 A का तार लगाना क्यों खतरनाक है? / Why is replacing a 5 A fuse with a 15 A wire dangerous?",
+   "options": [
+    "इससे वोल्टेज बढ़ जाएगा / It will increase the voltage",
+    "वह बहुत जल्दी पिघल जाएगा / It will melt too quickly",
+    "अधिक धारा पर भी वह नहीं पिघलेगा, इसलिए उपकरण सुरक्षित नहीं रहेगा / It will not melt at the excess current, so the appliance will not be protected",
+    "इससे धारा शून्य हो जाएगी / It will make current zero"
+   ],
+   "answer": 2,
+   "explanation": "उच्च क्षमता वाला तार निर्धारित सीमा से अधिक धारा पर नहीं पिघलता, इसलिए सुरक्षा विफल हो जाती है।\nA higher-rated wire does not melt at the excess current, so protection fails."
+  },
+  {
+   "id": "C10SCI-12-217",
+   "q": "बल्ब के तंतु के लिए ताँबे का उपयोग क्यों नहीं किया जाता? / Why is copper not used for a bulb filament?",
+   "options": [
+    "ताँबे का गलनांक कम होता है, इसलिए वह पिघल जाएगा / Copper has a low melting point, so it would melt",
+    "ताँबे का प्रतिरोध बहुत अधिक होता है / Copper has very high resistance",
+    "ताँबा विद्युत का कुचालक है / Copper is an insulator",
+    "ताँबा ऑक्सीजन से प्रतिक्रिया नहीं करता / Copper does not react with oxygen"
+   ],
+   "answer": 0,
+   "explanation": "ताँबे का गलनांक कम है, इसलिए वह तंतु के उच्च ताप पर पिघल जाता; टंगस्टन अधिक उपयुक्त है।\nCopper has a low melting point and would melt at filament temperature; tungsten is more suitable."
+  },
+  {
+   "id": "C10SCI-12-218",
+   "q": "हीटर की कुंडली के लिए ताँबे के स्थान पर नाइक्रोम क्यों चुना जाता है? / Why is nichrome chosen over copper for heater coils?",
+   "options": [
+    "नाइक्रोम की प्रतिरोधकता शून्य होती है / Nichrome has zero resistivity",
+    "नाइक्रोम की प्रतिरोधकता अधिक होती है / Nichrome has higher resistivity",
+    "नाइक्रोम विद्युत का कुचालक है / Nichrome is an insulator",
+    "नाइक्रोम का गलनांक बहुत कम है / Nichrome has a very low melting point"
+   ],
+   "answer": 1,
+   "explanation": "अधिक प्रतिरोधकता के कारण नाइक्रोम में अधिक ऊष्मा उत्पन्न होती है।\nHigher resistivity makes nichrome produce more heat."
+  },
+  {
+   "id": "C10SCI-12-219",
+   "q": "घर में उपभुक्त विद्युत ऊर्जा किस यंत्र से मापी जाती है? / Which instrument measures the electrical energy consumed in a house?",
+   "options": [
+    "वोल्टमीटर / Voltmeter",
+    "विद्युत मीटर / Electric meter",
+    "ऐमीटर / Ammeter",
+    "गैल्वेनोमीटर / Galvanometer"
+   ],
+   "answer": 1,
+   "explanation": "घरों में लगा विद्युत मीटर उपभुक्त ऊर्जा को kWh में मापता है।\nThe electric meter in a house measures consumed energy in kWh."
+  },
+  {
+   "id": "C10SCI-12-220",
+   "q": "समांतर क्रम में एक और उपकरण चालू करने पर घरेलू परिपथ में कुल धारा पर क्या प्रभाव पड़ता है? / What happens to the total current in a household circuit when one more appliance is switched on in parallel?",
+   "options": [
+    "कुल धारा घट जाती है / The total current decreases",
+    "कुल धारा बढ़ जाती है / The total current increases",
+    "कुल धारा शून्य हो जाती है / The total current becomes zero",
+    "कुल धारा अपरिवर्तित रहती है / The total current remains unchanged"
+   ],
+   "answer": 1,
+   "explanation": "समांतर में नया मार्ग जुड़ने से तुल्य प्रतिरोध घटता है, इसलिए कुल धारा बढ़ जाती है।\nA new parallel path lowers the equivalent resistance, so the total current increases."
+  },
+  {
+   "id": "C10SCI-12-221",
+   "q": "घरेलू परिपथ में जीवित तार और न्यूट्रल तार के बीच विभवांतर लगभग कितना होता है? / What is the approximate potential difference between the live and neutral wires in a domestic circuit?",
+   "options": [
+    "220 वोल्ट / 220 V",
+    "110 वोल्ट / 110 V",
+    "12 वोल्ट / 12 V",
+    "50 वोल्ट / 50 V"
+   ],
+   "answer": 0,
+   "explanation": "भारत में जीवित और न्यूट्रल तार के बीच विभवांतर लगभग 220 V होता है।\nIn India, the potential difference between live and neutral wires is about 220 V."
+  },
+  {
+   "id": "C10SCI-12-222",
+   "q": "1.5 V विभवांतर के दो बिंदुओं के बीच 4 कूलॉम आवेश को ले जाने में कितना कार्य होगा? / How much work is done in moving 4 coulombs of charge through a potential difference of 1.5 V?",
+   "options": [
+    "1.5 जूल / 1.5 J",
+    "4 जूल / 4 J",
+    "6 जूल / 6 J",
+    "2.5 जूल / 2.5 J"
+   ],
+   "answer": 2,
+   "explanation": "W = VQ = 1.5 × 4 = 6 जूल।\nW = VQ = 1.5 × 4 = 6 joule."
+  },
+  {
+   "id": "C10SCI-12-223",
+   "q": "12 V की बैटरी से 0.5 A धारा 1 मिनट तक बहती है। कुल आवेश कितना है? / A 12 V battery drives 0.5 A for 1 minute. What total charge flows?",
+   "options": [
+    "12 कूलॉम / 12 C",
+    "6 कूलॉम / 6 C",
+    "30 कूलॉम / 30 C",
+    "60 कूलॉम / 60 C"
+   ],
+   "answer": 2,
+   "explanation": "Q = It = 0.5 × 60 = 30 कूलॉम।\nQ = It = 0.5 × 60 = 30 coulomb."
+  },
+  {
+   "id": "C10SCI-12-224",
+   "q": "100 W के बल्ब को 2 घंटे तक जलाने पर कितनी ऊर्जा खर्च होगी? / How much energy is used by a 100 W bulb running for 2 hours?",
+   "options": [
+    "20 किलोवाट-घंटा / 20 kWh",
+    "2 किलोवाट-घंटा / 2 kWh",
+    "0.2 किलोवाट-घंटा / 0.2 kWh",
+    "0.02 किलोवाट-घंटा / 0.02 kWh"
+   ],
+   "answer": 2,
+   "explanation": "E = 100 W × 2 h = 200 Wh = 0.2 kWh।\nE = 100 W × 2 h = 200 Wh = 0.2 kWh."
+  },
+  {
+   "id": "C10SCI-12-225",
+   "q": "4 Ω और 12 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 4 Ω and 12 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "8 ओम / 8 Ω",
+    "16 ओम / 16 Ω",
+    "3 ओम / 3 Ω",
+    "48 ओम / 48 Ω"
+   ],
+   "answer": 2,
+   "explanation": "1/Rp = 1/4 + 1/12 = 1/3, इसलिए Rp = 3 Ω।\n1/Rp = 1/4 + 1/12 = 1/3, so Rp = 3 Ω."
+  },
+  {
+   "id": "C10SCI-12-226",
+   "q": "2 Ω और 8 Ω के प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / 2 Ω and 8 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "10 ओम / 10 Ω",
+    "1.6 ओम / 1.6 Ω",
+    "5 ओम / 5 Ω",
+    "4 ओम / 4 Ω"
+   ],
+   "answer": 1,
+   "explanation": "1/Rp = 1/2 + 1/8 = 5/8, इसलिए Rp = 8/5 = 1.6 Ω।\n1/Rp = 1/2 + 1/8 = 5/8, so Rp = 8/5 = 1.6 Ω."
+  },
+  {
+   "id": "C10SCI-12-227",
+   "q": "2 Ω के तीन प्रतिरोध श्रेणीक्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / Three 2 Ω resistors are connected in series. What is the equivalent resistance?",
+   "options": [
+    "2 ओम / 2 Ω",
+    "2/3 ओम / 2/3 Ω",
+    "6 ओम / 6 Ω",
+    "8 ओम / 8 Ω"
+   ],
+   "answer": 2,
+   "explanation": "Rs = 2 + 2 + 2 = 6 Ω।\nRs = 2 + 2 + 2 = 6 Ω."
+  },
+  {
+   "id": "C10SCI-12-228",
+   "q": "2 Ω के तीन प्रतिरोध समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है? / Three 2 Ω resistors are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "3/2 ओम / 3/2 Ω",
+    "6 ओम / 6 Ω",
+    "2 ओम / 2 Ω",
+    "2/3 ओम / 2/3 Ω"
+   ],
+   "answer": 3,
+   "explanation": "1/Rp = 1/2 + 1/2 + 1/2 = 3/2, इसलिए Rp = 2/3 Ω।\n1/Rp = 1/2 + 1/2 + 1/2 = 3/2, so Rp = 2/3 Ω."
+  },
+  {
+   "id": "C10SCI-12-229",
+   "q": "10 Ω के प्रतिरोध के सिरों पर 20 V विभवांतर है। उसमें धारा कितनी है? / The potential difference across a 10 Ω resistor is 20 V. What is the current?",
+   "options": [
+    "2 ऐम्पियर / 2 A",
+    "0.5 ऐम्पियर / 0.5 A",
+    "10 ऐम्पियर / 10 A",
+    "200 ऐम्पियर / 200 A"
+   ],
+   "answer": 0,
+   "explanation": "I = V/R = 20/10 = 2 A।\nI = V/R = 20/10 = 2 A."
+  },
+  {
+   "id": "C10SCI-12-230",
+   "q": "5 Ω के प्रतिरोध से 3 A धारा बह रही है। उसके सिरों पर विभवांतर कितना है? / A current of 3 A flows through a 5 Ω resistor. What is the potential difference across it?",
+   "options": [
+    "15 वोल्ट / 15 V",
+    "8 वोल्ट / 8 V",
+    "1.67 वोल्ट / 1.67 V",
+    "5 वोल्ट / 5 V"
+   ],
+   "answer": 0,
+   "explanation": "V = IR = 3 × 5 = 15 V।\nV = IR = 3 × 5 = 15 V."
+  },
+  {
+   "id": "C10SCI-12-231",
+   "q": "2 kW का मोटर 3 घंटे चलने पर कितनी ऊर्जा उपभोग करेगा? / How much energy will a 2 kW motor use in 3 hours?",
+   "options": [
+    "60 किलोवाट-घंटा / 60 kWh",
+    "0.6 किलोवाट-घंटा / 0.6 kWh",
+    "6 किलोवाट-घंटा / 6 kWh",
+    "2 किलोवाट-घंटा / 2 kWh"
+   ],
+   "answer": 2,
+   "explanation": "E = 2 kW × 3 h = 6 kWh।\nE = 2 kW × 3 h = 6 kWh."
+  },
+  {
+   "id": "C10SCI-12-232",
+   "q": "6 kWh ऊर्जा का बिल ₹4 प्रति kWh की दर से कितना होगा? / What is the bill for 6 kWh of energy at ₹4 per kWh?",
+   "options": [
+    "24 रुपये / ₹24",
+    "10 रुपये / ₹10",
+    "1.5 रुपये / ₹1.5",
+    "64 रुपये / ₹64"
+   ],
+   "answer": 0,
+   "explanation": "खर्च = 6 × 4 = ₹24।\nCost = 6 × 4 = ₹24."
+  },
+  {
+   "id": "C10SCI-12-233",
+   "q": "किसी उपकरण पर 220 V, 440 W अंकित है। इसका प्रतिरोध क्या होगा? / An appliance is marked 220 V, 440 W. What is its resistance?",
+   "options": [
+    "220 ओम / 220 Ω",
+    "110 ओम / 110 Ω",
+    "440 ओम / 440 Ω",
+    "55 ओम / 55 Ω"
+   ],
+   "answer": 1,
+   "explanation": "R = V²/P = 220²/440 = 110 ओम होता है।\nR = V²/P = 220²/440 = 110 Ω."
+  },
+  {
+   "id": "C10SCI-12-234",
+   "q": "220 V पर 60 W और 100 W के दो बल्बों में किसका प्रतिरोध अधिक होगा? / Between 60 W and 100 W bulbs rated at 220 V, which has higher resistance?",
+   "options": [
+    "दोनों का शून्य / Both have zero resistance",
+    "100 W बल्ब का / The 100 W bulb",
+    "दोनों का समान / Both have equal resistance",
+    "60 W बल्ब का / The 60 W bulb"
+   ],
+   "answer": 3,
+   "explanation": "R = V²/P; समान V पर कम शक्ति वाले 60 W बल्ब का प्रतिरोध अधिक होता है।\nR = V²/P; at the same V, the lower-power 60 W bulb has higher resistance."
+  },
+  {
+   "id": "C10SCI-12-235",
+   "q": "वोल्टेज घटने पर बल्ब की चमक कम क्यों हो जाती है? / Why does a bulb glow dimmer when the voltage falls?",
+   "options": [
+    "धारा बढ़ जाती है / Current increases",
+    "प्रतिरोध अनंत हो जाता है / Resistance becomes infinite",
+    "शक्ति V² के समानुपाती होने से शक्ति घट जाती है / Power is proportional to V², so power decreases",
+    "बल्ब का गलनांक बढ़ जाता है / Melting point of the bulb increases"
+   ],
+   "answer": 2,
+   "explanation": "P = V²/R; वोल्टेज घटने पर बल्ब की शक्ति घटती है, इसलिए चमक कम होती है।\nP = V²/R; when voltage falls, the power of the bulb falls, so it glows dimmer."
+  },
+  {
+   "id": "C10SCI-12-236",
+   "q": "किसी परिपथ में 5 A का फ्यूज लगा है। इसका क्या अर्थ है? / A circuit has a 5 A fuse. What does this mean?",
+   "options": [
+    "वोल्टेज 5 V है / Voltage is 5 V",
+    "परिपथ में धारा सदैव 5 A रहेगी / Current will always be 5 A",
+    "परिपथ का प्रतिरोध 5 Ω है / Circuit resistance is 5 Ω",
+    "परिपथ में सुरक्षित अधिकतम धारा 5 A है / The maximum safe current in the circuit is 5 A"
+   ],
+   "answer": 3,
+   "explanation": "5 A फ्यूज 5 A से अधिक धारा बहने पर पिघलकर परिपथ तोड़ देता है।\nA 5 A fuse melts and breaks the circuit when current exceeds 5 A."
+  },
+  {
+   "id": "C10SCI-12-237",
+   "q": "निम्नलिखित में किसका प्रतिरोध सबसे अधिक होता है? / Which of the following has the highest resistance?",
+   "options": [
+    "चाँदी / Silver",
+    "ताँबा / Copper",
+    "रबर / Rubber",
+    "ऐलुमिनियम / Aluminium"
+   ],
+   "answer": 2,
+   "explanation": "रबर कुचालक है, इसलिए धातुओं की तुलना में इसका प्रतिरोध बहुत अधिक होता है।\nRubber is an insulator, so its resistance is much higher than that of metals."
+  },
+  {
+   "id": "C10SCI-12-238",
+   "q": "12 Ω प्रतिरोध वाले तार को तीन बराबर भागों में काटकर समांतर क्रम में जोड़ा गया है। तुल्य प्रतिरोध कितना है? / A 12 Ω wire is cut into three equal parts and joined in parallel. What is the equivalent resistance?",
+   "options": [
+    "4/3 ओम / 4/3 Ω",
+    "4 ओम / 4 Ω",
+    "12 ओम / 12 Ω",
+    "36 ओम / 36 Ω"
+   ],
+   "answer": 0,
+   "explanation": "प्रत्येक भाग 4 Ω है; तीन 4 Ω समांतर में जोड़ने पर Rp = 4/3 Ω।\nEach part is 4 Ω; three 4 Ω resistors in parallel give Rp = 4/3 Ω."
+  },
+  {
+   "id": "C10SCI-12-239",
+   "q": "6 Ω के दो प्रतिरोध समांतर क्रम में 12 V की बैटरी से जुड़े हैं। कुल धारा कितनी है? / Two 6 Ω resistors are in parallel with a 12 V battery. What is the total current?",
+   "options": [
+    "2 ऐम्पियर / 2 A",
+    "4 ऐम्पियर / 4 A",
+    "1 ऐम्पियर / 1 A",
+    "12 ऐम्पियर / 12 A"
+   ],
+   "answer": 1,
+   "explanation": "Rp = 3 Ω और I = V/Rp = 12/3 = 4 A।\nRp = 3 Ω and I = V/Rp = 12/3 = 4 A."
+  },
+  {
+   "id": "C10SCI-12-240",
+   "q": "2 Ω के प्रतिरोध से 4 A धारा 10 सेकंड तक बहती है। उत्पन्न ऊष्मा कितनी है? / A current of 4 A flows through a 2 Ω resistor for 10 seconds. How much heat is produced?",
+   "options": [
+    "160 जूल / 160 J",
+    "80 जूल / 80 J",
+    "320 जूल / 320 J",
+    "32 जूल / 32 J"
+   ],
+   "answer": 2,
+   "explanation": "H = I²Rt = 4² × 2 × 10 = 320 जूल।\nH = I²Rt = 4² × 2 × 10 = 320 joule."
+  },
+  {
+   "id": "C10SCI-12-241",
+   "q": "1 kW की विद्युत इस्त्री 220 V पर चलती है। उसमें धारा लगभग कितनी होगी? / A 1 kW electric iron runs at 220 V. What is the approximate current?",
+   "options": [
+    "220 ऐम्पियर / 220 A",
+    "2.2 ऐम्पियर / 2.2 A",
+    "0.22 ऐम्पियर / 0.22 A",
+    "4.5 ऐम्पियर / 4.5 A"
+   ],
+   "answer": 3,
+   "explanation": "I = P/V = 1000/220 ≈ 4.5 A।\nI = P/V = 1000/220 ≈ 4.5 A."
+  }
+ ]
+}

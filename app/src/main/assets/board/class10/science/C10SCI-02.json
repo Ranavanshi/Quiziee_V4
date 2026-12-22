@@ -1,0 +1,2887 @@
+{
+ "chapter": 2,
+ "chapterName": "अम्ल, क्षारक एवं लवण / Acids, Bases and Salts",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "C10SCI-02-001",
+   "q": "रासायनिक दृष्टि से अम्ल वह पदार्थ है जो जल में घोलने पर कौन-सा आयन देता है? / Chemically, an acid is a substance that gives which ion when dissolved in water?",
+   "options": [
+    "OH⁻ आयन / OH⁻ ion",
+    "H⁺ आयन / H⁺ ion",
+    "Na⁺ आयन / Na⁺ ion",
+    "Cl⁻ आयन / Cl⁻ ion"
+   ],
+   "answer": 1,
+   "explanation": "अम्ल जल में घुलकर हाइड्रोजन आयन (H⁺) देते हैं, इसलिए इनका स्वाद खट्टा होता है और ये नीले लिटमस को लाल करते हैं।\nAcids dissolve in water and give hydrogen ions (H⁺); this is why they taste sour and turn blue litmus red."
+  },
+  {
+   "id": "C10SCI-02-002",
+   "q": "क्षारक की पहचान किस आयन से होती है? / The nature of a base is identified by which ion?",
+   "options": [
+    "H⁺ आयन / H⁺ ion",
+    "NH₄⁺ आयन / NH₄⁺ ion",
+    "CO₃²⁻ आयन / CO₃²⁻ ion",
+    "OH⁻ आयन / OH⁻ ion"
+   ],
+   "answer": 3,
+   "explanation": "क्षारक जल में घुलकर हाइड्रॉक्साइड आयन (OH⁻) देते हैं। इसी आयन के कारण उनका स्वाद कड़वा होता है और वे लाल लिटमस को नीला करते हैं।\nBases give hydroxide ions (OH⁻) in water. This ion gives them a bitter taste and makes them turn red litmus blue."
+  },
+  {
+   "id": "C10SCI-02-003",
+   "q": "अम्लों का स्वाद सामान्यतः कैसा होता है? / What is the usual taste of acids?",
+   "options": [
+    "मीठा / Sweet",
+    "कड़वा / Bitter",
+    "खट्टा / Sour",
+    "नमकीन / Salty"
+   ],
+   "answer": 2,
+   "explanation": "नींबू और इमली जैसे अम्लीय पदार्थ खट्टे होते हैं। कड़वा स्वाद क्षारकों की विशेषता है।\nAcidic substances such as lemon and tamarind taste sour. A bitter taste is a feature of bases."
+  },
+  {
+   "id": "C10SCI-02-004",
+   "q": "क्षारकों के विलयन में सामान्यतः कौन-सा गुण पाया जाता है? / Which property is usually shown by solutions of bases?",
+   "options": [
+    "चिकना या साबुन जैसा स्पर्श / Soapy or slippery touch",
+    "खट्टा स्वाद / Sour taste",
+    "सर्दी या ठंडक / Coldness",
+    "धातुओं से अभिक्रिया न करना / No reaction with metals"
+   ],
+   "answer": 0,
+   "explanation": "क्षारक विलयन साबुन की तरह चिकने लगते हैं और कड़वे स्वाद के होते हैं। खट्टा स्वाद अम्लों का गुण है।\nBasic solutions feel soapy or slippery and taste bitter. A sour taste belongs to acids."
+  },
+  {
+   "id": "C10SCI-02-005",
+   "q": "हाइड्रोक्लोरिक अम्ल का सही सूत्र कौन-सा है? / Which is the correct formula of hydrochloric acid?",
+   "options": [
+    "HClO₄ / HClO₄",
+    "H₂SO₄ / H₂SO₄",
+    "HNO₃ / HNO₃",
+    "HCl / HCl"
+   ],
+   "answer": 3,
+   "explanation": "हाइड्रोक्लोरिक अम्ल में एक हाइड्रोजन और एक क्लोरीन परमाणु होता है, इसलिए इसका सूत्र HCl है। यह पेट और प्रयोगशाला में पाया जाने वाला एक सामान्य अम्ल है।\nHydrochloric acid has one hydrogen and one chlorine atom, so its formula is HCl. It is a common acid in the stomach and in the laboratory."
+  },
+  {
+   "id": "C10SCI-02-006",
+   "q": "गंधक का अम्ल (सल्फ्यूरिक अम्ल) का सूत्र क्या है? / What is the formula of sulphuric acid?",
+   "options": [
+    "H₂SO₃ / H₂SO₃",
+    "H₂SO₄ / H₂SO₄",
+    "H₂S / H₂S",
+    "HSO₄ / HSO₄"
+   ],
+   "answer": 1,
+   "explanation": "सल्फ्यूरिक अम्ल में दो हाइड्रोजन, एक सल्फर और चार ऑक्सीजन परमाणु होते हैं, इसलिए सूत्र H₂SO₄ है।\nSulphuric acid has two hydrogen, one sulphur and four oxygen atoms, so its formula is H₂SO₄."
+  },
+  {
+   "id": "C10SCI-02-007",
+   "q": "नाइट्रिक अम्ल का सूत्र कौन-सा है? / Which is the formula of nitric acid?",
+   "options": [
+    "HNO₂ / HNO₂",
+    "NH₃ / NH₃",
+    "HNO₃ / HNO₃",
+    "N₂O₅ / N₂O₅"
+   ],
+   "answer": 2,
+   "explanation": "नाइट्रिक अम्ल में एक हाइड्रोजन, एक नाइट्रोजन और तीन ऑक्सीजन परमाणु होते हैं। इसका सूत्र HNO₃ है।\nNitric acid has one hydrogen, one nitrogen and three oxygen atoms. Its formula is HNO₃."
+  },
+  {
+   "id": "C10SCI-02-008",
+   "q": "कास्टिक सोडा का रासायनिक नाम और सूत्र क्या है? / What are the chemical name and formula of caustic soda?",
+   "options": [
+    "सोडियम कार्बोनेट, Na₂CO₃ / Sodium carbonate, Na₂CO₃",
+    "सोडियम हाइड्रॉक्साइड, NaOH / Sodium hydroxide, NaOH",
+    "सोडियम हाइड्रोजनकार्बोनेट, NaHCO₃ / Sodium hydrogencarbonate, NaHCO₃",
+    "सोडियम क्लोराइड, NaCl / Sodium chloride, NaCl"
+   ],
+   "answer": 1,
+   "explanation": "सोडियम हाइड्रॉक्साइड (NaOH) को कास्टिक सोडा कहते हैं। यह एक प्रबल क्षारक है और त्वचा को जला सकता है।\nSodium hydroxide (NaOH) is called caustic soda. It is a strong base and can burn the skin."
+  },
+  {
+   "id": "C10SCI-02-009",
+   "q": "पोटैशियम हाइड्रॉक्साइड का सही सूत्र कौन-सा है? / Which is the correct formula of potassium hydroxide?",
+   "options": [
+    "KCl / KCl",
+    "KOH / KOH",
+    "K₂CO₃ / K₂CO₃",
+    "KO₂ / KO₂"
+   ],
+   "answer": 1,
+   "explanation": "पोटैशियम का प्रतीक K और हाइड्रॉक्साइड समूह OH है। दोनों मिलकर KOH बनाते हैं, जो एक प्रबल क्षारक है।\nThe symbol for potassium is K and the hydroxide group is OH. Together they form KOH, a strong base."
+  },
+  {
+   "id": "C10SCI-02-010",
+   "q": "बुझे हुए चूने का रासायनिक सूत्र कौन-सा है? / Which is the chemical formula of slaked lime?",
+   "options": [
+    "CaO / CaO",
+    "Ca(OH)₂ / Ca(OH)₂",
+    "CaCO₃ / CaCO₃",
+    "CaCl₂ / CaCl₂"
+   ],
+   "answer": 1,
+   "explanation": "बुझा हुआ चूना कैल्शियम हाइड्रॉक्साइड है, जिसका सूत्र Ca(OH)₂ है। यह चूने के पानी का मुख्य पदार्थ भी है।\nSlaked lime is calcium hydroxide, whose formula is Ca(OH)₂. It is also the main substance in lime water."
+  },
+  {
+   "id": "C10SCI-02-011",
+   "q": "निम्नलिखित में से कौन-सा पदार्थ क्षारक है? / Which of the following substances is a base?",
+   "options": [
+    "HNO₃ / HNO₃",
+    "H₂SO₄ / H₂SO₄",
+    "HCl / HCl",
+    "NaOH / NaOH"
+   ],
+   "answer": 3,
+   "explanation": "NaOH जल में OH⁻ आयन देता है, इसलिए यह क्षारक है। H₂SO₄, HCl और HNO₃ तीनों अम्ल हैं।\nNaOH gives OH⁻ ions in water, so it is a base. H₂SO₄, HCl and HNO₃ are all acids."
+  },
+  {
+   "id": "C10SCI-02-012",
+   "q": "सिरके में कौन-सा अम्ल मुख्य रूप से पाया जाता है? / Which acid is mainly present in vinegar?",
+   "options": [
+    "सिट्रिक अम्ल / Citric acid",
+    "एसिटिक अम्ल / Acetic acid",
+    "टार्टरिक अम्ल / Tartaric acid",
+    "लैक्टिक अम्ल / Lactic acid"
+   ],
+   "answer": 1,
+   "explanation": "सिरका एसिटिक अम्ल (CH₃COOH) का जलीय विलयन है। यह एक दुर्बल अम्ल है और खाने में स्वाद बढ़ाने तथा परिरक्षक के रूप में काम आता है।\nVinegar is an aqueous solution of acetic acid (CH₃COOH). It is a weak acid and is used to add taste and as a preservative."
+  },
+  {
+   "id": "C10SCI-02-013",
+   "q": "नींबू और संतरे जैसे खट्टे फलों में कौन-सा अम्ल होता है? / Which acid is present in sour fruits such as lemon and orange?",
+   "options": [
+    "सल्फ्यूरिक अम्ल / Sulphuric acid",
+    "एसिटिक अम्ल / Acetic acid",
+    "मेथेनॉइक अम्ल / Methanoic acid",
+    "सिट्रिक अम्ल / Citric acid"
+   ],
+   "answer": 3,
+   "explanation": "नींबू, संतरा और आँवला जैसे खट्टे फलों में सिट्रिक अम्ल होता है। यह एक प्राकृतिक, दुर्बल कार्बनिक अम्ल है।\nCitric acid is present in sour fruits such as lemon, orange and amla. It is a natural weak organic acid."
+  },
+  {
+   "id": "C10SCI-02-014",
+   "q": "इमली में कौन-सा अम्ल पाया जाता है? / Which acid is found in tamarind?",
+   "options": [
+    "लैक्टिक अम्ल / Lactic acid",
+    "सिट्रिक अम्ल / Citric acid",
+    "टार्टरिक अम्ल / Tartaric acid",
+    "मेथेनॉइक अम्ल / Methanoic acid"
+   ],
+   "answer": 2,
+   "explanation": "इमली का खट्टा स्वाद टार्टरिक अम्ल के कारण होता है। यह भी एक दुर्बल कार्बनिक अम्ल है।\nThe sour taste of tamarind is due to tartaric acid. It is also a weak organic acid."
+  },
+  {
+   "id": "C10SCI-02-015",
+   "q": "दही में कौन-सा अम्ल उपस्थित रहता है? / Which acid is present in curd?",
+   "options": [
+    "सिट्रिक अम्ल / Citric acid",
+    "टार्टरिक अम्ल / Tartaric acid",
+    "लैक्टिक अम्ल / Lactic acid",
+    "एसिटिक अम्ल / Acetic acid"
+   ],
+   "answer": 2,
+   "explanation": "दूध में उपस्थित बैक्टीरिया लैक्टोज को लैक्टिक अम्ल में बदल देते हैं, जिससे दही खट्टा होता है।\nBacteria in milk convert lactose into lactic acid, which gives curd its sour taste."
+  },
+  {
+   "id": "C10SCI-02-016",
+   "q": "चींटी के डंक में कौन-सा अम्ल होता है? / Which acid is present in an ant sting?",
+   "options": [
+    "एसिटिक अम्ल / Acetic acid",
+    "सिट्रिक अम्ल / Citric acid",
+    "मेथेनॉइक अम्ल / Methanoic acid",
+    "ऑक्सैलिक अम्ल / Oxalic acid"
+   ],
+   "answer": 2,
+   "explanation": "चींटी के डंक में मेथेनॉइक अम्ल (फार्मिक अम्ल) होता है, जिससे जलन होती है। इस जलन को कम करने के लिए त्वचा पर बेकिंग सोडा जैसा दुर्बल क्षारक लगाया जाता है।\nAn ant sting contains methanoic acid (formic acid), which causes burning. A mild base such as baking soda is rubbed on the skin to reduce the burning."
+  },
+  {
+   "id": "C10SCI-02-017",
+   "q": "साबुन के निर्माण में सामान्यतः किस क्षारक का उपयोग होता है? / Which base is commonly used in making soap?",
+   "options": [
+    "कैल्शियम हाइड्रॉक्साइड / Calcium hydroxide",
+    "सोडियम हाइड्रॉक्साइड / Sodium hydroxide",
+    "अमोनियम हाइड्रॉक्साइड / Ammonium hydroxide",
+    "मैग्नीशियम हाइड्रॉक्साइड / Magnesium hydroxide"
+   ],
+   "answer": 1,
+   "explanation": "साबुन बनाने में वसा या तेल की सोडियम हाइड्रॉक्साइड के साथ अभिक्रिया कराई जाती है। इस प्रक्रिया को साबुनीकरण कहते हैं।\nSoap is made by reacting fat or oil with sodium hydroxide. This process is called saponification."
+  },
+  {
+   "id": "C10SCI-02-018",
+   "q": "सांद्र अम्ल से क्या तात्पर्य है? / What is meant by a concentrated acid?",
+   "options": [
+    "इसमें जल की मात्रा अधिक होती है / It contains a large amount of water",
+    "यह जल में घुलता ही नहीं है / It does not dissolve in water",
+    "इसमें अम्ल की मात्रा बहुत कम होती है / It contains very little acid",
+    "इसमें जल की मात्रा बहुत कम होती है / It contains very little water"
+   ],
+   "answer": 3,
+   "explanation": "सांद्र अम्ल में अम्ल की मात्रा अधिक और जल की मात्रा बहुत कम होती है। तनु अम्ल में जल अधिक होता है।\nA concentrated acid has a large amount of acid and very little water. A dilute acid has more water."
+  },
+  {
+   "id": "C10SCI-02-019",
+   "q": "तनु अम्ल किसे कहते हैं? / What is a dilute acid?",
+   "options": [
+    "जिसमें अम्ल अधिक और जल कम हो / One with more acid and less water",
+    "जिसमें अम्ल न हो / One that contains no acid",
+    "जिसमें केवल अम्ल हो / One that contains only acid",
+    "जिसमें जल अधिक और अम्ल कम हो / One with more water and less acid"
+   ],
+   "answer": 3,
+   "explanation": "तनु अम्ल में अधिक जल मिला होता है, इसलिए प्रति एकांक आयतन में H⁺ आयनों की सांद्रता कम होती है।\nA dilute acid has more water, so the concentration of H⁺ ions per unit volume is lower."
+  },
+  {
+   "id": "C10SCI-02-020",
+   "q": "सांद्र सल्फ्यूरिक अम्ल को तनु करने का सही तरीका क्या है? / What is the correct way to dilute concentrated sulphuric acid?",
+   "options": [
+    "अम्ल और जल को एक साथ बराबर मात्रा में उड़ेलना / Pour acid and water together in equal amounts",
+    "जल को अम्ल में तेजी से डालना / Add water quickly to acid",
+    "जल को अम्ल में धीरे-धीरे डालना / Add water slowly to acid",
+    "अम्ल को जल में धीरे-धीरे डालकर हिलाना / Add acid slowly to water and stir"
+   ],
+   "answer": 3,
+   "explanation": "तनुकरण में ऊष्मा निकलती है। जल में धीरे-धीरे अम्ल डालने और हिलाने से ऊष्मा फैल जाती है, जिससे छपाक और जलन का खतरा कम होता है।\nDilution releases heat. Adding acid slowly to water with stirring spreads the heat and reduces the risk of splashing and burns."
+  },
+  {
+   "id": "C10SCI-02-021",
+   "q": "सांद्र अम्ल को जल में मिलाने पर क्या होता है? / What happens when concentrated acid is mixed with water?",
+   "options": [
+    "ऊष्मा अवशोषित होती है / Heat is absorbed",
+    "ऊष्मा निकलती है / Heat is released",
+    "कोई ऊष्मा परिवर्तन नहीं होता / No heat change takes place",
+    "केवल गैस निकलती है / Only a gas is released"
+   ],
+   "answer": 1,
+   "explanation": "अम्ल का तनुकरण एक ऊष्माक्षेपी प्रक्रिया है, अर्थात इसमें ऊष्मा निकलती है। इसीलिए अम्ल को जल में धीरे-धीरे मिलाना चाहिए।\nDilution of an acid is an exothermic process, which means heat is released. That is why acid must be added slowly to water."
+  },
+  {
+   "id": "C10SCI-02-022",
+   "q": "निम्नलिखित में से कौन-सा खनिज अम्ल नहीं है? / Which of the following is not a mineral acid?",
+   "options": [
+    "हाइड्रोक्लोरिक अम्ल / Hydrochloric acid",
+    "एसिटिक अम्ल / Acetic acid",
+    "नाइट्रिक अम्ल / Nitric acid",
+    "सल्फ्यूरिक अम्ल / Sulphuric acid"
+   ],
+   "answer": 1,
+   "explanation": "एसिटिक अम्ल एक कार्बनिक अम्ल है, जो सिरके में पाया जाता है। HCl, H₂SO₄ और HNO₃ खनिज अम्ल हैं।\nAcetic acid is an organic acid found in vinegar. HCl, H₂SO₄ and HNO₃ are mineral acids."
+  },
+  {
+   "id": "C10SCI-02-023",
+   "q": "मानव पेट में पाचन के लिए कौन-सा अम्ल स्रावित होता है? / Which acid is released in the human stomach for digestion?",
+   "options": [
+    "सिट्रिक अम्ल / Citric acid",
+    "हाइड्रोक्लोरिक अम्ल / Hydrochloric acid",
+    "लैक्टिक अम्ल / Lactic acid",
+    "एसिटिक अम्ल / Acetic acid"
+   ],
+   "answer": 1,
+   "explanation": "पेट की ग्रंथियाँ हाइड्रोक्लोरिक अम्ल स्रावित करती हैं। यह भोजन के पाचन में सहायता करता है और कीटाणुओं को नष्ट करता है।\nGlands in the stomach release hydrochloric acid. It helps digest food and kills germs."
+  },
+  {
+   "id": "C10SCI-02-024",
+   "q": "क्षारीय विलयन (alkali) किसे कहते हैं? / What is an alkali?",
+   "options": [
+    "वह क्षारक जो तेल में घुल जाता है / A base that dissolves in oil",
+    "वह लवण जो जल में नहीं घुलता / A salt that does not dissolve in water",
+    "वह अम्ल जो जल में नहीं घुलता / An acid that does not dissolve in water",
+    "वह क्षारक जो जल में घुल जाता है / A base that dissolves in water"
+   ],
+   "answer": 3,
+   "explanation": "जल में घुलनशील क्षारकों को क्षार (alkali) कहते हैं, जैसे NaOH और KOH। सभी क्षार क्षारक होते हैं, परंतु सभी क्षारक जल में नहीं घुलते।\nWater-soluble bases are called alkalis, such as NaOH and KOH. All alkalis are bases, but not all bases dissolve in water."
+  },
+  {
+   "id": "C10SCI-02-025",
+   "q": "क्विकलाइम (निर्जल चूना) के रूप में कौन-सा पदार्थ जाना जाता है? / Which compound is commonly known as quicklime?",
+   "options": [
+    "CaO / CaO",
+    "CaCO₃ / CaCO₃",
+    "Ca(OH)₂ / Ca(OH)₂",
+    "CaSO₄ / CaSO₄"
+   ],
+   "answer": 0,
+   "explanation": "कैल्शियम ऑक्साइड (CaO) को क्विकलाइम या निर्जल चूना कहते हैं। यह जल के साथ अभिक्रिया करके बुझा हुआ चूना देता है।\nCalcium oxide (CaO) is called quicklime. It reacts with water to form slaked lime."
+  },
+  {
+   "id": "C10SCI-02-026",
+   "q": "दूधिया मैग्नीशिया में कौन-सा यौगिक होता है? / Which compound is present in milk of magnesia?",
+   "options": [
+    "MgO / MgO",
+    "MgCl₂ / MgCl₂",
+    "Mg(OH)₂ / Mg(OH)₂",
+    "MgSO₄ / MgSO₄"
+   ],
+   "answer": 2,
+   "explanation": "दूधिया मैग्नीशिया मैग्नीशियम हाइड्रॉक्साइड, Mg(OH)₂, का निलंबन है। यह एक दुर्बल क्षारक है और अम्लता शांत करने की दवा के रूप में प्रयोग होता है।\nMilk of magnesia is a suspension of magnesium hydroxide, Mg(OH)₂. It is a weak base and is used as an antacid."
+  },
+  {
+   "id": "C10SCI-02-027",
+   "q": "निम्नलिखित में से कौन-सी गैस क्षारकीय प्रकृति दिखाती है? / Which of the following gases shows basic nature?",
+   "options": [
+    "NH₃ / NH₃",
+    "SO₂ / SO₂",
+    "CO₂ / CO₂",
+    "HCl / HCl"
+   ],
+   "answer": 0,
+   "explanation": "अमोनिया गैस (NH₃) क्षारकीय है। यह जल में घुलकर अमोनियम हाइड्रॉक्साइड बनाती है। CO₂, SO₂ और HCl अम्लीय गैसें हैं।\nAmmonia gas (NH₃) is basic. It dissolves in water to form ammonium hydroxide. CO₂, SO₂ and HCl are acidic gases."
+  },
+  {
+   "id": "C10SCI-02-028",
+   "q": "ऑटोमोबाइल की बैटरी में सामान्यतः किस अम्ल का उपयोग होता है? / Which acid is commonly used in an automobile battery?",
+   "options": [
+    "एसिटिक अम्ल / Acetic acid",
+    "नाइट्रिक अम्ल / Nitric acid",
+    "सल्फ्यूरिक अम्ल / Sulphuric acid",
+    "सिट्रिक अम्ल / Citric acid"
+   ],
+   "answer": 2,
+   "explanation": "लेड-अम्ल बैटरी में तनु सल्फ्यूरिक अम्ल (H₂SO₄) विद्युत अपघट्य के रूप में भरा होता है।\nA lead-acid battery contains dilute sulphuric acid (H₂SO₄) as the electrolyte."
+  },
+  {
+   "id": "C10SCI-02-029",
+   "q": "निम्नलिखित में से किस युग्म में एक अम्ल और एक क्षारक है? / Which of the following pairs contains one acid and one base?",
+   "options": [
+    "HNO₃ और CH₃COOH / HNO₃ and CH₃COOH",
+    "HCl और H₂SO₄ / HCl and H₂SO₄",
+    "NaOH और KOH / NaOH and KOH",
+    "HCl और NaOH / HCl and NaOH"
+   ],
+   "answer": 3,
+   "explanation": "HCl एक अम्ल है और NaOH एक क्षारक है। शेष युग्मों में दोनों पदार्थ या तो अम्ल हैं या दोनों क्षारक हैं।\nHCl is an acid and NaOH is a base. In the other pairs, both substances are acids or both are bases."
+  },
+  {
+   "id": "C10SCI-02-030",
+   "q": "सूचक (indicator) किसे कहते हैं? / What is an indicator?",
+   "options": [
+    "वह पदार्थ जो अम्लीय और क्षारीय माध्यम में अपना रंग या गंध बदलता है / A substance that changes its colour or smell in acidic and basic media",
+    "वह पदार्थ जो केवल अम्ल में घुलता है / A substance that dissolves only in acids",
+    "वह पदार्थ जो सभी विलयनों का रंग बदल देता है / A substance that changes the colour of all solutions",
+    "वह पदार्थ जो जल को हाइड्रोजन में बदलता है / A substance that converts water into hydrogen"
+   ],
+   "answer": 0,
+   "explanation": "सूचक वे पदार्थ हैं जो अम्लीय या क्षारीय विलयन के संपर्क में आने पर अपना रंग, गंध या स्वाद बदलते हैं और विलयन की प्रकृति बताते हैं।\nIndicators are substances that change their colour, smell or taste in contact with an acidic or basic solution and show the nature of the solution."
+  },
+  {
+   "id": "C10SCI-02-031",
+   "q": "लिटमस किससे प्राप्त होता है? / Litmus is obtained from which organism?",
+   "options": [
+    "लाइकेन / Lichen",
+    "कवक / Fungi",
+    "शैवाल / Algae",
+    "जीवाणु / Bacteria"
+   ],
+   "answer": 0,
+   "explanation": "लिटमस एक प्राकृतिक सूचक है, जो लाइकेन (एक सहजीवी जीव) से प्राप्त होता है। इसे लिटमस पेपर या विलयन के रूप में उपयोग करते हैं।\nLitmus is a natural indicator obtained from lichen, a symbiotic organism. It is used as litmus paper or as a solution."
+  },
+  {
+   "id": "C10SCI-02-032",
+   "q": "उदासीन विलयन में लिटमस का रंग क्या होता है? / What is the colour of litmus in a neutral solution?",
+   "options": [
+    "लाल / Red",
+    "नीला / Blue",
+    "बैंगनी / Purple",
+    "रंगहीन / Colourless"
+   ],
+   "answer": 2,
+   "explanation": "उदासीन विलयन में लिटमस बैंगनी रंग का होता है। अम्ल में यह लाल और क्षारक में नीला हो जाता है।\nLitmus is purple in a neutral solution. It turns red in an acid and blue in a base."
+  },
+  {
+   "id": "C10SCI-02-033",
+   "q": "अम्लीय विलयन में लिटमस का रंग क्या हो जाता है? / What colour does litmus take in an acidic solution?",
+   "options": [
+    "हरा / Green",
+    "नीला / Blue",
+    "लाल / Red",
+    "बैंगनी / Purple"
+   ],
+   "answer": 2,
+   "explanation": "अम्ल में लिटमस लाल हो जाता है। इसी गुण का उपयोग नीले लिटमस पेपर से अम्ल की पहचान करने में होता है।\nLitmus turns red in an acid. This property is used to identify acids with blue litmus paper."
+  },
+  {
+   "id": "C10SCI-02-034",
+   "q": "क्षारीय विलयन में लिटमस का रंग क्या हो जाता है? / What colour does litmus take in a basic solution?",
+   "options": [
+    "नीला / Blue",
+    "लाल / Red",
+    "पीला / Yellow",
+    "रंगहीन / Colourless"
+   ],
+   "answer": 0,
+   "explanation": "क्षारक में लिटमस नीला हो जाता है। इसलिए लाल लिटमस पेपर क्षारक की पहचान में काम आता है।\nLitmus turns blue in a base. That is why red litmus paper is used to identify bases."
+  },
+  {
+   "id": "C10SCI-02-035",
+   "q": "HCl के विलयन में नीला लिटमस पेपर डुबाने पर उसका रंग क्या होगा? / What colour will blue litmus paper turn when dipped in HCl solution?",
+   "options": [
+    "नीला / Blue",
+    "लाल / Red",
+    "हरा / Green",
+    "कोई परिवर्तन नहीं / No change"
+   ],
+   "answer": 1,
+   "explanation": "HCl एक अम्ल है, इसलिए नीला लिटमस पेपर लाल हो जाता है।\nHCl is an acid, so blue litmus paper turns red."
+  },
+  {
+   "id": "C10SCI-02-036",
+   "q": "NaOH के विलयन में लाल लिटमस पेपर डुबाने पर क्या होगा? / What happens when red litmus paper is dipped in NaOH solution?",
+   "options": [
+    "वह लाल ही रहेगा / It remains red",
+    "वह रंगहीन हो जाएगा / It becomes colourless",
+    "वह नीला हो जाएगा / It turns blue",
+    "वह काला हो जाएगा / It turns black"
+   ],
+   "answer": 2,
+   "explanation": "NaOH एक क्षारक है, इसलिए लाल लिटमस पेपर नीला हो जाता है।\nNaOH is a base, so red litmus paper turns blue."
+  },
+  {
+   "id": "C10SCI-02-037",
+   "q": "हल्दी (टर्मरिक) क्षारीय विलयन में कौन-सा रंग दिखाती है? / What colour does turmeric show in a basic solution?",
+   "options": [
+    "नीला / Blue",
+    "हरा / Green",
+    "लाल / Red",
+    "बैंगनी / Purple"
+   ],
+   "answer": 2,
+   "explanation": "हल्दी अम्ल में तो पीली ही रहती है, परंतु क्षारक में लाल रंग दिखाती है। इसलिए यह एक प्राकृतिक सूचक है।\nTurmeric stays yellow in an acid but shows red colour in a base. Therefore, it is a natural indicator."
+  },
+  {
+   "id": "C10SCI-02-038",
+   "q": "हल्दी अम्लीय विलयन में कौन-सा रंग दिखाती है? / What colour does turmeric show in an acidic solution?",
+   "options": [
+    "लाल / Red",
+    "पीला (कोई परिवर्तन नहीं) / Yellow (no change)",
+    "नीला / Blue",
+    "रंगहीन / Colourless"
+   ],
+   "answer": 1,
+   "explanation": "अम्लीय माध्यम में हल्दी का रंग नहीं बदलता, वह पीली ही रहती है। यह गुण हल्दी को क्षारक पहचानने योग्य बनाता है।\nTurmeric does not change colour in an acidic medium and stays yellow. This makes turmeric useful for identifying bases."
+  },
+  {
+   "id": "C10SCI-02-039",
+   "q": "साबुन से धोने पर कपड़े पर लगा हल्दी का पीला दाग लाल-भूरा क्यों हो जाता है? / Why does a yellow turmeric stain on cloth turn reddish-brown when washed with soap?",
+   "options": [
+    "साबुन अम्लीय होता है / Soap is acidic",
+    "हल्दी गर्म जल में घुल जाती है / Turmeric dissolves in hot water",
+    "साबुन उदासीन होता है / Soap is neutral",
+    "साबुन क्षारीय होता है / Soap is basic"
+   ],
+   "answer": 3,
+   "explanation": "साबुन क्षारीय होता है और हल्दी क्षारक में लाल-भूरा रंग दिखाती है, इसलिए दाग का रंग बदल जाता है।\nSoap is basic, and turmeric shows a reddish-brown colour in a base, so the stain changes colour."
+  },
+  {
+   "id": "C10SCI-02-040",
+   "q": "मेथिल ऑरेंज अम्लीय विलयन में कौन-सा रंग दिखाता है? / What colour does methyl orange show in an acidic solution?",
+   "options": [
+    "पीला / Yellow",
+    "लाल / Red",
+    "नारंगी / Orange",
+    "हरा / Green"
+   ],
+   "answer": 1,
+   "explanation": "मेथिल ऑरेंज एक संश्लेषित सूचक है। यह अम्ल में लाल और क्षारक में पीला रंग दिखाता है।\nMethyl orange is a synthetic indicator. It shows red colour in an acid and yellow colour in a base."
+  },
+  {
+   "id": "C10SCI-02-041",
+   "q": "मेथिल ऑरेंज क्षारीय विलयन में कौन-सा रंग दिखाता है? / What colour does methyl orange show in a basic solution?",
+   "options": [
+    "लाल / Red",
+    "गुलाबी / Pink",
+    "पीला / Yellow",
+    "रंगहीन / Colourless"
+   ],
+   "answer": 2,
+   "explanation": "क्षारीय विलयन में मेथिल ऑरेंज पीला रंग दिखाता है। इस प्रकार यह अम्ल और क्षारक के लिए अलग-अलग रंग देता है।\nIn a basic solution, methyl orange shows yellow colour. Thus it gives different colours for acids and bases."
+  },
+  {
+   "id": "C10SCI-02-042",
+   "q": "फिनॉलफ्थेलिन अम्लीय विलयन में कैसा दिखता है? / How does phenolphthalein appear in an acidic solution?",
+   "options": [
+    "रंगहीन / Colourless",
+    "लाल / Red",
+    "गुलाबी / Pink",
+    "नीला / Blue"
+   ],
+   "answer": 0,
+   "explanation": "फिनॉलफ्थेलिन अम्लीय और उदासीन विलयन में रंगहीन रहता है। यह केवल क्षारक में गुलाबी रंग देता है।\nPhenolphthalein stays colourless in acidic and neutral solutions. It gives a pink colour only in a base."
+  },
+  {
+   "id": "C10SCI-02-043",
+   "q": "फिनॉलफ्थेलिन NaOH के विलयन में कौन-सा रंग दिखाता है? / What colour does phenolphthalein show in NaOH solution?",
+   "options": [
+    "रंगहीन / Colourless",
+    "पीला / Yellow",
+    "लाल / Red",
+    "गुलाबी / Pink"
+   ],
+   "answer": 3,
+   "explanation": "NaOH एक क्षारक है और क्षारीय माध्यम में फिनॉलफ्थेलिन गुलाबी रंग देता है।\nNaOH is a base, and phenolphthalein gives a pink colour in a basic medium."
+  },
+  {
+   "id": "C10SCI-02-044",
+   "q": "फिनॉलफ्थेलिन उदासीन विलयन में कैसा दिखता है? / How does phenolphthalein appear in a neutral solution?",
+   "options": [
+    "रंगहीन / Colourless",
+    "हल्का पीला / Light yellow",
+    "गुलाबी / Pink",
+    "हरा / Green"
+   ],
+   "answer": 0,
+   "explanation": "उदासीन विलयन में फिनॉलफ्थेलिन रंगहीन रहता है। यह क्षारीय माध्यम में ही गुलाबी होता है।\nPhenolphthalein remains colourless in a neutral solution. It turns pink only in a basic medium."
+  },
+  {
+   "id": "C10SCI-02-045",
+   "q": "निम्नलिखित में से कौन-सा संश्लेषित सूचक है? / Which of the following is a synthetic indicator?",
+   "options": [
+    "फिनॉलफ्थेलिन / Phenolphthalein",
+    "हल्दी / Turmeric",
+    "लिटमस / Litmus",
+    "लाल पत्तागोभी का रस / Red cabbage juice"
+   ],
+   "answer": 0,
+   "explanation": "फिनॉलफ्थेलिन प्रयोगशाला में बनाया जाने वाला संश्लेषित सूचक है। लिटमस, हल्दी और लाल पत्तागोभी का रस प्राकृतिक सूचक हैं।\nPhenolphthalein is a synthetic indicator made in the laboratory. Litmus, turmeric and red cabbage juice are natural indicators."
+  },
+  {
+   "id": "C10SCI-02-046",
+   "q": "गंध सूचक (olfactory indicator) की पहचान क्या है? / What identifies an olfactory indicator?",
+   "options": [
+    "यह केवल अम्ल में गंध देता है / It gives smell only in acids",
+    "यह अम्ल और क्षारक में अपना रंग बदलता है / It changes its colour in acids and bases",
+    "यह अम्ल और क्षारक में अपनी गंध बदलता या समाप्त कर देता है / It changes or loses its smell in acids and bases",
+    "यह केवल ठोस अवस्था में काम करता है / It works only in the solid state"
+   ],
+   "answer": 2,
+   "explanation": "गंध सूचक वे पदार्थ हैं जिनकी गंध अम्लीय या क्षारीय माध्यम में बदल जाती है या समाप्त हो जाती है। प्याज, वैनिला एसेंस और लौंग का तेल इसके उदाहरण हैं।\nOlfactory indicators are substances whose smell changes or disappears in an acidic or basic medium. Onion, vanilla essence and clove oil are examples."
+  },
+  {
+   "id": "C10SCI-02-047",
+   "q": "निम्नलिखित में से कौन-सा गंध सूचक नहीं है? / Which of the following is not an olfactory indicator?",
+   "options": [
+    "वैनिला एसेंस / Vanilla essence",
+    "प्याज / Onion",
+    "लौंग का तेल / Clove oil",
+    "लिटमस विलयन / Litmus solution"
+   ],
+   "answer": 3,
+   "explanation": "लिटमस रंग बदलने वाला सूचक है, गंध सूचक नहीं। वैनिला एसेंस, प्याज और लौंग का तेल गंध सूचक हैं।\nLitmus is a colour-change indicator, not an olfactory indicator. Vanilla essence, onion and clove oil are olfactory indicators."
+  },
+  {
+   "id": "C10SCI-02-048",
+   "q": "क्षारीय विलयन में वैनिला एसेंस की गंध का क्या होता है? / What happens to the smell of vanilla essence in a basic solution?",
+   "options": [
+    "गंध तेज हो जाती है / The smell becomes stronger",
+    "गंध समाप्त हो जाती है / The smell disappears",
+    "गंध मीठी हो जाती है / The smell becomes sweet",
+    "गंध किसी अन्य गंध में बदल जाती है / The smell changes to another smell"
+   ],
+   "answer": 1,
+   "explanation": "वैनिला एसेंस की सुगंध कुछ समय बाद क्षारीय विलयन में समाप्त हो जाती है, जबकि अम्ल में बनी रहती है।\nThe pleasant smell of vanilla essence disappears after some time in a basic solution, while it remains in an acid."
+  },
+  {
+   "id": "C10SCI-02-049",
+   "q": "लौंग के तेल की गंध NaOH विलयन में क्या होती है? / What happens to the smell of clove oil in NaOH solution?",
+   "options": [
+    "गंध बनी रहती है / The smell remains",
+    "गंध तेज हो जाती है / The smell becomes stronger",
+    "गंध समाप्त हो जाती है / The smell disappears",
+    "गंध खट्टी हो जाती है / The smell becomes sour"
+   ],
+   "answer": 2,
+   "explanation": "लौंग का तेल एक गंध सूचक है। अम्ल में इसकी गंध बनी रहती है, परंतु क्षारक NaOH में इसकी गंध समाप्त हो जाती है।\nClove oil is an olfactory indicator. Its smell remains in an acid but disappears in the base NaOH."
+  },
+  {
+   "id": "C10SCI-02-050",
+   "q": "लाल पत्तागोभी के रस का रंग अम्लीय और क्षारीय विलयन में क्रमशः क्या होता है? / What is the colour of red cabbage juice in acidic and basic solutions respectively?",
+   "options": [
+    "हरा और लाल / Green and red",
+    "पीला और गुलाबी / Yellow and pink",
+    "नीला और पीला / Blue and yellow",
+    "लाल और हरा / Red and green"
+   ],
+   "answer": 3,
+   "explanation": "लाल पत्तागोभी का रस एक प्राकृतिक सूचक है। यह अम्ल में लाल और क्षारक में हरे रंग का दिखता है।\nRed cabbage juice is a natural indicator. It appears red in an acid and green in a base."
+  },
+  {
+   "id": "C10SCI-02-051",
+   "q": "सार्वत्रिक सूचक (universal indicator) क्या है? / What is a universal indicator?",
+   "options": [
+    "केवल लिटमस से बना सूचक / An indicator made only of litmus",
+    "कई सूचकों का मिश्रण जो विभिन्न pH पर अलग-अलग रंग दिखाता है / A mixture of several indicators that shows different colours at different pH values",
+    "एक प्रकार की खाद्य रंग सामग्री / A kind of food colour",
+    "वह सूचक जो केवल ठोस पदार्थों के लिए काम करता है / An indicator that works only for solids"
+   ],
+   "answer": 1,
+   "explanation": "सार्वत्रिक सूचक कई सूचकों का मिश्रण है। यह pH के अनुसार अलग-अलग रंग दिखाता है और विलयन का pH लगभग बताता है।\nA universal indicator is a mixture of several indicators. It shows different colours at different pH values and tells the approximate pH of a solution."
+  },
+  {
+   "id": "C10SCI-02-052",
+   "q": "उदासीन विलयन (pH 7) में सार्वत्रिक सूचक का रंग क्या होता है? / What is the colour of universal indicator in a neutral solution (pH 7)?",
+   "options": [
+    "लाल / Red",
+    "नारंगी / Orange",
+    "बैंगनी / Violet",
+    "हरा / Green"
+   ],
+   "answer": 3,
+   "explanation": "सार्वत्रिक सूचक उदासीन विलयन (pH 7) में हरा रंग दिखाता है। pH 7 से कम पर रंग लाल-पीले और अधिक पर नीले-बैंगनी होता है।\nUniversal indicator shows green colour in a neutral solution (pH 7). Below pH 7 the colour is red to yellow, and above pH 7 it is blue to violet."
+  },
+  {
+   "id": "C10SCI-02-053",
+   "q": "सार्वत्रिक सूचक किसी विलयन में लाल-नारंगी रंग दिखाता है। विलयन की प्रकृति क्या होगी? / Universal indicator shows a red-orange colour in a solution. What is the nature of the solution?",
+   "options": [
+    "अम्लीय / Acidic",
+    "दुर्बल क्षारीय / Weakly basic",
+    "उदासीन / Neutral",
+    "प्रबल क्षारीय / Strongly basic"
+   ],
+   "answer": 0,
+   "explanation": "लाल-नारंगी रंग कम pH (लगभग 1 से 4) को दर्शाता है, इसलिए विलयन अम्लीय है।\nA red-orange colour shows a low pH (about 1 to 4), so the solution is acidic."
+  },
+  {
+   "id": "C10SCI-02-054",
+   "q": "सार्वत्रिक सूचक किसी विलयन में बैंगनी रंग दिखाता है (pH लगभग 12)। विलयन की प्रकृति क्या होगी? / Universal indicator shows a violet colour in a solution (pH about 12). What is the nature of the solution?",
+   "options": [
+    "प्रबल क्षारीय / Strongly basic",
+    "दुर्बल अम्लीय / Weakly acidic",
+    "उदासीन / Neutral",
+    "प्रबल अम्लीय / Strongly acidic"
+   ],
+   "answer": 0,
+   "explanation": "pH 12 उदासीन 7 से बहुत अधिक है, इसलिए विलयन प्रबल क्षारीय है और सार्वत्रिक सूचक बैंगनी रंग दिखाता है।\npH 12 is much higher than the neutral value 7, so the solution is strongly basic and the universal indicator shows violet."
+  },
+  {
+   "id": "C10SCI-02-055",
+   "q": "लिटमस की तुलना में सार्वत्रिक सूचक का मुख्य लाभ क्या है? / What is the main advantage of universal indicator over litmus?",
+   "options": [
+    "यह केवल अम्ल में रंग बदलता है / It changes colour only in acids",
+    "यह अधिक सस्ता होता है / It is cheaper",
+    "यह विलयन का लगभग pH बताता है / It gives the approximate pH of the solution",
+    "यह जल में नहीं घुलता / It does not dissolve in water"
+   ],
+   "answer": 2,
+   "explanation": "लिटमस केवल यह बताता है कि विलयन अम्लीय है या क्षारीय। सार्वत्रिक सूचक रंगों की तुलना से विलयन का लगभग pH भी बताता है।\nLitmus only shows whether a solution is acidic or basic. A universal indicator also gives the approximate pH from the colour."
+  },
+  {
+   "id": "C10SCI-02-056",
+   "q": "धोने के सोडे के विलयन में लाल लिटमस पेपर डुबाने पर उसका रंग क्या होगा? / What colour will red litmus paper turn in washing soda solution?",
+   "options": [
+    "लाल / Red",
+    "पीला / Yellow",
+    "रंगहीन / Colourless",
+    "नीला / Blue"
+   ],
+   "answer": 3,
+   "explanation": "धोने का सोडा (Na₂CO₃·10H₂O) क्षारीय होता है, इसलिए लाल लिटमस पेपर नीला हो जाता है।\nWashing soda (Na₂CO₃·10H₂O) is basic, so red litmus paper turns blue."
+  },
+  {
+   "id": "C10SCI-02-057",
+   "q": "निम्नलिखित में से किस युग्म में दोनों संश्लेषित सूचक हैं? / Which of the following pairs contains two synthetic indicators?",
+   "options": [
+    "मेथिल ऑरेंज और फिनॉलफ्थेलिन / Methyl orange and phenolphthalein",
+    "हल्दी और लिटमस / Turmeric and litmus",
+    "लाल पत्तागोभी का रस और हल्दी / Red cabbage juice and turmeric",
+    "लिटमस और लाल पत्तागोभी का रस / Litmus and red cabbage juice"
+   ],
+   "answer": 0,
+   "explanation": "मेथिल ऑरेंज और फिनॉलफ्थेलिन दोनों प्रयोगशाला में बने संश्लेषित सूचक हैं। हल्दी, लिटमस और लाल पत्तागोभी का रस प्राकृतिक सूचक हैं।\nMethyl orange and phenolphthalein are both synthetic indicators made in the laboratory. Turmeric, litmus and red cabbage juice are natural indicators."
+  },
+  {
+   "id": "C10SCI-02-058",
+   "q": "एक विलयन लाल लिटमस को नीला कर देता है तथा फिनॉलफ्थेलिन के साथ गुलाबी रंग देता है। विलयन कैसा है? / A solution turns red litmus blue and gives a pink colour with phenolphthalein. What is the solution?",
+   "options": [
+    "अम्लीय / Acidic",
+    "उदासीन / Neutral",
+    "लवणीय और उदासीन / Saline and neutral",
+    "क्षारीय / Basic"
+   ],
+   "answer": 3,
+   "explanation": "लाल लिटमस का नीला होना और फिनॉलफ्थेलिन का गुलाबी होना, दोनों क्षारीय विलयन के लक्षण हैं।\nTurning red litmus blue and giving a pink colour with phenolphthalein are both signs of a basic solution."
+  },
+  {
+   "id": "C10SCI-02-059",
+   "q": "दृष्टिबाधित व्यक्ति अम्ल और क्षारक की पहचान के लिए किस प्रकार के सूचक का उपयोग कर सकता है? / Which type of indicator can a visually impaired person use to identify an acid or a base?",
+   "options": [
+    "गंध सूचक / Olfactory indicator",
+    "केवल लिटमस पेपर / Only litmus paper",
+    "केवल फिनॉलफ्थेलिन / Only phenolphthalein",
+    "सार्वत्रिक सूचक / Universal indicator"
+   ],
+   "answer": 0,
+   "explanation": "गंध सूचकों की पहचान गंध में परिवर्तन से होती है, इसलिए दृष्टिबाधित व्यक्ति इन्हें सूँघकर अम्ल और क्षारक में अंतर कर सकते हैं।\nOlfactory indicators are identified by a change in smell, so a visually impaired person can tell an acid from a base by smelling them."
+  },
+  {
+   "id": "C10SCI-02-060",
+   "q": "जल में H⁺ + H₂O → H₃O⁺ की अभिक्रिया से बनने वाले आयन को क्या कहते हैं? / The ion formed by the reaction H⁺ + H₂O → H₃O⁺ in water is called what?",
+   "options": [
+    "हाइड्रॉक्साइड आयन / Hydroxide ion",
+    "ऑक्साइड आयन / Oxide ion",
+    "हाइड्राइड आयन / Hydride ion",
+    "हाइड्रोनियम आयन / Hydronium ion"
+   ],
+   "answer": 3,
+   "explanation": "जल में मुक्त H⁺ आयन स्वतंत्र रूप से नहीं रहता, वह जल के अणु से जुड़कर H₃O⁺ बनाता है, जिसे हाइड्रोनियम आयन कहते हैं।\nA free H⁺ ion does not stay alone in water; it joins a water molecule to form H₃O⁺, which is called the hydronium ion."
+  },
+  {
+   "id": "C10SCI-02-061",
+   "q": "हाइड्रोनियम आयन का सही सूत्र कौन-सा है? / Which is the correct formula of the hydronium ion?",
+   "options": [
+    "OH⁻ / OH⁻",
+    "H₂O / H₂O",
+    "H₃O⁺ / H₃O⁺",
+    "H₂O₂ / H₂O₂"
+   ],
+   "answer": 2,
+   "explanation": "एक जल के अणु (H₂O) में एक H⁺ आयन जुड़ने से H₃O⁺ बनता है। OH⁻ हाइड्रॉक्साइड आयन है।\nOne H⁺ ion joins a water molecule (H₂O) to form H₃O⁺. OH⁻ is the hydroxide ion."
+  },
+  {
+   "id": "C10SCI-02-062",
+   "q": "शुष्क HCl गैस को नीले लिटमस पेपर पर लगाने से क्या होगा? / What happens when dry HCl gas is held over blue litmus paper?",
+   "options": [
+    "पेपर लाल हो जाएगा / The paper turns red",
+    "पेपर नीला ही रहेगा / The paper stays blue",
+    "पेपर हरा हो जाएगा / The paper turns green",
+    "पेपर जल जाएगा / The paper burns"
+   ],
+   "answer": 1,
+   "explanation": "शुष्क HCl गैस में जल नहीं होता, इसलिए वह H⁺ आयन नहीं देती और अम्लीय व्यवहार नहीं दिखाती। पेपर का रंग नहीं बदलता।\nDry HCl gas has no water, so it does not give H⁺ ions and shows no acidic behaviour. The paper does not change colour."
+  },
+  {
+   "id": "C10SCI-02-063",
+   "q": "अम्ल अपना अम्लीय व्यवहार किस स्थिति में दिखाते हैं? / In which condition do acids show their acidic behaviour?",
+   "options": [
+    "केवल ठोस अवस्था में / Only in the solid state",
+    "केवल गैस अवस्था में / Only in the gaseous state",
+    "केवल जलीय विलयन में / Only in aqueous solution",
+    "जल की अनुपस्थिति में भी सदैव / Always, even without water"
+   ],
+   "answer": 2,
+   "explanation": "अम्ल जल की उपस्थिति में ही आयनों में वियोजित होकर H⁺ (या H₃O⁺) देते हैं। इसलिए इनका अम्लीय गुण जलीय विलयन में दिखता है।\nAcids ionise to give H⁺ (or H₃O⁺) only in the presence of water. That is why their acidic behaviour is seen in aqueous solution."
+  },
+  {
+   "id": "C10SCI-02-064",
+   "q": "ग्लूकोज और एल्कोहल में हाइड्रोजन होता है, फिर भी ये अम्ल क्यों नहीं हैं? / Glucose and alcohol contain hydrogen, yet they are not acids. Why?",
+   "options": [
+    "उनमें हाइड्रोजन बहुत कम होता है / They have very little hydrogen",
+    "वे जल में घुलते ही नहीं / They do not dissolve in water",
+    "वे जल में H⁺ आयन नहीं देते / They do not give H⁺ ions in water",
+    "उनमें कार्बन नहीं होता / They do not contain carbon"
+   ],
+   "answer": 2,
+   "explanation": "अम्ल वे पदार्थ हैं जो जल में H⁺ आयन देते हैं। ग्लूकोज और एल्कोहल में हाइड्रोजन अणु के भाग के रूप में जुड़ा रहता है और वे जल में H⁺ नहीं देते, इसलिए वे अम्ल नहीं हैं।\nAcids are substances that give H⁺ ions in water. In glucose and alcohol, hydrogen stays part of the molecule and they do not give H⁺ in water, so they are not acids."
+  },
+  {
+   "id": "C10SCI-02-065",
+   "q": "अम्ल और क्षारक के आयनन में जल की मुख्य भूमिका क्या है? / What is the main role of water in the ionisation of acids and bases?",
+   "options": [
+    "यह अम्ल और क्षारक को आयनों में वियोजित करने का माध्यम बनता है / It provides the medium for breaking them into ions",
+    "यह मिश्रण को ठंडा रखता है / It keeps the mixture cool",
+    "यह अम्ल को क्षारक में बदल देता है / It changes an acid into a base",
+    "यह कार्बन डाइऑक्साइड बनाता है / It produces carbon dioxide"
+   ],
+   "answer": 0,
+   "explanation": "जल अम्लों और क्षारकों के आयनन का माध्यम है। जल की उपस्थिति से ही अम्ल H⁺ (H₃O⁺) और क्षारक OH⁻ आयन देते हैं।\nWater is the medium for the ionisation of acids and bases. In the presence of water, acids give H⁺ (H₃O⁺) ions and bases give OH⁻ ions."
+  },
+  {
+   "id": "C10SCI-02-066",
+   "q": "अम्ल का जलीय विलयन विद्युत का चालन क्यों करता है? / Why does an aqueous solution of an acid conduct electricity?",
+   "options": [
+    "उसमें मुक्त आयन उपस्थित होते हैं / Free ions are present in it",
+    "उसमें केवल उदासीन अणु होते हैं / It contains only neutral molecules",
+    "उसमें मुक्त इलेक्ट्रॉन बहते हैं / Free electrons flow in it",
+    "जल अपने आप विद्युत का चालक होता है / Water by itself is a conductor"
+   ],
+   "answer": 0,
+   "explanation": "अम्ल जल में घुलकर H⁺ (H₃O⁺) और ऋणायन देता है। ये मुक्त आयन विद्युत आवेश को ले जाकर विलयन में विद्युत का चालन करते हैं।\nAn acid dissolves in water to give H⁺ (H₃O⁺) and negative ions. These free ions carry charge and conduct electricity through the solution."
+  },
+  {
+   "id": "C10SCI-02-067",
+   "q": "आसुत जल (distilled water) विद्युत का कुचालक क्यों होता है? / Why is distilled water a poor conductor of electricity?",
+   "options": [
+    "उसमें आयन नहीं होते / It has no ions",
+    "उसका pH 7 होता है / Its pH is 7",
+    "उसमें ऑक्सीजन नहीं होती / It has no oxygen",
+    "वह अम्लीय होता है / It is acidic"
+   ],
+   "answer": 0,
+   "explanation": "आसुत जल में अम्ल, क्षारक या लवण नहीं होते, इसलिए उसमें मुक्त आयन नहीं होते और वह विद्युत का चालन नहीं करता।\nDistilled water has no acid, base or salt, so it has no free ions and does not conduct electricity."
+  },
+  {
+   "id": "C10SCI-02-068",
+   "q": "वर्षा के जल में विद्युत का चालन किस कारण अधिक होता है? / Why does rain water conduct electricity better than distilled water?",
+   "options": [
+    "उसमें घुली ऑक्सीजन के कारण / Because of dissolved oxygen",
+    "उसमें घुली CO₂ से बने आयनों के कारण / Because of ions formed by dissolved CO₂",
+    "उसके अधिक ताप के कारण / Because of its higher temperature",
+    "उसकी अधिक मात्रा के कारण / Because of its larger volume"
+   ],
+   "answer": 1,
+   "explanation": "वर्षा का जल वायुमंडल से गुजरते समय CO₂ आदि गैसें घोल लेता है। CO₂ से कार्बोनिक अम्ल बनता है, जो आयनों में टूटकर विद्युत का चालन करता है।\nRain water dissolves gases such as CO₂ from the air. CO₂ forms carbonic acid, which breaks into ions that conduct electricity."
+  },
+  {
+   "id": "C10SCI-02-069",
+   "q": "निम्नलिखित में से किस पदार्थ का जलीय विलयन विद्युत का चालन करेगा? / The aqueous solution of which of the following will conduct electricity?",
+   "options": [
+    "तनु HCl / Dilute HCl",
+    "आसुत जल / Distilled water",
+    "शुष्क HCl गैस / Dry HCl gas",
+    "चीनी का विलयन / Sugar solution"
+   ],
+   "answer": 0,
+   "explanation": "तनु HCl जल में वियोजित होकर H⁺ और Cl⁻ आयन देता है, जो विद्युत का चालन करते हैं। शुष्क HCl गैस, आसुत जल और चीनी के विलयन में मुक्त आयन नहीं होते।\nDilute HCl ionises in water to give H⁺ and Cl⁻ ions, which conduct electricity. Dry HCl gas, distilled water and sugar solution do not have free ions."
+  },
+  {
+   "id": "C10SCI-02-070",
+   "q": "प्रबल अम्ल किसे कहते हैं? / What is a strong acid?",
+   "options": [
+    "वह अम्ल जो जल में घुलता नहीं है / An acid that does not dissolve in water",
+    "वह अम्ल जो जल में बहुत कम आयनित होता है / An acid that ionises only slightly in water",
+    "वह अम्ल जो जल में पूर्णतः आयनित हो जाता है / An acid that ionises completely in water",
+    "वह अम्ल जिसका स्वाद मीठा होता है / An acid that tastes sweet"
+   ],
+   "answer": 2,
+   "explanation": "प्रबल अम्ल जल में लगभग पूर्णतः आयनित होकर अधिक H⁺ आयन देता है, जैसे HCl, H₂SO₄ और HNO₃।\nA strong acid ionises almost completely in water and gives many H⁺ ions, such as HCl, H₂SO₄ and HNO₃."
+  },
+  {
+   "id": "C10SCI-02-071",
+   "q": "दुर्बल अम्ल की सही पहचान क्या है? / What correctly identifies a weak acid?",
+   "options": [
+    "यह जल में पूर्णतः आयनित होता है / It ionises completely in water",
+    "यह जल में घुलता ही नहीं / It does not dissolve in water",
+    "यह जल में केवल आंशिक रूप से आयनित होता है / It ionises only partially in water",
+    "यह क्षारक की तरह व्यवहार करता है / It behaves like a base"
+   ],
+   "answer": 2,
+   "explanation": "दुर्बल अम्ल जल में थोड़ा-सा आयनित होता है, इसलिए उसी सांद्रता के प्रबल अम्ल की तुलना में कम H⁺ आयन देता है।\nA weak acid ionises only a little in water, so it gives fewer H⁺ ions than a strong acid of the same concentration."
+  },
+  {
+   "id": "C10SCI-02-072",
+   "q": "निम्नलिखित में से कौन-सा प्रबल अम्ल है? / Which of the following is a strong acid?",
+   "options": [
+    "एसिटिक अम्ल / Acetic acid",
+    "कार्बोनिक अम्ल / Carbonic acid",
+    "फॉस्फोरिक अम्ल / Phosphoric acid",
+    "हाइड्रोक्लोरिक अम्ल / Hydrochloric acid"
+   ],
+   "answer": 3,
+   "explanation": "हाइड्रोक्लोरिक अम्ल (HCl) जल में पूर्णतः आयनित होता है, इसलिए यह प्रबल अम्ल है। एसिटिक, कार्बोनिक और फॉस्फोरिक अम्ल दुर्बल अम्ल हैं।\nHydrochloric acid (HCl) ionises completely in water, so it is a strong acid. Acetic, carbonic and phosphoric acids are weak acids."
+  },
+  {
+   "id": "C10SCI-02-073",
+   "q": "निम्नलिखित में से कौन-सा दुर्बल अम्ल है? / Which of the following is a weak acid?",
+   "options": [
+    "CH₃COOH / CH₃COOH",
+    "HNO₃ / HNO₃",
+    "H₂SO₄ / H₂SO₄",
+    "HCl / HCl"
+   ],
+   "answer": 0,
+   "explanation": "CH₃COOH (एसिटिक अम्ल) जल में आंशिक रूप से ही आयनित होता है, इसलिए यह दुर्बल अम्ल है। HCl, HNO₃ और H₂SO₄ प्रबल अम्ल हैं।\nCH₃COOH (acetic acid) ionises only partially in water, so it is a weak acid. HCl, HNO₃ and H₂SO₄ are strong acids."
+  },
+  {
+   "id": "C10SCI-02-074",
+   "q": "एसिटिक अम्ल का सही सूत्र कौन-सा है? / Which is the correct formula of acetic acid?",
+   "options": [
+    "C₂H₅OH / C₂H₅OH",
+    "CH₃COOH / CH₃COOH",
+    "HCOOH / HCOOH",
+    "H₂CO₃ / H₂CO₃"
+   ],
+   "answer": 1,
+   "explanation": "एसिटिक अम्ल एक कार्बनिक अम्ल है जिसका सूत्र CH₃COOH है। यह सिरके में पाया जाता है। C₂H₅OH एल्कोहल है और HCOOH मेथेनॉइक अम्ल है।\nAcetic acid is an organic acid with the formula CH₃COOH. It is found in vinegar. C₂H₅OH is alcohol and HCOOH is methanoic acid."
+  },
+  {
+   "id": "C10SCI-02-075",
+   "q": "कार्बोनिक अम्ल का सूत्र कौन-सा है? / Which is the formula of carbonic acid?",
+   "options": [
+    "H₂CO₂ / H₂CO₂",
+    "H₂CO₃ / H₂CO₃",
+    "CO₂ / CO₂",
+    "HCO₃ / HCO₃"
+   ],
+   "answer": 1,
+   "explanation": "कार्बनिक डाइऑक्साइड जल में घुलकर कार्बोनिक अम्ल (H₂CO₃) बनाती है। यह एक दुर्बल अम्ल है।\nCarbon dioxide dissolves in water to form carbonic acid (H₂CO₃). It is a weak acid."
+  },
+  {
+   "id": "C10SCI-02-076",
+   "q": "प्रबल क्षारक किसे कहते हैं? / What is a strong base?",
+   "options": [
+    "वह क्षारक जो जल में नहीं घुलता / A base that does not dissolve in water",
+    "वह क्षारक जो जल में आंशिक रूप से आयनित होता है / A base that ionises only partially in water",
+    "वह क्षारक जो जल में पूर्णतः आयनित होकर OH⁻ देता है / A base that ionises completely in water to give OH⁻ ions",
+    "वह क्षारक जो H⁺ आयन देता है / A base that gives H⁺ ions"
+   ],
+   "answer": 2,
+   "explanation": "प्रबल क्षारक जल में पूर्णतः आयनित होकर अधिक OH⁻ आयन देता है, जैसे NaOH और KOH।\nA strong base ionises completely in water and gives many OH⁻ ions, such as NaOH and KOH."
+  },
+  {
+   "id": "C10SCI-02-077",
+   "q": "निम्नलिखित में से कौन-सा प्रबल क्षारक है? / Which of the following is a strong base?",
+   "options": [
+    "KOH / KOH",
+    "CH₃COOH / CH₃COOH",
+    "NH₄OH / NH₄OH",
+    "Mg(OH)₂ / Mg(OH)₂"
+   ],
+   "answer": 0,
+   "explanation": "KOH (पोटैशियम हाइड्रॉक्साइड) जल में पूर्णतः आयनित होता है, इसलिए प्रबल क्षारक है। NH₄OH और Mg(OH)₂ दुर्बल क्षारक हैं, और CH₃COOH एक अम्ल है।\nKOH (potassium hydroxide) ionises completely in water, so it is a strong base. NH₄OH and Mg(OH)₂ are weak bases, and CH₃COOH is an acid."
+  },
+  {
+   "id": "C10SCI-02-078",
+   "q": "निम्नलिखित में से कौन-सा दुर्बल क्षारक है? / Which of the following is a weak base?",
+   "options": [
+    "NH₄OH / NH₄OH",
+    "KOH / KOH",
+    "NaOH / NaOH",
+    "HCl / HCl"
+   ],
+   "answer": 0,
+   "explanation": "NH₄OH (अमोनियम हाइड्रॉक्साइड) जल में केवल आंशिक रूप से आयनित होता है, इसलिए यह दुर्बल क्षारक है। NaOH और KOH प्रबल क्षारक हैं तथा HCl अम्ल है।\nNH₄OH (ammonium hydroxide) ionises only partially in water, so it is a weak base. NaOH and KOH are strong bases, and HCl is an acid."
+  },
+  {
+   "id": "C10SCI-02-079",
+   "q": "समान सांद्रता (1 M) के HCl और CH₃COOH विलयनों में HCl का विलयन अधिक विद्युत चालक होता है। क्यों? / At the same concentration (1 M), HCl solution conducts more electricity than CH₃COOH solution. Why?",
+   "options": [
+    "HCl का आयनन कम होता है / HCl ionises less",
+    "HCl प्रबल अम्ल है और अधिक आयन देता है / HCl is a strong acid and gives more ions",
+    "CH₃COOH प्रबल अम्ल है / CH₃COOH is a strong acid",
+    "CH₃COOH में हाइड्रोजन नहीं होता / CH₃COOH has no hydrogen"
+   ],
+   "answer": 1,
+   "explanation": "HCl जल में पूर्णतः आयनित होकर अधिक H⁺ और Cl⁻ आयन देता है, जबकि CH₃COOH दुर्बल अम्ल है और कम आयन देता है। अधिक आयन अधिक विद्युत चालन करते हैं।\nHCl ionises completely in water and gives more H⁺ and Cl⁻ ions, while CH₃COOH is a weak acid and gives fewer ions. More ions conduct more electricity."
+  },
+  {
+   "id": "C10SCI-02-080",
+   "q": "निम्नलिखित में से कौन-सा अम्ल जल में पूर्णतः आयनित होता है? / Which of the following acids ionises completely in water?",
+   "options": [
+    "CH₃COOH / CH₃COOH",
+    "H₂SO₄ / H₂SO₄",
+    "H₂CO₃ / H₂CO₃",
+    "H₃PO₄ / H₃PO₄"
+   ],
+   "answer": 1,
+   "explanation": "H₂SO₄ एक प्रबल अम्ल है और जल में पूर्णतः आयनित होता है। CH₃COOH, H₂CO₃ और H₃PO₄ दुर्बल अम्ल हैं।\nH₂SO₄ is a strong acid and ionises completely in water. CH₃COOH, H₂CO₃ and H₃PO₄ are weak acids."
+  },
+  {
+   "id": "C10SCI-02-081",
+   "q": "किसी अम्ल की प्रबलता किस पर निर्भर करती है? / On what does the strength of an acid depend?",
+   "options": [
+    "उसके आयतन पर / Its volume",
+    "उसके रंग पर / Its colour",
+    "उसके ताप पर / Its temperature",
+    "जल में उसके आयनन की कोटि पर / Its degree of ionisation in water"
+   ],
+   "answer": 3,
+   "explanation": "अम्ल की प्रबलता इस बात पर निर्भर करती है कि वह जल में कितना आयनित होकर H⁺ आयन देता है। जितना अधिक आयनन, उतना प्रबल अम्ल।\nThe strength of an acid depends on how much it ionises in water to give H⁺ ions. More ionisation means a stronger acid."
+  },
+  {
+   "id": "C10SCI-02-082",
+   "q": "HCl के जलीय विलयन में मुख्य रूप से कौन-से आयन होते हैं? / Which ions are mainly present in an aqueous solution of HCl?",
+   "options": [
+    "Na⁺ और Cl⁻ / Na⁺ and Cl⁻",
+    "H⁺ और OH⁻ / H⁺ and OH⁻",
+    "H⁺ (H₃O⁺) और Cl⁻ / H⁺ (H₃O⁺) and Cl⁻",
+    "केवल HCl अणु / Only HCl molecules"
+   ],
+   "answer": 2,
+   "explanation": "HCl जल में घुलकर H⁺ (जो H₃O⁺ बनाता है) और Cl⁻ आयन देता है। यही आयन विलयन को अम्लीय और विद्युत का चालक बनाते हैं।\nHCl dissolves in water to give H⁺ (which forms H₃O⁺) and Cl⁻ ions. These ions make the solution acidic and able to conduct electricity."
+  },
+  {
+   "id": "C10SCI-02-083",
+   "q": "NaOH के जलीय विलयन में कौन-से आयन उपस्थित होते हैं? / Which ions are present in an aqueous solution of NaOH?",
+   "options": [
+    "H⁺ और OH⁻ / H⁺ and OH⁻",
+    "Na⁺ और Cl⁻ / Na⁺ and Cl⁻",
+    "H⁺ और Cl⁻ / H⁺ and Cl⁻",
+    "Na⁺ और OH⁻ / Na⁺ and OH⁻"
+   ],
+   "answer": 3,
+   "explanation": "NaOH जल में घुलकर Na⁺ और OH⁻ आयन देता है। OH⁻ आयनों के कारण विलयन क्षारीय होता है।\nNaOH dissolves in water to give Na⁺ and OH⁻ ions. The OH⁻ ions make the solution basic."
+  },
+  {
+   "id": "C10SCI-02-084",
+   "q": "सांद्र HCl में जल मिलाने पर प्रति एकांक आयतन H⁺ आयनों की सांद्रता क्या होती है? / What happens to the concentration of H⁺ ions per unit volume when water is added to concentrated HCl?",
+   "options": [
+    "उतनी ही रहती है / It stays the same",
+    "बढ़ जाती है / It increases",
+    "घट जाती है / It decreases",
+    "पहले बढ़ती है फिर घटती है / It first increases and then decreases"
+   ],
+   "answer": 2,
+   "explanation": "जल मिलाने पर विलयन का आयतन बढ़ जाता है, जबकि H⁺ आयनों की कुल संख्या लगभग उतनी ही रहती है। इसलिए प्रति एकांक आयतन H⁺ की सांद्रता घट जाती है।\nAdding water increases the volume of the solution while the total number of H⁺ ions stays nearly the same. So the concentration of H⁺ per unit volume decreases."
+  },
+  {
+   "id": "C10SCI-02-085",
+   "q": "निम्नलिखित में से कौन-सा अम्ल का गुण नहीं है? / Which of the following is not a property of acids?",
+   "options": [
+    "कड़वा स्वाद / Bitter taste",
+    "नीले लिटमस को लाल करना / Turning blue litmus red",
+    "जलीय विलयन में विद्युत का चालन / Conducting electricity in aqueous solution",
+    "खट्टा स्वाद / Sour taste"
+   ],
+   "answer": 0,
+   "explanation": "कड़वा स्वाद क्षारकों का गुण है, अम्लों का नहीं। अम्ल खट्टे होते हैं, नीले लिटमस को लाल करते हैं और जलीय विलयन में विद्युत का चालन करते हैं।\nA bitter taste is a property of bases, not acids. Acids taste sour, turn blue litmus red and conduct electricity in aqueous solution."
+  },
+  {
+   "id": "C10SCI-02-086",
+   "q": "मैग्नीशियम हाइड्रॉक्साइड, Mg(OH)₂, किस प्रकार का क्षारक है? / What type of base is magnesium hydroxide, Mg(OH)₂?",
+   "options": [
+    "प्रबल क्षारक / Strong base",
+    "उदासीन पदार्थ / Neutral substance",
+    "दुर्बल क्षारक / Weak base",
+    "अम्ल / Acid"
+   ],
+   "answer": 2,
+   "explanation": "मैग्नीशियम हाइड्रॉक्साइड जल में बहुत कम घुलता है और केवल आंशिक रूप से आयनित होता है, इसलिए यह दुर्बल क्षारक है। इसे मिल्क ऑफ मैग्नीशिया के रूप में उपयोग किया जाता है।\nMagnesium hydroxide dissolves very little in water and ionises only partly, so it is a weak base. It is used as milk of magnesia."
+  },
+  {
+   "id": "C10SCI-02-087",
+   "q": "सामान्यतः तनु अम्ल की धातु के साथ अभिक्रिया से क्या बनता है? / What is usually formed when a dilute acid reacts with a metal?",
+   "options": [
+    "लवण और हाइड्रोजन गैस / Salt and hydrogen gas",
+    "लवण और जल / Salt and water",
+    "लवण और ऑक्सीजन गैस / Salt and oxygen gas",
+    "लवण और कार्बन डाइऑक्साइड / Salt and carbon dioxide"
+   ],
+   "answer": 0,
+   "explanation": "तनु अम्ल धातु के साथ अभिक्रिया करके लवण और हाइड्रोजन गैस देता है: अम्ल + धातु → लवण + H₂।\nA dilute acid reacts with a metal to give a salt and hydrogen gas: acid + metal → salt + H₂."
+  },
+  {
+   "id": "C10SCI-02-088",
+   "q": "जस्ते (जिंक) की ग्रैन्यूल्स पर तनु HCl डालने से कौन-सी गैस निकलती है? / Which gas is evolved when dilute HCl is added to zinc granules?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "हाइड्रोजन / Hydrogen",
+    "क्लोरीन / Chlorine"
+   ],
+   "answer": 2,
+   "explanation": "जिंक तनु HCl से अभिक्रिया करके जिंक क्लोराइड और हाइड्रोजन गैस देता है: Zn + 2HCl → ZnCl₂ + H₂।\nZinc reacts with dilute HCl to give zinc chloride and hydrogen gas: Zn + 2HCl → ZnCl₂ + H₂."
+  },
+  {
+   "id": "C10SCI-02-089",
+   "q": "Zn + 2HCl → ZnCl₂ + H₂ अभिक्रिया में बनने वाले लवण का नाम क्या है? / In the reaction Zn + 2HCl → ZnCl₂ + H₂, what is the name of the salt formed?",
+   "options": [
+    "जिंक सल्फेट / Zinc sulphate",
+    "जिंक नाइट्रेट / Zinc nitrate",
+    "जिंक ऑक्साइड / Zinc oxide",
+    "जिंक क्लोराइड / Zinc chloride"
+   ],
+   "answer": 3,
+   "explanation": "ZnCl₂ जिंक क्लोराइड है, जो Zn और HCl की अभिक्रिया से बनता है।\nZnCl₂ is zinc chloride, formed by the reaction of Zn with HCl."
+  },
+  {
+   "id": "C10SCI-02-090",
+   "q": "जिंक की तनु सल्फ्यूरिक अम्ल से अभिक्रिया से कौन-से उत्पाद बनते हैं? / What are the products of the reaction between zinc and dilute sulphuric acid?",
+   "options": [
+    "ZnSO₄ और H₂ / ZnSO₄ and H₂",
+    "ZnSO₄ और O₂ / ZnSO₄ and O₂",
+    "ZnS और H₂O / ZnS and H₂O",
+    "ZnO और SO₂ / ZnO and SO₂"
+   ],
+   "answer": 0,
+   "explanation": "जिंक तनु H₂SO₄ से अभिक्रिया करके जिंक सल्फेट और हाइड्रोजन देता है: Zn + H₂SO₄ → ZnSO₄ + H₂।\nZinc reacts with dilute H₂SO₄ to give zinc sulphate and hydrogen: Zn + H₂SO₄ → ZnSO₄ + H₂."
+  },
+  {
+   "id": "C10SCI-02-091",
+   "q": "अम्ल और धातु की अभिक्रिया में निकली गैस के पास जलती हुई तीली ले जाने पर 'पॉप' ध्वनि होती है। यह गैस कौन-सी है? / A burning splinter near the gas from the reaction of an acid with a metal gives a 'pop' sound. Which gas is it?",
+   "options": [
+    "हाइड्रोजन / Hydrogen",
+    "ऑक्सीजन / Oxygen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "नाइट्रोजन / Nitrogen"
+   ],
+   "answer": 0,
+   "explanation": "हाइड्रोजन गैस जलती हुई तीली के पास जलकर 'पॉप' ध्वनि करती है। यही अम्ल-धातु अभिक्रिया की पहचान है।\nHydrogen gas burns with a 'pop' sound near a burning splinter. This is the test for the gas from an acid-metal reaction."
+  },
+  {
+   "id": "C10SCI-02-092",
+   "q": "लोहे की किलियों को तनु HCl में डालने पर कौन-सा लवण मुख्य रूप से बनता है? / When iron nails are placed in dilute HCl, which salt is mainly formed?",
+   "options": [
+    "फेरिक क्लोराइड, FeCl₃ / Ferric chloride, FeCl₃",
+    "आयरन सल्फेट, FeSO₄ / Iron sulphate, FeSO₄",
+    "आयरन ऑक्साइड, FeO / Iron oxide, FeO",
+    "फेरस क्लोराइड, FeCl₂ / Ferrous chloride, FeCl₂"
+   ],
+   "answer": 3,
+   "explanation": "तनु HCl के साथ लोहा FeCl₂ और हाइड्रोजन देता है: Fe + 2HCl → FeCl₂ + H₂। यहाँ बना लवण फेरस क्लोराइड है।\nWith dilute HCl, iron gives FeCl₂ and hydrogen: Fe + 2HCl → FeCl₂ + H₂. The salt formed here is ferrous chloride."
+  },
+  {
+   "id": "C10SCI-02-093",
+   "q": "अभिक्रिया Mg + 2HCl → MgCl₂ + H₂ में मैग्नीशियम अम्ल से किस तत्व को विस्थापित करता है? / In the reaction Mg + 2HCl → MgCl₂ + H₂, which element does magnesium displace from the acid?",
+   "options": [
+    "क्लोराइड / Chloride",
+    "क्लोरीन / Chlorine",
+    "मैग्नीशियम / Magnesium",
+    "हाइड्रोजन / Hydrogen"
+   ],
+   "answer": 3,
+   "explanation": "तनु अम्ल से अभिक्रिया करते समय धातु अम्ल से हाइड्रोजन को विस्थापित करती है और लवण बनाती है। यहाँ मैग्नीशियम, HCl से हाइड्रोजन को विस्थापित करके MgCl₂ बनाता है।\nIn the reaction with a dilute acid, a metal displaces hydrogen from the acid and forms a salt. Here magnesium displaces hydrogen from HCl and forms MgCl₂."
+  },
+  {
+   "id": "C10SCI-02-094",
+   "q": "अम्ल की धातु ऑक्साइड के साथ अभिक्रिया से सामान्यतः क्या बनता है? / What is usually formed when an acid reacts with a metal oxide?",
+   "options": [
+    "लवण और जल / Salt and water",
+    "लवण और हाइड्रोजन / Salt and hydrogen",
+    "लवण और ऑक्सीजन / Salt and oxygen",
+    "केवल लवण / Only salt"
+   ],
+   "answer": 0,
+   "explanation": "धातु ऑक्साइड क्षारकीय होते हैं। अम्ल उनसे अभिक्रिया करके लवण और जल देता है: अम्ल + धातु ऑक्साइड → लवण + जल।\nMetal oxides are basic. An acid reacts with them to give a salt and water: acid + metal oxide → salt + water."
+  },
+  {
+   "id": "C10SCI-02-095",
+   "q": "कॉपर ऑक्साइड (CuO) के साथ तनु HCl की अभिक्रिया से बने विलयन का रंग क्या होता है? / What is the colour of the solution formed by the reaction of dilute HCl with copper oxide (CuO)?",
+   "options": [
+    "गहरा हरा / Dark green",
+    "बेरंग / Colourless",
+    "गुलाबी / Pink",
+    "नीला-हरा (ब्लू-ग्रीन) / Blue-green"
+   ],
+   "answer": 3,
+   "explanation": "CuO + 2HCl → CuCl₂ + H₂O। बनने वाला कॉपर क्लोराइड विलयन में नीला-हरा रंग दिखता है।\nCuO + 2HCl → CuCl₂ + H₂O. The copper chloride formed gives a blue-green colour in solution."
+  },
+  {
+   "id": "C10SCI-02-096",
+   "q": "कॉपर ऑक्साइड (CuO) किस प्रकार का ऑक्साइड है? / What type of oxide is copper oxide (CuO)?",
+   "options": [
+    "अम्लीय ऑक्साइड / Acidic oxide",
+    "दोहरा अम्लीय ऑक्साइड / Doubly acidic oxide",
+    "उदासीन ऑक्साइड / Neutral oxide",
+    "क्षारकीय ऑक्साइड / Basic oxide"
+   ],
+   "answer": 3,
+   "explanation": "CuO एक धातु ऑक्साइड है और अम्ल से अभिक्रिया करके लवण तथा जल देता है, इसलिए यह क्षारकीय ऑक्साइड है।\nCuO is a metal oxide and reacts with an acid to give salt and water, so it is a basic oxide."
+  },
+  {
+   "id": "C10SCI-02-097",
+   "q": "अम्ल की धातु कार्बोनेट के साथ अभिक्रिया से कौन-से उत्पाद बनते हैं? / What products are formed when an acid reacts with a metal carbonate?",
+   "options": [
+    "लवण और हाइड्रोजन / Salt and hydrogen",
+    "लवण और कार्बन मोनोक्साइड / Salt and carbon monoxide",
+    "लवण और ऑक्सीजन / Salt and oxygen",
+    "लवण, जल और कार्बन डाइऑक्साइड / Salt, water and carbon dioxide"
+   ],
+   "answer": 3,
+   "explanation": "अम्ल + धातु कार्बोनेट → लवण + जल + CO₂। निकलने वाली CO₂ गैस चूने के पानी को दूधिया करती है।\nAcid + metal carbonate → salt + water + CO₂. The CO₂ gas evolved turns lime water milky."
+  },
+  {
+   "id": "C10SCI-02-098",
+   "q": "Na₂CO₃ + 2HCl → ? अभिक्रिया के सही उत्पाद कौन-से हैं? / Which are the correct products in the reaction Na₂CO₃ + 2HCl → ?",
+   "options": [
+    "NaCl + H₂O + O₂ / NaCl + H₂O + O₂",
+    "2NaCl + H₂ / 2NaCl + H₂",
+    "2NaCl + H₂O + CO₂ / 2NaCl + H₂O + CO₂",
+    "2NaCl + H₂O₂ + CO₂ / 2NaCl + H₂O₂ + CO₂"
+   ],
+   "answer": 2,
+   "explanation": "सोडियम कार्बोनेट तनु HCl से अभिक्रिया करके सोडियम क्लोराइड, जल और कार्बन डाइऑक्साइड देता है: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂।\nSodium carbonate reacts with dilute HCl to give sodium chloride, water and carbon dioxide: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂."
+  },
+  {
+   "id": "C10SCI-02-099",
+   "q": "अम्ल की धातु हाइड्रोजनकार्बोनेट के साथ अभिक्रिया से क्या बनता है? / What is formed when an acid reacts with a metal hydrogencarbonate?",
+   "options": [
+    "केवल लवण और हाइड्रोजन / Only salt and hydrogen",
+    "लवण, जल और कार्बन डाइऑक्साइड / Salt, water and carbon dioxide",
+    "लवण और कार्बन मोनोक्साइड / Salt and carbon monoxide",
+    "लवण और ऑक्सीजन / Salt and oxygen"
+   ],
+   "answer": 1,
+   "explanation": "धातु हाइड्रोजनकार्बोनेट भी अम्ल से अभिक्रिया करके लवण, जल और CO₂ देते हैं, जैसे NaHCO₃ + HCl → NaCl + H₂O + CO₂।\nMetal hydrogencarbonates also react with an acid to give a salt, water and CO₂, for example NaHCO₃ + HCl → NaCl + H₂O + CO₂."
+  },
+  {
+   "id": "C10SCI-02-100",
+   "q": "NaHCO₃ + HCl → ? अभिक्रिया में कौन-सी गैस निकलती है? / Which gas is evolved in the reaction NaHCO₃ + HCl → ?",
+   "options": [
+    "हाइड्रोजन / Hydrogen",
+    "ऑक्सीजन / Oxygen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "क्लोरीन / Chlorine"
+   ],
+   "answer": 2,
+   "explanation": "बेकिंग सोडा (NaHCO₃) HCl से अभिक्रिया करके CO₂ गैस देता है: NaHCO₃ + HCl → NaCl + H₂O + CO₂।\nBaking soda (NaHCO₃) reacts with HCl to give CO₂ gas: NaHCO₃ + HCl → NaCl + H₂O + CO₂."
+  },
+  {
+   "id": "C10SCI-02-101",
+   "q": "किसी गैस को चूने के पानी से गुजारने पर वह दूधिया हो जाता है। यह गैस कौन-सी है? / A gas turns lime water milky when passed through it. Which gas is it?",
+   "options": [
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "हाइड्रोजन / Hydrogen",
+    "ऑक्सीजन / Oxygen",
+    "अमोनिया / Ammonia"
+   ],
+   "answer": 0,
+   "explanation": "CO₂ गैस चूने के पानी (Ca(OH)₂) से अभिक्रिया करके अघुलनशील CaCO₃ का श्वेत अवक्षेप बनाती है, जिससे पानी दूधिया दिखता है।\nCO₂ gas reacts with lime water (Ca(OH)₂) to form a white precipitate of insoluble CaCO₃, which makes the water look milky."
+  },
+  {
+   "id": "C10SCI-02-102",
+   "q": "CO₂ + Ca(OH)₂ → CaCO₃ + H₂O अभिक्रिया में चूने के पानी का दूधियापन किस पदार्थ के कारण होता है? / In CO₂ + Ca(OH)₂ → CaCO₃ + H₂O, which substance causes the milkiness of lime water?",
+   "options": [
+    "Ca(OH)₂ / Ca(OH)₂",
+    "Ca(HCO₃)₂ / Ca(HCO₃)₂",
+    "H₂O / H₂O",
+    "CaCO₃ / CaCO₃"
+   ],
+   "answer": 3,
+   "explanation": "CaCO₃ (कैल्शियम कार्बोनेट) जल में अघुलनशील है और श्वेत अवक्षेप बनाकर विलयन को दूधिया करता है।\nCaCO₃ (calcium carbonate) is insoluble in water and forms a white precipitate that makes the solution milky."
+  },
+  {
+   "id": "C10SCI-02-103",
+   "q": "चूने के पानी में अतिरिक्त CO₂ गैस गुजारने पर दूधियापन गायब हो जाता है। इसका कारण क्या है? / When excess CO₂ is passed through lime water, the milkiness disappears. What is the reason?",
+   "options": [
+    "CaCO₃ घुलनशील Ca(HCO₃)₂ में बदल जाता है / CaCO₃ changes into soluble Ca(HCO₃)₂",
+    "CaCO₃ वाष्पित हो जाता है / CaCO₃ evaporates",
+    "CO₂ जल से अभिक्रिया नहीं करती / CO₂ does not react with water",
+    "Ca(OH)₂ बन जाता है / Ca(OH)₂ is formed"
+   ],
+   "answer": 0,
+   "explanation": "अधिक CO₂ से CaCO₃, कैल्शियम हाइड्रोजनकार्बोनेट Ca(HCO₃)₂ में बदल जाता है, जो जल में घुलनशील है। इसलिए दूधियापन समाप्त हो जाता है।\nWith excess CO₂, CaCO₃ changes into calcium hydrogencarbonate, Ca(HCO₃)₂, which is soluble in water. So the milkiness disappears."
+  },
+  {
+   "id": "C10SCI-02-104",
+   "q": "अंडे के छिलके पर तनु HCl डालने से कौन-सी गैस निकलती है? / Which gas is released when dilute HCl is poured on egg shells?",
+   "options": [
+    "हाइड्रोजन / Hydrogen",
+    "ऑक्सीजन / Oxygen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "सल्फर डाइऑक्साइड / Sulphur dioxide"
+   ],
+   "answer": 2,
+   "explanation": "अंडे के छिलके में मुख्य रूप से CaCO₃ होता है, जो HCl से अभिक्रिया करके CO₂ गैस देता है।\nEgg shells contain mainly CaCO₃, which reacts with HCl to give CO₂ gas."
+  },
+  {
+   "id": "C10SCI-02-105",
+   "q": "संगमरमर के टुकड़ों (CaCO₃) पर तनु HCl डालने से कौन-सा लवण बनता है? / Which salt is formed when dilute HCl is added to marble chips (CaCO₃)?",
+   "options": [
+    "CaSO₄ / CaSO₄",
+    "CaCl₂ / CaCl₂",
+    "Ca(OH)₂ / Ca(OH)₂",
+    "Ca(HCO₃)₂ / Ca(HCO₃)₂"
+   ],
+   "answer": 1,
+   "explanation": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂। यहाँ बना लवण कैल्शियम क्लोराइड है और गैस CO₂ है।\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. The salt formed is calcium chloride and the gas is CO₂."
+  },
+  {
+   "id": "C10SCI-02-106",
+   "q": "नींबू के रस में बेकिंग सोडा मिलाने पर झाग के रूप में कौन-सी गैस निकलती है? / Which gas bubbles out when baking soda is added to lemon juice?",
+   "options": [
+    "हाइड्रोजन / Hydrogen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "ऑक्सीजन / Oxygen",
+    "नाइट्रोजन / Nitrogen"
+   ],
+   "answer": 1,
+   "explanation": "नींबू के रस में सिट्रिक अम्ल होता है, जो बेकिंग सोडा (NaHCO₃) से अभिक्रिया करके CO₂ गैस देता है।\nLemon juice contains citric acid, which reacts with baking soda (NaHCO₃) to give CO₂ gas."
+  },
+  {
+   "id": "C10SCI-02-107",
+   "q": "उदासीकरण (neutralisation) अभिक्रिया किसे कहते हैं? / What is a neutralisation reaction?",
+   "options": [
+    "अम्ल और धातु की अभिक्रिया / Reaction of an acid with a metal",
+    "अम्ल और धातु कार्बोनेट की अभिक्रिया / Reaction of an acid with a metal carbonate",
+    "अम्ल और क्षारक की अभिक्रिया, जिससे लवण और जल बनते हैं / Reaction of an acid with a base that forms salt and water",
+    "दो लवणों की अभिक्रिया / Reaction of two salts"
+   ],
+   "answer": 2,
+   "explanation": "जब अम्ल और क्षारक सही अनुपात में अभिक्रिया करते हैं तो दोनों के गुण नष्ट हो जाते हैं और लवण तथा जल बनते हैं। इसे उदासीकरण कहते हैं।\nWhen an acid and a base react in the right ratio, both lose their properties and salt and water are formed. This is called neutralisation."
+  },
+  {
+   "id": "C10SCI-02-108",
+   "q": "NaOH + HCl → ? अभिक्रिया में कौन-से उत्पाद बनते हैं? / Which products are formed in the reaction NaOH + HCl → ?",
+   "options": [
+    "NaCl और H₂ / NaCl and H₂",
+    "NaCl और H₂O / NaCl and H₂O",
+    "NaCl, H₂O और CO₂ / NaCl, H₂O and CO₂",
+    "Na₂O और HCl / Na₂O and HCl"
+   ],
+   "answer": 1,
+   "explanation": "सोडियम हाइड्रॉक्साइड और हाइड्रोक्लोरिक अम्ल की उदासीकरण अभिक्रिया से सोडियम क्लोराइड और जल बनते हैं: NaOH + HCl → NaCl + H₂O।\nThe neutralisation of sodium hydroxide with hydrochloric acid gives sodium chloride and water: NaOH + HCl → NaCl + H₂O."
+  },
+  {
+   "id": "C10SCI-02-109",
+   "q": "अम्ल और क्षारक की उदासीकरण अभिक्रिया के दौरान ऊष्मा के बारे में क्या सही है? / What is correct about heat during the neutralisation reaction of an acid and a base?",
+   "options": [
+    "ऊष्मा निकलती है / Heat is released",
+    "ऊष्मा अवशोषित होती है / Heat is absorbed",
+    "कोई ऊष्मा परिवर्तन नहीं होता / No heat change occurs",
+    "ऊष्मा केवल गैस बनने पर निकलती है / Heat is released only when a gas forms"
+   ],
+   "answer": 0,
+   "explanation": "उदासीकरण एक ऊष्माक्षेपी अभिक्रिया है, अर्थात इसमें ऊष्मा निकलती है और मिश्रण गर्म हो जाता है।\nNeutralisation is an exothermic reaction, which means heat is released and the mixture becomes warm."
+  },
+  {
+   "id": "C10SCI-02-110",
+   "q": "अम्ल में क्षारक मिलाने पर विलयन का pH किस ओर बढ़ता है? / When a base is added to an acid, towards which value does the pH of the solution move?",
+   "options": [
+    "pH 0 की ओर / Towards pH 0",
+    "pH 14 से ऊपर / Above pH 14",
+    "pH 7 की ओर / Towards pH 7",
+    "pH घटता जाता है / pH keeps decreasing"
+   ],
+   "answer": 2,
+   "explanation": "क्षारक H⁺ आयनों को उदासीन करता है, जिससे अम्लता घटती है और pH बढ़कर 7 की ओर जाता है।\nA base neutralises H⁺ ions, so acidity falls and the pH rises towards 7."
+  },
+  {
+   "id": "C10SCI-02-111",
+   "q": "चींटी के डंक पर बेकिंग सोडा लगाने से जलन क्यों कम होती है? / Why does rubbing baking soda on an ant sting reduce the burning?",
+   "options": [
+    "बेकिंग सोडा एक दुर्बल क्षारक है, जो मेथेनॉइक अम्ल को उदासीन करता है / Baking soda is a mild base and neutralises methanoic acid",
+    "बेकिंग सोडा एक प्रबल अम्ल है, जो डंक को बढ़ाता है / Baking soda is a strong acid that makes the sting worse",
+    "बेकिंग सोडा त्वचा को ठंडा करता है और अभिक्रिया नहीं करता / Baking soda cools the skin and does not react",
+    "बेकिंग सोडा में क्लोरीन होता है, जो कीटाणु मारता है / Baking soda has chlorine, which kills germs"
+   ],
+   "answer": 0,
+   "explanation": "चींटी के डंक में मेथेनॉइक अम्ल होता है। बेकिंग सोडा (NaHCO₃) एक दुर्बल क्षारक है, जो इस अम्ल को उदासीन करके जलन कम करता है।\nAn ant sting contains methanoic acid. Baking soda (NaHCO₃) is a mild base that neutralises this acid and reduces the burning."
+  },
+  {
+   "id": "C10SCI-02-112",
+   "q": "अम्लता (एसिडिटी) की दवा में Mg(OH)₂ होता है। यह आराम कैसे देता है? / An antacid contains Mg(OH)₂. How does it give relief?",
+   "options": [
+    "यह पेट में HCl के स्राव को बढ़ाता है / It increases HCl release in the stomach",
+    "यह पेट के अतिरिक्त HCl को उदासीन करता है / It neutralises the excess HCl in the stomach",
+    "यह भोजन को तोड़ता है / It breaks down food",
+    "यह पेट में नया अम्ल बनाता है / It forms a new acid in the stomach"
+   ],
+   "answer": 1,
+   "explanation": "अम्लता पेट में अतिरिक्त HCl के कारण होती है। Mg(OH)₂ जैसा दुर्बल क्षारक इस अतिरिक्त अम्ल को उदासीन करके जल और लवण बनाता है।\nAcidity is caused by excess HCl in the stomach. A weak base such as Mg(OH)₂ neutralises this excess acid to form water and a salt."
+  },
+  {
+   "id": "C10SCI-02-113",
+   "q": "जिंक कार्बोनेट पर तनु सल्फ्यूरिक अम्ल की अभिक्रिया से कौन-से उत्पाद बनते हैं? / What products are formed when dilute sulphuric acid reacts with zinc carbonate?",
+   "options": [
+    "ZnSO₄ + H₂ / ZnSO₄ + H₂",
+    "ZnSO₄ + H₂O + CO₂ / ZnSO₄ + H₂O + CO₂",
+    "ZnO + SO₂ + H₂O / ZnO + SO₂ + H₂O",
+    "ZnS + O₂ + H₂O / ZnS + O₂ + H₂O"
+   ],
+   "answer": 1,
+   "explanation": "धातु कार्बोनेट और अम्ल की अभिक्रिया से लवण, जल और CO₂ बनते हैं: ZnCO₃ + H₂SO₄ → ZnSO₄ + H₂O + CO₂।\nA metal carbonate and an acid give a salt, water and CO₂: ZnCO₃ + H₂SO₄ → ZnSO₄ + H₂O + CO₂."
+  },
+  {
+   "id": "C10SCI-02-114",
+   "q": "Ca(OH)₂ + 2HCl → ? अभिक्रिया के उत्पाद कौन-से हैं? / What are the products of the reaction Ca(OH)₂ + 2HCl → ?",
+   "options": [
+    "CaCl₂ + 2H₂O / CaCl₂ + 2H₂O",
+    "CaCl₂ + H₂ / CaCl₂ + H₂",
+    "CaCO₃ + H₂O / CaCO₃ + H₂O",
+    "CaO + Cl₂ + H₂O / CaO + Cl₂ + H₂O"
+   ],
+   "answer": 0,
+   "explanation": "कैल्शियम हाइड्रॉक्साइड और HCl की उदासीकरण अभिक्रिया से कैल्शियम क्लोराइड और जल बनते हैं: Ca(OH)₂ + 2HCl → CaCl₂ + 2H₂O।\nThe neutralisation reaction of calcium hydroxide with HCl gives calcium chloride and water: Ca(OH)₂ + 2HCl → CaCl₂ + 2H₂O."
+  },
+  {
+   "id": "C10SCI-02-115",
+   "q": "निम्नलिखित में से कौन-सा पदार्थ तनु HCl के साथ अभिक्रिया करके CO₂ गैस नहीं देगा? / Which of the following will not give CO₂ gas with dilute HCl?",
+   "options": [
+    "Na₂CO₃ / Na₂CO₃",
+    "NaHCO₃ / NaHCO₃",
+    "CaCO₃ / CaCO₃",
+    "CuO / CuO"
+   ],
+   "answer": 3,
+   "explanation": "CuO एक धातु ऑक्साइड है; यह HCl से अभिक्रिया करके CuCl₂ और जल देता है, CO₂ नहीं। Na₂CO₃, NaHCO₃ और CaCO₃ में कार्बोनेट या हाइड्रोजनकार्बोनेट होता है, इसलिए वे CO₂ देते हैं।\nCuO is a metal oxide; it reacts with HCl to give CuCl₂ and water, not CO₂. Na₂CO₃, NaHCO₃ and CaCO₃ contain carbonate or hydrogencarbonate, so they give CO₂."
+  },
+  {
+   "id": "C10SCI-02-116",
+   "q": "सोडियम कार्बोनेट के विलयन में तनु HCl मिलाने पर कौन-सा प्रेक्षण अभिक्रिया को दर्शाता है? / Which observation shows that a reaction occurs when dilute HCl is added to sodium carbonate solution?",
+   "options": [
+    "विलयन का नीला हो जाना / The solution turns blue",
+    "तीव्र बुलबुले (झाग) बनना / Brisk effervescence of bubbles",
+    "पीला अवक्षेप बनना / A yellow precipitate forms",
+    "कोई भी परिवर्तन न दिखना / No visible change"
+   ],
+   "answer": 1,
+   "explanation": "सोडियम कार्बोनेट और HCl से CO₂ गैस निकलती है, जिससे विलयन में तीव्र बुलबुले दिखाई देते हैं। pH कागज भी कमी दिखा सकता है, पर स्पष्ट प्रेक्षण झाग है।\nCO₂ gas is released from sodium carbonate and HCl, which causes brisk bubbling in the solution. The clear observation is the effervescence."
+  },
+  {
+   "id": "C10SCI-02-117",
+   "q": "तनु HCl में मैग्नीशियम की पट्टी डालने पर कौन-सी गैस निकलती है? / Which gas is evolved when a magnesium ribbon is put into dilute HCl?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "क्लोरीन / Chlorine",
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "हाइड्रोजन / Hydrogen"
+   ],
+   "answer": 3,
+   "explanation": "मैग्नीशियम तनु HCl से अभिक्रिया करके मैग्नीशियम क्लोराइड और हाइड्रोजन देता है: Mg + 2HCl → MgCl₂ + H₂।\nMagnesium reacts with dilute HCl to give magnesium chloride and hydrogen: Mg + 2HCl → MgCl₂ + H₂."
+  },
+  {
+   "id": "C10SCI-02-118",
+   "q": "जिंक और सोडियम हाइड्रॉक्साइड की अभिक्रिया से बनने वाले लवण का नाम क्या है? / What is the name of the salt formed by the reaction of zinc with sodium hydroxide?",
+   "options": [
+    "सोडियम जिंकेट / Sodium zincate",
+    "सोडियम जिंक ऑक्साइड / Sodium zinc oxide",
+    "जिंक हाइड्रॉक्साइड / Zinc hydroxide",
+    "जिंक सल्फेट / Zinc sulphate"
+   ],
+   "answer": 0,
+   "explanation": "जिंक जल के साथ NaOH से अभिक्रिया करके सोडियम जिंकेट (Na₂ZnO₂) और हाइड्रोजन गैस बनाता है।\nZinc reacts with NaOH in the presence of water to form sodium zincate (Na₂ZnO₂) and hydrogen gas."
+  },
+  {
+   "id": "C10SCI-02-119",
+   "q": "निम्नलिखित में से कौन-सी धातु NaOH के साथ अभिक्रिया करके हाइड्रोजन गैस देती है? / Which of the following metals reacts with NaOH to give hydrogen gas?",
+   "options": [
+    "ताँबा (Cu) / Copper (Cu)",
+    "चाँदी (Ag) / Silver (Ag)",
+    "सोना (Au) / Gold (Au)",
+    "जस्ता (Zn) / Zinc (Zn)"
+   ],
+   "answer": 3,
+   "explanation": "जस्ता (Zn) और एल्यूमिनियम (Al) जैसी धातुएँ क्षारकों से अभिक्रिया करके हाइड्रोजन देती हैं। ताँबा, चाँदी और सोना NaOH से हाइड्रोजन नहीं देते।\nMetals such as zinc (Zn) and aluminium (Al) react with bases to give hydrogen. Copper, silver and gold do not give hydrogen with NaOH."
+  },
+  {
+   "id": "C10SCI-02-120",
+   "q": "2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂ अभिक्रिया में बना लवण कौन-सा है? / Which salt is formed in the reaction 2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂?",
+   "options": [
+    "सोडियम एल्युमिनेट / Sodium aluminate",
+    "एल्युमिनियम क्लोराइड / Aluminium chloride",
+    "एल्युमिनियम ऑक्साइड / Aluminium oxide",
+    "सोडियम जिंकेट / Sodium zincate"
+   ],
+   "answer": 0,
+   "explanation": "एल्यूमिनियम NaOH से अभिक्रिया करके सोडियम एल्युमिनेट (NaAlO₂) और हाइड्रोजन देता है।\nAluminium reacts with NaOH to give sodium aluminate (NaAlO₂) and hydrogen."
+  },
+  {
+   "id": "C10SCI-02-121",
+   "q": "निम्नलिखित में से कौन-सा पदार्थ लवण है? / Which of the following substances is a salt?",
+   "options": [
+    "KOH / KOH",
+    "NaOH / NaOH",
+    "NaCl / NaCl",
+    "Ca(OH)₂ / Ca(OH)₂"
+   ],
+   "answer": 2,
+   "explanation": "NaCl सोडियम क्लोराइड है, जो HCl और NaOH की उदासीकरण अभिक्रिया से बनता है, इसलिए यह एक लवण है। NaOH, KOH और Ca(OH)₂ क्षारक हैं।\nNaCl is sodium chloride, formed by the neutralisation reaction of HCl and NaOH, so it is a salt. NaOH, KOH and Ca(OH)₂ are bases."
+  },
+  {
+   "id": "C10SCI-02-122",
+   "q": "निम्नलिखित में से कौन-सा क्षारक जल में अघुलनशील है? / Which of the following bases is insoluble in water?",
+   "options": [
+    "Mg(OH)₂ / Mg(OH)₂",
+    "KOH / KOH",
+    "NaOH / NaOH",
+    "NH₄OH / NH₄OH"
+   ],
+   "answer": 0,
+   "explanation": "Mg(OH)₂ (मैग्नीशियम हाइड्रॉक्साइड) जल में अघुलनशील है, इसलिए यह एक क्षारक है परंतु क्षार (alkali) नहीं। NaOH, KOH और NH₄OH जल में घुलनशील हैं।\nMg(OH)₂ (magnesium hydroxide) is insoluble in water, so it is a base but not an alkali. NaOH, KOH and NH₄OH are soluble in water."
+  },
+  {
+   "id": "C10SCI-02-123",
+   "q": "धातु ऑक्साइड सामान्यतः किस प्रकृति के होते हैं और अधातु ऑक्साइड किस प्रकृति के? / What is the general nature of metal oxides and of non-metal oxides?",
+   "options": [
+    "दोनों अम्लीय / Both acidic",
+    "अम्लीय और क्षारकीय / Acidic and basic",
+    "दोनों क्षारकीय / Both basic",
+    "क्षारकीय और अम्लीय / Basic and acidic"
+   ],
+   "answer": 3,
+   "explanation": "धातु ऑक्साइड (जैसे Na₂O, CaO) क्षारकीय होते हैं, जबकि अधातु ऑक्साइड (जैसे CO₂, SO₂) अम्लीय होते हैं।\nMetal oxides (such as Na₂O, CaO) are basic, while non-metal oxides (such as CO₂, SO₂) are acidic."
+  },
+  {
+   "id": "C10SCI-02-124",
+   "q": "निम्नलिखित में से कौन-सा ऑक्साइड अम्लीय है? / Which of the following oxides is acidic?",
+   "options": [
+    "MgO / MgO",
+    "Na₂O / Na₂O",
+    "CaO / CaO",
+    "SO₂ / SO₂"
+   ],
+   "answer": 3,
+   "explanation": "SO₂ एक अधातु ऑक्साइड है, इसलिए यह अम्लीय है। जल में यह सल्फ्यूरस अम्ल जैसा अम्लीय विलयन देता है। MgO, Na₂O और CaO धातु ऑक्साइड हैं और क्षारकीय हैं।\nSO₂ is a non-metal oxide, so it is acidic. In water it gives an acidic solution like sulphurous acid. MgO, Na₂O and CaO are metal oxides and are basic."
+  },
+  {
+   "id": "C10SCI-02-125",
+   "q": "निम्नलिखित में से कौन-सा ऑक्साइड क्षारकीय है? / Which of the following oxides is basic?",
+   "options": [
+    "CO₂ / CO₂",
+    "Na₂O / Na₂O",
+    "SO₂ / SO₂",
+    "NO₂ / NO₂"
+   ],
+   "answer": 1,
+   "explanation": "Na₂O एक धातु ऑक्साइड है, इसलिए यह क्षारकीय है। यह जल में घुलकर NaOH बनाता है। CO₂, SO₂ और NO₂ अम्लीय ऑक्साइड हैं।\nNa₂O is a metal oxide, so it is basic. It dissolves in water to form NaOH. CO₂, SO₂ and NO₂ are acidic oxides."
+  },
+  {
+   "id": "C10SCI-02-126",
+   "q": "2NaOH + CO₂ → Na₂CO₃ + H₂O अभिक्रिया में बने लवण का नाम क्या है? / What is the name of the salt formed in the reaction 2NaOH + CO₂ → Na₂CO₃ + H₂O?",
+   "options": [
+    "सोडियम कार्बोनेट / Sodium carbonate",
+    "सोडियम हाइड्रोजनकार्बोनेट / Sodium hydrogencarbonate",
+    "सोडियम जिंकेट / Sodium zincate",
+    "सोडियम सल्फेट / Sodium sulphate"
+   ],
+   "answer": 0,
+   "explanation": "Na₂CO₃ सोडियम कार्बोनेट है, जो क्षारक NaOH और अम्लीय ऑक्साइड CO₂ की अभिक्रिया से बनता है।\nNa₂CO₃ is sodium carbonate, formed by the reaction of the base NaOH with the acidic oxide CO₂."
+  },
+  {
+   "id": "C10SCI-02-127",
+   "q": "सोडियम हाइड्रॉक्साइड के विलयन में सल्फर डाइऑक्साइड गुजारने पर कौन-सा लवण बनता है? / Which salt is formed when sulphur dioxide is passed through sodium hydroxide solution?",
+   "options": [
+    "सोडियम सल्फेट / Sodium sulphate",
+    "सोडियम सल्फर / Sodium sulphur",
+    "सोडियम सल्फाइड / Sodium sulphide",
+    "सोडियम सल्फाइट / Sodium sulphite"
+   ],
+   "answer": 3,
+   "explanation": "NaOH और अम्लीय ऑक्साइड SO₂ से सोडियम सल्फाइट (Na₂SO₃) और जल बनते हैं।\nNaOH and the acidic oxide SO₂ form sodium sulphite (Na₂SO₃) and water."
+  },
+  {
+   "id": "C10SCI-02-128",
+   "q": "क्षारक की अधातु ऑक्साइड के साथ अभिक्रिया से सामान्यतः क्या बनता है? / What is usually formed when a base reacts with a non-metal oxide?",
+   "options": [
+    "लवण और हाइड्रोजन / Salt and hydrogen",
+    "अम्ल और जल / Acid and water",
+    "केवल जल / Only water",
+    "लवण और जल / Salt and water"
+   ],
+   "answer": 3,
+   "explanation": "अधातु ऑक्साइड अम्लीय होते हैं। क्षारक उनसे अभिक्रिया करके लवण और जल देते हैं: क्षारक + अम्लीय ऑक्साइड → लवण + जल।\nNon-metal oxides are acidic. Bases react with them to give salt and water: base + acidic oxide → salt + water."
+  },
+  {
+   "id": "C10SCI-02-129",
+   "q": "NH₃ + H₂O → ? अभिक्रिया से बनने वाले क्षारक का सूत्र और नाम क्या है? / What is the formula and name of the base formed in the reaction NH₃ + H₂O → ?",
+   "options": [
+    "NH₄Cl, अमोनियम क्लोराइड / NH₄Cl, ammonium chloride",
+    "HNO₃, नाइट्रिक अम्ल / HNO₃, nitric acid",
+    "NaOH, सोडियम हाइड्रॉक्साइड / NaOH, sodium hydroxide",
+    "NH₄OH, अमोनियम हाइड्रॉक्साइड / NH₄OH, ammonium hydroxide"
+   ],
+   "answer": 3,
+   "explanation": "अमोनिया गैस जल में घुलकर अमोनियम हाइड्रॉक्साइड (NH₄OH) बनाती है, जो एक दुर्बल क्षारक है।\nAmmonia gas dissolves in water to form ammonium hydroxide (NH₄OH), which is a weak base."
+  },
+  {
+   "id": "C10SCI-02-130",
+   "q": "NH₄OH + HCl → NH₄Cl + H₂O अभिक्रिया में बने लवण का नाम क्या है? / What is the name of the salt formed in the reaction NH₄OH + HCl → NH₄Cl + H₂O?",
+   "options": [
+    "सोडियम क्लोराइड / Sodium chloride",
+    "अमोनियम क्लोराइड / Ammonium chloride",
+    "अमोनियम हाइड्रॉक्साइड / Ammonium hydroxide",
+    "नाइट्रोजन क्लोराइड / Nitrogen chloride"
+   ],
+   "answer": 1,
+   "explanation": "अमोनियम हाइड्रॉक्साइड और हाइड्रोक्लोरिक अम्ल की उदासीकरण अभिक्रिया से अमोनियम क्लोराइड (NH₄Cl) और जल बनते हैं।\nThe neutralisation of ammonium hydroxide with hydrochloric acid gives ammonium chloride (NH₄Cl) and water."
+  },
+  {
+   "id": "C10SCI-02-131",
+   "q": "KOH को सामान्यतः किस नाम से जाना जाता है? / By what common name is KOH generally known?",
+   "options": [
+    "कास्टिक सोडा / Caustic soda",
+    "बुझा हुआ चूना / Slaked lime",
+    "कास्टिक पोटाश / Caustic potash",
+    "धोने का सोडा / Washing soda"
+   ],
+   "answer": 2,
+   "explanation": "पोटैशियम हाइड्रॉक्साइड (KOH) को कास्टिक पोटाश कहते हैं। कास्टिक सोडा NaOH को कहा जाता है।\nPotassium hydroxide (KOH) is called caustic potash. Caustic soda is the name of NaOH."
+  },
+  {
+   "id": "C10SCI-02-132",
+   "q": "दीवारों पर बुझे हुए चूने की पुताई करने के 2-3 दिन बाद उस पर एक चमकदार परत कैसे बन जाती है? / Why does a shiny layer form on walls 2-3 days after whitewashing with slaked lime?",
+   "options": [
+    "Ca(OH)₂ से HCl बनता है / Ca(OH)₂ forms HCl",
+    "Ca(OH)₂ जल बनाकर वाष्पित हो जाता है / Ca(OH)₂ forms water and evaporates",
+    "Ca(OH)₂ ऑक्सीजन से अभिक्रिया करके CaO बनाता है / Ca(OH)₂ reacts with oxygen to form CaO",
+    "Ca(OH)₂ वायु की CO₂ से अभिक्रिया करके CaCO₃ बनाता है / Ca(OH)₂ reacts with CO₂ in air to form CaCO₃"
+   ],
+   "answer": 3,
+   "explanation": "पुताई के बाद Ca(OH)₂ हवा की CO₂ से धीरे-धीरे अभिक्रिया करके CaCO₃ की पतली चमकदार परत बनाता है: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O।\nAfter whitewashing, Ca(OH)₂ slowly reacts with CO₂ in air to form a thin shiny layer of CaCO₃: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O."
+  },
+  {
+   "id": "C10SCI-02-133",
+   "q": "CaO + H₂O → Ca(OH)₂ अभिक्रिया किस प्रकार की अभिक्रिया है? / What type of reaction is CaO + H₂O → Ca(OH)₂?",
+   "options": [
+    "संयोजन अभिक्रिया / Combination reaction",
+    "वियोजन अभिक्रिया / Decomposition reaction",
+    "विस्थापन अभिक्रिया / Displacement reaction",
+    "द्विविस्थापन अभिक्रिया / Double displacement reaction"
+   ],
+   "answer": 0,
+   "explanation": "इसमें कैल्शियम ऑक्साइड और जल मिलकर एक ही उत्पाद Ca(OH)₂ बनाते हैं, इसलिए यह संयोजन अभिक्रिया है। यह ऊष्मा भी निकालती है।\nCalcium oxide and water combine to form the single product Ca(OH)₂, so this is a combination reaction. It also releases heat."
+  },
+  {
+   "id": "C10SCI-02-134",
+   "q": "चूने के पानी (lime water) में कौन-सा क्षारक घुला होता है? / Which base is dissolved in lime water?",
+   "options": [
+    "Ca(OH)₂ / Ca(OH)₂",
+    "KOH / KOH",
+    "NaOH / NaOH",
+    "NH₄OH / NH₄OH"
+   ],
+   "answer": 0,
+   "explanation": "चूने का पानी कैल्शियम हाइड्रॉक्साइड, Ca(OH)₂, का स्पष्ट विलयन है। यह CO₂ की पहचान में प्रयोग होता है।\nLime water is a clear solution of calcium hydroxide, Ca(OH)₂. It is used to test for CO₂."
+  },
+  {
+   "id": "C10SCI-02-135",
+   "q": "निम्नलिखित में से कौन-सा क्षारकों का गुण नहीं है? / Which of the following is not a property of bases?",
+   "options": [
+    "नीले लिटमस को लाल करना / Turning blue litmus red",
+    "साबुन जैसा स्पर्श / Soapy touch",
+    "लाल लिटमस को नीला करना / Turning red litmus blue",
+    "कड़वा स्वाद / Bitter taste"
+   ],
+   "answer": 0,
+   "explanation": "नीले लिटमस को लाल करना अम्ल का गुण है। क्षारक लाल लिटमस को नीला करते हैं, कड़वे होते हैं और साबुन जैसा स्पर्श देते हैं।\nTurning blue litmus red is a property of acids. Bases turn red litmus blue, taste bitter and feel soapy."
+  },
+  {
+   "id": "C10SCI-02-136",
+   "q": "निम्नलिखित में से किस युग्म की अभिक्रिया से हाइड्रोजन गैस निकलेगी? / The reaction of which of the following pairs will release hydrogen gas?",
+   "options": [
+    "Au और तनु HCl / Au and dilute HCl",
+    "Cu और तनु HCl / Cu and dilute HCl",
+    "Ag और जल / Ag and water",
+    "Zn और NaOH / Zn and NaOH"
+   ],
+   "answer": 3,
+   "explanation": "जस्ता (Zn) NaOH से अभिक्रिया करके सोडियम जिंकेट और हाइड्रोजन गैस देता है। ताँबा, चाँदी और सोना तनु HCl या जल से हाइड्रोजन नहीं देते।\nZinc (Zn) reacts with NaOH to give sodium zincate and hydrogen gas. Copper, silver and gold do not give hydrogen with dilute HCl or water."
+  },
+  {
+   "id": "C10SCI-02-137",
+   "q": "pH पैमाना किस मात्रा को मापता है? / The pH scale measures which quantity?",
+   "options": [
+    "विलयन में H⁺ आयनों की सांद्रता / The concentration of H⁺ ions in a solution",
+    "विलयन में OH⁻ आयनों की सांद्रता / The concentration of OH⁻ ions in a solution",
+    "विलयन में लवण की मात्रा / The amount of salt in a solution",
+    "विलयन का ताप / The temperature of a solution"
+   ],
+   "answer": 0,
+   "explanation": "pH विलयन में हाइड्रोजन आयनों की सांद्रता को दर्शाता है। इसे pH = –log[H⁺] से व्यक्त किया जाता है।\npH shows the concentration of hydrogen ions in a solution. It is expressed as pH = –log[H⁺]."
+  },
+  {
+   "id": "C10SCI-02-138",
+   "q": "pH पैमाने की सीमा क्या है? / What is the range of the pH scale?",
+   "options": [
+    "0 से 7 / 0 to 7",
+    "1 से 14 / 1 to 14",
+    "1 से 10 / 1 to 10",
+    "0 से 14 / 0 to 14"
+   ],
+   "answer": 3,
+   "explanation": "pH पैमाना 0 से 14 तक फैला है। 7 उदासीन, 7 से कम अम्लीय और 7 से अधिक क्षारीय होता है।\nThe pH scale runs from 0 to 14. The value 7 is neutral, less than 7 is acidic and more than 7 is basic."
+  },
+  {
+   "id": "C10SCI-02-139",
+   "q": "उदासीन विलयन का pH कितना होता है? / What is the pH of a neutral solution?",
+   "options": [
+    "7 / 7",
+    "5 / 5",
+    "0 / 0",
+    "14 / 14"
+   ],
+   "answer": 0,
+   "explanation": "उदासीन विलयन का pH 7 होता है। ऐसे विलयन में H⁺ और OH⁻ आयनों की सांद्रता समान होती है।\nA neutral solution has pH 7. In such a solution the concentrations of H⁺ and OH⁻ ions are equal."
+  },
+  {
+   "id": "C10SCI-02-140",
+   "q": "अम्लीय विलयन का pH किस सीमा में होता है? / In which range does the pH of an acidic solution lie?",
+   "options": [
+    "ठीक 7 / Exactly 7",
+    "7 से कम / Less than 7",
+    "7 से अधिक / Greater than 7",
+    "7 से 14 के बीच / Between 7 and 14"
+   ],
+   "answer": 1,
+   "explanation": "अम्लीय विलयन में H⁺ आयन अधिक होते हैं, इसलिए उसका pH 7 से कम होता है।\nAn acidic solution has more H⁺ ions, so its pH is less than 7."
+  },
+  {
+   "id": "C10SCI-02-141",
+   "q": "क्षारीय विलयन का pH किस सीमा में होता है? / In which range does the pH of a basic solution lie?",
+   "options": [
+    "7 से अधिक (14 तक) / More than 7 (up to 14)",
+    "ठीक 7 / Exactly 7",
+    "0 से 7 के बीच / Between 0 and 7",
+    "केवल 0 से 3 तक / Only from 0 to 3"
+   ],
+   "answer": 0,
+   "explanation": "क्षारीय विलयन में H⁺ आयन कम होते हैं, इसलिए उसका pH 7 से अधिक होता है।\nA basic solution has fewer H⁺ ions, so its pH is more than 7."
+  },
+  {
+   "id": "C10SCI-02-142",
+   "q": "दो विलयनों का pH क्रमशः 1 और 4 है। किस विलयन में H⁺ आयनों की सांद्रता अधिक है? / Two solutions have pH 1 and 4 respectively. Which solution has the higher concentration of H⁺ ions?",
+   "options": [
+    "pH 1 वाला विलयन / The solution with pH 1",
+    "pH 4 वाला विलयन / The solution with pH 4",
+    "दोनों में बराबर / Both have equal concentration",
+    "कहा नहीं जा सकता / Cannot be said"
+   ],
+   "answer": 0,
+   "explanation": "कम pH का अर्थ है अधिक H⁺ सांद्रता। pH 1 वाले विलयन में pH 4 की तुलना में H⁺ आयन अधिक होते हैं।\nA lower pH means a higher H⁺ concentration. The solution with pH 1 has more H⁺ ions than the one with pH 4."
+  },
+  {
+   "id": "C10SCI-02-143",
+   "q": "दो विलयनों का pH क्रमशः 9 और 12 है। कौन-सा विलयन अधिक क्षारीय है? / Two solutions have pH 9 and 12 respectively. Which solution is more basic?",
+   "options": [
+    "pH 9 वाला विलयन / The solution with pH 9",
+    "pH 12 वाला विलयन / The solution with pH 12",
+    "दोनों समान रूप से क्षारीय हैं / Both are equally basic",
+    "दोनों अम्लीय हैं / Both are acidic"
+   ],
+   "answer": 1,
+   "explanation": "7 से अधिक pH क्षारीयता दर्शाता है, और अधिक pH का अर्थ प्रबल क्षारीयता है। इसलिए pH 12 वाला विलयन अधिक क्षारीय है।\nA pH above 7 shows basic nature, and a higher pH means stronger basicity. So the solution with pH 12 is more basic."
+  },
+  {
+   "id": "C10SCI-02-144",
+   "q": "एक विलयन का pH 2 है। इसकी प्रकृति क्या है? / A solution has pH 2. What is its nature?",
+   "options": [
+    "प्रबल क्षारीय / Strongly basic",
+    "अम्लीय / Acidic",
+    "उदासीन / Neutral",
+    "दुर्बल क्षारीय / Weakly basic"
+   ],
+   "answer": 1,
+   "explanation": "pH 2, उदासीन 7 से कम है, इसलिए विलयन अम्लीय है। कम pH प्रबल अम्लता दर्शाता है।\npH 2 is less than the neutral value 7, so the solution is acidic. A low pH shows strong acidity."
+  },
+  {
+   "id": "C10SCI-02-145",
+   "q": "pH 10 वाला विलयन लिटमस के साथ कैसा व्यवहार करेगा? / How will a solution of pH 10 behave with litmus?",
+   "options": [
+    "लाल लिटमस को नीला करेगा / It turns red litmus blue",
+    "नीले लिटमस को लाल करेगा / It turns blue litmus red",
+    "दोनों में कोई परिवर्तन नहीं करेगा / It changes neither",
+    "लिटमस को रंगहीन कर देगा / It makes litmus colourless"
+   ],
+   "answer": 0,
+   "explanation": "pH 10 क्षारीय विलयन को दर्शाता है, और क्षारीय विलयन लाल लिटमस को नीला करते हैं।\npH 10 shows a basic solution, and basic solutions turn red litmus blue."
+  },
+  {
+   "id": "C10SCI-02-146",
+   "q": "एक विलयन में [H⁺] = 1 × 10⁻³ M है। उसका pH कितना होगा? / A solution has [H⁺] = 1 × 10⁻³ M. What is its pH?",
+   "options": [
+    "3 / 3",
+    "2 / 2",
+    "4 / 4",
+    "11 / 11"
+   ],
+   "answer": 0,
+   "explanation": "pH = –log[H⁺] = –log(10⁻³) = 3। इसलिए विलयन का pH 3 है।\npH = –log[H⁺] = –log(10⁻³) = 3. So the pH of the solution is 3."
+  },
+  {
+   "id": "C10SCI-02-147",
+   "q": "pH 2 वाले विलयन में pH 4 वाले विलयन की तुलना में H⁺ आयन कितने गुना अधिक होते हैं? / How many times more H⁺ ions are present in a solution of pH 2 than in a solution of pH 4?",
+   "options": [
+    "100 गुना / 100 times",
+    "10 गुना / 10 times",
+    "2 गुना / 2 times",
+    "1000 गुना / 1000 times"
+   ],
+   "answer": 0,
+   "explanation": "pH 2 का अर्थ [H⁺] = 10⁻² M और pH 4 का अर्थ [H⁺] = 10⁻⁴ M है। उनका अनुपात 10⁻² ÷ 10⁻⁴ = 100 है, इसलिए pH 2 वाले विलयन में H⁺ आयन 100 गुना अधिक हैं।\npH 2 means [H⁺] = 10⁻² M and pH 4 means [H⁺] = 10⁻⁴ M. Their ratio is 10⁻² ÷ 10⁻⁴ = 100, so the pH 2 solution has 100 times more H⁺ ions."
+  },
+  {
+   "id": "C10SCI-02-148",
+   "q": "किसी विलयन का pH 4 है। उसमें H⁺ आयनों की सांद्रता क्या होगी? / A solution has pH 4. What will be the concentration of H⁺ ions in it?",
+   "options": [
+    "1 × 10⁻⁴ M / 1 × 10⁻⁴ M",
+    "4 × 10⁻¹ M / 4 × 10⁻¹ M",
+    "1 × 10⁻¹⁴ M / 1 × 10⁻¹⁴ M",
+    "1 × 10⁻² M / 1 × 10⁻² M"
+   ],
+   "answer": 0,
+   "explanation": "pH = 4 का अर्थ है –log[H⁺] = 4, इसलिए [H⁺] = 10⁻⁴ M होगी।\npH = 4 means –log[H⁺] = 4, so [H⁺] = 10⁻⁴ M."
+  },
+  {
+   "id": "C10SCI-02-149",
+   "q": "0.01 M HCl विलयन में HCl पूर्णतः आयनित होता है। विलयन का pH क्या होगा? / In a 0.01 M HCl solution, HCl is completely ionised. What is the pH of the solution?",
+   "options": [
+    "1 / 1",
+    "2 / 2",
+    "3 / 3",
+    "12 / 12"
+   ],
+   "answer": 1,
+   "explanation": "0.01 M = 10⁻² M, इसलिए [H⁺] = 10⁻² M और pH = –log(10⁻²) = 2।\n0.01 M = 10⁻² M, so [H⁺] = 10⁻² M and pH = –log(10⁻²) = 2."
+  },
+  {
+   "id": "C10SCI-02-150",
+   "q": "एक विलयन का pH 9 है। इसमें कौन-सा आयन अधिक होता है और विलयन की प्रकृति क्या है? / A solution has pH 9. Which ion is in excess in it and what is the nature of the solution?",
+   "options": [
+    "H⁺ अधिक, विलयन अम्लीय / H⁺ in excess, solution is acidic",
+    "OH⁻ अधिक, विलयन अम्लीय / OH⁻ in excess, solution is acidic",
+    "H⁺ और OH⁻ बराबर, विलयन उदासीन / H⁺ and OH⁻ equal, solution is neutral",
+    "OH⁻ अधिक, विलयन क्षारीय / OH⁻ in excess, solution is basic"
+   ],
+   "answer": 3,
+   "explanation": "pH 9 उदासीन 7 से अधिक है, इसलिए विलयन क्षारीय है। क्षारीय विलयन में OH⁻ आयन, H⁺ आयनों से अधिक होते हैं।\nA pH of 9 is above the neutral value 7, so the solution is basic. In a basic solution, OH⁻ ions outnumber H⁺ ions."
+  },
+  {
+   "id": "C10SCI-02-151",
+   "q": "pH 3 वाले प्रबल अम्ल के विलयन को 10 गुना तनु करने पर नया pH क्या होगा? / A strong acid solution of pH 3 is diluted 10 times with water. What will be its new pH?",
+   "options": [
+    "2 / 2",
+    "3 / 3",
+    "4 / 4",
+    "14 / 14"
+   ],
+   "answer": 2,
+   "explanation": "प्रबल अम्ल पूर्णतः आयनित होता है। pH 3 का अर्थ [H⁺] = 10⁻³ M है। 10 गुना तनु करने पर [H⁺] = 10⁻⁴ M हो जाती है, इसलिए नया pH = 4 होगा।\nA strong acid is completely ionised. pH 3 means [H⁺] = 10⁻³ M. After 10-fold dilution, [H⁺] = 10⁻⁴ M, so the new pH is 4."
+  },
+  {
+   "id": "C10SCI-02-152",
+   "q": "आमाशय रस (गैस्ट्रिक जूस) का pH लगभग 1.2 होता है। इससे क्या सिद्ध होता है? / The pH of gastric juice is about 1.2. What does this show?",
+   "options": [
+    "यह अम्लीय है / It is acidic",
+    "यह दुर्बल क्षारीय है / It is weakly basic",
+    "यह उदासीन है / It is neutral",
+    "यह प्रबल क्षारीय है / It is strongly basic"
+   ],
+   "answer": 0,
+   "explanation": "pH 1.2, 7 से बहुत कम है, इसलिए आमाशय रस अम्लीय है। इसमें मुख्य रूप से हाइड्रोक्लोरिक अम्ल होता है।\nA pH of 1.2 is much less than 7, so gastric juice is acidic. It contains mainly hydrochloric acid."
+  },
+  {
+   "id": "C10SCI-02-153",
+   "q": "दाँतों का क्षय (सड़न) कब शुरू होता है? / When does tooth decay start?",
+   "options": [
+    "जब मुँह का pH 7 होता है / When the pH of the mouth is 7",
+    "जब मुँह का pH 5.5 से कम हो जाता है / When the pH of the mouth falls below 5.5",
+    "जब मुँह का pH 8 से ऊपर होता है / When the pH of the mouth is above 8",
+    "जब मुँह में लार नहीं होती / When there is no saliva in the mouth"
+   ],
+   "answer": 1,
+   "explanation": "मुँह में बैक्टीरिया द्वारा बनाए गए अम्ल से pH 5.5 से नीचे गिर जाता है। तब दाँतों का इनैमल घुलना शुरू होता है।\nAcids made by bacteria in the mouth lower the pH below 5.5. Then the enamel of the teeth starts to dissolve."
+  },
+  {
+   "id": "C10SCI-02-154",
+   "q": "दाँत साफ करने का पेस्ट क्षारीय होता है। यह दाँतों की रक्षा कैसे करता है? / Toothpaste is basic. How does it protect the teeth?",
+   "options": [
+    "यह मुँह में अतिरिक्त अम्ल बनाता है / It makes extra acid in the mouth",
+    "यह मुँह के अम्ल को उदासीन करके pH बढ़ाता है / It neutralises the acid in the mouth and raises the pH",
+    "यह मुँह का pH और कम कर देता है / It lowers the pH of the mouth further",
+    "यह बैक्टीरिया को भोजन देता है / It feeds the bacteria"
+   ],
+   "answer": 1,
+   "explanation": "दाँतों को नुकसान मुँह के अम्ल से होता है। क्षारीय टूथपेस्ट इस अम्ल को उदासीन करके मुँह का pH बढ़ाता है और क्षय रोकता है।\nMouth acid harms the teeth. Basic toothpaste neutralises this acid, raises the pH of the mouth and helps prevent decay."
+  },
+  {
+   "id": "C10SCI-02-155",
+   "q": "अम्ल वर्षा का pH सामान्यतः कितने से कम होता है? / The pH of acid rain is usually less than what value?",
+   "options": [
+    "7.0 / 7.0",
+    "5.6 / 5.6",
+    "6.5 / 6.5",
+    "4.0 / 4.0"
+   ],
+   "answer": 1,
+   "explanation": "जब वर्षा के जल का pH 5.6 से कम हो जाता है तो उसे अम्ल वर्षा कहते हैं। यह जल में घुले अम्लों के कारण होती है।\nWhen the pH of rain water falls below 5.6, it is called acid rain. It is caused by acids dissolved in the water."
+  },
+  {
+   "id": "C10SCI-02-156",
+   "q": "अम्ल वर्षा मुख्यतः किन गैसों के कारण होती है? / Acid rain is mainly caused by which gases?",
+   "options": [
+    "ऑक्सीजन और नाइट्रोजन / Oxygen and nitrogen",
+    "हाइड्रोजन और हीलियम / Hydrogen and helium",
+    "कार्बन मोनोक्साइड और मीथेन / Carbon monoxide and methane",
+    "सल्फर डाइऑक्साइड और नाइट्रोजन के ऑक्साइड / Sulphur dioxide and oxides of nitrogen"
+   ],
+   "answer": 3,
+   "explanation": "वायु में SO₂ और नाइट्रोजन के ऑक्साइड (NO₂ आदि) घुलकर सल्फ्यूरिक और नाइट्रिक अम्ल जैसे अम्ल बनाते हैं, जो वर्षा के जल के pH को 5.6 से नीचे लाते हैं।\nSO₂ and oxides of nitrogen (such as NO₂) in the air dissolve and form acids like sulphuric and nitric acid, which bring the pH of rain water below 5.6."
+  },
+  {
+   "id": "C10SCI-02-157",
+   "q": "पौधों की अच्छी वृद्धि के लिए मिट्टी का pH सामान्यतः किस सीमा में होना चाहिए? / For good plant growth, the pH of soil should usually be in which range?",
+   "options": [
+    "4.0 से 5.0 / 4.0 to 5.0",
+    "8.0 से 9.5 / 8.0 to 9.5",
+    "6.5 से 7.0 / 6.5 to 7.0",
+    "10.0 से 11.0 / 10.0 to 11.0"
+   ],
+   "answer": 2,
+   "explanation": "अधिकांश पौधे उदासीन के करीब मिट्टी में अच्छी तरह बढ़ते हैं। इसलिए मिट्टी का pH 6.5 से 7.0 के बीच उपयुक्त माना जाता है।\nMost plants grow well in soil close to neutral. So a soil pH between 6.5 and 7.0 is suitable."
+  },
+  {
+   "id": "C10SCI-02-158",
+   "q": "यदि मिट्टी अत्यधिक अम्लीय हो, तो उसे सुधारने के लिए क्या मिलाया जाता है? / If soil is too acidic, what is added to treat it?",
+   "options": [
+    "सिरका / Vinegar",
+    "बुझा हुआ चूना या क्विकलाइम / Slaked lime or quicklime",
+    "अमोनियम क्लोराइड / Ammonium chloride",
+    "सल्फ्यूरिक अम्ल / Sulphuric acid"
+   ],
+   "answer": 1,
+   "explanation": "बुझा हुआ चूना (Ca(OH)₂) या क्विकलाइम (CaO) क्षारकीय है, इसलिए यह मिट्टी के अतिरिक्त अम्ल को उदासीन करता है।\nSlaked lime (Ca(OH)₂) or quicklime (CaO) is basic, so it neutralises the excess acid in the soil."
+  },
+  {
+   "id": "C10SCI-02-159",
+   "q": "यदि मिट्टी अत्यधिक क्षारीय हो, तो उसे सुधारने के लिए क्या मिलाया जाता है? / If soil is too basic, what is added to treat it?",
+   "options": [
+    "बुझा हुआ चूना / Slaked lime",
+    "क्विकलाइम / Quicklime",
+    "कार्बनिक पदार्थ (खाद या कंपोस्ट) / Organic matter (manure or compost)",
+    "सोडियम हाइड्रॉक्साइड / Sodium hydroxide"
+   ],
+   "answer": 2,
+   "explanation": "अत्यधिक क्षारीय मिट्टी में कार्बनिक पदार्थ (कंपोस्ट) मिलाया जाता है। यह मिट्टी की क्षारीयता को कम करता है।\nOrganic matter (compost) is added to soil that is too basic. It reduces the basicity of the soil."
+  },
+  {
+   "id": "C10SCI-02-160",
+   "q": "मधुमक्खी के डंक में मेथेनॉइक अम्ल होता है। इसके जलन को कम करने के लिए त्वचा पर क्या लगाना चाहिए? / A bee sting contains methanoic acid. What should be applied on the skin to reduce the pain?",
+   "options": [
+    "नींबू का रस / Lemon juice",
+    "तनु HCl / Dilute HCl",
+    "सिरका / Vinegar",
+    "बेकिंग सोडा या कैलामाइन का विलयन / Baking soda or calamine solution"
+   ],
+   "answer": 3,
+   "explanation": "बेकिंग सोडा (NaHCO₃) या कैलामाइन (ZnCO₃) का विलयन दुर्बल क्षारकीय होता है, जो मेथेनॉइक अम्ल को उदासीन करके जलन कम करता है।\nBaking soda (NaHCO₃) or calamine (ZnCO₃) solution is mildly basic and neutralises methanoic acid, reducing the pain."
+  },
+  {
+   "id": "C10SCI-02-161",
+   "q": "ततैया (wasp) का डंक क्षारीय होता है। इसकी जलन कम करने के लिए क्या लगाया जाता है? / A wasp sting is basic. What is rubbed on it to reduce the pain?",
+   "options": [
+    "सिरका (एसिटिक अम्ल) / Vinegar (acetic acid)",
+    "बेकिंग सोडा / Baking soda",
+    "बुझा हुआ चूना / Slaked lime",
+    "साबुन का विलयन / Soap solution"
+   ],
+   "answer": 0,
+   "explanation": "ततैया का डंक क्षारीय होता है, इसलिए उस पर दुर्बल अम्ल सिरका (एसिटिक अम्ल) लगाया जाता है, जो उसे उदासीन करता है।\nA wasp sting is basic, so a mild acid such as vinegar (acetic acid) is rubbed on it to neutralise it."
+  },
+  {
+   "id": "C10SCI-02-162",
+   "q": "बिच्छू बूटी (नेटल) के डंक की जलन में किस पौधे की पत्ती रगड़ी जाती है? / The leaf of which plant is rubbed on a nettle sting to reduce the pain?",
+   "options": [
+    "तुलसी / Basil",
+    "डॉक (dock) पौधा / Dock plant",
+    "गुड़हल / Hibiscus",
+    "नीम / Neem"
+   ],
+   "answer": 1,
+   "explanation": "बिच्छू बूटी के डंक में मेथेनॉइक अम्ल होता है। डॉक पौधे की पत्ती क्षारीय होती है, जो इस अम्ल को उदासीन करके आराम देती है।\nA nettle sting contains methanoic acid. The dock plant leaf is basic and neutralises this acid, giving relief."
+  },
+  {
+   "id": "C10SCI-02-163",
+   "q": "कारखानों से निकलने वाले अम्लीय अपशिष्ट जल को किसी नदी में छोड़ने से पहले कैसे उपचारित किया जाता है? / How is acidic waste water from factories treated before release into a river?",
+   "options": [
+    "उसमें अधिक अम्ल मिलाकर / By adding more acid to it",
+    "उसमें चूना (क्षारकीय पदार्थ) मिलाकर / By adding lime (a basic substance)",
+    "उसे केवल छानकर / By only filtering it",
+    "उसे वाष्पित करके / By evaporating it"
+   ],
+   "answer": 1,
+   "explanation": "अम्लीय अपशिष्ट को उदासीन करने के लिए उसमें चूना या कोई अन्य क्षारकीय पदार्थ मिलाया जाता है, ताकि पानी का pH सुरक्षित सीमा में आ जाए।\nLime or another basic substance is added to acidic waste to neutralise it, so the pH of the water reaches a safe range."
+  },
+  {
+   "id": "C10SCI-02-164",
+   "q": "विलयन A का pH 6 है और विलयन B का pH 8 है। किस विलयन में H⁺ आयन अधिक हैं और वह कैसा है? / Solution A has pH 6 and solution B has pH 8. Which has more H⁺ ions and what is its nature?",
+   "options": [
+    "B में अधिक H⁺, वह अम्लीय है / B has more H⁺, and it is acidic",
+    "A में अधिक H⁺, वह अम्लीय है / A has more H⁺, and it is acidic",
+    "A में अधिक H⁺, वह क्षारीय है / A has more H⁺, and it is basic",
+    "दोनों में H⁺ बराबर हैं / Both have equal H⁺"
+   ],
+   "answer": 1,
+   "explanation": "pH 6, pH 8 से कम है, इसलिए A में H⁺ अधिक हैं और A अम्लीय है। B का pH 7 से अधिक होने से वह क्षारीय है।\npH 6 is lower than pH 8, so A has more H⁺ ions and A is acidic. B has pH above 7, so it is basic."
+  },
+  {
+   "id": "C10SCI-02-165",
+   "q": "किसी क्षारीय विलयन का pH निम्नलिखित में से कौन-सा हो सकता है? / Which of the following can be the pH of a basic solution?",
+   "options": [
+    "2 / 2",
+    "5 / 5",
+    "12 / 12",
+    "7 / 7"
+   ],
+   "answer": 2,
+   "explanation": "क्षारीय विलयन का pH 7 से अधिक होता है, इसलिए दिए गए मानों में 12 ही क्षारीय विलयन का pH हो सकता है।\nThe pH of a basic solution is more than 7, so among the given values only 12 can be the pH of a basic solution."
+  },
+  {
+   "id": "C10SCI-02-166",
+   "q": "मीठे भोजन के बाद मुँह का pH 5.5 से नीचे क्यों गिर जाता है? / Why does the pH of the mouth fall below 5.5 after eating sweet food?",
+   "options": [
+    "दाँत चीनी को अवशोषित कर लेते हैं / Teeth absorb the sugar",
+    "मीठा भोजन स्वयं एक प्रबल क्षारक है / Sweet food is itself a strong base",
+    "लार चीनी को क्षारक में बदल देती है / Saliva changes sugar into a base",
+    "मुँह के बैक्टीरिया चीनी से अम्ल बनाते हैं / Bacteria in the mouth make acid from sugar"
+   ],
+   "answer": 3,
+   "explanation": "मुँह में उपस्थित बैक्टीरिया चीनी (कार्बोहाइड्रेट) को अम्ल में बदल देते हैं। यह अम्ल मुँह का pH 5.5 से नीचे लाकर दाँतों के इनैमल को नुकसान पहुँचाता है।\nBacteria in the mouth change sugar (carbohydrate) into acid. This acid lowers the pH of the mouth below 5.5 and damages tooth enamel."
+  },
+  {
+   "id": "C10SCI-02-167",
+   "q": "निम्नलिखित में से किस विलयन का pH 7 से अधिक होगा? / The pH of which of the following solutions will be more than 7?",
+   "options": [
+    "नींबू का रस / Lemon juice",
+    "सिरका / Vinegar",
+    "साबुन का विलयन / Soap solution",
+    "आमाशय रस / Gastric juice"
+   ],
+   "answer": 2,
+   "explanation": "साबुन का विलयन क्षारीय होता है, इसलिए उसका pH 7 से अधिक होता है। नींबू का रस, सिरका और आमाशय रस अम्लीय हैं।\nSoap solution is basic, so its pH is more than 7. Lemon juice, vinegar and gastric juice are acidic."
+  },
+  {
+   "id": "C10SCI-02-168",
+   "q": "अम्लीय विलयन को जल से तनु करने पर उसका pH किस ओर बढ़ता है? / When an acidic solution is diluted with water, towards which value does its pH move?",
+   "options": [
+    "7 की ओर / Towards 7",
+    "0 की ओर / Towards 0",
+    "14 की ओर सीधे / Directly towards 14",
+    "pH बदलता ही नहीं / pH does not change"
+   ],
+   "answer": 0,
+   "explanation": "जल मिलाने से प्रति एकांक आयतन H⁺ आयनों की सांद्रता घटती है, इसलिए अम्ल का pH बढ़कर 7 की ओर जाता है (परंतु 7 से अधिक नहीं होता)।\nAdding water lowers the H⁺ concentration per unit volume, so the pH of the acid rises towards 7 (but does not go above 7)."
+  },
+  {
+   "id": "C10SCI-02-169",
+   "q": "यदि किसी विलयन का pH 0 है, तो वह विलयन कैसा होगा? / If a solution has pH 0, what is it like?",
+   "options": [
+    "दुर्बल रूप से क्षारीय / Weakly basic",
+    "प्रबल रूप से अम्लीय / Strongly acidic",
+    "उदासीन / Neutral",
+    "प्रबल रूप से क्षारीय / Strongly basic"
+   ],
+   "answer": 1,
+   "explanation": "pH 0 का अर्थ है [H⁺] = 1 M, जो बहुत अधिक है। इसलिए ऐसा विलयन प्रबल रूप से अम्लीय होता है।\npH 0 means [H⁺] = 1 M, which is very high. So such a solution is strongly acidic."
+  },
+  {
+   "id": "C10SCI-02-170",
+   "q": "चार विलयनों A, B, C और D का pH क्रमशः 1, 4, 7 और 10 है। कौन-से विलयन अम्लीय हैं? / Four solutions A, B, C and D have pH 1, 4, 7 and 10 respectively. Which solutions are acidic?",
+   "options": [
+    "A और B / A and B",
+    "केवल A / Only A",
+    "B और C / B and C",
+    "C और D / C and D"
+   ],
+   "answer": 0,
+   "explanation": "pH 7 से कम अम्लीय होता है। A (pH 1) और B (pH 4) दोनों अम्लीय हैं। C उदासीन है और D क्षारीय है।\nA pH below 7 is acidic. Both A (pH 1) and B (pH 4) are acidic. C is neutral and D is basic."
+  },
+  {
+   "id": "C10SCI-02-171",
+   "q": "लवण किसे कहते हैं? / What is a salt?",
+   "options": [
+    "वह पदार्थ जो जल में OH⁻ देता है / A substance that gives OH⁻ in water",
+    "केवल धातु और अम्ल से बनी गैस / A gas formed only from a metal and an acid",
+    "वह पदार्थ जो जल में H⁺ देता है / A substance that gives H⁺ in water",
+    "अम्ल और क्षारक की अभिक्रिया से बना यौगिक / A compound formed by the reaction of an acid and a base"
+   ],
+   "answer": 3,
+   "explanation": "अम्ल और क्षारक की उदासीनीकरण अभिक्रिया से लवण और जल बनते हैं। लवण एक आयनिक यौगिक है जिसमें अम्ल का ऋणायन और क्षारक का धनायन होता है।\nA salt is an ionic compound formed when an acid reacts with a base. It contains the negative ion of the acid and the positive ion of the base."
+  },
+  {
+   "id": "C10SCI-02-172",
+   "q": "निम्नलिखित में से किस लवण को सामान्य नमक (कॉमन सॉल्ट) कहते हैं? / Which of the following salts is called common salt?",
+   "options": [
+    "Na₂CO₃ / Na₂CO₃",
+    "NaHCO₃ / NaHCO₃",
+    "NaCl / NaCl",
+    "CaSO₄ / CaSO₄"
+   ],
+   "answer": 2,
+   "explanation": "सोडियम क्लोराइड (NaCl) को सामान्य नमक या किचन सॉल्ट कहते हैं। यह भोजन में और रासायनिक उद्योगों में उपयोग होता है।\nSodium chloride (NaCl) is called common salt or table salt. It is used in food and in chemical industries."
+  },
+  {
+   "id": "C10SCI-02-173",
+   "q": "सोडियम क्लोराइड किस अम्ल और किस क्षारक की उदासीकरण अभिक्रिया से बनता है? / Sodium chloride is formed by the neutralisation reaction of which acid and base?",
+   "options": [
+    "HNO₃ और NaOH / HNO₃ and NaOH",
+    "H₂SO₄ और NaOH / H₂SO₄ and NaOH",
+    "HCl और KOH / HCl and KOH",
+    "HCl और NaOH / HCl and NaOH"
+   ],
+   "answer": 3,
+   "explanation": "NaOH + HCl → NaCl + H₂O। यहाँ अम्ल HCl का ऋणायन Cl⁻ और क्षारक NaOH का धनायन Na⁺ मिलकर NaCl बनाते हैं।\nNaOH + HCl → NaCl + H₂O. Here the negative ion Cl⁻ of HCl and the positive ion Na⁺ of NaOH form NaCl."
+  },
+  {
+   "id": "C10SCI-02-174",
+   "q": "सामान्य नमक का मुख्य प्राकृतिक स्रोत क्या है? / What is the main natural source of common salt?",
+   "options": [
+    "चूना पत्थर / Limestone",
+    "वायुमंडल की CO₂ / CO₂ in the atmosphere",
+    "कोयला / Coal",
+    "समुद्र का जल / Sea water"
+   ],
+   "answer": 3,
+   "explanation": "सामान्य नमक समुद्र के जल में घुला रहता है और चट्टानों में भी पाया जाता है। भारत में यह मुख्यतः समुद्र के जल से प्राप्त किया जाता है।\nCommon salt is dissolved in sea water and is also found in rock deposits. In India it is obtained mainly from sea water."
+  },
+  {
+   "id": "C10SCI-02-175",
+   "q": "सोडियम हाइड्रॉक्साइड के निर्माण में मुख्य कच्चा माल कौन-सा है? / Which is the main raw material for making sodium hydroxide?",
+   "options": [
+    "CaCO₃ / CaCO₃",
+    "NaCl / NaCl",
+    "NaHCO₃ / NaHCO₃",
+    "Na₂CO₃ / Na₂CO₃"
+   ],
+   "answer": 1,
+   "explanation": "सोडियम हाइड्रॉक्साइड और क्लोरीन का निर्माण ब्राइन (सांद्र NaCl विलयन) के विद्युत अपघटन से होता है। इसलिए NaCl मुख्य कच्चा माल है।\nSodium hydroxide and chlorine are made by the electrolysis of brine (concentrated NaCl solution). So NaCl is the main raw material."
+  },
+  {
+   "id": "C10SCI-02-176",
+   "q": "अचार और चिप्स में सामान्य नमक का उपयोग किस कार्य के लिए होता है? / Common salt is used in pickles and chips for what purpose?",
+   "options": [
+    "रंग बढ़ाने के लिए / To add colour",
+    "परिरक्षक के रूप में / As a preservative",
+    "अम्लता बढ़ाने के लिए / To increase acidity",
+    "मिठास के लिए / To make them sweet"
+   ],
+   "answer": 1,
+   "explanation": "नमक पानी की उपलब्धता कम करके सूक्ष्मजीवों को पनपने से रोकता है, इसलिए यह अचार और चिप्स को खराब होने से बचाता है।\nSalt reduces the availability of water and stops microbes from growing, so it protects pickles and chips from spoiling."
+  },
+  {
+   "id": "C10SCI-02-177",
+   "q": "ब्राइन (brine) क्या है? / What is brine?",
+   "options": [
+    "सांद्र NaCl का जलीय विलयन / A concentrated aqueous solution of NaCl",
+    "तनु सल्फ्यूरिक अम्ल / Dilute sulphuric acid",
+    "चूने का पानी / Lime water",
+    "बेकिंग सोडा का विलयन / Baking soda solution"
+   ],
+   "answer": 0,
+   "explanation": "ब्राइन सामान्य नमक (NaCl) का सांद्र जलीय विलयन है। इसी के विद्युत अपघटन से क्लोर-क्षार प्रक्रिया में NaOH, Cl₂ और H₂ बनते हैं।\nBrine is a concentrated aqueous solution of common salt (NaCl). The chlor-alkali process gets NaOH, Cl₂ and H₂ from its electrolysis."
+  },
+  {
+   "id": "C10SCI-02-178",
+   "q": "क्लोर-क्षार (chlor-alkali) प्रक्रिया में ब्राइन के साथ क्या किया जाता है? / What is done to brine in the chlor-alkali process?",
+   "options": [
+    "उसका विद्युत अपघटन किया जाता है / It is electrolysed",
+    "उसे उबालकर वाष्पित किया जाता है / It is boiled and evaporated",
+    "उसमें चूना मिलाया जाता है / Lime is added to it",
+    "उसे ठंडा करके जमाया जाता है / It is cooled and frozen"
+   ],
+   "answer": 0,
+   "explanation": "क्लोर-क्षार प्रक्रिया में सांद्र NaCl विलयन (ब्राइन) में विद्युत धारा प्रवाहित की जाती है। इससे क्लोरीन, हाइड्रोजन और सोडियम हाइड्रॉक्साइड बनते हैं।\nIn the chlor-alkali process, electric current is passed through concentrated NaCl solution (brine). This gives chlorine, hydrogen and sodium hydroxide."
+  },
+  {
+   "id": "C10SCI-02-179",
+   "q": "क्लोर-क्षार प्रक्रिया से क्लोरीन और हाइड्रोजन के साथ कौन-सा मुख्य क्षारक बनता है? / Along with chlorine and hydrogen, which main base is produced in the chlor-alkali process?",
+   "options": [
+    "NaOH / NaOH",
+    "NH₄OH / NH₄OH",
+    "Ca(OH)₂ / Ca(OH)₂",
+    "KOH / KOH"
+   ],
+   "answer": 0,
+   "explanation": "क्लोर-क्षार प्रक्रिया के तीन मुख्य उत्पाद सोडियम हाइड्रॉक्साइड (NaOH), क्लोरीन (Cl₂) और हाइड्रोजन (H₂) हैं।\nThe three main products of the chlor-alkali process are sodium hydroxide (NaOH), chlorine (Cl₂) and hydrogen (H₂)."
+  },
+  {
+   "id": "C10SCI-02-180",
+   "q": "क्लोर-क्षार प्रक्रिया में क्लोरीन गैस किस इलेक्ट्रोड पर मुक्त होती है? / In the chlor-alkali process, at which electrode is chlorine gas liberated?",
+   "options": [
+    "कैथोड पर / At the cathode",
+    "एनोड पर / At the anode",
+    "दोनों इलेक्ट्रोड पर / At both electrodes",
+    "किसी भी इलेक्ट्रोड पर नहीं / At neither electrode"
+   ],
+   "answer": 1,
+   "explanation": "ब्राइन के विद्युत अपघटन में ऋणायन Cl⁻ एनोड पर ऑक्सीकृत होकर क्लोरीन गैस बनाता है।\nIn the electrolysis of brine, the negative ion Cl⁻ is oxidised at the anode to form chlorine gas."
+  },
+  {
+   "id": "C10SCI-02-181",
+   "q": "क्लोर-क्षार प्रक्रिया में हाइड्रोजन गैस किस इलेक्ट्रोड पर निकलती है? / In the chlor-alkali process, at which electrode is hydrogen gas released?",
+   "options": [
+    "एनोड पर / At the anode",
+    "बीच के भाग में / In the middle part",
+    "कैथोड पर / At the cathode",
+    "केवल गर्म करने पर / Only on heating"
+   ],
+   "answer": 2,
+   "explanation": "जल के धनायन H⁺ कैथोड पर इलेक्ट्रॉन लेकर हाइड्रोजन गैस बनाते हैं। इसलिए हाइड्रोजन कैथोड पर मुक्त होती है।\nThe H⁺ ions from water take electrons at the cathode and form hydrogen gas. So hydrogen is released at the cathode."
+  },
+  {
+   "id": "C10SCI-02-182",
+   "q": "क्लोर-क्षार प्रक्रिया में NaOH का विलयन किस इलेक्ट्रोड के पास बनता है? / Near which electrode is the NaOH solution formed in the chlor-alkali process?",
+   "options": [
+    "एनोड के पास / Near the anode",
+    "दोनों से समान दूरी पर / At equal distance from both",
+    "कैथोड के पास / Near the cathode",
+    "इलेक्ट्रोड के बाहर केवल नल में / Outside the cell only in the tap"
+   ],
+   "answer": 2,
+   "explanation": "कैथोड के पास Na⁺ और OH⁻ आयन मिलकर NaOH का विलयन बनाते हैं, इसलिए इसका नाम सोडियम हाइड्रॉक्साइड है।\nNear the cathode, Na⁺ and OH⁻ ions form the NaOH solution, which is why it is called sodium hydroxide."
+  },
+  {
+   "id": "C10SCI-02-183",
+   "q": "इस प्रक्रिया को 'क्लोर-क्षार' नाम क्यों दिया गया है? / Why is this process called 'chlor-alkali'?",
+   "options": [
+    "इसमें केवल क्लोरीन बनती है / It produces only chlorine",
+    "इसमें क्लोरीन और क्षार (NaOH) दोनों बनते हैं / It produces both chlorine and an alkali (NaOH)",
+    "इसमें केवल क्षार बनता है / It produces only an alkali",
+    "इसमें क्लोरीन और ऑक्सीजन बनती हैं / It produces chlorine and oxygen"
+   ],
+   "answer": 1,
+   "explanation": "इस प्रक्रिया के दो प्रमुख उत्पादों में क्लोरीन (chlor) और क्षार NaOH (alkali) हैं, इसलिए इसे क्लोर-क्षार प्रक्रिया कहते हैं।\nTwo main products of this process are chlorine (chlor) and the alkali NaOH, so it is called the chlor-alkali process."
+  },
+  {
+   "id": "C10SCI-02-184",
+   "q": "ब्राइन में कौन-से आयन मुख्य रूप से उपस्थित होते हैं? / Which ions are mainly present in brine?",
+   "options": [
+    "K⁺ और Cl⁻ / K⁺ and Cl⁻",
+    "H⁺ और OH⁻ / H⁺ and OH⁻",
+    "Na⁺ और OH⁻ / Na⁺ and OH⁻",
+    "Na⁺ और Cl⁻ / Na⁺ and Cl⁻"
+   ],
+   "answer": 3,
+   "explanation": "ब्राइन NaCl का जलीय विलयन है, इसलिए उसमें Na⁺ और Cl⁻ आयन होते हैं। जल से H⁺ और OH⁻ भी थोड़ी मात्रा में रहते हैं।\nBrine is an aqueous solution of NaCl, so it contains Na⁺ and Cl⁻ ions. Small amounts of H⁺ and OH⁻ from water are also present."
+  },
+  {
+   "id": "C10SCI-02-185",
+   "q": "क्लोर-क्षार प्रक्रिया में बनी क्लोरीन गैस का उपयोग किसमें होता है? / The chlorine gas from the chlor-alkali process is used to make which of the following?",
+   "options": [
+    "साधारण नमक / Common salt",
+    "यूरिया खाद / Urea fertiliser",
+    "पॉलीविनाइल क्लोराइड (PVC) / Polyvinyl chloride (PVC)",
+    "चूना / Lime"
+   ],
+   "answer": 2,
+   "explanation": "क्लोरीन का उपयोग PVC, कीटनाशक, वॉटर ट्रीटमेंट और ब्लीचिंग पाउडर बनाने में होता है।\nChlorine is used to make PVC, pesticides, for water treatment and to make bleaching powder."
+  },
+  {
+   "id": "C10SCI-02-186",
+   "q": "क्लोर-क्षार प्रक्रिया में मिली हाइड्रोजन गैस का मुख्य उपयोग कौन-सा है? / What is the main use of the hydrogen gas obtained in the chlor-alkali process?",
+   "options": [
+    "लिटमस बनाने में / In making litmus",
+    "दूध को दही बनाने में / In turning milk into curd",
+    "पानी को दूधिया करने में / In making water milky",
+    "अमोनिया और खाद बनाने में / In making ammonia and fertilisers"
+   ],
+   "answer": 3,
+   "explanation": "हाइड्रोजन का उपयोग ईंधन के रूप में, अमोनिया (और खाद) बनाने तथा वनस्पति घी बनाने में होता है।\nHydrogen is used as a fuel, to make ammonia (and fertilisers), and to make vanaspati ghee."
+  },
+  {
+   "id": "C10SCI-02-187",
+   "q": "क्लोर-क्षार प्रक्रिया में बनी क्लोरीन गैस का उपयोग पीने के पानी में किस लिए किया जाता है? / Why is the chlorine produced in the chlor-alkali process used in drinking water?",
+   "options": [
+    "पानी का स्वाद मीठा करने के लिए / To make water taste sweet",
+    "पानी का pH 12 करने के लिए / To raise the pH of water to 12",
+    "पानी को कीटाणुरहित (विसंक्रमित) करने के लिए / To disinfect the water",
+    "पानी में लवण बढ़ाने के लिए / To increase the salt in water"
+   ],
+   "answer": 2,
+   "explanation": "क्लोरीन सूक्ष्मजीवों और रोगाणुओं को नष्ट कर देती है, इसलिए पीने के पानी और तरण तालों के पानी को कीटाणुरहित करने में इसका उपयोग होता है।\nChlorine destroys microbes and germs, so it is used to disinfect drinking water and swimming pool water."
+  },
+  {
+   "id": "C10SCI-02-188",
+   "q": "ब्लीचिंग पाउडर का सही रासायनिक सूत्र कौन-सा है? / Which is the correct chemical formula of bleaching powder?",
+   "options": [
+    "CaCl₂ / CaCl₂",
+    "CaCO₃ / CaCO₃",
+    "Ca(OH)₂ / Ca(OH)₂",
+    "Ca(ClO)₂ / Ca(ClO)₂"
+   ],
+   "answer": 3,
+   "explanation": "वर्तमान NCERT में ब्लीचिंग पाउडर को Ca(ClO)₂ लिखा जाता है, हालांकि इसकी वास्तविक संरचना जटिल है। इसे कैल्शियम ऑक्सीक्लोराइड भी कहते हैं।\nCurrent NCERT writes bleaching powder as Ca(ClO)₂, though its actual composition is complex. It is also called calcium oxychloride."
+  },
+  {
+   "id": "C10SCI-02-189",
+   "q": "क्लोरीन की क्रिया से किस पदार्थ से ब्लीचिंग पाउडर बनता है? / Bleaching powder is made by the action of chlorine on which substance?",
+   "options": [
+    "चूना पत्थर (CaCO₃) / Limestone (CaCO₃)",
+    "सामान्य नमक (NaCl) / Common salt (NaCl)",
+    "सूखा बुझा हुआ चूना (Ca(OH)₂) / Dry slaked lime (Ca(OH)₂)",
+    "सोडियम कार्बोनेट (Na₂CO₃) / Sodium carbonate (Na₂CO₃)"
+   ],
+   "answer": 2,
+   "explanation": "ब्लीचिंग पाउडर सूखे बुझे हुए चूने पर क्लोरीन की क्रिया से बनता है: 2Ca(OH)₂ + 2Cl₂ → Ca(ClO)₂ + CaCl₂ + 2H₂O।\nBleaching powder is made by the action of chlorine on dry slaked lime: 2Ca(OH)₂ + 2Cl₂ → Ca(ClO)₂ + CaCl₂ + 2H₂O."
+  },
+  {
+   "id": "C10SCI-02-190",
+   "q": "2Ca(OH)₂ + 2Cl₂ → Ca(ClO)₂ + CaCl₂ + 2H₂O अभिक्रिया में ब्लीचिंग पाउडर और जल के साथ कौन-सा पदार्थ बनता है? / In the reaction 2Ca(OH)₂ + 2Cl₂ → Ca(ClO)₂ + CaCl₂ + 2H₂O, which substance is formed along with bleaching powder and water?",
+   "options": [
+    "कैल्शियम ऑक्साइड / Calcium oxide",
+    "सोडियम क्लोराइड / Sodium chloride",
+    "कैल्शियम क्लोराइड / Calcium chloride",
+    "हाइड्रोजन क्लोराइड / Hydrogen chloride"
+   ],
+   "answer": 2,
+   "explanation": "क्लोरीन सूखे बुझे हुए चूने से अभिक्रिया करके ब्लीचिंग पाउडर, कैल्शियम क्लोराइड और जल देता है: 2Ca(OH)₂ + 2Cl₂ → Ca(ClO)₂ + CaCl₂ + 2H₂O।\nChlorine reacts with dry slaked lime to give bleaching powder, calcium chloride and water: 2Ca(OH)₂ + 2Cl₂ → Ca(ClO)₂ + CaCl₂ + 2H₂O."
+  },
+  {
+   "id": "C10SCI-02-191",
+   "q": "ब्लीचिंग पाउडर का उपयोग निम्नलिखित में से किसके लिए होता है? / Bleaching powder is used for which of the following?",
+   "options": [
+    "रुई, सन और लकड़ी के लुगदी को विरंजित करने के लिए / Bleaching cotton, linen and wood pulp",
+    "ईंधन के रूप में खाना पकाने के लिए / Cooking food as a fuel",
+    "PVC बनाने के लिए / Making PVC",
+    "खाद के रूप में फसलों के लिए / As a fertiliser for crops"
+   ],
+   "answer": 0,
+   "explanation": "ब्लीचिंग पाउडर का उपयोग कपड़ा उद्योग में रुई और सन को, तथा कागज उद्योग में लकड़ी की लुगदी को विरंजित करने में होता है।\nBleaching powder is used in the textile industry to bleach cotton and linen and in the paper industry to bleach wood pulp."
+  },
+  {
+   "id": "C10SCI-02-192",
+   "q": "बेकिंग सोडा का सही सूत्र कौन-सा है? / Which is the correct formula of baking soda?",
+   "options": [
+    "Na₂CO₃ / Na₂CO₃",
+    "NaCl / NaCl",
+    "NaHCO₃ / NaHCO₃",
+    "NaOH / NaOH"
+   ],
+   "answer": 2,
+   "explanation": "बेकिंग सोडा सोडियम हाइड्रोजनकार्बोनेट है, जिसका सूत्र NaHCO₃ है। Na₂CO₃ सोडियम कार्बोनेट है।\nBaking soda is sodium hydrogencarbonate, with the formula NaHCO₃. Na₂CO₃ is sodium carbonate."
+  },
+  {
+   "id": "C10SCI-02-193",
+   "q": "बेकिंग सोडा का रासायनिक नाम क्या है? / What is the chemical name of baking soda?",
+   "options": [
+    "सोडियम कार्बोनेट / Sodium carbonate",
+    "सोडियम क्लोराइड / Sodium chloride",
+    "सोडियम हाइड्रोजनकार्बोनेट / Sodium hydrogencarbonate",
+    "सोडियम सल्फेट / Sodium sulphate"
+   ],
+   "answer": 2,
+   "explanation": "NaHCO₃ का रासायनिक नाम सोडियम हाइड्रोजनकार्बोनेट (सोडियम बाइकार्बोनेट) है।\nThe chemical name of NaHCO₃ is sodium hydrogencarbonate (sodium bicarbonate)."
+  },
+  {
+   "id": "C10SCI-02-194",
+   "q": "NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + X अभिक्रिया में X कौन-सा पदार्थ है? / In the reaction NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + X, which substance is X?",
+   "options": [
+    "Na₂CO₃ / Na₂CO₃",
+    "NaHCO₃ / NaHCO₃",
+    "NaOH / NaOH",
+    "HCl / HCl"
+   ],
+   "answer": 1,
+   "explanation": "इस अभिक्रिया में बेकिंग सोडा (NaHCO₃) बनता है और साथ में अमोनियम क्लोराइड (NH₄Cl) मिलता है।\nIn this reaction, baking soda (NaHCO₃) is formed along with ammonium chloride (NH₄Cl)."
+  },
+  {
+   "id": "C10SCI-02-195",
+   "q": "बेकिंग सोडा के विलयन की प्रकृति कैसी होती है? / What is the nature of a baking soda solution?",
+   "options": [
+    "प्रबल अम्लीय / Strongly acidic",
+    "दुर्बल क्षारीय / Weakly basic",
+    "प्रबल क्षारीय / Strongly basic",
+    "उदासीन / Neutral"
+   ],
+   "answer": 1,
+   "explanation": "बेकिंग सोडा (NaHCO₃) एक दुर्बल क्षारक है। इसका विलयन हल्का क्षारीय होता है, इसलिए यह लाल लिटमस को नीला करता है।\nBaking soda (NaHCO₃) is a mild base. Its solution is weakly basic, so it turns red litmus blue."
+  },
+  {
+   "id": "C10SCI-02-196",
+   "q": "केक और पकौड़े में बेकिंग सोडा डालने से वे फूले और मुलायम क्यों हो जाते हैं? / Why do cakes and pakoras become soft and spongy when baking soda is added?",
+   "options": [
+    "उससे ऑक्सीजन गैस बनती है / It forms oxygen gas",
+    "उससे CO₂ गैस बनती है जो आटे में छिद्र बनाती है / It forms CO₂ gas, which makes holes in the dough",
+    "उससे आटा पानी सोख लेता है / It makes the dough absorb water",
+    "उससे आटे का pH 1 हो जाता है / It lowers the pH of the dough to 1"
+   ],
+   "answer": 1,
+   "explanation": "बेकिंग सोडा अम्ल (जैसे दही या टार्टरिक अम्ल) के साथ अभिक्रिया करके CO₂ गैस देता है। गैस के बुलबुले आटे में छिद्र बनाते हैं, जिससे केक हल्का और मुलायम बनता है।\nBaking soda reacts with an acid (such as curd or tartaric acid) to give CO₂ gas. The gas bubbles make holes in the dough, so the cake becomes light and soft."
+  },
+  {
+   "id": "C10SCI-02-197",
+   "q": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ अभिक्रिया में बेकिंग सोडा को गर्म करने पर कौन-सा लवण बनता है? / In 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, which salt is formed when baking soda is heated?",
+   "options": [
+    "सोडियम क्लोराइड / Sodium chloride",
+    "सोडियम हाइड्रॉक्साइड / Sodium hydroxide",
+    "सोडियम कार्बोनेट / Sodium carbonate",
+    "कैल्शियम कार्बोनेट / Calcium carbonate"
+   ],
+   "answer": 2,
+   "explanation": "बेकिंग सोडा को गर्म करने पर वह सोडियम कार्बोनेट (Na₂CO₃), जल और कार्बन डाइऑक्साइड में बदल जाता है।\nOn heating, baking soda changes into sodium carbonate (Na₂CO₃), water and carbon dioxide."
+  },
+  {
+   "id": "C10SCI-02-198",
+   "q": "बेकिंग पाउडर में बेकिंग सोडा के साथ कौन-सा पदार्थ मिलाया जाता है? / Which substance is mixed with baking soda to make baking powder?",
+   "options": [
+    "सल्फ्यूरिक अम्ल / Sulphuric acid",
+    "टार्टरिक अम्ल / Tartaric acid",
+    "सोडियम क्लोराइड / Sodium chloride",
+    "बुझा हुआ चूना / Slaked lime"
+   ],
+   "answer": 1,
+   "explanation": "बेकिंग पाउडर में बेकिंग सोडा और एक दुर्बल खाद्य अम्ल, टार्टरिक अम्ल, मिलाया जाता है। यह अम्ल बेकिंग सोडा से अभिक्रिया करके CO₂ गैस देता है।\nBaking powder contains baking soda mixed with a mild edible acid, tartaric acid. This acid reacts with baking soda to give CO₂ gas."
+  },
+  {
+   "id": "C10SCI-02-199",
+   "q": "सोडा-अम्ल अग्निशामक यंत्र में आग बुझाने वाली कौन-सी गैस बनती है? / Which gas is produced to put out fire in a soda-acid fire extinguisher?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "हाइड्रोजन / Hydrogen",
+    "नाइट्रोजन / Nitrogen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide"
+   ],
+   "answer": 3,
+   "explanation": "अग्निशामक यंत्र में बेकिंग सोडा और अम्ल की अभिक्रिया से CO₂ गैस बनती है। यह ऑक्सीजन को हटाकर आग बुझाती है।\nIn a fire extinguisher, baking soda and an acid react to give CO₂ gas. It cuts off oxygen and puts out the fire."
+  },
+  {
+   "id": "C10SCI-02-200",
+   "q": "अम्लता की दवा के रूप में बेकिंग सोडा कैसे काम करता है? / How does baking soda work as an antacid?",
+   "options": [
+    "यह पेट के अतिरिक्त HCl को उदासीन करता है / It neutralises the excess HCl in the stomach",
+    "यह पेट में HCl बढ़ाता है / It increases HCl in the stomach",
+    "यह भोजन को क्षारीय बनाता है / It makes the food basic",
+    "यह पेट को ठंडा करता है / It cools the stomach"
+   ],
+   "answer": 0,
+   "explanation": "बेकिंग सोडा एक दुर्बल क्षारक है। यह पेट में अतिरिक्त HCl को उदासीन करके अम्लता से राहत देता है, परंतु अधिक मात्रा में लेने से पेट में CO₂ बनती है।\nBaking soda is a mild base. It neutralises excess HCl in the stomach and gives relief from acidity, but too much of it forms CO₂ in the stomach."
+  },
+  {
+   "id": "C10SCI-02-201",
+   "q": "निम्नलिखित में से किस उद्देश्य के लिए सामान्य नमक का उपयोग नहीं होता? / Common salt is not used for which of the following purposes?",
+   "options": [
+    "भोजन को परिरक्षित करने में / Preserving food",
+    "NaOH बनाने में / Making NaOH",
+    "अम्लता की दवा के रूप में / As an antacid",
+    "बेकिंग सोडा बनाने में / Making baking soda"
+   ],
+   "answer": 2,
+   "explanation": "सामान्य नमक (NaCl) भोजन परिरक्षण, NaOH, क्लोरीन, बेकिंग सोडा और धोने के सोडे के निर्माण में उपयोग होता है। यह अम्लता की दवा नहीं है; NaCl उदासीन है।\nCommon salt (NaCl) is used to preserve food and to make NaOH, chlorine, baking soda and washing soda. It is not an antacid; NaCl is neutral."
+  },
+  {
+   "id": "C10SCI-02-202",
+   "q": "ब्लीचिंग पाउडर का उपयोग पीने के पानी में किस कारण किया जाता है? / Why is bleaching powder used in drinking water?",
+   "options": [
+    "पानी का रंग हरा करने के लिए / To make the water green",
+    "पानी की कठोरता बढ़ाने के लिए / To increase the hardness of water",
+    "पानी को अम्लीय बनाने के लिए / To make the water acidic",
+    "पानी को कीटाणुरहित करने के लिए / To disinfect the water"
+   ],
+   "answer": 3,
+   "explanation": "ब्लीचिंग पाउडर क्लोरीन देकर पानी के रोगाणुओं और सूक्ष्मजीवों को नष्ट करता है, इसलिए पीने के पानी के विसंक्रमण में इसका उपयोग होता है।\nBleaching powder gives chlorine, which destroys germs and microbes in water, so it is used to disinfect drinking water."
+  },
+  {
+   "id": "C10SCI-02-203",
+   "q": "ब्लीचिंग पाउडर का उपयोग रासायनिक उद्योगों में किस रूप में किया जाता है? / Bleaching powder is used in chemical industries as what?",
+   "options": [
+    "अवक्षेपक / A precipitating agent",
+    "ऑक्सीकारक / An oxidising agent",
+    "ईंधन / A fuel",
+    "उत्प्रेरक / A catalyst"
+   ],
+   "answer": 1,
+   "explanation": "ब्लीचिंग पाउडर का उपयोग कपड़ा और कागज उद्योग में विरंजन के लिए तथा अनेक रासायनिक उद्योगों में ऑक्सीकारक के रूप में होता है।\nBleaching powder is used for bleaching in the textile and paper industries and as an oxidising agent in many chemical industries."
+  },
+  {
+   "id": "C10SCI-02-204",
+   "q": "समुद्र के जल से सामान्य नमक किस विधि से प्राप्त किया जाता है? / By which method is common salt obtained from sea water?",
+   "options": [
+    "विद्युत अपघटन द्वारा / By electrolysis",
+    "केवल छानने द्वारा / By filtration only",
+    "जमाने द्वारा / By freezing",
+    "निस्तारण (evaporation) द्वारा / By evaporation"
+   ],
+   "answer": 3,
+   "explanation": "समुद्र के जल को उथले कुंडों में रखकर सूर्य की गर्मी से जल वाष्पित किया जाता है। बचे हुए ठोस को शुद्ध करके सामान्य नमक प्राप्त होता है।\nSea water is kept in shallow ponds and the water is evaporated by the heat of the sun. The remaining solid is purified to get common salt."
+  },
+  {
+   "id": "C10SCI-02-205",
+   "q": "निम्नलिखित में से कौन-सा युग्म सही मेल खाता है? / Which of the following pairs is correctly matched?",
+   "options": [
+    "बेकिंग सोडा – Na₂CO₃ / Baking soda – Na₂CO₃",
+    "ब्लीचिंग पाउडर – Ca(ClO)₂ / Bleaching powder – Ca(ClO)₂",
+    "धोने का सोडा – NaHCO₃ / Washing soda – NaHCO₃",
+    "सामान्य नमक – Na₂SO₄ / Common salt – Na₂SO₄"
+   ],
+   "answer": 1,
+   "explanation": "ब्लीचिंग पाउडर को Ca(ClO)₂ लिखा जाता है। बेकिंग सोडा NaHCO₃, धोने का सोडा Na₂CO₃·10H₂O और सामान्य नमक NaCl है।\nBleaching powder is written as Ca(ClO)₂. Baking soda is NaHCO₃, washing soda is Na₂CO₃·10H₂O and common salt is NaCl."
+  },
+  {
+   "id": "C10SCI-02-206",
+   "q": "धोने के सोडा (वॉशिंग सोडा) का सही सूत्र कौन-सा है? / Which is the correct formula of washing soda?",
+   "options": [
+    "NaCl / NaCl",
+    "NaHCO₃ / NaHCO₃",
+    "Na₂CO₃ / Na₂CO₃",
+    "Na₂CO₃·10H₂O / Na₂CO₃·10H₂O"
+   ],
+   "answer": 3,
+   "explanation": "धोने का सोडा सोडियम कार्बोनेट डेकाहाइड्रेट है, जिसका सूत्र Na₂CO₃·10H₂O है। इसमें 10 जल के अणु क्रिस्टल में जुड़े होते हैं।\nWashing soda is sodium carbonate decahydrate, with the formula Na₂CO₃·10H₂O. It has 10 water molecules attached in the crystal."
+  },
+  {
+   "id": "C10SCI-02-207",
+   "q": "धोने के सोडा का रासायनिक नाम क्या है? / What is the chemical name of washing soda?",
+   "options": [
+    "सोडियम कार्बोनेट डेकाहाइड्रेट / Sodium carbonate decahydrate",
+    "सोडियम हाइड्रोजनकार्बोनेट / Sodium hydrogencarbonate",
+    "सोडियम क्लोराइड / Sodium chloride",
+    "सोडियम सल्फेट / Sodium sulphate"
+   ],
+   "answer": 0,
+   "explanation": "Na₂CO₃·10H₂O का रासायनिक नाम सोडियम कार्बोनेट डेकाहाइड्रेट है, क्योंकि इसके एक सूत्र इकाई में 10 जल के अणु हैं।\nThe chemical name of Na₂CO₃·10H₂O is sodium carbonate decahydrate, because each formula unit has 10 water molecules."
+  },
+  {
+   "id": "C10SCI-02-208",
+   "q": "बेकिंग सोडा से धोने का सोडा कैसे प्राप्त किया जाता है? / How is washing soda obtained from baking soda?",
+   "options": [
+    "बेकिंग सोडा का विद्युत अपघटन करके / By electrolysis of baking soda",
+    "बेकिंग सोडा को गर्म करके, फिर उसके जलीय विलयन से क्रिस्टलीकृत करके / By heating baking soda and then crystallising it from its aqueous solution",
+    "बेकिंग सोडा में HCl मिलाकर / By adding HCl to baking soda",
+    "बेकिंग सोडा को केवल ठंडा करके / By only cooling baking soda"
+   ],
+   "answer": 1,
+   "explanation": "बेकिंग सोडा (NaHCO₃) को गर्म करने पर Na₂CO₃ बनता है। इस Na₂CO₃ को जल में घोलकर क्रिस्टलीकृत करने पर धोने के सोडा के क्रिस्टल (Na₂CO₃·10H₂O) मिलते हैं।\nHeating baking soda (NaHCO₃) gives Na₂CO₃. When this Na₂CO₃ is dissolved in water and crystallised, washing soda crystals (Na₂CO₃·10H₂O) are obtained."
+  },
+  {
+   "id": "C10SCI-02-209",
+   "q": "पानी की स्थायी कठोरता दूर करने के लिए किसका उपयोग होता है? / Which substance is used to remove the permanent hardness of water?",
+   "options": [
+    "साधारण नमक / Common salt",
+    "बेकिंग सोडा / Baking soda",
+    "ब्लीचिंग पाउडर / Bleaching powder",
+    "धोने का सोडा / Washing soda"
+   ],
+   "answer": 3,
+   "explanation": "धोने का सोडा (Na₂CO₃·10H₂O) पानी की स्थायी कठोरता के लिए जिम्मेदार कैल्शियम और मैग्नीशियम के लवणों को अघुलनशील कार्बोनेट में बदल देता है।\nWashing soda (Na₂CO₃·10H₂O) changes the calcium and magnesium salts that cause permanent hardness into insoluble carbonates."
+  },
+  {
+   "id": "C10SCI-02-210",
+   "q": "धोने के सोडा का उपयोग मुख्यतः किन उद्योगों में कच्चे माल के रूप में होता है? / Washing soda is used as a raw material mainly in which industries?",
+   "options": [
+    "केवल वायुयान निर्माण उद्योग / Only the aircraft manufacturing industry",
+    "केवल खाद्य परिरक्षण उद्योग / Only the food preservation industry",
+    "केवल विद्युत उत्पादन उद्योग / Only the power generation industry",
+    "काँच, साबुन, कागज और वस्त्र उद्योग / Glass, soap, paper and textile industries"
+   ],
+   "answer": 3,
+   "explanation": "धोने का सोडा काँच, साबुन, कागज और वस्त्र उद्योग में तथा पानी की स्थायी कठोरता दूर करने में उपयोग होता है।\nWashing soda is used in the glass, soap, paper and textile industries and to remove the permanent hardness of water."
+  },
+  {
+   "id": "C10SCI-02-211",
+   "q": "धोने के सोडा के क्रिस्टलों को सूखी वायु में खुला छोड़ दिया जाए, तो वे सफेद पाउडर क्यों बन जाते हैं? / Why do washing soda crystals turn into a white powder when left open in dry air?",
+   "options": [
+    "वे CO₂ त्याग देते हैं / They give off CO₂",
+    "वे ऑक्सीजन सोख लेते हैं / They absorb oxygen",
+    "वे जल के अणु (क्रिस्टलीकरण का जल) त्याग देते हैं / They lose their water molecules (water of crystallisation)",
+    "वे नमी सोखकर पिघल जाते हैं / They absorb moisture and melt"
+   ],
+   "answer": 2,
+   "explanation": "धोने के सोडा में 10 जल के अणु क्रिस्टल का भाग होते हैं। सूखी वायु में ये धीरे-धीरे वाष्पित हो जाते हैं और सफेद निर्जल Na₂CO₃ या उसका पाउडर बच जाता है।\nIn washing soda, 10 water molecules are part of the crystal. In dry air they slowly evaporate, leaving white anhydrous Na₂CO₃ or its powder."
+  },
+  {
+   "id": "C10SCI-02-212",
+   "q": "क्रिस्टलीकरण का जल (water of crystallisation) क्या है? / What is water of crystallisation?",
+   "options": [
+    "किसी लवण के एक सूत्र इकाई में उपस्थित जल के निश्चित अणु / The fixed number of water molecules present in one formula unit of a salt",
+    "लवण में मिलाया गया अतिरिक्त पानी / Extra water added to a salt",
+    "वह जल जो लवण को गलाने के लिए गर्म किया जाता है / Water boiled to melt a salt",
+    "वर्षा के जल से लवण में आया पानी / Water that enters a salt from rain"
+   ],
+   "answer": 0,
+   "explanation": "कई लवणों के क्रिस्टल में जल के निश्चित अणु उनके सूत्र इकाई के साथ जुड़े रहते हैं। इसे क्रिस्टलीकरण का जल कहते हैं, जैसे CuSO₄·5H₂O में 5 अणु।\nIn many salt crystals, a fixed number of water molecules stay attached to each formula unit. This is called water of crystallisation, for example 5 molecules in CuSO₄·5H₂O."
+  },
+  {
+   "id": "C10SCI-02-213",
+   "q": "CuSO₄·5H₂O में क्रिस्टलीकरण के जल के कितने अणु होते हैं? / How many molecules of water of crystallisation are present in CuSO₄·5H₂O?",
+   "options": [
+    "2 / 2",
+    "3 / 3",
+    "10 / 10",
+    "5 / 5"
+   ],
+   "answer": 3,
+   "explanation": "CuSO₄·5H₂O के सूत्र में 5 जल के अणु दिखाए गए हैं, इसलिए इसमें 5 अणु क्रिस्टलीकरण का जल होता है।\nThe formula CuSO₄·5H₂O shows 5 water molecules, so it has 5 molecules of water of crystallisation."
+  },
+  {
+   "id": "C10SCI-02-214",
+   "q": "कॉपर सल्फेट के पेंटाहाइड्रेट (CuSO₄·5H₂O) का रंग क्या होता है? / What is the colour of copper sulphate pentahydrate (CuSO₄·5H₂O)?",
+   "options": [
+    "हरा / Green",
+    "सफेद / White",
+    "नीला / Blue",
+    "लाल / Red"
+   ],
+   "answer": 2,
+   "explanation": "CuSO₄·5H₂O नीला रंग का क्रिस्टलीय लवण है, जिसे नीला थोथा या ब्लू विट्रियल कहते हैं।\nCuSO₄·5H₂O is a blue crystalline salt, called blue vitriol."
+  },
+  {
+   "id": "C10SCI-02-215",
+   "q": "निर्जल कॉपर सल्फेट (CuSO₄) का रंग क्या होता है? / What is the colour of anhydrous copper sulphate (CuSO₄)?",
+   "options": [
+    "नीला / Blue",
+    "सफेद / White",
+    "हरा / Green",
+    "पीला / Yellow"
+   ],
+   "answer": 1,
+   "explanation": "बिना जल वाला निर्जल CuSO₄ सफेद रंग का होता है। जल मिलाने पर वह फिर नीला हो जाता है।\nAnhydrous CuSO₄, without water, is white. It turns blue again when water is added."
+  },
+  {
+   "id": "C10SCI-02-216",
+   "q": "नीले कॉपर सल्फेट क्रिस्टल (CuSO₄·5H₂O) को गर्म करने पर क्या होता है? / What happens when blue copper sulphate crystals (CuSO₄·5H₂O) are heated?",
+   "options": [
+    "वे पिघलकर नीले रहते हैं / They melt and stay blue",
+    "वे हरे हो जाते हैं और ऑक्सीजन निकलती है / They turn green and oxygen is given off",
+    "वे सफेद हो जाते हैं और जल की वाष्प निकलती है / They turn white and water vapour is given off",
+    "वे काली हो जाती हैं और CO₂ निकलती है / They turn black and CO₂ is given off"
+   ],
+   "answer": 2,
+   "explanation": "गर्म करने पर CuSO₄·5H₂O अपने 5 जल के अणु त्यागकर सफेद निर्जल CuSO₄ बन जाता है: CuSO₄·5H₂O → CuSO₄ + 5H₂O।\nOn heating, CuSO₄·5H₂O loses its 5 water molecules and becomes white anhydrous CuSO₄: CuSO₄·5H₂O → CuSO₄ + 5H₂O."
+  },
+  {
+   "id": "C10SCI-02-217",
+   "q": "सफेद निर्जल CuSO₄ पर कुछ बूँदें जल की डालने से वह क्यों नीला हो जाता है? / Why does white anhydrous CuSO₄ turn blue when a few drops of water are added?",
+   "options": [
+    "वह पुनः CuSO₄·5H₂O बना लेता है, जिसमें क्रिस्टलीकरण का जल होता है / It forms CuSO₄·5H₂O again, which has water of crystallisation",
+    "वह ऑक्सीजन सोख लेता है / It absorbs oxygen",
+    "वह क्षारक बन जाता है / It becomes a base",
+    "वह जल में घुलकर रंगहीन हो जाता है / It dissolves in water and becomes colourless"
+   ],
+   "answer": 0,
+   "explanation": "निर्जल CuSO₄ जल सोखकर फिर CuSO₄·5H₂O बन जाता है। क्रिस्टलीकरण के जल के कारण उसका नीला रंग लौट आता है।\nAnhydrous CuSO₄ absorbs water and forms CuSO₄·5H₂O again. The water of crystallisation brings back its blue colour."
+  },
+  {
+   "id": "C10SCI-02-218",
+   "q": "CuSO₄·5H₂O को सामान्यतः किस नाम से जाना जाता है? / By what common name is CuSO₄·5H₂O known?",
+   "options": [
+    "धोने का सोडा / Washing soda",
+    "नीला थोथा (ब्लू विट्रियल) / Blue vitriol",
+    "बेकिंग सोडा / Baking soda",
+    "बुझा हुआ चूना / Slaked lime"
+   ],
+   "answer": 1,
+   "explanation": "नीले रंग के CuSO₄·5H₂O क्रिस्टल को नीला थोथा या ब्लू विट्रियल कहते हैं।\nThe blue crystals of CuSO₄·5H₂O are called blue vitriol."
+  },
+  {
+   "id": "C10SCI-02-219",
+   "q": "एक छात्र नीले रंग के किसी क्रिस्टलीय लवण को सूखी परखनली में गर्म करता है। लवण सफेद हो जाता है और परखनली के मुँह के पास जल की बूँदें दिखाई देती हैं। लवण क्या है? / A student heats a blue crystalline salt in a dry test tube. The salt turns white and water droplets appear near the mouth of the tube. What is the salt?",
+   "options": [
+    "NaCl / NaCl",
+    "CuSO₄·5H₂O / CuSO₄·5H₂O",
+    "CaCO₃ / CaCO₃",
+    "CuO / CuO"
+   ],
+   "answer": 1,
+   "explanation": "नीला CuSO₄·5H₂O गर्म करने पर क्रिस्टलीकरण का जल त्यागकर सफेद निर्जल CuSO₄ बन जाता है, इसलिए निकले जल की बूँदें दिखती हैं।\nBlue CuSO₄·5H₂O loses its water of crystallisation on heating and becomes white anhydrous CuSO₄, so droplets of released water are seen."
+  },
+  {
+   "id": "C10SCI-02-220",
+   "q": "जिप्सम का सही सूत्र कौन-सा है? / Which is the correct formula of gypsum?",
+   "options": [
+    "CaSO₄·½H₂O / CaSO₄·½H₂O",
+    "CaSO₄·2H₂O / CaSO₄·2H₂O",
+    "CaSO₄ / CaSO₄",
+    "Ca(OH)₂ / Ca(OH)₂"
+   ],
+   "answer": 1,
+   "explanation": "जिप्सम कैल्शियम सल्फेट डाइहाइड्रेट है, जिसका सूत्र CaSO₄·2H₂O है। इसमें 2 जल के अणु क्रिस्टलीकरण का जल होते हैं।\nGypsum is calcium sulphate dihydrate, with the formula CaSO₄·2H₂O. It has 2 water molecules of crystallisation."
+  },
+  {
+   "id": "C10SCI-02-221",
+   "q": "जिप्सम (CaSO₄·2H₂O) में क्रिस्टलीकरण के जल के कितने अणु होते हैं? / How many molecules of water of crystallisation are present in gypsum (CaSO₄·2H₂O)?",
+   "options": [
+    "2 / 2",
+    "1 / 1",
+    "5 / 5",
+    "10 / 10"
+   ],
+   "answer": 0,
+   "explanation": "जिप्सम के सूत्र CaSO₄·2H₂O में 2 जल के अणु होते हैं, इसलिए इसमें 2 अणु क्रिस्टलीकरण का जल होता है।\nThe formula of gypsum, CaSO₄·2H₂O, contains 2 water molecules, so it has 2 molecules of water of crystallisation."
+  },
+  {
+   "id": "C10SCI-02-222",
+   "q": "प्लास्टर ऑफ पेरिस (POP) का सही सूत्र कौन-सा है? / Which is the correct formula of plaster of Paris (POP)?",
+   "options": [
+    "CaSO₄·2H₂O / CaSO₄·2H₂O",
+    "CaSO₄ / CaSO₄",
+    "CaSO₄·½H₂O / CaSO₄·½H₂O",
+    "CaCO₃·½H₂O / CaCO₃·½H₂O"
+   ],
+   "answer": 2,
+   "explanation": "प्लास्टर ऑफ पेरिस कैल्शियम सल्फेट हेमीहाइड्रेट है, जिसका सूत्र CaSO₄·½H₂O है। इसमें प्रति सूत्र इकाई आधा जल अणु होता है।\nPlaster of Paris is calcium sulphate hemihydrate, with the formula CaSO₄·½H₂O. It has half a water molecule per formula unit."
+  },
+  {
+   "id": "C10SCI-02-223",
+   "q": "प्लास्टर ऑफ पेरिस का रासायनिक नाम क्या है? / What is the chemical name of plaster of Paris?",
+   "options": [
+    "कैल्शियम सल्फेट डाइहाइड्रेट / Calcium sulphate dihydrate",
+    "कैल्शियम कार्बोनेट / Calcium carbonate",
+    "कैल्शियम सल्फेट हेमीहाइड्रेट / Calcium sulphate hemihydrate",
+    "कैल्शियम ऑक्साइड / Calcium oxide"
+   ],
+   "answer": 2,
+   "explanation": "CaSO₄·½H₂O का रासायनिक नाम कैल्शियम सल्फेट हेमीहाइड्रेट है, क्योंकि इसमें प्रति CaSO₄ आधा जल अणु होता है।\nThe chemical name of CaSO₄·½H₂O is calcium sulphate hemihydrate, because it has half a water molecule per CaSO₄."
+  },
+  {
+   "id": "C10SCI-02-224",
+   "q": "जिप्सम को किस ताप पर गर्म करने से प्लास्टर ऑफ पेरिस बनता है? / At what temperature is gypsum heated to make plaster of Paris?",
+   "options": [
+    "273 K / 273 K",
+    "573 K / 573 K",
+    "373 K / 373 K",
+    "773 K / 773 K"
+   ],
+   "answer": 2,
+   "explanation": "जिप्सम को 373 K (लगभग 100°C) पर सावधानी से गर्म करने पर वह अपने जल का भाग त्यागकर प्लास्टर ऑफ पेरिस बनाता है: CaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O।\nWhen gypsum is heated carefully at 373 K (about 100°C), it loses part of its water and forms plaster of Paris: CaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O."
+  },
+  {
+   "id": "C10SCI-02-225",
+   "q": "प्लास्टर ऑफ पेरिस को जल में मिलाने पर वह किसमें बदल जाता है? / When plaster of Paris is mixed with water, what does it change into?",
+   "options": [
+    "ब्लीचिंग पाउडर / Bleaching powder",
+    "बुझा हुआ चूना / Slaked lime",
+    "जिप्सम / Gypsum",
+    "धोने का सोडा / Washing soda"
+   ],
+   "answer": 2,
+   "explanation": "POP जल के साथ अभिक्रिया करके जिप्सम (CaSO₄·2H₂O) बनाता है, जो कठोर ठोस के रूप में जम जाता है: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O।\nPOP reacts with water to form gypsum (CaSO₄·2H₂O), which sets as a hard solid: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O."
+  },
+  {
+   "id": "C10SCI-02-226",
+   "q": "प्लास्टर ऑफ पेरिस को नमी-रोधी पात्र में क्यों रखा जाता है? / Why is plaster of Paris kept in a moisture-proof container?",
+   "options": [
+    "क्योंकि वह वायु से अभिक्रिया करके जल बनाता है / Because it reacts with air to form water",
+    "क्योंकि वह नमी सोखकर जल्दी जम जाता है और बेकार हो जाता है / Because it absorbs moisture, sets early and becomes useless",
+    "क्योंकि वह प्रकाश से नष्ट हो जाता है / Because it is destroyed by light",
+    "क्योंकि वह वायु में CO₂ सोख लेता है / Because it absorbs CO₂ from air"
+   ],
+   "answer": 1,
+   "explanation": "POP नमी के संपर्क में आते ही जिप्सम बनकर कठोर होने लगता है। इसलिए उसे नमी से बचाने के लिए वायुरोधी या नमी-रोधी पात्र में रखा जाता है।\nOn contact with moisture, POP starts turning into gypsum and hardens. So it is kept in an air-tight or moisture-proof container."
+  },
+  {
+   "id": "C10SCI-02-227",
+   "q": "प्लास्टर ऑफ पेरिस का मुख्य उपयोग किनमें होता है? / What is the main use of plaster of Paris?",
+   "options": [
+    "पीने के पानी को विसंक्रमित करने में / Disinfecting drinking water",
+    "पानी की कठोरता दूर करने में / Removing water hardness",
+    "टूटी हड्डी के जोड़ पर प्लास्टर ढालने में / Putting a plaster cast on a fractured bone",
+    "कपड़े को विरंजित करने में / Bleaching cloth"
+   ],
+   "answer": 2,
+   "explanation": "POP जल के साथ जल्दी जमकर कठोर हो जाता है, इसलिए इसका उपयोग हड्डी के फ्रैक्चर पर प्लास्टर, सजावटी साँचे, मूर्तियाँ और छत बनाने में होता है।\nPOP sets hard quickly with water, so it is used for plaster casts on fractured bones, decorative moulds, statues and false ceilings."
+  },
+  {
+   "id": "C10SCI-02-228",
+   "q": "निम्नलिखित में से किस यौगिक में क्रिस्टलीकरण के जल के सबसे अधिक अणु होते हैं? / Which of the following compounds has the maximum number of water molecules of crystallisation?",
+   "options": [
+    "प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) / Plaster of Paris (CaSO₄·½H₂O)",
+    "नीला थोथा (CuSO₄·5H₂O) / Blue vitriol (CuSO₄·5H₂O)",
+    "जिप्सम (CaSO₄·2H₂O) / Gypsum (CaSO₄·2H₂O)",
+    "धोने का सोडा (Na₂CO₃·10H₂O) / Washing soda (Na₂CO₃·10H₂O)"
+   ],
+   "answer": 3,
+   "explanation": "धोने के सोडा में 10, नीले थोथे में 5, जिप्सम में 2 और POP में ½ जल अणु प्रति सूत्र इकाई होते हैं। इसलिए धोने के सोडा में सबसे अधिक हैं।\nWashing soda has 10, blue vitriol has 5, gypsum has 2 and POP has ½ water molecules per formula unit. So washing soda has the most."
+  },
+  {
+   "id": "C10SCI-02-229",
+   "q": "अम्ल वर्षा से संगमरमर (CaCO₃) की मूर्तियाँ और इमारतें क्यों खराब होती हैं? / Why are marble (CaCO₃) statues and buildings damaged by acid rain?",
+   "options": [
+    "अम्ल वर्षा से CaCO₃ का रंग बढ़ जाता है / Acid rain increases the colour of CaCO₃",
+    "अम्ल वर्षा में उपस्थित क्षारक CaCO₃ को जला देते हैं / Bases in acid rain burn CaCO₃",
+    "अम्ल वर्षा से CaCO₃ वाष्पित हो जाता है / CaCO₃ evaporates in acid rain",
+    "अम्ल वर्षा में उपस्थित अम्ल CaCO₃ से अभिक्रिया करके उसे घोल देते हैं / Acids in acid rain react with CaCO₃ and dissolve it"
+   ],
+   "answer": 3,
+   "explanation": "अम्ल वर्षा में सल्फ्यूरिक और नाइट्रिक अम्ल जैसे अम्ल होते हैं। ये संगमरमर के CaCO₃ से अभिक्रिया करके उसे घुलनशील लवण में बदल देते हैं, जिससे मूर्तियाँ और इमारतें क्षतिग्रस्त होती हैं।\nAcid rain contains acids such as sulphuric and nitric acid. They react with CaCO₃ in marble and change it into soluble salts, which damages statues and buildings."
+  },
+  {
+   "id": "C10SCI-02-230",
+   "q": "किस युग्म में लवण और उसका सामान्य नाम सही दिया गया है? / In which pair is the salt and its common name given correctly?",
+   "options": [
+    "CaSO₄·½H₂O – जिप्सम / CaSO₄·½H₂O – Gypsum",
+    "CaSO₄·2H₂O – प्लास्टर ऑफ पेरिस / CaSO₄·2H₂O – Plaster of Paris",
+    "CuSO₄·5H₂O – नीला थोथा / CuSO₄·5H₂O – Blue vitriol",
+    "Na₂CO₃·10H₂O – बेकिंग सोडा / Na₂CO₃·10H₂O – Baking soda"
+   ],
+   "answer": 2,
+   "explanation": "CuSO₄·5H₂O नीला थोथा है। CaSO₄·2H₂O जिप्सम है, CaSO₄·½H₂O प्लास्टर ऑफ पेरिस है और Na₂CO₃·10H₂O धोने का सोडा है।\nCuSO₄·5H₂O is blue vitriol. CaSO₄·2H₂O is gypsum, CaSO₄·½H₂O is plaster of Paris and Na₂CO₃·10H₂O is washing soda."
+  },
+  {
+   "id": "C10SCI-02-231",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): 0.01 M HCl के विलयन का pH, 0.01 M CH₃COOH के विलयन के pH से कम होता है। कारण (R): HCl एक प्रबल अम्ल है और जल में अधिक H⁺ आयन देता है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): The pH of 0.01 M HCl solution is lower than the pH of 0.01 M CH₃COOH solution. Reason (R): HCl is a strong acid and gives more H⁺ ions in water. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true"
+   ],
+   "answer": 0,
+   "explanation": "HCl प्रबल अम्ल है, इसलिए 0.01 M विलयन में वह अधिक H⁺ आयन देता है और उसका pH कम होता है। CH₃COOH दुर्बल अम्ल है, इसलिए उसका pH अधिक होता है। दोनों कथन सही हैं और R, A की व्याख्या करता है।\nHCl is a strong acid, so in a 0.01 M solution it gives more H⁺ ions and has a lower pH. CH₃COOH is a weak acid, so its pH is higher. Both statements are true, and R explains A."
+  },
+  {
+   "id": "C10SCI-02-232",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): सांद्र सल्फ्यूरिक अम्ल को तनु करते समय अम्ल को जल में धीरे-धीरे डालना चाहिए। कारण (R): तनुकरण के दौरान ऊष्मा निकलती है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): While diluting concentrated sulphuric acid, the acid should be added slowly to water. Reason (R): Heat is released during dilution. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true"
+   ],
+   "answer": 1,
+   "explanation": "तनुकरण ऊष्माक्षेपी होता है। अम्ल को जल में धीरे-धीरे और हिलाते हुए डालने से ऊष्मा फैल जाती है और छपाक से बचाव होता है। इसलिए दोनों कथन सही हैं और R, A की व्याख्या करता है।\nDilution is exothermic. Adding acid slowly to water with stirring spreads the heat and prevents splashing. So both statements are true and R explains A."
+  },
+  {
+   "id": "C10SCI-02-233",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): प्लास्टर ऑफ पेरिस को नमी-रोधी पात्र में रखा जाता है। कारण (R): प्लास्टर ऑफ पेरिस नमी सोखकर जिप्सम बन जाता है और कठोर हो जाता है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): Plaster of Paris is kept in a moisture-proof container. Reason (R): Plaster of Paris absorbs moisture, turns into gypsum and hardens. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+   ],
+   "answer": 3,
+   "explanation": "POP नमी के संपर्क में आकर जिप्सम बन जाता है और कठोर होने से काम का नहीं रहता। इसी कारण उसे नमी-रोधी पात्र में रखा जाता है। दोनों कथन सही हैं और R, A की व्याख्या करता है।\nOn contact with moisture, POP turns into gypsum and hardens, which makes it useless. This is why it is stored in a moisture-proof container. Both statements are true and R explains A."
+  },
+  {
+   "id": "C10SCI-02-234",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): pH 5 वाला विलयन pH 3 वाले विलयन से अधिक अम्लीय होता है। कारण (R): कम pH, H⁺ आयनों की अधिक सांद्रता दर्शाता है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): A solution of pH 5 is more acidic than a solution of pH 3. Reason (R): A lower pH shows a higher concentration of H⁺ ions. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false"
+   ],
+   "answer": 2,
+   "explanation": "pH 3, pH 5 से कम है, इसलिए pH 3 वाला विलयन अधिक अम्लीय है। अभिकथन (A) गलत है, जबकि कारण (R) सही है क्योंकि कम pH अधिक H⁺ सांद्रता दर्शाता है।\npH 3 is lower than pH 5, so the solution of pH 3 is more acidic. Assertion (A) is false, while Reason (R) is true because a lower pH shows a higher H⁺ concentration."
+  },
+  {
+   "id": "C10SCI-02-235",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): सभी क्षारक क्षार (alkali) होते हैं। कारण (R): Mg(OH)₂ जल में अघुलनशील है परंतु यह एक क्षारक है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): All bases are alkalis. Reason (R): Mg(OH)₂ is insoluble in water but it is a base. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true"
+   ],
+   "answer": 3,
+   "explanation": "केवल जल में घुलनशील क्षारकों को क्षार (alkali) कहते हैं, इसलिए सभी क्षारक क्षार नहीं होते। Mg(OH)₂ जल में नहीं घुलता फिर भी क्षारक है, अतः A गलत और R सही है।\nOnly water-soluble bases are called alkalis, so not all bases are alkalis. Mg(OH)₂ does not dissolve in water yet it is a base, so A is false and R is true."
+  },
+  {
+   "id": "C10SCI-02-236",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): सभी अम्लों में ऑक्सीजन अवश्य होती है। कारण (R): HCl में हाइड्रोजन और क्लोरीन होते हैं, ऑक्सीजन नहीं। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): All acids must contain oxygen. Reason (R): HCl contains hydrogen and chlorine, but no oxygen. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false"
+   ],
+   "answer": 2,
+   "explanation": "सभी अम्लों में ऑक्सीजन होना आवश्यक नहीं है; HCl में केवल हाइड्रोजन और क्लोरीन होते हैं। अतः अभिकथन (A) गलत है और कारण (R) सही है।\nNot all acids contain oxygen; HCl contains only hydrogen and chlorine. So Assertion (A) is false and Reason (R) is true."
+  },
+  {
+   "id": "C10SCI-02-237",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): बेकिंग सोडा का उपयोग केक और पकौड़े बनाने में होता है। कारण (R): बेकिंग सोडा एक दुर्बल क्षारक है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): Baking soda is used in making cakes and pakoras. Reason (R): Baking soda is a weak base. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true"
+   ],
+   "answer": 0,
+   "explanation": "बेकिंग सोडा केक और पकौड़े में CO₂ गैस बनाकर उन्हें फुलाता है, इसलिए A सही है। यह दुर्बल क्षारक भी है, अतः R भी सही है, परंतु केक फूलने का कारण दुर्बल क्षारक होना नहीं है। इसलिए R, A की सही व्याख्या नहीं है।\nBaking soda makes cakes and pakoras rise by forming CO₂ gas, so A is true. It is also a weak base, so R is true, but being a weak base is not the reason why cakes rise. So R is not the correct explanation of A."
+  },
+  {
+   "id": "C10SCI-02-238",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): NaOH एक प्रबल क्षारक है। कारण (R): NaOH जल में केवल आंशिक रूप से आयनित होता है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): NaOH is a strong base. Reason (R): NaOH ionises only partially in water. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true"
+   ],
+   "answer": 1,
+   "explanation": "NaOH जल में लगभग पूर्णतः आयनित होता है, इसलिए यह प्रबल क्षारक है। अभिकथन (A) सही है, परंतु कारण (R) गलत है क्योंकि NaOH पूर्णतः आयनित होता है, आंशिक रूप से नहीं।\nNaOH ionises almost completely in water, so it is a strong base. Assertion (A) is true, but Reason (R) is false because NaOH ionises completely, not partially."
+  },
+  {
+   "id": "C10SCI-02-239",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): लिटमस एक गंध सूचक है। कारण (R): लिटमस लाइकेन से प्राप्त होता है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): Litmus is an olfactory indicator. Reason (R): Litmus is obtained from lichen. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false"
+   ],
+   "answer": 2,
+   "explanation": "लिटमस एक रंग-परिवर्तक सूचक है, गंध सूचक नहीं। अतः अभिकथन (A) गलत है। लिटमस लाइकेन से प्राप्त होता है, इसलिए कारण (R) सही है।\nLitmus is a colour-change indicator, not an olfactory indicator. So Assertion (A) is false. Litmus is obtained from lichen, so Reason (R) is true."
+  },
+  {
+   "id": "C10SCI-02-240",
+   "q": "निम्नलिखित कथनों पर विचार कीजिए। अभिकथन (A): धोने का सोडा पानी की स्थायी कठोरता दूर करता है। कारण (R): धोने का सोडा जल में घुले कैल्शियम और मैग्नीशियम लवणों को अघुलनशील कार्बोनेट में बदल देता है। सही विकल्प चुनिए। / Consider the following statements. Assertion (A): Washing soda removes the permanent hardness of water. Reason (R): Washing soda changes dissolved calcium and magnesium salts into insoluble carbonates. Choose the correct option.",
+   "options": [
+    "अभिकथन (A) गलत है, परंतु कारण (R) सही है / (A) is false, but (R) is true",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है / Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "अभिकथन (A) सही है, परंतु कारण (R) गलत है / (A) is true, but (R) is false",
+    "अभिकथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है / Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+   ],
+   "answer": 3,
+   "explanation": "धोने का सोडा (Na₂CO₃) जल में घुले Ca²⁺ और Mg²⁺ आयनों को अघुलनशील कार्बोनेट के रूप में अलग कर देता है, जिससे पानी की स्थायी कठोरता दूर होती है। दोनों कथन सही हैं और R, A की व्याख्या करता है।\nWashing soda (Na₂CO₃) separates dissolved Ca²⁺ and Mg²⁺ ions as insoluble carbonates, which removes the permanent hardness of water. Both statements are true and R explains A."
+  }
+ ]
+}

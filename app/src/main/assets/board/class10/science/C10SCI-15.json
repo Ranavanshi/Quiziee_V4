@@ -1,0 +1,2911 @@
+{
+ "chapter": 15,
+ "chapterName": "हमारा पर्यावरण / Our Environment",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "C10SCI-15-001",
+   "q": "पर्यावरण किसे कहते हैं? / What is environment?",
+   "options": [
+    "केवल पौधे / Only plants",
+    "जीवों के चारों ओर का प्राकृतिक और मानवीय परिवेश / Natural and human surroundings of organisms",
+    "केवल जानवर / Only animals",
+    "केवल पहाड़ / Only mountains"
+   ],
+   "answer": 1,
+   "explanation": "पर्यावरण जीवों के चारों ओर का प्राकृतिक और मानवीय परिवेश है।\nEnvironment is the natural and human surroundings of organisms."
+  },
+  {
+   "id": "C10SCI-15-002",
+   "q": "पारिस्थितिक तंत्र किसे कहते हैं? / What is an ecosystem?",
+   "options": [
+    "केवल जल / Only water",
+    "केवल जीवों का समूह / Only a group of organisms",
+    "केवल वायु / Only air",
+    "जीवों और उनके भौतिक पर्यावरण की सभी अंतःक्रियाओं का तंत्र / System of all interactions between organisms and their physical environment"
+   ],
+   "answer": 3,
+   "explanation": "पारिस्थितिक तंत्र में जीव और भौतिक पर्यावरण की सभी अंतःक्रियाएँ शामिल हैं।\nAn ecosystem includes all interactions between organisms and the physical environment."
+  },
+  {
+   "id": "C10SCI-15-003",
+   "q": "पारिस्थितिक तंत्र के घटक कौन हैं? / Components of an ecosystem?",
+   "options": [
+    "केवल अजैविक / Only abiotic",
+    "केवल जैविक / Only biotic",
+    "जैविक और अजैविक / Biotic and abiotic",
+    "केवल जल / Only water"
+   ],
+   "answer": 2,
+   "explanation": "पारिस्थितिक तंत्र जैविक और अजैविक घटकों से बना होता है।\nAn ecosystem consists of biotic and abiotic components."
+  },
+  {
+   "id": "C10SCI-15-004",
+   "q": "जैविक घटक कौन हैं? / What are biotic components?",
+   "options": [
+    "पौधे और जानवर / Plants and animals",
+    "वायु और जल / Air and water",
+    "मिट्टी और चट्टान / Soil and rock",
+    "तापमान और प्रकाश / Temperature and light"
+   ],
+   "answer": 0,
+   "explanation": "जैविक घटक जीवित चीजें हैं, जैसे पौधे और जानवर।\nBiotic components are living things, such as plants and animals."
+  },
+  {
+   "id": "C10SCI-15-005",
+   "q": "अजैविक घटक कौन हैं? / What are abiotic components?",
+   "options": [
+    "वायु, जल और मिट्टी / Air, water and soil",
+    "पौधे / Plants",
+    "जानवर / Animals",
+    "बैक्टीरिया / Bacteria"
+   ],
+   "answer": 0,
+   "explanation": "अजैविक घटक निर्जीव चीजें हैं, जैसे वायु, जल और मिट्टी।\nAbiotic components are non-living things, such as air, water and soil."
+  },
+  {
+   "id": "C10SCI-15-006",
+   "q": "उत्पादक किसे कहते हैं? / What are producers?",
+   "options": [
+    "बैक्टीरिया जो सड़ाते हैं / Bacteria that decompose",
+    "जानवर जो घास खाते हैं / Animals that eat grass",
+    "हरे पौधे जो भोजन बनाते हैं / Green plants that make food",
+    "कवक / Fungi"
+   ],
+   "answer": 2,
+   "explanation": "हरे पौधे प्रकाश संश्लेषण से भोजन बनाते हैं, इसलिए वे उत्पादक हैं।\nGreen plants make food by photosynthesis, so they are producers."
+  },
+  {
+   "id": "C10SCI-15-007",
+   "q": "उपभोक्ता किसे कहते हैं? / What are consumers?",
+   "options": [
+    "जीव जो अन्य जीवों को खाते हैं / Organisms that eat other organisms",
+    "हरे पौधे / Green plants",
+    "सूर्य / Sun",
+    "मिट्टी / Soil"
+   ],
+   "answer": 0,
+   "explanation": "जो जीव अन्य जीवों को भोजन के रूप में खाते हैं, वे उपभोक्ता हैं।\nOrganisms that eat other organisms as food are consumers."
+  },
+  {
+   "id": "C10SCI-15-008",
+   "q": "अपघटक किसे कहते हैं? / What are decomposers?",
+   "options": [
+    "शाकाहारी जानवर / Herbivores",
+    "हरे पौधे / Green plants",
+    "सूक्ष्मजीव जो मृत जीवों को सड़ाते हैं / Microorganisms that break down dead organisms",
+    "सूर्य / Sun"
+   ],
+   "answer": 2,
+   "explanation": "अपघटक मृत जीवों और अपशिष्ट को सड़ाकर पोषक तत्व लौटाते हैं।\nDecomposers break down dead organisms and waste and return nutrients."
+  },
+  {
+   "id": "C10SCI-15-009",
+   "q": "अपघटक का उदाहरण कौन है? / Example of decomposer?",
+   "options": [
+    "पेड़ / Tree",
+    "गाय / Cow",
+    "बैक्टीरिया और कवक / Bacteria and fungi",
+    "बाज / Hawk"
+   ],
+   "answer": 2,
+   "explanation": "बैक्टीरिया और कवक मुख्य अपघटक हैं।\nBacteria and fungi are main decomposers."
+  },
+  {
+   "id": "C10SCI-15-010",
+   "q": "शाकाहारी जीव किस श्रेणी में आते हैं? / Herbivores belong to which category?",
+   "options": [
+    "अपघटक / Decomposers",
+    "उत्पादक / Producers",
+    "प्राथमिक उपभोक्ता / Primary consumers",
+    "द्वितीयक उपभोक्ता / Secondary consumers"
+   ],
+   "answer": 2,
+   "explanation": "शाकाहारी जीव सीधे पौधों को खाते हैं, इसलिए वे प्राथमिक उपभोक्ता हैं।\nHerbivores eat plants directly, so they are primary consumers."
+  },
+  {
+   "id": "C10SCI-15-011",
+   "q": "मांसाहारी जीव जो शाकाहारी को खाते हैं, वे क्या हैं? / Carnivores that eat herbivores are?",
+   "options": [
+    "अपघटक / Decomposers",
+    "प्राथमिक उपभोक्ता / Primary consumers",
+    "उत्पादक / Producers",
+    "द्वितीयक उपभोक्ता / Secondary consumers"
+   ],
+   "answer": 3,
+   "explanation": "शाकाहारी को खाने वाले मांसाहारी द्वितीयक उपभोक्ता हैं।\nCarnivores that eat herbivores are secondary consumers."
+  },
+  {
+   "id": "C10SCI-15-012",
+   "q": "सर्वाहारी जीव किसे कहते हैं? / What are omnivores?",
+   "options": [
+    "जो सड़ाते हैं / Organisms that decompose",
+    "जो केवल पौधे खाते हैं / Organisms that eat only plants",
+    "जो केवल मांस खाते हैं / Organisms that eat only meat",
+    "जो पौधे और जानवर दोनों खाते हैं / Organisms that eat both plants and animals"
+   ],
+   "answer": 3,
+   "explanation": "सर्वाहारी जीव पौधे और जानवर दोनों खाते हैं, जैसे मनुष्य।\nOmnivores eat both plants and animals, such as humans."
+  },
+  {
+   "id": "C10SCI-15-013",
+   "q": "खाद्य शृंखला किसे कहते हैं? / What is a food chain?",
+   "options": [
+    "जल का चक्र / Water cycle",
+    "जीवों का समूह / Group of organisms",
+    "पौधों की सूची / List of plants",
+    "भोजन का क्रम जिसमें एक जीव दूसरे को खाता है / Sequence of food in which one organism eats another"
+   ],
+   "answer": 3,
+   "explanation": "खाद्य शृंखला भोजन का वह क्रम है जिसमें एक जीव दूसरे को खाता है।\nA food chain is the sequence of food in which one organism eats another."
+  },
+  {
+   "id": "C10SCI-15-014",
+   "q": "खाद्य शृंखला में पहला स्तर कौन होता है? / First level in a food chain?",
+   "options": [
+    "उत्पादक / Producers",
+    "प्राथमिक उपभोक्ता / Primary consumers",
+    "द्वितीयक उपभोक्ता / Secondary consumers",
+    "अपघटक / Decomposers"
+   ],
+   "answer": 0,
+   "explanation": "खाद्य शृंखला उत्पादकों से शुरू होती है।\nA food chain starts with producers."
+  },
+  {
+   "id": "C10SCI-15-015",
+   "q": "घास → हिरण → बाघ में उत्पादक कौन है? / In grass → deer → tiger, who is producer?",
+   "options": [
+    "घास / Grass",
+    "हिरण / Deer",
+    "बाघ / Tiger",
+    "मिट्टी / Soil"
+   ],
+   "answer": 0,
+   "explanation": "घास हरा पौधा है और यह प्रकाश संश्लेषण से भोजन बनाता है।\nGrass is a green plant and makes food by photosynthesis."
+  },
+  {
+   "id": "C10SCI-15-016",
+   "q": "घास → हिरण → बाघ में प्राथमिक उपभोक्ता कौन है? / In grass → deer → tiger, who is primary consumer?",
+   "options": [
+    "हिरण / Deer",
+    "घास / Grass",
+    "बाघ / Tiger",
+    "सूर्य / Sun"
+   ],
+   "answer": 0,
+   "explanation": "हिरण घास खाता है, इसलिए वह प्राथमिक उपभोक्ता है।\nDeer eats grass, so it is a primary consumer."
+  },
+  {
+   "id": "C10SCI-15-017",
+   "q": "घास → हिरण → बाघ में द्वितीयक उपभोक्ता कौन है? / In grass → deer → tiger, who is secondary consumer?",
+   "options": [
+    "घास / Grass",
+    "बाघ / Tiger",
+    "हिरण / Deer",
+    "सूर्य / Sun"
+   ],
+   "answer": 1,
+   "explanation": "बाघ हिरण को खाता है, इसलिए वह द्वितीयक उपभोक्ता है।\nTiger eats deer, so it is a secondary consumer."
+  },
+  {
+   "id": "C10SCI-15-018",
+   "q": "खाद्य जाल किसे कहते हैं? / What is a food web?",
+   "options": [
+    "कई खाद्य शृंखलाओं का जाल / Web of many food chains",
+    "एक खाद्य शृंखला / One food chain",
+    "जीवों की संख्या / Number of organisms",
+    "जल का प्रवाह / Flow of water"
+   ],
+   "answer": 0,
+   "explanation": "कई खाद्य शृंखलाएँ मिलकर खाद्य जाल बनाती हैं।\nMany food chains together form a food web."
+  },
+  {
+   "id": "C10SCI-15-019",
+   "q": "खाद्य जाल क्यों महत्वपूर्ण है? / Why is a food web important?",
+   "options": [
+    "भोजन बढ़ाता है / Increases food",
+    "पारिस्थितिक तंत्र को स्थिर रखता है / Keeps ecosystem stable",
+    "प्रदूषण बढ़ाता है / Increases pollution",
+    "जल घटाता है / Reduces water"
+   ],
+   "answer": 1,
+   "explanation": "खाद्य जाल पारिस्थितिक तंत्र को स्थिर और संतुलित रखता है।\nA food web keeps the ecosystem stable and balanced."
+  },
+  {
+   "id": "C10SCI-15-020",
+   "q": "पारिस्थितिक तंत्र में ऊर्जा का स्रोत क्या है? / Source of energy in an ecosystem?",
+   "options": [
+    "वायु / Air",
+    "मिट्टी / Soil",
+    "जल / Water",
+    "सूर्य / Sun"
+   ],
+   "answer": 3,
+   "explanation": "पारिस्थितिक तंत्र में ऊर्जा का मुख्य स्रोत सूर्य है।\nThe main source of energy in an ecosystem is the Sun."
+  },
+  {
+   "id": "C10SCI-15-021",
+   "q": "पोषी स्तर किसे कहते हैं? / What is a trophic level?",
+   "options": [
+    "जीवों की संख्या / Number of organisms",
+    "खाद्य शृंखला में भोजन का प्रत्येक स्तर / Each level of food in a food chain",
+    "मिट्टी की परत / Layer of soil",
+    "जल का स्तर / Water level"
+   ],
+   "answer": 1,
+   "explanation": "खाद्य शृंखला में भोजन के प्रत्येक स्तर को पोषी स्तर कहते हैं।\nEach level of food in a food chain is called a trophic level."
+  },
+  {
+   "id": "C10SCI-15-022",
+   "q": "खाद्य शृंखला में ऊर्जा का प्रवाह किस दिशा में होता है? / Direction of energy flow in a food chain?",
+   "options": [
+    "दोनों ओर / Both ways",
+    "उपभोक्ता से उत्पादक की ओर / From consumers to producers",
+    "उत्पादक से उपभोक्ता की ओर / From producers to consumers",
+    "कोई प्रवाह नहीं / No flow"
+   ],
+   "answer": 2,
+   "explanation": "ऊर्जा उत्पादक से उपभोक्ताओं की ओर बहती है।\nEnergy flows from producers to consumers."
+  },
+  {
+   "id": "C10SCI-15-023",
+   "q": "10% नियम किसने दिया? / Who gave the 10% law?",
+   "options": [
+    "डार्विन / Darwin",
+    "लिंडमैन / Lindeman",
+    "मेंडल / Mendel",
+    "न्यूटन / Newton"
+   ],
+   "answer": 1,
+   "explanation": "10% नियम लिंडमैन ने दिया था।\nThe 10% law was given by Lindeman."
+  },
+  {
+   "id": "C10SCI-15-024",
+   "q": "10% नियम क्या कहता है? / What does the 10% law say?",
+   "options": [
+    "केवल 10% ऊर्जा अगले पोषी स्तर तक पहुँचती है / Only 10% energy reaches next trophic level",
+    "केवल 10% ऊर्जा नष्ट होती है / Only 10% energy is lost",
+    "10% जीव जीवित रहते हैं / 10% organisms survive",
+    "10% भोजन बनता है / 10% food is made"
+   ],
+   "answer": 0,
+   "explanation": "10% नियम के अनुसार अगले पोषी स्तर तक केवल लगभग 10% ऊर्जा पहुँचती है।\nAccording to the 10% law, only about 10% energy reaches the next trophic level."
+  },
+  {
+   "id": "C10SCI-15-025",
+   "q": "शेष ऊर्जा का क्या होता है? / What happens to the remaining energy?",
+   "options": [
+    "भोजन में बदल जाती है / Turns into food",
+    "पूरी बच जाती है / Fully saved",
+    "ऊष्मा के रूप में नष्ट होती है / Lost as heat",
+    "जल में चली जाती है / Goes into water"
+   ],
+   "answer": 2,
+   "explanation": "शेष ऊर्जा श्वसन और अन्य कार्यों में ऊष्मा के रूप में नष्ट होती है।\nThe remaining energy is lost as heat in respiration and other work."
+  },
+  {
+   "id": "C10SCI-15-026",
+   "q": "पोषी स्तर बढ़ने पर ऊर्जा क्या होती है? / What happens to energy as trophic level increases?",
+   "options": [
+    "स्थिर रहती है / Remains constant",
+    "बढ़ती है / Increases",
+    "घटती है / Decreases",
+    "दोगुनी होती है / Doubles"
+   ],
+   "answer": 2,
+   "explanation": "प्रत्येक पोषी स्तर पर ऊर्जा घटती जाती है।\nEnergy decreases at each trophic level."
+  },
+  {
+   "id": "C10SCI-15-027",
+   "q": "पोषी स्तर बढ़ने पर जीवों की संख्या क्या होती है? / What happens to number of organisms as trophic level increases?",
+   "options": [
+    "घटती है / Decreases",
+    "बढ़ती है / Increases",
+    "स्थिर रहती है / Remains constant",
+    "दोगुनी होती है / Doubles"
+   ],
+   "answer": 0,
+   "explanation": "ऊपरी पोषी स्तरों पर जीवों की संख्या सामान्यतः घटती है।\nNumbers of organisms usually decrease at higher trophic levels."
+  },
+  {
+   "id": "C10SCI-15-028",
+   "q": "ऊर्जा पिरामिड का आधार क्या होता है? / Base of energy pyramid?",
+   "options": [
+    "शीर्ष उपभोक्ता / Top consumers",
+    "प्राथमिक उपभोक्ता / Primary consumers",
+    "द्वितीयक उपभोक्ता / Secondary consumers",
+    "उत्पादक / Producers"
+   ],
+   "answer": 3,
+   "explanation": "ऊर्जा पिरामिड का आधार उत्पादक होते हैं।\nThe base of an energy pyramid is formed by producers."
+  },
+  {
+   "id": "C10SCI-15-029",
+   "q": "ऊर्जा पिरामिड सामान्यतः कैसा होता है? / Energy pyramid is usually?",
+   "options": [
+    "ऊपर से नीचे चौड़ा / Broad at base and narrow at top",
+    "ऊपर से नीचे संकरा / Narrow at base and broad at top",
+    "समान / Uniform",
+    "उल्टा / Inverted"
+   ],
+   "answer": 0,
+   "explanation": "ऊर्जा पिरामिड का आधार चौड़ा और शीर्ष संकरा होता है।\nAn energy pyramid is broad at the base and narrow at the top."
+  },
+  {
+   "id": "C10SCI-15-030",
+   "q": "खाद्य शृंखला में कितने पोषी स्तर होते हैं सामान्यतः? / How many trophic levels are usually in a food chain?",
+   "options": [
+    "10 से 12 / 10 to 12",
+    "3 से 4 / 3 to 4",
+    "20 से 30 / 20 to 30",
+    "केवल 1 / Only 1"
+   ],
+   "answer": 1,
+   "explanation": "ऊर्जा घटने के कारण खाद्य शृंखला में सामान्यतः 3 से 4 पोषी स्तर होते हैं।\nDue to energy loss, food chains usually have 3 to 4 trophic levels."
+  },
+  {
+   "id": "C10SCI-15-031",
+   "q": "10% नियम में 1000 J ऊर्जा से अगले स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy passed from 1000 J?",
+   "options": [
+    "10 J / 10 J",
+    "100 J / 100 J",
+    "1000 J / 1000 J",
+    "900 J / 900 J"
+   ],
+   "answer": 1,
+   "explanation": "1000 J का 10% = 100 J अगले स्तर तक जाता है।\n10% of 1000 J = 100 J passes to next level."
+  },
+  {
+   "id": "C10SCI-15-032",
+   "q": "10% नियम में 500 J ऊर्जा से अगले स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy passed from 500 J?",
+   "options": [
+    "500 J / 500 J",
+    "5 J / 5 J",
+    "50 J / 50 J",
+    "450 J / 450 J"
+   ],
+   "answer": 2,
+   "explanation": "500 J का 10% = 50 J अगले स्तर तक जाता है।\n10% of 500 J = 50 J passes to next level."
+  },
+  {
+   "id": "C10SCI-15-033",
+   "q": "ऊर्जा प्रवाह कैसा होता है? / Energy flow is?",
+   "options": [
+    "बहुदिशीय / Multidirectional",
+    "द्विदिशीय / Bidirectional",
+    "एकदिशीय / Unidirectional",
+    "चक्रीय / Cyclic"
+   ],
+   "answer": 2,
+   "explanation": "पारिस्थितिक तंत्र में ऊर्जा का प्रवाह एकदिशीय होता है।\nEnergy flow in an ecosystem is unidirectional."
+  },
+  {
+   "id": "C10SCI-15-034",
+   "q": "ऊर्जा प्रवाह के लिए कौन सा नियम लागू होता है? / Which law applies to energy flow?",
+   "options": [
+    "बॉयल का नियम / Boyle's law",
+    "न्यूटन का नियम / Newton's law",
+    "मेंडल का नियम / Mendel's law",
+    "ऊष्मागतिकी का नियम / Law of thermodynamics"
+   ],
+   "answer": 3,
+   "explanation": "ऊर्जा प्रवाह ऊष्मागतिकी के नियमों का पालन करता है।\nEnergy flow follows the laws of thermodynamics."
+  },
+  {
+   "id": "C10SCI-15-035",
+   "q": "प्राथमिक उपभोक्ता किस पोषी स्तर पर होते हैं? / Primary consumers are at which trophic level?",
+   "options": [
+    "चौथे / Fourth",
+    "पहले / First",
+    "तीसरे / Third",
+    "दूसरे / Second"
+   ],
+   "answer": 3,
+   "explanation": "उत्पादक पहला स्तर है और प्राथमिक उपभोक्ता दूसरा स्तर।\nProducers are the first level and primary consumers are the second."
+  },
+  {
+   "id": "C10SCI-15-036",
+   "q": "उत्पादक किस पोषी स्तर पर होते हैं? / Producers are at which trophic level?",
+   "options": [
+    "चौथे / Fourth",
+    "दूसरे / Second",
+    "तीसरे / Third",
+    "पहले / First"
+   ],
+   "answer": 3,
+   "explanation": "उत्पादक खाद्य शृंखला का पहला पोषी स्तर हैं।\nProducers are the first trophic level of a food chain."
+  },
+  {
+   "id": "C10SCI-15-037",
+   "q": "द्वितीयक उपभोक्ता किस पोषी स्तर पर होते हैं? / Secondary consumers are at which trophic level?",
+   "options": [
+    "चौथे / Fourth",
+    "पहले / First",
+    "दूसरे / Second",
+    "तीसरे / Third"
+   ],
+   "answer": 3,
+   "explanation": "द्वितीयक उपभोक्ता तीसरे पोषी स्तर पर होते हैं।\nSecondary consumers are at the third trophic level."
+  },
+  {
+   "id": "C10SCI-15-038",
+   "q": "शीर्ष उपभोक्ता कौन होता है? / Who is a top consumer?",
+   "options": [
+    "अपघटक / Decomposer",
+    "खाद्य शृंखला के आरंभ में / One at the start of the food chain",
+    "उत्पादक / Producer",
+    "खाद्य शृंखला के अंत में रहने वाला / One at the end of the food chain"
+   ],
+   "answer": 3,
+   "explanation": "शीर्ष उपभोक्ता खाद्य शृंखला के अंत में होता है, जैसे बाघ।\nA top consumer is at the end of the food chain, such as a tiger."
+  },
+  {
+   "id": "C10SCI-15-039",
+   "q": "खाद्य शृंखला में जीवों की संख्या अधिक कहाँ होती है? / Where are organisms most numerous in a food chain?",
+   "options": [
+    "सभी स्तरों पर समान / Equal at all levels",
+    "शीर्ष उपभोक्ता स्तर पर / At top consumer level",
+    "द्वितीयक स्तर पर / At secondary level",
+    "उत्पादक स्तर पर / At producer level"
+   ],
+   "answer": 3,
+   "explanation": "ऊर्जा और संख्या उत्पादक स्तर पर सबसे अधिक होती है।\nEnergy and numbers are highest at the producer level."
+  },
+  {
+   "id": "C10SCI-15-040",
+   "q": "जैव आवर्धन किसे कहते हैं? / What is biomagnification?",
+   "options": [
+    "जल का बढ़ना / Increase of water",
+    "जीवों का बढ़ना / Growth of organisms",
+    "हानिकारक रसायनों का पोषी स्तरों में बढ़ना / Increase of harmful chemicals across trophic levels",
+    "ओजोन का बनना / Formation of ozone"
+   ],
+   "answer": 2,
+   "explanation": "जैव आवर्धन में हानिकारक रसायन खाद्य शृंखला के ऊपरी स्तरों पर अधिक सांद्रित होते जाते हैं।\nIn biomagnification, harmful chemicals become more concentrated at higher trophic levels."
+  },
+  {
+   "id": "C10SCI-15-041",
+   "q": "जैव आवर्धन किसके कारण होता है? / Biomagnification is caused by?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "अपघटनीय प्रदूषक / Biodegradable pollutants",
+    "जल / Water",
+    "अपघटनीय न होने वाले प्रदूषक / Non-biodegradable pollutants"
+   ],
+   "answer": 3,
+   "explanation": "जो प्रदूषक अपघटित नहीं होते, वे जीवों में जमा होकर जैव आवर्धन करते हैं।\nPollutants that do not decompose accumulate in organisms and cause biomagnification."
+  },
+  {
+   "id": "C10SCI-15-042",
+   "q": "जैव आवर्धन का उदाहरण कौन है? / Example of biomagnification?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "DDT / DDT",
+    "जल / Water",
+    "नमक / Salt"
+   ],
+   "answer": 1,
+   "explanation": "DDT एक प्रसिद्ध कारण है जो जैव आवर्धन दिखाता है।\nDDT is a well-known cause that shows biomagnification."
+  },
+  {
+   "id": "C10SCI-15-043",
+   "q": "जैव आवर्धन में सर्वाधिक सांद्रता कहाँ होती है? / Highest concentration in biomagnification?",
+   "options": [
+    "मिट्टी में / In soil",
+    "उत्पादक में / In producer",
+    "प्राथमिक उपभोक्ता में / In primary consumer",
+    "शीर्ष उपभोक्ता में / In top consumer"
+   ],
+   "answer": 3,
+   "explanation": "शीर्ष उपभोक्ता में प्रदूषक की सांद्रता सबसे अधिक होती है।\nThe top consumer has the highest concentration of pollutant."
+  },
+  {
+   "id": "C10SCI-15-044",
+   "q": "जैव आवर्धन का मानव पर क्या प्रभाव है? / Effect of biomagnification on humans?",
+   "options": [
+    "स्वास्थ्य हानि / Health harm",
+    "कोई प्रभाव नहीं / No effect",
+    "वृद्धि / Growth",
+    "रोग प्रतिरोध / Immunity"
+   ],
+   "answer": 0,
+   "explanation": "जैव आवर्धन से मानव स्वास्थ्य को हानि हो सकती है।\nBiomagnification can harm human health."
+  },
+  {
+   "id": "C10SCI-15-045",
+   "q": "ओजोन परत कहाँ होती है? / Where is the ozone layer?",
+   "options": [
+    "समतापमंडल में / In the stratosphere",
+    "क्षोभमंडल में / In the troposphere",
+    "मिट्टी में / In soil",
+    "समुद्र में / In the sea"
+   ],
+   "answer": 0,
+   "explanation": "ओजोन परत वायुमंडल के समतापमंडल में होती है।\nThe ozone layer is in the stratosphere of the atmosphere."
+  },
+  {
+   "id": "C10SCI-15-046",
+   "q": "ओजोन परत का कार्य क्या है? / Function of ozone layer?",
+   "options": [
+    "ऊष्मा बढ़ाना / Increases heat",
+    "ऑक्सीजन बनाना / Makes oxygen",
+    "वर्षा कराना / Causes rain",
+    "हानिकारक पराबैंगनी किरणों से बचाव / Protects from harmful ultraviolet rays"
+   ],
+   "answer": 3,
+   "explanation": "ओजोन परत हानिकारक पराबैंगनी किरणों को रोकती है।\nThe ozone layer blocks harmful ultraviolet rays."
+  },
+  {
+   "id": "C10SCI-15-047",
+   "q": "ओजोन में कितने ऑक्सीजन परमाणु होते हैं? / Ozone is made of how many oxygen atoms?",
+   "options": [
+    "चार ऑक्सीजन परमाणु / Four oxygen atoms",
+    "दो ऑक्सीजन परमाणु / Two oxygen atoms",
+    "एक ऑक्सीजन परमाणु / One oxygen atom",
+    "तीन ऑक्सीजन परमाणु / Three oxygen atoms"
+   ],
+   "answer": 3,
+   "explanation": "ओजोन में तीन ऑक्सीजन परमाणु होते हैं, इसका सूत्र O3 है।\nOzone has three oxygen atoms and its formula is O3."
+  },
+  {
+   "id": "C10SCI-15-048",
+   "q": "ओजोन परत का क्षरण किससे होता है? / Ozone layer is depleted by?",
+   "options": [
+    "जल वाष्प / Water vapor",
+    "ऑक्सीजन / Oxygen",
+    "नाइट्रोजन / Nitrogen",
+    "CFC / CFC"
+   ],
+   "answer": 3,
+   "explanation": "CFC (क्लोरोफ्लोरोकार्बन) ओजोन परत का क्षरण करते हैं।\nCFC (chlorofluorocarbon) depletes the ozone layer."
+  },
+  {
+   "id": "C10SCI-15-049",
+   "q": "CFC का पूरा नाम क्या है? / Full form of CFC?",
+   "options": [
+    "क्लोरीन फ्लोराइड / Chlorine fluoride",
+    "कार्बन फ्लोराइड / Carbon fluoride",
+    "कैल्शियम फ्लोराइड / Calcium fluoride",
+    "क्लोरोफ्लोरोकार्बन / Chlorofluorocarbon"
+   ],
+   "answer": 3,
+   "explanation": "CFC का पूरा नाम क्लोरोफ्लोरोकार्बन है।\nCFC stands for chlorofluorocarbon."
+  },
+  {
+   "id": "C10SCI-15-050",
+   "q": "CFC का उपयोग कहाँ होता है? / Where is CFC used?",
+   "options": [
+    "रेफ्रिजरेटर और AC / Refrigerators and AC",
+    "पौधों में / In plants",
+    "मिट्टी में / In soil",
+    "जल में / In water"
+   ],
+   "answer": 0,
+   "explanation": "CFC का उपयोग रेफ्रिजरेटर और एयर कंडीशनर में होता है।\nCFC is used in refrigerators and air conditioners."
+  },
+  {
+   "id": "C10SCI-15-051",
+   "q": "ओजोन परत के क्षरण से क्या होता है? / What happens due to ozone depletion?",
+   "options": [
+    "ऑक्सीजन बढ़ती है / Oxygen increases",
+    "पराबैंगनी किरणें बढ़ती हैं / Ultraviolet rays increase",
+    "वर्षा बढ़ती है / Rain increases",
+    "ठंड बढ़ती है / Cold increases"
+   ],
+   "answer": 1,
+   "explanation": "ओजोन परत के क्षरण से पृथ्वी पर पराबैंगनी किरणें बढ़ती हैं।\nOzone depletion increases ultraviolet rays on Earth."
+  },
+  {
+   "id": "C10SCI-15-052",
+   "q": "पराबैंगनी किरणों से कौन सा रोग होता है? / Which disease is caused by ultraviolet rays?",
+   "options": [
+    "मलेरिया / Malaria",
+    "विषम / None",
+    "त्वचा कैंसर / Skin cancer",
+    "टाइफाइड / Typhoid"
+   ],
+   "answer": 2,
+   "explanation": "अधिक पराबैंगनी किरणों से त्वचा कैंसर हो सकता है।\nToo much ultraviolet rays can cause skin cancer."
+  },
+  {
+   "id": "C10SCI-15-053",
+   "q": "पराबैंगनी किरणों से आँख पर क्या प्रभाव होता है? / Effect of ultraviolet rays on eyes?",
+   "options": [
+    "रतौंधी / Night blindness",
+    "रंगांधता / Color blindness",
+    "दूरदृष्टि / Farsightedness",
+    "मोतियाबिंद / Cataract"
+   ],
+   "answer": 3,
+   "explanation": "पराबैंगनी किरणें मोतियाबिंद का कारण बन सकती हैं।\nUltraviolet rays can cause cataract."
+  },
+  {
+   "id": "C10SCI-15-054",
+   "q": "ग्रीनहाउस प्रभाव किसे कहते हैं? / What is the greenhouse effect?",
+   "options": [
+    "वायुमंडल में ऊष्मा रुकने की क्रिया / Trapping of heat in the atmosphere",
+    "वायुमंडल से ऊष्मा निकलने की क्रिया / Loss of heat from atmosphere",
+    "वर्षा की क्रिया / Process of rain",
+    "हिमपात / Snowfall"
+   ],
+   "answer": 0,
+   "explanation": "ग्रीनहाउस गैसें पृथ्वी से निकलने वाली ऊष्मा को रोकती हैं, इसे ग्रीनहाउस प्रभाव कहते हैं।\nGreenhouse gases trap heat leaving Earth; this is the greenhouse effect."
+  },
+  {
+   "id": "C10SCI-15-055",
+   "q": "ग्रीनहाउस गैस कौन है? / Which is a greenhouse gas?",
+   "options": [
+    "H2 / H2",
+    "O2 / O2",
+    "N2 / N2",
+    "CO2 / CO2"
+   ],
+   "answer": 3,
+   "explanation": "CO2 एक प्रमुख ग्रीनहाउस गैस है।\nCO2 is a major greenhouse gas."
+  },
+  {
+   "id": "C10SCI-15-056",
+   "q": "ग्रीनहाउस गैस का बढ़ना किसका कारण है? / Increase of greenhouse gases causes?",
+   "options": [
+    "वर्षा वृद्धि / Rain increase",
+    "वैश्विक शीतलन / Global cooling",
+    "ओजोन वृद्धि / Ozone increase",
+    "वैश्विक तापन / Global warming"
+   ],
+   "answer": 3,
+   "explanation": "ग्रीनहाउस गैसों के बढ़ने से वैश्विक तापन होता है।\nIncrease in greenhouse gases causes global warming."
+  },
+  {
+   "id": "C10SCI-15-057",
+   "q": "वैश्विक तापन का प्रभाव कौन है? / Effect of global warming?",
+   "options": [
+    "बर्फ पिघलना / Melting of ice",
+    "बर्फ बढ़ना / Increase of ice",
+    "ठंड बढ़ना / Increase of cold",
+    "समुद्र घटना / Sea level fall"
+   ],
+   "answer": 0,
+   "explanation": "वैश्विक तापन से बर्फ पिघलती है और समुद्र स्तर बढ़ता है।\nGlobal warming melts ice and raises sea level."
+  },
+  {
+   "id": "C10SCI-15-058",
+   "q": "अम्ल वर्षा का कारण कौन गैस है? / Which gas causes acid rain?",
+   "options": [
+    "SO2 और NO2 / SO2 and NO2",
+    "O2 / O2",
+    "N2 / N2",
+    "CO / CO"
+   ],
+   "answer": 0,
+   "explanation": "SO2 और NO2 अम्ल वर्षा का मुख्य कारण हैं।\nSO2 and NO2 are main causes of acid rain."
+  },
+  {
+   "id": "C10SCI-15-059",
+   "q": "अम्ल वर्षा का क्या असर होता है? / Effect of acid rain?",
+   "options": [
+    "पौधों को लाभ / Benefit to plants",
+    "भवन और पौधों को हानि / Harm to buildings and plants",
+    "जल को लाभ / Benefit to water",
+    "कोई असर नहीं / No effect"
+   ],
+   "answer": 1,
+   "explanation": "अम्ल वर्षा से भवन, फसलें और जल जीवों को हानि होती है।\nAcid rain harms buildings, crops and aquatic life."
+  },
+  {
+   "id": "C10SCI-15-060",
+   "q": "अपघटनीय अपशिष्ट किसे कहते हैं? / What is biodegradable waste?",
+   "options": [
+    "जो सूक्ष्मजीवों द्वारा सड़ जाता है / Waste that decomposes by microorganisms",
+    "जो नहीं सड़ता / Waste that does not decompose",
+    "जो जल में घुलता है / Waste that dissolves in water",
+    "जो जलता नहीं / Waste that does not burn"
+   ],
+   "answer": 0,
+   "explanation": "अपघटनीय अपशिष्ट सूक्ष्मजीवों द्वारा सड़ जाता है।\nBiodegradable waste decomposes by microorganisms."
+  },
+  {
+   "id": "C10SCI-15-061",
+   "q": "अनपघटनीय अपशिष्ट किसे कहते हैं? / What is non-biodegradable waste?",
+   "options": [
+    "जो पौधा है / Waste that is a plant",
+    "जो सड़ जाता है / Waste that decomposes",
+    "जो भोजन है / Waste that is food",
+    "जो सूक्ष्मजीवों द्वारा नहीं सड़ता / Waste that does not decompose by microorganisms"
+   ],
+   "answer": 3,
+   "explanation": "अनपघटनीय अपशिष्ट सूक्ष्मजीवों द्वारा नहीं सड़ता।\nNon-biodegradable waste does not decompose by microorganisms."
+  },
+  {
+   "id": "C10SCI-15-062",
+   "q": "अपघटनीय अपशिष्ट का उदाहरण कौन है? / Example of biodegradable waste?",
+   "options": [
+    "काँच / Glass",
+    "प्लास्टिक / Plastic",
+    "सब्जी के छिलके / Vegetable peels",
+    "धातु / Metal"
+   ],
+   "answer": 2,
+   "explanation": "सब्जी के छिलके अपघटनीय अपशिष्ट हैं।\nVegetable peels are biodegradable waste."
+  },
+  {
+   "id": "C10SCI-15-063",
+   "q": "अनपघटनीय अपशिष्ट का उदाहरण कौन है? / Example of non-biodegradable waste?",
+   "options": [
+    "प्लास्टिक / Plastic",
+    "कागज / Paper",
+    "सब्जी के छिलके / Vegetable peels",
+    "पत्तियाँ / Leaves"
+   ],
+   "answer": 0,
+   "explanation": "प्लास्टिक अनपघटनीय अपशिष्ट है।\nPlastic is non-biodegradable waste."
+  },
+  {
+   "id": "C10SCI-15-064",
+   "q": "कूड़ा किसे कहते हैं? / What is garbage?",
+   "options": [
+    "केवल हवा / Only air",
+    "केवल भोजन / Only food",
+    "केवल जल / Only water",
+    "घरों और उद्योगों से निकला अपशिष्ट / Waste from homes and industries"
+   ],
+   "answer": 3,
+   "explanation": "घरों और उद्योगों से निकले अपशिष्ट को कूड़ा कहते हैं।\nWaste from homes and industries is called garbage."
+  },
+  {
+   "id": "C10SCI-15-065",
+   "q": "कूड़े का उचित निपटान क्यों जरूरी है? / Why is proper garbage disposal needed?",
+   "options": [
+    "कूड़ा बढ़ाने के लिए / To increase garbage",
+    "प्रदूषण रोकने के लिए / To prevent pollution",
+    "जल बढ़ाने के लिए / To increase water",
+    "हवा बढ़ाने के लिए / To increase air"
+   ],
+   "answer": 1,
+   "explanation": "उचित निपटान से प्रदूषण और रोग रुकते हैं।\nProper disposal prevents pollution and disease."
+  },
+  {
+   "id": "C10SCI-15-066",
+   "q": "अपशिष्ट प्रबंधन का पहला सिद्धांत क्या है? / First principle of waste management?",
+   "options": [
+    "फेंकें / Throw",
+    "कम करें / Reduce",
+    "जलाएँ / Burn",
+    "दबाएँ / Bury"
+   ],
+   "answer": 1,
+   "explanation": "अपशिष्ट प्रबंधन का पहला सिद्धांत अपशिष्ट कम करना है।\nThe first principle of waste management is to reduce waste."
+  },
+  {
+   "id": "C10SCI-15-067",
+   "q": "3R का अर्थ क्या है? / What does 3R mean?",
+   "options": [
+    "Reduce, Reuse, Recycle / Reduce, Reuse, Recycle",
+    "Read, Write, Run / Read, Write, Run",
+    "Reduce, Remove, Rot / Reduce, Remove, Rot",
+    "Reuse, Refuse, Run / Reuse, Refuse, Run"
+   ],
+   "answer": 0,
+   "explanation": "3R का अर्थ है कम करना, पुनः उपयोग और पुनर्चक्रण।\n3R means Reduce, Reuse and Recycle."
+  },
+  {
+   "id": "C10SCI-15-068",
+   "q": "पुनर्चक्रण किसे कहते हैं? / What is recycling?",
+   "options": [
+    "वस्तु फेंकना / Throwing items",
+    "पुरानी वस्तु से नई वस्तु बनाना / Making new items from old items",
+    "वस्तु जलाना / Burning items",
+    "वस्तु दबाना / Burying items"
+   ],
+   "answer": 1,
+   "explanation": "पुरानी वस्तुओं को प्रसंस्करित कर नई वस्तु बनाना पुनर्चक्रण है।\nMaking new items from old items by processing is recycling."
+  },
+  {
+   "id": "C10SCI-15-069",
+   "q": "पुनः उपयोग किसे कहते हैं? / What is reuse?",
+   "options": [
+    "वस्तु को दोबारा काम में लाना / Using an item again",
+    "वस्तु को फेंकना / Throwing an item",
+    "वस्तु को जलाना / Burning an item",
+    "वस्तु को दबाना / Burying an item"
+   ],
+   "answer": 0,
+   "explanation": "किसी वस्तु को दोबारा काम में लाना पुनः उपयोग है।\nUsing an item again is reuse."
+  },
+  {
+   "id": "C10SCI-15-070",
+   "q": "पुनर्चक्रण का उदाहरण कौन है? / Example of recycling?",
+   "options": [
+    "कूड़ा दबाना / Burying garbage",
+    "कागज फेंकना / Throwing paper",
+    "प्लास्टिक जलाना / Burning plastic",
+    "पुराने कागज से नया कागज / New paper from old paper"
+   ],
+   "answer": 3,
+   "explanation": "पुराने कागज से नया कागज बनाना पुनर्चक्रण है।\nMaking new paper from old paper is recycling."
+  },
+  {
+   "id": "C10SCI-15-071",
+   "q": "पुनः उपयोग का उदाहरण कौन है? / Example of reuse?",
+   "options": [
+    "जार तोड़ना / Breaking a jar",
+    "जार फेंकना / Throwing a jar",
+    "जार जलाना / Burning a jar",
+    "जार का दोबारा उपयोग / Reusing a jar"
+   ],
+   "answer": 3,
+   "explanation": "जार को दोबारा उपयोग करना पुनः उपयोग है।\nUsing a jar again is reuse."
+  },
+  {
+   "id": "C10SCI-15-072",
+   "q": "कम करने का उदाहरण कौन है? / Example of reduce?",
+   "options": [
+    "कम पॉलिथीन का उपयोग / Using less polythene",
+    "अधिक पॉलिथीन / More polythene",
+    "पॉलिथीन जलाना / Burning polythene",
+    "पॉलिथीन दबाना / Burying polythene"
+   ],
+   "answer": 0,
+   "explanation": "कम पॉलिथीन का उपयोग करना अपशिष्ट कम करना है।\nUsing less polythene reduces waste."
+  },
+  {
+   "id": "C10SCI-15-073",
+   "q": "कंपोस्टिंग किसे कहते हैं? / What is composting?",
+   "options": [
+    "जैविक कूड़े से खाद बनाना / Making manure from organic waste",
+    "कूड़ा जलाना / Burning garbage",
+    "कूड़ा दबाना / Burying garbage",
+    "प्लास्टिक पिघलाना / Melting plastic"
+   ],
+   "answer": 0,
+   "explanation": "जैविक कूड़े को सड़ाकर खाद बनाना कंपोस्टिंग है।\nMaking manure by decomposing organic waste is composting."
+  },
+  {
+   "id": "C10SCI-15-074",
+   "q": "वर्मीकंपोस्टिंग में किसका उपयोग होता है? / What is used in vermicomposting?",
+   "options": [
+    "मछली / Fish",
+    "केंचुआ / Earthworms",
+    "चींटी / Ants",
+    "मक्खी / Flies"
+   ],
+   "answer": 1,
+   "explanation": "वर्मीकंपोस्टिंग में केंचुओं का उपयोग होता है।\nEarthworms are used in vermicomposting."
+  },
+  {
+   "id": "C10SCI-15-075",
+   "q": "भस्मीकरण किसे कहते हैं? / What is incineration?",
+   "options": [
+    "कूड़े को सड़ाना / Decomposing garbage",
+    "कूड़े को दबाना / Burying garbage",
+    "कूड़े को जलाना / Burning garbage",
+    "कूड़े को बाँटना / Distributing garbage"
+   ],
+   "answer": 2,
+   "explanation": "कूड़े को उच्च ताप पर जलाना भस्मीकरण है।\nBurning garbage at high temperature is incineration."
+  },
+  {
+   "id": "C10SCI-15-076",
+   "q": "लैंडफिल किसे कहते हैं? / What is a landfill?",
+   "options": [
+    "खाद बनाने की जगह / A place to make manure",
+    "कूड़ा जलाने की जगह / A place to burn garbage",
+    "कूड़े को दबाने की जगह / A place to bury garbage",
+    "जल भरने की जगह / A place to store water"
+   ],
+   "answer": 2,
+   "explanation": "लैंडफिल वह स्थान है जहाँ कूड़े को दबाकर दफनाया जाता है।\nA landfill is a place where garbage is buried."
+  },
+  {
+   "id": "C10SCI-15-077",
+   "q": "लैंडफिल से कौन सा प्रदूषण होता है? / Which pollution comes from landfills?",
+   "options": [
+    "भूजल प्रदूषण / Groundwater pollution",
+    "वायु शुद्धि / Air purification",
+    "जल शुद्धि / Water purification",
+    "मृदा उर्वरता / Soil fertility"
+   ],
+   "answer": 0,
+   "explanation": "लैंडफिल से रिसाव होकर भूजल प्रदूषित हो सकता है।\nLeachate from landfills can pollute groundwater."
+  },
+  {
+   "id": "C10SCI-15-078",
+   "q": "सीवेज किसे कहते हैं? / What is sewage?",
+   "options": [
+    "घरों से निकला अपशिष्ट जल / Wastewater from homes",
+    "पीने का पानी / Drinking water",
+    "वर्षा जल / Rainwater",
+    "बहता जल / Flowing water"
+   ],
+   "answer": 0,
+   "explanation": "घरों और संस्थानों से निकले अपशिष्ट जल को सीवेज कहते हैं।\nWastewater from homes and institutions is called sewage."
+  },
+  {
+   "id": "C10SCI-15-079",
+   "q": "सीवेज उपचार क्यों जरूरी है? / Why is sewage treatment needed?",
+   "options": [
+    "कीट बढ़ाने के लिए / To increase insects",
+    "जल बढ़ाने के लिए / To increase water",
+    "जल प्रदूषण रोकने के लिए / To prevent water pollution",
+    "गंध बढ़ाने के लिए / To increase smell"
+   ],
+   "answer": 2,
+   "explanation": "सीवेज उपचार से जल प्रदूषण और बीमारियाँ रुकती हैं।\nSewage treatment prevents water pollution and disease."
+  },
+  {
+   "id": "C10SCI-15-080",
+   "q": "प्रदूषण किसे कहते हैं? / What is pollution?",
+   "options": [
+    "हरियाली बढ़ना / Increase of greenery",
+    "पर्यावरण की सफाई / Cleaning of environment",
+    "जल का संचय / Storage of water",
+    "पर्यावरण में हानिकारक पदार्थों का मिलना / Addition of harmful substances to the environment"
+   ],
+   "answer": 3,
+   "explanation": "पर्यावरण में हानिकारक पदार्थों के मिलने को प्रदूषण कहते हैं।\nAdding harmful substances to the environment is called pollution."
+  },
+  {
+   "id": "C10SCI-15-081",
+   "q": "प्रदूषक किसे कहते हैं? / What is a pollutant?",
+   "options": [
+    "प्रदूषण फैलाने वाला पदार्थ / A substance that causes pollution",
+    "स्वच्छ वायु / Clean air",
+    "शुद्ध जल / Pure water",
+    "हरा पौधा / Green plant"
+   ],
+   "answer": 0,
+   "explanation": "प्रदूषण फैलाने वाले पदार्थ को प्रदूषक कहते हैं।\nA substance that causes pollution is called a pollutant."
+  },
+  {
+   "id": "C10SCI-15-082",
+   "q": "वायु प्रदूषण का मुख्य कारण कौन है? / Main cause of air pollution?",
+   "options": [
+    "वर्षा / Rain",
+    "वृक्षारोपण / Tree plantation",
+    "वाहन और उद्योग / Vehicles and industries",
+    "पवन / Wind"
+   ],
+   "answer": 2,
+   "explanation": "वाहन और उद्योग वायु प्रदूषण के मुख्य कारण हैं।\nVehicles and industries are main causes of air pollution."
+  },
+  {
+   "id": "C10SCI-15-083",
+   "q": "वायु प्रदूषण से कौन सा रोग होता है? / Which disease is caused by air pollution?",
+   "options": [
+    "टाइफाइड / Typhoid",
+    "श्वसन रोग / Respiratory disease",
+    "मलेरिया / Malaria",
+    "डेंगू / Dengue"
+   ],
+   "answer": 1,
+   "explanation": "वायु प्रदूषण से अस्थमा जैसे श्वसन रोग होते हैं।\nAir pollution causes respiratory diseases like asthma."
+  },
+  {
+   "id": "C10SCI-15-084",
+   "q": "जल प्रदूषण का मुख्य कारण कौन है? / Main cause of water pollution?",
+   "options": [
+    "सीवेज और उद्योगीय अपशिष्ट / Sewage and industrial waste",
+    "वृक्षारोपण / Tree plantation",
+    "वर्षा / Rain",
+    "पवन / Wind"
+   ],
+   "answer": 0,
+   "explanation": "सीवेज और उद्योगीय अपशिष्ट जल प्रदूषण के मुख्य कारण हैं।\nSewage and industrial waste are main causes of water pollution."
+  },
+  {
+   "id": "C10SCI-15-085",
+   "q": "जल प्रदूषण से कौन सा रोग होता है? / Which disease is caused by water pollution?",
+   "options": [
+    "हैजा / Cholera",
+    "अस्थमा / Asthma",
+    "मोतियाबिंद / Cataract",
+    "त्वचा कैंसर / Skin cancer"
+   ],
+   "answer": 0,
+   "explanation": "दूषित जल से हैजा और टाइफाइड जैसे रोग होते हैं।\nPolluted water causes diseases like cholera and typhoid."
+  },
+  {
+   "id": "C10SCI-15-086",
+   "q": "मृदा प्रदूषण का कारण कौन है? / Cause of soil pollution?",
+   "options": [
+    "वृक्षारोपण / Tree plantation",
+    "जैविक खाद / Organic manure",
+    "रासायनिक उर्वरक और कीटनाशक / Chemical fertilizers and pesticides",
+    "वर्षा / Rain"
+   ],
+   "answer": 2,
+   "explanation": "अधिक रासायनिक उर्वरक और कीटनाशक मृदा प्रदूषण करते हैं।\nExcess chemical fertilizers and pesticides cause soil pollution."
+  },
+  {
+   "id": "C10SCI-15-087",
+   "q": "ध्वनि प्रदूषण का कारण कौन है? / Cause of noise pollution?",
+   "options": [
+    "पेड़ों की सरसराहट / Rustling of leaves",
+    "पक्षियों की चहक / Birds chirping",
+    "हल्की वर्षा / Light rain",
+    "तेज ध्वनि वाले वाहन और लाउडस्पीकर / Loud vehicles and loudspeakers"
+   ],
+   "answer": 3,
+   "explanation": "तेज ध्वनि वाले वाहन और लाउडस्पीकर ध्वनि प्रदूषण करते हैं।\nLoud vehicles and loudspeakers cause noise pollution."
+  },
+  {
+   "id": "C10SCI-15-088",
+   "q": "ध्वनि प्रदूषण से क्या प्रभाव होता है? / Effect of noise pollution?",
+   "options": [
+    "भूलने की कमी / Better memory",
+    "दृष्टि बढ़ना / Better vision",
+    "सुनने की क्षमता घटना / Hearing loss",
+    "शक्ति बढ़ना / More strength"
+   ],
+   "answer": 2,
+   "explanation": "ध्वनि प्रदूषण से सुनने की क्षमता घट सकती है और तनाव बढ़ता है।\nNoise pollution can reduce hearing and increase stress."
+  },
+  {
+   "id": "C10SCI-15-089",
+   "q": "यूट्रोफिकेशन किसे कहते हैं? / What is eutrophication?",
+   "options": [
+    "जल का वाष्पीकरण / Evaporation of water",
+    "जल में पोषक तत्वों के बढ़ने से शैवाल का बढ़ना / Growth of algae due to added nutrients in water",
+    "जल का जमना / Freezing of water",
+    "जल का बहना / Flow of water"
+   ],
+   "answer": 1,
+   "explanation": "जल में पोषक तत्व बढ़ने से शैवाल तेजी से बढ़ते हैं, इसे यूट्रोफिकेशन कहते हैं।\nAdded nutrients in water cause rapid algae growth, called eutrophication."
+  },
+  {
+   "id": "C10SCI-15-090",
+   "q": "यूट्रोफिकेशन का कारण कौन है? / Cause of eutrophication?",
+   "options": [
+    "वर्षा जल / Rainwater",
+    "वृक्षारोपण / Tree plantation",
+    "खेतों से बहकर आने वाली खाद और सीवेज / Fertilizer runoff and sewage",
+    "पवन / Wind"
+   ],
+   "answer": 2,
+   "explanation": "खेतों की खाद और सीवेज जल में मिलकर यूट्रोफिकेशन करते हैं।\nFertilizer runoff and sewage entering water cause eutrophication."
+  },
+  {
+   "id": "C10SCI-15-091",
+   "q": "यूट्रोफिकेशन से जल में क्या होता है? / What happens in water due to eutrophication?",
+   "options": [
+    "ऑक्सीजन घटती है / Oxygen decreases",
+    "ऑक्सीजन बढ़ती है / Oxygen increases",
+    "जल शुद्ध होता है / Water becomes pure",
+    "जल ठंडा होता है / Water becomes cold"
+   ],
+   "answer": 0,
+   "explanation": "शैवाल सड़ने पर जल में घुली ऑक्सीजन घट जाती है।\nWhen algae decay, dissolved oxygen in water decreases."
+  },
+  {
+   "id": "C10SCI-15-092",
+   "q": "यूट्रोफिकेशन से मछलियों पर क्या प्रभाव होता है? / Effect of eutrophication on fish?",
+   "options": [
+    "मछलियाँ बढ़ती हैं / Fish increase",
+    "मछलियाँ मर जाती हैं / Fish die",
+    "मछलियाँ नाचती हैं / Fish dance",
+    "कोई प्रभाव नहीं / No effect"
+   ],
+   "answer": 1,
+   "explanation": "ऑक्सीजन की कमी से जल जीव मर जाते हैं।\nDue to low oxygen, aquatic animals die."
+  },
+  {
+   "id": "C10SCI-15-093",
+   "q": "वनोन्मूलन किसे कहते हैं? / What is deforestation?",
+   "options": [
+    "वन में वर्षा / Rain in forest",
+    "वन लगाना / Planting forests",
+    "वन की रक्षा / Protecting forests",
+    "वनों की कटाई / Cutting of forests"
+   ],
+   "answer": 3,
+   "explanation": "बड़े पैमाने पर पेड़ों की कटाई वनोन्मूलन है।\nLarge-scale cutting of trees is deforestation."
+  },
+  {
+   "id": "C10SCI-15-094",
+   "q": "वनोन्मूलन का प्रभाव कौन है? / Effect of deforestation?",
+   "options": [
+    "मृदा अपरदन / Soil erosion",
+    "वर्षा वृद्धि / More rain",
+    "ऑक्सीजन वृद्धि / More oxygen",
+    "भूजल वृद्धि / More groundwater"
+   ],
+   "answer": 0,
+   "explanation": "वनोन्मूलन से मृदा अपरदन और बाढ़ बढ़ती है।\nDeforestation increases soil erosion and floods."
+  },
+  {
+   "id": "C10SCI-15-095",
+   "q": "वनोन्मूलन से कौन सी गैस बढ़ती है? / Which gas increases due to deforestation?",
+   "options": [
+    "CO2 / CO2",
+    "O2 / O2",
+    "N2 / N2",
+    "He / He"
+   ],
+   "answer": 0,
+   "explanation": "पेड़ CO2 लेते हैं; वन कटने से वातावरण में CO2 बढ़ती है।\nTrees take up CO2; deforestation increases CO2 in the atmosphere."
+  },
+  {
+   "id": "C10SCI-15-096",
+   "q": "वन संरक्षण का उपाय कौन है? / Method of forest conservation?",
+   "options": [
+    "खनन / Mining",
+    "पेड़ काटना / Cutting trees",
+    "जंगल जलाना / Burning forests",
+    "वृक्षारोपण / Tree plantation"
+   ],
+   "answer": 3,
+   "explanation": "वृक्षारोपण और वनों की रक्षा से वन संरक्षण होता है।\nTree plantation and protection of forests conserve forests."
+  },
+  {
+   "id": "C10SCI-15-097",
+   "q": "जल संरक्षण का उपाय कौन है? / Method of water conservation?",
+   "options": [
+    "तालाब भरना / Filling ponds with soil",
+    "नल बहती छोड़ना / Leaving taps running",
+    "जल बर्बाद करना / Wasting water",
+    "वर्षा जल संचय / Rainwater harvesting"
+   ],
+   "answer": 3,
+   "explanation": "वर्षा जल का संचय जल संरक्षण का अच्छा उपाय है।\nRainwater harvesting is a good way to conserve water."
+  },
+  {
+   "id": "C10SCI-15-098",
+   "q": "वर्षा जल संचय किसे कहते हैं? / What is rainwater harvesting?",
+   "options": [
+    "वर्षा रोकना / Stopping rain",
+    "वर्षा के जल को इकट्ठा करना / Collecting rainwater",
+    "वर्षा बढ़ाना / Increasing rain",
+    "नदी बहाना / Flowing river"
+   ],
+   "answer": 1,
+   "explanation": "वर्षा के जल को इकट्ठा कर भूजल में या टंकी में रखना वर्षा जल संचय है।\nCollecting rainwater and storing it in tanks or groundwater is rainwater harvesting."
+  },
+  {
+   "id": "C10SCI-15-099",
+   "q": "जल संरक्षण क्यों जरूरी है? / Why is water conservation needed?",
+   "options": [
+    "जल हानिकारक है / Water is harmful",
+    "जल असीमित है / Water is unlimited",
+    "जल की जरूरत नहीं / Water is not needed",
+    "जल सीमित है / Water is limited"
+   ],
+   "answer": 3,
+   "explanation": "मीठा जल सीमित है, इसलिए उसका संरक्षण जरूरी है।\nFresh water is limited, so its conservation is necessary."
+  },
+  {
+   "id": "C10SCI-15-100",
+   "q": "BLUE जल का स्रोत क्या है? / Source of fresh water?",
+   "options": [
+    "समुद्र / Sea",
+    "वर्षा और नदियाँ / Rain and rivers",
+    "मरुस्थल / Desert",
+    "लावा / Lava"
+   ],
+   "answer": 1,
+   "explanation": "वर्षा और नदियाँ मीठे जल के मुख्य स्रोत हैं।\nRain and rivers are main sources of fresh water."
+  },
+  {
+   "id": "C10SCI-15-101",
+   "q": "BSEB शैली: निम्न में से कौन पारिस्थितिक तंत्र का जैविक घटक है? / BSEB style: Which is a biotic component of an ecosystem?",
+   "options": [
+    "वायु / Air",
+    "सूर्य का प्रकाश / Sunlight",
+    "मिट्टी / Soil",
+    "हरे पौधे / Green plants"
+   ],
+   "answer": 3,
+   "explanation": "हरे पौधे जीवित हैं, इसलिए वे जैविक घटक हैं।\nGreen plants are living, so they are biotic components."
+  },
+  {
+   "id": "C10SCI-15-102",
+   "q": "BSEB शैली: निम्न में से कौन अजैविक घटक है? / BSEB style: Which is an abiotic component?",
+   "options": [
+    "तापमान / Temperature",
+    "घास / Grass",
+    "बकरी / Goat",
+    "बैक्टीरिया / Bacteria"
+   ],
+   "answer": 0,
+   "explanation": "तापमान निर्जीव है, इसलिए वह अजैविक घटक है।\nTemperature is non-living, so it is an abiotic component."
+  },
+  {
+   "id": "C10SCI-15-103",
+   "q": "BSEB शैली: निम्न में से कौन उत्पादक है? / BSEB style: Which is a producer?",
+   "options": [
+    "हरा पौधा / Green plant",
+    "हिरण / Deer",
+    "बाघ / Tiger",
+    "कवक / Fungus"
+   ],
+   "answer": 0,
+   "explanation": "हरा पौधा प्रकाश संश्लेषण से भोजन बनाता है।\nA green plant makes food by photosynthesis."
+  },
+  {
+   "id": "C10SCI-15-104",
+   "q": "BSEB शैली: निम्न में से कौन अपघटक है? / BSEB style: Which is a decomposer?",
+   "options": [
+    "कवक / Fungus",
+    "हाथी / Elephant",
+    "पेड़ / Tree",
+    "मुर्गी / Hen"
+   ],
+   "answer": 0,
+   "explanation": "कवक मृत जीवों को सड़ाता है, इसलिए वह अपघटक है।\nFungus breaks down dead organisms, so it is a decomposer."
+  },
+  {
+   "id": "C10SCI-15-105",
+   "q": "BSEB शैली: निम्न में से कौन सी खाद्य शृंखला सही है? / BSEB style: Which food chain is correct?",
+   "options": [
+    "हिरण → घास → बाघ / Deer → grass → tiger",
+    "बाघ → हिरण → घास / Tiger → deer → grass",
+    "घास → हिरण → बाघ / Grass → deer → tiger",
+    "घास → बाघ → हिरण / Grass → tiger → deer"
+   ],
+   "answer": 2,
+   "explanation": "घास उत्पादक है, हिरण प्राथमिक और बाघ द्वितीयक उपभोक्ता है।\nGrass is producer, deer is primary consumer and tiger is secondary consumer."
+  },
+  {
+   "id": "C10SCI-15-106",
+   "q": "BSEB शैली: निम्न में से कौन जैव आवर्धन दिखाता है? / BSEB style: Which shows biomagnification?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "DDT / DDT",
+    "नाइट्रोजन / Nitrogen",
+    "जल / Water"
+   ],
+   "answer": 1,
+   "explanation": "DDT अपघटित नहीं होता और खाद्य शृंखला में सांद्रित होता है।\nDDT does not decompose and concentrates in the food chain."
+  },
+  {
+   "id": "C10SCI-15-107",
+   "q": "BSEB शैली: ओजोन परत के क्षरण के लिए मुख्य रूप से कौन जिम्मेदार है? / BSEB style: Main cause of ozone depletion?",
+   "options": [
+    "O2 / O2",
+    "CO2 / CO2",
+    "CFC / CFC",
+    "N2 / N2"
+   ],
+   "answer": 2,
+   "explanation": "CFC ओजोन परत के क्षरण का मुख्य कारण है।\nCFC is the main cause of ozone layer depletion."
+  },
+  {
+   "id": "C10SCI-15-108",
+   "q": "BSEB शैली: ओजोन परत किस वायुमंडलीय परत में पाई जाती है? / BSEB style: Ozone layer is found in which atmospheric layer?",
+   "options": [
+    "आयनमंडल / Ionosphere",
+    "क्षोभमंडल / Troposphere",
+    "समतापमंडल / Stratosphere",
+    "बहिर्मंडल / Exosphere"
+   ],
+   "answer": 2,
+   "explanation": "ओजोन परत समतापमंडल में पाई जाती है।\nThe ozone layer is found in the stratosphere."
+  },
+  {
+   "id": "C10SCI-15-109",
+   "q": "BSEB शैली: निम्न में से कौन अपघटनीय अपशिष्ट है? / BSEB style: Which is biodegradable waste?",
+   "options": [
+    "काँच / Glass",
+    "प्लास्टिक / Plastic",
+    "कागज / Paper",
+    "नायलॉन / Nylon"
+   ],
+   "answer": 2,
+   "explanation": "कागज सूक्ष्मजीवों द्वारा सड़ जाता है।\nPaper decomposes by microorganisms."
+  },
+  {
+   "id": "C10SCI-15-110",
+   "q": "BSEB शैली: निम्न में से कौन अनपघटनीय अपशिष्ट है? / BSEB style: Which is non-biodegradable waste?",
+   "options": [
+    "भोजन का अपशिष्ट / Food waste",
+    "सब्जी के छिलके / Vegetable peels",
+    "पत्तियाँ / Leaves",
+    "प्लास्टिक / Plastic"
+   ],
+   "answer": 3,
+   "explanation": "प्लास्टिक सूक्ष्मजीवों द्वारा नहीं सड़ता।\nPlastic does not decompose by microorganisms."
+  },
+  {
+   "id": "C10SCI-15-111",
+   "q": "BSEB शैली: कीटनाशकों का अत्यधिक उपयोग क्यों हानिकारक है? / BSEB style: Why is the excessive use of pesticides harmful?",
+   "options": [
+    "यह मिट्टी की उर्वरता बढ़ाता है / It increases soil fertility",
+    "यह मिट्टी और जल को प्रदूषित करता है / It causes soil and water pollution",
+    "यह मृदा अपरदन घटाता है / It reduces soil erosion",
+    "यह भूजल बढ़ाता है / It increases groundwater"
+   ],
+   "answer": 1,
+   "explanation": "कीटनाशकों का अत्यधिक उपयोग मिट्टी और जल को प्रदूषित करता है।\nExcessive use of pesticides pollutes soil and water."
+  },
+  {
+   "id": "C10SCI-15-112",
+   "q": "BSEB शैली: पुनर्चक्रण का सही उदाहरण कौन है? / BSEB style: Correct example of recycling?",
+   "options": [
+    "प्लास्टिक जलाना / Burning plastic",
+    "पुरानी प्लास्टिक से नई वस्तु / New item from old plastic",
+    "प्लास्टिक फेंकना / Throwing plastic",
+    "प्लास्टिक दबाना / Burying plastic"
+   ],
+   "answer": 1,
+   "explanation": "पुरानी प्लास्टिक को प्रसंस्करित कर नई वस्तु बनाना पुनर्चक्रण है।\nProcessing old plastic into a new item is recycling."
+  },
+  {
+   "id": "C10SCI-15-113",
+   "q": "BSEB शैली: कूड़े से खाद बनाने की क्रिया क्या है? / BSEB style: Making manure from garbage is called?",
+   "options": [
+    "लैंडफिल / Landfill",
+    "भस्मीकरण / Incineration",
+    "कंपोस्टिंग / Composting",
+    "पुनर्चक्रण / Recycling"
+   ],
+   "answer": 2,
+   "explanation": "जैविक कूड़े से खाद बनाना कंपोस्टिंग है।\nMaking manure from organic garbage is composting."
+  },
+  {
+   "id": "C10SCI-15-114",
+   "q": "BSEB शैली: वर्मीकंपोस्टिंग में केंचुए का क्या काम है? / BSEB style: Role of earthworms in vermicomposting?",
+   "options": [
+    "कूड़ा जलाना / Burning waste",
+    "कूड़े को खाद में बदलना / Converting waste into manure",
+    "प्लास्टिक पिघलाना / Melting plastic",
+    "जल बढ़ाना / Increasing water"
+   ],
+   "answer": 1,
+   "explanation": "केंचुए जैविक कूड़े को खाद में बदलते हैं।\nEarthworms convert organic waste into manure."
+  },
+  {
+   "id": "C10SCI-15-115",
+   "q": "BSEB शैली: कूड़े को जलाने की क्रिया क्या कहलाती है? / BSEB style: Burning of garbage is called?",
+   "options": [
+    "भस्मीकरण / Incineration",
+    "कंपोस्टिंग / Composting",
+    "पुनर्चक्रण / Recycling",
+    "वर्मीकंपोस्टिंग / Vermicomposting"
+   ],
+   "answer": 0,
+   "explanation": "कूड़े को जलाना भस्मीकरण कहलाता है।\nBurning garbage is called incineration."
+  },
+  {
+   "id": "C10SCI-15-116",
+   "q": "BSEB शैली: निम्न में से कौन जल प्रदूषण का कारण है? / BSEB style: Which causes water pollution?",
+   "options": [
+    "पवन / Wind",
+    "वृक्षारोपण / Tree plantation",
+    "वर्षा जल / Rainwater",
+    "सीवेज / Sewage"
+   ],
+   "answer": 3,
+   "explanation": "सीवेज जल में मिलकर उसे प्रदूषित करता है।\nSewage pollutes water."
+  },
+  {
+   "id": "C10SCI-15-117",
+   "q": "BSEB शैली: यूट्रोफिकेशन से जल में किसकी कमी होती है? / BSEB style: Eutrophication causes shortage of what in water?",
+   "options": [
+    "नाइट्रोजन / Nitrogen",
+    "ऑक्सीजन / Oxygen",
+    "कैल्शियम / Calcium",
+    "लोहा / Iron"
+   ],
+   "answer": 1,
+   "explanation": "शैवाल के सड़ने पर जल में ऑक्सीजन की कमी हो जाती है।\nDecay of algae causes oxygen shortage in water."
+  },
+  {
+   "id": "C10SCI-15-118",
+   "q": "BSEB शैली: निम्न में से कौन ग्रीनहाउस गैस नहीं है? / BSEB style: Which is not a greenhouse gas?",
+   "options": [
+    "जल वाष्प / Water vapor",
+    "CO2 / CO2",
+    "मेथेन / Methane",
+    "ऑक्सीजन / Oxygen"
+   ],
+   "answer": 3,
+   "explanation": "ऑक्सीजन ग्रीनहाउस गैस नहीं है।\nOxygen is not a greenhouse gas."
+  },
+  {
+   "id": "C10SCI-15-119",
+   "q": "BSEB शैली: वैश्विक तापन का मुख्य कारण कौन है? / BSEB style: Main cause of global warming?",
+   "options": [
+    "ग्रीनहाउस गैसों का बढ़ना / Increase of greenhouse gases",
+    "ऑक्सीजन का बढ़ना / Increase of oxygen",
+    "वर्षा का बढ़ना / Increase of rain",
+    "वृक्षारोपण / Tree plantation"
+   ],
+   "answer": 0,
+   "explanation": "ग्रीनहाउस गैसों के बढ़ने से वैश्विक तापन होता है।\nIncrease in greenhouse gases causes global warming."
+  },
+  {
+   "id": "C10SCI-15-120",
+   "q": "BSEB शैली: अम्ल वर्षा से किसे हानि होती है? / BSEB style: Acid rain harms which?",
+   "options": [
+    "फसल और भवन / Crops and buildings",
+    "केवल प्लास्टिक / Only plastic",
+    "केवल काँच / Only glass",
+    "केवल धातु / Only metal"
+   ],
+   "answer": 0,
+   "explanation": "अम्ल वर्षा फसलों, पौधों और भवनों को हानि पहुँचाती है।\nAcid rain harms crops, plants and buildings."
+  },
+  {
+   "id": "C10SCI-15-121",
+   "q": "BSEB शैली: वनोन्मूलन से कौन सा प्रभाव होता है? / BSEB style: Effect of deforestation?",
+   "options": [
+    "वन वृद्धि / Forest growth",
+    "मृदा अपरदन / Soil erosion",
+    "वर्षा वृद्धि / More rain",
+    "भूजल वृद्धि / More groundwater"
+   ],
+   "answer": 1,
+   "explanation": "वनोन्मूलन से मृदा अपरदन बढ़ता है।\nDeforestation increases soil erosion."
+  },
+  {
+   "id": "C10SCI-15-122",
+   "q": "वैज्ञानिक जाँच: खाद्य शृंखला में ऊर्जा का चक्रण होता है या एकदिशीय प्रवाह? / Scientific check: Does energy cycle or flow one way in a food chain?",
+   "options": [
+    "दोनों / Both",
+    "चक्रण / Cycling",
+    "एकदिशीय प्रवाह / One-way flow",
+    "कोई प्रवाह नहीं / No flow"
+   ],
+   "answer": 2,
+   "explanation": "ऊर्जा खाद्य शृंखला में एकदिशीय रूप से बहती है, वह वापस नहीं लौटती।\nEnergy flows one way in a food chain and does not return."
+  },
+  {
+   "id": "C10SCI-15-123",
+   "q": "वैज्ञानिक जाँच: क्या पोषक तत्व पारिस्थितिक तंत्र में चक्रित होते हैं? / Scientific check: Do nutrients cycle in an ecosystem?",
+   "options": [
+    "नहीं, नष्ट हो जाते हैं / No, they are lost",
+    "हाँ, अपघटकों द्वारा / Yes, through decomposers",
+    "केवल जल में / Only in water",
+    "केवल वायु में / Only in air"
+   ],
+   "answer": 1,
+   "explanation": "अपघटक मृत जीवों से पोषक तत्व लौटाते हैं, इसलिए पोषक तत्व चक्रित होते हैं।\nDecomposers return nutrients from dead organisms, so nutrients cycle."
+  },
+  {
+   "id": "C10SCI-15-124",
+   "q": "वैज्ञानिक जाँच: क्या ऊर्जा पिरामिड उल्टा हो सकता है? / Scientific check: Can an energy pyramid be inverted?",
+   "options": [
+    "हमेशा हाँ / Always yes",
+    "सामान्यतः नहीं / Usually no",
+    "केवल जल में / Only in water",
+    "केवल मरुस्थल में / Only in desert"
+   ],
+   "answer": 1,
+   "explanation": "ऊर्जा हर स्तर पर घटती है, इसलिए ऊर्जा पिरामिड सामान्यतः उल्टा नहीं होता।\nEnergy decreases at each level, so an energy pyramid is usually not inverted."
+  },
+  {
+   "id": "C10SCI-15-125",
+   "q": "वैज्ञानिक जाँच: क्या सभी जीव अपघटक होते हैं? / Scientific check: Are all organisms decomposers?",
+   "options": [
+    "केवल जानवर / Only animals",
+    "हाँ / Yes",
+    "केवल पौधे / Only plants",
+    "नहीं / No"
+   ],
+   "answer": 3,
+   "explanation": "केवल कुछ सूक्ष्मजीव और कवक अपघटक होते हैं।\nOnly some microorganisms and fungi are decomposers."
+  },
+  {
+   "id": "C10SCI-15-126",
+   "q": "वैज्ञानिक जाँच: क्या बैक्टीरिया सभी हानिकारक होते हैं? / Scientific check: Are all bacteria harmful?",
+   "options": [
+    "हाँ, सभी हानिकारक / Yes, all are harmful",
+    "नहीं, कुछ उपयोगी हैं / No, some are useful",
+    "केवल जल में / Only in water",
+    "केवल मिट्टी में / Only in soil"
+   ],
+   "answer": 1,
+   "explanation": "कुछ बैक्टीरिया अपघटन और दही बनाने में उपयोगी हैं।\nSome bacteria are useful in decomposition and making curd."
+  },
+  {
+   "id": "C10SCI-15-127",
+   "q": "वैज्ञानिक जाँच: क्या प्लास्टिक अपघटनीय है? / Scientific check: Is plastic biodegradable?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "केवल गर्म में / Only in heat"
+   ],
+   "answer": 1,
+   "explanation": "प्लास्टिक सूक्ष्मजीवों द्वारा आसानी से नहीं सड़ता।\nPlastic does not decompose easily by microorganisms."
+  },
+  {
+   "id": "C10SCI-15-128",
+   "q": "वैज्ञानिक जाँच: क्या सभी अनपघटनीय पदार्थ जहरीले होते हैं? / Scientific check: Are all non-biodegradable substances toxic?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "केवल प्लास्टिक / Only plastic",
+    "केवल धातु / Only metals"
+   ],
+   "answer": 1,
+   "explanation": "काँच और धातु अनपघटनीय हैं, पर सभी जहरीले नहीं।\nGlass and metals are non-biodegradable but not all are toxic."
+  },
+  {
+   "id": "C10SCI-15-129",
+   "q": "वैज्ञानिक जाँच: क्या जैव आवर्धन में प्रदूषक नीचे के स्तर पर अधिक होता है? / Scientific check: Is pollutant higher at lower trophic level in biomagnification?",
+   "options": [
+    "केवल उत्पादक में / Only in producers",
+    "हाँ / Yes",
+    "सभी में समान / Equal in all",
+    "नहीं, ऊपर अधिक / No, higher at top"
+   ],
+   "answer": 3,
+   "explanation": "जैव आवर्धन में प्रदूषक ऊपरी पोषी स्तरों पर अधिक सांद्रित होता है।\nIn biomagnification, pollutant is more concentrated at higher trophic levels."
+  },
+  {
+   "id": "C10SCI-15-130",
+   "q": "वैज्ञानिक जाँच: क्या ओजोन ऑक्सीजन का ही रूप है? / Scientific check: Is ozone a form of oxygen?",
+   "options": [
+    "नहीं, H2O / No, H2O",
+    "नहीं, CO2 / No, CO2",
+    "नहीं, N2 / No, N2",
+    "हाँ, O3 / Yes, O3"
+   ],
+   "answer": 3,
+   "explanation": "ओजोन ऑक्सीजन के तीन परमाणुओं से बना O3 है।\nOzone is O3, made of three oxygen atoms."
+  },
+  {
+   "id": "C10SCI-15-131",
+   "q": "वैज्ञानिक जाँच: क्या ओजोन परत साँस के लिए ऑक्सीजन देती है? / Scientific check: Does the ozone layer give oxygen to breathe?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "केवल रात में / Only at night",
+    "केवल सुबह / Only in morning"
+   ],
+   "answer": 1,
+   "explanation": "ओजोन परत पराबैंगनी किरणों से बचाती है, साँस की ऑक्सीजन नहीं देती।\nThe ozone layer protects from ultraviolet rays; it does not give oxygen to breathe."
+  },
+  {
+   "id": "C10SCI-15-132",
+   "q": "वैज्ञानिक जाँच: क्या CO2 ग्रीनहाउस गैस है? / Scientific check: Is CO2 a greenhouse gas?",
+   "options": [
+    "केवल जल में / Only in water",
+    "नहीं / No",
+    "केवल ठंड में / Only in cold",
+    "हाँ / Yes"
+   ],
+   "answer": 3,
+   "explanation": "CO2 ऊष्मा रोकती है, इसलिए वह ग्रीनहाउस गैस है।\nCO2 traps heat, so it is a greenhouse gas."
+  },
+  {
+   "id": "C10SCI-15-133",
+   "q": "वैज्ञानिक जाँच: क्या वैश्विक तापन से समुद्र स्तर बढ़ता है? / Scientific check: Does global warming raise sea level?",
+   "options": [
+    "कोई प्रभाव नहीं / No effect",
+    "नहीं / No",
+    "घटता है / It falls",
+    "हाँ / Yes"
+   ],
+   "answer": 3,
+   "explanation": "बर्फ पिघलने से समुद्र का जलस्तर बढ़ता है।\nMelting ice raises sea level."
+  },
+  {
+   "id": "C10SCI-15-134",
+   "q": "वैज्ञानिक जाँच: क्या अम्ल वर्षा का pH सामान्य वर्षा से कम होता है? / Scientific check: Is pH of acid rain lower than normal rain?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "बराबर / Equal",
+    "अधिक / Higher"
+   ],
+   "answer": 0,
+   "explanation": "अम्ल वर्षा का pH सामान्य वर्षा से कम होता है।\nAcid rain has lower pH than normal rain."
+  },
+  {
+   "id": "C10SCI-15-135",
+   "q": "वैज्ञानिक जाँच: क्या यूट्रोफिकेशन से जल की गुणवत्ता बढ़ती है? / Scientific check: Does eutrophication improve water quality?",
+   "options": [
+    "हमेशा समान / Always same",
+    "हाँ / Yes",
+    "नहीं, घटती है / No, it decreases",
+    "केवल सर्दी में / Only in winter"
+   ],
+   "answer": 2,
+   "explanation": "यूट्रोफिकेशन से ऑक्सीजन घटती है और जल की गुणवत्ता गिरती है।\nEutrophication reduces oxygen and lowers water quality."
+  },
+  {
+   "id": "C10SCI-15-136",
+   "q": "वैज्ञानिक जाँच: क्या वनोन्मूलन से भूजल बढ़ता है? / Scientific check: Does deforestation increase groundwater?",
+   "options": [
+    "नहीं, घटता है / No, it decreases",
+    "हाँ / Yes",
+    "समान रहता है / Remains same",
+    "केवल वर्षा में / Only in rain"
+   ],
+   "answer": 0,
+   "explanation": "पेड़ भूजल को रोकते हैं; वन कटने से भूजल घटता है।\nTrees help groundwater recharge; deforestation reduces groundwater."
+  },
+  {
+   "id": "C10SCI-15-137",
+   "q": "वैज्ञानिक जाँच: क्या 10% नियम में शेष 90% ऊर्जा अगले स्तर पर जाती है? / Scientific check: In 10% law, does the remaining 90% go to next level?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "आधी जाती है / Half goes",
+    "सब जाती है / All goes"
+   ],
+   "answer": 0,
+   "explanation": "केवल 10% ऊर्जा अगले स्तर पर जाती है; शेष ऊष्मा में नष्ट होती है।\nOnly 10% energy goes to next level; the rest is lost as heat."
+  },
+  {
+   "id": "C10SCI-15-138",
+   "q": "वैज्ञानिक जाँच: क्या अपघटक खाद्य शृंखला में बहुत अधिक ऊर्जा लेते हैं? / Scientific check: Do decomposers take much energy in a food chain?",
+   "options": [
+    "नहीं, वे अपशिष्ट सड़ाते हैं / No, they break down waste",
+    "हाँ / Yes",
+    "केवल पौधे / Only plants",
+    "केवल जानवर / Only animals"
+   ],
+   "answer": 0,
+   "explanation": "अपघटक मृत पदार्थ और अपशिष्ट सड़ाकर पोषक तत्व लौटाते हैं।\nDecomposers break down dead matter and waste and return nutrients."
+  },
+  {
+   "id": "C10SCI-15-139",
+   "q": "वैज्ञानिक जाँच: क्या वायु प्रदूषण से ओजोन परत का क्षरण होता है? / Scientific check: Does air pollution deplete the ozone layer?",
+   "options": [
+    "केवल जल वाष्प / Only water vapor",
+    "केवल O2 / Only O2",
+    "केवल CO2 / Only CO2",
+    "कुछ प्रदूषक करते हैं / Some pollutants do"
+   ],
+   "answer": 3,
+   "explanation": "CFC जैसे प्रदूषक ओजोन परत का क्षरण करते हैं।\nPollutants like CFC deplete the ozone layer."
+  },
+  {
+   "id": "C10SCI-15-140",
+   "q": "वैज्ञानिक जाँच: क्या ध्वनि प्रदूषण से केवल सुनने पर असर होता है? / Scientific check: Does noise pollution affect only hearing?",
+   "options": [
+    "केवल आँख / Only eyes",
+    "हाँ, केवल सुनना / Yes, only hearing",
+    "नहीं, तनाव भी बढ़ता है / No, it also increases stress",
+    "कोई असर नहीं / No effect"
+   ],
+   "answer": 2,
+   "explanation": "ध्वनि प्रदूषण से तनाव, अनिद्रा और सुनने की समस्या होती है।\nNoise pollution causes stress, sleep loss and hearing problems."
+  },
+  {
+   "id": "C10SCI-15-141",
+   "q": "वैज्ञानिक जाँच: क्या पौधे रात में प्रकाश संश्लेषण करते हैं? / Scientific check: Do plants do photosynthesis at night?",
+   "options": [
+    "केवल चाँदनी में / Only in moonlight",
+    "हाँ / Yes",
+    "नहीं / No",
+    "हमेशा / Always"
+   ],
+   "answer": 2,
+   "explanation": "प्रकाश संश्लेषण के लिए सूर्य के प्रकाश की जरूरत है, इसलिए यह दिन में होता है।\nPhotosynthesis needs sunlight, so it happens during the day."
+  },
+  {
+   "id": "C10SCI-15-142",
+   "q": "जीवमंडल किसे कहते हैं? / What is the biosphere?",
+   "options": [
+    "पृथ्वी का वह भाग जहाँ जीवन है / Part of Earth where life exists",
+    "केवल वायुमंडल / Only atmosphere",
+    "केवल मिट्टी / Only soil",
+    "केवल जल / Only water"
+   ],
+   "answer": 0,
+   "explanation": "पृथ्वी के जल, थल और वायु का वह भाग जहाँ जीवन है, जीवमंडल है।\nThe part of Earth's water, land and air where life exists is the biosphere."
+  },
+  {
+   "id": "C10SCI-15-143",
+   "q": "आवास किसे कहते हैं? / What is a habitat?",
+   "options": [
+    "जहाँ कोई जीव रहता है / Place where an organism lives",
+    "जहाँ जीव मरता है / Place where an organism dies",
+    "जहाँ केवल पौधे हैं / Place with only plants",
+    "जहाँ केवल जल है / Place with only water"
+   ],
+   "answer": 0,
+   "explanation": "जिस स्थान पर कोई जीव रहता है, उसे उसका आवास कहते हैं।\nThe place where an organism lives is its habitat."
+  },
+  {
+   "id": "C10SCI-15-144",
+   "q": "जनसंख्या किसे कहते हैं? / What is a population?",
+   "options": [
+    "केवल पौधे / Only plants",
+    "अलग-अलग प्रजातियों का समूह / Group of different species",
+    "एक ही प्रजाति के जीवों का समूह / Group of organisms of the same species",
+    "केवल जल / Only water"
+   ],
+   "answer": 2,
+   "explanation": "एक ही प्रजाति के जीवों के समूह को जनसंख्या कहते हैं।\nA group of organisms of the same species is a population."
+  },
+  {
+   "id": "C10SCI-15-145",
+   "q": "समुदाय किसे कहते हैं? / What is a community?",
+   "options": [
+    "एक जीव / One organism",
+    "एक प्रजाति / One species",
+    "कई प्रजातियों की जनसंख्याओं का समूह / Group of populations of many species",
+    "केवल वायु / Only air"
+   ],
+   "answer": 2,
+   "explanation": "किसी क्षेत्र में रहने वाली विभिन्न प्रजातियों की जनसंख्याएँ समुदाय बनाती हैं।\nPopulations of different species living in an area form a community."
+  },
+  {
+   "id": "C10SCI-15-146",
+   "q": "जैव विविधता किसे कहते हैं? / What is biodiversity?",
+   "options": [
+    "जीवों की विविधता / Variety of living organisms",
+    "जल की विविधता / Variety of water",
+    "वायु की विविधता / Variety of air",
+    "मिट्टी की विविधता / Variety of soil"
+   ],
+   "answer": 0,
+   "explanation": "किसी क्षेत्र में जीवों की विभिन्न प्रजातियों की विविधता जैव विविधता है।\nThe variety of different species in an area is biodiversity."
+  },
+  {
+   "id": "C10SCI-15-147",
+   "q": "स्थानिक प्रजाति किसे कहते हैं? / What is an endemic species?",
+   "options": [
+    "जो सभी जगह पाई जाती है / Species found everywhere",
+    "जो केवल एक क्षेत्र में पाई जाती है / Species found only in one region",
+    "जो विलुप्त हो गई / Species that is extinct",
+    "जो प्रवास करती है / Species that migrates"
+   ],
+   "answer": 1,
+   "explanation": "जो प्रजाति केवल किसी एक क्षेत्र में पाई जाती है, वह स्थानिक है।\nA species found only in one region is endemic."
+  },
+  {
+   "id": "C10SCI-15-148",
+   "q": "विलुप्त प्रजाति किसे कहते हैं? / What is an extinct species?",
+   "options": [
+    "जो पृथ्वी से गायब हो गई / Species that has disappeared from Earth",
+    "जो बहुत अधिक है / Species that is very abundant",
+    "जो नई बनी है / Species that is new",
+    "जो पालतू है / Species that is domestic"
+   ],
+   "answer": 0,
+   "explanation": "जो प्रजाति पृथ्वी से पूरी तरह गायब हो गई, वह विलुप्त है।\nA species that has completely disappeared from Earth is extinct."
+  },
+  {
+   "id": "C10SCI-15-149",
+   "q": "संकटग्रस्त प्रजाति किसे कहते हैं? / What is an endangered species?",
+   "options": [
+    "जो विलुप्त होने के खतरे में है / Species at risk of extinction",
+    "जो बहुत अधिक है / Species that is very abundant",
+    "जो पालतू है / Species that is domestic",
+    "जो नई बनी है / Species that is new"
+   ],
+   "answer": 0,
+   "explanation": "जो प्रजाति विलुप्त होने के खतरे में है, वह संकटग्रस्त है।\nA species at risk of extinction is endangered."
+  },
+  {
+   "id": "C10SCI-15-150",
+   "q": "सहजीवन किसे कहते हैं? / What is symbiosis?",
+   "options": [
+    "दो जीवों का लड़ना / Fighting of two organisms",
+    "दो जीवों का साथ रहना / Living together of two organisms",
+    "एक जीव का अकेले रहना / One organism living alone",
+    "जीव का मरना / Death of an organism"
+   ],
+   "answer": 1,
+   "explanation": "दो भिन्न जीवों का साथ रहना सहजीवन है।\nLiving together of two different organisms is symbiosis."
+  },
+  {
+   "id": "C10SCI-15-151",
+   "q": "सहभोजिता किसे कहते हैं? / What is mutualism?",
+   "options": [
+    "दोनों जीवों को लाभ / Both organisms benefit",
+    "एक को लाभ, दूसरे को हानि / One benefits, other is harmed",
+    "दोनों को हानि / Both are harmed",
+    "किसी को लाभ नहीं / No one benefits"
+   ],
+   "answer": 0,
+   "explanation": "सहभोजिता में दोनों जीवों को लाभ होता है।\nIn mutualism, both organisms benefit."
+  },
+  {
+   "id": "C10SCI-15-152",
+   "q": "परजीविता किसे कहते हैं? / What is parasitism?",
+   "options": [
+    "दोनों को हानि / Both are harmed",
+    "दोनों को लाभ / Both benefit",
+    "एक को लाभ, दूसरे को हानि / One benefits, other is harmed",
+    "किसी को लाभ नहीं / No one benefits"
+   ],
+   "answer": 2,
+   "explanation": "परजीविता में एक जीव को लाभ और दूसरे को हानि होती है।\nIn parasitism, one organism benefits and the other is harmed."
+  },
+  {
+   "id": "C10SCI-15-153",
+   "q": "परजीवी का उदाहरण कौन है? / Example of a parasite?",
+   "options": [
+    "गाय / Cow",
+    "जूँ / Louse",
+    "पेड़ / Tree",
+    "मछली / Fish"
+   ],
+   "answer": 1,
+   "explanation": "जूँ मनुष्य के रक्त पर पलने वाला परजीवी है।\nA louse is a parasite that feeds on human blood."
+  },
+  {
+   "id": "C10SCI-15-154",
+   "q": "सहभोजी का उदाहरण कौन है? / Example of mutualism?",
+   "options": [
+    "जूँ / Louse",
+    "लीकेन / Lichen",
+    "बाघ / Tiger",
+    "कौवा / Crow"
+   ],
+   "answer": 1,
+   "explanation": "लीकेन में शैवाल और कवक दोनों को लाभ होता है।\nIn lichen, both alga and fungus benefit."
+  },
+  {
+   "id": "C10SCI-15-155",
+   "q": "परभक्षिता किसे कहते हैं? / What is predation?",
+   "options": [
+    "दो जीवों का साथ रहना / Two organisms living together",
+    "एक जीव का दूसरे को खाना / One organism eating another",
+    "दोनों को लाभ / Both benefiting",
+    "पौधे का भोजन बनाना / Plant making food"
+   ],
+   "answer": 1,
+   "explanation": "जब एक जीव दूसरे जीव को भोजन के लिए मारता है, तो वह परभक्षिता है।\nWhen one organism kills another for food, it is predation."
+  },
+  {
+   "id": "C10SCI-15-156",
+   "q": "स्वपोषी किसे कहते हैं? / What are autotrophs?",
+   "options": [
+    "जो दूसरों पर निर्भर हैं / Organisms that depend on others",
+    "जो अपना भोजन बनाते हैं / Organisms that make their own food",
+    "जो सड़ाते हैं / Organisms that decompose",
+    "जो जल पीते हैं / Organisms that drink water"
+   ],
+   "answer": 1,
+   "explanation": "जो जीव अपना भोजन स्वयं बनाते हैं, वे स्वपोषी हैं, जैसे हरे पौधे।\nOrganisms that make their own food are autotrophs, such as green plants."
+  },
+  {
+   "id": "C10SCI-15-157",
+   "q": "परपोषी किसे कहते हैं? / What are heterotrophs?",
+   "options": [
+    "जो दूसरों पर भोजन के लिए निर्भर हैं / Organisms that depend on others for food",
+    "जो अपना भोजन बनाते हैं / Organisms that make their own food",
+    "जो प्रकाश संश्लेषण करते हैं / Organisms that photosynthesize",
+    "जो जल बनाते हैं / Organisms that make water"
+   ],
+   "answer": 0,
+   "explanation": "जो जीव दूसरों पर भोजन के लिए निर्भर हैं, वे परपोषी हैं, जैसे जानवर।\nOrganisms that depend on others for food are heterotrophs, such as animals."
+  },
+  {
+   "id": "C10SCI-15-158",
+   "q": "मृतजीवी किसे कहते हैं? / What are saprophytes?",
+   "options": [
+    "जो अपना भोजन बनाते हैं / Organisms that make their own food",
+    "जो जीवित जीवों से भोजन लेते हैं / Organisms that feed on living organisms",
+    "जो मृत पदार्थ से भोजन लेते हैं / Organisms that feed on dead matter",
+    "जो जल में रहते हैं / Organisms that live in water"
+   ],
+   "answer": 2,
+   "explanation": "जो जीव मृत और सड़े पदार्थ से भोजन लेते हैं, वे मृतजीवी हैं, जैसे कवक।\nOrganisms that feed on dead and decaying matter are saprophytes, such as fungi."
+  },
+  {
+   "id": "C10SCI-15-159",
+   "q": "पारिस्थितिक निकेत किसे कहते हैं? / What is an ecological niche?",
+   "options": [
+    "उसकी संख्या / Its number",
+    "उसका आवास / Its habitat",
+    "किसी जीव की पारिस्थितिक भूमिका / Ecological role of an organism",
+    "उसका रंग / Its color"
+   ],
+   "answer": 2,
+   "explanation": "किसी जीव की पारिस्थितिक तंत्र में भूमिका को उसका निकेत कहते हैं।\nThe role of an organism in an ecosystem is its niche."
+  },
+  {
+   "id": "C10SCI-15-160",
+   "q": "जैव भू-रासायनिक चक्र किसे कहते हैं? / What is a biogeochemical cycle?",
+   "options": [
+    "ऊर्जा का प्रवाह / Energy flow",
+    "जल का चक्र / Water cycle",
+    "पोषक तत्वों का चक्र / Cycle of nutrients",
+    "वायु का प्रवाह / Air flow"
+   ],
+   "answer": 2,
+   "explanation": "पारिस्थितिक तंत्र में पोषक तत्वों के चक्रण को जैव भू-रासायनिक चक्र कहते हैं।\nThe cycling of nutrients in an ecosystem is called a biogeochemical cycle."
+  },
+  {
+   "id": "C10SCI-15-161",
+   "q": "जल चक्र क्या है? / What is the water cycle?",
+   "options": [
+    "जल का केवल पीना / Only drinking of water",
+    "जल का केवल बहना / Only flow of water",
+    "जल का केवल जमना / Only freezing of water",
+    "जल का वाष्पीकरण और वर्षा द्वारा वापस लौटना / Water evaporating and returning by rain"
+   ],
+   "answer": 3,
+   "explanation": "जल का वाष्पीकरण, बादल और वर्षा द्वारा वापस लौटना जल चक्र है।\nWater evaporates, forms clouds and returns by rain in the water cycle."
+  },
+  {
+   "id": "C10SCI-15-162",
+   "q": "10% नियम में 2000 J ऊर्जा से अगले स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy passed from 2000 J?",
+   "options": [
+    "200 J / 200 J",
+    "20 J / 20 J",
+    "2000 J / 2000 J",
+    "1800 J / 1800 J"
+   ],
+   "answer": 0,
+   "explanation": "2000 J का 10% = 200 J अगले स्तर तक जाता है।\n10% of 2000 J = 200 J passes to next level."
+  },
+  {
+   "id": "C10SCI-15-163",
+   "q": "10% नियम में 100 J ऊर्जा से अगले स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy passed from 100 J?",
+   "options": [
+    "90 J / 90 J",
+    "1 J / 1 J",
+    "100 J / 100 J",
+    "10 J / 10 J"
+   ],
+   "answer": 3,
+   "explanation": "100 J का 10% = 10 J अगले स्तर तक जाता है।\n10% of 100 J = 10 J passes to next level."
+  },
+  {
+   "id": "C10SCI-15-164",
+   "q": "10% नियम में 10000 J ऊर्जा से अगले स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy passed from 10000 J?",
+   "options": [
+    "100 J / 100 J",
+    "1000 J / 1000 J",
+    "10000 J / 10000 J",
+    "9000 J / 9000 J"
+   ],
+   "answer": 1,
+   "explanation": "10000 J का 10% = 1000 J अगले स्तर तक जाता है।\n10% of 10000 J = 1000 J passes to next level."
+  },
+  {
+   "id": "C10SCI-15-165",
+   "q": "10% नियम में 200 J ऊर्जा से अगले स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy passed from 200 J?",
+   "options": [
+    "180 J / 180 J",
+    "2 J / 2 J",
+    "200 J / 200 J",
+    "20 J / 20 J"
+   ],
+   "answer": 3,
+   "explanation": "200 J का 10% = 20 J अगले स्तर तक जाता है।\n10% of 200 J = 20 J passes to next level."
+  },
+  {
+   "id": "C10SCI-15-166",
+   "q": "10% नियम में 50 J ऊर्जा से अगले स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy passed from 50 J?",
+   "options": [
+    "50 J / 50 J",
+    "0.5 J / 0.5 J",
+    "5 J / 5 J",
+    "45 J / 45 J"
+   ],
+   "answer": 2,
+   "explanation": "50 J का 10% = 5 J अगले स्तर तक जाता है।\n10% of 50 J = 5 J passes to next level."
+  },
+  {
+   "id": "C10SCI-15-167",
+   "q": "10% नियम में 5000 J ऊर्जा से तीसरे स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy at third level from 5000 J?",
+   "options": [
+    "5000 J / 5000 J",
+    "500 J / 500 J",
+    "5 J / 5 J",
+    "50 J / 50 J"
+   ],
+   "answer": 3,
+   "explanation": "पहले स्तर से 500 J, दूसरे से 50 J तीसरे स्तर पर जाता है।\n500 J goes to second level and 50 J to third level."
+  },
+  {
+   "id": "C10SCI-15-168",
+   "q": "10% नियम में 1000 J ऊर्जा से तीसरे स्तर पर कितनी ऊर्जा जाती है? / Under 10% law, energy at third level from 1000 J?",
+   "options": [
+    "1 J / 1 J",
+    "100 J / 100 J",
+    "10 J / 10 J",
+    "1000 J / 1000 J"
+   ],
+   "answer": 2,
+   "explanation": "1000 J का 10% = 100 J दूसरे स्तर पर, फिर 10 J तीसरे स्तर पर।\n10% of 1000 J = 100 J at second level, then 10 J at third level."
+  },
+  {
+   "id": "C10SCI-15-169",
+   "q": "खाद्य शृंखला में स्थानांतरित ऊर्जा का कितना भाग ऊष्मा बनता है? / What part of transferred energy becomes heat?",
+   "options": [
+    "केवल 1% / Only 1%",
+    "अधिकांश / Most of it",
+    "केवल आधा / Only half",
+    "केवल 10% / Only 10%"
+   ],
+   "answer": 1,
+   "explanation": "स्थानांतरित ऊर्जा का अधिकांश भाग ऊष्मा के रूप में नष्ट होता है।\nMost of the transferred energy is lost as heat."
+  },
+  {
+   "id": "C10SCI-15-170",
+   "q": "घास → टिड्डा → मेंढक → साँप में टिड्डा कौन है? / In grass → grasshopper → frog → snake, who is grasshopper?",
+   "options": [
+    "प्राथमिक उपभोक्ता / Primary consumer",
+    "उत्पादक / Producer",
+    "द्वितीयक उपभोक्ता / Secondary consumer",
+    "तृतीयक उपभोक्ता / Tertiary consumer"
+   ],
+   "answer": 0,
+   "explanation": "टिड्डा घास खाता है, इसलिए वह प्राथमिक उपभोक्ता है।\nGrasshopper eats grass, so it is a primary consumer."
+  },
+  {
+   "id": "C10SCI-15-171",
+   "q": "घास → टिड्डा → मेंढक → साँप में मेंढक कौन है? / In grass → grasshopper → frog → snake, who is frog?",
+   "options": [
+    "उत्पादक / Producer",
+    "द्वितीयक उपभोक्ता / Secondary consumer",
+    "प्राथमिक उपभोक्ता / Primary consumer",
+    "तृतीयक उपभोक्ता / Tertiary consumer"
+   ],
+   "answer": 1,
+   "explanation": "मेंढक टिड्डे को खाता है, इसलिए वह द्वितीयक उपभोक्ता है।\nFrog eats grasshopper, so it is a secondary consumer."
+  },
+  {
+   "id": "C10SCI-15-172",
+   "q": "घास → टिड्डा → मेंढक → साँप में साँप कौन है? / In grass → grasshopper → frog → snake, who is snake?",
+   "options": [
+    "तृतीयक उपभोक्ता / Tertiary consumer",
+    "उत्पादक / Producer",
+    "प्राथमिक उपभोक्ता / Primary consumer",
+    "द्वितीयक उपभोक्ता / Secondary consumer"
+   ],
+   "answer": 0,
+   "explanation": "साँप मेंढक को खाता है, इसलिए वह तृतीयक उपभोक्ता है।\nSnake eats frog, so it is a tertiary consumer."
+  },
+  {
+   "id": "C10SCI-15-173",
+   "q": "घास → टिड्डा → मेंढक → साँप में कुल पोषी स्तर कितने हैं? / In grass → grasshopper → frog → snake, how many trophic levels?",
+   "options": [
+    "3 / 3",
+    "2 / 2",
+    "4 / 4",
+    "5 / 5"
+   ],
+   "answer": 2,
+   "explanation": "घास, टिड्डा, मेंढक और साँप मिलाकर चार पोषी स्तर हैं।\nGrass, grasshopper, frog and snake make four trophic levels."
+  },
+  {
+   "id": "C10SCI-15-174",
+   "q": "जलीय पारिस्थितिक तंत्र में उत्पादक कौन है? / Producer in an aquatic ecosystem?",
+   "options": [
+    "मेढक / Frog",
+    "मछली / Fish",
+    "शार्क / Shark",
+    "प्लवक / Plankton"
+   ],
+   "answer": 3,
+   "explanation": "जलीय पारिस्थितिक तंत्र में प्लवक प्रकाश संश्लेषण कर उत्पादक होते हैं।\nPlankton are producers in aquatic ecosystems by photosynthesis."
+  },
+  {
+   "id": "C10SCI-15-175",
+   "q": "मरुस्थलीय पारिस्थितिक तंत्र में उत्पादक कौन है? / Producer in a desert ecosystem?",
+   "options": [
+    "कैक्टस / Cactus",
+    "ऊँट / Camel",
+    "साँप / Snake",
+    "बाज / Hawk"
+   ],
+   "answer": 0,
+   "explanation": "कैक्टस हरा पौधा है और मरुस्थल में उत्पादक है।\nCactus is a green plant and a producer in the desert."
+  },
+  {
+   "id": "C10SCI-15-176",
+   "q": "जंगल पारिस्थितिक तंत्र में उत्पादक कौन है? / Producer in a forest ecosystem?",
+   "options": [
+    "हिरण / Deer",
+    "पेड़ / Trees",
+    "बाघ / Tiger",
+    "कवक / Fungi"
+   ],
+   "answer": 1,
+   "explanation": "जंगल में पेड़ प्रकाश संश्लेषण से भोजन बनाते हैं।\nTrees make food by photosynthesis in a forest."
+  },
+  {
+   "id": "C10SCI-15-177",
+   "q": "तालाब पारिस्थितिक तंत्र किस प्रकार का है? / Pond ecosystem is which type?",
+   "options": [
+    "स्थलीय / Terrestrial",
+    "जलीय / Aquatic",
+    "मरुस्थलीय / Desert",
+    "वायवीय / Aerial"
+   ],
+   "answer": 1,
+   "explanation": "तालाब जल में होता है, इसलिए यह जलीय पारिस्थितिक तंत्र है।\nA pond is in water, so it is an aquatic ecosystem."
+  },
+  {
+   "id": "C10SCI-15-178",
+   "q": "मरुस्थल पारिस्थितिक तंत्र किस प्रकार का है? / Desert ecosystem is which type?",
+   "options": [
+    "स्थलीय / Terrestrial",
+    "जलीय / Aquatic",
+    "समुद्री / Marine",
+    "वायवीय / Aerial"
+   ],
+   "answer": 0,
+   "explanation": "मरुस्थल जमीन पर होता है, इसलिए यह स्थलीय पारिस्थितिक तंत्र है।\nA desert is on land, so it is a terrestrial ecosystem."
+  },
+  {
+   "id": "C10SCI-15-179",
+   "q": "जैविक खाद का उदाहरण कौन है? / Example of organic manure?",
+   "options": [
+    "DAP / DAP",
+    "यूरिया / Urea",
+    "कंपोस्ट / Compost",
+    "कीटनाशक / Pesticide"
+   ],
+   "answer": 2,
+   "explanation": "कंपोस्ट जैविक अपशिष्ट से बनी खाद है।\nCompost is manure made from organic waste."
+  },
+  {
+   "id": "C10SCI-15-180",
+   "q": "अकार्बनिक उर्वरक का उदाहरण कौन है? / Example of inorganic fertilizer?",
+   "options": [
+    "कंपोस्ट / Compost",
+    "यूरिया / Urea",
+    "गोबर खाद / Cow dung manure",
+    "वर्मीकंपोस्ट / Vermicompost"
+   ],
+   "answer": 1,
+   "explanation": "यूरिया रासायनिक (अकार्बनिक) उर्वरक है।\nUrea is a chemical (inorganic) fertilizer."
+  },
+  {
+   "id": "C10SCI-15-181",
+   "q": "अधिक उर्वरक के बहाव से जल में क्या बढ़ता है? / Fertilizer runoff increases what in water?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "पोषक तत्व / Nutrients",
+    "नमक / Salt",
+    "बालू / Sand"
+   ],
+   "answer": 1,
+   "explanation": "उर्वरक का बहाव जल में पोषक तत्व बढ़ाकर यूट्रोफिकेशन करता है।\nFertilizer runoff adds nutrients to water and causes eutrophication."
+  },
+  {
+   "id": "C10SCI-15-182",
+   "q": "कंपोस्ट बनाने में कितना समय लगता है सामान्यतः? / Time to make compost usually?",
+   "options": [
+    "कुछ सेकंड / A few seconds",
+    "कुछ मिनट / A few minutes",
+    "कुछ सप्ताह / A few weeks",
+    "कुछ घंटे / A few hours"
+   ],
+   "answer": 2,
+   "explanation": "जैविक कूड़े को सड़ाकर कंपोस्ट बनने में कुछ सप्ताह लगते हैं।\nMaking compost from organic waste takes a few weeks."
+  },
+  {
+   "id": "C10SCI-15-183",
+   "q": "प्राकृतिक पारिस्थितिक तंत्र कौन है? / Which is a natural ecosystem?",
+   "options": [
+    "फसल का खेत / Crop field",
+    "मछलीघर / Aquarium",
+    "बगीचा / Garden",
+    "वन / Forest"
+   ],
+   "answer": 3,
+   "explanation": "वन मानव द्वारा नहीं बनाया गया, इसलिए यह प्राकृतिक पारिस्थितिक तंत्र है।\nA forest is not made by humans, so it is a natural ecosystem."
+  },
+  {
+   "id": "C10SCI-15-184",
+   "q": "कृत्रिम पारिस्थितिक तंत्र कौन है? / Which is an artificial ecosystem?",
+   "options": [
+    "वन / Forest",
+    "मछलीघर / Aquarium",
+    "तालाब / Pond",
+    "नदी / River"
+   ],
+   "answer": 1,
+   "explanation": "मछलीघर मानव द्वारा बनाया गया है, इसलिए यह कृत्रिम पारिस्थितिक तंत्र है।\nAn aquarium is made by humans, so it is an artificial ecosystem."
+  },
+  {
+   "id": "C10SCI-15-185",
+   "q": "उत्पादक किस ऊर्जा का उपयोग करते हैं? / Which energy do producers use?",
+   "options": [
+    "नाभिकीय ऊर्जा / Nuclear energy",
+    "सौर ऊर्जा / Solar energy",
+    "पवन ऊर्जा / Wind energy",
+    "रासायनिक ऊर्जा / Chemical energy"
+   ],
+   "answer": 1,
+   "explanation": "हरे पौधे प्रकाश संश्लेषण में सौर ऊर्जा का उपयोग करते हैं।\nGreen plants use solar energy in photosynthesis."
+  },
+  {
+   "id": "C10SCI-15-186",
+   "q": "प्रकाश संश्लेषण में पौधे कौन सी गैस लेते हैं? / Which gas do plants take in photosynthesis?",
+   "options": [
+    "N2 / N2",
+    "O2 / O2",
+    "CO2 / CO2",
+    "H2 / H2"
+   ],
+   "answer": 2,
+   "explanation": "पौधे प्रकाश संश्लेषण में CO2 लेते हैं।\nPlants take CO2 in photosynthesis."
+  },
+  {
+   "id": "C10SCI-15-187",
+   "q": "प्रकाश संश्लेषण में पौधे कौन सी गैस छोड़ते हैं? / Which gas do plants release in photosynthesis?",
+   "options": [
+    "मेथेन / Methane",
+    "CO2 / CO2",
+    "नाइट्रोजन / Nitrogen",
+    "ऑक्सीजन / Oxygen"
+   ],
+   "answer": 3,
+   "explanation": "प्रकाश संश्लेषण में पौधे ऑक्सीजन छोड़ते हैं।\nPlants release oxygen in photosynthesis."
+  },
+  {
+   "id": "C10SCI-15-188",
+   "q": "श्वसन में कौन सी गैस छोड़ी जाती है? / Which gas is released in respiration?",
+   "options": [
+    "N2 / N2",
+    "O2 / O2",
+    "CO2 / CO2",
+    "H2 / H2"
+   ],
+   "answer": 2,
+   "explanation": "श्वसन में CO2 छोड़ी जाती है।\nCO2 is released in respiration."
+  },
+  {
+   "id": "C10SCI-15-189",
+   "q": "नाइट्रोजन स्थिरीकरण कौन करता है? / Who fixes nitrogen?",
+   "options": [
+    "कवक / Fungus",
+    "हिरण / Deer",
+    "मछली / Fish",
+    "राइजोबियम / Rhizobium"
+   ],
+   "answer": 3,
+   "explanation": "राइजोबियम दलहनी पौधों की जड़ों में नाइट्रोजन स्थिरीकरण करता है।\nRhizobium fixes nitrogen in the roots of leguminous plants."
+  },
+  {
+   "id": "C10SCI-15-190",
+   "q": "दलहनी पौधा कौन है? / Which is a leguminous plant?",
+   "options": [
+    "चावल / Rice",
+    "गेहूँ / Wheat",
+    "मटर / Pea",
+    "आलू / Potato"
+   ],
+   "answer": 2,
+   "explanation": "मटर दलहनी पौधा है और इसकी जड़ों में राइजोबियम होता है।\nPea is a leguminous plant and has Rhizobium in its roots."
+  },
+  {
+   "id": "C10SCI-15-191",
+   "q": "DDT किस प्रकार का प्रदूषक है? / What type of pollutant is DDT?",
+   "options": [
+    "प्राकृतिक / Natural",
+    "अपघटनीय / Biodegradable",
+    "अनपघटनीय / Non-biodegradable",
+    "जैविक खाद / Organic manure"
+   ],
+   "answer": 2,
+   "explanation": "DDT अनपघटनीय प्रदूषक है, इसलिए यह जैव आवर्धन करता है।\nDDT is a non-biodegradable pollutant, so it biomagnifies."
+  },
+  {
+   "id": "C10SCI-15-192",
+   "q": "जीवाश्म ईंधन जलाने से कौन सी गैस मुख्य रूप से निकलती है? / Burning fossil fuels mainly releases which gas?",
+   "options": [
+    "CO2 / CO2",
+    "O2 / O2",
+    "N2 / N2",
+    "He / He"
+   ],
+   "answer": 0,
+   "explanation": "जीवाश्म ईंधन जलाने से मुख्य रूप से CO2 निकलती है।\nBurning fossil fuels mainly releases CO2."
+  },
+  {
+   "id": "C10SCI-15-193",
+   "q": "ओजोन छिद्र सबसे अधिक कहाँ पाया जाता है? / Where is the ozone hole largest?",
+   "options": [
+    "यूरोप / Europe",
+    "भारत / India",
+    "अफ्रीका / Africa",
+    "अंटार्कटिका / Antarctica"
+   ],
+   "answer": 3,
+   "explanation": "ओजोन छिद्र सबसे अधिक अंटार्कटिका के ऊपर पाया जाता है।\nThe ozone hole is largest over Antarctica."
+  },
+  {
+   "id": "C10SCI-15-194",
+   "q": "विश्व पर्यावरण दिवस कब मनाया जाता है? / When is World Environment Day?",
+   "options": [
+    "5 सितंबर / 5 September",
+    "5 मार्च / 5 March",
+    "5 जून / 5 June",
+    "5 दिसंबर / 5 December"
+   ],
+   "answer": 2,
+   "explanation": "विश्व पर्यावरण दिवस प्रत्येक वर्ष 5 जून को मनाया जाता है।\nWorld Environment Day is observed on 5 June every year."
+  },
+  {
+   "id": "C10SCI-15-195",
+   "q": "चिपको आंदोलन किससे संबंधित है? / Chipko movement is related to?",
+   "options": [
+    "जल प्रदूषण / Water pollution",
+    "वन संरक्षण / Forest conservation",
+    "ध्वनि प्रदूषण / Noise pollution",
+    "खनन / Mining"
+   ],
+   "answer": 1,
+   "explanation": "चिपको आंदोलन पेड़ों की रक्षा और वन संरक्षण से संबंधित है।\nThe Chipko movement is related to protecting trees and forest conservation."
+  },
+  {
+   "id": "C10SCI-15-196",
+   "q": "प्रोजेक्ट टाइगर कब शुरू हुआ? / When did Project Tiger start?",
+   "options": [
+    "1953 / 1953",
+    "1973 / 1973",
+    "1993 / 1993",
+    "2013 / 2013"
+   ],
+   "answer": 1,
+   "explanation": "प्रोजेक्ट टाइगर 1973 में बाघों की रक्षा के लिए शुरू हुआ।\nProject Tiger started in 1973 to protect tigers."
+  },
+  {
+   "id": "C10SCI-15-197",
+   "q": "भारत का जैव विविधता हॉटस्पॉट कौन है? / Which is a biodiversity hotspot of India?",
+   "options": [
+    "थार मरुस्थल / Thar Desert",
+    "पश्चिमी घाट / Western Ghats",
+    "गंगा मैदान / Gangetic plain",
+    "दक्कन पठार / Deccan Plateau"
+   ],
+   "answer": 1,
+   "explanation": "पश्चिमी घाट भारत का प्रसिद्ध जैव विविधता हॉटस्पॉट है।\nThe Western Ghats is a well-known biodiversity hotspot of India."
+  },
+  {
+   "id": "C10SCI-15-198",
+   "q": "बिहार का वन्यजीव अभयारण्य कौन है? / Which is a wildlife sanctuary of Bihar?",
+   "options": [
+    "सुंदरबन / Sundarbans",
+    "काजीरंगा / Kaziranga",
+    "विक्रमशिला गंगा डॉल्फिन अभयारण्य / Vikramshila Gangetic Dolphin Sanctuary",
+    "पेरियार / Periyar"
+   ],
+   "answer": 2,
+   "explanation": "विक्रमशिला गंगा डॉल्फिन अभयारण्य बिहार में है।\nVikramshila Gangetic Dolphin Sanctuary is in Bihar."
+  },
+  {
+   "id": "C10SCI-15-199",
+   "q": "गंगा डॉल्फिन किस श्रेणी में आती है? / Gangetic dolphin belongs to which group?",
+   "options": [
+    "मछली / Fish",
+    "स्तनपायी / Mammal",
+    "सरीसृप / Reptile",
+    "उभयचर / Amphibian"
+   ],
+   "answer": 1,
+   "explanation": "गंगा डॉल्फिन एक स्तनपायी है।\nThe Gangetic dolphin is a mammal."
+  },
+  {
+   "id": "C10SCI-15-200",
+   "q": "कौन सा जीव जैव विविधता का संकेतक है? / Which organism is an indicator of biodiversity?",
+   "options": [
+    "लोहा / Iron",
+    "पत्थर / Stone",
+    "प्लास्टिक / Plastic",
+    "मछलियाँ / Fish"
+   ],
+   "answer": 3,
+   "explanation": "जल की गुणवत्ता और जैव विविधता के लिए मछलियाँ संकेतक हैं।\nFish are indicators of water quality and biodiversity."
+  },
+  {
+   "id": "C10SCI-15-201",
+   "q": "कौन सा पदार्थ वायु प्रदूषण करता है? / Which substance causes air pollution?",
+   "options": [
+    "धुआँ / Smoke",
+    "ऑक्सीजन / Oxygen",
+    "नाइट्रोजन / Nitrogen",
+    "जल वाष्प / Water vapor"
+   ],
+   "answer": 0,
+   "explanation": "धुआँ वायु प्रदूषण का मुख्य कारक है।\nSmoke is a main cause of air pollution."
+  },
+  {
+   "id": "C10SCI-15-202",
+   "q": "वायु प्रदूषण का प्रभाव कौन है? / Effect of air pollution?",
+   "options": [
+    "जल शुद्धि / Water purification",
+    "ओजोन वृद्धि / Ozone increase",
+    "अम्ल वर्षा / Acid rain",
+    "मृदा उर्वरता / Soil fertility"
+   ],
+   "answer": 2,
+   "explanation": "वायु प्रदूषण से अम्ल वर्षा होती है।\nAir pollution causes acid rain."
+  },
+  {
+   "id": "C10SCI-15-203",
+   "q": "मृतभक्षी किसे कहते हैं? / What are scavengers?",
+   "options": [
+    "जो मृत जीवों को खाते हैं / Animals that eat dead animals",
+    "जो हरे पौधे खाते हैं / Animals that eat green plants",
+    "जो जीवित जीवों का शिकार करते हैं / Animals that hunt living animals",
+    "जो दूध पिलाते हैं / Animals that give milk"
+   ],
+   "answer": 0,
+   "explanation": "गिद्ध जैसे जीव मृत जीवों को खाते हैं, इसलिए वे मृतभक्षी हैं।\nAnimals like vultures eat dead animals, so they are scavengers."
+  },
+  {
+   "id": "C10SCI-15-204",
+   "q": "मृतभक्षी का उदाहरण कौन है? / Example of scavenger?",
+   "options": [
+    "हिरण / Deer",
+    "गिद्ध / Vulture",
+    "बकरी / Goat",
+    "गाय / Cow"
+   ],
+   "answer": 1,
+   "explanation": "गिद्ध मृत जीवों को खाने वाला मृतभक्षी है।\nA vulture is a scavenger that eats dead animals."
+  },
+  {
+   "id": "C10SCI-15-205",
+   "q": "अपमार्जक किसे कहते हैं? / What are detritivores?",
+   "options": [
+    "जो जल पीते हैं / Animals that drink water",
+    "जो जीवित शिकार करते हैं / Animals that hunt living prey",
+    "जो केवल घास खाते हैं / Animals that eat only grass",
+    "जो मृत पत्तियों और टुकड़ों को खाते हैं / Animals that eat dead leaves and debris"
+   ],
+   "answer": 3,
+   "explanation": "केंचुआ जैसे जीव मृत पत्तियों और कार्बनिक टुकड़ों को खाते हैं।\nEarthworms eat dead leaves and organic debris."
+  },
+  {
+   "id": "C10SCI-15-206",
+   "q": "अपमार्जक का उदाहरण कौन है? / Example of detritivore?",
+   "options": [
+    "बाज / Hawk",
+    "बाघ / Tiger",
+    "केंचुआ / Earthworm",
+    "हिरण / Deer"
+   ],
+   "answer": 2,
+   "explanation": "केंचुआ मृत पत्तियों को खाने वाला अपमार्जक है।\nAn earthworm is a detritivore that eats dead leaves."
+  },
+  {
+   "id": "C10SCI-15-207",
+   "q": "शाकाहारी का उदाहरण कौन है? / Example of herbivore?",
+   "options": [
+    "गिद्ध / Vulture",
+    "बाघ / Tiger",
+    "सिंह / Lion",
+    "गाय / Cow"
+   ],
+   "answer": 3,
+   "explanation": "गाय घास और पौधे खाती है, इसलिए वह शाकाहारी है।\nA cow eats grass and plants, so it is a herbivore."
+  },
+  {
+   "id": "C10SCI-15-208",
+   "q": "मांसाहारी का उदाहरण कौन है? / Example of carnivore?",
+   "options": [
+    "गाय / Cow",
+    "बाघ / Tiger",
+    "बकरी / Goat",
+    "हिरण / Deer"
+   ],
+   "answer": 1,
+   "explanation": "बाघ मांस खाता है, इसलिए वह मांसाहारी है।\nA tiger eats meat, so it is a carnivore."
+  },
+  {
+   "id": "C10SCI-15-209",
+   "q": "सर्वाहारी का उदाहरण कौन है? / Example of omnivore?",
+   "options": [
+    "गाय / Cow",
+    "मनुष्य / Human",
+    "बाघ / Tiger",
+    "हिरण / Deer"
+   ],
+   "answer": 1,
+   "explanation": "मनुष्य पौधे और जानवर दोनों खाता है, इसलिए वह सर्वाहारी है।\nA human eats both plants and animals, so a human is an omnivore."
+  },
+  {
+   "id": "C10SCI-15-210",
+   "q": "हिरण किस प्रकार का उपभोक्ता है? / What type of consumer is a deer?",
+   "options": [
+    "मृतभक्षी / Scavenger",
+    "मांसाहारी / Carnivore",
+    "सर्वाहारी / Omnivore",
+    "शाकाहारी / Herbivore"
+   ],
+   "answer": 3,
+   "explanation": "हिरण घास खाता है, इसलिए वह शाकाहारी है।\nA deer eats grass, so it is a herbivore."
+  },
+  {
+   "id": "C10SCI-15-211",
+   "q": "बाज किस प्रकार का उपभोक्ता है? / What type of consumer is a hawk?",
+   "options": [
+    "उत्पादक / Producer",
+    "शाकाहारी / Herbivore",
+    "सर्वाहारी / Omnivore",
+    "मांसाहारी / Carnivore"
+   ],
+   "answer": 3,
+   "explanation": "बाज छोटे जानवरों को खाता है, इसलिए वह मांसाहारी है।\nA hawk eats small animals, so it is a carnivore."
+  },
+  {
+   "id": "C10SCI-15-212",
+   "q": "मनुष्य किस प्रकार का उपभोक्ता है? / What type of consumer is a human?",
+   "options": [
+    "मांसाहारी / Carnivore",
+    "शाकाहारी / Herbivore",
+    "सर्वाहारी / Omnivore",
+    "उत्पादक / Producer"
+   ],
+   "answer": 2,
+   "explanation": "मनुष्य पौधे और जानवर दोनों खाता है, इसलिए वह सर्वाहारी है।\nA human eats both plants and animals, so a human is an omnivore."
+  },
+  {
+   "id": "C10SCI-15-213",
+   "q": "संख्या पिरामिड किसे दर्शाता है? / What does a pyramid of numbers show?",
+   "options": [
+    "प्रत्येक स्तर पर जीवों की संख्या / Number of organisms at each level",
+    "प्रत्येक स्तर पर ऊर्जा / Energy at each level",
+    "प्रत्येक स्तर पर भार / Biomass at each level",
+    "जल की मात्रा / Amount of water"
+   ],
+   "answer": 0,
+   "explanation": "संख्या पिरामिड प्रत्येक पोषी स्तर पर जीवों की संख्या दिखाता है।\nA pyramid of numbers shows the number of organisms at each trophic level."
+  },
+  {
+   "id": "C10SCI-15-214",
+   "q": "जैव भार पिरामिड किसे दर्शाता है? / What does a biomass pyramid show?",
+   "options": [
+    "जल की मात्रा / Amount of water",
+    "प्रत्येक स्तर पर ऊर्जा / Energy at each level",
+    "प्रत्येक स्तर पर जीवों की संख्या / Number of organisms at each level",
+    "प्रत्येक स्तर पर जीवों का कुल भार / Total mass of organisms at each level"
+   ],
+   "answer": 3,
+   "explanation": "जैव भार पिरामिड प्रत्येक पोषी स्तर पर जीवों के कुल भार को दिखाता है।\nA biomass pyramid shows the total mass of organisms at each trophic level."
+  },
+  {
+   "id": "C10SCI-15-215",
+   "q": "समुद्री पारिस्थितिक तंत्र में जैव भार पिरामिड कैसा हो सकता है? / Biomass pyramid in a marine ecosystem can be?",
+   "options": [
+    "शून्य / Zero",
+    "सामान्य / Normal",
+    "उल्टा / Inverted",
+    "रेखीय / Linear"
+   ],
+   "answer": 2,
+   "explanation": "समुद्री तंत्र में उत्पादक प्लवक का भार छोटा होता है, इसलिए जैव भार पिरामिड उल्टा हो सकता है।\nIn marine ecosystems, producer plankton have small mass, so the biomass pyramid can be inverted."
+  },
+  {
+   "id": "C10SCI-15-216",
+   "q": "पारिस्थितिक पिरामिड कितने प्रकार के होते हैं? / How many types of ecological pyramids are there?",
+   "options": [
+    "एक / One",
+    "तीन / Three",
+    "दो / Two",
+    "पाँच / Five"
+   ],
+   "answer": 1,
+   "explanation": "संख्या, जैव भार और ऊर्जा पिरामिड मिलाकर तीन मुख्य प्रकार हैं।\nThere are three main types: number, biomass and energy pyramids."
+  },
+  {
+   "id": "C10SCI-15-217",
+   "q": "ऊर्जा पिरामिड किसे दर्शाता है? / What does an energy pyramid show?",
+   "options": [
+    "प्रत्येक स्तर पर भार / Mass at each level",
+    "प्रत्येक स्तर पर संख्या / Number at each level",
+    "प्रत्येक स्तर पर ऊर्जा / Energy at each level",
+    "प्रत्येक स्तर पर जल / Water at each level"
+   ],
+   "answer": 2,
+   "explanation": "ऊर्जा पिरामिड प्रत्येक पोषी स्तर पर उपलब्ध ऊर्जा दिखाता है।\nAn energy pyramid shows the energy available at each trophic level."
+  },
+  {
+   "id": "C10SCI-15-218",
+   "q": "वायु प्रदूषण कम करने का उपाय कौन है? / Way to reduce air pollution?",
+   "options": [
+    "सार्वजनिक परिवहन का उपयोग / Using public transport",
+    "अधिक वाहन चलाना / Using more vehicles",
+    "कूड़ा जलाना / Burning garbage",
+    "पेड़ काटना / Cutting trees"
+   ],
+   "answer": 0,
+   "explanation": "सार्वजनिक परिवहन के उपयोग से वायु प्रदूषण कम होता है।\nUsing public transport reduces air pollution."
+  },
+  {
+   "id": "C10SCI-15-219",
+   "q": "जल प्रदूषण कम करने का उपाय कौन है? / Way to reduce water pollution?",
+   "options": [
+    "सीवेज नदी में डालना / Dumping sewage in rivers",
+    "सीवेज का उपचार / Treating sewage",
+    "कीटनाशक बढ़ाना / Increasing pesticides",
+    "कूड़ा नदी में डालना / Dumping garbage in rivers"
+   ],
+   "answer": 1,
+   "explanation": "सीवेज का उपचार करने से जल प्रदूषण कम होता है।\nTreating sewage reduces water pollution."
+  },
+  {
+   "id": "C10SCI-15-220",
+   "q": "मृदा प्रदूषण कम करने का उपाय कौन है? / Way to reduce soil pollution?",
+   "options": [
+    "अधिक कीटनाशक / More pesticides",
+    "जैविक खाद का उपयोग / Using organic manure",
+    "रासायनिक उर्वरक बढ़ाना / More chemical fertilizers",
+    "प्लास्टिक दबाना / Burying plastic"
+   ],
+   "answer": 1,
+   "explanation": "जैविक खाद के उपयोग से मृदा प्रदूषण कम होता है।\nUsing organic manure reduces soil pollution."
+  },
+  {
+   "id": "C10SCI-15-221",
+   "q": "ध्वनि प्रदूषण कम करने का उपाय कौन है? / Way to reduce noise pollution?",
+   "options": [
+    "तेज आवाज में संगीत / Loud music",
+    "लाउडस्पीकर की ध्वनि कम करना / Reducing loudspeaker volume",
+    "हॉर्न बजाना / Blowing horns",
+    "वाहन तेज चलाना / Driving fast"
+   ],
+   "answer": 1,
+   "explanation": "लाउडस्पीकर और हॉर्न की ध्वनि कम करने से ध्वनि प्रदूषण घटता है।\nReducing loudspeaker and horn volume reduces noise pollution."
+  },
+  {
+   "id": "C10SCI-15-222",
+   "q": "प्लास्टिक का उपयोग कम करने का उपाय कौन है? / Way to reduce plastic use?",
+   "options": [
+    "कपड़े के थैले का उपयोग / Using cloth bags",
+    "अधिक पॉलिथीन / More polythene",
+    "प्लास्टिक जलाना / Burning plastic",
+    "प्लास्टिक दबाना / Burying plastic"
+   ],
+   "answer": 0,
+   "explanation": "कपड़े के थैले का उपयोग करने से प्लास्टिक की खपत कम होती है।\nUsing cloth bags reduces plastic use."
+  },
+  {
+   "id": "C10SCI-15-223",
+   "q": "अपघटनीय प्रदूषक कौन है? / Which is a biodegradable pollutant?",
+   "options": [
+    "प्लास्टिक / Plastic",
+    "DDT / DDT",
+    "गोबर / Cow dung",
+    "पारा / Mercury"
+   ],
+   "answer": 2,
+   "explanation": "गोबर सूक्ष्मजीवों द्वारा सड़ जाता है, इसलिए यह अपघटनीय प्रदूषक है।\nCow dung decomposes by microorganisms, so it is a biodegradable pollutant."
+  },
+  {
+   "id": "C10SCI-15-224",
+   "q": "अनपघटनीय प्रदूषक कौन है? / Which is a non-biodegradable pollutant?",
+   "options": [
+    "सब्जी के छिलके / Vegetable peels",
+    "गोबर / Cow dung",
+    "DDT / DDT",
+    "कागज / Paper"
+   ],
+   "answer": 2,
+   "explanation": "DDT सूक्ष्मजीवों द्वारा नहीं सड़ता, इसलिए यह अनपघटनीय प्रदूषक है।\nDDT does not decompose by microorganisms, so it is a non-biodegradable pollutant."
+  },
+  {
+   "id": "C10SCI-15-225",
+   "q": "ग्रीनहाउस गैसों में सबसे प्रमुख कौन है? / Which is the main greenhouse gas?",
+   "options": [
+    "N2 / N2",
+    "O2 / O2",
+    "CO2 / CO2",
+    "H2 / H2"
+   ],
+   "answer": 2,
+   "explanation": "CO2 मानव गतिविधियों से बढ़ने वाली प्रमुख ग्रीनहाउस गैस है।\nCO2 is the main greenhouse gas increased by human activities."
+  },
+  {
+   "id": "C10SCI-15-226",
+   "q": "वायुमंडल में CO2 का प्रमुख स्रोत कौन है? / Main source of CO2 in atmosphere?",
+   "options": [
+    "वर्षा / Rain",
+    "पौधों का प्रकाश संश्लेषण / Photosynthesis by plants",
+    "जीवाश्म ईंधन का जलना / Burning of fossil fuels",
+    "पवन / Wind"
+   ],
+   "answer": 2,
+   "explanation": "जीवाश्म ईंधन जलने से वायुमंडल में CO2 बढ़ती है।\nBurning fossil fuels increases CO2 in the atmosphere."
+  },
+  {
+   "id": "C10SCI-15-227",
+   "q": "ओजोन परत को बचाने के लिए किसका उपयोग कम करना चाहिए? / To save the ozone layer, use of what should be reduced?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "CFC / CFC",
+    "नाइट्रोजन / Nitrogen",
+    "जल / Water"
+   ],
+   "answer": 1,
+   "explanation": "CFC ओजोन परत का क्षरण करता है, इसलिए इसका उपयोग कम करना चाहिए।\nCFC depletes the ozone layer, so its use should be reduced."
+  },
+  {
+   "id": "C10SCI-15-228",
+   "q": "विश्व ओजोन दिवस कब मनाया जाता है? / When is World Ozone Day?",
+   "options": [
+    "5 जून / 5 June",
+    "22 अप्रैल / 22 April",
+    "16 सितंबर / 16 September",
+    "22 मार्च / 22 March"
+   ],
+   "answer": 2,
+   "explanation": "विश्व ओजोन दिवस 16 सितंबर को मनाया जाता है।\nWorld Ozone Day is observed on 16 September."
+  },
+  {
+   "id": "C10SCI-15-229",
+   "q": "विश्व पृथ्वी दिवस कब मनाया जाता है? / When is Earth Day?",
+   "options": [
+    "22 मार्च / 22 March",
+    "16 सितंबर / 16 September",
+    "5 जून / 5 June",
+    "22 अप्रैल / 22 April"
+   ],
+   "answer": 3,
+   "explanation": "विश्व पृथ्वी दिवस 22 अप्रैल को मनाया जाता है।\nEarth Day is observed on 22 April."
+  },
+  {
+   "id": "C10SCI-15-230",
+   "q": "विश्व जल दिवस कब मनाया जाता है? / When is World Water Day?",
+   "options": [
+    "22 मार्च / 22 March",
+    "22 अप्रैल / 22 April",
+    "16 सितंबर / 16 September",
+    "22 मई / 22 May"
+   ],
+   "answer": 0,
+   "explanation": "विश्व जल दिवस 22 मार्च को मनाया जाता है।\nWorld Water Day is observed on 22 March."
+  },
+  {
+   "id": "C10SCI-15-231",
+   "q": "अंतर्राष्ट्रीय जैव विविधता दिवस कब मनाया जाता है? / When is International Biodiversity Day?",
+   "options": [
+    "22 मार्च / 22 March",
+    "22 मई / 22 May",
+    "5 जून / 5 June",
+    "16 सितंबर / 16 September"
+   ],
+   "answer": 1,
+   "explanation": "अंतर्राष्ट्रीय जैव विविधता दिवस 22 मई को मनाया जाता है।\nInternational Biodiversity Day is observed on 22 May."
+  },
+  {
+   "id": "C10SCI-15-232",
+   "q": "सबसे बड़ा जलीय पारिस्थितिक तंत्र कौन है? / Largest aquatic ecosystem?",
+   "options": [
+    "नदी / River",
+    "तालाब / Pond",
+    "समुद्र / Ocean",
+    "झील / Lake"
+   ],
+   "answer": 2,
+   "explanation": "समुद्र पृथ्वी का सबसे बड़ा जलीय पारिस्थितिक तंत्र है।\nThe ocean is Earth's largest aquatic ecosystem."
+  },
+  {
+   "id": "C10SCI-15-233",
+   "q": "प्रकाश संश्लेषण में क्या बनता है? / What is made in photosynthesis?",
+   "options": [
+    "ग्लूकोज और ऑक्सीजन / Glucose and oxygen",
+    "CO2 और जल / CO2 and water",
+    "प्रोटीन / Protein",
+    "वसा / Fat"
+   ],
+   "answer": 0,
+   "explanation": "प्रकाश संश्लेषण में CO2 और जल से ग्लूकोज और ऑक्सीजन बनते हैं।\nIn photosynthesis, glucose and oxygen are made from CO2 and water."
+  },
+  {
+   "id": "C10SCI-15-234",
+   "q": "श्वसन में क्या बनता है? / What is produced in respiration?",
+   "options": [
+    "ग्लूकोज और ऑक्सीजन / Glucose and oxygen",
+    "CO2, जल और ऊर्जा / CO2, water and energy",
+    "केवल ऑक्सीजन / Only oxygen",
+    "केवल प्रोटीन / Only protein"
+   ],
+   "answer": 1,
+   "explanation": "श्वसन में ग्लूकोज और ऑक्सीजन से CO2, जल और ऊर्जा बनती है।\nRespiration produces CO2, water and energy from glucose and oxygen."
+  },
+  {
+   "id": "C10SCI-15-235",
+   "q": "अपघटकों को ऊर्जा कहाँ से मिलती है? / Where do decomposers get energy?",
+   "options": [
+    "वायु से / From air",
+    "सूर्य से सीधे / Directly from Sun",
+    "प्रकाश संश्लेषण से / From photosynthesis",
+    "मृत जीवों से / From dead organisms"
+   ],
+   "answer": 3,
+   "explanation": "अपघटक मृत जीवों और अपशिष्ट से ऊर्जा और पोषक तत्व लेते हैं।\nDecomposers get energy and nutrients from dead organisms and waste."
+  },
+  {
+   "id": "C10SCI-15-236",
+   "q": "मृदा में पोषक तत्व कौन लौटाता है? / Who returns nutrients to the soil?",
+   "options": [
+    "शीर्ष उपभोक्ता / Top consumers",
+    "उत्पादक / Producers",
+    "अपघटक / Decomposers",
+    "सूर्य / Sun"
+   ],
+   "answer": 2,
+   "explanation": "अपघटक मृत पदार्थ को सड़ाकर मृदा में पोषक तत्व लौटाते हैं।\nDecomposers return nutrients to soil by breaking down dead matter."
+  },
+  {
+   "id": "C10SCI-15-237",
+   "q": "प्राकृतिक संसाधन कौन है? / Which is a natural resource?",
+   "options": [
+    "कागज / Paper",
+    "प्लास्टिक / Plastic",
+    "काँच / Glass",
+    "जल / Water"
+   ],
+   "answer": 3,
+   "explanation": "जल प्रकृति में पाया जाने वाला प्राकृतिक संसाधन है।\nWater is a natural resource found in nature."
+  },
+  {
+   "id": "C10SCI-15-238",
+   "q": "मानव निर्मित वस्तु कौन है? / Which is a man-made item?",
+   "options": [
+    "नदी / River",
+    "पेड़ / Tree",
+    "प्लास्टिक / Plastic",
+    "सूर्य / Sun"
+   ],
+   "answer": 2,
+   "explanation": "प्लास्टिक मानव द्वारा बनाया जाता है।\nPlastic is made by humans."
+  },
+  {
+   "id": "C10SCI-15-239",
+   "q": "धान के खेतों से कौन सी ग्रीनहाउस गैस निकलती है? / Which greenhouse gas is released from paddy fields?",
+   "options": [
+    "मेथेन / Methane",
+    "ऑक्सीजन / Oxygen",
+    "नाइट्रोजन / Nitrogen",
+    "हीलियम / Helium"
+   ],
+   "answer": 0,
+   "explanation": "धान के खेतों से मेथेन गैस निकलती है, जो ग्रीनहाउस गैस है।\nMethane gas is released from paddy fields and is a greenhouse gas."
+  },
+  {
+   "id": "C10SCI-15-240",
+   "q": "गोबर गैस का मुख्य घटक कौन है? / Main component of biogas?",
+   "options": [
+    "ऑक्सीजन / Oxygen",
+    "मेथेन / Methane",
+    "नाइट्रोजन / Nitrogen",
+    "हाइड्रोजन / Hydrogen"
+   ],
+   "answer": 1,
+   "explanation": "गोबर गैस का मुख्य ज्वलनशील घटक मेथेन है।\nThe main combustible component of biogas is methane."
+  },
+  {
+   "id": "C10SCI-15-241",
+   "q": "अम्ल वर्षा से मृदा पर क्या प्रभाव होता है? / Effect of acid rain on soil?",
+   "options": [
+    "कोई प्रभाव नहीं / No effect",
+    "पोषक तत्वों की वृद्धि / Increase of nutrients",
+    "पोषक तत्वों की हानि / Loss of nutrients",
+    "मृदा का शुद्ध होना / Soil purification"
+   ],
+   "answer": 2,
+   "explanation": "अम्ल वर्षा मृदा से पोषक तत्व बहाकर उसे हानि पहुँचाती है।\nAcid rain leaches nutrients from soil and harms it."
+  },
+  {
+   "id": "C10SCI-15-242",
+   "q": "अम्ल वर्षा से जलीय जीवों पर क्या प्रभाव होता है? / Effect of acid rain on aquatic life?",
+   "options": [
+    "कोई प्रभाव नहीं / No effect",
+    "जलीय जीव बढ़ते हैं / Aquatic organisms grow",
+    "जल शुद्ध होता है / Water becomes pure",
+    "जलीय जीव मर जाते हैं / Aquatic organisms die"
+   ],
+   "answer": 3,
+   "explanation": "अम्लीय जल में जलीय जीव जीवित नहीं रह पाते।\nAquatic organisms cannot survive in acidic water."
+  }
+ ]
+}

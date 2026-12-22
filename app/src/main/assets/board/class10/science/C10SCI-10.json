@@ -1,0 +1,2899 @@
+{
+ "chapter": 10,
+ "chapterName": "प्रकाश – परावर्तन तथा अपवर्तन / Light – Reflection and Refraction",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "C10SCI-10-001",
+   "q": "प्रकाश की किरणें किस प्रकार गमन करती हैं? / How do rays of light travel?",
+   "options": [
+    "तिरछी रेखा में / In an oblique line",
+    "सीधी रेखा में / In a straight line",
+    "वक्र रेखा में / In a curved line",
+    "किसी भी दिशा में / In any direction"
+   ],
+   "answer": 1,
+   "explanation": "सजातीय माध्यम में प्रकाश सीधी रेखा में गमन करता है।\nIn a homogeneous medium, light travels in a straight line."
+  },
+  {
+   "id": "C10SCI-10-002",
+   "q": "प्रकाश की एक किरण को किस प्रकार परिभाषित करते हैं? / How is a ray of light defined?",
+   "options": [
+    "प्रकाश की चाल का मान / The value of the speed of light",
+    "प्रकाश के स्रोत की त्रिज्या / The radius of the light source",
+    "दोनों माध्यमों की सीमा रेखा / The boundary line between two media",
+    "प्रकाश की गमन दिशा को दर्शाती सीधी रेखा / A straight line that shows the direction of propagation of light"
+   ],
+   "answer": 3,
+   "explanation": "किरण प्रकाश के गमन की दिशा बताने वाली एक सीधी रेखा है।\nA ray is a straight line that shows the direction in which light travels."
+  },
+  {
+   "id": "C10SCI-10-003",
+   "q": "अनेक किरणों के समूह को क्या कहते हैं? / What is a group of many rays of light called?",
+   "options": [
+    "एक फोकस / A focus",
+    "एक अभिलंब / A normal",
+    "प्रकाश पुंज / A beam of light",
+    "एक ध्रुव / A pole"
+   ],
+   "answer": 2,
+   "explanation": "किरणों के समूह को प्रकाश पुंज कहते हैं।\nA group of rays of light is called a beam of light."
+  },
+  {
+   "id": "C10SCI-10-004",
+   "q": "सूर्य से आने वाली किरणें पृथ्वी के पास किस प्रकार का पुंज बनाती हैं? / What type of beam do the rays coming from the Sun form near the Earth?",
+   "options": [
+    "समानांतर पुंज / A parallel beam",
+    "अभिसारी पुंज / A convergent beam",
+    "अपसारी पुंज / A divergent beam",
+    "वक्र पुंज / A curved beam"
+   ],
+   "answer": 0,
+   "explanation": "सूर्य बहुत दूर है, इसलिए उससे आने वाली किरणें लगभग समानांतर होती हैं।\nThe Sun is very far away, so its rays are nearly parallel."
+  },
+  {
+   "id": "C10SCI-10-005",
+   "q": "अभिसारी पुंज के बारे में कौन-सा कथन सही है? / Which statement about a convergent beam is correct?",
+   "options": [
+    "इसकी किरणें एक-दूसरे को नहीं काटतीं / Its rays never cross each other",
+    "इसकी किरणें एक बिंदु से निकलकर फैलती हैं / Its rays spread out from one point",
+    "इसकी सभी किरणें समानांतर होती हैं / All its rays are parallel",
+    "इसकी किरणें एक बिंदु पर मिलती हैं / Its rays meet at one point"
+   ],
+   "answer": 3,
+   "explanation": "अभिसारी पुंज की किरणें एक बिंदु की ओर जाकर मिलती हैं।\nThe rays of a convergent beam move towards one point and meet there."
+  },
+  {
+   "id": "C10SCI-10-006",
+   "q": "अपसारी पुंज की किरणों की विशेषता क्या है? / What is the property of the rays of a divergent beam?",
+   "options": [
+    "किरणें एक बिंदु पर इकट्ठी होती हैं / The rays gather at one point",
+    "किरणें एक बिंदु से निकलकर दूर फैलती हैं / The rays spread out from one point",
+    "किरणें सदैव समानांतर रहती हैं / The rays always stay parallel",
+    "किरणें दोहरी दिशा में चलती हैं / The rays move in two opposite directions"
+   ],
+   "answer": 1,
+   "explanation": "अपसारी पुंज में किरणें एक बिंदु से निकलकर चारों ओर फैलती हैं।\nIn a divergent beam, the rays spread out from one point."
+  },
+  {
+   "id": "C10SCI-10-007",
+   "q": "निर्वात में प्रकाश की चाल लगभग कितनी होती है? / What is the speed of light in vacuum approximately?",
+   "options": [
+    "3 × 10⁵ m/s / 3 × 10⁵ m/s",
+    "3 × 10⁶ m/s / 3 × 10⁶ m/s",
+    "3 × 10⁸ m/s / 3 × 10⁸ m/s",
+    "3 × 10¹⁰ m/s / 3 × 10¹⁰ m/s"
+   ],
+   "answer": 2,
+   "explanation": "निर्वात में प्रकाश की चाल लगभग 3 × 10⁸ मीटर प्रति सेकंड होती है।\nThe speed of light in vacuum is about 3 × 10⁸ metres per second."
+  },
+  {
+   "id": "C10SCI-10-008",
+   "q": "प्रकाश के किसी सतह से टकराकर उसी माध्यम में लौटने की घटना को क्या कहते हैं? / What is the bouncing back of light from a surface into the same medium called?",
+   "options": [
+    "अपवर्तन / Refraction",
+    "परावर्तन / Reflection",
+    "प्रकीर्णन / Scattering",
+    "अवशोषण / Absorption"
+   ],
+   "answer": 1,
+   "explanation": "प्रकाश के सतह से लौटने की घटना परावर्तन कहलाती है।\nThe bouncing back of light from a surface is called reflection."
+  },
+  {
+   "id": "C10SCI-10-009",
+   "q": "प्रकाश के परावर्तन के कितने नियम होते हैं? / How many laws of reflection of light are there?",
+   "options": [
+    "1 / 1",
+    "2 / 2",
+    "3 / 3",
+    "4 / 4"
+   ],
+   "answer": 1,
+   "explanation": "प्रकाश के परावर्तन के दो नियम होते हैं: कोण का नियम और तीनों रेखाओं के एक समतल में होने का नियम।\nThere are two laws of reflection: the law of angles and the law that the three lines lie in one plane."
+  },
+  {
+   "id": "C10SCI-10-010",
+   "q": "परावर्तन के नियम के अनुसार आपतन कोण और परावर्तन कोण में क्या संबंध होता है? / According to the law of reflection, what is the relation between the angle of incidence and the angle of reflection?",
+   "options": [
+    "आपतन कोण सदैव बड़ा होता है / The angle of incidence is always greater",
+    "दोनों बराबर होते हैं / They are equal",
+    "परावर्तन कोण सदैव बड़ा होता है / The angle of reflection is always greater",
+    "दोनों का योग सदैव 90° होता है / Their sum is always 90°"
+   ],
+   "answer": 1,
+   "explanation": "परावर्तन के नियम के अनुसार आपतन कोण परावर्तन कोण के बराबर होता है।\nBy the law of reflection, the angle of incidence is equal to the angle of reflection."
+  },
+  {
+   "id": "C10SCI-10-011",
+   "q": "आपतन बिंदु पर दर्पण की सतह के लंबवत खींची गई रेखा को क्या कहते हैं? / What is the line drawn perpendicular to the mirror surface at the point of incidence called?",
+   "options": [
+    "मुख्य अक्ष / The principal axis",
+    "आपतित किरण / The incident ray",
+    "परावर्तित किरण / The reflected ray",
+    "अभिलंब / The normal"
+   ],
+   "answer": 3,
+   "explanation": "आपतन बिंदु पर सतह के लंबवत रेखा अभिलंब कहलाती है।\nThe line perpendicular to the surface at the point of incidence is called the normal."
+  },
+  {
+   "id": "C10SCI-10-012",
+   "q": "परावर्तन के नियम के अनुसार आपतित किरण, परावर्तित किरण और अभिलंब कहाँ स्थित होते हैं? / According to the law of reflection, where do the incident ray, reflected ray and normal lie?",
+   "options": [
+    "तीन अलग-अलग समतलों में / In three different planes",
+    "एक ही समतल में / In the same plane",
+    "केवल दर्पण के पीछे / Only behind the mirror",
+    "केवल दर्पण के समानांतर तल में / Only in a plane parallel to the mirror"
+   ],
+   "answer": 1,
+   "explanation": "आपतित किरण, परावर्तित किरण और अभिलंब तीनों एक ही समतल में होते हैं।\nThe incident ray, the reflected ray and the normal all lie in the same plane."
+  },
+  {
+   "id": "C10SCI-10-013",
+   "q": "यदि प्रकाश किरण दर्पण पर लंबवत आपतित होती है, तो परावर्तन कोण कितना होता है? / If a ray of light falls normally on a mirror, what is the angle of reflection?",
+   "options": [
+    "180° / 180°",
+    "90° / 90°",
+    "45° / 45°",
+    "0° / 0°"
+   ],
+   "answer": 3,
+   "explanation": "लंबवत आपतन में आपतन कोण 0° होता है, इसलिए परावर्तन कोण भी 0° होता है।\nFor normal incidence the angle of incidence is 0°, so the angle of reflection is also 0°."
+  },
+  {
+   "id": "C10SCI-10-014",
+   "q": "यदि आपतन कोण 30° है, तो आपतित किरण और परावर्तित किरण के बीच कोण कितना होगा? / If the angle of incidence is 30°, what is the angle between the incident ray and the reflected ray?",
+   "options": [
+    "120° / 120°",
+    "30° / 30°",
+    "90° / 90°",
+    "60° / 60°"
+   ],
+   "answer": 3,
+   "explanation": "दोनों किरणों के बीच का कोण आपतन कोण और परावर्तन कोण का योग होता है, अर्थात 30° + 30° = 60°।\nThe angle between the two rays is the sum of the angles of incidence and reflection, that is 30° + 30° = 60°."
+  },
+  {
+   "id": "C10SCI-10-015",
+   "q": "यदि आपतित किरण दर्पण की सतह से 60° का कोण बनाती है, तो आपतन कोण कितना है? / If the incident ray makes 60° with the mirror surface, what is the angle of incidence?",
+   "options": [
+    "90° / 90°",
+    "60° / 60°",
+    "30° / 30°",
+    "120° / 120°"
+   ],
+   "answer": 2,
+   "explanation": "आपतन कोण अभिलंब से मापा जाता है, इसलिए यह 90° − 60° = 30° होगा।\nThe angle of incidence is measured from the normal, so it is 90° − 60° = 30°."
+  },
+  {
+   "id": "C10SCI-10-016",
+   "q": "समतल दर्पण द्वारा बना प्रतिबिंब कैसा होता है? / What type of image is formed by a plane mirror?",
+   "options": [
+    "वास्तविक, सीधा और छोटा / Real, erect and diminished",
+    "वास्तविक, उल्टा और बड़ा / Real, inverted and enlarged",
+    "आभासी, सीधा और वस्तु के समान आकार का / Virtual, erect and of the same size as the object",
+    "आभासी, उल्टा और छोटा / Virtual, inverted and diminished"
+   ],
+   "answer": 2,
+   "explanation": "समतल दर्पण सदैव वस्तु के समान आकार का आभासी और सीधा प्रतिबिंब बनाता है।\nA plane mirror always forms a virtual, erect image of the same size as the object."
+  },
+  {
+   "id": "C10SCI-10-017",
+   "q": "समतल दर्पण के सामने वस्तु कहाँ रखी हो तो प्रतिबिंब कहाँ बनता है? / When an object is placed before a plane mirror, where is the image formed?",
+   "options": [
+    "दर्पण के पीछे आधी दूरी पर / Behind the mirror at half the distance",
+    "दर्पण के पीछे उतनी ही दूरी पर / Behind the mirror at the same distance",
+    "दर्पण के पीछे दुगुनी दूरी पर / Behind the mirror at double the distance",
+    "दर्पण की सतह पर / On the mirror surface"
+   ],
+   "answer": 1,
+   "explanation": "समतल दर्पण में प्रतिबिंब दर्पण के पीछे वस्तु के बराबर दूरी पर बनता है।\nIn a plane mirror the image forms behind the mirror at the same distance as the object."
+  },
+  {
+   "id": "C10SCI-10-018",
+   "q": "समतल दर्पण में प्रतिबिंब का दायाँ भाग बायाँ और बायाँ भाग दायाँ दिखाई देता है। इसे क्या कहते हैं? / In a plane mirror the right side of the image appears left and the left side appears right. What is this called?",
+   "options": [
+    "प्रकीर्णन / Scattering",
+    "अपवर्तन / Refraction",
+    "आवर्धन / Magnification",
+    "पार्श्व परिवर्तन / Lateral inversion"
+   ],
+   "answer": 3,
+   "explanation": "समतल दर्पण में वस्तु और प्रतिबिंब के पार्श्व बदल जाते हैं; इसे पार्श्व परिवर्तन कहते हैं।\nIn a plane mirror the sides of the object and image are interchanged; this is called lateral inversion."
+  },
+  {
+   "id": "C10SCI-10-019",
+   "q": "समतल दर्पण किस प्रकार का प्रतिबिंब बनाता है? / What type of image does a plane mirror form?",
+   "options": [
+    "केवल पर्दे पर बनने वाला प्रतिबिंब / Only an image formed on a screen",
+    "सदैव वास्तविक प्रतिबिंब / Always a real image",
+    "कभी वास्तविक और कभी आभासी / Sometimes real and sometimes virtual",
+    "आभासी प्रतिबिंब / A virtual image"
+   ],
+   "answer": 3,
+   "explanation": "समतल दर्पण का प्रतिबिंब पर्दे पर नहीं बनता, इसलिए वह आभासी होता है।\nThe image of a plane mirror cannot be obtained on a screen, so it is virtual."
+  },
+  {
+   "id": "C10SCI-10-020",
+   "q": "समतल दर्पण की फोकस दूरी कितनी होती है? / What is the focal length of a plane mirror?",
+   "options": [
+    "50 cm / 50 cm",
+    "शून्य / Zero",
+    "100 cm / 100 cm",
+    "अनंत / Infinite"
+   ],
+   "answer": 3,
+   "explanation": "समतल दर्पण की सतह सपाट होती है, इसलिए उसकी फोकस दूरी अनंत मानी जाती है।\nThe surface of a plane mirror is flat, so its focal length is taken as infinite."
+  },
+  {
+   "id": "C10SCI-10-021",
+   "q": "पेरिस्कोप में किस प्रकार के दर्पणों का उपयोग किया जाता है? / What type of mirrors are used in a periscope?",
+   "options": [
+    "दो अवतल दर्पण / Two concave mirrors",
+    "दो समतल दर्पण / Two plane mirrors",
+    "दो उत्तल दर्पण / Two convex mirrors",
+    "एक समतल और एक उत्तल दर्पण / One plane and one convex mirror"
+   ],
+   "answer": 1,
+   "explanation": "पेरिस्कोप में 45° पर रखे दो समतल दर्पण प्रकाश को दो बार मोड़कर ऊपर-नीचे तक पहुँचाते हैं।\nA periscope uses two plane mirrors at 45° to turn light twice and carry it from top to bottom."
+  },
+  {
+   "id": "C10SCI-10-022",
+   "q": "एक वस्तु समतल दर्पण से 5 m आगे है। दर्पण से प्रतिबिंब की दूरी कितनी होगी? / An object is 5 m in front of a plane mirror. What is the distance of the image from the mirror?",
+   "options": [
+    "2.5 m / 2.5 m",
+    "5 m / 5 m",
+    "10 m / 10 m",
+    "0 m / 0 m"
+   ],
+   "answer": 1,
+   "explanation": "समतल दर्पण में प्रतिबिंब उतनी ही दूरी पर बनता है जितनी दूरी पर वस्तु रखी होती है।\nIn a plane mirror the image forms at the same distance behind the mirror as the object is in front."
+  },
+  {
+   "id": "C10SCI-10-023",
+   "q": "एक वस्तु समतल दर्पण से 4 m दूर है। वस्तु और उसके प्रतिबिंब के बीच की दूरी कितनी होगी? / An object is 4 m from a plane mirror. What is the distance between the object and its image?",
+   "options": [
+    "4 m / 4 m",
+    "8 m / 8 m",
+    "2 m / 2 m",
+    "16 m / 16 m"
+   ],
+   "answer": 1,
+   "explanation": "प्रतिबिंब दर्पण के पीछे 4 m पर बनता है, इसलिए कुल दूरी 4 m + 4 m = 8 m है।\nThe image forms 4 m behind the mirror, so the total distance is 4 m + 4 m = 8 m."
+  },
+  {
+   "id": "C10SCI-10-024",
+   "q": "1.6 m लंबे व्यक्ति अपना पूरा प्रतिबिंब देखने के लिए कम से कम कितनी ऊँचाई का समतल दर्पण चाहिए? / What minimum height of a plane mirror does a 1.6 m tall person need to see a full image?",
+   "options": [
+    "3.2 m / 3.2 m",
+    "1.6 m / 1.6 m",
+    "0.4 m / 0.4 m",
+    "0.8 m / 0.8 m"
+   ],
+   "answer": 3,
+   "explanation": "पूरा प्रतिबिंब देखने के लिए दर्पण की न्यूनतम ऊँचाई व्यक्ति की ऊँचाई की आधी, अर्थात 0.8 m होती है।\nTo see the full image, the minimum mirror height is half the person's height, that is 0.8 m."
+  },
+  {
+   "id": "C10SCI-10-025",
+   "q": "एम्बुलेंस के आगे कुछ अक्षर उल्टे लिखे जाते हैं, क्यों? / Why are some letters written in reverse on the front of an ambulance?",
+   "options": [
+    "पार्श्व परिवर्तन के कारण आगे चलने वाले वाहन के दर्पण में सही दिखें / So that a driver ahead sees them correctly in the mirror due to lateral inversion",
+    "उल्टे अक्षर अधिक चमकीले होते हैं / Reversed letters are brighter",
+    "अक्षरों की संख्या कम करने के लिए / To reduce the number of letters",
+    "प्रकाश के अपवर्तन के कारण / Due to refraction of light"
+   ],
+   "answer": 0,
+   "explanation": "समतल दर्पण पार्श्व परिवर्तन करता है, इसलिए उल्टे लिखे अक्षर सामने वाले वाहन के दर्पण में सही दिखते हैं।\nA plane mirror reverses sides, so reversed letters look correct in the mirror of a vehicle ahead."
+  },
+  {
+   "id": "C10SCI-10-026",
+   "q": "गोलीय दर्पण कितने प्रकार के होते हैं? / How many types of spherical mirrors are there?",
+   "options": [
+    "एक: केवल अवतल / One: only concave",
+    "तीन: अवतल, उत्तल और समतल / Three: concave, convex and plane",
+    "दो: अवतल और उत्तल / Two: concave and convex",
+    "चार: अवतल, उत्तल, समतल और बेलनाकार / Four: concave, convex, plane and cylindrical"
+   ],
+   "answer": 2,
+   "explanation": "गोलीय दर्पण दो प्रकार के होते हैं: अवतल दर्पण और उत्तल दर्पण।\nSpherical mirrors are of two types: concave mirrors and convex mirrors."
+  },
+  {
+   "id": "C10SCI-10-027",
+   "q": "अवतल दर्पण का परावर्तक पृष्ठ कैसा होता है? / What is the reflecting surface of a concave mirror like?",
+   "options": [
+    "अंदर की ओर धँसा हुआ / Curved inwards",
+    "बाहर की ओर उभरा हुआ / Bulging outwards",
+    "पूरी तरह सपाट / Completely flat",
+    "दोनों ओर उभरा हुआ / Bulging on both sides"
+   ],
+   "answer": 0,
+   "explanation": "अवतल दर्पण का परावर्तक पृष्ठ गोले की सतह की तरह अंदर की ओर धँसा होता है।\nThe reflecting surface of a concave mirror curves inwards like the inside of a sphere."
+  },
+  {
+   "id": "C10SCI-10-028",
+   "q": "उत्तल दर्पण का परावर्तक पृष्ठ कैसा होता है? / What is the reflecting surface of a convex mirror like?",
+   "options": [
+    "पूरी तरह सपाट / Completely flat",
+    "अंदर की ओर धँसा हुआ / Curved inwards",
+    "बाहर की ओर उभरा हुआ / Bulging outwards",
+    "दो सपाट पटलों से बना / Made of two flat plates"
+   ],
+   "answer": 2,
+   "explanation": "उत्तल दर्पण का परावर्तक पृष्ठ गोले की बाहरी सतह की तरह बाहर की ओर उभरा होता है।\nThe reflecting surface of a convex mirror bulges outwards like the outside of a sphere."
+  },
+  {
+   "id": "C10SCI-10-029",
+   "q": "अवतल दर्पण को किस प्रकार का दर्पण कहा जाता है? / What type of mirror is a concave mirror called?",
+   "options": [
+    "पारभासी दर्पण / A translucent mirror",
+    "अपसारी दर्पण / A diverging mirror",
+    "समतल दर्पण / A plane mirror",
+    "अभिसारी दर्पण / A converging mirror"
+   ],
+   "answer": 3,
+   "explanation": "अवतल दर्पण समानांतर किरणों को अभिसरित करता है, इसलिए इसे अभिसारी दर्पण कहते हैं।\nA concave mirror converges parallel rays, so it is called a converging mirror."
+  },
+  {
+   "id": "C10SCI-10-030",
+   "q": "उत्तल दर्पण को किस प्रकार का दर्पण कहा जाता है? / What type of mirror is a convex mirror called?",
+   "options": [
+    "अपसारी दर्पण / A diverging mirror",
+    "अभिसारी दर्पण / A converging mirror",
+    "समतल दर्पण / A plane mirror",
+    "आवर्धक दर्पण / A magnifying mirror"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल दर्पण समानांतर किरणों को फैला देता है, इसलिए इसे अपसारी दर्पण कहते हैं।\nA convex mirror spreads out parallel rays, so it is called a diverging mirror."
+  },
+  {
+   "id": "C10SCI-10-031",
+   "q": "गोलीय दर्पण के मध्य बिंदु को क्या कहते हैं? / What is the middle point of a spherical mirror called?",
+   "options": [
+    "ध्रुव / The pole",
+    "वक्रता केंद्र / The centre of curvature",
+    "मुख्य फोकस / The principal focus",
+    "द्वारक / The aperture"
+   ],
+   "answer": 0,
+   "explanation": "गोलीय दर्पण के परावर्तक पृष्ठ के मध्य बिंदु को ध्रुव कहते हैं।\nThe middle point of the reflecting surface of a spherical mirror is called its pole."
+  },
+  {
+   "id": "C10SCI-10-032",
+   "q": "जिस गोले का भाग गोलीय दर्पण होता है, उसके केंद्र को क्या कहते हैं? / What is the centre of the sphere whose part is a spherical mirror called?",
+   "options": [
+    "मुख्य फोकस / The principal focus",
+    "ध्रुव / The pole",
+    "वक्रता केंद्र / The centre of curvature",
+    "प्रकाशिक केंद्र / The optical centre"
+   ],
+   "answer": 2,
+   "explanation": "जिस गोले से दर्पण बना है, उसके केंद्र को वक्रता केंद्र कहते हैं।\nThe centre of the sphere of which the mirror is a part is called the centre of curvature."
+  },
+  {
+   "id": "C10SCI-10-033",
+   "q": "ध्रुव से वक्रता केंद्र तक की दूरी को क्या कहते हैं? / What is the distance from the pole to the centre of curvature called?",
+   "options": [
+    "द्वारक / The aperture",
+    "फोकस दूरी / The focal length",
+    "वक्रता त्रिज्या / The radius of curvature",
+    "आवर्धन / The magnification"
+   ],
+   "answer": 2,
+   "explanation": "ध्रुव से वक्रता केंद्र तक की दूरी वक्रता त्रिज्या कहलाती है।\nThe distance from the pole to the centre of curvature is called the radius of curvature."
+  },
+  {
+   "id": "C10SCI-10-034",
+   "q": "ध्रुव और वक्रता केंद्र से गुजरने वाली सीधी रेखा को क्या कहते हैं? / What is the straight line passing through the pole and the centre of curvature called?",
+   "options": [
+    "मुख्य अक्ष / The principal axis",
+    "अभिलंब / The normal",
+    "परावर्तित किरण / The reflected ray",
+    "द्वारक / The aperture"
+   ],
+   "answer": 0,
+   "explanation": "ध्रुव तथा वक्रता केंद्र से गुजरने वाली सीधी रेखा मुख्य अक्ष कहलाती है।\nThe straight line through the pole and the centre of curvature is called the principal axis."
+  },
+  {
+   "id": "C10SCI-10-035",
+   "q": "गोलीय दर्पण पर मुख्य अक्ष के समानांतर आने वाली किरणें परावर्तन के बाद किस बिंदु पर मिलती हैं? / After reflection, parallel rays coming along the principal axis of a spherical mirror meet at which point?",
+   "options": [
+    "ध्रुव / The pole",
+    "मुख्य फोकस / The principal focus",
+    "वक्रता केंद्र / The centre of curvature",
+    "दर्पण के पीछे अनंत पर / At infinity behind the mirror"
+   ],
+   "answer": 1,
+   "explanation": "मुख्य अक्ष के समानांतर किरणें परावर्तन के बाद मुख्य फोकस पर मिलती हैं।\nRays parallel to the principal axis meet at the principal focus after reflection."
+  },
+  {
+   "id": "C10SCI-10-036",
+   "q": "ध्रुव से मुख्य फोकस तक की दूरी को क्या कहते हैं? / What is the distance from the pole to the principal focus called?",
+   "options": [
+    "द्वारक / The aperture",
+    "वक्रता त्रिज्या / The radius of curvature",
+    "फोकस दूरी / The focal length",
+    "प्रतिबिंब दूरी / The image distance"
+   ],
+   "answer": 2,
+   "explanation": "ध्रुव से मुख्य फोकस तक की दूरी फोकस दूरी कहलाती है।\nThe distance from the pole to the principal focus is called the focal length."
+  },
+  {
+   "id": "C10SCI-10-037",
+   "q": "दर्पण के परावर्तक पृष्ठ के प्रभावी व्यास को क्या कहते हैं? / What is the effective diameter of the reflecting surface of a mirror called?",
+   "options": [
+    "वक्रता त्रिज्या / The radius of curvature",
+    "फोकस दूरी / The focal length",
+    "द्वारक / The aperture",
+    "आवर्धन / The magnification"
+   ],
+   "answer": 2,
+   "explanation": "दर्पण के परावर्तक पृष्ठ के व्यास को द्वारक कहते हैं।\nThe diameter of the reflecting surface of a mirror is called its aperture."
+  },
+  {
+   "id": "C10SCI-10-038",
+   "q": "गोलीय दर्पण की वक्रता त्रिज्या और फोकस दूरी में क्या संबंध होता है? / What is the relation between the radius of curvature and the focal length of a spherical mirror?",
+   "options": [
+    "R = f / R = f",
+    "R = 2f / R = 2f",
+    "R = f ÷ 2 / R = f ÷ 2",
+    "R = 3f / R = 3f"
+   ],
+   "answer": 1,
+   "explanation": "गोलीय दर्पण की वक्रता त्रिज्या उसकी फोकस दूरी की दुगुनी होती है, अर्थात R = 2f।\nThe radius of curvature of a spherical mirror is twice its focal length, that is R = 2f."
+  },
+  {
+   "id": "C10SCI-10-039",
+   "q": "अवतल दर्पण की फोकस दूरी 15 cm है। उसकी वक्रता त्रिज्या कितनी होगी? / The focal length of a concave mirror is 15 cm. What is its radius of curvature?",
+   "options": [
+    "45 cm / 45 cm",
+    "15 cm / 15 cm",
+    "7.5 cm / 7.5 cm",
+    "30 cm / 30 cm"
+   ],
+   "answer": 3,
+   "explanation": "R = 2f = 2 × 15 cm = 30 cm।\nR = 2f = 2 × 15 cm = 30 cm."
+  },
+  {
+   "id": "C10SCI-10-040",
+   "q": "एक उत्तल दर्पण की वक्रता त्रिज्या 32 cm है। उसकी फोकस दूरी कितनी होगी? / The radius of curvature of a convex mirror is 32 cm. What is its focal length?",
+   "options": [
+    "−16 cm / −16 cm",
+    "+16 cm / +16 cm",
+    "+32 cm / +32 cm",
+    "−32 cm / −32 cm"
+   ],
+   "answer": 1,
+   "explanation": "उत्तल दर्पण में फोकस ध्रुव के पीछे होता है, इसलिए f = R ÷ 2 = +16 cm (चिह्न परिपाटी के अनुसार धनात्मक)।\nIn a convex mirror the focus is behind the pole, so f = R ÷ 2 = +16 cm (positive by sign convention)."
+  },
+  {
+   "id": "C10SCI-10-041",
+   "q": "अवतल दर्पण के सामने अनंत पर रखी वस्तु का प्रतिबिंब कहाँ बनता है? / Where does a concave mirror form the image of an object placed at infinity?",
+   "options": [
+    "दर्पण के पीछे, आभासी और बड़ा / Behind the mirror, virtual and enlarged",
+    "वक्रता केंद्र पर, वास्तविक और समान आकार का / At the centre of curvature, real and of the same size",
+    "फोकस पर, वास्तविक, उल्टा और अत्यधिक छोटा / At the focus, real, inverted and highly diminished",
+    "अनंत पर, आभासी और सीधा / At infinity, virtual and erect"
+   ],
+   "answer": 2,
+   "explanation": "अनंत से आने वाली समानांतर किरणें अवतल दर्पण के फोकस पर मिलती हैं, इसलिए प्रतिबिंब फोकस पर वास्तविक, उल्टा और बिंदु जैसा बनता है।\nParallel rays from infinity meet at the focus of a concave mirror, so the image forms at the focus, real, inverted and point-like."
+  },
+  {
+   "id": "C10SCI-10-042",
+   "q": "अवतल दर्पण में वस्तु वक्रता केंद्र से परे रखी हो, तो प्रतिबिंब कहाँ और कैसा बनता है? / In a concave mirror, if the object is beyond the centre of curvature, where and how is the image formed?",
+   "options": [
+    "फोकस और वक्रता केंद्र के बीच, वास्तविक, उल्टा और छोटा / Between the focus and the centre of curvature, real, inverted and diminished",
+    "वक्रता केंद्र पर, वास्तविक और समान आकार का / At the centre of curvature, real and of the same size",
+    "वक्रता केंद्र से परे, वास्तविक और बड़ा / Beyond the centre of curvature, real and enlarged",
+    "दर्पण के पीछे, आभासी और बड़ा / Behind the mirror, virtual and enlarged"
+   ],
+   "answer": 0,
+   "explanation": "वक्रता केंद्र से परे वस्तु का प्रतिबिंब फोकस और वक्रता केंद्र के बीच, वास्तविक, उल्टा और वस्तु से छोटा बनता है।\nAn object beyond the centre of curvature gives a real, inverted, diminished image between the focus and the centre."
+  },
+  {
+   "id": "C10SCI-10-043",
+   "q": "अवतल दर्पण में वस्तु वक्रता केंद्र पर रखी हो, तो प्रतिबिंब कैसा बनता है? / In a concave mirror, if the object is at the centre of curvature, what is the image like?",
+   "options": [
+    "अनंत पर, वास्तविक और बड़ा / At infinity, real and enlarged",
+    "फोकस पर, वास्तविक, उल्टा और छोटा / At the focus, real, inverted and diminished",
+    "दर्पण के पीछे, आभासी और बड़ा / Behind the mirror, virtual and enlarged",
+    "वक्रता केंद्र पर, वास्तविक, उल्टा और समान आकार का / At the centre of curvature, real, inverted and of the same size"
+   ],
+   "answer": 3,
+   "explanation": "वक्रता केंद्र पर रखी वस्तु का प्रतिबिंब भी वक्रता केंद्र पर ही, वास्तविक, उल्टा और समान आकार का बनता है।\nAn object at the centre of curvature gives a real, inverted image of the same size at the centre of curvature."
+  },
+  {
+   "id": "C10SCI-10-044",
+   "q": "अवतल दर्पण में वस्तु वक्रता केंद्र और फोकस के बीच हो, तो प्रतिबिंब कहाँ बनता है? / In a concave mirror, if the object lies between the centre of curvature and the focus, where is the image formed?",
+   "options": [
+    "वक्रता केंद्र से परे, वास्तविक, उल्टा और बड़ा / Beyond the centre of curvature, real, inverted and enlarged",
+    "फोकस और वक्रता केंद्र के बीच, छोटा और वास्तविक / Between the focus and the centre, diminished and real",
+    "फोकस पर, वास्तविक और छोटा / At the focus, real and diminished",
+    "दर्पण के पीछे, आभासी और सीधा / Behind the mirror, virtual and erect"
+   ],
+   "answer": 0,
+   "explanation": "वक्रता केंद्र और फोकस के बीच रखी वस्तु का प्रतिबिंब वक्रता केंद्र से परे, वास्तविक, उल्टा और बड़ा बनता है।\nAn object between the centre of curvature and the focus gives a real, inverted, enlarged image beyond the centre of curvature."
+  },
+  {
+   "id": "C10SCI-10-045",
+   "q": "अवतल दर्पण में वस्तु मुख्य फोकस पर रखी हो, तो प्रतिबिंब कहाँ बनता है? / In a concave mirror, if the object is at the principal focus, where is the image formed?",
+   "options": [
+    "अनंत पर, वास्तविक, उल्टा और अत्यधिक बड़ा / At infinity, real, inverted and highly enlarged",
+    "फोकस पर, वास्तविक और छोटा / At the focus, real and diminished",
+    "वक्रता केंद्र पर, वास्तविक और समान आकार का / At the centre of curvature, real and of the same size",
+    "दर्पण के पीछे, आभासी और बड़ा / Behind the mirror, virtual and enlarged"
+   ],
+   "answer": 0,
+   "explanation": "फोकस से निकली किरणें परावर्तन के बाद समानांतर हो जाती हैं, इसलिए प्रतिबिंब अनंत पर बनता है।\nRays from the focus become parallel after reflection, so the image forms at infinity."
+  },
+  {
+   "id": "C10SCI-10-046",
+   "q": "अवतल दर्पण में वस्तु मुख्य फोकस और ध्रुव के बीच रखी हो, तो प्रतिबिंब कैसा बनता है? / In a concave mirror, if the object lies between the principal focus and the pole, what is the image like?",
+   "options": [
+    "वक्रता केंद्र पर, वास्तविक और समान आकार का / At the centre of curvature, real and of the same size",
+    "दर्पण के सामने, वास्तविक, उल्टा और छोटा / In front of the mirror, real, inverted and diminished",
+    "दर्पण के पीछे, आभासी, सीधा और बड़ा / Behind the mirror, virtual, erect and enlarged",
+    "अनंत पर, वास्तविक और अत्यधिक बड़ा / At infinity, real and highly enlarged"
+   ],
+   "answer": 2,
+   "explanation": "फोकस और ध्रुव के बीच रखी वस्तु के लिए अवतल दर्पण दर्पण के पीछे आभासी, सीधा और बड़ा प्रतिबिंब बनाता है।\nFor an object between the focus and the pole, a concave mirror forms a virtual, erect, enlarged image behind the mirror."
+  },
+  {
+   "id": "C10SCI-10-047",
+   "q": "अवतल दर्पण द्वारा आवर्धित आभासी प्रतिबिंब प्राप्त करने के लिए वस्तु कहाँ रखनी चाहिए? / Where should an object be placed to get an enlarged virtual image from a concave mirror?",
+   "options": [
+    "वक्रता केंद्र और फोकस के बीच / Between the centre of curvature and the focus",
+    "वक्रता केंद्र से परे / Beyond the centre of curvature",
+    "फोकस पर / At the focus",
+    "फोकस और ध्रुव के बीच / Between the focus and the pole"
+   ],
+   "answer": 3,
+   "explanation": "वस्तु को फोकस और ध्रुव के बीच रखने पर अवतल दर्पण आभासी, सीधा और बड़ा प्रतिबिंब बनाता है।\nPlacing the object between the focus and the pole makes a concave mirror form a virtual, erect, enlarged image."
+  },
+  {
+   "id": "C10SCI-10-048",
+   "q": "हजामत बनाने के लिए किस दर्पण का उपयोग किया जाता है? / Which mirror is used for shaving?",
+   "options": [
+    "समतल दर्पण / A plane mirror",
+    "उत्तल दर्पण / A convex mirror",
+    "अवतल दर्पण / A concave mirror",
+    "बेलनाकार दर्पण / A cylindrical mirror"
+   ],
+   "answer": 2,
+   "explanation": "हजामत के समय चेहरे के पास रखने पर अवतल दर्पण सीधा और बड़ा प्रतिबिंब बनाता है।\nWhen held close to the face, a concave mirror gives an erect, enlarged image for shaving."
+  },
+  {
+   "id": "C10SCI-10-049",
+   "q": "दंत चिकित्सक रोगी के दाँतों का बड़ा प्रतिबिंब देखने के लिए किस दर्पण का उपयोग करते हैं? / Which mirror does a dentist use to see an enlarged image of a patient's teeth?",
+   "options": [
+    "समतल दर्पण / A plane mirror",
+    "उत्तल दर्पण / A convex mirror",
+    "अवतल दर्पण / A concave mirror",
+    "बेलनाकार दर्पण / A cylindrical mirror"
+   ],
+   "answer": 2,
+   "explanation": "दाँतों के पास रखने पर अवतल दर्पण बड़ा, सीधा और आभासी प्रतिबिंब देता है।\nHeld near the teeth, a concave mirror gives an enlarged, erect, virtual image."
+  },
+  {
+   "id": "C10SCI-10-050",
+   "q": "कार की हेडलाइट में किस प्रकार के दर्पण का उपयोग किया जाता है? / Which type of mirror is used in a car headlight?",
+   "options": [
+    "अपसारी दर्पण / A diverging mirror",
+    "उत्तल दर्पण / A convex mirror",
+    "समतल दर्पण / A plane mirror",
+    "अवतल दर्पण / A concave mirror"
+   ],
+   "answer": 3,
+   "explanation": "हेडलाइट में बल्ब को अवतल दर्पण के फोकस पर रखा जाता है, जिससे दूर तक जाने वाली समानांतर किरणें मिलती हैं।\nThe bulb is placed at the focus of a concave mirror in a headlight, giving a parallel beam that travels far."
+  },
+  {
+   "id": "C10SCI-10-051",
+   "q": "सौर कुकर में किस दर्पण का उपयोग सबसे उपयुक्त होता है? / Which mirror is most suitable for a solar cooker?",
+   "options": [
+    "उत्तल दर्पण / A convex mirror",
+    "अवतल दर्पण / A concave mirror",
+    "समतल दर्पण / A plane mirror",
+    "अपसारी दर्पण / A diverging mirror"
+   ],
+   "answer": 1,
+   "explanation": "अवतल दर्पण सूर्य की समानांतर किरणों को फोकस पर इकट्ठा करके खाना पकाने योग्य ऊष्मा देता है।\nA concave mirror gathers parallel sunlight at its focus and gives enough heat for cooking."
+  },
+  {
+   "id": "C10SCI-10-052",
+   "q": "टॉर्च या सर्चलाइट में किरणों का समानांतर पुंज पाने के लिए बल्ब को कहाँ रखा जाता है? / Where is the bulb placed in a torch or searchlight to get a parallel beam?",
+   "options": [
+    "फोकस और ध्रुव के बीच / Between the focus and the pole",
+    "अवतल परावर्तक के वक्रता केंद्र पर / At the centre of curvature of the concave reflector",
+    "अवतल परावर्तक के ध्रुव पर / At the pole of the concave reflector",
+    "अवतल परावर्तक के फोकस पर / At the focus of the concave reflector"
+   ],
+   "answer": 3,
+   "explanation": "फोकस पर रखे स्रोत से निकली किरणें अवतल दर्पण से परावर्तित होकर समानांतर हो जाती हैं।\nRays from a source at the focus become parallel after reflection from a concave mirror."
+  },
+  {
+   "id": "C10SCI-10-053",
+   "q": "उत्तल दर्पण में बना प्रतिबिंब सदैव कैसा होता है? / What is the image formed by a convex mirror always like?",
+   "options": [
+    "आभासी, सीधा और छोटा / Virtual, erect and diminished",
+    "वास्तविक, उल्टा और बड़ा / Real, inverted and enlarged",
+    "आभासी, उल्टा और समान आकार का / Virtual, inverted and of the same size",
+    "वास्तविक, सीधा और समान आकार का / Real, erect and of the same size"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल दर्पण सदैव आभासी, सीधा और वस्तु से छोटा प्रतिबिंब बनाता है।\nA convex mirror always forms a virtual, erect image smaller than the object."
+  },
+  {
+   "id": "C10SCI-10-054",
+   "q": "उत्तल दर्पण में प्रतिबिंब कहाँ बनता है? / Where is the image formed in a convex mirror?",
+   "options": [
+    "ध्रुव और फोकस के बीच, दर्पण के पीछे / Between the pole and the focus, behind the mirror",
+    "फोकस और वक्रता केंद्र के बीच / Between the focus and the centre of curvature",
+    "वक्रता केंद्र पर / At the centre of curvature",
+    "अनंत पर / At infinity"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल दर्पण का प्रतिबिंब दर्पण के पीछे ध्रुव और फोकस के बीच बनता है।\nThe image in a convex mirror forms behind the mirror between the pole and the focus."
+  },
+  {
+   "id": "C10SCI-10-055",
+   "q": "वाहनों में पीछे देखने वाला दर्पण (रियर-व्यू मिरर) किस प्रकार का होता है? / What type of mirror is used as a rear-view mirror in vehicles?",
+   "options": [
+    "समतल दर्पण / A plane mirror",
+    "अवतल दर्पण / A concave mirror",
+    "उत्तल दर्पण / A convex mirror",
+    "अभिसारी दर्पण / A converging mirror"
+   ],
+   "answer": 2,
+   "explanation": "उत्तल दर्पण छोटा, सीधा प्रतिबिंब और चौड़ा क्षेत्र दिखाता है, इसलिए इसे रियर-व्यू मिरर में लगाया जाता है।\nA convex mirror gives a small, erect image and a wide field of view, so it is used as a rear-view mirror."
+  },
+  {
+   "id": "C10SCI-10-056",
+   "q": "दुकानों, बसों और मकानों के कोनों पर लगाए जाने वाले सुरक्षा दर्पण किस प्रकार के होते हैं? / What type of mirrors are used for security at shop corners, buses and building corners?",
+   "options": [
+    "अभिसारी दर्पण / Converging mirrors",
+    "अवतल दर्पण / Concave mirrors",
+    "समतल दर्पण / Plane mirrors",
+    "उत्तल दर्पण / Convex mirrors"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल दर्पण का दृष्टि क्षेत्र बड़ा होता है, इसलिए यह कोने की चौड़ी जगह एक ही दर्पण में दिखा देता है।\nA convex mirror has a wide field of view, so it shows a large corner area in one mirror."
+  },
+  {
+   "id": "C10SCI-10-057",
+   "q": "किस दर्पण से सदैव वस्तु से छोटा प्रतिबिंब बनता है? / Which mirror always forms an image smaller than the object?",
+   "options": [
+    "उत्तल दर्पण / A convex mirror",
+    "अवतल दर्पण / A concave mirror",
+    "समतल दर्पण / A plane mirror",
+    "किसी भी गोलीय दर्पण से / Any spherical mirror"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल दर्पण से बना प्रतिबिंब हमेशा वस्तु से छोटा होता है।\nThe image formed by a convex mirror is always smaller than the object."
+  },
+  {
+   "id": "C10SCI-10-058",
+   "q": "उत्तल दर्पण का आवर्धन सदैव कितना होता है? / What is the magnification of a convex mirror always?",
+   "options": [
+    "अनंत / Infinite",
+    "1 के बराबर / Equal to 1",
+    "1 से अधिक / More than 1",
+    "1 से कम / Less than 1"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल दर्पण का प्रतिबिंब छोटा होता है, इसलिए आवर्धन सदैव 1 से कम और धनात्मक होता है।\nThe image in a convex mirror is diminished, so its magnification is always positive and less than 1."
+  },
+  {
+   "id": "C10SCI-10-059",
+   "q": "किस दर्पण का मुख्य फोकस दर्पण के पीछे स्थित होता है? / The principal focus of which mirror lies behind the mirror?",
+   "options": [
+    "उत्तल दर्पण / A convex mirror",
+    "अवतल दर्पण / A concave mirror",
+    "केवल समतल दर्पण / Only a plane mirror",
+    "किसी भी गोलीय दर्पण / Any spherical mirror"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल दर्पण में परावर्तित किरणें फैलती हुई प्रतीत होती हैं और उनका मिलन बिंदु दर्पण के पीछे होता है।\nIn a convex mirror the reflected rays appear to diverge from a point behind the mirror."
+  },
+  {
+   "id": "C10SCI-10-060",
+   "q": "उत्तल दर्पण की फोकस दूरी चिह्न परिपाटी के अनुसार कैसी होती है? / By sign convention, the focal length of a convex mirror is what?",
+   "options": [
+    "अनंत / Infinite",
+    "ऋणात्मक / Negative",
+    "शून्य / Zero",
+    "धनात्मक / Positive"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल दर्पण का फोकस ध्रुव के पीछे (धनात्मक दिशा में) है, इसलिए उसकी फोकस दूरी धनात्मक होती है।\nThe focus of a convex mirror is behind the pole in the positive direction, so its focal length is positive."
+  },
+  {
+   "id": "C10SCI-10-061",
+   "q": "दर्पणों के लिए चिह्न परिपाटी में मूल बिंदु (ऑरिजिन) किसे माना जाता है? / In the sign convention for mirrors, which point is taken as the origin?",
+   "options": [
+    "दर्पण का वक्रता केंद्र / The centre of curvature of the mirror",
+    "दर्पण का मुख्य फोकस / The principal focus of the mirror",
+    "दर्पण का ध्रुव / The pole of the mirror",
+    "दर्पण का द्वारक / The aperture of the mirror"
+   ],
+   "answer": 2,
+   "explanation": "चिह्न परिपाटी में दर्पण का ध्रुव मूल बिंदु और मुख्य अक्ष x-अक्ष माना जाता है।\nIn the sign convention, the pole of the mirror is the origin and the principal axis is the x-axis."
+  },
+  {
+   "id": "C10SCI-10-062",
+   "q": "चिह्न परिपाटी के अनुसार आपतित प्रकाश की दिशा में मापी गई दूरी कैसी मानी जाती है? / By sign convention, how are distances measured in the direction of the incident light taken?",
+   "options": [
+    "धनात्मक / Positive",
+    "ऋणात्मक / Negative",
+    "सदैव शून्य / Always zero",
+    "कभी धनात्मक, कभी ऋणात्मक / Sometimes positive, sometimes negative"
+   ],
+   "answer": 1,
+   "explanation": "आपतित प्रकाश की दिशा के विपरीत (बाईं ओर) मापी गई दूरियाँ ऋणात्मक होती हैं, इसलिए वस्तु दूरी u ऋणात्मक होती है।\nDistances measured against the direction of incident light (to the left) are negative, so the object distance u is negative."
+  },
+  {
+   "id": "C10SCI-10-063",
+   "q": "चिह्न परिपाटी में मुख्य अक्ष के ऊपर की ओर मापी गई ऊँचाई कैसी मानी जाती है? / In sign convention, how is a height measured upward from the principal axis taken?",
+   "options": [
+    "शून्य / Zero",
+    "ऋणात्मक / Negative",
+    "धनात्मक / Positive",
+    "मात्रकहीन / Unitless"
+   ],
+   "answer": 2,
+   "explanation": "मुख्य अक्ष के ऊपर की ऊँचाई धनात्मक और नीचे की ऊँचाई ऋणात्मक मानी जाती है।\nA height above the principal axis is positive and a height below it is negative."
+  },
+  {
+   "id": "C10SCI-10-064",
+   "q": "चिह्न परिपाटी के अनुसार अवतल दर्पण की फोकस दूरी का चिह्न क्या होता है? / By sign convention, what is the sign of the focal length of a concave mirror?",
+   "options": [
+    "अनंत / Infinite",
+    "धनात्मक / Positive",
+    "शून्य / Zero",
+    "ऋणात्मक / Negative"
+   ],
+   "answer": 3,
+   "explanation": "अवतल दर्पण का फोकस ध्रुव के सामने (बाईं ओर) होता है, इसलिए उसकी फोकस दूरी ऋणात्मक होती है।\nThe focus of a concave mirror lies in front of the pole (to the left), so its focal length is negative."
+  },
+  {
+   "id": "C10SCI-10-065",
+   "q": "दर्पण सूत्र में वस्तु दूरी (u) का चिह्न सामान्यतः क्या होता है? / In the mirror formula, what is the sign of the object distance (u) usually?",
+   "options": [
+    "ऋणात्मक / Negative",
+    "धनात्मक / Positive",
+    "हमेशा शून्य / Always zero",
+    "दर्पण के प्रकार पर निर्भर / Depends on the type of mirror"
+   ],
+   "answer": 0,
+   "explanation": "वस्तु सदैव दर्पण के सामने (बाईं ओर) रखी जाती है, इसलिए u का मान ऋणात्मक होता है।\nThe object is always placed in front of the mirror (to the left), so u is negative."
+  },
+  {
+   "id": "C10SCI-10-066",
+   "q": "गोलीय दर्पण का सही दर्पण सूत्र कौन-सा है? / Which is the correct mirror formula for a spherical mirror?",
+   "options": [
+    "1/f = 1/v + 1/u / 1/f = 1/v + 1/u",
+    "1/f = 1/v − 1/u / 1/f = 1/v − 1/u",
+    "1/u = 1/v + 1/f / 1/u = 1/v + 1/f",
+    "f = v + u / f = v + u"
+   ],
+   "answer": 0,
+   "explanation": "गोलीय दर्पण के लिए दर्पण सूत्र 1/f = 1/v + 1/u होता है।\nFor a spherical mirror, the mirror formula is 1/f = 1/v + 1/u."
+  },
+  {
+   "id": "C10SCI-10-067",
+   "q": "दर्पण के लिए आवर्धन (m) का सूत्र कौन-सा है? / Which is the formula for magnification (m) for a mirror?",
+   "options": [
+    "m = v ÷ u / m = v ÷ u",
+    "m = −v ÷ u / m = −v ÷ u",
+    "m = −u ÷ v / m = −u ÷ v",
+    "m = h ÷ h' / m = h ÷ h'"
+   ],
+   "answer": 1,
+   "explanation": "दर्पण के लिए आवर्धन m = प्रतिबिंब ऊँचाई ÷ वस्तु ऊँचाई = −v ÷ u होता है।\nFor a mirror, magnification m = image height ÷ object height = −v ÷ u."
+  },
+  {
+   "id": "C10SCI-10-068",
+   "q": "यदि दर्पण से बने प्रतिबिंब का आवर्धन ऋणात्मक है, तो प्रतिबिंब कैसा होगा? / If the magnification of an image formed by a mirror is negative, what is the image like?",
+   "options": [
+    "आभासी और सीधा / Virtual and erect",
+    "वास्तविक और उल्टा / Real and inverted",
+    "वास्तविक और सीधा / Real and erect",
+    "आभासी और उल्टा / Virtual and inverted"
+   ],
+   "answer": 1,
+   "explanation": "ऋणात्मक आवर्धन बताता है कि प्रतिबिंब मुख्य अक्ष के नीचे यानी उल्टा और वास्तविक है।\nA negative magnification shows that the image is below the principal axis, that is inverted and real."
+  },
+  {
+   "id": "C10SCI-10-069",
+   "q": "दर्पण का आवर्धन धनात्मक होने पर प्रतिबिंब कैसा होता है? / When the magnification of a mirror is positive, what is the image like?",
+   "options": [
+    "आभासी और सीधा / Virtual and erect",
+    "वास्तविक और उल्टा / Real and inverted",
+    "वास्तविक और सीधा / Real and erect",
+    "सदैव छोटा / Always diminished"
+   ],
+   "answer": 0,
+   "explanation": "धनात्मक आवर्धन का अर्थ है कि प्रतिबिंब सीधा और आभासी है।\nA positive magnification means that the image is erect and virtual."
+  },
+  {
+   "id": "C10SCI-10-070",
+   "q": "यदि किसी दर्पण का आवर्धन −1 है, तो प्रतिबिंब कैसा होगा? / If the magnification of a mirror is −1, what is the image like?",
+   "options": [
+    "वास्तविक, उल्टा और दुगुने आकार का / Real, inverted and double the size",
+    "आभासी, सीधा और वस्तु के समान आकार का / Virtual, erect and of the same size as the object",
+    "वास्तविक, उल्टा और वस्तु के समान आकार का / Real, inverted and of the same size as the object",
+    "आभासी, सीधा और आधे आकार का / Virtual, erect and half the size"
+   ],
+   "answer": 2,
+   "explanation": "m = −1 का अर्थ है कि प्रतिबिंब वास्तविक, उल्टा और वस्तु के बराबर आकार का है।\n m = −1 means the image is real, inverted and equal in size to the object."
+  },
+  {
+   "id": "C10SCI-10-071",
+   "q": "अवतल दर्पण की फोकस दूरी 10 cm है। उसकी वक्रता त्रिज्या कितनी होगी? / The focal length of a concave mirror is 10 cm. What is its radius of curvature?",
+   "options": [
+    "5 cm / 5 cm",
+    "10 cm / 10 cm",
+    "20 cm / 20 cm",
+    "30 cm / 30 cm"
+   ],
+   "answer": 2,
+   "explanation": "R = 2f = 2 × 10 cm = 20 cm।\nR = 2f = 2 × 10 cm = 20 cm."
+  },
+  {
+   "id": "C10SCI-10-072",
+   "q": "अवतल दर्पण की फोकस दूरी 10 cm है। वस्तु को 20 cm दूर रखने पर प्रतिबिंब कहाँ बनेगा? / The focal length of a concave mirror is 10 cm. If the object is placed 20 cm away, where will the image form?",
+   "options": [
+    "अनंत पर / At infinity",
+    "10 cm पर, वास्तविक और उल्टा / At 10 cm, real and inverted",
+    "20 cm पर, आभासी और सीधा / At 20 cm, virtual and erect",
+    "20 cm पर, वास्तविक और उल्टा / At 20 cm, real and inverted"
+   ],
+   "answer": 3,
+   "explanation": "यहाँ वस्तु वक्रता केंद्र (20 cm) पर है, इसलिए 1/v = 1/−10 − 1/−20 = −1/20, अर्थात v = −20 cm; प्रतिबिंब वास्तविक और उल्टा है।\nHere the object is at the centre of curvature (20 cm), so 1/v = 1/−10 − 1/−20 = −1/20, that is v = −20 cm; the image is real and inverted."
+  },
+  {
+   "id": "C10SCI-10-073",
+   "q": "उपरोक्त स्थिति (अवतल दर्पण, f = 10 cm, वस्तु 20 cm पर) में आवर्धन कितना होगा? / In the above case (concave mirror, f = 10 cm, object at 20 cm), what is the magnification?",
+   "options": [
+    "−1 / −1",
+    "+1 / +1",
+    "+2 / +2",
+    "−0.5 / −0.5"
+   ],
+   "answer": 0,
+   "explanation": "m = −v ÷ u = −(−20) ÷ (−20) = −1, अर्थात प्रतिबिंब वस्तु के समान आकार का, उल्टा और वास्तविक है।\nm = −v ÷ u = −(−20) ÷ (−20) = −1, so the image is of the same size as the object, inverted and real."
+  },
+  {
+   "id": "C10SCI-10-074",
+   "q": "अवतल दर्पण की फोकस दूरी 10 cm है। वस्तु 30 cm दूर रखने पर प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / The focal length of a concave mirror is 10 cm. If the object is 30 cm away, what are the image distance and magnification?",
+   "options": [
+    "15 cm, m = −2 / 15 cm, m = −2",
+    "15 cm, m = −0.5 / 15 cm, m = −0.5",
+    "20 cm, m = −1 / 20 cm, m = −1",
+    "10 cm, m = −0.3 / 10 cm, m = −0.3"
+   ],
+   "answer": 1,
+   "explanation": "1/v = −1/10 + 1/30 = −1/15, इसलिए v = −15 cm और m = −v ÷ u = −(−15) ÷ (−30) = −0.5।\n1/v = −1/10 + 1/30 = −1/15, so v = −15 cm and m = −v ÷ u = −(−15) ÷ (−30) = −0.5."
+  },
+  {
+   "id": "C10SCI-10-075",
+   "q": "अवतल दर्पण की फोकस दूरी 10 cm है। वस्तु 15 cm दूर रखने पर आवर्धन कितना होगा? / The focal length of a concave mirror is 10 cm. If the object is 15 cm away, what is the magnification?",
+   "options": [
+    "+2 / +2",
+    "−2 / −2",
+    "−0.5 / −0.5",
+    "−1 / −1"
+   ],
+   "answer": 1,
+   "explanation": "1/v = −1/10 + 1/15 = −1/30, अर्थात v = −30 cm और m = −(−30) ÷ (−15) = −2; प्रतिबिंब वास्तविक, उल्टा और दुगुना बड़ा है।\n1/v = −1/10 + 1/15 = −1/30, so v = −30 cm and m = −(−30) ÷ (−15) = −2; the image is real, inverted and twice as large."
+  },
+  {
+   "id": "C10SCI-10-076",
+   "q": "अवतल दर्पण की फोकस दूरी 15 cm है। वस्तु 10 cm दूर रखने पर प्रतिबिंब की दूरी कितनी होगी? / The focal length of a concave mirror is 15 cm. If the object is 10 cm away, what is the image distance?",
+   "options": [
+    "दर्पण के पीछे 15 cm / 15 cm behind the mirror",
+    "दर्पण के सामने 30 cm / 30 cm in front of the mirror",
+    "दर्पण के पीछे 30 cm / 30 cm behind the mirror",
+    "दर्पण के सामने 6 cm / 6 cm in front of the mirror"
+   ],
+   "answer": 2,
+   "explanation": "1/v = −1/15 + 1/10 = +1/30, इसलिए v = +30 cm; धनात्मक v का अर्थ है प्रतिबिंब दर्पण के पीछे, आभासी और सीधा है।\n1/v = −1/15 + 1/10 = +1/30, so v = +30 cm; positive v means the image is behind the mirror, virtual and erect."
+  },
+  {
+   "id": "C10SCI-10-077",
+   "q": "अवतल दर्पण की फोकस दूरी 12 cm है और वस्तु 6 cm दूर है। आवर्धन कितना होगा? / A concave mirror has focal length 12 cm and the object is 6 cm away. What is the magnification?",
+   "options": [
+    "+2 / +2",
+    "−2 / −2",
+    "0.5 / 0.5",
+    "−0.5 / −0.5"
+   ],
+   "answer": 0,
+   "explanation": "1/v = −1/12 + 1/6 = +1/12, अर्थात v = +12 cm और m = −(+12) ÷ (−6) = +2; प्रतिबिंब आभासी, सीधा और दुगुना बड़ा है।\n1/v = −1/12 + 1/6 = +1/12, so v = +12 cm and m = −(+12) ÷ (−6) = +2; the image is virtual, erect and twice as large."
+  },
+  {
+   "id": "C10SCI-10-078",
+   "q": "उत्तल दर्पण की फोकस दूरी 15 cm है और वस्तु 10 cm दूर है। प्रतिबिंब की दूरी कितनी होगी? / A convex mirror has focal length 15 cm and the object is 10 cm away. What is the image distance?",
+   "options": [
+    "6 cm, दर्पण के पीछे / 6 cm, behind the mirror",
+    "6 cm, दर्पण के सामने / 6 cm, in front of the mirror",
+    "30 cm, दर्पण के पीछे / 30 cm, behind the mirror",
+    "15 cm, दर्पण के पीछे / 15 cm, behind the mirror"
+   ],
+   "answer": 0,
+   "explanation": "1/v = 1/15 + 1/10 = 1/6, इसलिए v = +6 cm; प्रतिबिंब दर्पण के पीछे आभासी और सीधा है।\n1/v = 1/15 + 1/10 = 1/6, so v = +6 cm; the image is behind the mirror, virtual and erect."
+  },
+  {
+   "id": "C10SCI-10-079",
+   "q": "उत्तल दर्पण की फोकस दूरी 20 cm है और वस्तु 40 cm दूर है। आवर्धन लगभग कितना होगा? / A convex mirror has focal length 20 cm and the object is 40 cm away. What is the magnification approximately?",
+   "options": [
+    "−0.33 / −0.33",
+    "+0.33 / +0.33",
+    "+0.67 / +0.67",
+    "+3.0 / +3.0"
+   ],
+   "answer": 1,
+   "explanation": "1/v = 1/20 + 1/40 = 3/40, अर्थात v ≈ 13.3 cm और m = −v ÷ u = −13.3 ÷ (−40) ≈ +0.33।\n1/v = 1/20 + 1/40 = 3/40, so v ≈ 13.3 cm and m = −v ÷ u = −13.3 ÷ (−40) ≈ +0.33."
+  },
+  {
+   "id": "C10SCI-10-080",
+   "q": "अवतल दर्पण की फोकस दूरी 20 cm है और वस्तु वक्रता केंद्र पर है। प्रतिबिंब की स्थिति क्या होगी? / A concave mirror has focal length 20 cm and the object is at the centre of curvature. Where is the image?",
+   "options": [
+    "फोकस पर, 20 cm दूर / At the focus, 20 cm away",
+    "वक्रता केंद्र पर, 40 cm दूर / At the centre of curvature, 40 cm away",
+    "दर्पण के पीछे 40 cm / 40 cm behind the mirror",
+    "अनंत पर / At infinity"
+   ],
+   "answer": 1,
+   "explanation": "वक्रता केंद्र की दूरी 2f = 40 cm है; वक्रता केंद्र पर रखी वस्तु का प्रतिबिंब वहीं वास्तविक, उल्टा और समान आकार का बनता है।\nThe centre of curvature is at 2f = 40 cm; an object at the centre gives a real, inverted image of the same size at the same point."
+  },
+  {
+   "id": "C10SCI-10-081",
+   "q": "प्रकाश के एक माध्यम से दूसरे माध्यम में जाने पर अपनी दिशा बदलने की घटना को क्या कहते हैं? / What is the change in direction of light when it goes from one medium to another called?",
+   "options": [
+    "अवशोषण / Absorption",
+    "परावर्तन / Reflection",
+    "प्रकीर्णन / Scattering",
+    "अपवर्तन / Refraction"
+   ],
+   "answer": 3,
+   "explanation": "प्रकाश का एक माध्यम से दूसरे माध्यम में जाते समय दिशा बदलना अपवर्तन कहलाता है।\nThe change in direction of light when it passes from one medium to another is called refraction."
+  },
+  {
+   "id": "C10SCI-10-082",
+   "q": "प्रकाश के अपवर्तन का मुख्य कारण क्या है? / What is the main cause of refraction of light?",
+   "options": [
+    "प्रकाश का अवशोषित हो जाना / Light is absorbed",
+    "प्रकाश का रंग बदल जाना / The colour of light changes",
+    "दोनों माध्यमों में प्रकाश की चाल का भिन्न होना / The speed of light is different in the two media",
+    "दर्पण का चमकना / The mirror shines"
+   ],
+   "answer": 2,
+   "explanation": "प्रकाश नए माध्यम में अलग चाल से चलता है, इसलिए उसकी दिशा बदल जाती है।\nLight has a different speed in the new medium, so its direction changes."
+  },
+  {
+   "id": "C10SCI-10-083",
+   "q": "प्रकाश विरल माध्यम से सघन माध्यम में जाने पर किस ओर मुड़ता है? / When light goes from a rarer medium to a denser medium, which way does it bend?",
+   "options": [
+    "दर्पण की ओर / Towards the mirror",
+    "अभिलंब से दूर / Away from the normal",
+    "बिना मुड़े सीधे / Straight without bending",
+    "अभिलंब की ओर / Towards the normal"
+   ],
+   "answer": 3,
+   "explanation": "विरल से सघन माध्यम में प्रकाश की चाल घटती है, इसलिए किरण अभिलंब की ओर मुड़ जाती है।\nFrom a rarer to a denser medium the speed of light decreases, so the ray bends towards the normal."
+  },
+  {
+   "id": "C10SCI-10-084",
+   "q": "प्रकाश सघन माध्यम से विरल माध्यम में जाने पर किस ओर मुड़ता है? / When light goes from a denser medium to a rarer medium, which way does it bend?",
+   "options": [
+    "बिना मुड़े सीधे / Straight without bending",
+    "अभिलंब की ओर / Towards the normal",
+    "अभिलंब से दूर / Away from the normal",
+    "अभिलंब के साथ / Along the normal"
+   ],
+   "answer": 2,
+   "explanation": "सघन से विरल माध्यम में प्रकाश की चाल बढ़ती है, इसलिए किरण अभिलंब से दूर मुड़ती है।\nFrom a denser to a rarer medium the speed of light increases, so the ray bends away from the normal."
+  },
+  {
+   "id": "C10SCI-10-085",
+   "q": "जब प्रकाश किरण दो पारदर्शी माध्यमों की सीमा पर लंबवत आपतित होती है, तो वह कैसा गमन करती है? / When a ray of light falls normally on the boundary of two transparent media, how does it travel?",
+   "options": [
+    "बिना मुड़े सीधी दिशा में / Straight without bending",
+    "अभिलंब की ओर मुड़कर / Bending towards the normal",
+    "अभिलंब से दूर मुड़कर / Bending away from the normal",
+    "सतह के समानांतर / Parallel to the surface"
+   ],
+   "answer": 0,
+   "explanation": "लंबवत आपतन में आपतन कोण 0° होता है, इसलिए अपवर्तन कोण भी 0° होता है और किरण बिना मुड़े निकल जाती है।\nFor normal incidence the angle of incidence is 0°, so the angle of refraction is also 0° and the ray passes straight on."
+  },
+  {
+   "id": "C10SCI-10-086",
+   "q": "प्रकाश के अपवर्तन के कितने नियम होते हैं? / How many laws of refraction of light are there?",
+   "options": [
+    "3 / 3",
+    "1 / 1",
+    "2 / 2",
+    "4 / 4"
+   ],
+   "answer": 2,
+   "explanation": "प्रकाश के अपवर्तन के दो नियम होते हैं: आपतन और अपवर्तन कोणों का संबंध तथा तीनों रेखाओं का एक समतल में होना।\nThere are two laws of refraction: the relation between the angles of incidence and refraction, and the three lines lying in one plane."
+  },
+  {
+   "id": "C10SCI-10-087",
+   "q": "अपवर्तन के पहले नियम के अनुसार आपतित किरण, अपवर्तित किरण और अभिलंब कहाँ होते हैं? / By the first law of refraction, where are the incident ray, refracted ray and normal?",
+   "options": [
+    "एक ही समतल में / In the same plane",
+    "तीन अलग-अलग समतलों में / In three different planes",
+    "केवल सीमा रेखा के ऊपर / Only above the boundary line",
+    "केवल सीमा रेखा के नीचे / Only below the boundary line"
+   ],
+   "answer": 0,
+   "explanation": "अपवर्तन के पहले नियम के अनुसार आपतित किरण, अपवर्तित किरण और अभिलंब एक ही समतल में होते हैं।\nBy the first law of refraction, the incident ray, the refracted ray and the normal lie in the same plane."
+  },
+  {
+   "id": "C10SCI-10-088",
+   "q": "स्नेल के नियम के अनुसार किसी माध्यम के लिए स्थिरांक क्या होता है? / According to Snell's law, what is constant for a given medium?",
+   "options": [
+    "sin i + sin r / sin i + sin r",
+    "sin r ÷ sin i / sin r ÷ sin i",
+    "sin i ÷ sin r / sin i ÷ sin r",
+    "sin i × sin r / sin i × sin r"
+   ],
+   "answer": 2,
+   "explanation": "स्नेल के नियम के अनुसार आपतन कोण की ज्या और अपवर्तन कोण की ज्या का अनुपात स्थिर होता है, अर्थात sin i ÷ sin r = n।\nBy Snell's law, the ratio of the sine of the angle of incidence to the sine of the angle of refraction is constant, that is sin i ÷ sin r = n."
+  },
+  {
+   "id": "C10SCI-10-089",
+   "q": "किसी माध्यम के निरपेक्ष अपवर्तनांक का सही व्यंजक कौन-सा है? / Which expression is correct for the absolute refractive index of a medium?",
+   "options": [
+    "निर्वात में प्रकाश की चाल − माध्यम में प्रकाश की चाल / Speed of light in vacuum − speed of light in the medium",
+    "माध्यम में प्रकाश की चाल ÷ निर्वात में प्रकाश की चाल / Speed of light in the medium ÷ speed of light in vacuum",
+    "निर्वात में प्रकाश की चाल × माध्यम में प्रकाश की चाल / Speed of light in vacuum × speed of light in the medium",
+    "निर्वात में प्रकाश की चाल ÷ माध्यम में प्रकाश की चाल / Speed of light in vacuum ÷ speed of light in the medium"
+   ],
+   "answer": 3,
+   "explanation": "किसी माध्यम का निरपेक्ष अपवर्तनांक n = निर्वात में प्रकाश की चाल ÷ उस माध्यम में प्रकाश की चाल होता है।\nThe absolute refractive index of a medium is n = speed of light in vacuum ÷ speed of light in that medium."
+  },
+  {
+   "id": "C10SCI-10-090",
+   "q": "अपवर्तनांक का SI मात्रक क्या है? / What is the SI unit of refractive index?",
+   "options": [
+    "मात्रकहीन / Unitless",
+    "मीटर प्रति सेकंड / Metre per second",
+    "डायोप्टर / Dioptre",
+    "कैंडेला / Candela"
+   ],
+   "answer": 0,
+   "explanation": "अपवर्तनांक दो चालों का अनुपात है, इसलिए उसका कोई मात्रक नहीं होता।\nRefractive index is a ratio of two speeds, so it has no unit."
+  },
+  {
+   "id": "C10SCI-10-091",
+   "q": "निर्वात का निरपेक्ष अपवर्तनांक कितना होता है? / What is the absolute refractive index of vacuum?",
+   "options": [
+    "1 / 1",
+    "1.33 / 1.33",
+    "1.5 / 1.5",
+    "0 / 0"
+   ],
+   "answer": 0,
+   "explanation": "निर्वात में चाल और संदर्भ चाल समान होती है, इसलिए उसका अपवर्तनांक 1 होता है।\nIn vacuum the speed equals the reference speed, so the refractive index is 1."
+  },
+  {
+   "id": "C10SCI-10-092",
+   "q": "वायु का निरपेक्ष अपवर्तनांक लगभग कितना होता है? / What is the absolute refractive index of air approximately?",
+   "options": [
+    "2.42 / 2.42",
+    "1.33 / 1.33",
+    "1.5 / 1.5",
+    "1 के लगभग (1.0003) / About 1 (1.0003)"
+   ],
+   "answer": 3,
+   "explanation": "वायु में प्रकाश की चाल निर्वात के लगभग बराबर होती है, इसलिए उसका अपवर्तनांक लगभग 1 (1.0003) है।\nThe speed of light in air is nearly the same as in vacuum, so its refractive index is about 1 (1.0003)."
+  },
+  {
+   "id": "C10SCI-10-093",
+   "q": "जल का अपवर्तनांक कितना होता है? / What is the refractive index of water?",
+   "options": [
+    "1.0003 / 1.0003",
+    "1.50 / 1.50",
+    "2.42 / 2.42",
+    "1.33 / 1.33"
+   ],
+   "answer": 3,
+   "explanation": "जल का अपवर्तनांक लगभग 1.33 होता है।\nThe refractive index of water is about 1.33."
+  },
+  {
+   "id": "C10SCI-10-094",
+   "q": "काँच का अपवर्तनांक सामान्यतः कितना होता है? / What is the refractive index of glass usually?",
+   "options": [
+    "1.50 / 1.50",
+    "1.33 / 1.33",
+    "2.42 / 2.42",
+    "1.0003 / 1.0003"
+   ],
+   "answer": 0,
+   "explanation": "सामान्य काँच का अपवर्तनांक लगभग 1.50 होता है।\nThe refractive index of ordinary glass is about 1.50."
+  },
+  {
+   "id": "C10SCI-10-095",
+   "q": "हीरे का अपवर्तनांक कितना होता है? / What is the refractive index of diamond?",
+   "options": [
+    "1.52 / 1.52",
+    "1.42 / 1.42",
+    "1.33 / 1.33",
+    "2.42 / 2.42"
+   ],
+   "answer": 3,
+   "explanation": "हीरे का अपवर्तनांक 2.42 होता है, जो सामान्य पारदर्शी पदार्थों में बहुत अधिक है।\nThe refractive index of diamond is 2.42, which is very high among common transparent materials."
+  },
+  {
+   "id": "C10SCI-10-096",
+   "q": "प्रकाश की चाल किस माध्यम में सबसे अधिक होती है? / In which medium is the speed of light the highest?",
+   "options": [
+    "हीरे में / In diamond",
+    "जल में / In water",
+    "काँच में / In glass",
+    "निर्वात में / In vacuum"
+   ],
+   "answer": 3,
+   "explanation": "निर्वात में प्रकाश की चाल सबसे अधिक, लगभग 3 × 10⁸ m/s होती है।\nThe speed of light is highest in vacuum, about 3 × 10⁸ m/s."
+  },
+  {
+   "id": "C10SCI-10-097",
+   "q": "वायु में प्रकाश की चाल निर्वात की तुलना में कैसी होती है? / How is the speed of light in air compared with vacuum?",
+   "options": [
+    "लगभग बराबर / Nearly equal",
+    "बहुत कम / Much less",
+    "बहुत अधिक / Much more",
+    "शून्य / Zero"
+   ],
+   "answer": 0,
+   "explanation": "वायु का अपवर्तनांक 1 के बहुत करीब है, इसलिए वायु में प्रकाश की चाल निर्वात के लगभग बराबर होती है।\nThe refractive index of air is very close to 1, so the speed of light in air is nearly equal to that in vacuum."
+  },
+  {
+   "id": "C10SCI-10-098",
+   "q": "काँच की समांतर पट्टिका से बाहर निकलने वाली किरण और आपतित किरण में क्या संबंध होता है? / What is the relation between the ray emerging from a parallel glass slab and the incident ray?",
+   "options": [
+    "दोनों एक-दूसरे को काटती हैं / Both cross each other",
+    "दोनों लंबवत होती हैं / Both are perpendicular",
+    "दोनों समानांतर होती हैं / Both are parallel",
+    "दोनों एक ही रेखा में होती हैं / Both lie in the same line"
+   ],
+   "answer": 2,
+   "explanation": "समांतर पट्टिका में प्रकाश दो बार अपवर्तित होकर आपतित किरण के समानांतर निकलता है।\nIn a parallel slab light refracts twice and emerges parallel to the incident ray."
+  },
+  {
+   "id": "C10SCI-10-099",
+   "q": "समांतर काँच की पट्टिका से गुजरने पर प्रकाश किरण में क्या होता है? / What happens to a ray of light on passing through a parallel glass slab?",
+   "options": [
+    "किरण का रंग बदल जाता है / The colour of the ray changes",
+    "किरण में पार्श्व विस्थापन होता है / The ray suffers lateral displacement",
+    "किरण वापस लौट जाती है / The ray returns back",
+    "किरण की चाल बढ़ जाती है / The speed of the ray increases"
+   ],
+   "answer": 1,
+   "explanation": "समांतर पट्टिका से निकलने पर किरण आपतित किरण के समानांतर रहती है, पर उससे थोड़ी बगल में खिसक जाती है; इसे पार्श्व विस्थापन कहते हैं।\nOn leaving a parallel slab the ray stays parallel to the incident ray but shifts sideways; this is called lateral displacement."
+  },
+  {
+   "id": "C10SCI-10-100",
+   "q": "पानी में डुबोई गई पेंसिल मुड़ी हुई क्यों दिखाई देती है? / Why does a pencil dipped in water appear bent?",
+   "options": [
+    "पेंसिल के झुकने के कारण / Because the pencil bends",
+    "प्रकाश के परावर्तन के कारण / Due to reflection of light",
+    "प्रकाश के अपवर्तन के कारण / Due to refraction of light",
+    "जल के रंग के कारण / Because of the colour of water"
+   ],
+   "answer": 2,
+   "explanation": "पानी से निकलने वाली प्रकाश किरणें अपवर्तित होकर आँख तक पहुँचती हैं, इसलिए पेंसिल मुड़ी दिखाई देती है।\nLight rays coming out of water refract before reaching the eye, so the pencil appears bent."
+  },
+  {
+   "id": "C10SCI-10-101",
+   "q": "जल का अपवर्तनांक 1.33 और काँच का 1.50 है। कौन-सा माध्यम प्रकाशिक रूप से सघन है? / The refractive index of water is 1.33 and of glass is 1.50. Which medium is optically denser?",
+   "options": [
+    "काँच / Glass",
+    "जल / Water",
+    "दोनों समान हैं / Both are equal",
+    "कहा नहीं जा सकता / Cannot be said"
+   ],
+   "answer": 0,
+   "explanation": "जिस माध्यम का अपवर्तनांक अधिक होता है, वह प्रकाशिक रूप से अधिक सघन होता है; इसलिए काँच सघन है।\nThe medium with the higher refractive index is optically denser, so glass is denser."
+  },
+  {
+   "id": "C10SCI-10-102",
+   "q": "किसी माध्यम का अपवर्तनांक 1.5 है। उसमें प्रकाश की चाल कितनी होगी? / The refractive index of a medium is 1.5. What is the speed of light in it?",
+   "options": [
+    "1.5 × 10⁸ m/s / 1.5 × 10⁸ m/s",
+    "3 × 10⁸ m/s / 3 × 10⁸ m/s",
+    "4.5 × 10⁸ m/s / 4.5 × 10⁸ m/s",
+    "2 × 10⁸ m/s / 2 × 10⁸ m/s"
+   ],
+   "answer": 3,
+   "explanation": "v = c ÷ n = (3 × 10⁸) ÷ 1.5 = 2 × 10⁸ m/s।\nv = c ÷ n = (3 × 10⁸) ÷ 1.5 = 2 × 10⁸ m/s."
+  },
+  {
+   "id": "C10SCI-10-103",
+   "q": "जल का अपवर्तनांक 1.33 है। जल में प्रकाश की चाल लगभग कितनी होगी? / The refractive index of water is 1.33. What is the speed of light in water approximately?",
+   "options": [
+    "2.26 × 10⁸ m/s / 2.26 × 10⁸ m/s",
+    "3.99 × 10⁸ m/s / 3.99 × 10⁸ m/s",
+    "1.33 × 10⁸ m/s / 1.33 × 10⁸ m/s",
+    "1.5 × 10⁸ m/s / 1.5 × 10⁸ m/s"
+   ],
+   "answer": 0,
+   "explanation": "v = c ÷ n = (3 × 10⁸) ÷ 1.33 ≈ 2.26 × 10⁸ m/s।\nv = c ÷ n = (3 × 10⁸) ÷ 1.33 ≈ 2.26 × 10⁸ m/s."
+  },
+  {
+   "id": "C10SCI-10-104",
+   "q": "किसी माध्यम का अपवर्तनांक 2 है। उसमें प्रकाश की चाल कितनी होगी? / The refractive index of a medium is 2. What is the speed of light in it?",
+   "options": [
+    "6 × 10⁸ m/s / 6 × 10⁸ m/s",
+    "2 × 10⁸ m/s / 2 × 10⁸ m/s",
+    "1.5 × 10⁸ m/s / 1.5 × 10⁸ m/s",
+    "3 × 10⁸ m/s / 3 × 10⁸ m/s"
+   ],
+   "answer": 2,
+   "explanation": "v = c ÷ n = (3 × 10⁸) ÷ 2 = 1.5 × 10⁸ m/s।\nv = c ÷ n = (3 × 10⁸) ÷ 2 = 1.5 × 10⁸ m/s."
+  },
+  {
+   "id": "C10SCI-10-105",
+   "q": "हीरे का अपवर्तनांक 2.42 है। हीरे में प्रकाश की चाल लगभग कितनी होगी? / The refractive index of diamond is 2.42. What is the speed of light in diamond approximately?",
+   "options": [
+    "2.42 × 10⁸ m/s / 2.42 × 10⁸ m/s",
+    "1.24 × 10⁸ m/s / 1.24 × 10⁸ m/s",
+    "7.26 × 10⁸ m/s / 7.26 × 10⁸ m/s",
+    "3.00 × 10⁸ m/s / 3.00 × 10⁸ m/s"
+   ],
+   "answer": 1,
+   "explanation": "v = c ÷ n = (3 × 10⁸) ÷ 2.42 ≈ 1.24 × 10⁸ m/s।\nv = c ÷ n = (3 × 10⁸) ÷ 2.42 ≈ 1.24 × 10⁸ m/s."
+  },
+  {
+   "id": "C10SCI-10-106",
+   "q": "किसी माध्यम में प्रकाश की चाल 2 × 10⁸ m/s है। माध्यम का अपवर्तनांक कितना होगा? / The speed of light in a medium is 2 × 10⁸ m/s. What is the refractive index of the medium?",
+   "options": [
+    "1.33 / 1.33",
+    "1.5 / 1.5",
+    "2.0 / 2.0",
+    "0.67 / 0.67"
+   ],
+   "answer": 1,
+   "explanation": "n = c ÷ v = (3 × 10⁸) ÷ (2 × 10⁸) = 1.5।\nn = c ÷ v = (3 × 10⁸) ÷ (2 × 10⁸) = 1.5."
+  },
+  {
+   "id": "C10SCI-10-107",
+   "q": "किसी माध्यम में प्रकाश की चाल 2.25 × 10⁸ m/s है। माध्यम का अपवर्तनांक कितना होगा? / The speed of light in a medium is 2.25 × 10⁸ m/s. What is the refractive index of the medium?",
+   "options": [
+    "1.25 / 1.25",
+    "1.50 / 1.50",
+    "1.33 / 1.33",
+    "2.25 / 2.25"
+   ],
+   "answer": 2,
+   "explanation": "n = c ÷ v = (3 × 10⁸) ÷ (2.25 × 10⁸) ≈ 1.33।\nn = c ÷ v = (3 × 10⁸) ÷ (2.25 × 10⁸) ≈ 1.33."
+  },
+  {
+   "id": "C10SCI-10-108",
+   "q": "किसी माध्यम का अपवर्तनांक 1.5 है और आपतन कोण 30° है। अपवर्तन कोण की ज्या (sin r) कितनी होगी? / A medium has refractive index 1.5 and the angle of incidence is 30°. What is the sine of the angle of refraction (sin r)?",
+   "options": [
+    "0.50 / 0.50",
+    "0.33 / 0.33",
+    "0.75 / 0.75",
+    "1.00 / 1.00"
+   ],
+   "answer": 1,
+   "explanation": "sin i ÷ sin r = n, इसलिए sin r = sin 30° ÷ 1.5 = 0.5 ÷ 1.5 ≈ 0.33।\nsin i ÷ sin r = n, so sin r = sin 30° ÷ 1.5 = 0.5 ÷ 1.5 ≈ 0.33."
+  },
+  {
+   "id": "C10SCI-10-109",
+   "q": "किसी माध्यम का अपवर्तनांक √2 है और आपतन कोण 45° है। अपवर्तन कोण कितना होगा? / A medium has refractive index √2 and the angle of incidence is 45°. What is the angle of refraction?",
+   "options": [
+    "30° / 30°",
+    "45° / 45°",
+    "60° / 60°",
+    "0° / 0°"
+   ],
+   "answer": 0,
+   "explanation": "sin r = sin 45° ÷ √2 = (1 ÷ √2) ÷ √2 = 1 ÷ 2 = 0.5, इसलिए r = 30°।\nsin r = sin 45° ÷ √2 = (1 ÷ √2) ÷ √2 = 1 ÷ 2 = 0.5, so r = 30°."
+  },
+  {
+   "id": "C10SCI-10-110",
+   "q": "जब प्रकाश किसी माध्यम में लंबवत आपतित होता है (i = 0°), तो अपवर्तन कोण कितना होता है? / When light falls normally on a medium (i = 0°), what is the angle of refraction?",
+   "options": [
+    "45° / 45°",
+    "90° / 90°",
+    "0° / 0°",
+    "माध्यम के अपवर्तनांक पर निर्भर / Depends on the refractive index"
+   ],
+   "answer": 2,
+   "explanation": "i = 0° पर sin i = 0, इसलिए sin r भी 0 और r = 0° होता है; किरण बिना मुड़े जाती है।\nAt i = 0°, sin i = 0, so sin r is also 0 and r = 0°; the ray goes straight without bending."
+  },
+  {
+   "id": "C10SCI-10-111",
+   "q": "जल का अपवर्तनांक 1.33 है और आपतन कोण 30° है। अपवर्तन कोण लगभग कितना होगा? / The refractive index of water is 1.33 and the angle of incidence is 30°. What is the angle of refraction approximately?",
+   "options": [
+    "22° / 22°",
+    "30° / 30°",
+    "45° / 45°",
+    "60° / 60°"
+   ],
+   "answer": 0,
+   "explanation": "sin r = sin 30° ÷ 1.33 ≈ 0.376, इसलिए r ≈ 22°; किरण अभिलंब की ओर मुड़ती है।\nsin r = sin 30° ÷ 1.33 ≈ 0.376, so r ≈ 22°; the ray bends towards the normal."
+  },
+  {
+   "id": "C10SCI-10-112",
+   "q": "किसी माध्यम का अपवर्तनांक 1.5 है और अपवर्तन कोण की ज्या 0.2 है। आपतन कोण की ज्या कितनी होगी? / The refractive index of a medium is 1.5 and sin r = 0.2. What is sin i?",
+   "options": [
+    "0.13 / 0.13",
+    "0.30 / 0.30",
+    "0.20 / 0.20",
+    "0.75 / 0.75"
+   ],
+   "answer": 1,
+   "explanation": "sin i = n × sin r = 1.5 × 0.2 = 0.30।\nsin i = n × sin r = 1.5 × 0.2 = 0.30."
+  },
+  {
+   "id": "C10SCI-10-113",
+   "q": "दो माध्यमों में जिस माध्यम का अपवर्तनांक अधिक होता है, वह कैसा होता है? / Between two media, the one with the higher refractive index is what?",
+   "options": [
+    "प्रकाशिक रूप से विरल / Optically rarer",
+    "प्रकाशिक रूप से सघन / Optically denser",
+    "सदैव पारदर्शी नहीं / Never transparent",
+    "द्रव्यमान में सदैव हल्का / Always lighter in mass"
+   ],
+   "answer": 1,
+   "explanation": "अधिक अपवर्तनांक वाला माध्यम प्रकाशिक रूप से सघन कहलाता है और उसमें प्रकाश की चाल कम होती है।\nA medium with a higher refractive index is called optically denser, and light travels slower in it."
+  },
+  {
+   "id": "C10SCI-10-114",
+   "q": "किसी माध्यम के प्रकाशिक घनत्व और उसके द्रव्यमान घनत्व के बारे में कौन-सा कथन सही है? / Which statement about the optical density and mass density of a medium is correct?",
+   "options": [
+    "दोनों अलग-अलग अवधारणाएँ हैं / They are separate concepts",
+    "दोनों हमेशा समान होते हैं / They are always the same",
+    "प्रकाशिक घनत्व का संबंध प्रकाश की चाल से नहीं है / Optical density has no relation to the speed of light",
+    "अधिक द्रव्यमान घनत्व का अर्थ सदैव अधिक प्रकाशिक घनत्व है / Higher mass density always means higher optical density"
+   ],
+   "answer": 0,
+   "explanation": "प्रकाशिक घनत्व प्रकाश की चाल पर निर्भर करता है, जबकि द्रव्यमान घनत्व द्रव्यमान प्रति आयतन है; दोनों अलग अवधारणाएँ हैं।\nOptical density depends on the speed of light, while mass density is mass per volume; they are separate concepts."
+  },
+  {
+   "id": "C10SCI-10-115",
+   "q": "किसी माध्यम का अपवर्तनांक बढ़ने पर उस माध्यम में प्रकाश की चाल पर क्या प्रभाव पड़ता है? / What happens to the speed of light in a medium when its refractive index increases?",
+   "options": [
+    "चाल शून्य हो जाती है / The speed becomes zero",
+    "चाल बढ़ जाती है / The speed increases",
+    "चाल अपरिवर्तित रहती है / The speed stays the same",
+    "चाल घट जाती है / The speed decreases"
+   ],
+   "answer": 3,
+   "explanation": "n = c ÷ v, इसलिए n अधिक होने पर v अर्थात माध्यम में प्रकाश की चाल कम होती है।\nn = c ÷ v, so a higher n means a lower v, that is a lower speed of light in the medium."
+  },
+  {
+   "id": "C10SCI-10-116",
+   "q": "प्रकाश वायु से काँच में जाता है। आपतन कोण i और अपवर्तन कोण r में क्या संबंध होगा? / Light goes from air to glass. What is the relation between the angle of incidence i and the angle of refraction r?",
+   "options": [
+    "r > i / r > i",
+    "r < i / r < i",
+    "r = i / r = i",
+    "r = 90° − i / r = 90° − i"
+   ],
+   "answer": 1,
+   "explanation": "वायु विरल और काँच सघन है, इसलिए किरण अभिलंब की ओर मुड़ती है और r, i से छोटा होता है।\nAir is rarer and glass is denser, so the ray bends towards the normal and r is less than i."
+  },
+  {
+   "id": "C10SCI-10-117",
+   "q": "प्रकाश काँच से वायु में जाता है। आपतन कोण i और अपवर्तन कोण r में क्या संबंध होगा? / Light goes from glass to air. What is the relation between the angle of incidence i and the angle of refraction r?",
+   "options": [
+    "r = 0° / r = 0°",
+    "r < i / r < i",
+    "r = i / r = i",
+    "r > i / r > i"
+   ],
+   "answer": 3,
+   "explanation": "काँच से वायु में जाने पर किरण अभिलंब से दूर मुड़ती है, इसलिए r, i से बड़ा होता है।\nFrom glass to air the ray bends away from the normal, so r is greater than i."
+  },
+  {
+   "id": "C10SCI-10-118",
+   "q": "निम्नलिखित में से किसका अपवर्तनांक सबसे कम है? / Which of the following has the lowest refractive index?",
+   "options": [
+    "निर्वात / Vacuum",
+    "वायु / Air",
+    "जल / Water",
+    "काँच / Glass"
+   ],
+   "answer": 0,
+   "explanation": "निर्वात का अपवर्तनांक 1 होता है, जो वायु, जल और काँच से सबसे कम है।\nThe refractive index of vacuum is 1, which is lower than that of air, water and glass."
+  },
+  {
+   "id": "C10SCI-10-119",
+   "q": "जल, काँच, हीरा और वायु में से किसका अपवर्तनांक सबसे अधिक है? / Among water, glass, diamond and air, which has the highest refractive index?",
+   "options": [
+    "वायु / Air",
+    "काँच / Glass",
+    "जल / Water",
+    "हीरा / Diamond"
+   ],
+   "answer": 3,
+   "explanation": "हीरे का अपवर्तनांक 2.42 है, जो काँच (1.50), जल (1.33) और वायु (लगभग 1) से अधिक है।\nThe refractive index of diamond is 2.42, higher than glass (1.50), water (1.33) and air (about 1)."
+  },
+  {
+   "id": "C10SCI-10-120",
+   "q": "किसी माध्यम का अपवर्तनांक 1.5 होने का क्या अर्थ है? / What does it mean that the refractive index of a medium is 1.5?",
+   "options": [
+    "निर्वात में प्रकाश की चाल उस माध्यम की चाल की 1.5 गुनी है / The speed of light in vacuum is 1.5 times its speed in that medium",
+    "उस माध्यम में प्रकाश की चाल निर्वात की 1.5 गुनी है / The speed of light in that medium is 1.5 times that in vacuum",
+    "उस माध्यम में प्रकाश की चाल शून्य है / The speed of light in that medium is zero",
+    "उस माध्यम का द्रव्यमान घनत्व 1.5 गुना है / The mass density of that medium is 1.5 times"
+   ],
+   "answer": 0,
+   "explanation": "n = c ÷ v = 1.5 का अर्थ है कि निर्वात की तुलना में उस माध्यम में प्रकाश 1.5 गुना धीमा चलता है।\nn = c ÷ v = 1.5 means that light travels 1.5 times slower in that medium than in vacuum."
+  },
+  {
+   "id": "C10SCI-10-121",
+   "q": "उत्तल लेंस की बनावट कैसी होती है? / What is the shape of a convex lens?",
+   "options": [
+    "केवल एक ओर मोटा / Thick on only one side",
+    "बीच में पतला और किनारों पर मोटा / Thin in the middle and thick at the edges",
+    "हर जगह समान मोटाई का / Of the same thickness everywhere",
+    "बीच में मोटा और किनारों पर पतला / Thick in the middle and thin at the edges"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल लेंस का बीच मोटा होता है और किनारे पतले होते हैं।\nA convex lens is thick in the middle and thin at the edges."
+  },
+  {
+   "id": "C10SCI-10-122",
+   "q": "अवतल लेंस की बनावट कैसी होती है? / What is the shape of a concave lens?",
+   "options": [
+    "बीच में पतला और किनारों पर मोटा / Thin in the middle and thick at the edges",
+    "बीच में मोटा और किनारों पर पतला / Thick in the middle and thin at the edges",
+    "हर जगह समान मोटाई का / Of the same thickness everywhere",
+    "दोनों ओर नुकीला / Pointed at both ends"
+   ],
+   "answer": 0,
+   "explanation": "अवतल लेंस का मध्य भाग पतला और किनारे मोटे होते हैं।\nA concave lens is thin in the middle and thick at the edges."
+  },
+  {
+   "id": "C10SCI-10-123",
+   "q": "उत्तल लेंस को क्या कहा जाता है? / What is a convex lens called?",
+   "options": [
+    "अभिसारी लेंस / A converging lens",
+    "अपसारी लेंस / A diverging lens",
+    "समतल लेंस / A plane lens",
+    "प्रकीर्णक लेंस / A scattering lens"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल लेंस समानांतर किरणों को एक बिंदु पर अभिसरित करता है, इसलिए इसे अभिसारी लेंस कहते हैं।\nA convex lens converges parallel rays to one point, so it is called a converging lens."
+  },
+  {
+   "id": "C10SCI-10-124",
+   "q": "अवतल लेंस को क्या कहा जाता है? / What is a concave lens called?",
+   "options": [
+    "आवर्धक लेंस / A magnifying lens",
+    "अभिसारी लेंस / A converging lens",
+    "समतल लेंस / A plane lens",
+    "अपसारी लेंस / A diverging lens"
+   ],
+   "answer": 3,
+   "explanation": "अवतल लेंस समानांतर किरणों को फैला देता है, इसलिए इसे अपसारी लेंस कहते हैं।\nA concave lens spreads out parallel rays, so it is called a diverging lens."
+  },
+  {
+   "id": "C10SCI-10-125",
+   "q": "किसी लेंस के मध्य बिंदु को क्या कहते हैं जिससे गुजरने वाली किरण बिना मुड़े निकलती है? / What is the middle point of a lens, through which a ray passes without bending, called?",
+   "options": [
+    "मुख्य फोकस / The principal focus",
+    "प्रकाशिक केंद्र / The optical centre",
+    "वक्रता केंद्र / The centre of curvature",
+    "द्वारक / The aperture"
+   ],
+   "answer": 1,
+   "explanation": "लेंस के मध्य बिंदु प्रकाशिक केंद्र से गुजरने वाली किरण लगभग बिना विचलन के निकलती है।\nA ray through the optical centre, the middle point of a lens, passes out almost without deviation."
+  },
+  {
+   "id": "C10SCI-10-126",
+   "q": "लेंस के दोनों पृष्ठों के केंद्रों को जोड़ने वाली सीधी रेखा को क्या कहते हैं? / What is the straight line joining the centres of curvature of the two surfaces of a lens called?",
+   "options": [
+    "मुख्य अक्ष / The principal axis",
+    "अभिलंब / The normal",
+    "फोकस तल / The focal plane",
+    "द्वारक / The aperture"
+   ],
+   "answer": 0,
+   "explanation": "लेंस के दोनों वक्रता केंद्रों से गुजरने वाली रेखा मुख्य अक्ष कहलाती है।\nThe line passing through the centres of curvature of the two lens surfaces is called the principal axis."
+  },
+  {
+   "id": "C10SCI-10-127",
+   "q": "लेंस के उस बिंदु को क्या कहते हैं जहाँ मुख्य अक्ष के समानांतर किरणें अपवर्तन के बाद मिलती हैं? / What is the point where rays parallel to the principal axis meet after refraction through a lens called?",
+   "options": [
+    "ध्रुव / The pole",
+    "प्रकाशिक केंद्र / The optical centre",
+    "द्वारक / The aperture",
+    "मुख्य फोकस / The principal focus"
+   ],
+   "answer": 3,
+   "explanation": "मुख्य अक्ष के समानांतर किरणें अपवर्तन के बाद मुख्य फोकस पर मिलती हैं।\nRays parallel to the principal axis meet at the principal focus after refraction."
+  },
+  {
+   "id": "C10SCI-10-128",
+   "q": "एक लेंस में मुख्य फोकस की संख्या कितनी होती है? / How many principal foci does a lens have?",
+   "options": [
+    "4 / 4",
+    "1 / 1",
+    "3 / 3",
+    "2 / 2"
+   ],
+   "answer": 3,
+   "explanation": "लेंस के दोनों ओर एक-एक मुख्य फोकस होता है, इसलिए कुल दो मुख्य फोकस होते हैं।\nA lens has one principal focus on each side, so it has two principal foci in all."
+  },
+  {
+   "id": "C10SCI-10-129",
+   "q": "प्रकाशिक केंद्र से मुख्य फोकस तक की दूरी को क्या कहते हैं? / What is the distance from the optical centre to the principal focus called?",
+   "options": [
+    "आवर्धन / The magnification",
+    "वक्रता त्रिज्या / The radius of curvature",
+    "द्वारक / The aperture",
+    "फोकस दूरी / The focal length"
+   ],
+   "answer": 3,
+   "explanation": "लेंस के प्रकाशिक केंद्र और मुख्य फोकस के बीच की दूरी फोकस दूरी कहलाती है।\nThe distance between the optical centre and the principal focus of a lens is its focal length."
+  },
+  {
+   "id": "C10SCI-10-130",
+   "q": "लेंस के प्रभावी व्यास को क्या कहते हैं? / What is the effective diameter of a lens called?",
+   "options": [
+    "फोकस दूरी / The focal length",
+    "द्वारक / The aperture",
+    "प्रकाशिक केंद्र / The optical centre",
+    "आवर्धन / The magnification"
+   ],
+   "answer": 1,
+   "explanation": "लेंस के गोलाकार भाग के व्यास को द्वारक कहते हैं।\nThe diameter of the circular boundary of a lens is called its aperture."
+  },
+  {
+   "id": "C10SCI-10-131",
+   "q": "उत्तल लेंस पर मुख्य अक्ष के समानांतर आने वाली किरण अपवर्तन के बाद कहाँ से गुजरती है? / A ray parallel to the principal axis of a convex lens passes through which point after refraction?",
+   "options": [
+    "वक्रता केंद्र से / The centre of curvature",
+    "प्रकाशिक केंद्र से / The optical centre",
+    "मुख्य फोकस से / The principal focus",
+    "द्वारक के सिरे से / The edge of the aperture"
+   ],
+   "answer": 2,
+   "explanation": "उत्तल लेंस पर समानांतर आपतित किरण अपवर्तन के बाद मुख्य फोकस से होकर जाती है।\nA ray incident parallel on a convex lens passes through the principal focus after refraction."
+  },
+  {
+   "id": "C10SCI-10-132",
+   "q": "लेंस के प्रकाशिक केंद्र से गुजरने वाली किरण कैसा गमन करती है? / How does a ray passing through the optical centre of a lens travel?",
+   "options": [
+    "लेंस की सतह के समानांतर / Parallel to the lens surface",
+    "फोकस की ओर मुड़कर / Bending towards the focus",
+    "अभिलंब से दूर मुड़कर / Bending away from the normal",
+    "बिना मुड़े सीधी दिशा में / Straight without bending"
+   ],
+   "answer": 3,
+   "explanation": "प्रकाशिक केंद्र से गुजरने वाली किरण लेंस से बिना विचलन के गुजर जाती है।\nA ray passing through the optical centre goes through the lens without deviation."
+  },
+  {
+   "id": "C10SCI-10-133",
+   "q": "उत्तल लेंस के मुख्य फोकस से गुजरने वाली किरण अपवर्तन के बाद कैसी हो जाती है? / A ray passing through the principal focus of a convex lens becomes what after refraction?",
+   "options": [
+    "मुख्य अक्ष के समानांतर / Parallel to the principal axis",
+    "मुख्य अक्ष की ओर अभिसरित / Converging towards the principal axis",
+    "प्रकाशिक केंद्र से गुजरने वाली / Passing through the optical centre",
+    "लेंस पर वापस लौटने वाली / Returning back to the lens"
+   ],
+   "answer": 0,
+   "explanation": "फोकस से गुजरने वाली किरण उत्तल लेंस से अपवर्तित होकर मुख्य अक्ष के समानांतर हो जाती है।\nA ray through the focus emerges from a convex lens parallel to the principal axis."
+  },
+  {
+   "id": "C10SCI-10-134",
+   "q": "चिह्न परिपाटी के अनुसार उत्तल लेंस की फोकस दूरी कैसी होती है? / By sign convention, the focal length of a convex lens is what?",
+   "options": [
+    "ऋणात्मक / Negative",
+    "धनात्मक / Positive",
+    "शून्य / Zero",
+    "अनंत / Infinite"
+   ],
+   "answer": 1,
+   "explanation": "उत्तल लेंस का फोकस धनात्मक दिशा में होता है, इसलिए उसकी फोकस दूरी धनात्मक होती है।\nThe focus of a convex lens lies in the positive direction, so its focal length is positive."
+  },
+  {
+   "id": "C10SCI-10-135",
+   "q": "चिह्न परिपाटी के अनुसार अवतल लेंस की फोकस दूरी कैसी होती है? / By sign convention, the focal length of a concave lens is what?",
+   "options": [
+    "ऋणात्मक / Negative",
+    "धनात्मक / Positive",
+    "शून्य / Zero",
+    "अनंत / Infinite"
+   ],
+   "answer": 0,
+   "explanation": "अवतल लेंस का फोकस लेंस के सामने होता है, इसलिए उसकी फोकस दूरी ऋणात्मक होती है।\nThe focus of a concave lens lies in front of it, so its focal length is negative."
+  },
+  {
+   "id": "C10SCI-10-136",
+   "q": "किसी लेंस की क्षमता (P) का सूत्र क्या है? / What is the formula for the power (P) of a lens?",
+   "options": [
+    "P = f × 100 / P = f × 100",
+    "P = f ÷ 1 / P = f ÷ 1",
+    "P = 2f / P = 2f",
+    "P = 1 ÷ f (मीटर में) / P = 1 ÷ f (f in metres)"
+   ],
+   "answer": 3,
+   "explanation": "लेंस की क्षमता उसकी फोकस दूरी (मीटर में) के व्युत्क्रम के बराबर होती है, अर्थात P = 1 ÷ f।\nThe power of a lens is the reciprocal of its focal length in metres, that is P = 1 ÷ f."
+  },
+  {
+   "id": "C10SCI-10-137",
+   "q": "लेंस की क्षमता का SI मात्रक क्या है? / What is the SI unit of power of a lens?",
+   "options": [
+    "डायोप्टर / Dioptre",
+    "मीटर / Metre",
+    "जूल / Joule",
+    "वाट / Watt"
+   ],
+   "answer": 0,
+   "explanation": "लेंस की क्षमता को डायोप्टर (D) में मापा जाता है।\nThe power of a lens is measured in dioptres (D)."
+  },
+  {
+   "id": "C10SCI-10-138",
+   "q": "उत्तल लेंस और अवतल लेंस की क्षमता का चिह्न क्रमशः क्या होता है? / What are the signs of the power of a convex lens and a concave lens respectively?",
+   "options": [
+    "दोनों ऋणात्मक / Both negative",
+    "ऋणात्मक और धनात्मक / Negative and positive",
+    "दोनों धनात्मक / Both positive",
+    "धनात्मक और ऋणात्मक / Positive and negative"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल लेंस की फोकस दूरी धनात्मक होती है, इसलिए क्षमता धनात्मक; अवतल लेंस की क्षमता ऋणात्मक होती है।\nA convex lens has positive focal length and hence positive power; a concave lens has negative power."
+  },
+  {
+   "id": "C10SCI-10-139",
+   "q": "किसी उत्तल लेंस की फोकस दूरी 0.2 m है। उसकी क्षमता कितनी होगी? / The focal length of a convex lens is 0.2 m. What is its power?",
+   "options": [
+    "+5 D / +5 D",
+    "+2 D / +2 D",
+    "+0.2 D / +0.2 D",
+    "−5 D / −5 D"
+   ],
+   "answer": 0,
+   "explanation": "P = 1 ÷ f = 1 ÷ 0.2 = +5 डायोप्टर।\nP = 1 ÷ f = 1 ÷ 0.2 = +5 dioptres."
+  },
+  {
+   "id": "C10SCI-10-140",
+   "q": "किसी लेंस की क्षमता −2 D है। उसकी फोकस दूरी और प्रकार क्या होगा? / The power of a lens is −2 D. What are its focal length and type?",
+   "options": [
+    "+50 cm, उत्तल लेंस / +50 cm, convex lens",
+    "−50 cm, अवतल लेंस / −50 cm, concave lens",
+    "−20 cm, अवतल लेंस / −20 cm, concave lens",
+    "−2 cm, अवतल लेंस / −2 cm, concave lens"
+   ],
+   "answer": 1,
+   "explanation": "f = 1 ÷ P = 1 ÷ (−2) = −0.5 m = −50 cm; ऋणात्मक क्षमता का अर्थ है अवतल लेंस।\nf = 1 ÷ P = 1 ÷ (−2) = −0.5 m = −50 cm; negative power means a concave lens."
+  },
+  {
+   "id": "C10SCI-10-141",
+   "q": "उत्तल लेंस के सामने अनंत पर रखी वस्तु का प्रतिबिंब कहाँ बनता है? / Where does a convex lens form the image of an object placed at infinity?",
+   "options": [
+    "फोकस पर, वास्तविक, उल्टा और अत्यधिक छोटा / At the focus, real, inverted and highly diminished",
+    "फोकस और दुगुनी फोकस दूरी के बीच / Between the focus and twice the focal length",
+    "दुगुनी फोकस दूरी पर, समान आकार का / At twice the focal length, of the same size",
+    "लेंस के उसी ओर, आभासी और बड़ा / On the same side, virtual and enlarged"
+   ],
+   "answer": 0,
+   "explanation": "अनंत से आने वाली समानांतर किरणें उत्तल लेंस के फोकस पर मिलती हैं, इसलिए प्रतिबिंब फोकस पर वास्तविक और अत्यधिक छोटा बनता है।\nParallel rays from infinity meet at the focus of a convex lens, so the image forms at the focus, real and highly diminished."
+  },
+  {
+   "id": "C10SCI-10-142",
+   "q": "उत्तल लेंस में वस्तु 2F से परे रखी हो, तो प्रतिबिंब कहाँ और कैसा बनता है? / In a convex lens, if the object is beyond 2F, where and how is the image formed?",
+   "options": [
+    "F और 2F के बीच, वास्तविक, उल्टा और छोटा / Between F and 2F, real, inverted and diminished",
+    "2F पर, वास्तविक, उल्टा और समान आकार का / At 2F, real, inverted and of the same size",
+    "2F से परे, वास्तविक, उल्टा और बड़ा / Beyond 2F, real, inverted and enlarged",
+    "लेंस के उसी ओर, आभासी और बड़ा / On the same side, virtual and enlarged"
+   ],
+   "answer": 0,
+   "explanation": "2F से परे वस्तु का प्रतिबिंब F और 2F के बीच, वास्तविक, उल्टा और छोटा बनता है।\nAn object beyond 2F gives a real, inverted, diminished image between F and 2F."
+  },
+  {
+   "id": "C10SCI-10-143",
+   "q": "उत्तल लेंस में वस्तु 2F पर रखी हो, तो प्रतिबिंब कैसा बनता है? / In a convex lens, if the object is at 2F, what is the image like?",
+   "options": [
+    "F पर, वास्तविक, उल्टा और छोटा / At F, real, inverted and diminished",
+    "2F पर, वास्तविक, उल्टा और वस्तु के समान आकार का / At 2F, real, inverted and of the same size as the object",
+    "2F से परे, वास्तविक, उल्टा और बड़ा / Beyond 2F, real, inverted and enlarged",
+    "लेंस के उसी ओर, आभासी और बड़ा / On the same side, virtual and enlarged"
+   ],
+   "answer": 1,
+   "explanation": "2F पर रखी वस्तु का प्रतिबिंब दूसरी ओर 2F पर, वास्तविक, उल्टा और समान आकार का बनता है।\nAn object at 2F gives a real, inverted image of the same size at 2F on the other side."
+  },
+  {
+   "id": "C10SCI-10-144",
+   "q": "उत्तल लेंस में वस्तु F और 2F के बीच हो, तो प्रतिबिंब कहाँ बनता है? / In a convex lens, if the object lies between F and 2F, where is the image formed?",
+   "options": [
+    "F और 2F के बीच, वास्तविक और छोटा / Between F and 2F, real and diminished",
+    "2F से परे, वास्तविक, उल्टा और बड़ा / Beyond 2F, real, inverted and enlarged",
+    "2F पर, वास्तविक और समान आकार का / At 2F, real and of the same size",
+    "लेंस के उसी ओर, आभासी और बड़ा / On the same side, virtual and enlarged"
+   ],
+   "answer": 1,
+   "explanation": "F और 2F के बीच रखी वस्तु का प्रतिबिंब 2F से परे, वास्तविक, उल्टा और बड़ा बनता है।\nAn object between F and 2F gives a real, inverted, enlarged image beyond 2F."
+  },
+  {
+   "id": "C10SCI-10-145",
+   "q": "उत्तल लेंस में वस्तु मुख्य फोकस F पर रखी हो, तो प्रतिबिंब कहाँ बनता है? / In a convex lens, if the object is at the principal focus F, where is the image formed?",
+   "options": [
+    "अनंत पर, वास्तविक, उल्टा और अत्यधिक बड़ा / At infinity, real, inverted and highly enlarged",
+    "फोकस पर, वास्तविक और छोटा / At the focus, real and diminished",
+    "2F पर, वास्तविक और समान आकार का / At 2F, real and of the same size",
+    "लेंस के उसी ओर, आभासी और बड़ा / On the same side, virtual and enlarged"
+   ],
+   "answer": 0,
+   "explanation": "फोकस से निकली किरणें उत्तल लेंस से अपवर्तित होकर समानांतर हो जाती हैं, इसलिए प्रतिबिंब अनंत पर बनता है।\nRays from the focus become parallel after refraction through a convex lens, so the image forms at infinity."
+  },
+  {
+   "id": "C10SCI-10-146",
+   "q": "उत्तल लेंस में वस्तु F और प्रकाशिक केंद्र के बीच रखी हो, तो प्रतिबिंब कैसा बनता है? / In a convex lens, if the object lies between F and the optical centre, what is the image like?",
+   "options": [
+    "लेंस की उसी ओर, आभासी, सीधा और बड़ा / On the same side of the lens, virtual, erect and enlarged",
+    "लेंस की दूसरी ओर, वास्तविक, उल्टा और छोटा / On the other side, real, inverted and diminished",
+    "लेंस की दूसरी ओर, वास्तविक, उल्टा और बड़ा / On the other side, real, inverted and enlarged",
+    "अनंत पर, वास्तविक और उल्टा / At infinity, real and inverted"
+   ],
+   "answer": 0,
+   "explanation": "F और लेंस के बीच रखी वस्तु के लिए उत्तल लेंस आभासी, सीधा और बड़ा प्रतिबिंब लेंस की उसी ओर बनाता है।\nFor an object between F and the lens, a convex lens forms a virtual, erect, enlarged image on the same side."
+  },
+  {
+   "id": "C10SCI-10-147",
+   "q": "आवर्धक लेंस (सिंपल माइक्रोस्कोप) के रूप में किस लेंस का उपयोग होता है? / Which lens is used as a magnifying glass (simple microscope)?",
+   "options": [
+    "उत्तल लेंस / A convex lens",
+    "अवतल लेंस / A concave lens",
+    "समतल प्लेट / A plane plate",
+    "अवतल दर्पण / A concave mirror"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल लेंस वस्तु को उसके फोकस के भीतर रखने पर सीधा और बड़ा आभासी प्रतिबिंब देता है।\nA convex lens gives an erect, enlarged virtual image when the object is inside its focus."
+  },
+  {
+   "id": "C10SCI-10-148",
+   "q": "कौन-सा लेंस वास्तविक और आभासी दोनों प्रकार के प्रतिबिंब बना सकता है? / Which lens can form both real and virtual images?",
+   "options": [
+    "उत्तल लेंस / A convex lens",
+    "अवतल लेंस / A concave lens",
+    "केवल समतल प्लेट / Only a plane plate",
+    "कोई भी लेंस वास्तविक प्रतिबिंब नहीं बनाता / No lens forms a real image"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल लेंस वस्तु की स्थिति के अनुसार वास्तविक और आभासी दोनों प्रतिबिंब बना सकता है।\nA convex lens can form both real and virtual images depending on the object position."
+  },
+  {
+   "id": "C10SCI-10-149",
+   "q": "अवतल लेंस द्वारा बना प्रतिबिंब सदैव कैसा होता है? / What is the image formed by a concave lens always like?",
+   "options": [
+    "वास्तविक, उल्टा और बड़ा / Real, inverted and enlarged",
+    "आभासी, सीधा और छोटा / Virtual, erect and diminished",
+    "वास्तविक, सीधा और समान आकार का / Real, erect and of the same size",
+    "आभासी, उल्टा और बड़ा / Virtual, inverted and enlarged"
+   ],
+   "answer": 1,
+   "explanation": "अवतल लेंस सदैव आभासी, सीधा और वस्तु से छोटा प्रतिबिंब बनाता है।\nA concave lens always forms a virtual, erect image smaller than the object."
+  },
+  {
+   "id": "C10SCI-10-150",
+   "q": "अवतल लेंस में प्रतिबिंब कहाँ बनता है? / Where is the image formed in a concave lens?",
+   "options": [
+    "अनंत पर / At infinity",
+    "फोकस पर, दूसरी ओर / At the focus, on the other side",
+    "2F से परे, दूसरी ओर / Beyond 2F, on the other side",
+    "लेंस और फोकस के बीच, लेंस की उसी ओर / Between the lens and the focus, on the same side as the object"
+   ],
+   "answer": 3,
+   "explanation": "अवतल लेंस का प्रतिबिंब लेंस और उसके फोकस के बीच, वस्तु की ओर ही बनता है।\nThe image in a concave lens forms between the lens and its focus, on the same side as the object."
+  },
+  {
+   "id": "C10SCI-10-151",
+   "q": "फोटोग्राफी कैमरे का अभिदृश्यक (ऑब्जेक्टिव) किस प्रकार का होता है? / What type of lens is the objective of a photographic camera?",
+   "options": [
+    "उत्तल दर्पण / A convex mirror",
+    "अवतल लेंस / A concave lens",
+    "उत्तल लेंस / A convex lens",
+    "अवतल दर्पण / A concave mirror"
+   ],
+   "answer": 2,
+   "explanation": "कैमरे का अभिदृश्यक उत्तल लेंस होता है, जो फिल्म या सेंसर पर वास्तविक और उल्टा प्रतिबिंब बनाता है।\nThe camera objective is a convex lens that forms a real, inverted image on the film or sensor."
+  },
+  {
+   "id": "C10SCI-10-152",
+   "q": "चलचित्र प्रोजेक्टर में फिल्म का प्रतिबिंब पर्दे पर बड़ा और वास्तविक बनाने के लिए किस लेंस का उपयोग होता है? / Which lens is used in a film projector to form a large, real image on the screen?",
+   "options": [
+    "उत्तल लेंस / A convex lens",
+    "अवतल लेंस / A concave lens",
+    "समतल दर्पण / A plane mirror",
+    "अपसारी लेंस / A diverging lens"
+   ],
+   "answer": 0,
+   "explanation": "प्रोजेक्टर में उत्तल लेंस फिल्म को F और 2F के बीच रखकर पर्दे पर बड़ा, वास्तविक और उल्टा प्रतिबिंब बनाता है।\nIn a projector, a convex lens with the film between F and 2F forms a large, real, inverted image on the screen."
+  },
+  {
+   "id": "C10SCI-10-153",
+   "q": "शब्दकोष के छोटे अक्षरों को पढ़ने के लिए आप किस लेंस का उपयोग करना पसंद करेंगे? / Which lens would you prefer to read the small letters of a dictionary?",
+   "options": [
+    "50 cm फोकस दूरी का उत्तल लेंस / A convex lens of focal length 50 cm",
+    "5 cm फोकस दूरी का उत्तल लेंस / A convex lens of focal length 5 cm",
+    "5 cm फोकस दूरी का अवतल लेंस / A concave lens of focal length 5 cm",
+    "50 cm फोकस दूरी का अवतल लेंस / A concave lens of focal length 50 cm"
+   ],
+   "answer": 1,
+   "explanation": "छोटे अक्षरों के लिए अधिक आवर्धन चाहिए, जो कम फोकस दूरी के उत्तल लेंस (5 cm) से मिलता है।\nSmall letters need greater magnification, which a convex lens of short focal length (5 cm) gives."
+  },
+  {
+   "id": "C10SCI-10-154",
+   "q": "पर्दे पर प्रतिबिंब प्राप्त करने के लिए किस लेंस का उपयोग किया जाता है? / Which lens is used to obtain an image on a screen?",
+   "options": [
+    "अवतल लेंस / A concave lens",
+    "उत्तल लेंस / A convex lens",
+    "केवल समतल प्लेट / Only a plane plate",
+    "किसी भी प्रकार का लेंस / Any type of lens"
+   ],
+   "answer": 1,
+   "explanation": "पर्दे पर केवल वास्तविक प्रतिबिंब बनता है, जिसे उत्तल लेंस बना सकता है; अवतल लेंस केवल आभासी प्रतिबिंब बनाता है।\nOnly a real image can form on a screen; a convex lens can form it, while a concave lens forms only a virtual image."
+  },
+  {
+   "id": "C10SCI-10-155",
+   "q": "अवतल लेंस के सामने समानांतर किरणें आपतित हों, तो अपवर्तन के बाद वे कैसी प्रतीत होती हैं? / If parallel rays fall on a concave lens, how do they appear after refraction?",
+   "options": [
+    "फोकस पर मिलती हुई किरणें / Meeting at the focus",
+    "फोकस से निकलती हुई फैलती हुई किरणें / Diverging as if from the focus",
+    "मुख्य अक्ष के समानांतर किरणें / Parallel to the principal axis",
+    "प्रकाशिक केंद्र से गुजरती किरणें / Rays passing through the optical centre"
+   ],
+   "answer": 1,
+   "explanation": "अवतल लेंस समानांतर किरणों को इस प्रकार फैलाता है कि वे लेंस के फोकस से निकलती प्रतीत होती हैं।\nA concave lens diverges parallel rays so that they appear to come from its focus."
+  },
+  {
+   "id": "C10SCI-10-156",
+   "q": "उत्तल लेंस में वस्तु 2F पर हो, तो प्रतिबिंब का आवर्धन कितना होता है? / In a convex lens, if the object is at 2F, what is the magnification?",
+   "options": [
+    "0 / 0",
+    "+1 / +1",
+    "+2 / +2",
+    "−1 / −1"
+   ],
+   "answer": 3,
+   "explanation": "2F पर वस्तु का प्रतिबिंब 2F पर समान आकार का और उल्टा बनता है, इसलिए m = −1।\nAn object at 2F gives an inverted image of the same size at 2F, so m = −1."
+  },
+  {
+   "id": "C10SCI-10-157",
+   "q": "उत्तल लेंस से बना वास्तविक प्रतिबिंब कैसा होता है? / What is a real image formed by a convex lens like?",
+   "options": [
+    "सदैव आभासी / Always virtual",
+    "सदैव सीधा / Always erect",
+    "उल्टा / Inverted",
+    "सदैव अनंत पर / Always at infinity"
+   ],
+   "answer": 2,
+   "explanation": "उत्तल लेंस से बना वास्तविक प्रतिबिंब उल्टा होता है, जबकि आभासी प्रतिबिंब सीधा होता है।\nA real image formed by a convex lens is inverted, while a virtual image is erect."
+  },
+  {
+   "id": "C10SCI-10-158",
+   "q": "किस लेंस से सदैव वस्तु से छोटा प्रतिबिंब बनता है? / Which lens always forms an image smaller than the object?",
+   "options": [
+    "उत्तल लेंस / A convex lens",
+    "अवतल लेंस / A concave lens",
+    "दोनों लेंसों से / By both lenses",
+    "किसी भी लेंस से नहीं / By no lens"
+   ],
+   "answer": 1,
+   "explanation": "अवतल लेंस सदैव छोटा, सीधा और आभासी प्रतिबिंब बनाता है।\nA concave lens always forms a diminished, erect, virtual image."
+  },
+  {
+   "id": "C10SCI-10-159",
+   "q": "कैमरे में फिल्म या सेंसर पर बनने वाला प्रतिबिंब कैसा होता है? / What is the image formed on the film or sensor in a camera like?",
+   "options": [
+    "वास्तविक और सीधा / Real and erect",
+    "आभासी और सीधा / Virtual and erect",
+    "वास्तविक और उल्टा / Real and inverted",
+    "आभासी और उल्टा / Virtual and inverted"
+   ],
+   "answer": 2,
+   "explanation": "कैमरे का उत्तल लेंस फिल्म या सेंसर पर वास्तविक और उल्टा प्रतिबिंब बनाता है।\nThe convex lens of a camera forms a real, inverted image on the film or sensor."
+  },
+  {
+   "id": "C10SCI-10-160",
+   "q": "सरल सूक्ष्मदर्शी में वस्तु को कहाँ रखा जाता है? / Where is the object placed in a simple microscope?",
+   "options": [
+    "2F से बाहर / Beyond 2F",
+    "उत्तल लेंस के 2F पर / At 2F of the convex lens",
+    "उत्तल लेंस के फोकस पर / At the focus of the convex lens",
+    "उत्तल लेंस के फोकस के भीतर / Inside the focus of the convex lens"
+   ],
+   "answer": 3,
+   "explanation": "सरल सूक्ष्मदर्शी में वस्तु को उत्तल लेंस के फोकस के भीतर रखने पर सीधा और बड़ा आभासी प्रतिबिंब मिलता है।\nIn a simple microscope the object is placed inside the focus of the convex lens to get an erect, enlarged virtual image."
+  },
+  {
+   "id": "C10SCI-10-161",
+   "q": "उत्तल लेंस पर समानांतर किरणें आपतित हों, तो वे लेंस के बाद कैसा पुंज बनाती हैं? / If parallel rays fall on a convex lens, what kind of beam do they form after the lens?",
+   "options": [
+    "अभिसारी पुंज / A convergent beam",
+    "अपसारी पुंज / A divergent beam",
+    "समानांतर पुंज / A parallel beam",
+    "वक्र पुंज / A curved beam"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल लेंस समानांतर किरणों को फोकस पर मिलाता है, इसलिए वे अभिसारी पुंज बनाती हैं।\nA convex lens brings parallel rays to its focus, so they form a convergent beam."
+  },
+  {
+   "id": "C10SCI-10-162",
+   "q": "पतले गोलीय लेंस का सही लेंस सूत्र कौन-सा है? / Which is the correct lens formula for a thin spherical lens?",
+   "options": [
+    "1/u = 1/v − 1/f / 1/u = 1/v − 1/f",
+    "1/f = 1/v + 1/u / 1/f = 1/v + 1/u",
+    "1/f = 1/v − 1/u / 1/f = 1/v − 1/u",
+    "f = v − u / f = v − u"
+   ],
+   "answer": 2,
+   "explanation": "पतले लेंस के लिए लेंस सूत्र 1/f = 1/v − 1/u होता है।\nFor a thin lens, the lens formula is 1/f = 1/v − 1/u."
+  },
+  {
+   "id": "C10SCI-10-163",
+   "q": "लेंस के लिए आवर्धन (m) का सूत्र कौन-सा है? / Which is the formula for magnification (m) for a lens?",
+   "options": [
+    "m = −v ÷ u = h' ÷ h / m = −v ÷ u = h' ÷ h",
+    "m = v ÷ u = h' ÷ h / m = v ÷ u = h' ÷ h",
+    "m = u ÷ v = h ÷ h' / m = u ÷ v = h ÷ h'",
+    "m = v ÷ u = h ÷ h' / m = v ÷ u = h ÷ h'"
+   ],
+   "answer": 1,
+   "explanation": "लेंस के लिए आवर्धन m = v ÷ u = प्रतिबिंब ऊँचाई ÷ वस्तु ऊँचाई होता है।\nFor a lens, magnification m = v ÷ u = image height ÷ object height."
+  },
+  {
+   "id": "C10SCI-10-164",
+   "q": "उत्तल लेंस की फोकस दूरी 10 cm है और वस्तु 20 cm दूर है। प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / A convex lens has focal length 10 cm and the object is 20 cm away. What are the image distance and magnification?",
+   "options": [
+    "20 cm, m = +1 / 20 cm, m = +1",
+    "10 cm, m = −1 / 10 cm, m = −1",
+    "20 cm, m = −1 / 20 cm, m = −1",
+    "30 cm, m = −1.5 / 30 cm, m = −1.5"
+   ],
+   "answer": 2,
+   "explanation": "1/v = 1/10 − 1/20 = 1/20, इसलिए v = 20 cm और m = v ÷ u = 20 ÷ (−20) = −1; प्रतिबिंब वास्तविक, उल्टा और समान आकार का है।\n1/v = 1/10 − 1/20 = 1/20, so v = 20 cm and m = v ÷ u = 20 ÷ (−20) = −1; the image is real, inverted and of the same size."
+  },
+  {
+   "id": "C10SCI-10-165",
+   "q": "उत्तल लेंस की फोकस दूरी 10 cm है और वस्तु 30 cm दूर है। आवर्धन कितना होगा? / A convex lens has focal length 10 cm and the object is 30 cm away. What is the magnification?",
+   "options": [
+    "−1 / −1",
+    "−2 / −2",
+    "−0.5 / −0.5",
+    "+0.5 / +0.5"
+   ],
+   "answer": 2,
+   "explanation": "1/v = 1/10 − 1/30 = 2/30, अर्थात v = 15 cm और m = 15 ÷ (−30) = −0.5।\n1/v = 1/10 − 1/30 = 2/30, so v = 15 cm and m = 15 ÷ (−30) = −0.5."
+  },
+  {
+   "id": "C10SCI-10-166",
+   "q": "उत्तल लेंस की फोकस दूरी 10 cm है और वस्तु 15 cm दूर है। प्रतिबिंब कहाँ बनेगा? / A convex lens has focal length 10 cm and the object is 15 cm away. Where will the image form?",
+   "options": [
+    "अनंत पर / At infinity",
+    "15 cm पर, वास्तविक और उल्टा / At 15 cm, real and inverted",
+    "30 cm पर, आभासी और सीधा / At 30 cm, virtual and erect",
+    "30 cm पर, वास्तविक और उल्टा / At 30 cm, real and inverted"
+   ],
+   "answer": 3,
+   "explanation": "1/v = 1/10 − 1/15 = 1/30, इसलिए v = 30 cm; वस्तु F और 2F के बीच है, इसलिए प्रतिबिंब वास्तविक, उल्टा और बड़ा है।\n1/v = 1/10 − 1/15 = 1/30, so v = 30 cm; the object is between F and 2F, so the image is real, inverted and enlarged."
+  },
+  {
+   "id": "C10SCI-10-167",
+   "q": "उत्तल लेंस की फोकस दूरी 20 cm है और वस्तु 10 cm दूर है। प्रतिबिंब कैसा बनेगा? / A convex lens has focal length 20 cm and the object is 10 cm away. What is the image like?",
+   "options": [
+    "आभासी, सीधा और आधा / Virtual, erect and half the size",
+    "वास्तविक, उल्टा और दुगुना बड़ा / Real, inverted and twice as large",
+    "आभासी, सीधा और दुगुना बड़ा / Virtual, erect and twice as large",
+    "वास्तविक, उल्टा और आधा / Real, inverted and half the size"
+   ],
+   "answer": 2,
+   "explanation": "1/v = 1/20 − 1/10 = −1/20, अर्थात v = −20 cm और m = (−20) ÷ (−10) = +2; प्रतिबिंब आभासी, सीधा और दुगुना बड़ा है।\n1/v = 1/20 − 1/10 = −1/20, so v = −20 cm and m = (−20) ÷ (−10) = +2; the image is virtual, erect and twice as large."
+  },
+  {
+   "id": "C10SCI-10-168",
+   "q": "उत्तल लेंस की फोकस दूरी 20 cm है और वस्तु 30 cm दूर है। प्रतिबिंब की दूरी कितनी होगी? / A convex lens has focal length 20 cm and the object is 30 cm away. What is the image distance?",
+   "options": [
+    "60 cm / 60 cm",
+    "30 cm / 30 cm",
+    "20 cm / 20 cm",
+    "12 cm / 12 cm"
+   ],
+   "answer": 0,
+   "explanation": "1/v = 1/20 − 1/30 = 1/60, इसलिए v = 60 cm; प्रतिबिंब वास्तविक, उल्टा और दुगुना बड़ा है।\n1/v = 1/20 − 1/30 = 1/60, so v = 60 cm; the image is real, inverted and twice as large."
+  },
+  {
+   "id": "C10SCI-10-169",
+   "q": "उत्तल लेंस की फोकस दूरी 10 cm है और वस्तु 5 cm दूर है। प्रतिबिंब की दूरी कितनी होगी? / A convex lens has focal length 10 cm and the object is 5 cm away. What is the image distance?",
+   "options": [
+    "10 cm, दूसरी ओर / 10 cm, on the other side",
+    "10 cm, वस्तु की ओर / 10 cm, on the same side as the object",
+    "5 cm, वस्तु की ओर / 5 cm, on the same side as the object",
+    "अनंत पर / At infinity"
+   ],
+   "answer": 1,
+   "explanation": "1/v = 1/10 − 1/5 = −1/10, अर्थात v = −10 cm; ऋणात्मक v दर्शाता है कि प्रतिबिंब वस्तु की ओर आभासी और सीधा है।\n1/v = 1/10 − 1/5 = −1/10, so v = −10 cm; negative v shows that the image is virtual and erect on the same side as the object."
+  },
+  {
+   "id": "C10SCI-10-170",
+   "q": "अवतल लेंस की फोकस दूरी 20 cm है और वस्तु 30 cm दूर है। आवर्धन कितना होगा? / A concave lens has focal length 20 cm and the object is 30 cm away. What is the magnification?",
+   "options": [
+    "0.4 / 0.4",
+    "−0.4 / −0.4",
+    "0.67 / 0.67",
+    "2.5 / 2.5"
+   ],
+   "answer": 0,
+   "explanation": "1/v = −1/20 − 1/30 = −1/12, अर्थात v = −12 cm और m = (−12) ÷ (−30) = 0.4; प्रतिबिंब आभासी, सीधा और छोटा है।\n1/v = −1/20 − 1/30 = −1/12, so v = −12 cm and m = (−12) ÷ (−30) = 0.4; the image is virtual, erect and diminished."
+  },
+  {
+   "id": "C10SCI-10-171",
+   "q": "अवतल लेंस की फोकस दूरी 15 cm है और वस्तु 10 cm दूर है। प्रतिबिंब की दूरी कितनी होगी? / A concave lens has focal length 15 cm and the object is 10 cm away. What is the image distance?",
+   "options": [
+    "30 cm, वस्तु की ओर / 30 cm, on the same side as the object",
+    "6 cm, दूसरी ओर / 6 cm, on the other side",
+    "15 cm, वस्तु की ओर / 15 cm, on the same side as the object",
+    "6 cm, वस्तु की ओर / 6 cm, on the same side as the object"
+   ],
+   "answer": 3,
+   "explanation": "1/v = −1/15 − 1/10 = −1/6, इसलिए v = −6 cm; प्रतिबिंब लेंस की उसी ओर 6 cm पर आभासी और सीधा बनता है।\n1/v = −1/15 − 1/10 = −1/6, so v = −6 cm; the image forms 6 cm from the lens on the same side, virtual and erect."
+  },
+  {
+   "id": "C10SCI-10-172",
+   "q": "उत्तल लेंस की फोकस दूरी 15 cm है और वस्तु 20 cm दूर है। आवर्धन कितना होगा? / A convex lens has focal length 15 cm and the object is 20 cm away. What is the magnification?",
+   "options": [
+    "−0.33 / −0.33",
+    "+3 / +3",
+    "−3 / −3",
+    "−1 / −1"
+   ],
+   "answer": 2,
+   "explanation": "1/v = 1/15 − 1/20 = 1/60, अर्थात v = 60 cm और m = 60 ÷ (−20) = −3; प्रतिबिंब वास्तविक, उल्टा और तीन गुना बड़ा है।\n1/v = 1/15 − 1/20 = 1/60, so v = 60 cm and m = 60 ÷ (−20) = −3; the image is real, inverted and three times as large."
+  },
+  {
+   "id": "C10SCI-10-173",
+   "q": "उत्तल लेंस की फोकस दूरी 10 cm है और वस्तु 40 cm दूर है। आवर्धन लगभग कितना होगा? / A convex lens has focal length 10 cm and the object is 40 cm away. What is the magnification approximately?",
+   "options": [
+    "+0.33 / +0.33",
+    "−0.25 / −0.25",
+    "−3.0 / −3.0",
+    "−0.33 / −0.33"
+   ],
+   "answer": 3,
+   "explanation": "1/v = 1/10 − 1/40 = 3/40, अर्थात v ≈ 13.3 cm और m = 13.3 ÷ (−40) ≈ −0.33।\n1/v = 1/10 − 1/40 = 3/40, so v ≈ 13.3 cm and m = 13.3 ÷ (−40) ≈ −0.33."
+  },
+  {
+   "id": "C10SCI-10-174",
+   "q": "अवतल लेंस की फोकस दूरी 10 cm है और वस्तु 20 cm दूर है। प्रतिबिंब की दूरी लगभग कितनी होगी? / A concave lens has focal length 10 cm and the object is 20 cm away. What is the image distance approximately?",
+   "options": [
+    "10 cm, वस्तु की ओर / 10 cm, on the same side as the object",
+    "6.7 cm, दूसरी ओर / 6.7 cm, on the other side",
+    "20 cm, वस्तु की ओर / 20 cm, on the same side as the object",
+    "6.7 cm, वस्तु की ओर / 6.7 cm, on the same side as the object"
+   ],
+   "answer": 3,
+   "explanation": "1/v = −1/10 − 1/20 = −3/20, इसलिए v ≈ −6.7 cm; प्रतिबिंब वस्तु की ओर आभासी और सीधा है।\n1/v = −1/10 − 1/20 = −3/20, so v ≈ −6.7 cm; the image is virtual and erect on the same side as the object."
+  },
+  {
+   "id": "C10SCI-10-175",
+   "q": "किसी उत्तल लेंस की फोकस दूरी 25 cm है। उसकी क्षमता कितनी होगी? / The focal length of a convex lens is 25 cm. What is its power?",
+   "options": [
+    "+0.04 D / +0.04 D",
+    "+4 D / +4 D",
+    "+2.5 D / +2.5 D",
+    "−4 D / −4 D"
+   ],
+   "answer": 1,
+   "explanation": "f = 25 cm = 0.25 m, इसलिए P = 1 ÷ 0.25 = +4 डायोप्टर।\nf = 25 cm = 0.25 m, so P = 1 ÷ 0.25 = +4 dioptres."
+  },
+  {
+   "id": "C10SCI-10-176",
+   "q": "किसी उत्तल लेंस की क्षमता +2.5 D है। उसकी फोकस दूरी कितनी होगी? / The power of a convex lens is +2.5 D. What is its focal length?",
+   "options": [
+    "25 cm / 25 cm",
+    "40 cm / 40 cm",
+    "2.5 cm / 2.5 cm",
+    "−40 cm / −40 cm"
+   ],
+   "answer": 1,
+   "explanation": "f = 1 ÷ P = 1 ÷ 2.5 = 0.4 m = 40 cm।\nf = 1 ÷ P = 1 ÷ 2.5 = 0.4 m = 40 cm."
+  },
+  {
+   "id": "C10SCI-10-177",
+   "q": "किसी अवतल लेंस की क्षमता −4 D है। उसकी फोकस दूरी कितनी होगी? / The power of a concave lens is −4 D. What is its focal length?",
+   "options": [
+    "−25 cm / −25 cm",
+    "+25 cm / +25 cm",
+    "−4 cm / −4 cm",
+    "−40 cm / −40 cm"
+   ],
+   "answer": 0,
+   "explanation": "f = 1 ÷ P = 1 ÷ (−4) = −0.25 m = −25 cm।\nf = 1 ÷ P = 1 ÷ (−4) = −0.25 m = −25 cm."
+  },
+  {
+   "id": "C10SCI-10-178",
+   "q": "किसी समतल काँच की प्लेट की क्षमता कितनी होती है? / What is the power of a plane glass plate?",
+   "options": [
+    "अनंत / Infinite",
+    "शून्य / Zero",
+    "1 D / 1 D",
+    "−1 D / −1 D"
+   ],
+   "answer": 1,
+   "explanation": "समतल प्लेट की फोकस दूरी अनंत होती है, इसलिए उसकी क्षमता P = 1 ÷ अनंत = 0 होती है।\nA plane plate has infinite focal length, so its power is P = 1 ÷ infinity = 0."
+  },
+  {
+   "id": "C10SCI-10-179",
+   "q": "लेंस के लिए आवर्धन m = −1 का क्या अर्थ है? / What does magnification m = −1 mean for a lens?",
+   "options": [
+    "प्रतिबिंब वास्तविक, उल्टा और वस्तु के समान आकार का है / The image is real, inverted and of the same size as the object",
+    "प्रतिबिंब आभासी, सीधा और समान आकार का है / The image is virtual, erect and of the same size",
+    "प्रतिबिंब वास्तविक, उल्टा और दुगुना बड़ा है / The image is real, inverted and twice as large",
+    "प्रतिबिंब आभासी, सीधा और आधा है / The image is virtual, erect and half the size"
+   ],
+   "answer": 0,
+   "explanation": "ऋणात्मक चिह्न प्रतिबिंब के उल्टा और वास्तविक होने को दर्शाता है तथा |m| = 1 समान आकार को।\nThe negative sign shows that the image is inverted and real, and |m| = 1 shows the same size."
+  },
+  {
+   "id": "C10SCI-10-180",
+   "q": "उत्तल लेंस से प्राप्त आवर्धन m = +2 हो, तो प्रतिबिंब कैसा होगा? / If a convex lens gives magnification m = +2, what is the image like?",
+   "options": [
+    "वास्तविक, उल्टा और दुगुना बड़ा / Real, inverted and twice as large",
+    "आभासी, सीधा और दुगुना बड़ा / Virtual, erect and twice as large",
+    "आभासी, सीधा और आधा / Virtual, erect and half the size",
+    "वास्तविक, सीधा और दुगुना बड़ा / Real, erect and twice as large"
+   ],
+   "answer": 1,
+   "explanation": "धनात्मक आवर्धन सीधा और आभासी प्रतिबिंब दर्शाता है, और m = 2 दुगुना आकार दर्शाता है।\nPositive magnification shows an erect, virtual image, and m = 2 shows twice the size."
+  },
+  {
+   "id": "C10SCI-10-181",
+   "q": "उत्तल लेंस की फोकस दूरी 12 cm है और वस्तु 18 cm दूर है। प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / A convex lens has focal length 12 cm and the object is 18 cm away. What are the image distance and magnification?",
+   "options": [
+    "18 cm, m = −1 / 18 cm, m = −1",
+    "36 cm, m = −0.5 / 36 cm, m = −0.5",
+    "36 cm, m = −2 / 36 cm, m = −2",
+    "24 cm, m = −1.33 / 24 cm, m = −1.33"
+   ],
+   "answer": 2,
+   "explanation": "1/v = 1/12 − 1/18 = 1/36, इसलिए v = 36 cm और m = 36 ÷ (−18) = −2; प्रतिबिंब वास्तविक, उल्टा और दुगुना बड़ा है।\n1/v = 1/12 − 1/18 = 1/36, so v = 36 cm and m = 36 ÷ (−18) = −2; the image is real, inverted and twice as large."
+  },
+  {
+   "id": "C10SCI-10-182",
+   "q": "प्रकाश किरण दर्पण की सतह पर जिस बिंदु पर टकराती है, उसे क्या कहते हैं? / What is the point where a ray of light strikes the surface of a mirror called?",
+   "options": [
+    "वक्रता केंद्र / The centre of curvature",
+    "मुख्य फोकस / The principal focus",
+    "आपतन बिंदु / The point of incidence",
+    "ध्रुव / The pole"
+   ],
+   "answer": 2,
+   "explanation": "दर्पण की सतह पर किरण के टकराने के बिंदु को आपतन बिंदु कहते हैं।\nThe point where the ray strikes the mirror surface is called the point of incidence."
+  },
+  {
+   "id": "C10SCI-10-183",
+   "q": "आपतन कोण को किसके बीच मापा जाता है? / Between which two lines is the angle of incidence measured?",
+   "options": [
+    "दर्पण की सतह और आपतित किरण के बीच / Between the mirror surface and the incident ray",
+    "अभिलंब और आपतित किरण के बीच / Between the normal and the incident ray",
+    "आपतित किरण और परावर्तित किरण के बीच / Between the incident ray and the reflected ray",
+    "दर्पण की सतह और अभिलंब के बीच / Between the mirror surface and the normal"
+   ],
+   "answer": 1,
+   "explanation": "आपतन कोण अभिलंब और आपतित किरण के बीच मापा जाता है।\nThe angle of incidence is measured between the normal and the incident ray."
+  },
+  {
+   "id": "C10SCI-10-184",
+   "q": "यदि आपतित किरण और परावर्तित किरण के बीच का कोण 90° है, तो आपतन कोण कितना होगा? / If the angle between the incident ray and the reflected ray is 90°, what is the angle of incidence?",
+   "options": [
+    "0° / 0°",
+    "90° / 90°",
+    "30° / 30°",
+    "45° / 45°"
+   ],
+   "answer": 3,
+   "explanation": "आपतन कोण परावर्तन कोण के बराबर होता है, इसलिए 2i = 90° और i = 45°।\nThe angle of incidence equals the angle of reflection, so 2i = 90° and i = 45°."
+  },
+  {
+   "id": "C10SCI-10-185",
+   "q": "अवतल दर्पण में वस्तु मुख्य फोकस पर हो, तो परावर्तन के बाद किरणें कैसी होती हैं? / If the object is at the principal focus of a concave mirror, how are the rays after reflection?",
+   "options": [
+    "अभिलंब के साथ / Along the normal",
+    "फोकस पर मिलती हुई / Meeting at the focus",
+    "मुख्य अक्ष के समानांतर / Parallel to the principal axis",
+    "दर्पण के पीछे से निकलती हुई / Coming out from behind the mirror"
+   ],
+   "answer": 2,
+   "explanation": "फोकस से निकली किरणें अवतल दर्पण से परावर्तित होकर मुख्य अक्ष के समानांतर हो जाती हैं।\nRays from the focus become parallel to the principal axis after reflection from a concave mirror."
+  },
+  {
+   "id": "C10SCI-10-186",
+   "q": "निम्न में से किस दर्पण से वास्तविक प्रतिबिंब नहीं बनता? / Which of the following mirrors cannot form a real image?",
+   "options": [
+    "कोई भी दर्पण वास्तविक प्रतिबिंब नहीं बनाता / No mirror forms a real image",
+    "अवतल दर्पण / A concave mirror",
+    "समतल दर्पण / A plane mirror",
+    "उत्तल दर्पण / A convex mirror"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल दर्पण सदैव आभासी, सीधा और छोटा प्रतिबिंब बनाता है, इसलिए उससे वास्तविक प्रतिबिंब नहीं बनता।\nA convex mirror always forms a virtual, erect, diminished image, so it cannot form a real image."
+  },
+  {
+   "id": "C10SCI-10-187",
+   "q": "निम्न में से किस लेंस से वास्तविक प्रतिबिंब नहीं बनता? / Which of the following lenses cannot form a real image?",
+   "options": [
+    "मोटा उत्तल लेंस / A thick convex lens",
+    "उत्तल लेंस / A convex lens",
+    "अवतल लेंस / A concave lens",
+    "पतला उत्तल लेंस / A thin convex lens"
+   ],
+   "answer": 2,
+   "explanation": "अवतल लेंस सदैव आभासी, सीधा और छोटा प्रतिबिंब बनाता है, इसलिए उससे वास्तविक प्रतिबिंब नहीं बनता।\nA concave lens always forms a virtual, erect, diminished image, so it cannot form a real image."
+  },
+  {
+   "id": "C10SCI-10-188",
+   "q": "किस दर्पण का दृष्टि क्षेत्र सबसे अधिक चौड़ा होता है? / Which mirror has the widest field of view?",
+   "options": [
+    "सभी का समान / All have the same",
+    "अवतल दर्पण / A concave mirror",
+    "समतल दर्पण / A plane mirror",
+    "उत्तल दर्पण / A convex mirror"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल दर्पण बाहर की ओर उभरा होता है, इसलिए उसका दृष्टि क्षेत्र सबसे चौड़ा होता है।\nA convex mirror curves outwards, so it has the widest field of view."
+  },
+  {
+   "id": "C10SCI-10-189",
+   "q": "प्रकाश एक सेकंड में निर्वात में लगभग कितनी दूरी तय करता है? / How much distance does light travel in vacuum in one second approximately?",
+   "options": [
+    "3 × 10⁵ m / 3 × 10⁵ m",
+    "3 × 10⁶ m / 3 × 10⁶ m",
+    "3 × 10⁸ m / 3 × 10⁸ m",
+    "3 × 10¹⁰ m / 3 × 10¹⁰ m"
+   ],
+   "answer": 2,
+   "explanation": "प्रकाश की चाल 3 × 10⁸ m/s है, इसलिए वह एक सेकंड में 3 × 10⁸ m दूरी तय करता है।\nThe speed of light is 3 × 10⁸ m/s, so it covers 3 × 10⁸ m in one second."
+  },
+  {
+   "id": "C10SCI-10-190",
+   "q": "किसी माध्यम में प्रकाश की चाल निर्वात की चाल की 0.75 गुनी है। माध्यम का अपवर्तनांक कितना होगा? / The speed of light in a medium is 0.75 times that in vacuum. What is the refractive index of the medium?",
+   "options": [
+    "1.50 / 1.50",
+    "0.75 / 0.75",
+    "1.33 / 1.33",
+    "2.42 / 2.42"
+   ],
+   "answer": 2,
+   "explanation": "n = c ÷ v = c ÷ (0.75c) = 1 ÷ 0.75 ≈ 1.33।\nn = c ÷ v = c ÷ (0.75c) = 1 ÷ 0.75 ≈ 1.33."
+  },
+  {
+   "id": "C10SCI-10-191",
+   "q": "किसी माध्यम में प्रकाश की चाल 2.5 × 10⁸ m/s है। माध्यम का अपवर्तनांक कितना होगा? / The speed of light in a medium is 2.5 × 10⁸ m/s. What is the refractive index of the medium?",
+   "options": [
+    "1.2 / 1.2",
+    "1.5 / 1.5",
+    "0.83 / 0.83",
+    "2.5 / 2.5"
+   ],
+   "answer": 0,
+   "explanation": "n = c ÷ v = (3 × 10⁸) ÷ (2.5 × 10⁸) = 1.2।\nn = c ÷ v = (3 × 10⁸) ÷ (2.5 × 10⁸) = 1.2."
+  },
+  {
+   "id": "C10SCI-10-192",
+   "q": "किसी लेंस की क्षमता मुख्य रूप से किस राशि का व्युत्क्रम है? / The power of a lens is mainly the reciprocal of which quantity?",
+   "options": [
+    "वस्तु दूरी / The object distance",
+    "आवर्धन / The magnification",
+    "फोकस दूरी (मीटर में) / The focal length (in metres)",
+    "प्रतिबिंब ऊँचाई / The image height"
+   ],
+   "answer": 2,
+   "explanation": "लेंस की क्षमता P = 1 ÷ f होती है, जहाँ f मीटर में है; अर्थात क्षमता फोकस दूरी का व्युत्क्रम है।\nThe power of a lens is P = 1 ÷ f, where f is in metres; that is, power is the reciprocal of focal length."
+  },
+  {
+   "id": "C10SCI-10-193",
+   "q": "दो लेंसों में से किसकी क्षमता अधिक होगी? / Which of two lenses will have greater power?",
+   "options": [
+    "दोनों की बराबर / Both will have equal power",
+    "जिसकी फोकस दूरी अधिक है / The one with the larger focal length",
+    "जिसकी फोकस दूरी कम है / The one with the smaller focal length",
+    "क्षमता फोकस दूरी पर निर्भर नहीं करती / Power does not depend on focal length"
+   ],
+   "answer": 2,
+   "explanation": "P = 1 ÷ f, इसलिए फोकस दूरी कम होने पर क्षमता अधिक होती है।\nP = 1 ÷ f, so a smaller focal length gives greater power."
+  },
+  {
+   "id": "C10SCI-10-194",
+   "q": "किसी लेंस की क्षमता शून्य कब होती है? / When is the power of a lens zero?",
+   "options": [
+    "जब उसकी फोकस दूरी शून्य हो / When its focal length is zero",
+    "जब उसकी फोकस दूरी अनंत हो / When its focal length is infinite",
+    "जब वह उत्तल लेंस हो / When it is a convex lens",
+    "जब वह अवतल लेंस हो / When it is a concave lens"
+   ],
+   "answer": 1,
+   "explanation": "P = 1 ÷ f; फोकस दूरी अनंत (समतल प्लेट जैसी) होने पर क्षमता शून्य होती है।\nP = 1 ÷ f; when the focal length is infinite (as for a plane plate), the power is zero."
+  },
+  {
+   "id": "C10SCI-10-195",
+   "q": "किसी उत्तल लेंस की फोकस दूरी 50 cm है। उसकी क्षमता कितनी होगी? / The focal length of a convex lens is 50 cm. What is its power?",
+   "options": [
+    "+0.5 D / +0.5 D",
+    "+2 D / +2 D",
+    "+5 D / +5 D",
+    "−2 D / −2 D"
+   ],
+   "answer": 1,
+   "explanation": "f = 50 cm = 0.5 m, इसलिए P = 1 ÷ 0.5 = +2 डायोप्टर।\nf = 50 cm = 0.5 m, so P = 1 ÷ 0.5 = +2 dioptres."
+  },
+  {
+   "id": "C10SCI-10-196",
+   "q": "समांतर काँच की पट्टिका से गुजरने के बाद किरण का कुल विचलन कोण कितना होता है? / What is the total angle of deviation of a ray after passing through a parallel glass slab?",
+   "options": [
+    "90° / 90°",
+    "0° / 0°",
+    "45° / 45°",
+    "180° / 180°"
+   ],
+   "answer": 1,
+   "explanation": "समांतर पट्टिका से निकलने वाली किरण आपतित किरण के समानांतर होती है, इसलिए कुल विचलन कोण 0° होता है (केवल पार्श्व विस्थापन होता है)।\nThe ray emerging from a parallel slab is parallel to the incident ray, so the total deviation is 0° (only lateral displacement occurs)."
+  },
+  {
+   "id": "C10SCI-10-197",
+   "q": "प्रकाश किरण दो माध्यमों की सीमा पर लंबवत आपतित होती है। उसका विचलन कितना होगा? / A ray of light falls normally on the boundary of two media. What is its deviation?",
+   "options": [
+    "45° / 45°",
+    "90° / 90°",
+    "शून्य / Zero",
+    "180° / 180°"
+   ],
+   "answer": 2,
+   "explanation": "लंबवत आपतन में किरण बिना मुड़े सीधी निकलती है, इसलिए विचलन शून्य होता है।\nFor normal incidence the ray passes straight without bending, so the deviation is zero."
+  },
+  {
+   "id": "C10SCI-10-198",
+   "q": "तालाब की तली वास्तविक गहराई से कम गहरी क्यों दिखाई देती है? / Why does the bottom of a pond appear shallower than its real depth?",
+   "options": [
+    "प्रकाश के परावर्तन के कारण / Due to reflection of light",
+    "प्रकाश के अपवर्तन के कारण / Due to refraction of light",
+    "प्रकाश के अवशोषण के कारण / Due to absorption of light",
+    "जल के तापमान के कारण / Due to the temperature of water"
+   ],
+   "answer": 1,
+   "explanation": "तली से आने वाली किरणें जल से वायु में अपवर्तित होकर ऊपर उठी हुई दिखाई देती हैं, इसलिए तली कम गहरी प्रतीत होती है।\nRays from the bottom refract on leaving water for air and appear to come from a higher point, so the bottom looks shallower."
+  },
+  {
+   "id": "C10SCI-10-199",
+   "q": "पानी में रखा सिक्का थोड़ा ऊपर उठा हुआ क्यों दिखाई देता है? / Why does a coin placed in water appear slightly raised?",
+   "options": [
+    "जल के द्रव्यमान के कारण / Due to the mass of water",
+    "सिक्के के तैरने के कारण / Because the coin floats",
+    "प्रकाश के परावर्तन के कारण / Due to reflection of light",
+    "प्रकाश के अपवर्तन के कारण / Due to refraction of light"
+   ],
+   "answer": 3,
+   "explanation": "सिक्के से आने वाली किरणें जल-वायु सीमा पर अपवर्तित होती हैं, जिससे सिक्का अपनी वास्तविक स्थिति से ऊपर दिखता है।\nRays from the coin refract at the water-air boundary, so the coin appears above its real position."
+  },
+  {
+   "id": "C10SCI-10-200",
+   "q": "किसी लेंस की क्षमता किस पर निर्भर करती है? / On what does the power of a lens depend?",
+   "options": [
+    "उसकी फोकस दूरी पर / On its focal length",
+    "उसके रंग पर / On its colour",
+    "उसकी मोटाई के अलावा कुछ नहीं / Only on its thickness",
+    "वस्तु की ऊँचाई पर / On the object height"
+   ],
+   "answer": 0,
+   "explanation": "लेंस की क्षमता उसकी फोकस दूरी के व्युत्क्रम के बराबर होती है, इसलिए वह फोकस दूरी पर निर्भर करती है।\nThe power of a lens is the reciprocal of its focal length, so it depends on the focal length."
+  },
+  {
+   "id": "C10SCI-10-201",
+   "q": "किसी लेंस की क्षमता −5 D है। उसकी फोकस दूरी और प्रकार क्या होगा? / The power of a lens is −5 D. What are its focal length and type?",
+   "options": [
+    "−50 cm, अवतल लेंस / −50 cm, concave lens",
+    "+20 cm, उत्तल लेंस / +20 cm, convex lens",
+    "−20 cm, अवतल लेंस / −20 cm, concave lens",
+    "−5 cm, अवतल लेंस / −5 cm, concave lens"
+   ],
+   "answer": 2,
+   "explanation": "f = 1 ÷ P = 1 ÷ (−5) = −0.2 m = −20 cm; ऋणात्मक क्षमता का अर्थ अवतल लेंस है।\nf = 1 ÷ P = 1 ÷ (−5) = −0.2 m = −20 cm; negative power means a concave lens."
+  },
+  {
+   "id": "C10SCI-10-202",
+   "q": "प्रकाश वायु से जल में जाते समय अभिलंब की ओर क्यों मुड़ता है? / Why does light bend towards the normal when it goes from air to water?",
+   "options": [
+    "जल का द्रव्यमान घनत्व अधिक होता है / Water has greater mass density",
+    "जल में प्रकाश की चाल बढ़ जाती है / The speed of light increases in water",
+    "जल प्रकाश को अवशोषित कर लेता है / Water absorbs the light",
+    "जल में प्रकाश की चाल कम हो जाती है / The speed of light decreases in water"
+   ],
+   "answer": 3,
+   "explanation": "वायु की तुलना में जल में प्रकाश धीमा चलता है, इसलिए किरण अभिलंब की ओर मुड़ जाती है।\nLight travels slower in water than in air, so the ray bends towards the normal."
+  },
+  {
+   "id": "C10SCI-10-203",
+   "q": "प्रकाश जल से वायु में जाते समय अभिलंब से दूर क्यों मुड़ता है? / Why does light bend away from the normal when it goes from water to air?",
+   "options": [
+    "वायु में प्रकाश की चाल घट जाती है / The speed of light decreases in air",
+    "वायु में प्रकाश की चाल बढ़ जाती है / The speed of light increases in air",
+    "वायु का अपवर्तनांक अधिक होता है / Air has a higher refractive index",
+    "वायु प्रकाश को परावर्तित करती है / Air reflects the light"
+   ],
+   "answer": 1,
+   "explanation": "जल से वायु में जाने पर प्रकाश की चाल बढ़ती है, इसलिए किरण अभिलंब से दूर मुड़ जाती है।\nWhen light goes from water to air its speed increases, so the ray bends away from the normal."
+  },
+  {
+   "id": "C10SCI-10-204",
+   "q": "किसी सघन माध्यम में प्रकाश की चाल क्यों कम होती है? / Why is the speed of light lower in an optically denser medium?",
+   "options": [
+    "उसका तापमान अधिक होता है / Its temperature is higher",
+    "उसका रंग गहरा होता है / Its colour is darker",
+    "उसमें प्रकाश का परावर्तन नहीं होता / Light does not reflect in it",
+    "उसका अपवर्तनांक अधिक होता है / Its refractive index is higher"
+   ],
+   "answer": 3,
+   "explanation": "v = c ÷ n; अधिक अपवर्तनांक वाले सघन माध्यम में प्रकाश की चाल कम होती है।\nv = c ÷ n; in a denser medium with a higher refractive index the speed of light is lower."
+  },
+  {
+   "id": "C10SCI-10-205",
+   "q": "हीरे का अपवर्तनांक बहुत अधिक (2.42) क्यों होता है? / Why is the refractive index of diamond very high (2.42)?",
+   "options": [
+    "हीरा पारदर्शी नहीं होता / Diamond is not transparent",
+    "हीरे में प्रकाश की चाल बहुत कम होती है / The speed of light in diamond is very low",
+    "हीरे का द्रव्यमान कम होता है / Diamond has low mass",
+    "हीरे में प्रकाश परावर्तित नहीं होता / Light does not reflect in diamond"
+   ],
+   "answer": 1,
+   "explanation": "n = c ÷ v; हीरे में प्रकाश की चाल निर्वात की चाल की लगभग 1 ÷ 2.42 गुनी होती है, इसलिए अपवर्तनांक अधिक है।\nn = c ÷ v; the speed of light in diamond is about 1 ÷ 2.42 of that in vacuum, so its refractive index is high."
+  },
+  {
+   "id": "C10SCI-10-206",
+   "q": "किसी माध्यम का अपवर्तनांक 1 से कम क्यों नहीं हो सकता? / Why can the refractive index of a medium not be less than 1?",
+   "options": [
+    "क्योंकि अपवर्तनांक का कोई मात्रक नहीं होता / Because refractive index has no unit",
+    "क्योंकि सभी माध्यम ठोस होते हैं / Because all media are solids",
+    "क्योंकि प्रकाश सदैव अभिलंब की ओर मुड़ता है / Because light always bends towards the normal",
+    "निर्वात में प्रकाश की चाल अधिकतम होती है / The speed of light is maximum in vacuum"
+   ],
+   "answer": 3,
+   "explanation": "n = c ÷ v और किसी माध्यम में प्रकाश की चाल निर्वात की चाल से अधिक नहीं हो सकती, इसलिए n ≥ 1 होता है।\nn = c ÷ v and the speed of light in any medium cannot exceed that in vacuum, so n ≥ 1."
+  },
+  {
+   "id": "C10SCI-10-207",
+   "q": "लेंस से गुजरते समय प्रकाश की किरण क्यों मुड़ती है? / Why does a ray of light bend while passing through a lens?",
+   "options": [
+    "वक्र पृष्ठों पर प्रकाश की चाल बदलने से / Because the speed of light changes at the curved surfaces",
+    "लेंस के रंग के कारण / Because of the colour of the lens",
+    "लेंस के द्रव्यमान के कारण / Because of the mass of the lens",
+    "लेंस के तापमान के कारण / Because of the temperature of the lens"
+   ],
+   "answer": 0,
+   "explanation": "लेंस की वक्र सतहों पर प्रकाश एक माध्यम से दूसरे माध्यम में जाता है और उसकी चाल बदलने से अपवर्तन होता है।\nAt the curved surfaces of a lens light passes from one medium to another, and the change in speed causes refraction."
+  },
+  {
+   "id": "C10SCI-10-208",
+   "q": "उत्तल लेंस को अभिसारी लेंस क्यों कहा जाता है? / Why is a convex lens called a converging lens?",
+   "options": [
+    "यह किरणों को चारों ओर फैलाता है / It spreads rays out in all directions",
+    "यह समानांतर किरणों को एक बिंदु पर मिलाता है / It brings parallel rays together at one point",
+    "यह प्रकाश को परावर्तित करता है / It reflects light",
+    "यह प्रकाश को अवशोषित करता है / It absorbs light"
+   ],
+   "answer": 1,
+   "explanation": "उत्तल लेंस अपवर्तन के बाद समानांतर किरणों को फोकस पर एकत्र करता है, इसलिए इसे अभिसारी कहते हैं।\nA convex lens brings parallel rays together at the focus after refraction, so it is called converging."
+  },
+  {
+   "id": "C10SCI-10-209",
+   "q": "अवतल दर्पण को अभिसारी दर्पण क्यों कहा जाता है? / Why is a concave mirror called a converging mirror?",
+   "options": [
+    "यह प्रतिबिंब नहीं बनाता / It does not form an image",
+    "यह किरणों को फैलाता है / It spreads the rays out",
+    "यह प्रकाश को अवशोषित करता है / It absorbs light",
+    "यह समानांतर किरणों को फोकस पर मिलाता है / It brings parallel rays together at the focus"
+   ],
+   "answer": 3,
+   "explanation": "अवतल दर्पण परावर्तन के बाद समानांतर किरणों को फोकस पर इकट्ठा करता है, इसलिए वह अभिसारी है।\nA concave mirror gathers parallel rays at its focus after reflection, so it is converging."
+  },
+  {
+   "id": "C10SCI-10-210",
+   "q": "उत्तल दर्पण को अपसारी दर्पण क्यों कहा जाता है? / Why is a convex mirror called a diverging mirror?",
+   "options": [
+    "यह केवल वास्तविक प्रतिबिंब बनाता है / It forms only real images",
+    "यह किरणों को फोकस पर मिलाता है / It brings rays together at the focus",
+    "यह किरणों को सीधा जाने देता है / It lets rays go straight",
+    "यह समानांतर किरणों को फैला देता है / It spreads out parallel rays"
+   ],
+   "answer": 3,
+   "explanation": "उत्तल दर्पण परावर्तित किरणों को बाहर की ओर फैला देता है, इसलिए इसे अपसारी दर्पण कहते हैं।\nA convex mirror spreads the reflected rays outwards, so it is called a diverging mirror."
+  },
+  {
+   "id": "C10SCI-10-211",
+   "q": "अवतल लेंस को अपसारी लेंस क्यों कहा जाता है? / Why is a concave lens called a diverging lens?",
+   "options": [
+    "यह प्रकाश को परावर्तित करता है / It reflects light",
+    "यह समानांतर किरणों को फोकस पर मिलाता है / It brings parallel rays to the focus",
+    "यह समानांतर किरणों को फैला देता है / It spreads out parallel rays",
+    "यह वास्तविक प्रतिबिंब बनाता है / It forms a real image"
+   ],
+   "answer": 2,
+   "explanation": "अवतल लेंस अपवर्तन के बाद समानांतर किरणों को फैला देता है, इसलिए इसे अपसारी लेंस कहते हैं।\nA concave lens spreads out parallel rays after refraction, so it is called a diverging lens."
+  },
+  {
+   "id": "C10SCI-10-212",
+   "q": "वास्तविक और आभासी प्रतिबिंब में मुख्य अंतर क्या है? / What is the main difference between a real and a virtual image?",
+   "options": [
+    "वास्तविक प्रतिबिंब पर्दे पर बनता है, आभासी प्रतिबिंब नहीं / A real image can be obtained on a screen, a virtual image cannot",
+    "आभासी प्रतिबिंब पर्दे पर बनता है, वास्तविक नहीं / A virtual image can be obtained on a screen, a real image cannot",
+    "वास्तविक प्रतिबिंब सदैव सीधा होता है / A real image is always erect",
+    "आभासी प्रतिबिंब सदैव उल्टा होता है / A virtual image is always inverted"
+   ],
+   "answer": 0,
+   "explanation": "वास्तविक प्रतिबिंब वास्तविक किरणों के मिलने से पर्दे पर बनता है, जबकि आभासी प्रतिबिंब को पर्दे पर नहीं लिया जा सकता।\nA real image forms on a screen where rays actually meet, while a virtual image cannot be obtained on a screen."
+  },
+  {
+   "id": "C10SCI-10-213",
+   "q": "आभासी प्रतिबिंब को पर्दे पर क्यों नहीं लिया जा सकता? / Why can a virtual image not be obtained on a screen?",
+   "options": [
+    "प्रतिबिंब का रंग बदल जाता है / The colour of the image changes",
+    "किरणें बहुत कमजोर होती हैं / The rays are too weak",
+    "प्रतिबिंब बहुत बड़ा होता है / The image is too large",
+    "किरणें वास्तव में उस बिंदु पर नहीं मिलतीं / The rays do not actually meet at that point"
+   ],
+   "answer": 3,
+   "explanation": "आभासी प्रतिबिंब में किरणें मिलती हुई केवल प्रतीत होती हैं, वास्तव में उस बिंदु पर नहीं मिलतीं, इसलिए पर्दे पर प्रतिबिंब नहीं बनता।\nIn a virtual image the rays only appear to meet; they do not actually meet there, so no image forms on a screen."
+  },
+  {
+   "id": "C10SCI-10-214",
+   "q": "वास्तविक प्रतिबिंब सामान्यतः कैसा होता है? / A real image is usually what?",
+   "options": [
+    "सदैव छोटा / Always diminished",
+    "सदैव सीधा / Always erect",
+    "उल्टा / Inverted",
+    "सदैव आभासी / Always virtual"
+   ],
+   "answer": 2,
+   "explanation": "दर्पण या लेंस से बना वास्तविक प्रतिबिंब सामान्यतः उल्टा होता है।\nA real image formed by a mirror or lens is usually inverted."
+  },
+  {
+   "id": "C10SCI-10-215",
+   "q": "समतल दर्पण का प्रतिबिंब पर्दे पर क्यों नहीं दिखाई देता? / Why does the image of a plane mirror not appear on a screen?",
+   "options": [
+    "वह वास्तविक प्रतिबिंब है / It is a real image",
+    "वह आभासी प्रतिबिंब है / It is a virtual image",
+    "वह बहुत छोटा है / It is very small",
+    "वह रंगीन है / It is coloured"
+   ],
+   "answer": 1,
+   "explanation": "समतल दर्पण का प्रतिबिंब आभासी होता है, इसलिए वह पर्दे पर प्राप्त नहीं किया जा सकता।\nThe image formed by a plane mirror is virtual, so it cannot be obtained on a screen."
+  },
+  {
+   "id": "C10SCI-10-216",
+   "q": "दाढ़ी बनाने के लिए अवतल दर्पण उपयुक्त क्यों है? / Why is a concave mirror suitable for shaving?",
+   "options": [
+    "यह प्रतिबिंब नहीं बनाता / It does not form an image",
+    "यह सदैव छोटा और उल्टा प्रतिबिंब देता है / It always gives a small, inverted image",
+    "चेहरा फोकस के भीतर होने पर सीधा और बड़ा प्रतिबिंब मिलता है / When the face is inside the focus, an erect, enlarged image is seen",
+    "यह प्रकाश को अवशोषित करता है / It absorbs light"
+   ],
+   "answer": 2,
+   "explanation": "अवतल दर्पण के फोकस के भीतर चेहरा रखने पर आभासी, सीधा और बड़ा प्रतिबिंब दिखता है, जिससे दाढ़ी आसानी से बनती है।\nWhen the face is within the focus of a concave mirror, it shows a virtual, erect, enlarged image that makes shaving easy."
+  },
+  {
+   "id": "C10SCI-10-217",
+   "q": "रियर-व्यू मिरर के लिए उत्तल दर्पण उपयुक्त क्यों है? / Why is a convex mirror suitable as a rear-view mirror?",
+   "options": [
+    "यह चौड़ा क्षेत्र और छोटा, सीधा प्रतिबिंब दिखाता है / It shows a wide field and a small, erect image",
+    "यह बहुत बड़ा और उल्टा प्रतिबिंब दिखाता है / It shows a very large, inverted image",
+    "यह प्रकाश को अवशोषित करता है / It absorbs light",
+    "यह केवल रात में काम करता है / It works only at night"
+   ],
+   "answer": 0,
+   "explanation": "उत्तल दर्पण चौड़ा दृष्टि क्षेत्र देता है और प्रतिबिंब सीधा तथा छोटा रहता है, इसलिए पीछे का यातायात साफ दिखता है।\nA convex mirror gives a wide field of view and an erect, small image, so traffic behind is seen clearly."
+  },
+  {
+   "id": "C10SCI-10-218",
+   "q": "कार की हेडलाइट में अवतल दर्पण उपयुक्त क्यों है? / Why is a concave mirror suitable in a car headlight?",
+   "options": [
+    "यह किरणों को फैला देता है / It spreads the rays out",
+    "बल्ब फोकस पर रखने से समानांतर किरणों का पुंज मिलता है / Keeping the bulb at the focus gives a parallel beam",
+    "यह प्रकाश को अवशोषित करता है / It absorbs light",
+    "यह छोटा प्रतिबिंब बनाता है / It forms a small image"
+   ],
+   "answer": 1,
+   "explanation": "बल्ब को अवतल परावर्तक के फोकस पर रखने पर परावर्तित किरणें समानांतर होकर दूर तक जाती हैं।\nWith the bulb at the focus of the concave reflector, the reflected rays become parallel and travel far."
+  },
+  {
+   "id": "C10SCI-10-219",
+   "q": "सौर कुकर में अवतल दर्पण उपयुक्त क्यों है? / Why is a concave mirror suitable in a solar cooker?",
+   "options": [
+    "यह सूर्य की किरणों को दूर फैला देता है / It spreads the Sun's rays far away",
+    "यह सूर्य की किरणों को फोकस पर इकट्ठा करके ऊष्मा देता है / It gathers the Sun's rays at the focus and gives heat",
+    "यह प्रकाश को अवशोषित करके ठंडक देता है / It absorbs light and gives cooling",
+    "यह केवल रात में काम करता है / It works only at night"
+   ],
+   "answer": 1,
+   "explanation": "अवतल दर्पण सूर्य की समानांतर किरणों को फोकस पर केंद्रित करके उच्च ताप देता है, जिससे खाना पकता है।\nA concave mirror focuses parallel sunlight at its focus and produces high heat for cooking."
+  },
+  {
+   "id": "C10SCI-10-220",
+   "q": "किसी लेंस की क्षमता अधिक होने का क्या अर्थ है? / What does a higher power of a lens mean?",
+   "options": [
+    "उसकी फोकस दूरी अधिक है और वह कम मोड़ता है / Its focal length is larger and it bends light less",
+    "उसकी फोकस दूरी कम है और वह अधिक मोड़ता है / Its focal length is smaller and it bends light more",
+    "वह प्रकाश को अवशोषित करता है / It absorbs light",
+    "वह प्रकाश को परावर्तित करता है / It reflects light"
+   ],
+   "answer": 1,
+   "explanation": "P = 1 ÷ f; अधिक क्षमता का अर्थ है कम फोकस दूरी और किरणों का अधिक विचलन।\nP = 1 ÷ f; higher power means a shorter focal length and greater bending of rays."
+  },
+  {
+   "id": "C10SCI-10-221",
+   "q": "लेंस की क्षमता का चिह्न (धनात्मक या ऋणात्मक) क्या दर्शाता है? / What does the sign (positive or negative) of the power of a lens show?",
+   "options": [
+    "लेंस अभिसारी है या अपसारी / Whether the lens is converging or diverging",
+    "लेंस का रंग / The colour of the lens",
+    "लेंस का आकार / The size of the lens",
+    "लेंस की मोटाई / The thickness of the lens"
+   ],
+   "answer": 0,
+   "explanation": "धनात्मक क्षमता अभिसारी (उत्तल) लेंस और ऋणात्मक क्षमता अपसारी (अवतल) लेंस को दर्शाती है।\nPositive power shows a converging (convex) lens and negative power shows a diverging (concave) lens."
+  },
+  {
+   "id": "C10SCI-10-222",
+   "q": "एक वस्तु समतल दर्पण से 10 cm आगे है। यदि वस्तु को 2 cm दर्पण की ओर खिसकाया जाए, तो वस्तु और प्रतिबिंब के बीच की दूरी कितनी कम हो जाएगी? / An object is 10 cm in front of a plane mirror. If the object is moved 2 cm towards the mirror, by how much does the distance between the object and its image decrease?",
+   "options": [
+    "8 cm / 8 cm",
+    "2 cm / 2 cm",
+    "4 cm / 4 cm",
+    "1 cm / 1 cm"
+   ],
+   "answer": 2,
+   "explanation": "पहले दूरी 10 + 10 = 20 cm थी; अब वस्तु 8 cm पर है, इसलिए दूरी 8 + 8 = 16 cm; कमी 20 − 16 = 4 cm।\nEarlier the distance was 10 + 10 = 20 cm; now the object is at 8 cm, so the distance is 8 + 8 = 16 cm; the decrease is 20 − 16 = 4 cm."
+  },
+  {
+   "id": "C10SCI-10-223",
+   "q": "अवतल दर्पण की फोकस दूरी 20 cm है और वस्तु 60 cm दूर है। आवर्धन कितना होगा? / A concave mirror has focal length 20 cm and the object is 60 cm away. What is the magnification?",
+   "options": [
+    "−1 / −1",
+    "−2 / −2",
+    "−0.5 / −0.5",
+    "+0.5 / +0.5"
+   ],
+   "answer": 2,
+   "explanation": "1/v = −1/20 + 1/60 = −1/30, अर्थात v = −30 cm और m = −(−30) ÷ (−60) = −0.5।\n1/v = −1/20 + 1/60 = −1/30, so v = −30 cm and m = −(−30) ÷ (−60) = −0.5."
+  },
+  {
+   "id": "C10SCI-10-224",
+   "q": "अवतल दर्पण की फोकस दूरी 10 cm है और वस्तु 12 cm दूर है। आवर्धन कितना होगा? / A concave mirror has focal length 10 cm and the object is 12 cm away. What is the magnification?",
+   "options": [
+    "+5 / +5",
+    "−0.2 / −0.2",
+    "−5 / −5",
+    "−1 / −1"
+   ],
+   "answer": 2,
+   "explanation": "1/v = −1/10 + 1/12 = −1/60, अर्थात v = −60 cm और m = −(−60) ÷ (−12) = −5।\n1/v = −1/10 + 1/12 = −1/60, so v = −60 cm and m = −(−60) ÷ (−12) = −5."
+  },
+  {
+   "id": "C10SCI-10-225",
+   "q": "अवतल दर्पण की फोकस दूरी 15 cm है और वस्तु 30 cm दूर है। प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / A concave mirror has focal length 15 cm and the object is 30 cm away. What are the image distance and magnification?",
+   "options": [
+    "15 cm, m = −0.5 / 15 cm, m = −0.5",
+    "30 cm, m = −2 / 30 cm, m = −2",
+    "30 cm, m = −1 / 30 cm, m = −1",
+    "30 cm, m = +1 / 30 cm, m = +1"
+   ],
+   "answer": 2,
+   "explanation": "1/v = −1/15 + 1/30 = −1/30, इसलिए v = −30 cm और m = −(−30) ÷ (−30) = −1; प्रतिबिंब वास्तविक, उल्टा और समान आकार का है।\n1/v = −1/15 + 1/30 = −1/30, so v = −30 cm and m = −(−30) ÷ (−30) = −1; the image is real, inverted and of the same size."
+  },
+  {
+   "id": "C10SCI-10-226",
+   "q": "उत्तल दर्पण की फोकस दूरी 10 cm है और वस्तु 10 cm दूर है। प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / A convex mirror has focal length 10 cm and the object is 10 cm away. What are the image distance and magnification?",
+   "options": [
+    "5 cm, m = −0.5 / 5 cm, m = −0.5",
+    "5 cm, m = +0.5 / 5 cm, m = +0.5",
+    "10 cm, m = +1 / 10 cm, m = +1",
+    "20 cm, m = +2 / 20 cm, m = +2"
+   ],
+   "answer": 1,
+   "explanation": "1/v = 1/10 + 1/10 = 1/5, अर्थात v = +5 cm और m = −5 ÷ (−10) = +0.5; प्रतिबिंब आभासी, सीधा और आधे आकार का है।\n1/v = 1/10 + 1/10 = 1/5, so v = +5 cm and m = −5 ÷ (−10) = +0.5; the image is virtual, erect and half the size."
+  },
+  {
+   "id": "C10SCI-10-227",
+   "q": "उत्तल दर्पण की फोकस दूरी 10 cm है और वस्तु 5 cm दूर है। आवर्धन लगभग कितना होगा? / A convex mirror has focal length 10 cm and the object is 5 cm away. What is the magnification approximately?",
+   "options": [
+    "+1.5 / +1.5",
+    "−0.67 / −0.67",
+    "+0.67 / +0.67",
+    "+0.33 / +0.33"
+   ],
+   "answer": 2,
+   "explanation": "1/v = 1/10 + 1/5 = 3/10, अर्थात v ≈ 3.33 cm और m = −3.33 ÷ (−5) ≈ +0.67।\n1/v = 1/10 + 1/5 = 3/10, so v ≈ 3.33 cm and m = −3.33 ÷ (−5) ≈ +0.67."
+  },
+  {
+   "id": "C10SCI-10-228",
+   "q": "उत्तल लेंस की फोकस दूरी 8 cm है और वस्तु 16 cm दूर है। प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / A convex lens has focal length 8 cm and the object is 16 cm away. What are the image distance and magnification?",
+   "options": [
+    "32 cm, m = −2 / 32 cm, m = −2",
+    "16 cm, m = +1 / 16 cm, m = +1",
+    "8 cm, m = −0.5 / 8 cm, m = −0.5",
+    "16 cm, m = −1 / 16 cm, m = −1"
+   ],
+   "answer": 3,
+   "explanation": "1/v = 1/8 − 1/16 = 1/16, इसलिए v = 16 cm और m = 16 ÷ (−16) = −1; प्रतिबिंब वास्तविक, उल्टा और समान आकार का है।\n1/v = 1/8 − 1/16 = 1/16, so v = 16 cm and m = 16 ÷ (−16) = −1; the image is real, inverted and of the same size."
+  },
+  {
+   "id": "C10SCI-10-229",
+   "q": "उत्तल लेंस की फोकस दूरी 6 cm है और वस्तु 5 cm दूर है। आवर्धन कितना होगा? / A convex lens has focal length 6 cm and the object is 5 cm away. What is the magnification?",
+   "options": [
+    "+6 / +6",
+    "−6 / −6",
+    "+0.17 / +0.17",
+    "−0.17 / −0.17"
+   ],
+   "answer": 0,
+   "explanation": "1/v = 1/6 − 1/5 = −1/30, अर्थात v = −30 cm और m = (−30) ÷ (−5) = +6; प्रतिबिंब आभासी, सीधा और छह गुना बड़ा है।\n1/v = 1/6 − 1/5 = −1/30, so v = −30 cm and m = (−30) ÷ (−5) = +6; the image is virtual, erect and six times as large."
+  },
+  {
+   "id": "C10SCI-10-230",
+   "q": "अवतल लेंस की फोकस दूरी 12 cm है और वस्तु 12 cm दूर है। प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / A concave lens has focal length 12 cm and the object is 12 cm away. What are the image distance and magnification?",
+   "options": [
+    "6 cm, m = +0.5 / 6 cm, m = +0.5",
+    "6 cm, m = −0.5 / 6 cm, m = −0.5",
+    "12 cm, m = +1 / 12 cm, m = +1",
+    "24 cm, m = +2 / 24 cm, m = +2"
+   ],
+   "answer": 0,
+   "explanation": "1/v = −1/12 − 1/12 = −1/6, इसलिए v = −6 cm और m = (−6) ÷ (−12) = +0.5; प्रतिबिंब आभासी, सीधा और आधा है।\n1/v = −1/12 − 1/12 = −1/6, so v = −6 cm and m = (−6) ÷ (−12) = +0.5; the image is virtual, erect and half the size."
+  },
+  {
+   "id": "C10SCI-10-231",
+   "q": "अवतल लेंस की फोकस दूरी 20 cm है और वस्तु 40 cm दूर है। आवर्धन लगभग कितना होगा? / A concave lens has focal length 20 cm and the object is 40 cm away. What is the magnification approximately?",
+   "options": [
+    "+0.67 / +0.67",
+    "−0.33 / −0.33",
+    "+0.33 / +0.33",
+    "−0.67 / −0.67"
+   ],
+   "answer": 2,
+   "explanation": "1/v = −1/20 − 1/40 = −3/40, अर्थात v ≈ −13.3 cm और m = (−13.3) ÷ (−40) ≈ +0.33।\n1/v = −1/20 − 1/40 = −3/40, so v ≈ −13.3 cm and m = (−13.3) ÷ (−40) ≈ +0.33."
+  },
+  {
+   "id": "C10SCI-10-232",
+   "q": "किसी लेंस की क्षमता +10 D है। उसकी फोकस दूरी कितनी होगी? / The power of a lens is +10 D. What is its focal length?",
+   "options": [
+    "10 cm / 10 cm",
+    "1 cm / 1 cm",
+    "100 cm / 100 cm",
+    "−10 cm / −10 cm"
+   ],
+   "answer": 0,
+   "explanation": "f = 1 ÷ P = 1 ÷ 10 = 0.1 m = 10 cm; धनात्मक क्षमता का अर्थ उत्तल लेंस है।\nf = 1 ÷ P = 1 ÷ 10 = 0.1 m = 10 cm; positive power means a convex lens."
+  },
+  {
+   "id": "C10SCI-10-233",
+   "q": "किसी लेंस की क्षमता −10 D है। उसकी फोकस दूरी कितनी होगी? / The power of a lens is −10 D. What is its focal length?",
+   "options": [
+    "+10 cm / +10 cm",
+    "−10 cm / −10 cm",
+    "−100 cm / −100 cm",
+    "−1 cm / −1 cm"
+   ],
+   "answer": 1,
+   "explanation": "f = 1 ÷ P = 1 ÷ (−10) = −0.1 m = −10 cm; ऋणात्मक क्षमता का अर्थ अवतल लेंस है।\nf = 1 ÷ P = 1 ÷ (−10) = −0.1 m = −10 cm; negative power means a concave lens."
+  },
+  {
+   "id": "C10SCI-10-234",
+   "q": "किसी उत्तल लेंस की फोकस दूरी 12.5 cm है। उसकी क्षमता कितनी होगी? / The focal length of a convex lens is 12.5 cm. What is its power?",
+   "options": [
+    "−8 D / −8 D",
+    "+12.5 D / +12.5 D",
+    "+0.08 D / +0.08 D",
+    "+8 D / +8 D"
+   ],
+   "answer": 3,
+   "explanation": "f = 12.5 cm = 0.125 m, इसलिए P = 1 ÷ 0.125 = +8 डायोप्टर।\nf = 12.5 cm = 0.125 m, so P = 1 ÷ 0.125 = +8 dioptres."
+  },
+  {
+   "id": "C10SCI-10-235",
+   "q": "किसी माध्यम में प्रकाश की चाल 2.4 × 10⁸ m/s है। माध्यम का अपवर्तनांक कितना होगा? / The speed of light in a medium is 2.4 × 10⁸ m/s. What is the refractive index of the medium?",
+   "options": [
+    "0.8 / 0.8",
+    "1.5 / 1.5",
+    "1.25 / 1.25",
+    "2.4 / 2.4"
+   ],
+   "answer": 2,
+   "explanation": "n = c ÷ v = (3 × 10⁸) ÷ (2.4 × 10⁸) = 1.25।\nn = c ÷ v = (3 × 10⁸) ÷ (2.4 × 10⁸) = 1.25."
+  },
+  {
+   "id": "C10SCI-10-236",
+   "q": "किसी माध्यम का अपवर्तनांक 1.6 है। उसमें प्रकाश की चाल कितनी होगी? / The refractive index of a medium is 1.6. What is the speed of light in it?",
+   "options": [
+    "2.0 × 10⁸ m/s / 2.0 × 10⁸ m/s",
+    "4.8 × 10⁸ m/s / 4.8 × 10⁸ m/s",
+    "1.6 × 10⁸ m/s / 1.6 × 10⁸ m/s",
+    "1.875 × 10⁸ m/s / 1.875 × 10⁸ m/s"
+   ],
+   "answer": 3,
+   "explanation": "v = c ÷ n = (3 × 10⁸) ÷ 1.6 = 1.875 × 10⁸ m/s।\nv = c ÷ n = (3 × 10⁸) ÷ 1.6 = 1.875 × 10⁸ m/s."
+  },
+  {
+   "id": "C10SCI-10-237",
+   "q": "किसी अवतल दर्पण से बने प्रतिबिंब का आवर्धन −2 है और वस्तु की ऊँचाई 5 cm है। प्रतिबिंब की ऊँचाई कितनी होगी? / The magnification of the image formed by a concave mirror is −2 and the object height is 5 cm. What is the image height?",
+   "options": [
+    "2.5 cm, उल्टा / 2.5 cm, inverted",
+    "10 cm, सीधा / 10 cm, erect",
+    "10 cm, उल्टा / 10 cm, inverted",
+    "2.5 cm, सीधा / 2.5 cm, erect"
+   ],
+   "answer": 2,
+   "explanation": "h' = m × h = (−2) × 5 cm = −10 cm; ऋणात्मक चिह्न का अर्थ प्रतिबिंब उल्टा है।\nh' = m × h = (−2) × 5 cm = −10 cm; the negative sign means the image is inverted."
+  },
+  {
+   "id": "C10SCI-10-238",
+   "q": "किसी उत्तल दर्पण से बने प्रतिबिंब का आवर्धन +0.5 है और वस्तु की ऊँचाई 4 cm है। प्रतिबिंब की ऊँचाई कितनी होगी? / The magnification of the image formed by a convex mirror is +0.5 and the object height is 4 cm. What is the image height?",
+   "options": [
+    "2 cm, सीधा / 2 cm, erect",
+    "2 cm, उल्टा / 2 cm, inverted",
+    "8 cm, सीधा / 8 cm, erect",
+    "0.5 cm, सीधा / 0.5 cm, erect"
+   ],
+   "answer": 0,
+   "explanation": "h' = m × h = 0.5 × 4 cm = 2 cm; धनात्मक चिह्न का अर्थ प्रतिबिंब सीधा है।\nh' = m × h = 0.5 × 4 cm = 2 cm; the positive sign means the image is erect."
+  },
+  {
+   "id": "C10SCI-10-239",
+   "q": "किसी अवतल लेंस से बने प्रतिबिंब का आवर्धन 0.5 है और वस्तु की ऊँचाई 6 cm है। प्रतिबिंब की ऊँचाई कितनी होगी? / The magnification of the image formed by a concave lens is 0.5 and the object height is 6 cm. What is the image height?",
+   "options": [
+    "3 cm, उल्टा / 3 cm, inverted",
+    "3 cm, सीधा / 3 cm, erect",
+    "12 cm, सीधा / 12 cm, erect",
+    "1.2 cm, सीधा / 1.2 cm, erect"
+   ],
+   "answer": 1,
+   "explanation": "h' = m × h = 0.5 × 6 cm = 3 cm; अवतल लेंस का प्रतिबिंब सदैव सीधा और आभासी होता है।\nh' = m × h = 0.5 × 6 cm = 3 cm; the image of a concave lens is always erect and virtual."
+  },
+  {
+   "id": "C10SCI-10-240",
+   "q": "उत्तल लेंस की फोकस दूरी 15 cm है और वस्तु 10 cm दूर है। प्रतिबिंब की दूरी और आवर्धन क्या होंगे? / A convex lens has focal length 15 cm and the object is 10 cm away. What are the image distance and magnification?",
+   "options": [
+    "15 cm (आभासी), m = +1.5 / 15 cm (virtual), m = +1.5",
+    "30 cm (वास्तविक), m = −3 / 30 cm (real), m = −3",
+    "30 cm (आभासी), m = +3 / 30 cm (virtual), m = +3",
+    "10 cm (आभासी), m = +1 / 10 cm (virtual), m = +1"
+   ],
+   "answer": 2,
+   "explanation": "1/v = 1/15 − 1/10 = −1/30, अर्थात v = −30 cm और m = (−30) ÷ (−10) = +3; प्रतिबिंब आभासी, सीधा और तीन गुना बड़ा है।\n1/v = 1/15 − 1/10 = −1/30, so v = −30 cm and m = (−30) ÷ (−10) = +3; the image is virtual, erect and three times as large."
+  },
+  {
+   "id": "C10SCI-10-241",
+   "q": "किसी अवतल दर्पण से बने प्रतिबिंब का आवर्धन −1 है। वस्तु दर्पण से कितनी दूरी पर है? / The magnification of the image formed by a concave mirror is −1. How far is the object from the mirror?",
+   "options": [
+    "अनंत पर / At infinity",
+    "फोकस पर, अर्थात f दूरी पर / At the focus, that is at distance f",
+    "फोकस और ध्रुव के बीच / Between the focus and the pole",
+    "वक्रता केंद्र पर, अर्थात 2f दूरी पर / At the centre of curvature, that is at distance 2f"
+   ],
+   "answer": 3,
+   "explanation": "m = −1 का अर्थ है प्रतिबिंब वास्तविक, उल्टा और समान आकार का है, जो अवतल दर्पण में वस्तु के वक्रता केंद्र (2f) पर होने पर बनता है।\nm = −1 means the image is real, inverted and of the same size, which a concave mirror gives when the object is at the centre of curvature (2f)."
+  }
+ ]
+}

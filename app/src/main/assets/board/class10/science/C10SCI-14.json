@@ -1,0 +1,2791 @@
+{
+ "chapter": 14,
+ "chapterName": "ऊर्जा के स्रोत / Sources of Energy",
+ "subject": "Science",
+ "questions": [
+  {
+   "id": "C10SCI-14-001",
+   "q": "ऊर्जा किसे कहते हैं? / What is energy?",
+   "options": [
+    "बल का माप / Measure of force",
+    "शक्ति का स्रोत / Source of power",
+    "कार्य करने की क्षमता / Ability to do work",
+    "द्रव्यमान का माप / Measure of mass"
+   ],
+   "answer": 2,
+   "explanation": "ऊर्जा कार्य करने की क्षमता है।\nEnergy is the ability to do work."
+  },
+  {
+   "id": "C10SCI-14-002",
+   "q": "एक अच्छा ऊर्जा स्रोत का मुख्य गुण क्या है? / Main characteristic of a good energy source?",
+   "options": [
+    "प्रति इकाई द्रव्यमान अधिक कार्य / More work per unit mass",
+    "बहुत महंगा / Very expensive",
+    "धुआं बहुत निकले / Produces much smoke",
+    "भंडारण कठिन / Difficult to store"
+   ],
+   "answer": 0,
+   "explanation": "अच्छा ऊर्जा स्रोत प्रति इकाई द्रव्यमान अधिक कार्य करता है।\nA good energy source does more work per unit mass."
+  },
+  {
+   "id": "C10SCI-14-003",
+   "q": "एक अच्छा ईंधन किसका उच्च होना चाहिए? / What should be high in a good fuel?",
+   "options": [
+    "घनत्व / Density",
+    "गलनांक / Melting point",
+    "क्वथनांक / Boiling point",
+    "कैलोरी मान / Calorific value"
+   ],
+   "answer": 3,
+   "explanation": "अच्छा ईंधन उच्च कैलोरी मान वाला होता है।\nA good fuel has high calorific value."
+  },
+  {
+   "id": "C10SCI-14-004",
+   "q": "आदर्श ईंधन का धुआं कैसा होना चाहिए? / Smoke from ideal fuel should be?",
+   "options": [
+    "काला / Black",
+    "बहुत अधिक / Very much",
+    "नगण्य / Negligible",
+    "जहरीला / Toxic"
+   ],
+   "answer": 2,
+   "explanation": "आदर्श ईंधन नगण्य धुआं निकालता है।\nIdeal fuel produces negligible smoke."
+  },
+  {
+   "id": "C10SCI-14-005",
+   "q": "पारंपरिक ऊर्जा स्रोत का उदाहरण कौन सा है? / Example of conventional energy source?",
+   "options": [
+    "भू-तापीय ऊर्जा / Geothermal energy",
+    "सौर ऊर्जा / Solar energy",
+    "पवन ऊर्जा / Wind energy",
+    "कोयला / Coal"
+   ],
+   "answer": 3,
+   "explanation": "कोयला पारंपरिक ऊर्जा स्रोत है।\nCoal is a conventional energy source."
+  },
+  {
+   "id": "C10SCI-14-006",
+   "q": "अपारंपरिक ऊर्जा स्रोत का उदाहरण कौन सा है? / Example of non-conventional energy source?",
+   "options": [
+    "प्राकृतिक गैस / Natural gas",
+    "कोयला / Coal",
+    "पेट्रोलियम / Petroleum",
+    "सौर ऊर्जा / Solar energy"
+   ],
+   "answer": 3,
+   "explanation": "सौर ऊर्जा अपारंपरिक ऊर्जा स्रोत है।\nSolar energy is a non-conventional energy source."
+  },
+  {
+   "id": "C10SCI-14-007",
+   "q": "नवीकरणीय ऊर्जा स्रोत किसे कहते हैं? / What are renewable energy sources?",
+   "options": [
+    "जो केवल शहरों में मिलें / Only in cities",
+    "जो एक बार उपयोग में आए खत्म हो जाएँ / Exhaust after one use",
+    "जो बहुत महंगे हों / Very costly",
+    "जो प्रकृति में निरंतर पुनः उपलब्ध हों / Continuously available in nature"
+   ],
+   "answer": 3,
+   "explanation": "नवीकरणीय स्रोत प्रकृति में निरंतर पुनः उपलब्ध होते हैं।\nRenewable sources are continuously available in nature."
+  },
+  {
+   "id": "C10SCI-14-008",
+   "q": "अनवीकरणीय ऊर्जा स्रोत किसे कहते हैं? / What are non-renewable energy sources?",
+   "options": [
+    "जो एक बार उपयोग में आए खत्म हो जाएँ / Exhaust after use",
+    "जो हमेशा उपलब्ध हों / Always available",
+    "जो सस्ते हों / Cheap",
+    "जो स्वच्छ हों / Clean"
+   ],
+   "answer": 0,
+   "explanation": "अनवीकरणीय स्रोत एक बार उपयोग में आए खत्म हो जाते हैं।\nNon-renewable sources exhaust after use."
+  },
+  {
+   "id": "C10SCI-14-009",
+   "q": "कैलोरी मान की इकाई क्या है? / Unit of calorific value?",
+   "options": [
+    "W/m / W/m",
+    "N/m / N/m",
+    "J/s / J/s",
+    "kJ/kg / kJ/kg"
+   ],
+   "answer": 3,
+   "explanation": "कैलोरी मान kJ/kg में मापा जाता है।\nCalorific value is measured in kJ/kg."
+  },
+  {
+   "id": "C10SCI-14-010",
+   "q": "कोयले का कैलोरी मान लगभग कितना होता है? / Approx calorific value of coal?",
+   "options": [
+    "10000-15000 kJ/kg / 10000-15000 kJ/kg",
+    "45000-50000 kJ/kg / 45000-50000 kJ/kg",
+    "25000-33000 kJ/kg / 25000-33000 kJ/kg",
+    "60000-70000 kJ/kg / 60000-70000 kJ/kg"
+   ],
+   "answer": 2,
+   "explanation": "कोयले का कैलोरी मान लगभग 25000-33000 kJ/kg होता है।\nCoal calorific value is about 25000-33000 kJ/kg."
+  },
+  {
+   "id": "C10SCI-14-011",
+   "q": "पेट्रोल का कैलोरी मान लगभग कितना होता है? / Approx calorific value of petrol?",
+   "options": [
+    "60000 kJ/kg / 60000 kJ/kg",
+    "25000 kJ/kg / 25000 kJ/kg",
+    "15000 kJ/kg / 15000 kJ/kg",
+    "45000 kJ/kg / 45000 kJ/kg"
+   ],
+   "answer": 3,
+   "explanation": "पेट्रोल का कैलोरी मान लगभग 45000 kJ/kg होता है।\nPetrol calorific value is about 45000 kJ/kg."
+  },
+  {
+   "id": "C10SCI-14-012",
+   "q": "हाइड्रोजन का कैलोरी मान लगभग कितना होता है? / Approx calorific value of hydrogen?",
+   "options": [
+    "45000 kJ/kg / 45000 kJ/kg",
+    "150000 kJ/kg / 150000 kJ/kg",
+    "25000 kJ/kg / 25000 kJ/kg",
+    "10000 kJ/kg / 10000 kJ/kg"
+   ],
+   "answer": 1,
+   "explanation": "हाइड्रोजन का कैलोरी मान लगभग 150000 kJ/kg होता है।\nHydrogen calorific value is about 150000 kJ/kg."
+  },
+  {
+   "id": "C10SCI-14-013",
+   "q": "किस ईंधन का कैलोरी मान सबसे अधिक होता है? / Which fuel has highest calorific value?",
+   "options": [
+    "कोयला / Coal",
+    "हाइड्रोजन / Hydrogen",
+    "लकड़ी / Wood",
+    "गोबर / Dung"
+   ],
+   "answer": 1,
+   "explanation": "हाइड्रोजन का कैलोरी मान सबसे अधिक होता है।\nHydrogen has highest calorific value."
+  },
+  {
+   "id": "C10SCI-14-014",
+   "q": "भारत में अधिकांश विद्युत उत्पादन किससे होता है? / Most electricity in India is produced from?",
+   "options": [
+    "पवन / Wind",
+    "कोयला / Coal",
+    "सौर / Solar",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 1,
+   "explanation": "भारत में अधिकांश विद्युत कोयला आधारित तापीय संयंत्रों से उत्पन्न होती है।\nMost electricity in India comes from coal-based thermal plants."
+  },
+  {
+   "id": "C10SCI-14-015",
+   "q": "कार्बनिक ईंधन (फॉसिल फ्यूल) किससे बनते हैं? / Fossil fuels are formed from?",
+   "options": [
+    "रासायनिक उर्वरक / Chemical fertilizers",
+    "खनिज पदार्थ / Minerals",
+    "धातुएँ / Metals",
+    "मृत जीवों के अवशेष / Remains of dead organisms"
+   ],
+   "answer": 3,
+   "explanation": "फॉसिल ईंधन मृत जीवों के अवशेषों से बनते हैं।\nFossil fuels are formed from remains of dead organisms."
+  },
+  {
+   "id": "C10SCI-14-016",
+   "q": "फॉसिल ईंधन बनने में कितना समय लगता है? / Time to form fossil fuels?",
+   "options": [
+    "कुछ दिन / Few days",
+    "लाखों वर्ष / Millions of years",
+    "कुछ महीने / Few months",
+    "कुछ वर्ष / Few years"
+   ],
+   "answer": 1,
+   "explanation": "फॉसिल ईंधन लाखों वर्षों में बनते हैं।\nFossil fuels take millions of years to form."
+  },
+  {
+   "id": "C10SCI-14-017",
+   "q": "कौन सा ईंधन नवीकरणीय नहीं है? / Which fuel is non-renewable?",
+   "options": [
+    "कोयला / Coal",
+    "जैव ईंधन / Biofuel",
+    "लकड़ी / Wood",
+    "गोबर गैस / Biogas"
+   ],
+   "answer": 0,
+   "explanation": "कोयला अनवीकरणीय है।\nCoal is non-renewable."
+  },
+  {
+   "id": "C10SCI-14-018",
+   "q": "जैव ईंधन (बायोमास) का उदाहरण कौन सा है? / Example of biomass?",
+   "options": [
+    "कोयला / Coal",
+    "लकड़ी / Wood",
+    "पेट्रोल / Petrol",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 1,
+   "explanation": "लकड़ी जैव ईंधन (बायोमास) है।\nWood is biomass."
+  },
+  {
+   "id": "C10SCI-14-019",
+   "q": "अच्छा ईंधन का ज्वलनांक कैसा होना चाहिए? / Ignition temperature of good fuel?",
+   "options": [
+    "सामान्य / Moderate",
+    "बहुत अधिक / Very high",
+    "बहुत कम / Very low",
+    "शून्य / Zero"
+   ],
+   "answer": 0,
+   "explanation": "अच्छा ईंधन का ज्वलनांक सामान्य होना चाहिए।\nGood fuel has moderate ignition temperature."
+  },
+  {
+   "id": "C10SCI-14-020",
+   "q": "अच्छा ईंधन का भंडारण कैसा होना चाहिए? / Storage of good fuel?",
+   "options": [
+    "कठिन / Difficult",
+    "आसान / Easy",
+    "असंभव / Impossible",
+    "खतरनाक / Dangerous"
+   ],
+   "answer": 1,
+   "explanation": "अच्छा ईंधन आसानी से भंडारित होना चाहिए।\nGood fuel should be easy to store."
+  },
+  {
+   "id": "C10SCI-14-021",
+   "q": "तापीय विद्युत संयंत्र में ऊर्जा रूपांतरण कैसा होता है? / Energy conversion in thermal power plant?",
+   "options": [
+    "रासायनिक → विद्युत / Chemical → electrical",
+    "विद्युत → ऊष्मीय / Electrical → thermal",
+    "यांत्रिक → ऊष्मीय / Mechanical → thermal",
+    "ऊष्मीय → यांत्रिक → विद्युत / Thermal → mechanical → electrical"
+   ],
+   "answer": 3,
+   "explanation": "तापीय संयंत्र में ऊष्मीय ऊर्जा यांत्रिक फिर विद्युत ऊर्जा में बदलती है।\nThermal plant converts thermal → mechanical → electrical energy."
+  },
+  {
+   "id": "C10SCI-14-022",
+   "q": "तापीय विद्युत संयंत्र में ईंधन का उपयोग किस रूप में होता है? / Fuel used in thermal plant as?",
+   "options": [
+    "कोयला/तेल जलाकर भाप / Coal/oil burned to make steam",
+    "सूरज की रोशनी / Sunlight",
+    "पवन / Wind",
+    "पानी का बहाव / Flowing water"
+   ],
+   "answer": 0,
+   "explanation": "तापीय संयंत्र में कोयला या तेल जलाकर भाप बनाई जाती है।\nCoal or oil is burned to make steam in thermal plant."
+  },
+  {
+   "id": "C10SCI-14-023",
+   "q": "जलविद्युत संयंत्र में ऊर्जा रूपांतरण कैसा होता है? / Energy conversion in hydro power plant?",
+   "options": [
+    "रासायनिक → विद्युत / Chemical → electrical",
+    "ऊष्मीय → विद्युत / Thermal → electrical",
+    "स्थितिज → यांत्रिक → विद्युत / Potential → mechanical → electrical",
+    "नाभिकीय → विद्युत / Nuclear → electrical"
+   ],
+   "answer": 2,
+   "explanation": "जलविद्युत संयंत्र में जल की स्थितिज ऊर्जा यांत्रिक फिर विद्युत में बदलती है।\nHydro plant converts potential → mechanical → electrical energy."
+  },
+  {
+   "id": "C10SCI-14-024",
+   "q": "जलविद्युत संयंत्र के लिए आवश्यक है? / Required for hydro power plant?",
+   "options": [
+    "सूरज / Sun",
+    "कोयला / Coal",
+    "पवन / Wind",
+    "बाँध और ऊँचाई / Dam and height"
+   ],
+   "answer": 3,
+   "explanation": "जलविद्युत संयंत्र के लिए बाँध और ऊँचाई आवश्यक है।\nHydro plant requires dam and height."
+  },
+  {
+   "id": "C10SCI-14-025",
+   "q": "जलविद्युत ऊर्जा किस प्रकार की है? / Hydro energy is what type?",
+   "options": [
+    "फॉसिल / Fossil",
+    "अनवीकरणीय / Non-renewable",
+    "नवीकरणीय / Renewable",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 2,
+   "explanation": "जलविद्युत ऊर्जा नवीकरणीय है।\nHydro energy is renewable."
+  },
+  {
+   "id": "C10SCI-14-026",
+   "q": "तापीय विद्युत संयंत्र का मुख्य दोष क्या है? / Main drawback of thermal plant?",
+   "options": [
+    "प्रदूषण / Pollution",
+    "बहुत सस्ता / Very cheap",
+    "कोई धुआं नहीं / No smoke",
+    "असीमित ईंधन / Unlimited fuel"
+   ],
+   "answer": 0,
+   "explanation": "तापीय संयंत्र प्रदूषण फैलाता है।\nThermal plant causes pollution."
+  },
+  {
+   "id": "C10SCI-14-027",
+   "q": "कोयला आधारित विद्युत संयंत्र कहाँ लगाए जाते हैं? / Where are coal-based plants set up?",
+   "options": [
+    "कोयला क्षेत्रों के पास / Near coal fields",
+    "समुद्र तट पर / At sea shore",
+    "पहाड़ों पर / On mountains",
+    "रेगिस्तान में / In desert"
+   ],
+   "answer": 0,
+   "explanation": "कोयला आधारित संयंत्र कोयला क्षेत्रों के पास लगाए जाते हैं।\nCoal-based plants are set up near coal fields."
+  },
+  {
+   "id": "C10SCI-14-028",
+   "q": "जलविद्युत संयंत्र कहाँ लगाए जाते हैं? / Where are hydro plants set up?",
+   "options": [
+    "रेगिस्तान में / In desert",
+    "नदियों/पहाड़ों पर / On rivers/mountains",
+    "शहरों में / In cities",
+    "कोयला क्षेत्रों में / In coal fields"
+   ],
+   "answer": 1,
+   "explanation": "जलविद्युत संयंत्र नदियों और पहाड़ों पर लगाए जाते हैं।\nHydro plants are set up on rivers and mountains."
+  },
+  {
+   "id": "C10SCI-14-029",
+   "q": "प्राकृतिक गैस का मुख्य घटक क्या है? / Main component of natural gas?",
+   "options": [
+    "प्रोपेन / Propane",
+    "मीथेन / Methane",
+    "ब्यूटेन / Butane",
+    "इथेन / Ethane"
+   ],
+   "answer": 1,
+   "explanation": "प्राकृतिक गैस का मुख्य घटक मीथेन है।\nMain component of natural gas is methane."
+  },
+  {
+   "id": "C10SCI-14-030",
+   "q": "CNG का पूरा नाम क्या है? / Full form of CNG?",
+   "options": [
+    "स्वच्छ प्राकृतिक गैस / Clean Natural Gas",
+    "संपीड़ित पेट्रोल गैस / Compressed Petrol Gas",
+    "सामान्य प्राकृतिक गैस / Common Natural Gas",
+    "संपीड़ित प्राकृतिक गैस / Compressed Natural Gas"
+   ],
+   "answer": 3,
+   "explanation": "CNG = Compressed Natural Gas।\nCNG stands for Compressed Natural Gas."
+  },
+  {
+   "id": "C10SCI-14-031",
+   "q": "LPG का पूरा नाम क्या है? / Full form of LPG?",
+   "options": [
+    "द्रवित प्राकृतिक गैस / Liquefied Natural Gas",
+    "द्रवित पेट्रोलियम गैस / Liquefied Petroleum Gas",
+    "हल्का पेट्रोल गैस / Light Petroleum Gas",
+    "भारी पेट्रोल गैस / Heavy Petroleum Gas"
+   ],
+   "answer": 1,
+   "explanation": "LPG = Liquefied Petroleum Gas।\nLPG stands for Liquefied Petroleum Gas."
+  },
+  {
+   "id": "C10SCI-14-032",
+   "q": "पेट्रोलियम का मुख्य घटक क्या है? / Main constituent of petroleum?",
+   "options": [
+    "हाइड्रोकार्बन / Hydrocarbons",
+    "ऑक्सीजन / Oxygen",
+    "नाइट्रोजन / Nitrogen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide"
+   ],
+   "answer": 0,
+   "explanation": "पेट्रोलियम मुख्यतः हाइड्रोकार्बन होता है।\nPetroleum mainly consists of hydrocarbons."
+  },
+  {
+   "id": "C10SCI-14-033",
+   "q": "कोयला बनने की प्रक्रिया को क्या कहते हैं? / Process of coal formation called?",
+   "options": [
+    "हाइड्रोजनीकरण / Hydrogenation",
+    "ऑक्सीकरण / Oxidation",
+    "कार्बनीकरण / Carbonisation",
+    "नाइट्रोजनीकरण / Nitrogenation"
+   ],
+   "answer": 2,
+   "explanation": "कोयला बनने की प्रक्रिया कार्बनीकरण कहलाती है।\nCoal formation process is called carbonisation."
+  },
+  {
+   "id": "C10SCI-14-034",
+   "q": "पेट्रोलियम शब्द का अर्थ क्या है? / Meaning of petroleum?",
+   "options": [
+    "मिट्टी का तेल / Soil oil",
+    "पौधों का तेल / Plant oil",
+    "जानवरों का तेल / Animal oil",
+    "चट्टान का तेल / Rock oil"
+   ],
+   "answer": 3,
+   "explanation": "पेट्रोलियम का अर्थ चट्टान का तेल है।\nPetroleum means rock oil."
+  },
+  {
+   "id": "C10SCI-14-035",
+   "q": "कोयला खनन का मुख्य तरीका कौन सा है? / Main method of coal mining?",
+   "options": [
+    "भूमिगत खनन / Underground mining",
+    "समुद्री खनन / Sea mining",
+    "वायु खनन / Air mining",
+    "सौर खनन / Solar mining"
+   ],
+   "answer": 0,
+   "explanation": "कोयला खनन मुख्यतः भूमिगत खनन द्वारा होता है।\nCoal mining is mainly underground mining."
+  },
+  {
+   "id": "C10SCI-14-036",
+   "q": "तापीय विद्युत संयंत्र में भाप किससे बनती है? / Steam in thermal plant made by?",
+   "options": [
+    "पवन से / By wind",
+    "बॉयलर में पानी गर्म करके / Heating water in boiler",
+    "सूरज से / By sun",
+    "बाँध से / By dam"
+   ],
+   "answer": 1,
+   "explanation": "तापीय संयंत्र में बॉयलर में पानी गर्म करके भाप बनाई जाती है।\nSteam is made by heating water in boiler."
+  },
+  {
+   "id": "C10SCI-14-037",
+   "q": "जलविद्युत संयंत्र में टरबाइन किससे घूमता है? / Turbine in hydro plant driven by?",
+   "options": [
+    "ईंधन / Fuel",
+    "भाप / Steam",
+    "पवन / Wind",
+    "पानी का बहाव / Flowing water"
+   ],
+   "answer": 3,
+   "explanation": "जलविद्युत संयंत्र में टरबाइन पानी के बहाव से घूमता है।\nTurbine in hydro plant is driven by flowing water."
+  },
+  {
+   "id": "C10SCI-14-038",
+   "q": "तापीय विद्युत संयंत्र में टरबाइन किससे घूमता है? / Turbine in thermal plant driven by?",
+   "options": [
+    "पानी / Water",
+    "भाप / Steam",
+    "पवन / Wind",
+    "ईंधन / Fuel"
+   ],
+   "answer": 1,
+   "explanation": "तापीय संयंत्र में टरबाइन भाप से घूमता है।\nTurbine in thermal plant is driven by steam."
+  },
+  {
+   "id": "C10SCI-14-039",
+   "q": "जलविद्युत ऊर्जा का मुख्य लाभ क्या है? / Main advantage of hydro energy?",
+   "options": [
+    "प्रदूषण नहीं / No pollution",
+    "बहुत महंगा / Very costly",
+    "ईंधन चाहिए / Needs fuel",
+    "धुआं निकलता है / Produces smoke"
+   ],
+   "answer": 0,
+   "explanation": "जलविद्युत ऊर्जा प्रदूषण रहित है।\nHydro energy is pollution-free."
+  },
+  {
+   "id": "C10SCI-14-040",
+   "q": "जलविद्युत संयंत्र का मुख्य दोष क्या है? / Main drawback of hydro plant?",
+   "options": [
+    "प्रदूषण / Pollution",
+    "बाढ़ और विस्थापन / Floods and displacement",
+    "ईंधन चाहिए / Needs fuel",
+    "धुआं / Smoke"
+   ],
+   "answer": 1,
+   "explanation": "जलविद्युत संयंत्र बाढ़ और विस्थापन का कारण बन सकता है।\nHydro plant can cause floods and displacement."
+  },
+  {
+   "id": "C10SCI-14-041",
+   "q": "पवन ऊर्जा किस प्रकार की है? / Wind energy is what type?",
+   "options": [
+    "नाभिकीय / Nuclear",
+    "अनवीकरणीय / Non-renewable",
+    "फॉसिल / Fossil",
+    "नवीकरणीय / Renewable"
+   ],
+   "answer": 3,
+   "explanation": "पवन ऊर्जा नवीकरणीय है।\nWind energy is renewable."
+  },
+  {
+   "id": "C10SCI-14-042",
+   "q": "जैव ईंधन (बायोमास) किससे बनता है? / Biomass is made from?",
+   "options": [
+    "जीवित/मृत जीवों का अपशिष्ट / Waste of living/dead organisms",
+    "खनिज तेल / Mineral oil",
+    "कोयला / Coal",
+    "परमाणु / Atoms"
+   ],
+   "answer": 0,
+   "explanation": "बायोमास जीवों के अपशिष्ट से बनता है।\nBiomass is made from organism waste."
+  },
+  {
+   "id": "C10SCI-14-043",
+   "q": "गोबर गैस का मुख्य घटक क्या है? / Main component of biogas?",
+   "options": [
+    "प्रोपेन / Propane",
+    "मीथेन / Methane",
+    "ब्यूटेन / Butane",
+    "कार्बन डाइऑक्साइड / Carbon dioxide"
+   ],
+   "answer": 1,
+   "explanation": "गोबर गैस का मुख्य घटक मीथेन है।\nMain component of biogas is methane."
+  },
+  {
+   "id": "C10SCI-14-044",
+   "q": "गोबर गैस प्लांट कहाँ लगाया जाता है? / Where is biogas plant set up?",
+   "options": [
+    "रेगिस्तान में / In desert",
+    "शहरों में / In cities",
+    "ग्रामीण क्षेत्रों में / In rural areas",
+    "पहाड़ों पर / On mountains"
+   ],
+   "answer": 2,
+   "explanation": "गोबर गैस प्लांट ग्रामीण क्षेत्रों में लगाया जाता है।\nBiogas plant is set up in rural areas."
+  },
+  {
+   "id": "C10SCI-14-045",
+   "q": "गोबर गैस प्लांट में गैस कैसे बनती है? / How is gas formed in biogas plant?",
+   "options": [
+    "अवायवीय अपघटन से / By anaerobic digestion",
+    "दहन से / By combustion",
+    "वाष्पीकरण से / By evaporation",
+    "विद्युत अपघटन से / By electrolysis"
+   ],
+   "answer": 0,
+   "explanation": "गोबर गैस अवायवीय अपघटन से बनती है।\nBiogas is formed by anaerobic digestion."
+  },
+  {
+   "id": "C10SCI-14-046",
+   "q": "गोबर गैस प्लांट में क्या निवेश होता है? / Input to biogas plant?",
+   "options": [
+    "कोयला / Coal",
+    "गोबर और जैव अपशिष्ट / Dung and bio-waste",
+    "पेट्रोल / Petrol",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 1,
+   "explanation": "गोबर गैस प्लांट में गोबर और जैव अपशिष्ट डाला जाता है।\nDung and bio-waste are input to biogas plant."
+  },
+  {
+   "id": "C10SCI-14-047",
+   "q": "गोबर गैस प्लांट का उप-उत्पाद क्या है? / By-product of biogas plant?",
+   "options": [
+    "धुआं / Smoke",
+    "स्लरी (खाद) / Slurry (manure)",
+    "राख / Ash",
+    "कार्बन मोनोऑक्साइड / Carbon monoxide"
+   ],
+   "answer": 1,
+   "explanation": "गोबर गैस प्लांट का उप-उत्पाद स्लरी (खाद) है।\nBy-product of biogas plant is slurry (manure)."
+  },
+  {
+   "id": "C10SCI-14-048",
+   "q": "गोबर गैस का उपयोग किस लिए होता है? / Use of biogas?",
+   "options": [
+    "कीटनाशक / Pesticide",
+    "वाहन ईंधन / Vehicle fuel",
+    "विस्फोटक / Explosive",
+    "खाना पकाना और रोशनी / Cooking and lighting"
+   ],
+   "answer": 3,
+   "explanation": "गोबर गैस खाना पकाने और रोशनी के लिए उपयोग होती है।\nBiogas is used for cooking and lighting."
+  },
+  {
+   "id": "C10SCI-14-049",
+   "q": "गोबर गैस एक स्वच्छ ईंधन क्यों है? / Why is biogas a clean fuel?",
+   "options": [
+    "धुआं और राख नहीं / No smoke and ash",
+    "बहुत महंगा / Very costly",
+    "कठिन भंडारण / Difficult storage",
+    "कम कैलोरी / Low calorific"
+   ],
+   "answer": 0,
+   "explanation": "गोबर गैस धुआं और राख नहीं निकालती।\nBiogas produces no smoke and ash."
+  },
+  {
+   "id": "C10SCI-14-050",
+   "q": "बायोमास ऊर्जा किस प्रकार की है? / Biomass energy is what type?",
+   "options": [
+    "नवीकरणीय / Renewable",
+    "अनवीकरणीय / Non-renewable",
+    "फॉसिल / Fossil",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 0,
+   "explanation": "बायोमास ऊर्जा नवीकरणीय है।\nBiomass energy is renewable."
+  },
+  {
+   "id": "C10SCI-14-051",
+   "q": "लकड़ी जलाने से क्या होता है? / Burning wood causes?",
+   "options": [
+    "वनों की कटाई और प्रदूषण / Deforestation and pollution",
+    "प्रदूषण नहीं / No pollution",
+    "ईंधन बढ़ता है / Fuel increases",
+    "वन बढ़ते हैं / Forests grow"
+   ],
+   "answer": 0,
+   "explanation": "लकड़ी जलाने से वनों की कटाई और प्रदूषण होता है।\nBurning wood causes deforestation and pollution."
+  },
+  {
+   "id": "C10SCI-14-052",
+   "q": "कौन सा ईंधन जैव ईंधन है? / Which is biofuel?",
+   "options": [
+    "कोयला / Coal",
+    "एथेनॉल / Ethanol",
+    "पेट्रोल / Petrol",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 1,
+   "explanation": "एथेनॉल जैव ईंधन है।\nEthanol is a biofuel."
+  },
+  {
+   "id": "C10SCI-14-053",
+   "q": "बायोगैस में कौन सा गैस नहीं होता? / Which gas is not in biogas?",
+   "options": [
+    "नाइट्रोजन / Nitrogen",
+    "मीथेन / Methane",
+    "हाइड्रोजन / Hydrogen",
+    "हाइड्रोजन सल्फाइड / Hydrogen sulphide"
+   ],
+   "answer": 0,
+   "explanation": "बायोगैस में नाइट्रोजन नहीं होता।\nNitrogen is not in biogas."
+  },
+  {
+   "id": "C10SCI-14-054",
+   "q": "गोबर गैस प्लांट का तापमान लगभग कितना होना चाहिए? / Temperature of biogas plant?",
+   "options": [
+    "100°C / 100°C",
+    "0-5°C / 0-5°C",
+    "35-40°C / 35-40°C",
+    "200°C / 200°C"
+   ],
+   "answer": 2,
+   "explanation": "गोबर गैस प्लांट का तापमान लगभग 35-40°C होना चाहिए।\nBiogas plant temperature should be about 35-40°C."
+  },
+  {
+   "id": "C10SCI-14-055",
+   "q": "पवन चक्की किस ऊर्जा से चलती है? / Windmill runs on?",
+   "options": [
+    "नाभिकीय ऊर्जा / Nuclear energy",
+    "सौर ऊर्जा / Solar energy",
+    "जल ऊर्जा / Hydro energy",
+    "पवन ऊर्जा / Wind energy"
+   ],
+   "answer": 3,
+   "explanation": "पवन चक्की पवन ऊर्जा से चलती है।\nWindmill runs on wind energy."
+  },
+  {
+   "id": "C10SCI-14-056",
+   "q": "पवन ऊर्जा किससे उत्पन्न होती है? / Wind energy arises from?",
+   "options": [
+    "सूरज के असमान तापन से / Uneven heating by sun",
+    "चंद्रमा की गुरुत्वाकर्षण / Moon's gravity",
+    "पृथ्वी के चुम्बकीय क्षेत्र / Earth's magnetic field",
+    "ज्वालामुखी / Volcano"
+   ],
+   "answer": 0,
+   "explanation": "पवन ऊर्जा सूरज के असमान तापन से उत्पन्न होती है।\nWind energy arises from uneven heating by sun."
+  },
+  {
+   "id": "C10SCI-14-057",
+   "q": "पवन ऊर्जा संयंत्र कहाँ लगाए जाते हैं? / Where are wind turbines installed?",
+   "options": [
+    "गुफाओं में / In caves",
+    "जंगलों में / In forests",
+    "शहरों के बीच / In cities",
+    "खुले/तटीय क्षेत्रों में / Open/coastal areas"
+   ],
+   "answer": 3,
+   "explanation": "पवन टरबाइन खुले और तटीय क्षेत्रों में लगाए जाते हैं।\nWind turbines are installed in open/coastal areas."
+  },
+  {
+   "id": "C10SCI-14-058",
+   "q": "पवन ऊर्जा का मुख्य दोष क्या है? / Main drawback of wind energy?",
+   "options": [
+    "धुआं / Smoke",
+    "प्रदूषण / Pollution",
+    "बहुत महंगा / Very costly",
+    "अनियमित उपलब्धता / Irregular availability"
+   ],
+   "answer": 3,
+   "explanation": "पवन ऊर्जा अनियमित उपलब्ध होती है।\nWind energy availability is irregular."
+  },
+  {
+   "id": "C10SCI-14-059",
+   "q": "पवन ऊर्जा का उपयोग किस लिए होता है? / Use of wind energy?",
+   "options": [
+    "विद्युत उत्पादन / Electricity generation",
+    "खाना पकाना / Cooking",
+    "ईंधन / Fuel",
+    "पेंट / Paint"
+   ],
+   "answer": 0,
+   "explanation": "पवन ऊर्जा विद्युत उत्पादन के लिए उपयोग होती है।\nWind energy is used for electricity generation."
+  },
+  {
+   "id": "C10SCI-14-060",
+   "q": "टरबाइन किस ऊर्जा से घूमता है पवन संयंत्र में? / Turbine in wind plant driven by?",
+   "options": [
+    "पानी / Water",
+    "भाप / Steam",
+    "पवन / Wind",
+    "ईंधन / Fuel"
+   ],
+   "answer": 2,
+   "explanation": "पवन संयंत्र में टरबाइन पवन से घूमता है।\nTurbine in wind plant is driven by wind."
+  },
+  {
+   "id": "C10SCI-14-061",
+   "q": "पवन ऊर्जा का लाभ क्या है? / Advantage of wind energy?",
+   "options": [
+    "स्वच्छ और नवीकरणीय / Clean and renewable",
+    "प्रदूषण / Pollution",
+    "अनवीकरणीय / Non-renewable",
+    "महंगा / Costly"
+   ],
+   "answer": 0,
+   "explanation": "पवन ऊर्जा स्वच्छ और नवीकरणीय है।\nWind energy is clean and renewable."
+  },
+  {
+   "id": "C10SCI-14-062",
+   "q": "सौर ऊर्जा किससे उत्पन्न होती है? / Solar energy originates from?",
+   "options": [
+    "पृथ्वी / Earth",
+    "चंद्रमा / Moon",
+    "सूर्य / Sun",
+    "ज्वालामुखी / Volcano"
+   ],
+   "answer": 2,
+   "explanation": "सौर ऊर्जा सूर्य से उत्पन्न होती है।\nSolar energy originates from sun."
+  },
+  {
+   "id": "C10SCI-14-063",
+   "q": "सौर सेल किससे बनता है? / Solar cell made of?",
+   "options": [
+    "ताँबा / Copper",
+    "सिलिकॉन / Silicon",
+    "लोहा / Iron",
+    "एल्यूमिनियम / Aluminium"
+   ],
+   "answer": 1,
+   "explanation": "सौर सेल सिलिकॉन से बनता है।\nSolar cell is made of silicon."
+  },
+  {
+   "id": "C10SCI-14-064",
+   "q": "सौर सेल क्या रूपांतरण करता है? / Solar cell converts?",
+   "options": [
+    "रासायनिक → विद्युत / Chemical → electrical",
+    "ऊष्मीय → यांत्रिक / Thermal → mechanical",
+    "सौर → विद्युत / Solar → electrical",
+    "यांत्रिक → विद्युत / Mechanical → electrical"
+   ],
+   "answer": 2,
+   "explanation": "सौर सेल सौर ऊर्जा को विद्युत ऊर्जा में बदलता है।\nSolar cell converts solar to electrical energy."
+  },
+  {
+   "id": "C10SCI-14-065",
+   "q": "सौर पैनल क्या है? / What is solar panel?",
+   "options": [
+    "सौर सेलों का समूह / Array of solar cells",
+    "एक लेंस / A lens",
+    "एक दर्पण / A mirror",
+    "एक बैटरी / A battery"
+   ],
+   "answer": 0,
+   "explanation": "सौर पैनल सौर सेलों का समूह है।\nSolar panel is an array of solar cells."
+  },
+  {
+   "id": "C10SCI-14-066",
+   "q": "सौर कुकर का सिद्धांत क्या है? / Principle of solar cooker?",
+   "options": [
+    "ईंधन से गर्मी / Heat from fuel",
+    "पवन से गर्मी / Heat from wind",
+    "जल से गर्मी / Heat from water",
+    "सूरज की ऊष्मा को केंद्रित करना / Concentrating sun's heat"
+   ],
+   "answer": 3,
+   "explanation": "सौर कुकर सूरज की ऊष्मा को केंद्रित करता है।\nSolar cooker concentrates sun's heat."
+  },
+  {
+   "id": "C10SCI-14-067",
+   "q": "सौर कुकर में काला पृष्ठभूमि क्यों होता है? / Why black surface in solar cooker?",
+   "options": [
+    "रोशनी बढ़ाने / Increase light",
+    "कम ऊष्मा अवशोषण / Less heat absorption",
+    "अधिक ऊष्मा अवशोषण / More heat absorption",
+    "ठंडा रखने / To cool"
+   ],
+   "answer": 2,
+   "explanation": "काला पृष्ठभूमि अधिक ऊष्मा अवशोषित करता है।\nBlack surface absorbs more heat."
+  },
+  {
+   "id": "C10SCI-14-068",
+   "q": "सौर कुकर में काँच का ढक्कन क्यों होता है? / Why glass lid in solar cooker?",
+   "options": [
+    "ऊष्मा को बंद रखने / To trap heat",
+    "ठंडा करने / To cool",
+    "रोशनी बढ़ाने / Increase light",
+    "धुआं निकालने / Remove smoke"
+   ],
+   "answer": 0,
+   "explanation": "काँच का ढक्कन ऊष्मा को बंद रखता है।\nGlass lid traps heat."
+  },
+  {
+   "id": "C10SCI-14-069",
+   "q": "सौर ऊर्जा किस प्रकार की है? / Solar energy is what type?",
+   "options": [
+    "नवीकरणीय / Renewable",
+    "अनवीकरणीय / Non-renewable",
+    "फॉसिल / Fossil",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 0,
+   "explanation": "सौर ऊर्जा नवीकरणीय है।\nSolar energy is renewable."
+  },
+  {
+   "id": "C10SCI-14-070",
+   "q": "सौर ऊर्जा का मुख्य दोष क्या है? / Main drawback of solar energy?",
+   "options": [
+    "धुआं / Smoke",
+    "प्रदूषण / Pollution",
+    "रात में उपलब्ध नहीं / Not available at night",
+    "ईंधन चाहिए / Needs fuel"
+   ],
+   "answer": 2,
+   "explanation": "सौर ऊर्जा रात में उपलब्ध नहीं होती।\nSolar energy is not available at night."
+  },
+  {
+   "id": "C10SCI-14-071",
+   "q": "सौर ऊर्जा का उपयोग किस लिए होता है? / Use of solar energy?",
+   "options": [
+    "विस्फोटक / Explosive",
+    "ईंधन / Fuel",
+    "विद्युत, गर्मी, खाना पकाना / Electricity, heat, cooking",
+    "कीटनाशक / Pesticide"
+   ],
+   "answer": 2,
+   "explanation": "सौर ऊर्जा विद्युत, गर्मी और खाना पकाने में उपयोग होती है।\nSolar energy is used for electricity, heat and cooking."
+  },
+  {
+   "id": "C10SCI-14-072",
+   "q": "सौर जल तापक का उपयोग किस लिए होता है? / Use of solar water heater?",
+   "options": [
+    "पानी जमाने / Freezing water",
+    "पानी ठंडा करने / Cooling water",
+    "पानी शुद्ध करने / Purifying water",
+    "पानी गर्म करने / Heating water"
+   ],
+   "answer": 3,
+   "explanation": "सौर जल तापक पानी गर्म करने के लिए उपयोग होता है।\nSolar water heater is used for heating water."
+  },
+  {
+   "id": "C10SCI-14-073",
+   "q": "सौर ऊर्जा सबसे अधिक कहाँ मिलती है? / Where is solar energy most available?",
+   "options": [
+    "जंगलों में / In forests",
+    "गुफाओं में / In caves",
+    "रेगिस्तान/सूर्यप्रधान क्षेत्र / Desert/sunny regions",
+    "समुद्र के तल में / On seabed"
+   ],
+   "answer": 2,
+   "explanation": "सौर ऊर्जा रेगिस्तान और सूर्यप्रधान क्षेत्रों में अधिक मिलती है।\nSolar energy is most available in deserts and sunny regions."
+  },
+  {
+   "id": "C10SCI-14-074",
+   "q": "सौर सेल की दक्षता लगभग कितनी होती है? / Efficiency of solar cell?",
+   "options": [
+    "5-10% / 5-10%",
+    "90-100% / 90-100%",
+    "50-60% / 50-60%",
+    "15-20% / 15-20%"
+   ],
+   "answer": 3,
+   "explanation": "सौर सेल की दक्षता लगभग 15-20% होती है।\nSolar cell efficiency is about 15-20%."
+  },
+  {
+   "id": "C10SCI-14-075",
+   "q": "सौर ऊर्जा से विद्युत उत्पादन किस यंत्र से होता है? / Device for solar electricity?",
+   "options": [
+    "बॉयलर / Boiler",
+    "टरबाइन / Turbine",
+    "सौर सेल/पैनल / Solar cell/panel",
+    "जनित्र / Generator"
+   ],
+   "answer": 2,
+   "explanation": "सौर ऊर्जा से विद्युत सौर सेल/पैनल से उत्पन्न होती है।\nSolar electricity is produced by solar cell/panel."
+  },
+  {
+   "id": "C10SCI-14-076",
+   "q": "सौर कुकर का उपयोग कब नहीं होता? / When is solar cooker not used?",
+   "options": [
+    "रात/बादल में / At night/cloudy",
+    "दोपहर में / At noon",
+    "गर्मी में / In summer",
+    "सर्दी में / In winter"
+   ],
+   "answer": 0,
+   "explanation": "सौर कुकर रात या बादल में नहीं उपयोग होता।\nSolar cooker is not used at night or cloudy weather."
+  },
+  {
+   "id": "C10SCI-14-077",
+   "q": "सौर ऊर्जा का प्रमुख लाभ क्या है? / Main advantage of solar energy?",
+   "options": [
+    "ईंधन चाहिए / Needs fuel",
+    "प्रदूषण / Pollution",
+    "स्वच्छ और नि:शुल्क / Clean and free",
+    "धुआं / Smoke"
+   ],
+   "answer": 2,
+   "explanation": "सौर ऊर्जा स्वच्छ और नि:शुल्क है।\nSolar energy is clean and free."
+  },
+  {
+   "id": "C10SCI-14-078",
+   "q": "पवन और सौर ऊर्जा का सामान्य गुण क्या है? / Common feature of wind and solar?",
+   "options": [
+    "दोनों फॉसिल / Both fossil",
+    "दोनों नवीकरणीय / Both renewable",
+    "दोनों प्रदूषक / Both polluting",
+    "दोनों ईंधन / Both fuel"
+   ],
+   "answer": 1,
+   "explanation": "पवन और सौर ऊर्जा दोनों नवीकरणीय हैं।\nBoth wind and solar energy are renewable."
+  },
+  {
+   "id": "C10SCI-14-079",
+   "q": "समुद्री ऊर्जा किस प्रकार की है? / Sea energy is what type?",
+   "options": [
+    "फॉसिल / Fossil",
+    "अनवीकरणीय / Non-renewable",
+    "नवीकरणीय / Renewable",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 2,
+   "explanation": "समुद्री ऊर्जा नवीकरणीय है।\nSea energy is renewable."
+  },
+  {
+   "id": "C10SCI-14-080",
+   "q": "ज्वारभाटा (tidal) ऊर्जा किससे उत्पन्न होती है? / Tidal energy arises from?",
+   "options": [
+    "सूरज / Sun heat",
+    "पवन / Wind",
+    "चंद्रमा/सूर्य का गुरुत्वाकर्षण / Moon/sun gravity",
+    "ज्वालामुखी / Volcano"
+   ],
+   "answer": 2,
+   "explanation": "ज्वारभाटा ऊर्जा चंद्रमा और सूर्य के गुरुत्वाकर्षण से उत्पन्न होती है।\nTidal energy arises from moon/sun gravity."
+  },
+  {
+   "id": "C10SCI-14-081",
+   "q": "लहर (wave) ऊर्जा किससे उत्पन्न होती है? / Wave energy arises from?",
+   "options": [
+    "पृथ्वी / Earth",
+    "सूरज / Sun",
+    "चंद्रमा / Moon",
+    "पवन / Wind"
+   ],
+   "answer": 3,
+   "explanation": "लहर ऊर्जा पवन से उत्पन्न होती है।\nWave energy arises from wind."
+  },
+  {
+   "id": "C10SCI-14-082",
+   "q": "OTEC का पूरा नाम क्या है? / Full form of OTEC?",
+   "options": [
+    "समुद्री तापीय ऊर्जा रूपांतरण / Ocean Thermal Energy Conversion",
+    "समुद्री ज्वार ऊर्जा रूपांतरण / Ocean Tidal Energy Conversion",
+    "समुद्री लहर ऊर्जा रूपांतरण / Ocean Wave Energy Conversion",
+    "समुद्री नमक ऊर्जा रूपांतरण / Ocean Salt Energy Conversion"
+   ],
+   "answer": 0,
+   "explanation": "OTEC = Ocean Thermal Energy Conversion।\nOTEC stands for Ocean Thermal Energy Conversion."
+  },
+  {
+   "id": "C10SCI-14-083",
+   "q": "OTEC संयंत्र में क्या उपयोग होता है? / Working fluid in OTEC?",
+   "options": [
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "अस्थिर द्रव जैसे अमोनिया / Volatile liquid like ammonia",
+    "पानी / Water"
+   ],
+   "answer": 2,
+   "explanation": "OTEC में अस्थिर द्रव जैसे अमोनिया उपयोग होता है।\nOTEC uses volatile liquid like ammonia."
+  },
+  {
+   "id": "C10SCI-14-084",
+   "q": "भू-तापीय ऊर्जा किससे उत्पन्न होती है? / Geothermal energy arises from?",
+   "options": [
+    "पृथ्वी के अंदर की गर्मी / Earth's internal heat",
+    "सूरज / Sun",
+    "पवन / Wind",
+    "चंद्रमा / Moon"
+   ],
+   "answer": 0,
+   "explanation": "भू-तापीय ऊर्जा पृथ्वी के अंदर की गर्मी से उत्पन्न होती है।\nGeothermal energy arises from earth's internal heat."
+  },
+  {
+   "id": "C10SCI-14-085",
+   "q": "भू-तापीय ऊर्जा किस प्रकार की है? / Geothermal energy is what type?",
+   "options": [
+    "फॉसिल / Fossil",
+    "अनवीकरणीय / Non-renewable",
+    "नवीकरणीय / Renewable",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 2,
+   "explanation": "भू-तापीय ऊर्जा नवीकरणीय है।\nGeothermal energy is renewable."
+  },
+  {
+   "id": "C10SCI-14-086",
+   "q": "भू-तापीय ऊर्जा कहाँ मिलती है? / Where is geothermal energy found?",
+   "options": [
+    "बर्फीले क्षेत्र / Icy regions",
+    "रेगिस्तान / Desert",
+    "जंगल / Forest",
+    "ज्वालामुखी/गर्म झरने क्षेत्र / Volcanic/hot spring areas"
+   ],
+   "answer": 3,
+   "explanation": "भू-तापीय ऊर्जा ज्वालामुखी और गर्म झरने वाले क्षेत्रों में मिलती है।\nGeothermal energy is found in volcanic/hot spring areas."
+  },
+  {
+   "id": "C10SCI-14-087",
+   "q": "भू-तापीय ऊर्जा का उपयोग किस लिए होता है? / Use of geothermal energy?",
+   "options": [
+    "विस्फोटक / Explosive",
+    "ईंधन / Fuel",
+    "खाना पकाना / Cooking",
+    "विद्युत और गर्मी / Electricity and heat"
+   ],
+   "answer": 3,
+   "explanation": "भू-तापीय ऊर्जा विद्युत और गर्मी के लिए उपयोग होती है।\nGeothermal energy is used for electricity and heat."
+  },
+  {
+   "id": "C10SCI-14-088",
+   "q": "नाभिकीय ऊर्जा किससे उत्पन्न होती है? / Nuclear energy arises from?",
+   "options": [
+    "न्यूट्रॉन / Neutron",
+    "इलेक्ट्रॉन / Electron",
+    "प्रोटॉन / Proton",
+    "परमाणु नाभिक / Atomic nucleus"
+   ],
+   "answer": 3,
+   "explanation": "नाभिकीय ऊर्जा परमाणु नाभिक से उत्पन्न होती है।\nNuclear energy arises from atomic nucleus."
+  },
+  {
+   "id": "C10SCI-14-089",
+   "q": "नाभिकीय विखंडन (fission) क्या है? / What is nuclear fission?",
+   "options": [
+    "हल्के नाभिक जुड़ना / Light nuclei fuse",
+    "भारी नाभिक टूटना / Heavy nucleus splits",
+    "इलेक्ट्रॉन निकलना / Electron emission",
+    "प्रोटॉन निकलना / Proton emission"
+   ],
+   "answer": 1,
+   "explanation": "नाभिकीय विखंडन में भारी नाभिक टूटता है।\nIn nuclear fission heavy nucleus splits."
+  },
+  {
+   "id": "C10SCI-14-090",
+   "q": "नाभिकीय संलयन (fusion) क्या है? / What is nuclear fusion?",
+   "options": [
+    "भारी नाभिक टूटना / Heavy nucleus splits",
+    "हल्के नाभिक जुड़ना / Light nuclei fuse",
+    "इलेक्ट्रॉन निकलना / Electron emission",
+    "प्रोटॉन निकलना / Proton emission"
+   ],
+   "answer": 1,
+   "explanation": "नाभिकीय संलयन में हल्के नाभिक जुड़ते हैं।\nIn nuclear fusion light nuclei fuse."
+  },
+  {
+   "id": "C10SCI-14-091",
+   "q": "सूर्य में ऊर्जा किस प्रक्रिया से उत्पन्न होती है? / Energy in sun produced by?",
+   "options": [
+    "नाभिकीय संलयन / Nuclear fusion",
+    "नाभिकीय विखंडन / Nuclear fission",
+    "दहन / Combustion",
+    "अपघटन / Decomposition"
+   ],
+   "answer": 0,
+   "explanation": "सूर्य में ऊर्जा नाभिकीय संलयन से उत्पन्न होती है।\nEnergy in sun is produced by nuclear fusion."
+  },
+  {
+   "id": "C10SCI-14-092",
+   "q": "नाभिकीय ऊर्जा किस प्रकार की है? / Nuclear energy is what type?",
+   "options": [
+    "अनवीकरणीय / Non-renewable",
+    "नवीकरणीय / Renewable",
+    "फॉसिल / Fossil",
+    "जैव / Bio"
+   ],
+   "answer": 0,
+   "explanation": "नाभिकीय ऊर्जा अनवीकरणीय है।\nNuclear energy is non-renewable."
+  },
+  {
+   "id": "C10SCI-14-093",
+   "q": "नाभिकीय विद्युत संयंत्र में ईंधन क्या होता है? / Fuel in nuclear plant?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "यूरेनियम / Uranium",
+    "गोबर / Dung"
+   ],
+   "answer": 2,
+   "explanation": "नाभिकीय संयंत्र में ईंधन यूरेनियम होता है।\nFuel in nuclear plant is uranium."
+  },
+  {
+   "id": "C10SCI-14-094",
+   "q": "नाभिकीय ऊर्जा का मुख्य दोष क्या है? / Main drawback of nuclear energy?",
+   "options": [
+    "प्रदूषण नहीं / No pollution",
+    "धुआं / Smoke",
+    "रेडियोधर्मी अपशिष्ट / Radioactive waste",
+    "सस्ता / Cheap"
+   ],
+   "answer": 2,
+   "explanation": "नाभिकीय ऊर्जा रेडियोधर्मी अपशिष्ट उत्पन्न करती है।\nNuclear energy produces radioactive waste."
+  },
+  {
+   "id": "C10SCI-14-095",
+   "q": "नाभिकीय ऊर्जा का लाभ क्या है? / Advantage of nuclear energy?",
+   "options": [
+    "ईंधन बहुत / Much fuel",
+    "प्रदूषण बहुत / Much pollution",
+    "अधिक ऊर्जा और कम ईंधन / More energy, less fuel",
+    "धुआं बहुत / Much smoke"
+   ],
+   "answer": 2,
+   "explanation": "नाभिकीय ऊर्जा अधिक ऊर्जा और कम ईंधन देती है।\nNuclear energy gives more energy with less fuel."
+  },
+  {
+   "id": "C10SCI-14-096",
+   "q": "नाभिकीय विखंडन में क्या नियंत्रित किया जाता है? / What is controlled in fission?",
+   "options": [
+    "श्रृंखला अभिक्रिया / Chain reaction",
+    "दहन / Combustion",
+    "विद्युत धारा / Electric current",
+    "चुम्बकीय क्षेत्र / Magnetic field"
+   ],
+   "answer": 0,
+   "explanation": "नाभिकीय विखंडन में श्रृंखला अभिक्रिया नियंत्रित की जाती है।\nChain reaction is controlled in fission."
+  },
+  {
+   "id": "C10SCI-14-097",
+   "q": "नाभिकीय ऊर्जा संयंत्र में नियंत्रण छड़ (control rods) का उपयोग क्या है? / Use of control rods?",
+   "options": [
+    "श्रृंखला अभिक्रिया नियंत्रित करना / Control chain reaction",
+    "ईंधन बढ़ाना / Increase fuel",
+    "गर्मी बढ़ाना / Increase heat",
+    "दबाव बढ़ाना / Increase pressure"
+   ],
+   "answer": 0,
+   "explanation": "नियंत्रण छड़ श्रृंखला अभिक्रिया नियंत्रित करती हैं।\nControl rods control chain reaction."
+  },
+  {
+   "id": "C10SCI-14-098",
+   "q": "पर्यावरण प्रदूषण का मुख्य कारण क्या है? / Main cause of environmental pollution?",
+   "options": [
+    "सौर ऊर्जा / Solar energy",
+    "फॉसिल ईंधन का दहन / Burning fossil fuels",
+    "पवन ऊर्जा / Wind energy",
+    "जल ऊर्जा / Hydro energy"
+   ],
+   "answer": 1,
+   "explanation": "फॉसिल ईंधन का दहन प्रदूषण का मुख्य कारण है।\nBurning fossil fuels is main cause of pollution."
+  },
+  {
+   "id": "C10SCI-14-099",
+   "q": "ग्रीनहाउस गैस कौन सा है? / Which is greenhouse gas?",
+   "options": [
+    "H2 / H2",
+    "O2 / O2",
+    "N2 / N2",
+    "CO2 / CO2"
+   ],
+   "answer": 3,
+   "explanation": "CO2 ग्रीनहाउस गैस है।\nCO2 is a greenhouse gas."
+  },
+  {
+   "id": "C10SCI-14-100",
+   "q": "ग्लोबल वार्मिंग का कारण क्या है? / Cause of global warming?",
+   "options": [
+    "हाइड्रोजन वृद्धि / Increase in hydrogen",
+    "ऑक्सीजन वृद्धि / Increase in oxygen",
+    "नाइट्रोजन वृद्धि / Increase in nitrogen",
+    "ग्रीनहाउस गैस वृद्धि / Increase in greenhouse gases"
+   ],
+   "answer": 3,
+   "explanation": "ग्रीनहाउस गैस वृद्धि ग्लोबल वार्मिंग का कारण है।\nIncrease in greenhouse gases causes global warming."
+  },
+  {
+   "id": "C10SCI-14-101",
+   "q": "अम्लीय वर्षा का कारण क्या है? / Cause of acid rain?",
+   "options": [
+    "CO2 / CO2",
+    "O2 / O2",
+    "N2 / N2",
+    "SO2 और NOx / SO2 and NOx"
+   ],
+   "answer": 3,
+   "explanation": "SO2 और NOx अम्लीय वर्षा का कारण हैं।\nSO2 and NOx cause acid rain."
+  },
+  {
+   "id": "C10SCI-14-102",
+   "q": "ओजोन परत को नुकसान किससे होता है? / Ozone depletion caused by?",
+   "options": [
+    "O2 / O2",
+    "CFC / CFC",
+    "N2 / N2",
+    "CO2 / CO2"
+   ],
+   "answer": 1,
+   "explanation": "CFC ओजोन परत को नुकसान पहुँचाता है।\nCFC damages ozone layer."
+  },
+  {
+   "id": "C10SCI-14-103",
+   "q": "सतत विकास (sustainable development) क्या है? / What is sustainable development?",
+   "options": [
+    "भविष्य की जरूरतें पूरी करते हुए वर्तमान विकास / Development meeting present needs without compromising future",
+    "केवल वर्तमान विकास / Only present development",
+    "केवल भविष्य विकास / Only future development",
+    "कोई विकास नहीं / No development"
+   ],
+   "answer": 0,
+   "explanation": "सतत विकास वर्तमान जरूरतें पूरी करता है बिना भविष्य को खतरे में डाले।\nSustainable development meets present needs without compromising future."
+  },
+  {
+   "id": "C10SCI-14-104",
+   "q": "ऊर्जा संरक्षण का अर्थ क्या है? / Meaning of energy conservation?",
+   "options": [
+    "ऊर्जा बढ़ाना / Increasing energy",
+    "ऊर्जा का अपव्यय रोकना / Preventing energy waste",
+    "ऊर्जा नष्ट करना / Destroying energy",
+    "ऊर्जा जलाना / Burning energy"
+   ],
+   "answer": 1,
+   "explanation": "ऊर्जा संरक्षण ऊर्जा का अपव्यय रोकना है।\nEnergy conservation means preventing energy waste."
+  },
+  {
+   "id": "C10SCI-14-105",
+   "q": "BSEB शैली: ऊर्जा का SI मात्रक क्या है? / SI unit of energy?",
+   "options": [
+    "पास्कल / Pascal",
+    "वाट / Watt",
+    "न्यूटन / Newton",
+    "जूल / Joule"
+   ],
+   "answer": 3,
+   "explanation": "ऊर्जा का SI मात्रक जूल है।\nSI unit of energy is joule."
+  },
+  {
+   "id": "C10SCI-14-106",
+   "q": "BSEB शैली: शक्ति का SI मात्रक क्या है? / SI unit of power?",
+   "options": [
+    "जूल / Joule",
+    "वाट / Watt",
+    "न्यूटन / Newton",
+    "वोल्ट / Volt"
+   ],
+   "answer": 1,
+   "explanation": "शक्ति का SI मात्रक वाट है।\nSI unit of power is watt."
+  },
+  {
+   "id": "C10SCI-14-107",
+   "q": "BSEB शैली: एक हॉर्स पावर कितना वाट होता है? / 1 HP in watts?",
+   "options": [
+    "250 W / 250 W",
+    "1000 W / 1000 W",
+    "500 W / 500 W",
+    "746 W / 746 W"
+   ],
+   "answer": 3,
+   "explanation": "1 हॉर्स पावर = 746 वाट।\n1 horsepower = 746 watts."
+  },
+  {
+   "id": "C10SCI-14-108",
+   "q": "BSEB शैली: किलोवाट-घंटा (kWh) किसका मात्रक है? / kWh is unit of?",
+   "options": [
+    "शक्ति / Power",
+    "ऊर्जा / Energy",
+    "बल / Force",
+    "दाब / Pressure"
+   ],
+   "answer": 1,
+   "explanation": "kWh ऊर्जा का मात्रक है।\nkWh is unit of energy."
+  },
+  {
+   "id": "C10SCI-14-109",
+   "q": "BSEB शैली: 1 kWh बराबर कितना जूल है? / 1 kWh in joules?",
+   "options": [
+    "3.6×10^4 J / 3.6×10^4 J",
+    "3.6×10^3 J / 3.6×10^3 J",
+    "3.6×10^9 J / 3.6×10^9 J",
+    "3.6×10^6 J / 3.6×10^6 J"
+   ],
+   "answer": 3,
+   "explanation": "1 kWh = 3.6×10^6 जूल।\n1 kWh = 3.6×10^6 joules."
+  },
+  {
+   "id": "C10SCI-14-110",
+   "q": "BSEB शैली: आइंस्टीन का द्रव्यमान-ऊर्जा समीकरण क्या है? / Einstein mass-energy equation?",
+   "options": [
+    "E = 1/2 mv^2 / E = 1/2 mv^2",
+    "E = mgh / E = mgh",
+    "E = mc^2 / E = mc^2",
+    "E = qV / E = qV"
+   ],
+   "answer": 2,
+   "explanation": "आइंस्टीन का समीकरण E = mc^2 है।\nEinstein's equation is E = mc^2."
+  },
+  {
+   "id": "C10SCI-14-111",
+   "q": "BSEB शैली: फोटोवोल्टिक प्रभाव किससे संबंधित है? / Photovoltaic effect related to?",
+   "options": [
+    "बॉयलर / Boiler",
+    "पवन चक्की / Windmill",
+    "सौर सेल / Solar cell",
+    "टरबाइन / Turbine"
+   ],
+   "answer": 2,
+   "explanation": "फोटोवोल्टिक प्रभाव सौर सेल से संबंधित है।\nPhotovoltaic effect is related to solar cell."
+  },
+  {
+   "id": "C10SCI-14-112",
+   "q": "BSEB शैली: जैव गैस में कौन सा गैस सबसे अधिक होता है? / Most abundant gas in biogas?",
+   "options": [
+    "नाइट्रोजन / Nitrogen",
+    "कार्बन डाइऑक्साइड / Carbon dioxide",
+    "हाइड्रोजन / Hydrogen",
+    "मीथेन / Methane"
+   ],
+   "answer": 3,
+   "explanation": "जैव गैस में मीथेन सबसे अधिक होता है।\nMethane is most abundant in biogas."
+  },
+  {
+   "id": "C10SCI-14-113",
+   "q": "BSEB शैली: तापीय विद्युत संयंत्र में ऊर्जा रूपांतरण क्रम क्या है? / Energy conversion order in thermal plant?",
+   "options": [
+    "ऊष्मीय→यांत्रिक→विद्युत / Thermal→mechanical→electrical",
+    "विद्युत→ऊष्मीय→यांत्रिक / Electrical→thermal→mechanical",
+    "यांत्रिक→ऊष्मीय→विद्युत / Mechanical→thermal→electrical",
+    "रासायनिक→ऊष्मीय→विद्युत / Chemical→thermal→electrical"
+   ],
+   "answer": 0,
+   "explanation": "तापीय संयंत्र में ऊष्मीय→यांत्रिक→विद्युत रूपांतरण होता है।\nThermal plant: thermal→mechanical→electrical conversion."
+  },
+  {
+   "id": "C10SCI-14-114",
+   "q": "BSEB शैली: जलविद्युत संयंत्र में ऊर्जा रूपांतरण क्रम क्या है? / Energy conversion order in hydro plant?",
+   "options": [
+    "ऊष्मीय→यांत्रिक→विद्युत / Thermal→mechanical→electrical",
+    "स्थितिज→यांत्रिक→विद्युत / Potential→mechanical→electrical",
+    "रासायनिक→यांत्रिक→विद्युत / Chemical→mechanical→electrical",
+    "नाभिकीय→यांत्रिक→विद्युत / Nuclear→mechanical→electrical"
+   ],
+   "answer": 1,
+   "explanation": "जलविद्युत संयंत्र में स्थितिज→यांत्रिक→विद्युत रूपांतरण होता है।\nHydro plant: potential→mechanical→electrical conversion."
+  },
+  {
+   "id": "C10SCI-14-115",
+   "q": "BSEB शैली: नाभिकीय संयंत्र में ऊर्जा रूपांतरण क्रम क्या है? / Energy conversion in nuclear plant?",
+   "options": [
+    "नाभिकीय→ऊष्मीय→यांत्रिक→विद्युत / Nuclear→thermal→mechanical→electrical",
+    "विद्युत→नाभिकीय / Electrical→nuclear",
+    "यांत्रिक→नाभिकीय / Mechanical→nuclear",
+    "रासायनिक→नाभिकीय / Chemical→nuclear"
+   ],
+   "answer": 0,
+   "explanation": "नाभिकीय संयंत्र में नाभिकीय→ऊष्मीय→यांत्रिक→विद्युत रूपांतरण होता है।\nNuclear plant: nuclear→thermal→mechanical→electrical conversion."
+  },
+  {
+   "id": "C10SCI-14-116",
+   "q": "BSEB शैली: फॉसिल ईंधन का मुख्य दोष क्या है? / Main drawback of fossil fuels?",
+   "options": [
+    "सस्ता / Cheap",
+    "प्रदूषण और अनवीकरणीय / Pollution and non-renewable",
+    "स्वच्छ / Clean",
+    "नवीकरणीय / Renewable"
+   ],
+   "answer": 1,
+   "explanation": "फॉसिल ईंधन प्रदूषण फैलाते और अनवीकरणीय हैं।\nFossil fuels cause pollution and are non-renewable."
+  },
+  {
+   "id": "C10SCI-14-117",
+   "q": "BSEB शैली: नवीकरणीय ऊर्जा स्रोतों का उदाहरण कौन सा है? / Example of renewable source?",
+   "options": [
+    "प्राकृतिक गैस / Natural gas",
+    "कोयला / Coal",
+    "पेट्रोलियम / Petroleum",
+    "सौर ऊर्जा / Solar energy"
+   ],
+   "answer": 3,
+   "explanation": "सौर ऊर्जा नवीकरणीय स्रोत है।\nSolar energy is renewable source."
+  },
+  {
+   "id": "C10SCI-14-118",
+   "q": "BSEB शैली: अनवीकरणीय ऊर्जा स्रोतों का उदाहरण कौन सा है? / Example of non-renewable source?",
+   "options": [
+    "जल / Hydro",
+    "सौर / Solar",
+    "पवन / Wind",
+    "कोयला / Coal"
+   ],
+   "answer": 3,
+   "explanation": "कोयला अनवीकरणीय स्रोत है।\nCoal is non-renewable source."
+  },
+  {
+   "id": "C10SCI-14-119",
+   "q": "BSEB शैली: ऊर्जा संरक्षण के लिए क्या करें? / For energy conservation?",
+   "options": [
+    "अपव्यय / Waste",
+    "अधिक उपयोग / More use",
+    "अनावश्यक उपकरण बंद करें / Switch off unnecessary devices",
+    "जलाना / Burning"
+   ],
+   "answer": 2,
+   "explanation": "ऊर्जा संरक्षण के लिए अनावश्यक उपकरण बंद करें।\nSwitch off unnecessary devices for energy conservation."
+  },
+  {
+   "id": "C10SCI-14-120",
+   "q": "BSEB शैली: भारत का सबसे बड़ा जलविद्युत संयंत्र कहाँ है? / Largest hydro plant in India?",
+   "options": [
+    "ताजमहल / Taj Mahal",
+    "भाखड़ा नांगल / Bhakra Nangal",
+    "गेटवे ऑफ इंडिया / Gateway of India",
+    "रेड फोर्ट / Red Fort"
+   ],
+   "answer": 1,
+   "explanation": "भारत का सबसे बड़ा जलविद्युत संयंत्र भाखड़ा नांगल है।\nIndia's largest hydro plant is Bhakra Nangal."
+  },
+  {
+   "id": "C10SCI-14-121",
+   "q": "BSEB शैली: भारत का सबसे बड़ा तापीय विद्युत संयंत्र कहाँ है? / Largest thermal plant in India?",
+   "options": [
+    "रेड फोर्ट / Red Fort",
+    "ताजमहल / Taj Mahal",
+    "गेटवे ऑफ इंडिया / Gateway of India",
+    "विंध्याचल / Vindhyachal"
+   ],
+   "answer": 3,
+   "explanation": "भारत का सबसे बड़ा तापीय विद्युत संयंत्र विंध्याचल है।\nIndia's largest thermal plant is Vindhyachal."
+  },
+  {
+   "id": "C10SCI-14-122",
+   "q": "BSEB शैली: भारत का सबसे बड़ा नाभिकीय विद्युत संयंत्र कहाँ है? / Largest nuclear plant in India?",
+   "options": [
+    "तारापुर / Tarapur",
+    "ताजमहल / Taj Mahal",
+    "गेटवे ऑफ इंडिया / Gateway of India",
+    "रेड फोर्ट / Red Fort"
+   ],
+   "answer": 0,
+   "explanation": "भारत का सबसे बड़ा नाभिकीय विद्युत संयंत्र तारापुर है।\nIndia's largest nuclear plant is Tarapur."
+  },
+  {
+   "id": "C10SCI-14-123",
+   "q": "BSEB शैली: भारत का सबसे बड़ा सौर ऊर्जा संयंत्र कहाँ है? / Largest solar plant in India?",
+   "options": [
+    "रेड फोर्ट / Red Fort",
+    "ताजमहल / Taj Mahal",
+    "गेटवे ऑफ इंडिया / Gateway of India",
+    "भड़ला (राजस्थान) / Bhadla (Rajasthan)"
+   ],
+   "answer": 3,
+   "explanation": "भारत का सबसे बड़ा सौर ऊर्जा संयंत्र भड़ला (राजस्थान) है।\nIndia's largest solar plant is Bhadla (Rajasthan)."
+  },
+  {
+   "id": "C10SCI-14-124",
+   "q": "क्या सूरज की ऊर्जा अनंत है? / Is sun's energy infinite?",
+   "options": [
+    "हाँ, अनंत / Yes, infinite",
+    "नहीं, लेकिन बहुत लंबा / No, but very long",
+    "नहीं, बहुत कम / No, very small",
+    "केवल दिन में / Only during day"
+   ],
+   "answer": 1,
+   "explanation": "सूरज की ऊर्जा अनंत नहीं है लेकिन बहुत लंबी है।\nSun's energy is not infinite but very long-lasting."
+  },
+  {
+   "id": "C10SCI-14-125",
+   "q": "क्या ऊर्जा नष्ट हो सकती है? / Can energy be destroyed?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल गर्मी में / Only as heat",
+    "केवल प्रकाश में / Only as light"
+   ],
+   "answer": 0,
+   "explanation": "ऊर्जा न तो बनती है न नष्ट होती है, रूप बदलती है।\nEnergy cannot be created or destroyed, only transformed."
+  },
+  {
+   "id": "C10SCI-14-126",
+   "q": "क्या कोयला नवीकरणीय है? / Is coal renewable?",
+   "options": [
+    "भविष्य में / In future",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "नहीं / No"
+   ],
+   "answer": 3,
+   "explanation": "कोयला अनवीकरणीय है।\nCoal is non-renewable."
+  },
+  {
+   "id": "C10SCI-14-127",
+   "q": "क्या सौर ऊर्जा रात में उपलब्ध है? / Is solar energy available at night?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "पूर्णिमा पर / On full moon"
+   ],
+   "answer": 1,
+   "explanation": "सौर ऊर्जा रात में उपलब्ध नहीं होती।\nSolar energy is not available at night."
+  },
+  {
+   "id": "C10SCI-14-128",
+   "q": "क्या पवन ऊर्जा हमेशा उपलब्ध है? / Is wind energy always available?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल दिन में / Only during day",
+    "केवल रात में / Only at night"
+   ],
+   "answer": 0,
+   "explanation": "पवन ऊर्जा हमेशा उपलब्ध नहीं होती।\nWind energy is not always available."
+  },
+  {
+   "id": "C10SCI-14-129",
+   "q": "क्या जलविद्युत ऊर्जा प्रदूषण फैलाती है? / Does hydro energy cause pollution?",
+   "options": [
+    "नहीं (सीधे) / No (directly)",
+    "हाँ, बहुत / Yes, a lot",
+    "केवल धुआं / Only smoke",
+    "केवल राख / Only ash"
+   ],
+   "answer": 0,
+   "explanation": "जलविद्युत ऊर्जा सीधे प्रदूषण नहीं फैलाती।\nHydro energy does not directly cause pollution."
+  },
+  {
+   "id": "C10SCI-14-130",
+   "q": "क्या नाभिकीय ऊर्जा स्वच्छ है? / Is nuclear energy clean?",
+   "options": [
+    "आंशिक रूप से / Partially",
+    "पूर्णतः स्वच्छ / Completely clean",
+    "बिल्कुल नहीं / Not at all",
+    "केवल दिन में / Only during day"
+   ],
+   "answer": 0,
+   "explanation": "नाभिकीय ऊर्जा आंशिक रूप से स्वच्छ है (रेडियोधर्मी अपशिष्ट होता है)।\nNuclear energy is partially clean (produces radioactive waste)."
+  },
+  {
+   "id": "C10SCI-14-131",
+   "q": "क्या गोबर गैस धुआं निकालती है? / Does biogas produce smoke?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "कभी-कभी / Sometimes",
+    "बहुत अधिक / A lot"
+   ],
+   "answer": 0,
+   "explanation": "गोबर गैस धुआं नहीं निकालती।\nBiogas does not produce smoke."
+  },
+  {
+   "id": "C10SCI-14-132",
+   "q": "क्या लकड़ी एक अच्छा ईंधन है? / Is wood a good fuel?",
+   "options": [
+    "केवल गाँव में / Only in villages",
+    "हाँ / Yes",
+    "केवल शहरों में / Only in cities",
+    "नहीं / No"
+   ],
+   "answer": 3,
+   "explanation": "लकड़ी अच्छा ईंधन नहीं है (धुआं और वनों की कटाई)।\nWood is not a good fuel (smoke and deforestation)."
+  },
+  {
+   "id": "C10SCI-14-133",
+   "q": "क्या हाइड्रोजन एक अच्छा ईंधन है? / Is hydrogen a good fuel?",
+   "options": [
+    "केवल अंतरिक्ष में / Only in space",
+    "नहीं / No",
+    "केवल गाड़ियों में / Only in vehicles",
+    "हाँ / Yes"
+   ],
+   "answer": 3,
+   "explanation": "हाइड्रोजन उच्च कैलोरी मान वाला अच्छा ईंधन है।\nHydrogen is a good fuel with high calorific value."
+  },
+  {
+   "id": "C10SCI-14-134",
+   "q": "क्या सौर कुकर रात में चलता है? / Does solar cooker work at night?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "कभी-कभी / Sometimes",
+    "पूर्णिमा पर / On full moon"
+   ],
+   "answer": 1,
+   "explanation": "सौर कुकर रात में नहीं चलता।\nSolar cooker does not work at night."
+  },
+  {
+   "id": "C10SCI-14-135",
+   "q": "क्या भू-तापीय ऊर्जा सभी जगह उपलब्ध है? / Is geothermal energy available everywhere?",
+   "options": [
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल शहरों में / Only in cities",
+    "केवल गाँव में / Only in villages"
+   ],
+   "answer": 0,
+   "explanation": "भू-तापीय ऊर्जा सभी जगह उपलब्ध नहीं है।\nGeothermal energy is not available everywhere."
+  },
+  {
+   "id": "C10SCI-14-136",
+   "q": "क्या ओजोन परत सूरज से बचाती है? / Does ozone layer protect from sun?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "केवल रात में / Only at night",
+    "केवल सर्दी में / Only in winter"
+   ],
+   "answer": 0,
+   "explanation": "ओजोन परत हानिकारक अल्ट्रावायलेट किरणों से बचाती है।\nOzone layer protects from harmful UV rays."
+  },
+  {
+   "id": "C10SCI-14-137",
+   "q": "क्या ग्लोबल वार्मिंग से समुद्र तल बढ़ता है? / Does global warming raise sea level?",
+   "options": [
+    "कम होता है / Decreases",
+    "नहीं / No",
+    "हाँ / Yes",
+    "कोई प्रभाव नहीं / No effect"
+   ],
+   "answer": 2,
+   "explanation": "ग्लोबल वार्मिंग से समुद्र तल बढ़ता है।\nGlobal warming raises sea level."
+  },
+  {
+   "id": "C10SCI-14-138",
+   "q": "क्या अम्लीय वर्षा पेड़ों को नुकसान पहुँचाती है? / Does acid rain harm trees?",
+   "options": [
+    "केवल जड़ों को / Only roots",
+    "नहीं / No",
+    "हाँ / Yes",
+    "केवल पत्तियों को / Only leaves"
+   ],
+   "answer": 2,
+   "explanation": "अम्लीय वर्षा पेड़ों को नुकसान पहुँचाती है।\nAcid rain harms trees."
+  },
+  {
+   "id": "C10SCI-14-139",
+   "q": "क्या ऊर्जा संरक्षण पर्यावरण के लिए अच्छा है? / Is energy conservation good for environment?",
+   "options": [
+    "केवल शहरों में / Only in cities",
+    "नहीं / No",
+    "कोई फर्क नहीं / No difference",
+    "हाँ / Yes"
+   ],
+   "answer": 3,
+   "explanation": "ऊर्जा संरक्षण पर्यावरण के लिए अच्छा है।\nEnergy conservation is good for environment."
+  },
+  {
+   "id": "C10SCI-14-140",
+   "q": "क्या तापीय विद्युत संयंत्र जल प्रदूषण करता है? / Does thermal plant cause water pollution?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "केवल धुआं / Only smoke",
+    "केवल राख / Only ash"
+   ],
+   "answer": 0,
+   "explanation": "तापीय विद्युत संयंत्र जल प्रदूषण भी करता है।\nThermal plant also causes water pollution."
+  },
+  {
+   "id": "C10SCI-14-141",
+   "q": "क्या जलविद्युत संयंत्र विस्थापन का कारण है? / Does hydro plant cause displacement?",
+   "options": [
+    "हाँ / Yes",
+    "नहीं / No",
+    "केवल शहरों में / Only in cities",
+    "केवल गाँव में / Only in villages"
+   ],
+   "answer": 0,
+   "explanation": "जलविद्युत संयंत्र बाँध बनने से विस्थापन का कारण है।\nHydro plant causes displacement due to dam construction."
+  },
+  {
+   "id": "C10SCI-14-142",
+   "q": "क्या नवीकरणीय ऊर्जा असीमित है? / Is renewable energy unlimited?",
+   "options": [
+    "पूर्णतः / Completely",
+    "लगभग / Approximately",
+    "बिल्कुल नहीं / Not at all",
+    "केवल दिन में / Only during day"
+   ],
+   "answer": 1,
+   "explanation": "नवीकरणीय ऊर्जा लगभग असीमित है।\nRenewable energy is approximately unlimited."
+  },
+  {
+   "id": "C10SCI-14-143",
+   "q": "किस ऊर्जा स्रोत से अधिकांश विद्युत उत्पन्न होती है भारत में? / Main source of electricity in India?",
+   "options": [
+    "कोयला / Coal",
+    "सौर / Solar",
+    "पवन / Wind",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 0,
+   "explanation": "भारत में अधिकांश विद्युत कोयला से उत्पन्न होती है।\nMost electricity in India comes from coal."
+  },
+  {
+   "id": "C10SCI-14-144",
+   "q": "किस ऊर्जा स्रोत का उपयोग गाड़ियों में होता है? / Energy source used in vehicles?",
+   "options": [
+    "गोबर गैस / Biogas",
+    "कोयला / Coal",
+    "पेट्रोल/डीजल / Petrol/diesel",
+    "पवन / Wind"
+   ],
+   "answer": 2,
+   "explanation": "गाड़ियों में पेट्रोल/डीजल उपयोग होता है।\nVehicles use petrol/diesel."
+  },
+  {
+   "id": "C10SCI-14-145",
+   "q": "किस ऊर्जा स्रोत का उपयोग खाना पकाने में होता है? / Energy source used for cooking?",
+   "options": [
+    "LPG/गोबर गैस / LPG/biogas",
+    "कोयला (कभी-कभी) / Coal (sometimes)",
+    "पेट्रोल / Petrol",
+    "पवन / Wind"
+   ],
+   "answer": 0,
+   "explanation": "खाना पकाने में LPG या गोबर गैस उपयोग होती है।\nLPG or biogas is used for cooking."
+  },
+  {
+   "id": "C10SCI-14-146",
+   "q": "किस ऊर्जा स्रोत का उपयोग रोशनी में होता है? / Energy source used for lighting?",
+   "options": [
+    "कोयला / Coal",
+    "विद्युत / Electricity",
+    "पेट्रोल / Petrol",
+    "लकड़ी / Wood"
+   ],
+   "answer": 1,
+   "explanation": "रोशनी में विद्युत उपयोग होती है।\nElectricity is used for lighting."
+  },
+  {
+   "id": "C10SCI-14-147",
+   "q": "किस ऊर्जा स्रोत का उपयोग गर्मी के लिए होता है? / Energy source used for heat?",
+   "options": [
+    "केवल पवन / Only wind",
+    "सौर/विद्युत/ईंधन / Solar/electricity/fuel",
+    "केवल नाभिकीय / Only nuclear",
+    "केवल जल / Only hydro"
+   ],
+   "answer": 1,
+   "explanation": "गर्मी के लिए सौर, विद्युत या ईंधन उपयोग होता है।\nSolar, electricity or fuel is used for heat."
+  },
+  {
+   "id": "C10SCI-14-148",
+   "q": "कौन सा ईंधन ठोस है? / Which fuel is solid?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "LPG / LPG",
+    "CNG / CNG"
+   ],
+   "answer": 1,
+   "explanation": "कोयला ठोस ईंधन है।\nCoal is solid fuel."
+  },
+  {
+   "id": "C10SCI-14-149",
+   "q": "कौन सा ईंधन द्रव है? / Which fuel is liquid?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "LPG / LPG",
+    "CNG / CNG"
+   ],
+   "answer": 0,
+   "explanation": "पेट्रोल द्रव ईंधन है।\nPetrol is liquid fuel."
+  },
+  {
+   "id": "C10SCI-14-150",
+   "q": "कौन सा ईंधन गैस है? / Which fuel is gas?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "CNG / CNG",
+    "लकड़ी / Wood"
+   ],
+   "answer": 2,
+   "explanation": "CNG गैस ईंधन है।\nCNG is gaseous fuel."
+  },
+  {
+   "id": "C10SCI-14-151",
+   "q": "कौन सा ईंधन नवीकरणीय है? / Which fuel is renewable?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "जैव ईंधन / Biofuel",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 2,
+   "explanation": "जैव ईंधन नवीकरणीय है।\nBiofuel is renewable."
+  },
+  {
+   "id": "C10SCI-14-152",
+   "q": "कौन सा ऊर्जा स्रोत सबसे स्वच्छ है? / Cleanest energy source?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "सौर/पवन / Solar/wind",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 2,
+   "explanation": "सौर और पवन ऊर्जा सबसे स्वच्छ हैं।\nSolar and wind energy are cleanest."
+  },
+  {
+   "id": "C10SCI-14-153",
+   "q": "कौन सा ऊर्जा स्रोत सबसे अधिक प्रदूषण फैलाता है? / Most polluting energy source?",
+   "options": [
+    "जल / Hydro",
+    "सौर / Solar",
+    "पवन / Wind",
+    "कोयला / Coal"
+   ],
+   "answer": 3,
+   "explanation": "कोयला सबसे अधिक प्रदूषण फैलाता है।\nCoal is most polluting."
+  },
+  {
+   "id": "C10SCI-14-154",
+   "q": "कौन सा ऊर्जा स्रोत असीमित है? / Unlimited energy source?",
+   "options": [
+    "सौर / Solar",
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 0,
+   "explanation": "सौर ऊर्जा लगभग असीमित है।\nSolar energy is approximately unlimited."
+  },
+  {
+   "id": "C10SCI-14-155",
+   "q": "कौन सा ऊर्जा स्रोत सीमित है? / Limited energy source?",
+   "options": [
+    "सौर / Solar",
+    "कोयला / Coal",
+    "पवन / Wind",
+    "जल / Hydro"
+   ],
+   "answer": 1,
+   "explanation": "कोयला सीमित है।\nCoal is limited."
+  },
+  {
+   "id": "C10SCI-14-156",
+   "q": "शक्ति का सूत्र क्या है? / Formula for power?",
+   "options": [
+    "P = mgh / P = mgh",
+    "P = W/t / P = W/t",
+    "P = 1/2 mv^2 / P = 1/2 mv^2",
+    "P = qV / P = qV"
+   ],
+   "answer": 1,
+   "explanation": "शक्ति = कार्य/समय।\nPower = Work/time."
+  },
+  {
+   "id": "C10SCI-14-157",
+   "q": "100 W का बल्ब 10 घंटे चले, तो ऊर्जा खपत क्या होगी? / 100 W bulb for 10 h. Energy consumed?",
+   "options": [
+    "10 kWh / 10 kWh",
+    "1 kWh / 1 kWh",
+    "100 kWh / 100 kWh",
+    "0.1 kWh / 0.1 kWh"
+   ],
+   "answer": 1,
+   "explanation": "E = P×t = 100 W × 10 h = 1000 Wh = 1 kWh।\nE = P×t = 100 W × 10 h = 1000 Wh = 1 kWh."
+  },
+  {
+   "id": "C10SCI-14-158",
+   "q": "2 kW का हीटर 5 घंटे चले, तो ऊर्जा खपत क्या होगी? / 2 kW heater for 5 h. Energy consumed?",
+   "options": [
+    "5 kWh / 5 kWh",
+    "2 kWh / 2 kWh",
+    "10 kWh / 10 kWh",
+    "7 kWh / 7 kWh"
+   ],
+   "answer": 2,
+   "explanation": "E = 2 kW × 5 h = 10 kWh।\nE = 2 kW × 5 h = 10 kWh."
+  },
+  {
+   "id": "C10SCI-14-159",
+   "q": "200 W का उपकरण 3 घंटे चले, तो kWh में ऊर्जा? / 200 W device for 3 h. Energy in kWh?",
+   "options": [
+    "0.06 kWh / 0.06 kWh",
+    "6 kWh / 6 kWh",
+    "60 kWh / 60 kWh",
+    "0.6 kWh / 0.6 kWh"
+   ],
+   "answer": 3,
+   "explanation": "E = 200 W × 3 h = 600 Wh = 0.6 kWh।\nE = 200 W × 3 h = 600 Wh = 0.6 kWh."
+  },
+  {
+   "id": "C10SCI-14-160",
+   "q": "500 W का उपकरण 2 घंटे चले, तो जूल में ऊर्जा? / 500 W device for 2 h. Energy in joules?",
+   "options": [
+    "3.6×10^7 J / 3.6×10^7 J",
+    "3.6×10^5 J / 3.6×10^5 J",
+    "3.6×10^6 J / 3.6×10^6 J",
+    "3.6×10^4 J / 3.6×10^4 J"
+   ],
+   "answer": 2,
+   "explanation": "E = 500 W × 7200 s = 3.6×10^6 J।\nE = 500 W × 7200 s = 3.6×10^6 J."
+  },
+  {
+   "id": "C10SCI-14-161",
+   "q": "1000 W का हीटर 1 घंटा चले, तो kWh में ऊर्जा? / 1000 W heater for 1 h. Energy in kWh?",
+   "options": [
+    "1 kWh / 1 kWh",
+    "10 kWh / 10 kWh",
+    "0.1 kWh / 0.1 kWh",
+    "100 kWh / 100 kWh"
+   ],
+   "answer": 0,
+   "explanation": "E = 1 kW × 1 h = 1 kWh।\nE = 1 kW × 1 h = 1 kWh."
+  },
+  {
+   "id": "C10SCI-14-162",
+   "q": "शक्ति की इकाई वाट में क्या है? / Power unit watt is?",
+   "options": [
+    "N/m / N/m",
+    "J×s / J×s",
+    "J/s / J/s",
+    "kg/m / kg/m"
+   ],
+   "answer": 2,
+   "explanation": "1 वाट = 1 जूल/सेकंड।\n1 watt = 1 joule/second."
+  },
+  {
+   "id": "C10SCI-14-163",
+   "q": "किस ऊर्जा स्रोत का उपयोग उपग्रहों में होता है? / Energy source used in satellites?",
+   "options": [
+    "कोयला / Coal",
+    "सौर सेल / Solar cell",
+    "पेट्रोल / Petrol",
+    "पवन / Wind"
+   ],
+   "answer": 1,
+   "explanation": "उपग्रहों में सौर सेल उपयोग होते हैं।\nSatellites use solar cells."
+  },
+  {
+   "id": "C10SCI-14-164",
+   "q": "किस ऊर्जा स्रोत का उपयोग कैलकुलेटर में होता है? / Energy source used in calculator?",
+   "options": [
+    "सौर सेल / Solar cell",
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "पवन / Wind"
+   ],
+   "answer": 0,
+   "explanation": "कैलकुलेटर में सौर सेल उपयोग होता है।\nCalculator uses solar cell."
+  },
+  {
+   "id": "C10SCI-14-165",
+   "q": "किस ऊर्जा स्रोत का उपयोग रिस्त घड़ी में होता है? / Energy source used in wrist watch?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "बैटरी/सौर / Battery/solar",
+    "पवन / Wind"
+   ],
+   "answer": 2,
+   "explanation": "रिस्त घड़ी में बैटरी या सौर सेल उपयोग होता है।\nWrist watch uses battery or solar cell."
+  },
+  {
+   "id": "C10SCI-14-166",
+   "q": "किस ऊर्जा स्रोत का उपयोग ट्रैफिक सिग्नल में होता है? / Energy source used in traffic signal?",
+   "options": [
+    "पवन / Wind",
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "विद्युत/सौर / Electricity/solar"
+   ],
+   "answer": 3,
+   "explanation": "ट्रैफिक सिग्नल में विद्युत या सौर उपयोग होता है।\nTraffic signal uses electricity or solar."
+  },
+  {
+   "id": "C10SCI-14-167",
+   "q": "किस ऊर्जा स्रोत का उपयोग अंतरिक्ष यान में होता है? / Energy source used in spacecraft?",
+   "options": [
+    "पवन / Wind",
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "सौर सेल/नाभिकीय / Solar cell/nuclear"
+   ],
+   "answer": 3,
+   "explanation": "अंतरिक्ष यान में सौर सेल या नाभिकीय उपयोग होता है।\nSpacecraft uses solar cell or nuclear."
+  },
+  {
+   "id": "C10SCI-14-168",
+   "q": "किस ऊर्जा स्रोत का उपयोग लाइटहाउस में होता है? / Energy source used in lighthouse?",
+   "options": [
+    "कोयला / Coal",
+    "विद्युत/सौर / Electricity/solar",
+    "पेट्रोल / Petrol",
+    "पवन / Wind"
+   ],
+   "answer": 1,
+   "explanation": "लाइटहाउस में विद्युत या सौर उपयोग होता है।\nLighthouse uses electricity or solar."
+  },
+  {
+   "id": "C10SCI-14-169",
+   "q": "किस ऊर्जा स्रोत का उपयोग दूरस्थ क्षेत्रों में होता है? / Energy source used in remote areas?",
+   "options": [
+    "कोयला / Coal",
+    "सौर/पवन / Solar/wind",
+    "पेट्रोल / Petrol",
+    "नाभिकीय / Nuclear"
+   ],
+   "answer": 1,
+   "explanation": "दूरस्थ क्षेत्रों में सौर या पवन उपयोग होता है।\nRemote areas use solar or wind."
+  },
+  {
+   "id": "C10SCI-14-170",
+   "q": "किस ऊर्जा स्रोत का उपयोग ग्रामीण क्षेत्रों में होता है? / Energy source used in rural areas?",
+   "options": [
+    "गोबर गैस/जैव / Biogas/bio",
+    "पेट्रोल / Petrol",
+    "नाभिकीय / Nuclear",
+    "CNG / CNG"
+   ],
+   "answer": 0,
+   "explanation": "ग्रामीण क्षेत्रों में गोबर गैस या जैव उपयोग होता है।\nRural areas use biogas or bio."
+  },
+  {
+   "id": "C10SCI-14-171",
+   "q": "किस ऊर्जा स्रोत का उपयोग शहरों में होता है? / Energy source used in cities?",
+   "options": [
+    "विद्युत/LPG/CNG / Electricity/LPG/CNG",
+    "गोबर गैस / Biogas",
+    "लकड़ी / Wood",
+    "कोयला (प्रत्यक्ष) / Coal (direct)"
+   ],
+   "answer": 0,
+   "explanation": "शहरों में विद्युत, LPG, CNG उपयोग होता है।\nCities use electricity, LPG, CNG."
+  },
+  {
+   "id": "C10SCI-14-172",
+   "q": "किस ऊर्जा स्रोत का उपयोग औद्योगिक क्षेत्रों में होता है? / Energy source used in industries?",
+   "options": [
+    "केवल सौर / Only solar",
+    "विद्युत/कोयला/तेल / Electricity/coal/oil",
+    "केवल पवन / Only wind",
+    "केवल जल / Only hydro"
+   ],
+   "answer": 1,
+   "explanation": "औद्योगिक क्षेत्रों में विद्युत, कोयला, तेल उपयोग होता है।\nIndustries use electricity, coal, oil."
+  },
+  {
+   "id": "C10SCI-14-173",
+   "q": "किस ऊर्जा स्रोत का उपयोग वाहनों में बढ़ रहा है? / Growing energy source in vehicles?",
+   "options": [
+    "कोयला / Coal",
+    "CNG/इलेक्ट्रिक / CNG/electric",
+    "लकड़ी / Wood",
+    "गोबर गैस / Biogas"
+   ],
+   "answer": 1,
+   "explanation": "वाहनों में CNG और इलेक्ट्रिक बढ़ रहा है।\nCNG and electric are growing in vehicles."
+  },
+  {
+   "id": "C10SCI-14-174",
+   "q": "कैलोरी मान अधिक होने का अर्थ क्या है? / Meaning of high calorific value?",
+   "options": [
+    "बिना धुआं / No smoke",
+    "प्रति इकाई कम ऊर्जा / Less energy per unit",
+    "प्रति इकाई अधिक ऊर्जा / More energy per unit",
+    "सस्ता / Cheap"
+   ],
+   "answer": 2,
+   "explanation": "उच्च कैलोरी मान का अर्थ प्रति इकाई अधिक ऊर्जा है।\nHigh calorific value means more energy per unit."
+  },
+  {
+   "id": "C10SCI-14-175",
+   "q": "आदर्श ईंधन का अवशेष कैसा होना चाहिए? / Residue of ideal fuel?",
+   "options": [
+    "जहरीला / Toxic",
+    "बहुत अधिक / Very much",
+    "काला / Black",
+    "नगण्य / Negligible"
+   ],
+   "answer": 3,
+   "explanation": "आदर्श ईंधन का अवशेष नगण्य होना चाहिए।\nIdeal fuel has negligible residue."
+  },
+  {
+   "id": "C10SCI-14-176",
+   "q": "आदर्श ईंधन का ज्वलनांक कैसा होना चाहिए? / Ignition temperature of ideal fuel?",
+   "options": [
+    "बहुत अधिक / Very high",
+    "सामान्य / Moderate",
+    "बहुत कम / Very low",
+    "शून्य / Zero"
+   ],
+   "answer": 1,
+   "explanation": "आदर्श ईंधन का ज्वलनांक सामान्य होना चाहिए।\nIdeal fuel has moderate ignition temperature."
+  },
+  {
+   "id": "C10SCI-14-177",
+   "q": "आदर्श ईंधन का भंडारण कैसा होना चाहिए? / Storage of ideal fuel?",
+   "options": [
+    "खतरनाक / Dangerous",
+    "कठिन / Difficult",
+    "असंभव / Impossible",
+    "आसान और सुरक्षित / Easy and safe"
+   ],
+   "answer": 3,
+   "explanation": "आदर्श ईंधन आसान और सुरक्षित भंडारण वाला होना चाहिए।\nIdeal fuel should have easy and safe storage."
+  },
+  {
+   "id": "C10SCI-14-178",
+   "q": "आदर्श ईंधन का वहन कैसा होना चाहिए? / Transportation of ideal fuel?",
+   "options": [
+    "असंभव / Impossible",
+    "कठिन / Difficult",
+    "आसान / Easy",
+    "खतरनाक / Dangerous"
+   ],
+   "answer": 2,
+   "explanation": "आदर्श ईंधन आसानी से वहन योग्य होना चाहिए।\nIdeal fuel should be easy to transport."
+  },
+  {
+   "id": "C10SCI-14-179",
+   "q": "आदर्श ईंधन का खर्च कैसा होना चाहिए? / Cost of ideal fuel?",
+   "options": [
+    "अनमोल / Priceless",
+    "बहुत महंगा / Very costly",
+    "मुफ्त / Free",
+    "सस्ता / Cheap"
+   ],
+   "answer": 3,
+   "explanation": "आदर्श ईंधन सस्ता होना चाहिए।\nIdeal fuel should be cheap."
+  },
+  {
+   "id": "C10SCI-14-180",
+   "q": "आदर्श ईंधन का उपलब्धता कैसी होनी चाहिए? / Availability of ideal fuel?",
+   "options": [
+    "केवल शहरों में / Only in cities",
+    "दुर्लभ / Rare",
+    "प्रचुर / Abundant",
+    "केवल गाँव में / Only in villages"
+   ],
+   "answer": 2,
+   "explanation": "आदर्श ईंधन प्रचुर मात्रा में उपलब्ध होना चाहिए।\nIdeal fuel should be abundantly available."
+  },
+  {
+   "id": "C10SCI-14-181",
+   "q": "कोयले का निर्माण मुख्यतः किस युग में हुआ? / Coal was mainly formed in which era?",
+   "options": [
+    "वर्तमान / Present",
+    "आधुनिक युग / Modern era",
+    "भविष्य / Future",
+    "पुराजीवी युग / Paleozoic era"
+   ],
+   "answer": 3,
+   "explanation": "कोयला मुख्यतः पुराजीवी युग (कार्बोनिफेरस काल) में दबे पौधों के अवशेषों से बना।\nCoal was mainly formed in the Paleozoic era (Carboniferous period) from buried plant remains."
+  },
+  {
+   "id": "C10SCI-14-182",
+   "q": "कोयला का निर्माण किससे हुआ? / Coal formed from?",
+   "options": [
+    "खनिज / Minerals",
+    "जानवरों के अवशेष / Animal remains",
+    "पौधों के अवशेष / Plant remains",
+    "धातुएँ / Metals"
+   ],
+   "answer": 2,
+   "explanation": "कोयला पौधों के अवशेषों से बना।\nCoal formed from plant remains."
+  },
+  {
+   "id": "C10SCI-14-183",
+   "q": "पेट्रोलियम का निर्माण किससे हुआ? / Petroleum formed from?",
+   "options": [
+    "खनिज / Minerals",
+    "पौधों के अवशेष / Plant remains",
+    "समुद्री जीवों के अवशेष / Marine organism remains",
+    "धातुएँ / Metals"
+   ],
+   "answer": 2,
+   "explanation": "पेट्रोलियम समुद्री जीवों के अवशेषों से बना।\nPetroleum formed from marine organism remains."
+  },
+  {
+   "id": "C10SCI-14-184",
+   "q": "प्राकृतिक गैस का निर्माण किससे हुआ? / Natural gas formed from?",
+   "options": [
+    "जीवाश्म अवशेष / Fossil remains",
+    "पौधे / Plants only",
+    "जानवर / Animals only",
+    "खनिज / Minerals"
+   ],
+   "answer": 0,
+   "explanation": "प्राकृतिक गैस जीवाश्म अवशेषों से बनी।\nNatural gas formed from fossil remains."
+  },
+  {
+   "id": "C10SCI-14-185",
+   "q": "कोयला का रंग कैसा होता है? / Color of coal?",
+   "options": [
+    "लाल / Red",
+    "सफेद / White",
+    "काला / Black",
+    "हरा / Green"
+   ],
+   "answer": 2,
+   "explanation": "कोयला काले रंग का होता है।\nCoal is black in color."
+  },
+  {
+   "id": "C10SCI-14-186",
+   "q": "पेट्रोल का रंग कैसा होता है? / Color of petrol?",
+   "options": [
+    "सफेद / White",
+    "काला / Black",
+    "पीला/नारंगी / Yellowish/orange",
+    "हरा / Green"
+   ],
+   "answer": 2,
+   "explanation": "पेट्रोल पीला/नारंगी रंग का होता है।\nPetrol is yellowish/orange in color."
+  },
+  {
+   "id": "C10SCI-14-187",
+   "q": "प्राकृतिक गैस का रंग कैसा होता है? / Color of natural gas?",
+   "options": [
+    "काला / Black",
+    "रंगहीन / Colorless",
+    "पीला / Yellow",
+    "हरा / Green"
+   ],
+   "answer": 1,
+   "explanation": "प्राकृतिक गैस रंगहीन होती है।\nNatural gas is colorless."
+  },
+  {
+   "id": "C10SCI-14-188",
+   "q": "LPG का रंग कैसा होता है? / Color of LPG?",
+   "options": [
+    "काला / Black",
+    "रंगहीन / Colorless",
+    "पीला / Yellow",
+    "हरा / Green"
+   ],
+   "answer": 1,
+   "explanation": "LPG रंगहीन होती है।\nLPG is colorless."
+  },
+  {
+   "id": "C10SCI-14-189",
+   "q": "CNG का रंग कैसा होता है? / Color of CNG?",
+   "options": [
+    "काला / Black",
+    "रंगहीन / Colorless",
+    "पीला / Yellow",
+    "हरा / Green"
+   ],
+   "answer": 1,
+   "explanation": "CNG रंगहीन होती है।\nCNG is colorless."
+  },
+  {
+   "id": "C10SCI-14-190",
+   "q": "गोबर गैस का रंग कैसा होता है? / Color of biogas?",
+   "options": [
+    "पीला / Yellow",
+    "काला / Black",
+    "रंगहीन / Colorless",
+    "हरा / Green"
+   ],
+   "answer": 2,
+   "explanation": "गोबर गैस रंगहीन होती है।\nBiogas is colorless."
+  },
+  {
+   "id": "C10SCI-14-191",
+   "q": "कोयला की गंध कैसी होती है? / Smell of coal?",
+   "options": [
+    "सुगंधित / Fragrant",
+    "गंधहीन / Odorless",
+    "जहरीली / Toxic",
+    "तीखी / Pungent"
+   ],
+   "answer": 1,
+   "explanation": "कोयला गंधहीन होता है।\nCoal is odorless."
+  },
+  {
+   "id": "C10SCI-14-192",
+   "q": "प्राकृतिक गैस में गंध क्यों डाली जाती है? / Why odor added to natural gas?",
+   "options": [
+    "रंग के लिए / For color",
+    "खुशबू के लिए / For fragrance",
+    "स्वाद के लिए / For taste",
+    "लीक पता करने / To detect leaks"
+   ],
+   "answer": 3,
+   "explanation": "प्राकृतिक गैस में लीक पता करने के लिए गंध डाली जाती है।\nOdor is added to natural gas to detect leaks."
+  },
+  {
+   "id": "C10SCI-14-193",
+   "q": "कौन सा ईंधन सबसे अधिक उपयोग होता है भारत में? / Most used fuel in India?",
+   "options": [
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "LPG / LPG",
+    "CNG / CNG"
+   ],
+   "answer": 0,
+   "explanation": "भारत में कोयला सबसे अधिक उपयोग होता है।\nCoal is most used fuel in India."
+  },
+  {
+   "id": "C10SCI-14-194",
+   "q": "कौन सा ऊर्जा स्रोत बायोमास है? / Which is biomass?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "गोबर / Dung",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 2,
+   "explanation": "गोबर बायोमास है।\nDung is biomass."
+  },
+  {
+   "id": "C10SCI-14-195",
+   "q": "कौन सा ऊर्जा स्रोत फॉसिल ईंधन है? / Which is fossil fuel?",
+   "options": [
+    "जैव ईंधन / Biofuel",
+    "लकड़ी / Wood",
+    "गोबर गैस / Biogas",
+    "कोयला / Coal"
+   ],
+   "answer": 3,
+   "explanation": "कोयला फॉसिल ईंधन है।\nCoal is fossil fuel."
+  },
+  {
+   "id": "C10SCI-14-196",
+   "q": "कौन सा ऊर्जा स्रोत नवीकरणीय है? / Which is renewable?",
+   "options": [
+    "कोयला / Coal",
+    "सौर / Solar",
+    "पेट्रोल / Petrol",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 1,
+   "explanation": "सौर ऊर्जा नवीकरणीय है।\nSolar energy is renewable."
+  },
+  {
+   "id": "C10SCI-14-197",
+   "q": "कौन सा ऊर्जा स्रोत अनवीकरणीय है? / Which is non-renewable?",
+   "options": [
+    "सौर / Solar",
+    "प्राकृतिक गैस / Natural gas",
+    "पवन / Wind",
+    "जल / Hydro"
+   ],
+   "answer": 1,
+   "explanation": "प्राकृतिक गैस अनवीकरणीय है।\nNatural gas is non-renewable."
+  },
+  {
+   "id": "C10SCI-14-198",
+   "q": "कौन सा ऊर्जा स्रोत स्वच्छ है? / Which is clean?",
+   "options": [
+    "प्राकृतिक गैस / Natural gas",
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "सौर / Solar"
+   ],
+   "answer": 3,
+   "explanation": "सौर ऊर्जा स्वच्छ है।\nSolar energy is clean."
+  },
+  {
+   "id": "C10SCI-14-199",
+   "q": "कौन सा ऊर्जा स्रोत प्रदूषक है? / Which is polluting?",
+   "options": [
+    "कोयला / Coal",
+    "सौर / Solar",
+    "पवन / Wind",
+    "जल / Hydro"
+   ],
+   "answer": 0,
+   "explanation": "कोयला प्रदूषक है।\nCoal is polluting."
+  },
+  {
+   "id": "C10SCI-14-200",
+   "q": "100 W का बल्ब 4 घंटे जलता है। कितनी विद्युत ऊर्जा व्यय होगी? / A 100 W bulb runs for 4 hours. How much electrical energy is consumed?",
+   "options": [
+    "0.04 kWh / 0.04 kWh",
+    "0.4 kWh / 0.4 kWh",
+    "4 kWh / 4 kWh",
+    "40 kWh / 40 kWh"
+   ],
+   "answer": 1,
+   "explanation": "E = P × t = 100 W × 4 h = 400 Wh = 0.4 kWh।\nE = P × t = 100 W × 4 h = 400 Wh = 0.4 kWh."
+  },
+  {
+   "id": "C10SCI-14-201",
+   "q": "1000 W का हीटर 3 घंटे चलता है। कितनी विद्युत ऊर्जा व्यय होगी? / A 1000 W heater runs for 3 hours. How much electrical energy is consumed?",
+   "options": [
+    "0.3 kWh / 0.3 kWh",
+    "30 kWh / 30 kWh",
+    "300 kWh / 300 kWh",
+    "3 kWh / 3 kWh"
+   ],
+   "answer": 3,
+   "explanation": "E = P × t = 1 kW × 3 h = 3 kWh।\nE = P × t = 1 kW × 3 h = 3 kWh."
+  },
+  {
+   "id": "C10SCI-14-202",
+   "q": "कौन सा ऊर्जा स्रोत जल प्रदूषण करता है? / Causes water pollution?",
+   "options": [
+    "जल / Hydro",
+    "सौर / Solar",
+    "पवन / Wind",
+    "तापीय संयंत्र / Thermal plant"
+   ],
+   "answer": 3,
+   "explanation": "तापीय संयंत्र जल प्रदूषण करता है।\nThermal plant causes water pollution."
+  },
+  {
+   "id": "C10SCI-14-203",
+   "q": "कौन सा ऊर्जा स्रोत वायु प्रदूषण करता है? / Causes air pollution?",
+   "options": [
+    "पवन / Wind",
+    "सौर / Solar",
+    "कोयला/तेल / Coal/oil",
+    "जल / Hydro"
+   ],
+   "answer": 2,
+   "explanation": "कोयला और तेल वायु प्रदूषण करते हैं।\nCoal and oil cause air pollution."
+  },
+  {
+   "id": "C10SCI-14-204",
+   "q": "कौन सा ऊर्जा स्रोत भू-क्षरण करता है? / Causes soil erosion?",
+   "options": [
+    "कोयला खनन / Coal mining",
+    "सौर / Solar",
+    "पवन / Wind",
+    "जल / Hydro"
+   ],
+   "answer": 0,
+   "explanation": "कोयला खनन भू-क्षरण करता है।\nCoal mining causes soil erosion."
+  },
+  {
+   "id": "C10SCI-14-205",
+   "q": "कौन सा ऊर्जा स्रोत विस्थापन करता है? / Causes displacement?",
+   "options": [
+    "जैव / Bio",
+    "सौर / Solar",
+    "पवन / Wind",
+    "जलविद्युत / Hydro"
+   ],
+   "answer": 3,
+   "explanation": "जलविद्युत संयंत्र विस्थापन करता है।\nHydro plant causes displacement."
+  },
+  {
+   "id": "C10SCI-14-206",
+   "q": "कौन सा ऊर्जा स्रोत रेडियोधर्मिता फैलाता है? / Spreads radioactivity?",
+   "options": [
+    "पवन / Wind",
+    "सौर / Solar",
+    "नाभिकीय / Nuclear",
+    "जल / Hydro"
+   ],
+   "answer": 2,
+   "explanation": "नाभिकीय संयंत्र रेडियोधर्मिता फैला सकता है।\nNuclear plant can spread radioactivity."
+  },
+  {
+   "id": "C10SCI-14-207",
+   "q": "कौन सा ऊर्जा स्रोत सबसे अधिक उपयोग होता है गाड़ियों में? / Most used in vehicles?",
+   "options": [
+    "कोयला / Coal",
+    "पेट्रोल/डीजल / Petrol/diesel",
+    "गोबर गैस / Biogas",
+    "पवन / Wind"
+   ],
+   "answer": 1,
+   "explanation": "गाड़ियों में पेट्रोल/डीजल सबसे अधिक उपयोग होता है।\nPetrol/diesel most used in vehicles."
+  },
+  {
+   "id": "C10SCI-14-208",
+   "q": "कौन सा ऊर्जा स्रोत सबसे अधिक उपयोग होता है खाना पकाने में? / Most used in cooking?",
+   "options": [
+    "पेट्रोल / Petrol",
+    "कोयला / Coal",
+    "LPG/गोबर गैस / LPG/biogas",
+    "पवन / Wind"
+   ],
+   "answer": 2,
+   "explanation": "खाना पकाने में LPG/गोबर गैस सबसे अधिक उपयोग होता है।\nLPG/biogas most used in cooking."
+  },
+  {
+   "id": "C10SCI-14-209",
+   "q": "कौन सा ऊर्जा स्रोत सबसे अधिक उपयोग होता है रोशनी में? / Most used in lighting?",
+   "options": [
+    "विद्युत / Electricity",
+    "कोयला / Coal",
+    "पेट्रोल / Petrol",
+    "लकड़ी / Wood"
+   ],
+   "answer": 0,
+   "explanation": "रोशनी में विद्युत सबसे अधिक उपयोग होता है।\nElectricity most used in lighting."
+  },
+  {
+   "id": "C10SCI-14-210",
+   "q": "कौन सा ऊर्जा स्रोत सबसे अधिक उपयोग होता है गर्मी में? / Most used for heat?",
+   "options": [
+    "केवल पवन / Only wind",
+    "सौर/विद्युत/ईंधन / Solar/electricity/fuel",
+    "केवल नाभिकीय / Only nuclear",
+    "केवल जल / Only hydro"
+   ],
+   "answer": 1,
+   "explanation": "गर्मी में सौर/विद्युत/ईंधन सबसे अधिक उपयोग होता है।\nSolar/electricity/fuel most used for heat."
+  },
+  {
+   "id": "C10SCI-14-211",
+   "q": "कौन सा ऊर्जा स्रोत सबसे अधिक उपयोग होता है उद्योग में? / Most used in industry?",
+   "options": [
+    "केवल सौर / Only solar",
+    "विद्युत/कोयला/तेल / Electricity/coal/oil",
+    "केवल पवन / Only wind",
+    "केवल जल / Only hydro"
+   ],
+   "answer": 1,
+   "explanation": "उद्योग में विद्युत/कोयला/तेल सबसे अधिक उपयोग होता है।\nElectricity/coal/oil most used in industry."
+  },
+  {
+   "id": "C10SCI-14-212",
+   "q": "कौन सा ऊर्जा स्रोत भविष्य का है? / Future energy source?",
+   "options": [
+    "कोयला / Coal",
+    "सौर/पवन/जल / Solar/wind/hydro",
+    "पेट्रोल / Petrol",
+    "प्राकृतिक गैस / Natural gas"
+   ],
+   "answer": 1,
+   "explanation": "सौर/पवन/जल भविष्य के ऊर्जा स्रोत हैं।\nSolar/wind/hydro are future energy sources."
+  },
+  {
+   "id": "C10SCI-14-213",
+   "q": "ऊर्जा संरक्षण का एक उदाहरण क्या है? / Example of energy conservation?",
+   "options": [
+    "LED बल्ब उपयोग / Using LED bulbs",
+    "अधिक उपयोग / More usage",
+    "अपव्यय / Waste",
+    "जलाना / Burning"
+   ],
+   "answer": 0,
+   "explanation": "LED बल्ब उपयोग ऊर्जा संरक्षण का उदाहरण है।\nUsing LED bulbs is example of energy conservation."
+  },
+  {
+   "id": "C10SCI-14-214",
+   "q": "पवन चक्की का ब्लेड कितना होता है? / Blades in windmill?",
+   "options": [
+    "50-60 / 50-60",
+    "10-12 / 10-12",
+    "2-3 / 2-3",
+    "100-200 / 100-200"
+   ],
+   "answer": 2,
+   "explanation": "पवन चक्की में 2-3 ब्लेड होते हैं।\nWindmill has 2-3 blades."
+  },
+  {
+   "id": "C10SCI-14-215",
+   "q": "सौर सेल का वोल्टेज लगभग कितना होता है? / Voltage of solar cell?",
+   "options": [
+    "50 V / 50 V",
+    "5 V / 5 V",
+    "0.5 V / 0.5 V",
+    "220 V / 220 V"
+   ],
+   "answer": 2,
+   "explanation": "सौर सेल का वोल्टेज लगभग 0.5 V होता है।\nSolar cell voltage is about 0.5 V."
+  },
+  {
+   "id": "C10SCI-14-216",
+   "q": "सौर पैनल का वोल्टेज लगभग कितना होता है? / Voltage of solar panel?",
+   "options": [
+    "220 V / 220 V",
+    "0.5 V / 0.5 V",
+    "12-24 V / 12-24 V",
+    "5 V / 5 V"
+   ],
+   "answer": 2,
+   "explanation": "सौर पैनल का वोल्टेज लगभग 12-24 V होता है।\nSolar panel voltage is about 12-24 V."
+  },
+  {
+   "id": "C10SCI-14-217",
+   "q": "सौर ऊर्जा का घनत्व कितना होता है? / Solar power density?",
+   "options": [
+    "~0.1 kW/m^2 / ~0.1 kW/m^2",
+    "~10 kW/m^2 / ~10 kW/m^2",
+    "~1 kW/m^2 / ~1 kW/m^2",
+    "~100 kW/m^2 / ~100 kW/m^2"
+   ],
+   "answer": 2,
+   "explanation": "सौर ऊर्जा का घनत्व लगभग 1 kW/m^2 होता है।\nSolar power density is about 1 kW/m^2."
+  },
+  {
+   "id": "C10SCI-14-218",
+   "q": "पवन ऊर्जा का घनत्व कितना होता है? / Wind power density?",
+   "options": [
+    "~5 kW/m^2 / ~5 kW/m^2",
+    "~0.5 kW/m^2 / ~0.5 kW/m^2",
+    "~0.05 kW/m^2 / ~0.05 kW/m^2",
+    "~50 kW/m^2 / ~50 kW/m^2"
+   ],
+   "answer": 1,
+   "explanation": "पवन ऊर्जा का घनत्व लगभग 0.5 kW/m^2 होता है।\nWind power density is about 0.5 kW/m^2."
+  },
+  {
+   "id": "C10SCI-14-219",
+   "q": "जलविद्युत ऊर्जा का घनत्व कितना होता है? / Hydro power density?",
+   "options": [
+    "मध्यम / Medium",
+    "निम्न / Low",
+    "उच्च / High",
+    "शून्य / Zero"
+   ],
+   "answer": 2,
+   "explanation": "जलविद्युत ऊर्जा का घनत्व उच्च होता है।\nHydro power density is high."
+  },
+  {
+   "id": "C10SCI-14-220",
+   "q": "नाभिकीय ऊर्जा का घनत्व कितना होता है? / Nuclear power density?",
+   "options": [
+    "शून्य / Zero",
+    "निम्न / Low",
+    "मध्यम / Medium",
+    "बहुत उच्च / Very high"
+   ],
+   "answer": 3,
+   "explanation": "नाभिकीय ऊर्जा का घनत्व बहुत उच्च होता है।\nNuclear power density is very high."
+  },
+  {
+   "id": "C10SCI-14-221",
+   "q": "कोयला का घनत्व कितना होता है? / Coal density?",
+   "options": [
+    "~0.5 g/cm^3 / ~0.5 g/cm^3",
+    "~0.8 g/cm^3 / ~0.8 g/cm^3",
+    "~2.5 g/cm^3 / ~2.5 g/cm^3",
+    "~1.3 g/cm^3 / ~1.3 g/cm^3"
+   ],
+   "answer": 3,
+   "explanation": "कोयला का घनत्व लगभग 1.3 g/cm^3 होता है।\nCoal density is about 1.3 g/cm^3."
+  },
+  {
+   "id": "C10SCI-14-222",
+   "q": "पेट्रोल का घनत्व कितना होता है? / Petrol density?",
+   "options": [
+    "~1.3 g/cm^3 / ~1.3 g/cm^3",
+    "~1.0 g/cm^3 / ~1.0 g/cm^3",
+    "~0.7 g/cm^3 / ~0.7 g/cm^3",
+    "~1.5 g/cm^3 / ~1.5 g/cm^3"
+   ],
+   "answer": 2,
+   "explanation": "पेट्रोल का घनत्व लगभग 0.7 g/cm^3 होता है।\nPetrol density is about 0.7 g/cm^3."
+  },
+  {
+   "id": "C10SCI-14-223",
+   "q": "पानी का घनत्व कितना होता है? / Water density?",
+   "options": [
+    "1 g/cm^3 / 1 g/cm^3",
+    "0.7 g/cm^3 / 0.7 g/cm^3",
+    "1.3 g/cm^3 / 1.3 g/cm^3",
+    "0.5 g/cm^3 / 0.5 g/cm^3"
+   ],
+   "answer": 0,
+   "explanation": "पानी का घनत्व 1 g/cm^3 होता है।\nWater density is 1 g/cm^3."
+  },
+  {
+   "id": "C10SCI-14-224",
+   "q": "हवा का घनत्व कितना होता है? / Air density?",
+   "options": [
+    "~10 kg/m^3 / ~10 kg/m^3",
+    "~1.2 kg/m^3 / ~1.2 kg/m^3",
+    "~0.1 kg/m^3 / ~0.1 kg/m^3",
+    "~100 kg/m^3 / ~100 kg/m^3"
+   ],
+   "answer": 1,
+   "explanation": "हवा का घनत्व लगभग 1.2 kg/m^3 होता है।\nAir density is about 1.2 kg/m^3."
+  },
+  {
+   "id": "C10SCI-14-225",
+   "q": "सूरज का तापमान लगभग कितना होता है? / Sun's temperature?",
+   "options": [
+    "~100000°C / ~100000°C",
+    "~100°C / ~100°C",
+    "~1000°C / ~1000°C",
+    "~5500°C (surface) / ~5500°C (surface)"
+   ],
+   "answer": 3,
+   "explanation": "सूरज का सतह तापमान लगभग 5500°C होता है।\nSun's surface temperature is about 5500°C."
+  },
+  {
+   "id": "C10SCI-14-226",
+   "q": "पृथ्वी का तापमान लगभग कितना होता है? / Earth's temperature?",
+   "options": [
+    "~0°C / ~0°C",
+    "~100°C / ~100°C",
+    "~15°C / ~15°C",
+    "~50°C / ~50°C"
+   ],
+   "answer": 2,
+   "explanation": "पृथ्वी का औसत तापमान लगभग 15°C होता है।\nEarth's average temperature is about 15°C."
+  },
+  {
+   "id": "C10SCI-14-227",
+   "q": "वायुमंडल का तापमान लगभग कितना होता है? / Atmosphere temperature?",
+   "options": [
+    "~1000°C / ~1000°C",
+    "~100°C / ~100°C",
+    "~500°C / ~500°C",
+    "~-50°C to 15°C / ~-50°C to 15°C"
+   ],
+   "answer": 3,
+   "explanation": "वायुमंडल का तापमान लगभग -50°C से 15°C होता है।\nAtmosphere temperature is about -50°C to 15°C."
+  },
+  {
+   "id": "C10SCI-14-228",
+   "q": "समुद्र का तापमान लगभग कितना होता है? / Ocean temperature?",
+   "options": [
+    "~50°C / ~50°C",
+    "~100°C / ~100°C",
+    "~0-30°C / ~0-30°C",
+    "~200°C / ~200°C"
+   ],
+   "answer": 2,
+   "explanation": "समुद्र का तापमान लगभग 0-30°C होता है।\nOcean temperature is about 0-30°C."
+  },
+  {
+   "id": "C10SCI-14-229",
+   "q": "पृथ्वी का आयु लगभग कितना है? / Earth's age?",
+   "options": [
+    "~4.5 अरब वर्ष / ~4.5 billion years",
+    "~1 अरब वर्ष / ~1 billion years",
+    "~10 अरब वर्ष / ~10 billion years",
+    "~100 अरब वर्ष / ~100 billion years"
+   ],
+   "answer": 0,
+   "explanation": "पृथ्वी की आयु लगभग 4.5 अरब वर्ष है।\nEarth's age is about 4.5 billion years."
+  },
+  {
+   "id": "C10SCI-14-230",
+   "q": "सूरज की आयु लगभग कितना है? / Sun's age?",
+   "options": [
+    "~1 अरब वर्ष / ~1 billion years",
+    "~4.6 अरब वर्ष / ~4.6 billion years",
+    "~10 अरब वर्ष / ~10 billion years",
+    "~100 अरब वर्ष / ~100 billion years"
+   ],
+   "answer": 1,
+   "explanation": "सूरज की आयु लगभग 4.6 अरब वर्ष है।\nSun's age is about 4.6 billion years."
+  },
+  {
+   "id": "C10SCI-14-231",
+   "q": "ब्रह्मांड की आयु लगभग कितना है? / Universe's age?",
+   "options": [
+    "~1 अरब वर्ष / ~1 billion years",
+    "~4.5 अरब वर्ष / ~4.5 billion years",
+    "~13.8 अरब वर्ष / ~13.8 billion years",
+    "~100 अरब वर्ष / ~100 billion years"
+   ],
+   "answer": 2,
+   "explanation": "ब्रह्मांड की आयु लगभग 13.8 अरब वर्ष है।\nUniverse's age is about 13.8 billion years."
+  },
+  {
+   "id": "C10SCI-14-232",
+   "q": "प्रकाश की गति कितनी है? / Speed of light?",
+   "options": [
+    "3×10^7 m/s / 3×10^7 m/s",
+    "3×10^6 m/s / 3×10^6 m/s",
+    "3×10^5 m/s / 3×10^5 m/s",
+    "3×10^8 m/s / 3×10^8 m/s"
+   ],
+   "answer": 3,
+   "explanation": "प्रकाश की गति 3×10^8 m/s है।\nSpeed of light is 3×10^8 m/s."
+  }
+ ]
+}
