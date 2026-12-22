@@ -1,0 +1,1819 @@
+{
+  "chapter": 1,
+  "chapterName": "पुष्पी पादपों में लैंगिक जनन / Sexual Reproduction in Flowering Plants",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-01-001",
+      "q": "पुष्प का कौन सा भाग नर जनन अंग का प्रतिनिधित्व करता है? / Which part of a flower represents the male reproductive organ?",
+      "options": [
+        "जायांग / Gynoecium",
+        "बाह्यदलपुंज / Calyx",
+        "दलपुंज / Corolla",
+        "पुमंग / Androecium"
+      ],
+      "answer": 3,
+      "explanation": "पुमंग (एंड्रोशियम) पुंकेसरों का चक्र है जो पुष्प का नर जनन अंग बनाता है।\nAndroecium is the whorl of stamens that constitutes the male reproductive organ of a flower."
+    },
+    {
+      "id": "C12BIO-01-002",
+      "q": "पुष्प का कौन सा भाग मादा जनन अंग का प्रतिनिधित्व करता है? / Which part of a flower represents the female reproductive organ?",
+      "options": [
+        "पुंतंतु / Filament",
+        "जायांग / Gynoecium",
+        "पुमंग / Androecium",
+        "परागकोश / Anther"
+      ],
+      "answer": 1,
+      "explanation": "जायांग (गायनोशियम) एक या अधिक स्त्रीकेसरों (अंडपों) से बना मादा जनन अंग है।\nGynoecium consists of one or more pistils (carpels) and represents the female reproductive organ."
+    },
+    {
+      "id": "C12BIO-01-003",
+      "q": "एक प्रारूपिक आवृतबीजी पुंकेसर के दो मुख्य भाग कौन से हैं? / What are the two main parts of a typical angiosperm stamen?",
+      "options": [
+        "बाह्यदल और दल / Sepal and petal",
+        "पुंतंतु और परागकोश / Filament and anther",
+        "वर्तिका और वर्तिकाग्र / Style and stigma",
+        "अंडाशय और बीजांड / Ovary and ovule"
+      ],
+      "answer": 1,
+      "explanation": "प्रत्येक पुंकेसर में एक लंबा पतला डंठल (पुंतंतु) और एक द्विपालित सिरा (परागकोश) होता है।\nEach stamen has a long slender stalk called the filament and a terminal bilobed structure called the anther."
+    },
+    {
+      "id": "C12BIO-01-004",
+      "q": "पुंतंतु का समीपस्थ (प्रॉक्सिमल) सिरा पुष्प के किस भाग से जुड़ा होता है? / The proximal end of the filament is attached to which part of the flower?",
+      "options": [
+        "बीजांडकाय / Nucellus",
+        "वर्तिकाग्र / Stigma",
+        "परागकोश / Anther",
+        "पुष्पासन या दल / Thalamus or petal"
+      ],
+      "answer": 3,
+      "explanation": "पुंतंतु का समीपस्थ सिरा पुष्पासन अथवा दल (पंखुड़ी) से जुड़ा होता है।\nThe proximal end of the filament is attached to the thalamus or the petal of the flower."
+    },
+    {
+      "id": "C12BIO-01-005",
+      "q": "एक प्रारूपिक आवृतबीजी परागकोश किस प्रकार का होता है? / How is a typical angiosperm anther described structurally?",
+      "options": [
+        "चतुष्पालित एवं एककोष्ठी / Tetralobed and monothecous",
+        "द्विपालित एवं द्विकोष्ठी (डाइथिकस) / Bilobed and dithecous",
+        "त्रिपालित एवं त्रिकोष्ठी / Trilobed and trithecous",
+        "एकपालित एवं एककोष्ठी / Unilobed and monothecous"
+      ],
+      "answer": 1,
+      "explanation": "सामान्य आवृतबीजी परागकोश द्विपालित होता है और प्रत्येक पालि में दो कोष्ठ (थीका) होते हैं, अतः इसे द्विकोष्ठी कहते हैं।\nA typical angiosperm anther is bilobed with each lobe having two theca, making it dithecous."
+    },
+    {
+      "id": "C12BIO-01-006",
+      "q": "एक प्रारूपिक परागकोश में कितनी लघुबीजाणुधानियाँ (परागपुट) होती हैं? / How many microsporangia (pollen sacs) are present in a typical dithecous anther?",
+      "options": [
+        "चार / Four",
+        "छह / Six",
+        "दो / Two",
+        "आठ / Eight"
+      ],
+      "answer": 0,
+      "explanation": "प्रत्येक पालि में दो लघुबीजाणुधानियाँ होती हैं; दोनों पालियों में कुल चार लघुबीजाणुधानियाँ होती हैं।\nThere are two microsporangia in each lobe, making a total of four microsporangia in a typical anther."
+    },
+    {
+      "id": "C12BIO-01-007",
+      "q": "अनुप्रस्थ काट में परागकोश भित्ति की चार परतों का बाहर से अंदर की ओर सही क्रम क्या है? / What is the correct sequence of the four anther wall layers from outside to inside in a transverse section?",
+      "options": [
+        "बाह्यत्वचा, अंतःस्थीसियम, मध्य परतें, टेपिटम / Epidermis, endothecium, middle layers, tapetum",
+        "बाह्यत्वचा, मध्य परतें, टेपिटम, अंतःस्थीसियम / Epidermis, middle layers, tapetum, endothecium",
+        "अंतःस्थीसियम, बाह्यत्वचा, मध्य परतें, टेपिटम / Endothecium, epidermis, middle layers, tapetum",
+        "टेपिटम, मध्य परतें, अंतःस्थीसियम, बाह्यत्वचा / Tapetum, middle layers, endothecium, epidermis"
+      ],
+      "answer": 0,
+      "explanation": "बाहर से अंदर की ओर परागकोश भित्ति की परतें बाह्यत्वचा, अंतःस्थीसियम, मध्य परतें और टेपिटम हैं।\nFrom outer to inner, the four wall layers of a microsporangium are epidermis, endothecium, middle layers, and tapetum."
+    },
+    {
+      "id": "C12BIO-01-008",
+      "q": "परागकोश भित्ति की कौन सी सबसे भीतरी परत विकासशील परागकणों को पोषण प्रदान करती है? / Which innermost layer of the anther wall nourishes the developing pollen grains?",
+      "options": [
+        "बाह्यत्वचा / Epidermis",
+        "टेपिटम / Tapetum",
+        "मध्य परतें / Middle layers",
+        "अंतःस्थीसियम / Endothecium"
+      ],
+      "answer": 1,
+      "explanation": "टेपिटम सबसे भीतरी परत है जिसकी कोशिकाओं में सघन कोशिकाद्रव्य और एक से अधिक केंद्रक होते हैं; यह परागकणों को पोषण देती है।\nThe tapetum is the innermost wall layer with dense cytoplasm and generally more than one nucleus; it nourishes developing pollen grains."
+    },
+    {
+      "id": "C12BIO-01-009",
+      "q": "परागकोश की किन बाहरी तीन परतों का मुख्य कार्य सुरक्षा और परागकोश स्फुटन में सहायता करना है? / Which three outer wall layers of the anther perform protection and help in dehiscence?",
+      "options": [
+        "बाह्यत्वचा, टेपिटम और बीजाणुजन ऊतक / Epidermis, tapetum and sporogenous tissue",
+        "अंतःस्थीसियम, मध्य परतें और टेपिटम / Endothecium, middle layers and tapetum",
+        "बाह्यत्वचा, अंतःस्थीसियम और मध्य परतें / Epidermis, endothecium and middle layers",
+        "केवल मध्य परतें और टेपिटम / Only middle layers and tapetum"
+      ],
+      "answer": 2,
+      "explanation": "बाहरी तीन परतें (बाह्यत्वचा, अंतःस्थीसियम और मध्य परतें) सुरक्षा प्रदान करती हैं और परागकोश के स्फुटन द्वारा पराग निर्मुक्त होने में सहायक होती हैं।\nThe outer three wall layers (epidermis, endothecium, and middle layers) protect the anther and help in its dehiscence to release pollen."
+    },
+    {
+      "id": "C12BIO-01-010",
+      "q": "तरुण परागकोश में प्रत्येक लघुबीजाणुधानी के केंद्र में स्थित सजातीय कोशिकाओं का समूह क्या कहलाता है? / What is the group of compactly arranged homogenous cells occupying the centre of each microsporangium called?",
+      "options": [
+        "अध्यावरण / Integument",
+        "बीजाणुजन ऊतक / Sporogenous tissue",
+        "भ्रूणपोष / Endosperm",
+        "संयोजी ऊतक / Connective tissue"
+      ],
+      "answer": 1,
+      "explanation": "तरुण परागकोश में लघुबीजाणुधानी के केंद्र में स्थित सुगठित कोशिकाओं के समूह को बीजाणुजन ऊतक कहते हैं।\nIn a young anther, the centre of each microsporangium is occupied by compactly arranged homogenous cells called sporogenous tissue."
+    },
+    {
+      "id": "C12BIO-01-011",
+      "q": "लघुबीजाणुजनन (माइक्रोस्पोरोजेनेसिस) में किस प्रकार का कोशिका विभाजन होता है? / Which type of cell division occurs during microsporogenesis?",
+      "options": [
+        "केवल कोशिकाद्रव्य विभाजन / Cytokinesis only",
+        "अर्धसूत्री विभाजन / Meiotic division",
+        "समसूत्री विभाजन / Mitotic division",
+        "असूत्री विभाजन / Amitotic division"
+      ],
+      "answer": 1,
+      "explanation": "पराग मातृ कोशिका (PMC) में अर्धसूत्री विभाजन द्वारा चार अगुणित लघुबीजाणु बनते हैं।\nEach pollen mother cell (PMC) undergoes meiosis to produce four haploid microspores arranged in a tetrad."
+    },
+    {
+      "id": "C12BIO-01-012",
+      "q": "पराग मातृ कोशिका (PMC) की सूत्रगुणता (प्लॉइडी) क्या होती है? / What is the ploidy of a pollen mother cell (PMC)?",
+      "options": [
+        "द्विगुणित (2n) / Diploid (2n)",
+        "चतुर्गुणित (4n) / Tetraploid (4n)",
+        "त्रिगुणित (3n) / Triploid (3n)",
+        "अगुणित (n) / Haploid (n)"
+      ],
+      "answer": 0,
+      "explanation": "बीजाणुजन ऊतक की कोशिकाएँ द्विगुणित (2n) होती हैं जो पराग मातृ कोशिका के रूप में कार्य करती हैं।\nCells of the sporogenous tissue are diploid (2n) and function as pollen mother cells (PMCs)."
+    },
+    {
+      "id": "C12BIO-01-013",
+      "q": "एक पराग मातृ कोशिका से अर्धसूत्री विभाजन के बाद कितने परागकण बनते हैं? / How many pollen grains are formed from one pollen mother cell after meiosis?",
+      "options": [
+        "आठ / Eight",
+        "एक / One",
+        "दो / Two",
+        "चार / Four"
+      ],
+      "answer": 3,
+      "explanation": "अर्धसूत्री विभाजन से एक द्विगुणित PMC चार अगुणित लघुबीजाणु (परागकण) उत्पन्न करती है।\nOne diploid pollen mother cell divides by meiosis to produce four haploid microspores (pollen grains)."
+    },
+    {
+      "id": "C12BIO-01-014",
+      "q": "100 परागकण बनाने के लिए कितनी पराग मातृ कोशिकाओं में अर्धसूत्री विभाजन की आवश्यकता होगी? / How many pollen mother cells must undergo meiosis to produce 100 pollen grains?",
+      "options": [
+        "50 / 50",
+        "400 / 400",
+        "25 / 25",
+        "100 / 100"
+      ],
+      "answer": 2,
+      "explanation": "1 PMC से 4 परागकण बनते हैं, इसलिए 100 परागकण बनाने के लिए 100/4 = 25 PMC की आवश्यकता होगी।\nSince 1 PMC yields 4 pollen grains, producing 100 pollen grains requires 100/4 = 25 PMCs."
+    },
+    {
+      "id": "C12BIO-01-015",
+      "q": "परागकण किसका प्रतिनिधित्व करता है? / What does a pollen grain represent?",
+      "options": [
+        "नर युग्मकोद्भिद / Male gametophyte",
+        "मादा युग्मकोद्भिद / Female gametophyte",
+        "नर बीजाणुद्भिद / Male sporophyte",
+        "भ्रूणपोष / Endosperm"
+      ],
+      "answer": 0,
+      "explanation": "परागकण आवृतबीजी पौधों में नर युग्मकोद्भिद (मेल गैमीटोफाइट) का प्रतिनिधित्व करता है।\nThe pollen grain represents the male gametophyte in flowering plants."
+    },
+    {
+      "id": "C12BIO-01-016",
+      "q": "परागकण की कठोर बाहरी परत (बाह्यचोल) किस पदार्थ से बनी होती है? / Which substance forms the hard outer layer (exine) of a pollen grain?",
+      "options": [
+        "लिग्निन / Lignin",
+        "पेक्टिन / Pectin",
+        "स्पोरोपोलेनिन / Sporopollenin",
+        "सेल्यूलोज / Cellulose"
+      ],
+      "answer": 2,
+      "explanation": "बाह्यचोल स्पोरोपोलेनिन से बना होता है जो अत्यंत प्रतिरोधी कार्बनिक पदार्थ है और इसे कोई एंजाइम अपघटित नहीं कर सकता।\nThe exine is made of sporopollenin, one of the most resistant organic materials known, withstanding high temperatures, strong acids, and alkalis."
+    },
+    {
+      "id": "C12BIO-01-017",
+      "q": "परागकण के जीवाश्म के रूप में अच्छी तरह संरक्षित रहने का मुख्य कारण क्या है? / What is the main reason pollen grains are well preserved as fossils?",
+      "options": [
+        "उच्च जल मात्रा / High water content",
+        "सेल्यूलोज की उपस्थिति / Presence of cellulose",
+        "टेपिटम की उपस्थिति / Presence of tapetum",
+        "स्पोरोपोलेनिन की उपस्थिति / Presence of sporopollenin"
+      ],
+      "answer": 3,
+      "explanation": "स्पोरोपोलेनिन अत्यधिक प्रतिरोधी होता है, इसलिए परागकण जीवाश्म के रूप में लंबे समय तक संरक्षित रहते हैं।\nBecause of the presence of highly resistant sporopollenin in the exine, pollen grains are well preserved as fossils."
+    },
+    {
+      "id": "C12BIO-01-018",
+      "q": "परागकण के बाह्यचोल में वे स्थान जहाँ स्पोरोपोलेनिन अनुपस्थित होता है, क्या कहलाते हैं? / What are the prominent apertures on the pollen exine where sporopollenin is absent called?",
+      "options": [
+        "अंतःचोल / Intine",
+        "बीजांडद्वार / Micropyle",
+        "पराग नलिका / Pollen tube",
+        "जनन छिद्र / Germ pores"
+      ],
+      "answer": 3,
+      "explanation": "जनन छिद्र (जर्म पोर) वे छिद्र हैं जहाँ स्पोरोपोलेनिन अनुपस्थित होता है और इन्हीं से पराग नलिका बाहर निकलती है।\nGerm pores are apertures in the exine where sporopollenin is absent, allowing the pollen tube to emerge."
+    },
+    {
+      "id": "C12BIO-01-019",
+      "q": "परागकण की भीतरी भित्ति (अंतःचोल/इंटाइन) किन पदार्थों की बनी होती है? / The inner wall (intine) of a pollen grain is composed of which substances?",
+      "options": [
+        "सुबेरिन और लिग्निन / Suberin and lignin",
+        "स्पोरोपोलेनिन और काइटिन / Sporopollenin and chitin",
+        "सेल्यूलोज और पेक्टिन / Cellulose and pectin",
+        "स्टार्च और प्रोटीन / Starch and protein"
+      ],
+      "answer": 2,
+      "explanation": "अंतःचोल (इंटाइन) एक पतली और सतत परत है जो सेल्यूलोज और पेक्टिन से बनी होती है।\nThe intine is a thin, continuous inner wall made up of cellulose and pectin."
+    },
+    {
+      "id": "C12BIO-01-020",
+      "q": "परिपक्व परागकण में उपस्थित दो कोशिकाएँ कौन सी होती हैं? / Which two cells are present in a mature 2-celled pollen grain?",
+      "options": [
+        "लघुबीजाणु और गुरुबीजाणु / Microspore and megaspore",
+        "कायिक कोशिका और जनन कोशिका / Vegetative cell and generative cell",
+        "प्रतिव्यासांत कोशिका और ध्रुवीय कोशिका / Antipodal and polar cell",
+        "सहाय कोशिका और अंड कोशिका / Synergid and egg cell"
+      ],
+      "answer": 1,
+      "explanation": "परिपक्व परागकण में एक बड़ी कायिक (वेजिटेटिव) कोशिका और एक छोटी तर्कु-आकार की जनन (जेनरेटिव) कोशिका होती है।\nA mature pollen grain contains a larger vegetative cell and a smaller spindle-shaped generative cell."
+    },
+    {
+      "id": "C12BIO-01-021",
+      "q": "परागकण की किस कोशिका में प्रचुर खाद्य भंडार और अनियमित आकार का बड़ा केंद्रक होता है? / Which cell of the pollen grain has abundant food reserve and a large irregularly shaped nucleus?",
+      "options": [
+        "प्रतिव्यासांत कोशिका / Antipodal cell",
+        "कायिक कोशिका / Vegetative cell",
+        "टेपिटम कोशिका / Tapetal cell",
+        "जनन कोशिका / Generative cell"
+      ],
+      "answer": 1,
+      "explanation": "कायिक कोशिका आकार में बड़ी होती है, इसमें प्रचुर खाद्य भंडार और अनियमित आकार का बड़ा केंद्रक होता है।\nThe vegetative cell is bigger, has abundant food reserve, and contains a large irregularly shaped nucleus."
+    },
+    {
+      "id": "C12BIO-01-022",
+      "q": "60 प्रतिशत से अधिक आवृतबीजी पादपों में परागकण किस अवस्था में झड़ते हैं? / In over 60 per cent of angiosperms, pollen grains are shed at which stage?",
+      "options": [
+        "एककोशिकीय अवस्था / 1-celled stage",
+        "चतुष्कोशिकीय अवस्था / 4-celled stage",
+        "द्विकोषिकीय अवस्था / 2-celled stage",
+        "त्रिकोषिकीय अवस्था / 3-celled stage"
+      ],
+      "answer": 2,
+      "explanation": "लगभग 60% से अधिक आवृतबीजियों में परागकण द्विकोषिकीय अवस्था (कायिक + जनन कोशिका) में झड़ते हैं।\nIn over 60% of angiosperms, pollen grains are shed at the 2-celled stage (one vegetative and one generative cell)."
+    },
+    {
+      "id": "C12BIO-01-023",
+      "q": "त्रिकोषिकीय अवस्था में परागकण झड़ने पर जनन कोशिका किस विभाजन से दो नर युग्मक बनाती है? / When pollen is shed at the 3-celled stage, the generative cell divides by which division to form two male gametes?",
+      "options": [
+        "असूत्री विभाजन / Amitotic division",
+        "अर्धसूत्री विभाजन / Meiotic division",
+        "बहुविखंडन / Multiple fission",
+        "समसूत्री विभाजन / Mitotic division"
+      ],
+      "answer": 3,
+      "explanation": "जनन कोशिका समसूत्री विभाजन द्वारा दो अगुणित नर युग्मकों का निर्माण करती है।\nThe generative cell divides mitotically to give rise to two haploid male gametes before or after pollen release."
+    },
+    {
+      "id": "C12BIO-01-024",
+      "q": "निम्नलिखित में से कौन सा पौधा भारत में आयातित गेहूँ के साथ आया और अब पराग एलर्जी का प्रमुख कारण है? / Which plant came to India as a contaminant with imported wheat and causes pollen allergy?",
+      "options": [
+        "गाजर घास (पार्थेनियम) / Carrot grass (Parthenium)",
+        "आम / Mango",
+        "गन्ना / Sugarcane",
+        "गुलाब / Rose"
+      ],
+      "answer": 0,
+      "explanation": "पार्थेनियम (गाजर घास) आयातित गेहूँ के साथ भारत आया था और इसके परागकण गंभीर श्वसन एलर्जी और दमा उत्पन्न करते हैं।\nParthenium (carrot grass) entered India as a contaminant with imported wheat and causes pollen allergy and bronchial afflictions."
+    },
+    {
+      "id": "C12BIO-01-025",
+      "q": "परागकणों की जीवनक्षमता बनाए रखने हेतु उन्हें किस तापमान पर द्रव नाइट्रोजन में भंडारित किया जाता है? / At what temperature in liquid nitrogen are pollen grains stored to maintain viability in pollen banks?",
+      "options": [
+        "-78°C / -78°C",
+        "-196°C / -196°C",
+        "0°C / 0°C",
+        "-20°C / -20°C"
+      ],
+      "answer": 1,
+      "explanation": "फसल प्रजनन कार्यक्रमों के लिए पराग बैंकों में परागकणों को -196°C पर द्रव नाइट्रोजन (क्रायोप्रिजर्वेशन) में वर्षों तक संग्रहित रखा जाता है।\nPollen grains can be stored for years in liquid nitrogen at -196°C in pollen banks for crop breeding programmes."
+    },
+    {
+      "id": "C12BIO-01-026",
+      "q": "धान और गेहूँ जैसे अनाजों के परागकण मुक्त होने के कितने समय के भीतर अपनी जीवनक्षमता खो देते हैं? / In cereals such as rice and wheat, pollen grains lose viability within how much time of their release?",
+      "options": [
+        "लगभग 30 दिन / About 30 days",
+        "लगभग 30 घंटे / About 30 hours",
+        "लगभग 30 मिनट / About 30 minutes",
+        "लगभग 1 वर्ष / About 1 year"
+      ],
+      "answer": 2,
+      "explanation": "धान और गेहूँ जैसे अनाजों में परागकण झड़ने के लगभग 30 मिनट के अंदर जीवनक्षमता खो देते हैं।\nIn cereals such as rice and wheat, pollen grains lose viability within about 30 minutes of their release."
+    },
+    {
+      "id": "C12BIO-01-027",
+      "q": "किन कुलों के पौधों के परागकण महीनों तक जीवनक्षम बने रहते हैं? / Members of which families maintain pollen viability for months?",
+      "options": [
+        "पोएसी और लिलिएसी / Poaceae and Liliaceae",
+        "रोजेसी, लेग्युमिनोसी और सोलेनेसी / Rosaceae, Leguminosae and Solanaceae",
+        "केवल पाइनएसी / Pinaceae only",
+        "केवल मालवेसी / Malvaceae only"
+      ],
+      "answer": 1,
+      "explanation": "रोजेसी, लेग्युमिनोसी और सोलेनेसी के कुछ सदस्यों में परागकण महीनों तक अपनी जीवनक्षमता बनाए रखते हैं।\nSome members of Rosaceae, Leguminosae, and Solanaceae maintain pollen viability for months."
+    },
+    {
+      "id": "C12BIO-01-028",
+      "q": "पराग गोलियों और सिरप का उपयोग मुख्यतः किस उद्देश्य से किया जाता है? / Pollen tablets and syrups are mainly used as:",
+      "options": [
+        "खरपतवारनाशी के रूप में / Herbicides",
+        "उर्वरक के रूप में / Fertilisers",
+        "खाद्य संपूरक के रूप में / Food supplements",
+        "कीटनाशक के रूप में / Insecticides"
+      ],
+      "answer": 2,
+      "explanation": "परागकण पोषक तत्वों से भरपूर होते हैं; अतः एथलीट और दौड़ के घोड़ों के लिए पराग गोलियाँ और सिरप खाद्य संपूरक के रूप में प्रयुक्त होते हैं।\nPollen grains are rich in nutrients and are used as food supplements in the form of tablets and syrups, especially by athletes and race horses."
+    },
+    {
+      "id": "C12BIO-01-029",
+      "q": "जब किसी परागकोश की टेपिटम कोशिकाओं में एक से अधिक केंद्रक होते हैं, तो यह अवस्था क्या कहलाती है? / What is the condition called when tapetal cells possess more than one nucleus?",
+      "options": [
+        "एककेंद्रकी / Uninucleate",
+        "बहुकेंद्रकी / Multinucleate",
+        "केंद्रकहीन / Enucleate",
+        "अगुणित / Haploid"
+      ],
+      "answer": 1,
+      "explanation": "टेपिटम कोशिकाओं में सघन कोशिकाद्रव्य होता है और सामान्यतः एक से अधिक केंद्रक (बहुकेंद्रकी) पाए जाते हैं।\nTapetal cells have dense cytoplasm and generally possess more than one nucleus (multinucleate)."
+    },
+    {
+      "id": "C12BIO-01-030",
+      "q": "परागकोश में दोनों पालियों को जोड़ने वाला बंध्य ऊतक क्या कहलाता है? / What is the sterile tissue connecting the two lobes of an anther called?",
+      "options": [
+        "भ्रूणपोष / Endosperm",
+        "अंतःस्थीसियम / Endothecium",
+        "बीजांडवृंत / Funicle",
+        "योजी / Connective"
+      ],
+      "answer": 3,
+      "explanation": "परागकोश की दोनों पालियों को जोड़ने वाली संरचनात्मक ऊतक को योजी (कनेक्टिव) कहते हैं।\nThe connective is the sterile tissue that connects the two lobes of an anther."
+    },
+    {
+      "id": "C12BIO-01-031",
+      "q": "जब जायांग में एक से अधिक स्त्रीकेसर आपस में जुड़े (संगलित) हों, तो उस अवस्था को क्या कहते हैं? / What is the condition called when multiple pistils of a gynoecium are fused together?",
+      "options": [
+        "द्विकोष्ठी (डाइथिकस) / Dithecous",
+        "एकअंडपी (मोनोकार्पेलरी) / Monocarpellary",
+        "युक्तांडपी (सिनकार्पस) / Syncarpous",
+        "वियुक्तांडपी (एपोकार्पस) / Apocarpous"
+      ],
+      "answer": 2,
+      "explanation": "अनेक अंडपों के आपस में जुड़े होने की अवस्था को युक्तांडपी (सिनकार्पस) कहते हैं, जैसे पैपेवर (अफीम) में।\nWhen more than one pistil are fused together, the gynoecium is called syncarpous, as in Papaver."
+    },
+    {
+      "id": "C12BIO-01-032",
+      "q": "वियुक्तांडपी (एपोकार्पस) जायांग का एनसीईआरटी उदाहरण कौन सा है? / Which of the following is an NCERT example of an apocarpous gynoecium?",
+      "options": [
+        "पैपेवर (अफीम) / Papaver",
+        "धान / Rice",
+        "मटर / Pea",
+        "मिशेलिया / Michelia"
+      ],
+      "answer": 3,
+      "explanation": "मिशेलिया में बहुअंडपी जायांग के स्त्रीकेसर स्वतंत्र होते हैं, जिसे वियुक्तांडपी (एपोकार्पस) अवस्था कहते हैं।\nMichelia has a multicarpellary apocarpous gynoecium where the pistils remain free."
+    },
+    {
+      "id": "C12BIO-01-033",
+      "q": "स्त्रीकेसर का वह कौन सा भाग है जो परागकणों को ग्रहण करने के मंच का कार्य करता है? / Which part of the pistil serves as the landing platform for pollen grains?",
+      "options": [
+        "बीजांड / Ovule",
+        "अंडाशय / Ovary",
+        "वर्तिका / Style",
+        "वर्तिकाग्र / Stigma"
+      ],
+      "answer": 3,
+      "explanation": "वर्तिकाग्र स्त्रीकेसर का शीर्ष भाग है जो परागकणों को ग्रहण करता है।\nThe stigma serves as the landing platform for pollen grains."
+    },
+    {
+      "id": "C12BIO-01-034",
+      "q": "पुष्पी पादपों में गुरुबीजाणुधानी (मेगास्पोरैंगियम) को सामान्यतः किस नाम से जाना जाता है? / What is the megasporangium commonly called in flowering plants?",
+      "options": [
+        "अंडाशय / Ovary",
+        "परागपुट / Pollen sac",
+        "बीजांड / Ovule",
+        "भ्रूणकोष / Embryo sac"
+      ],
+      "answer": 2,
+      "explanation": "अंडाशय के भीतर बीजांडासन से जुड़ी संरचना बीजांड (ओव्यूल) कहलाती है, जो गुरुबीजाणुधानी होती है।\nThe ovule is a small structure attached to the placenta inside the ovary and represents the megasporangium."
+    },
+    {
+      "id": "C12BIO-01-035",
+      "q": "वह डंठल जिसके द्वारा बीजांड बीजांडासन (प्लेसेंटा) से जुड़ा होता है, क्या कहलाता है? / What is the stalk by which the ovule is attached to the placenta called?",
+      "options": [
+        "बीजांडवृंत (फ्यूनिकल) / Funicle",
+        "निभाग (कैलाजा) / Chalaza",
+        "अध्यावरण / Integument",
+        "नाभिका (हाइलम) / Hilum"
+      ],
+      "answer": 0,
+      "explanation": "बीजांडवृंत (फ्यूनिकल) वह डंठल है जो बीजांड को बीजांडासन से जोड़ता है।\nThe funicle is the stalk attaching the ovule to the placenta."
+    },
+    {
+      "id": "C12BIO-01-036",
+      "q": "बीजांड का शरीर बीजांडवृंत से जिस बिंदु पर संलयित होता है, उसे क्या कहते हैं? / What is the junction where the body of the ovule fuses with the funicle called?",
+      "options": [
+        "नाभिका (हाइलम) / Hilum",
+        "बीजांडकाय / Nucellus",
+        "बीजांडद्वार (माइक्रोपाइल) / Micropyle",
+        "निभाग (कैलाजा) / Chalaza"
+      ],
+      "answer": 0,
+      "explanation": "नाभिका (हाइलम) बीजांड और बीजांडवृंत के बीच संधि स्थल को दर्शाता है।\nThe hilum represents the junction between the ovule and the funicle."
+    },
+    {
+      "id": "C12BIO-01-037",
+      "q": "बीजांड के चारों ओर सुरक्षात्मक आवरण को क्या कहते हैं? / What are the protective envelopes surrounding the ovule called?",
+      "options": [
+        "एल्यूरोन परत / Aleurone layer",
+        "बाह्यचोल / Exine",
+        "अध्यावरण (इंटेग्युमेंट्स) / Integuments",
+        "पेरिकार्प / Pericarp"
+      ],
+      "answer": 2,
+      "explanation": "बीजांड एक या दो सुरक्षात्मक आवरणों से घिरा होता है जिन्हें अध्यावरण (इंटेग्युमेंट्स) कहते हैं।\nEach ovule has one or two protective envelopes called integuments."
+    },
+    {
+      "id": "C12BIO-01-038",
+      "q": "बीजांड के शीर्ष पर अध्यावरण से अप्रभावित छोटा खुला द्वार क्या कहलाता है? / What is the small opening at the tip of the ovule where integuments are absent called?",
+      "options": [
+        "जनन छिद्र / Germ pore",
+        "हाइलम / Hilum",
+        "बीजांडद्वार (माइक्रोपाइल) / Micropyle",
+        "निभाग (कैलाजा) / Chalaza"
+      ],
+      "answer": 2,
+      "explanation": "बीजांडद्वार वह छोटा छिद्र है जहाँ अध्यावरण नहीं होते; पराग नलिका प्रायः यहीं से प्रवेश करती है।\nThe micropyle is a small opening at the tip of the ovule not covered by integuments."
+    },
+    {
+      "id": "C12BIO-01-039",
+      "q": "बीजांडद्वार के विपरीत स्थित बीजांड का आधारी भाग क्या कहलाता है? / What is the basal part of the ovule opposite to the micropylar end called?",
+      "options": [
+        "निभाग (कैलाजा) / Chalaza",
+        "बीजांडवृंत / Funicle",
+        "भ्रूणपोष / Endosperm",
+        "अंड उपकरण / Egg apparatus"
+      ],
+      "answer": 0,
+      "explanation": "बीजांडद्वार के ठीक विपरीत स्थित सिरा निभाग (कैलाजा) कहलाता है।\nOpposite to the micropylar end is the chalaza, representing the basal part of the ovule."
+    },
+    {
+      "id": "C12BIO-01-040",
+      "q": "अध्यावरण से घिरा कोशिकाओं का पुंज जिसमें प्रचुर आरक्षित खाद्य पदार्थ होता है, क्या कहलाता है? / What is the mass of cells enclosed within the integuments having abundant reserve food materials called?",
+      "options": [
+        "पुष्पासन / Thalamus",
+        "बीजांडकाय (न्यूसेलस) / Nucellus",
+        "परागपुट / Pollen sac",
+        "भ्रूणकोष / Embryo sac"
+      ],
+      "answer": 1,
+      "explanation": "बीजांडकाय (न्यूसेलस) अध्यावरण के भीतर स्थित कोशिकाओं का पुंज है जिसमें प्रचुर खाद्य भंडार होता है।\nThe nucellus is the mass of cells enclosed within the integuments with abundant reserve food materials."
+    },
+    {
+      "id": "C12BIO-01-041",
+      "q": "गुरुबीजाणुधानी (बीजांड) के भीतर एक अकेली क्रियाशील गुरुबीजाणु से भ्रूणकोष के बनने की विधि क्या कहलाती है? / What is the method of embryo sac formation from a single megaspore called?",
+      "options": [
+        "असंगजनन / Apomixis",
+        "द्विबीजाणुज विकास / Bisporic development",
+        "एकबीजाणुज विकास (मोनोस्पोरिक डेवलपमेंट) / Monosporic development",
+        "चतुष्बीजाणुज विकास / Tetrasporic development"
+      ],
+      "answer": 2,
+      "explanation": "अधिकांश आवृतबीजियों में चार गुरुबीजाणुओं में से केवल एक क्रियाशील रहता है और उसी से भ्रूणकोष बनता है; इसे एकबीजाणुज विकास कहते हैं।\nIn a majority of flowering plants, only one of the four megaspores is functional and develops into the embryo sac; this is called monosporic development."
+    },
+    {
+      "id": "C12BIO-01-042",
+      "q": "आवृतबीजी पादपों में चार गुरुबीजाणुओं में से कितने सामान्यतः क्रियाशील होते हैं? / How many of the four megaspores formed by meiosis are generally functional in angiosperms?",
+      "options": [
+        "चार / Four",
+        "दो / Two",
+        "तीन / Three",
+        "एक / One"
+      ],
+      "answer": 3,
+      "explanation": "चार में से तीन गुरुबीजाणु अपह्रासित (नष्ट) हो जाते हैं और केवल एक (प्रायः निभागी सिरे वाला) क्रियाशील रहता है।\nThree of the four megaspores degenerate and only one remains functional to form the embryo sac."
+    },
+    {
+      "id": "C12BIO-01-043",
+      "q": "एक परिपक्व आवृतबीजी भ्रूणकोष (मादा युग्मकोद्भिद) में कोशिकाओं और केंद्रकों की संख्या कितनी होती है? / How many cells and nuclei are present in a mature angiosperm embryo sac?",
+      "options": [
+        "8-कोशिकीय और 8-केंद्रकीय / 8-celled and 8-nucleate",
+        "7-कोशिकीय और 8-केंद्रकीय / 7-celled and 8-nucleate",
+        "7-कोशिकीय और 7-केंद्रकीय / 7-celled and 7-nucleate",
+        "8-कोशिकीय और 7-केंद्रकीय / 8-celled and 7-nucleate"
+      ],
+      "answer": 1,
+      "explanation": "परिपक्व भ्रूणकोष 7-कोशिकीय होता है (3 अंड उपकरण + 3 प्रतिव्यासांत + 1 केंद्रीय कोशिका) और इसमें कुल 8 केंद्रक होते हैं।\nA typical mature angiosperm embryo sac is 7-celled (egg apparatus with 3 cells, 3 antipodals, and 1 central cell) and 8-nucleate."
+    },
+    {
+      "id": "C12BIO-01-044",
+      "q": "भ्रूणकोष में अंड उपकरण किन कोशिकाओं से मिलकर बनता है? / Which cells constitute the egg apparatus in the embryo sac?",
+      "options": [
+        "दो ध्रुवीय केंद्रक और एक अंड कोशिका / Two polar nuclei and one egg cell",
+        "एक अंड कोशिका और दो प्रतिव्यासांत कोशिकाएँ / One egg cell and two antipodals",
+        "तीन प्रतिव्यासांत कोशिकाएँ / Three antipodal cells",
+        "एक अंड कोशिका और दो सहाय कोशिकाएँ / One egg cell and two synergids"
+      ],
+      "answer": 3,
+      "explanation": "बीजांडद्वारी सिरे पर अंड उपकरण एक अंड कोशिका और दो सहाय (सिनर्जिड) कोशिकाओं से मिलकर बनता है।\nAt the micropylar end, the egg apparatus consists of one egg cell and two synergids."
+    },
+    {
+      "id": "C12BIO-01-045",
+      "q": "तंतुरूप समुच्चय (फिलीफॉर्म एपरेटस) भ्रूणकोष की किस कोशिका में पाया जाता है? / In which cell of the embryo sac is the filiform apparatus found?",
+      "options": [
+        "केंद्रीय कोशिका / Central cell",
+        "अंड कोशिका / Egg cell",
+        "सहाय कोशिकाएँ (सिनर्जिड्स) / Synergids",
+        "प्रतिव्यासांत कोशिकाएँ / Antipodals"
+      ],
+      "answer": 2,
+      "explanation": "सहाय कोशिकाओं के बीजांडद्वारी सिरे पर विशेष कोशिकीय स्थूलन होते हैं जिन्हें तंतुरूप समुच्चय कहते हैं; यह पराग नलिका को मार्गदर्शित करता है।\nSynergids possess special cellular thickenings at the micropylar tip called the filiform apparatus, which guides pollen tubes into the synergid."
+    },
+    {
+      "id": "C12BIO-01-046",
+      "q": "तंतुरूप समुच्चय का मुख्य कार्य क्या है? / What is the main function of the filiform apparatus?",
+      "options": [
+        "फल का विकास करना / Developing the fruit",
+        "अंड कोशिका को सुरक्षा देना / Protecting the egg cell",
+        "भ्रूणपोष का निर्माण करना / Forming the endosperm",
+        "सहाय कोशिका में पराग नलिका को मार्गदर्शित करना / Guiding pollen tubes into the synergid"
+      ],
+      "answer": 3,
+      "explanation": "तंतुरूप समुच्चय पराग नलिकाओं को सहाय कोशिका के अंदर प्रवेश करने में महत्वपूर्ण मार्गदर्शन प्रदान करता है।\nThe filiform apparatus plays an important role in guiding the pollen tubes into the synergid."
+    },
+    {
+      "id": "C12BIO-01-047",
+      "q": "भ्रूणकोष के निभागी (कैलाजल) सिरे पर स्थित तीन कोशिकाएँ क्या कहलाती हैं? / What are the three cells located at the chalazal end of the embryo sac called?",
+      "options": [
+        "सहाय कोशिकाएँ (सिनर्जिड्स) / Synergids",
+        "ध्रुवीय कोशिकाएँ / Polar cells",
+        "प्रतिव्यासांत कोशिकाएँ (एंटीपोडल्स) / Antipodals",
+        "अंड कोशिकाएँ / Egg cells"
+      ],
+      "answer": 2,
+      "explanation": "निभागी सिरे पर स्थित तीन कोशिकाओं को प्रतिव्यासांत (एंटीपोडल्स) कोशिकाएँ कहते हैं।\nThe three cells at the chalazal end of the embryo sac are called the antipodals."
+    },
+    {
+      "id": "C12BIO-01-048",
+      "q": "भ्रूणकोष की किस सबसे बड़ी कोशिका में दो ध्रुवीय केंद्रक पाए जाते हैं? / Which largest cell of the embryo sac contains two polar nuclei?",
+      "options": [
+        "अंड कोशिका / Egg cell",
+        "सहाय कोशिका / Synergid",
+        "प्रतिव्यासांत कोशिका / Antipodal cell",
+        "केंद्रीय कोशिका / Central cell"
+      ],
+      "answer": 3,
+      "explanation": "केंद्रीय कोशिका भ्रूणकोष की सबसे बड़ी कोशिका होती है जिसमें अंड उपकरण के नीचे दो ध्रुवीय केंद्रक होते हैं।\nThe large central cell lies below the egg apparatus and contains two polar nuclei."
+    },
+    {
+      "id": "C12BIO-01-049",
+      "q": "एक अंडाशय में केवल एक बीजांड होने का सही उदाहरण कौन सा है? / Which is a correct example of an ovary containing only a single ovule?",
+      "options": [
+        "गेहूँ, धान, आम / Wheat, paddy, mango",
+        "मटर, गेहूँ, तरबूज / Pea, wheat, watermelon",
+        "टमाटर, पपीता, आम / Tomato, papaya, mango",
+        "पपीता, तरबूज, ऑर्किड / Papaya, watermelon, orchids"
+      ],
+      "answer": 0,
+      "explanation": "गेहूँ, धान और आम के अंडाशय में एक ही बीजांड होता है, जबकि पपीता, तरबूज और ऑर्किड में अनेक बीजांड होते हैं।\nWheat, paddy, and mango have one ovule per ovary, whereas papaya, watermelon, and orchids have many ovules."
+    },
+    {
+      "id": "C12BIO-01-050",
+      "q": "अनेक बीजांड वाले अंडाशय का सही एनसीईआरटी उदाहरण समूह कौन सा है? / Which group represents ovaries containing many ovules as per NCERT?",
+      "options": [
+        "पपीता, तरबूज, ऑर्किड / Papaya, watermelon, orchids",
+        "आम, पपीता, धान / Mango, papaya, paddy",
+        "गेहूँ, धान, आम / Wheat, paddy, mango",
+        "केवल गेहूँ और आम / Wheat and mango only"
+      ],
+      "answer": 0,
+      "explanation": "पपीता, तरबूज और ऑर्किड के प्रत्येक अंडाशय में बहुत से बीजांड पाए जाते हैं।\nPapaya, watermelon, and orchids contain numerous ovules in each ovary."
+    },
+    {
+      "id": "C12BIO-01-051",
+      "q": "गुरुबीजाणु मातृ कोशिका (MMC) सामान्यतः बीजांडकाय के किस क्षेत्र में विभेदित होती है? / The megaspore mother cell (MMC) usually differentiates in which region of the nucellus?",
+      "options": [
+        "नाभिका क्षेत्र / Hilar region",
+        "बीजांडद्वारी क्षेत्र / Micropylar region",
+        "बीजांडवृंत क्षेत्र / Funicular region",
+        "निभागी क्षेत्र / Chalazal region"
+      ],
+      "answer": 1,
+      "explanation": "बीजांड प्रायः बीजांडकाय के बीजांडद्वारी क्षेत्र में एक अकेली गुरुबीजाणु मातृ कोशिका (MMC) विभेदित करता है।\nOvules generally differentiate a single megaspore mother cell (MMC) in the micropylar region of the nucellus."
+    },
+    {
+      "id": "C12BIO-01-052",
+      "q": "मादा युग्मकोद्भिद के विकास में क्रियाशील गुरुबीजाणु के केंद्रक में कितने क्रमिक समसूत्री विभाजन होते हैं? / How many successive mitotic divisions occur in the nucleus of the functional megaspore to form the 8-nucleate embryo sac?",
+      "options": [
+        "तीन / Three",
+        "दो / Two",
+        "चार / Four",
+        "एक / One"
+      ],
+      "answer": 0,
+      "explanation": "पहले समसूत्री विभाजन से 2 केंद्रक, दूसरे से 4 केंद्रक और तीसरे से 8 केंद्रक बनते हैं।\nThree successive free-nuclear mitotic divisions produce 2, then 4, and finally 8 nuclei."
+    },
+    {
+      "id": "C12BIO-01-053",
+      "q": "निम्नलिखित में से किस प्रकार के विभाजन भ्रूणकोष के 8-केंद्रकीय चरण तक मुक्त-केंद्रकीय (फ्री-न्यूक्लियर) होते हैं? / The mitotic divisions leading up to the 8-nucleate stage of the embryo sac are strictly:",
+      "options": [
+        "कोशिकीय / Cellular",
+        "असूत्री / Amitotic",
+        "अर्धसूत्री / Meiotic",
+        "मुक्त-केंद्रकीय / Free-nuclear"
+      ],
+      "answer": 3,
+      "explanation": "8-केंद्रकीय अवस्था तक केंद्रकीय विभाजन के तुरंत बाद कोशिका भित्ति नहीं बनती, अतः ये मुक्त-केंद्रकीय होते हैं।\nThe mitotic divisions up to the 8-nucleate stage are strictly free-nuclear, not immediately followed by cell wall formation."
+    },
+    {
+      "id": "C12BIO-01-054",
+      "q": "निम्नलिखित में से किसे बीजांड के भीतर मादा युग्मकोद्भिद कहा जाता है? / Which structure within the ovule is called the female gametophyte?",
+      "options": [
+        "बीजांडवृंत / Funicle",
+        "भ्रूणकोष / Embryo sac",
+        "अध्यावरण / Integument",
+        "बीजांडकाय / Nucellus"
+      ],
+      "answer": 1,
+      "explanation": "पुष्पी पादपों में भ्रूणकोष (एम्ब्रियो सैक) ही मादा युग्मकोद्भिद होता है।\nIn flowering plants, the embryo sac situated inside the ovule represents the female gametophyte."
+    },
+    {
+      "id": "C12BIO-01-055",
+      "q": "आवृतबीजी बीजांड के किस भाग की सूत्रगुणता अगुणित (n) होती है? / Which part of a flowering plant ovule before fertilisation is haploid (n)?",
+      "options": [
+        "अध्यावरण / Integument",
+        "बीजांडवृंत / Funicle",
+        "बीजांडकाय / Nucellus",
+        "अंड कोशिका / Egg cell"
+      ],
+      "answer": 3,
+      "explanation": "अंड कोशिका, सहाय कोशिकाएँ और प्रतिव्यासांत कोशिकाएँ अगुणित (n) होती हैं, जबकि बीजांडकाय और अध्यावरण द्विगुणित (2n) होते हैं।\nEgg cell, synergids, and antipodals are haploid (n), whereas nucellus and integuments are diploid (2n)."
+    },
+    {
+      "id": "C12BIO-01-056",
+      "q": "निषेचन से पूर्व केंद्रीय कोशिका में स्थित दो ध्रुवीय केंद्रकों के संलयन से बना द्वितीयक केंद्रक कैसा होता है? / What is the ploidy of the secondary nucleus formed by the fusion of two polar nuclei?",
+      "options": [
+        "चतुर्गुणित (4n) / Tetraploid (4n)",
+        "अगुणित (n) / Haploid (n)",
+        "त्रिगुणित (3n) / Triploid (3n)",
+        "द्विगुणित (2n) / Diploid (2n)"
+      ],
+      "answer": 3,
+      "explanation": "दो अगुणित (n) ध्रुवीय केंद्रकों के मिलने से द्विगुणित (2n) द्वितीयक केंद्रक बनता है।\nFusion of two haploid (n) polar nuclei forms a diploid (2n) secondary nucleus."
+    },
+    {
+      "id": "C12BIO-01-057",
+      "q": "एकलिंगी एवं द्विलिंगी दोनों अवस्थाओं के अध्ययन में, किस संरचना में बीजांड लगे होते हैं? / Inside the ovarian cavity, ovules arise from which tissue?",
+      "options": [
+        "बीजांडासन (प्लेसेंटा) / Placenta",
+        "बाह्यदल / Sepal",
+        "वर्तिका / Style",
+        "पुंतंतु / Filament"
+      ],
+      "answer": 0,
+      "explanation": "अंडाशय गुहा (कोष्ठक) के भीतर स्थित बीजांडासन (प्लेसेंटा) से बीजांड उत्पन्न होते हैं।\nThe placenta is located inside the ovarian cavity and gives rise to the megasporangia (ovules)."
+    },
+    {
+      "id": "C12BIO-01-058",
+      "q": "कथन (A): आवृतबीजी का भ्रूणकोष 7-कोशिकीय और 8-केंद्रकीय होता है। कारण (R): केंद्रीय कोशिका में दो ध्रुवीय केंद्रक होते हैं। सही विकल्प चुनिए। / Assertion (A): An angiosperm embryo sac is 7-celled and 8-nucleate. Reason (R): The central cell contains two polar nuclei. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A गलत है किंतु R सही है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "तीन अंड उपकरण कोशिकाएँ, तीन प्रतिव्यासांत कोशिकाएँ और दो ध्रुवीय केंद्रकों वाली एक केंद्रीय कोशिका मिलकर 7-कोशिकीय, 8-केंद्रकीय संरचना बनाती हैं।\nThree cells of the egg apparatus, three antipodals, and one large central cell containing two polar nuclei make the embryo sac 7-celled and 8-nucleate."
+    },
+    {
+      "id": "C12BIO-01-059",
+      "q": "परागकणों का परागकोश से उसी पुष्प के वर्तिकाग्र तक स्थानांतरण क्या कहलाता है? / What is the transfer of pollen grains from the anther to the stigma of the same flower called?",
+      "options": [
+        "परनिषेचन (जीनोगैमी) / Xenogamy",
+        "स्वयुग्मन (ऑटोगैमी) / Autogamy",
+        "त्रि-संलयन / Triple fusion",
+        "सजातपुष्पी परागण (गीटोनोगैमी) / Geitonogamy"
+      ],
+      "answer": 1,
+      "explanation": "एक ही पुष्प के भीतर परागकोश से वर्तिकाग्र तक परागण स्वयुग्मन (ऑटोगैमी) कहलाता है।\nTransfer of pollen grains from the anther to the stigma of the same flower is called autogamy."
+    },
+    {
+      "id": "C12BIO-01-060",
+      "q": "वे पुष्प जो कभी नहीं खिलते और सदैव बंद रहते हैं, क्या कहलाते हैं? / What are flowers which do not open at all called?",
+      "options": [
+        "वायु-परागित पुष्प / Anemophilous flowers",
+        "अनुन्मील्य परागणी पुष्प (क्लिस्टोगैमस) / Cleistogamous flowers",
+        "उन्मील्य परागणी पुष्प (कैस्मोगैमस) / Chasmogamous flowers",
+        "एकलिंगी पुष्प / Unisexual flowers"
+      ],
+      "answer": 1,
+      "explanation": "अनुन्मील्य परागणी (क्लिस्टोगैमस) पुष्प कभी नहीं खुलते जिससे उनमें स्वयुग्मन सुनिश्चित रहता है।\nCleistogamous flowers remain closed and do not open at all, ensuring assured autogamy."
+    },
+    {
+      "id": "C12BIO-01-061",
+      "q": "निम्नलिखित में से किन पौधों में उन्मील्य (कैस्मोगैमस) और अनुन्मील्य (क्लिस्टोगैमस) दोनों प्रकार के पुष्प पाए जाते हैं? / Which group of plants produces both chasmogamous and cleistogamous flowers?",
+      "options": [
+        "वेलिसनेरिया, हाइड्रिला और जोस्टेरा / Vallisneria, Hydrilla and Zostera",
+        "आम, गुलाब और पपीता / Mango, rose and papaya",
+        "वायोल, ऑक्सेलिस और कोमेलिना / Viola, Oxalis and Commelina",
+        "मक्का, धान और गेहूँ / Maize, rice and wheat"
+      ],
+      "answer": 2,
+      "explanation": "वायोल (कॉमन पैंसी), ऑक्सेलिस और कोमेलिना दोनों प्रकार के पुष्प उत्पन्न करते हैं।\nViola (common pansy), Oxalis, and Commelina produce both chasmogamous and cleistogamous flowers."
+    },
+    {
+      "id": "C12BIO-01-062",
+      "q": "अनुन्मील्य परागणी पुष्पों का मुख्य लाभ क्या है? / What is the main advantage of cleistogamous flowers?",
+      "options": [
+        "उच्च आनुवंशिक विविधता / High genetic variation",
+        "परागकणों की अनुपस्थिति में भी सुनिश्चित बीज-निर्माण / Assured seed-set even in the absence of pollinators",
+        "बड़े आकर्षक पुष्प / Large showy flowers",
+        "पर-परागण को बढ़ावा / Promoting cross-pollination"
+      ],
+      "answer": 1,
+      "explanation": "क्लिस्टोगैमस पुष्प बंद रहते हैं, इसलिए परागणकों की अनुपस्थिति में भी इनमें निश्चित रूप से बीज बनते हैं।\nBecause cleistogamous flowers are invariably autogamous, they produce assured seed-set even without pollinators."
+    },
+    {
+      "id": "C12BIO-01-063",
+      "q": "एक ही पादप के एक पुष्प के परागकणों का दूसरे पुष्प के वर्तिकाग्र तक स्थानांतरण क्या कहलाता है? / Transfer of pollen grains from the anther to the stigma of another flower of the same plant is called:",
+      "options": [
+        "सजातपुष्पी परागण (गीटोनोगैमी) / Geitonogamy",
+        "परनिषेचन (जीनोगैमी) / Xenogamy",
+        "स्वयुग्मन (ऑटोगैमी) / Autogamy",
+        "द्विनिषेचन / Double fertilisation"
+      ],
+      "answer": 0,
+      "explanation": "सजातपुष्पी परागण (गीटोनोगैमी) कार्यात्मक रूप से पर-परागण है किंतु आनुवंशिक रूप से स्वयुग्मन के समान है।\nGeitonogamy is functionally cross-pollination involving a pollinating agent, but genetically similar to autogamy because pollen comes from the same plant."
+    },
+    {
+      "id": "C12BIO-01-064",
+      "q": "निम्नलिखित में से किस प्रकार का परागण आनुवंशिक रूप से भिन्न प्रकार के परागकणों को वर्तिकाग्र पर लाता है? / Which type of pollination brings genetically different types of pollen grains to the stigma?",
+      "options": [
+        "स्वयुग्मन (ऑटोगैमी) / Autogamy",
+        "सजातपुष्पी परागण (गीटोनोगैमी) / Geitonogamy",
+        "परनिषेचन (जीनोगैमी) / Xenogamy",
+        "अनुन्मील्य परागण / Cleistogamy"
+      ],
+      "answer": 2,
+      "explanation": "जीनोगैमी में एक पौधे के पुष्प से भिन्न पौधे के पुष्प के वर्तिकाग्र पर परागकण पहुँचते हैं, जिससे आनुवंशिक विविधता आती है।\nXenogamy transfers pollen grains from the anther to the stigma of a different plant, bringing genetically different pollen."
+    },
+    {
+      "id": "C12BIO-01-065",
+      "q": "वायु-परागण (एनीमोफिली) करने वाले पुष्पों की सामान्य विशेषता क्या है? / Which is a characteristic feature of wind-pollinated flowers?",
+      "options": [
+        "तीव्र दुर्गंध / Foul odour",
+        "चिपचिपे भारी परागकण / Heavy sticky pollen grains",
+        "रंगीन बड़े दल और मकरंद / Large colourful petals and nectar",
+        "हल्के व अचिपचिपे परागकण तथा पंखनुमा वर्तिकाग्र / Light, non-sticky pollen grains and feathery stigma"
+      ],
+      "answer": 3,
+      "explanation": "वायु-परागित पुष्पों में परागकण हल्के और अचिपचिपे होते हैं तथा वर्तिकाग्र बड़ा व पंखनुमा होता है ताकि वायु से पराग पकड़ सके।\nWind-pollinated flowers produce light, non-sticky pollen grains and often have large feathery stigmas to trap airborne pollen."
+    },
+    {
+      "id": "C12BIO-01-066",
+      "q": "निम्नलिखित में से कौन सा पौधा वायु-परागण का एक प्रमुख उदाहरण है? / Which of the following is a prominent example of wind pollination?",
+      "options": [
+        "अंकोर/युक्का / Yucca",
+        "वेलिसनेरिया / Vallisneria",
+        "जोस्टेरा / Zostera",
+        "मक्का (कॉर्न कॉब) और घासें / Maize (corn cob) and grasses"
+      ],
+      "answer": 3,
+      "explanation": "घासों और मक्का (जिसके रेशे वास्तव में वर्तिका और वर्तिकाग्र हैं) में वायु-परागण सामान्य है।\nWind pollination is quite common in grasses and maize; the tassels of a corn cob are the stigma and style waving in the wind."
+    },
+    {
+      "id": "C12BIO-01-067",
+      "q": "निम्नलिखित में से कौन सा जल-परागित पौधा है? / Which of the following is a water-pollinated plant?",
+      "options": [
+        "जलकुंभी (वॉटर हायसिंथ) / Water hyacinth",
+        "वाटर लिली / Water lily",
+        "मक्का / Maize",
+        "वेलिसनेरिया / Vallisneria"
+      ],
+      "answer": 3,
+      "explanation": "वेलिसनेरिया, हाइड्रिला और समुद्री घास जोस्टेरा जल-परागित पौधे हैं; जलकुंभी और वाटर लिली कीट या वायु द्वारा परागित होते हैं।\nVallisneria, Hydrilla, and Zostera are water-pollinated plants, whereas water hyacinth and water lily are pollinated by insects or wind."
+    },
+    {
+      "id": "C12BIO-01-068",
+      "q": "जलकुंभी (वॉटर हायसिंथ) और वाटर लिली में परागण मुख्यतः किस माध्यम से होता है? / In water hyacinth and water lily, pollination occurs mainly by:",
+      "options": [
+        "कीटों या वायु द्वारा / Insects or wind",
+        "केवल जल द्वारा / Water only",
+        "केवल चमगादड़ों द्वारा / Bats only",
+        "केवल घोंघों द्वारा / Snails only"
+      ],
+      "answer": 0,
+      "explanation": "जलीय आवास में रहने के बावजूद जलकुंभी और वाटर लिली के पुष्प जल स्तर से ऊपर निकलते हैं और कीटों या वायु द्वारा परागित होते हैं।\nAlthough aquatic, the flowers of water hyacinth and water lily emerge above the water level and are pollinated by insects or wind."
+    },
+    {
+      "id": "C12BIO-01-069",
+      "q": "समुद्री घास जोस्टेरा में परागकणों का आकार कैसा होता है? / What is the shape of pollen grains in the seagrass Zostera?",
+      "options": [
+        "घन के आकार के / Cube-shaped",
+        "लंबे रिबन जैसे / Long ribbon-like",
+        "गोल और काँटेदार / Round and spiny",
+        "त्रिकोणाकार / Triangular"
+      ],
+      "answer": 1,
+      "explanation": "समुद्री घास जोस्टेरा के परागकण लंबे रिबन जैसे होते हैं जो जल के भीतर निष्क्रिय रूप से बहते हैं।\nIn seagrasses like Zostera, pollen grains are long, ribbon-like, and are carried passively inside the water."
+    },
+    {
+      "id": "C12BIO-01-070",
+      "q": "जल-परागित जातियों में परागकणों को गीला होने से बचाने के लिए कौन सा आवरण होता है? / What protects pollen grains from wetting in most water-pollinated species?",
+      "options": [
+        "श्लेष्मी (म्यूसिलेजिनस) आवरण / Mucilaginous covering",
+        "लिग्निन परत / Lignin layer",
+        "स्पोरोपोलेनिन की मोटी परत / Thick sporopollenin layer",
+        "क्यूटिकल आवरण / Cuticle coat"
+      ],
+      "answer": 0,
+      "explanation": "अधिकांश जल-परागित पौधों में परागकणों के चारों ओर एक श्लेष्मी आवरण होता है जो उन्हें भीगने से बचाता है।\nIn most water-pollinated species, pollen grains are protected from wetting by a mucilaginous covering."
+    },
+    {
+      "id": "C12BIO-01-071",
+      "q": "निम्नलिखित में से कौन सा पौधा लंबा पुष्प (लगभग 6 फीट) बनाकर कीटों को अंडे देने के लिए सुरक्षित स्थान प्रदान करता है? / Which tallest flower (about 6 feet) provides a safe place to lay eggs as a floral reward?",
+      "options": [
+        "अमोर्फोफैलस / Amorphophallus",
+        "वेलिसनेरिया / Vallisneria",
+        "सूर्यमुखी / Sunflower",
+        "मटर / Pea"
+      ],
+      "answer": 0,
+      "explanation": "अमोर्फोफैलस का पुष्प लगभग 6 फीट ऊँचा होता है और यह कुछ परागणकों को अंडे देने के लिए सुरक्षित स्थान प्रदान करता है।\nAmorphophallus produces the tallest flower (about 6 feet) and offers safe places to lay eggs as a floral reward."
+    },
+    {
+      "id": "C12BIO-01-072",
+      "q": "युक्का (Yucca) पादप और शलभ (मॉथ) कीट के बीच का संबंध किसका उत्कृष्ट उदाहरण है? / The relationship between the Yucca plant and a species of moth is an example of:",
+      "options": [
+        "सह-विकास और पारस्परिक सहजीविता / Co-evolution and obligate mutualism",
+        "प्रतिस्पर्धा / Competition",
+        "परजीविता / Parasitism",
+        "स्वयुग्मन / Autogamy"
+      ],
+      "answer": 0,
+      "explanation": "युक्का और शलभ दोनों एक-दूसरे के बिना अपना जीवन चक्र पूरा नहीं कर सकते; शलभ अंडाशय में अंडे देता है और पुष्प को परागित करता है।\nNeither the moth nor the Yucca plant can complete its life cycle without the other; the moth deposits eggs in the ovary locule while pollinating the flower."
+    },
+    {
+      "id": "C12BIO-01-073",
+      "q": "पुष्पी पादपों में कीट-परागित पुष्प प्रायः किस प्रकार के होते हैं? / Insect-pollinated flowers are usually:",
+      "options": [
+        "हरे और पंखनुमा वर्तिकाग्र वाले / Green with feathery stigma",
+        "सदैव बंद रहने वाले / Always closed",
+        "छोटे, फीके और मकरंदहीन / Small, dull and nectarless",
+        "बड़े, रंगीन, सुगंधित और मकरंदयुक्त / Large, colourful, fragrant and rich in nectar"
+      ],
+      "answer": 3,
+      "explanation": "कीटों को आकर्षित करने के लिए अधिकांश कीट-परागित पुष्प बड़े, चमकीले, सुगंधित और मकरंद से भरपूर होते हैं।\nMajority of insect-pollinated flowers are large, colourful, fragrant, and rich in nectar to attract pollinators."
+    },
+    {
+      "id": "C12BIO-01-074",
+      "q": "मक्खियों और भृंगों (बीटल्स) द्वारा परागित पुष्प सामान्यतः क्या स्रावित करते हैं? / Flowers pollinated by flies and beetles generally secrete:",
+      "options": [
+        "लैटेक्स / Latex",
+        "दुर्गंध / Foul odours",
+        "स्पोरोपोलेनिन / Sporopollenin",
+        "अत्यधिक पानी / Excess water"
+      ],
+      "answer": 1,
+      "explanation": "मक्खियों और भृंगों को आकर्षित करने के लिए ऐसे पुष्प प्रायः दुर्गंध (फौल ओडर) स्रावित करते हैं।\nFlowers pollinated by flies and beetles secrete foul odours to attract these animals."
+    },
+    {
+      "id": "C12BIO-01-075",
+      "q": "स्व-परागण को रोकने और पर-परागण को बढ़ावा देने वाले पौधों में विकसित युक्तियाँ क्या कहलाती हैं? / Devices developed by flowering plants to discourage self-pollination and encourage cross-pollination are called:",
+      "options": [
+        "असंगजनन युक्तियाँ / Apomictic devices",
+        "अनिषेकफलन / Parthenocarpy",
+        "बहिःप्रजनन युक्तियाँ (आउटब्रीडिंग डिवाइसेज) / Outbreeding devices",
+        "अंतःप्रजनन युक्तियाँ / Inbreeding devices"
+      ],
+      "answer": 2,
+      "explanation": "लगातार स्व-परागण से अंतःप्रजनन अवसादन होता है, जिसे रोकने हेतु पौधे बहिःप्रजनन युक्तियाँ विकसित करते हैं।\nContinued self-pollination leads to inbreeding depression, so plants evolve outbreeding devices to promote cross-pollination."
+    },
+    {
+      "id": "C12BIO-01-076",
+      "q": "एकलिंगाश्रयी (डायोशियस) पादप का एनसीईआरटी उदाहरण कौन सा है? / Which of the following is an NCERT example of a dioecious plant?",
+      "options": [
+        "अरंडी / Castor",
+        "मक्का / Maize",
+        "मटर / Pea",
+        "पपीता / Papaya"
+      ],
+      "answer": 3,
+      "explanation": "पपीता एकलिंगाश्रयी (डायोशियस) है जिसमें नर और मादा पुष्प अलग-अलग पौधों पर होते हैं; इससे स्वयुग्मन और सजातपुष्पी परागण दोनों रुकते हैं।\nPapaya is dioecious, bearing male and female flowers on different plants, which prevents both autogamy and geitonogamy."
+    },
+    {
+      "id": "C12BIO-01-077",
+      "q": "उभयलिंगाश्रयी (मोनोशियस) पादप जैसे अरंडी और मक्का किस प्रकार के परागण को रोकते हैं? / Monoecious plants such as castor and maize prevent which type of pollination?",
+      "options": [
+        "स्वयुग्मन, किंतु सजातपुष्पी परागण नहीं / Autogamy, but not geitonogamy",
+        "सजातपुष्पी परागण और स्वयुग्मन दोनों / Both geitonogamy and autogamy",
+        "केवल परनिषेचन / Only xenogamy",
+        "कोई भी नहीं / None"
+      ],
+      "answer": 0,
+      "explanation": "अरंडी और मक्का में नर व मादा पुष्प एक ही पौधे पर अलग-अलग होते हैं; यह स्वयुग्मन रोकता है पर सजातपुष्पी परागण नहीं।\nIn monoecious plants like castor and maize, both male and female flowers are on the same plant, preventing autogamy but not geitonogamy."
+    },
+    {
+      "id": "C12BIO-01-078",
+      "q": "स्व-असंगतता (सेल्फ-इनकम्पैटिबिलिटी) क्या है? / What is self-incompatibility?",
+      "options": [
+        "बीज का सुप्त रहना / Seed dormancy",
+        "परागकोश का फटना / Bursting of anther",
+        "स्व-पराग को अंकुरण या पराग नलिका वृद्धि से रोकने वाली आनुवंशिक क्रियाविधि / Genetic mechanism preventing self-pollen from fertilising ovules",
+        "अंडाशय का फल बनना / Ovary turning into fruit"
+      ],
+      "answer": 2,
+      "explanation": "स्व-असंगतता एक आनुवंशिक क्रियाविधि है जो एक ही पुष्प या उसी पौधे के पराग को बीजांड निषेचित करने से रोकती है।\nSelf-incompatibility is a genetic mechanism that prevents self-pollen from the same flower or plant from fertilising the ovules."
+    },
+    {
+      "id": "C12BIO-01-079",
+      "q": "द्विलिंगी पुष्प से परागकोश को परिपक्व होने से पहले चिमटी द्वारा हटाने की प्रक्रिया क्या कहलाती है? / Removal of anthers from a flower bud before dehiscence using a pair of forceps is called:",
+      "options": [
+        "विपुंसन (इमैस्कुलेशन) / Emasculation",
+        "पराग-स्त्रीकेसर पारस्परिक क्रिया / Pollen-pistil interaction",
+        "संकरण / Hybridisation",
+        "थैली लगाना (बैगिंग) / Bagging"
+      ],
+      "answer": 0,
+      "explanation": "कृत्रिम संकरण में मादा जनक यदि द्विलिंगी पुष्प धारण करता है तो परागकोश स्फुटन से पहले उसे हटाना विपुंसन कहलाता है।\nEmasculation is the removal of anthers from a bisexual flower bud before the anther dehisces during artificial hybridisation."
+    },
+    {
+      "id": "C12BIO-01-080",
+      "q": "विपुंसित पुष्प को अवांछित पराग से संदूषण रोकने के लिए थैली से ढकना क्या कहलाता है? / Covering emasculated flowers with a bag to prevent contamination from unwanted pollen is called:",
+      "options": [
+        "विपुंसन / Emasculation",
+        "थैली लगाना (बैगिंग) / Bagging",
+        "स्वयुग्मन / Autogamy",
+        "निषेचन / Fertilisation"
+      ],
+      "answer": 1,
+      "explanation": "अवांछित परागकणों को वर्तिकाग्र पर पहुँचने से रोकने हेतु बटर पेपर आदि की थैली से पुष्प को ढकना बैगिंग कहलाता है।\nBagging covers the emasculated flower to prevent contamination of its stigma with unwanted pollen."
+    },
+    {
+      "id": "C12BIO-01-081",
+      "q": "यदि कृत्रिम संकरण में मादा जनक एकलिंगी पुष्प उत्पन्न करता है, तो कौन सा कदम आवश्यक नहीं है? / If the female parent produces unisexual flowers in artificial hybridisation, which step is NOT required?",
+      "options": [
+        "नियंत्रित परागण / Controlled pollination",
+        "पुनः बैगिंग / Rebagging",
+        "थैली लगाना (बैगिंग) / Bagging",
+        "विपुंसन (इमैस्कुलेशन) / Emasculation"
+      ],
+      "answer": 3,
+      "explanation": "एकलिंगी मादा पुष्प में पुंकेसर नहीं होते, इसलिए विपुंसन की आवश्यकता नहीं होती; केवल बैगिंग और नियंत्रित परागण किया जाता है।\nSince unisexual female flowers lack anthers, emasculation is not needed; buds are bagged before they open."
+    },
+    {
+      "id": "C12BIO-01-082",
+      "q": "वर्तिकाग्र में संगत और असंगत परागकणों को पहचानने की क्षमता किसके कारण होती है? / The pistil's ability to recognise compatible or incompatible pollen is mediated by:",
+      "options": [
+        "तापमान अंतर / Temperature difference",
+        "परागकण का आकार मात्र / Size of pollen grain only",
+        "केवल वायु दाब / Air pressure only",
+        "पराग और स्त्रीकेसर के रासायनिक घटकों के बीच पारस्परिक क्रिया / Chemical components of pollen interacting with those of the pistil"
+      ],
+      "answer": 3,
+      "explanation": "पराग-स्त्रीकेसर पारस्परिक क्रिया रासायनिक घटकों के निरंतर संवाद द्वारा नियंत्रित होती है।\nRecognition of compatible pollen follows a continuous dialogue mediated by chemical components of the pollen interacting with those of the pistil."
+    },
+    {
+      "id": "C12BIO-01-083",
+      "q": "निम्नलिखित में से किस पुष्प में एक ही पौधे पर अलग-अलग ऊँचाइयों पर परागकोश और वर्तिकाग्र होना स्वयुग्मन रोकता है? / Non-synchronised pollen release and stigma receptivity, or differing positions of anther and stigma, serve to:",
+      "options": [
+        "जीनोगैमी को रोकना / Prevent xenogamy",
+        "द्विनिषेचन को रोकना / Prevent double fertilisation",
+        "सजातपुष्पी परागण को रोकना / Prevent geitonogamy",
+        "स्वयुग्मन को रोकना / Prevent autogamy"
+      ],
+      "answer": 3,
+      "explanation": "पराग मुक्ती और वर्तिकाग्र ग्राह्यता में असमकालिकता तथा परागकोश-वर्तिकाग्र की भिन्न स्थिति स्वयुग्मन को रोकती है।\nAsynchrony in pollen release and stigma receptivity and differing positions of anther and stigma prevent autogamy."
+    },
+    {
+      "id": "C12BIO-01-084",
+      "q": "वे प्राणी जो बिना परागण किए मकरंद या पराग का उपभोग कर लेते हैं, क्या कहलाते हैं? / Animals that consume pollen or nectar without bringing about pollination are called:",
+      "options": [
+        "अपघटक / Decomposers",
+        "पराग या मकरंद लुटेरे (रॉबर्स) / Pollen or nectar robbers",
+        "परागकण वाहक / Pollen vectors",
+        "सहजीवी / Mutualists"
+      ],
+      "answer": 1,
+      "explanation": "कई कीट बिना परागण किए ही मकरंद या पराग खा लेते हैं, जिन्हें पराग/मकरंद लुटेरे कहा जाता है।\nMany insects consume pollen or nectar without achieving pollination; these floral visitors are referred to as pollen/nectar robbers."
+    },
+    {
+      "id": "C12BIO-01-085",
+      "q": "पुष्पी पादपों में जल-परागण कितने वंशों (जेनेरा) तक सीमित है? / Pollination by water is quite rare in flowering plants and is limited to about how many genera?",
+      "options": [
+        "लगभग 30 वंश / About 30 genera",
+        "लगभग 3000 वंश / About 3000 genera",
+        "लगभग 300 वंश / About 300 genera",
+        "लगभग 3 वंश / About 3 genera"
+      ],
+      "answer": 0,
+      "explanation": "जल द्वारा परागण पुष्पी पादपों में काफी दुर्लभ है और यह केवल लगभग 30 वंशों (अधिकतर एकबीजपत्री) तक सीमित है।\nWater pollination is rare in flowering plants and is limited to about 30 genera, mostly monocotyledons."
+    },
+    {
+      "id": "C12BIO-01-086",
+      "q": "निम्नलिखित में से किस प्रकार का परागण वेलिसनेरिया में होता है? / In Vallisneria, pollination takes place:",
+      "options": [
+        "हवा में बहुत ऊँचाई पर / High in the air",
+        "जल की सतह पर / On the surface of water",
+        "भूमिगत / Underground",
+        "जल के भीतर / Inside the water"
+      ],
+      "answer": 1,
+      "explanation": "वेलिसनेरिया में मादा पुष्प लंबे डंठल द्वारा जल की सतह पर पहुँचता है और नर पुष्प/परागकण जल सतह पर तैरकर उससे मिलते हैं।\nIn Vallisneria, the female flower reaches the surface of water by a long stalk and pollen grains are released onto the water surface."
+    },
+    {
+      "id": "C12BIO-01-087",
+      "q": "अधिकतर पुष्पी पादप किस प्रकार के परागण माध्यम का उपयोग करते हैं? / Majority of flowering plants use which type of pollinating agents?",
+      "options": [
+        "वायु / Wind",
+        "जल / Water",
+        "गुरुत्वाकर्षण / Gravity",
+        "जैविक कारक (प्राणी) / Biotic agents (animals)"
+      ],
+      "answer": 3,
+      "explanation": "अधिकांश पुष्पी पादप परागण के लिए प्राणियों (विशेषकर मधुमक्खियों) को जैविक कारकों के रूप में उपयोग करते हैं।\nMajority of flowering plants use a range of animals as biotic pollinating agents, with bees being the dominant insect pollinators."
+    },
+    {
+      "id": "C12BIO-01-088",
+      "q": "अधिकांश कीट परागणकों में कौन सा कीट सर्वाधिक प्रमुख है? / Among the animals, which insect is the dominant biotic pollinating agent?",
+      "options": [
+        "मधुमक्खियाँ / Bees",
+        "मच्छर / Mosquitoes",
+        "तिलचट्टे / Cockroaches",
+        "चींटियाँ / Ants"
+      ],
+      "answer": 0,
+      "explanation": "प्राणियों, विशेषकर कीटों में मधुमक्खियाँ प्रमुख जैविक परागणक होती हैं।\nAmong the animals, insects—particularly bees—are the dominant biotic pollinating agents."
+    },
+    {
+      "id": "C12BIO-01-089",
+      "q": "बंद पुष्प (क्लिस्टोगैमस) के परागकोश वर्तिकाग्र के किस प्रकार स्थित होते हैं? / In cleistogamous flowers, the anthers and stigma:",
+      "options": [
+        "वायु में लटके रहते हैं / Hang freely in the air",
+        "एक-दूसरे के अत्यंत निकट स्थित होते हैं / Lie close to each other",
+        "अलग-अलग पौधों पर होते हैं / Are on different plants",
+        "अनुपस्थित होते हैं / Are absent"
+      ],
+      "answer": 1,
+      "explanation": "अनुन्मील्य परागणी पुष्पों में परागकोश और वर्तिकाग्र पास-पास स्थित होते हैं, जिससे स्फुटन पर परागकण सीधे वर्तिकाग्र के संपर्क में आते हैं।\nIn cleistogamous flowers, anthers and stigma lie close to each other, so pollen grains come in contact with the stigma upon dehiscence."
+    },
+    {
+      "id": "C12BIO-01-090",
+      "q": "परागकण में जनन कोशिका के विभाजन से दो नर युग्मक किस अवस्था में बनते हैं जब परागकण द्विकोषिकीय झड़ता है? / In plants shedding pollen at the 2-celled stage, the generative cell divides to form two male gametes:",
+      "options": [
+        "निषेचन के बाद / After fertilisation",
+        "बीज अंकुरण के समय / During seed germination",
+        "परागकोश स्फुटन से पहले / Before anther dehiscence",
+        "वर्तिका में पराग नलिका की वृद्धि के दौरान / During the growth of the pollen tube in the stigma/style"
+      ],
+      "answer": 3,
+      "explanation": "द्विकोषिकीय परागकणों में जनन कोशिका वर्तिका में पराग नलिका की वृद्धि के समय विभाजित होकर दो नर युग्मक बनाती है।\nIn plants that shed pollen in the 2-celled condition, the generative cell divides during the growth of the pollen tube to form two male gametes."
+    },
+    {
+      "id": "C12BIO-01-091",
+      "q": "परिपक्व परागकण की बाह्यचोल (exine) किस अत्यंत प्रतिरोधी कार्बनिक पदार्थ से बनी होती है? / The exine of a mature pollen grain is made of which highly resistant organic material?",
+      "options": [
+        "सेलूलोज़ / Cellulose",
+        "पेक्टिन / Pectin",
+        "लिग्निन / Lignin",
+        "स्पोरोपोलेनिन / Sporopollenin"
+      ],
+      "answer": 3,
+      "explanation": "परागकण की बाहरी परत बाह्यचोल स्पोरोपोलेनिन से बनी होती है, जो उच्च ताप, प्रबल अम्लों और क्षारों के प्रति अत्यंत प्रतिरोधी है।\nThe outer layer (exine) of pollen grains is composed of sporopollenin, one of the most resistant organic materials known, withstanding high temperatures, strong acids, and alkalis."
+    },
+    {
+      "id": "C12BIO-01-092",
+      "q": "निम्नलिखित में से किस पौधे में एक ही पुष्प में कई बीजांड होते हैं और जो लंबाई में ऊँचा होने के कारण एकमात्र परागणक के लिए अंडे देने का स्थान देता है? / Which plant's pollinator deposits eggs in the locule of the ovary and the larva emerges as seeds start developing?",
+      "options": [
+        "वेलिसनेरिया और जल / Vallisneria and water",
+        "गेहूँ और मधुमक्खी / Wheat and honeybee",
+        "युक्का और शलभ (मॉथ) / Yucca and moth",
+        "मक्का और वायु / Maize and wind"
+      ],
+      "answer": 2,
+      "explanation": "युक्का पादप में शलभ अंडाशय के कोष्ठक में अंडे देता है और बीज विकसित होते ही लार्वा बाहर निकल आता है।\nThe moth deposits its eggs in the locule of the Yucca ovary and the larvae come out as the seeds start developing."
+    },
+    {
+      "id": "C12BIO-01-093",
+      "q": "कथन (A): सजातपुष्पी परागण आनुवंशिक रूप से स्वयुग्मन के समान है। कारण (R): परागकण उसी पौधे के दूसरे पुष्प से आते हैं। सही विकल्प चुनिए। / Assertion (A): Geitonogamy is genetically similar to autogamy. Reason (R): The pollen grains come from the same plant. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A गलत है किंतु R सही है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "सजातपुष्पी परागण में परागणक तो संलग्न होता है पर दोनों पुष्प एक ही पादप के होते हैं, इसलिए आनुवंशिक रूप से यह स्वयुग्मन के समान है।\nAlthough geitonogamy is functionally cross-pollination, pollen originates from the same plant, making it genetically similar to autogamy."
+    },
+    {
+      "id": "C12BIO-01-094",
+      "q": "अजैविक परागणकों में अधिक सामान्य कौन सा है? / Which is more common amongst abiotic pollinating agents?",
+      "options": [
+        "पत्थरों द्वारा परागण / Pollination by stones",
+        "वायु द्वारा परागण / Pollination by wind",
+        "जल द्वारा परागण / Pollination by water",
+        "मिट्टी द्वारा परागण / Pollination by soil"
+      ],
+      "answer": 1,
+      "explanation": "अजैविक परागणों में वायु द्वारा परागण (एनीमोफिली) जल द्वारा परागण की अपेक्षा कहीं अधिक सामान्य है।\nPollination by wind is more common amongst abiotic pollinations than pollination by water."
+    },
+    {
+      "id": "C12BIO-01-095",
+      "q": "वायु-परागित पुष्पों के अंडाशय में प्रायः कितने बीजांड होते हैं? / Wind-pollinated flowers often have how many ovules in each ovary?",
+      "options": [
+        "एकल बीजांड / A single ovule",
+        "सैकड़ों बीजांड / Hundreds of ovules",
+        "बीस बीजांड / Twenty ovules",
+        "शून्य बीजांड / Zero ovules"
+      ],
+      "answer": 0,
+      "explanation": "वायु-परागित पुष्पों में प्रायः प्रत्येक अंडाशय में एक अकेला बीजांड होता है और अनेक पुष्प एक पुष्पक्रम में गुच्छित होते हैं।\nWind-pollinated flowers often have a single ovule in each ovary and numerous flowers packed into an inflorescence."
+    },
+    {
+      "id": "C12BIO-01-096",
+      "q": "निम्नलिखित में से किस पुष्पक्रम का रेशमी गुच्छा (टैसल) वास्तव में वर्तिका और वर्तिकाग्र होता है? / The tassels of which plant are actually the stigma and style that wave in the wind to trap pollen grains?",
+      "options": [
+        "पपीता / Papaya",
+        "आम / Mango",
+        "मक्का (कॉर्न कॉब) / Maize (corn cob)",
+        "गुलाब / Rose"
+      ],
+      "answer": 2,
+      "explanation": "मक्का के भुट्टे के रेशे (टैसल) वास्तव में वर्तिका और वर्तिकाग्र होते हैं जो हवा से परागकण पकड़ते हैं।\nThe tassels of a corn cob represent the stigma and style waving in the wind to trap pollen grains."
+    },
+    {
+      "id": "C12BIO-01-097",
+      "q": "मकरंद और परागकण प्राणियों को परागण के बदले क्या प्रदान करते हैं? / Nectar and pollen grains act as what for animal pollinators?",
+      "options": [
+        "पादप हार्मोन / Plant hormones",
+        "सामान्य पुष्पीय पुरस्कार / Usual floral rewards",
+        "हानिकारक विष / Harmful toxins",
+        "प्रतिजैविक पदार्थ / Antibiotics"
+      ],
+      "answer": 1,
+      "explanation": "मकरंद और परागकण प्राणियों को आकर्षित करने वाले सामान्य पुष्पीय पुरस्कार हैं।\nNectar and pollen grains are the usual floral rewards offered to pollinating animals."
+    },
+    {
+      "id": "C12BIO-01-098",
+      "q": "स्व-परागकोश से पहले वर्तिकाग्र की ग्राह्यता का होना अथवा पहले पराग मुक्ती होना किसका उदाहरण है? / Non-synchronisation of pollen release and stigma receptivity prevents:",
+      "options": [
+        "परनिषेचन / Xenogamy",
+        "बीजांड विकास / Ovule development",
+        "स्वयुग्मन / Autogamy",
+        "भ्रूण निर्माण / Embryo formation"
+      ],
+      "answer": 2,
+      "explanation": "असमकालिक परिपक्वन स्वयुग्मन को रोकने की एक प्रभावी बहिःप्रजनन युक्ति है।\nLack of synchronisation between pollen release and stigma receptivity prevents autogamy."
+    },
+    {
+      "id": "C12BIO-01-099",
+      "q": "द्विनिषेचन (डबल फर्टिलाइजेशन) किन पादपों की अद्वितीय विशेषता है? / Double fertilisation is a unique event to which group of plants?",
+      "options": [
+        "ब्रायोफाइटा / Bryophytes",
+        "अनावृतबीजी / Gymnosperms",
+        "आवृतबीजी (पुष्पी पादप) / Angiosperms (flowering plants)",
+        "टेरिडोफाइटा / Pteridophytes"
+      ],
+      "answer": 2,
+      "explanation": "भ्रूणकोष में युग्मक संलयन और त्रि-संलयन दोनों का एक साथ होना द्विनिषेचन कहलाता है, जो आवृतबीजी पादपों की अद्वितीय विशेषता है।\nDouble fertilisation—consisting of both syngamy and triple fusion inside an embryo sac—is unique to flowering plants (angiosperms)."
+    },
+    {
+      "id": "C12BIO-01-100",
+      "q": "युग्मक संलयन (सिंगैमी) के फलस्वरूप क्या बनता है? / What is formed as a result of syngamy?",
+      "options": [
+        "फलभित्ति / Pericarp",
+        "द्विगुणित युग्मनज (जाइगोट) / Diploid zygote",
+        "अगुणित भ्रूण / Haploid embryo",
+        "त्रिगुणित प्राथमिक भ्रूणपोष केंद्रक / Triploid PEN"
+      ],
+      "answer": 1,
+      "explanation": "एक नर युग्मक (n) और अंड कोशिका (n) के संलयन से द्विगुणित युग्मनज (2n) बनता है।\nFusion of one male gamete (n) with the egg cell (n) results in a diploid zygote (2n)."
+    },
+    {
+      "id": "C12BIO-01-101",
+      "q": "त्रि-संलयन (ट्रिपल फ्यूजन) में कौन से तीन केंद्रक संलयित होते हैं? / Which three haploid nuclei fuse during triple fusion?",
+      "options": [
+        "दो नर युग्मक और एक अंड कोशिका / Two male gametes and one egg cell",
+        "एक नर युग्मक और दो ध्रुवीय केंद्रक / One male gamete and two polar nuclei",
+        "एक नर युग्मक और दो सहाय कोशिकाएँ / One male gamete and two synergids",
+        "तीन प्रतिव्यासांत कोशिकाएँ / Three antipodal cells"
+      ],
+      "answer": 1,
+      "explanation": "दूसरा नर युग्मक (n) केंद्रीय कोशिका के दो ध्रुवीय केंद्रकों (n + n) से जुड़कर त्रिगुणित (3n) प्राथमिक भ्रूणपोष केंद्रक बनाता है।\nOne male gamete (n) fuses with two polar nuclei (n + n) in the central cell to produce the triploid (3n) primary endosperm nucleus (PEN)."
+    },
+    {
+      "id": "C12BIO-01-102",
+      "q": "आवृतबीजी पादपों में प्राथमिक भ्रूणपोष केंद्रक (PEN) की सूत्रगुणता क्या होती है? / What is the ploidy of the primary endosperm nucleus (PEN) in angiosperms?",
+      "options": [
+        "त्रिगुणित (3n) / Triploid (3n)",
+        "द्विगुणित (2n) / Diploid (2n)",
+        "अगुणित (n) / Haploid (n)",
+        "चतुर्गुणित (4n) / Tetraploid (4n)"
+      ],
+      "answer": 0,
+      "explanation": "त्रि-संलयन के कारण प्राथमिक भ्रूणपोष केंद्रक और उससे विकसित भ्रूणपोष त्रिगुणित (3n) होता है।\nDue to triple fusion of three haploid nuclei, the PEN and the resulting endosperm in angiosperms are triploid (3n)."
+    },
+    {
+      "id": "C12BIO-01-103",
+      "q": "त्रि-संलयन के बाद केंद्रीय कोशिका क्या बन जाती है? / After triple fusion, the central cell becomes:",
+      "options": [
+        "भ्रूण / Embryo",
+        "बीजांडकाय / Nucellus",
+        "प्राथमिक भ्रूणपोष कोशिका (PEC) / Primary endosperm cell (PEC)",
+        "युग्मनज / Zygote"
+      ],
+      "answer": 2,
+      "explanation": "त्रि-संलयन के बाद केंद्रीय कोशिका प्राथमिक भ्रूणपोष कोशिका (PEC) बनती है और फिर भ्रूणपोष में विकसित होती है।\nAfter triple fusion, the central cell becomes the primary endosperm cell (PEC) and develops into the endosperm."
+    },
+    {
+      "id": "C12BIO-01-104",
+      "q": "निम्नलिखित में से कौन सी संरचना निषेचन के पश्चात धीरे-धीरे अपह्रासित हो जाती है? / Which structures degenerate after fertilisation in the embryo sac?",
+      "options": [
+        "भ्रूण और बीजपत्र / Embryo and cotyledons",
+        "सहाय कोशिकाएँ और प्रतिव्यासांत कोशिकाएँ / Synergids and antipodals",
+        "बीज चोल और अंडाशय / Seed coat and ovary",
+        "युग्मनज और प्राथमिक भ्रूणपोष कोशिका / Zygote and PEC"
+      ],
+      "answer": 1,
+      "explanation": "निषेचन के बाद सहाय कोशिकाएँ और प्रतिव्यासांत कोशिकाएँ सामान्यतः अपह्रासित (नष्ट) हो जाती हैं।\nAfter fertilisation, the synergids and antipodals generally degenerate."
+    },
+    {
+      "id": "C12BIO-01-105",
+      "q": "द्विनिषेचन में कुल कितने नर युग्मक भाग लेते हैं? / How many male gametes participate in double fertilisation?",
+      "options": [
+        "एक / One",
+        "चार / Four",
+        "तीन / Three",
+        "दो / Two"
+      ],
+      "answer": 3,
+      "explanation": "दो नर युग्मक भ्रूणकोष में प्रवेश करते हैं; एक अंड कोशिका से और दूसरा दो ध्रुवीय केंद्रकों से संलयन करता है।\nTwo male gametes enter the embryo sac: one participates in syngamy and the other in triple fusion."
+    },
+    {
+      "id": "C12BIO-01-106",
+      "q": "आवृतबीजियों में भ्रूणपोष का विकास युग्मनज के विकास से किस क्रम में होता है? / How does endosperm development relate temporally to embryo development?",
+      "options": [
+        "भ्रूणपोष का विकास भ्रूण के विकास से पहले होता है / Endosperm development precedes embryo development",
+        "दोनों एक ही समय पर समाप्त होते हैं / Both finish simultaneously",
+        "भ्रूण का विकास भ्रूणपोष से बहुत पहले होता है / Embryo develops long before endosperm",
+        "दोनों में कोई संबंध नहीं है / There is no relation between the two"
+      ],
+      "answer": 0,
+      "explanation": "विकासशील भ्रूण को सुनिश्चित पोषण प्रदान करने के लिए भ्रूणपोष का विकास सदैव भ्रूण के विकास से पहले प्रारंभ होता है।\nEndosperm development precedes embryo development to ensure nutrition for the developing embryo."
+    },
+    {
+      "id": "C12BIO-01-107",
+      "q": "यदि किसी आवृतबीजी पादप की कायिक कोशिका में गुणसूत्रों की संख्या 2n = 16 है, तो उसके भ्रूणपोष में गुणसूत्रों की संख्या क्या होगी? / If a somatic cell of an angiosperm has 2n = 16 chromosomes, how many chromosomes will be present in its endosperm?",
+      "options": [
+        "32 / 32",
+        "16 / 16",
+        "8 / 8",
+        "24 / 24"
+      ],
+      "answer": 3,
+      "explanation": "2n = 16 है तो n = 8 होगा। आवृतबीजी भ्रूणपोष त्रिगुणित (3n) होता है, अतः 3 × 8 = 24 गुणसूत्र होंगे।\nIf 2n = 16, then n = 8. Since angiosperm endosperm is triploid (3n), it contains 3 × 8 = 24 chromosomes."
+    },
+    {
+      "id": "C12BIO-01-108",
+      "q": "द्विनिषेचन की खोज सबसे पहले किस वैज्ञानिक ने की थी? / Who discovered double fertilisation?",
+      "options": [
+        "जी. जे. मेंडल / G. J. Mendel",
+        "पी. माहेश्वरी / P. Maheshwari",
+        "एस. जी. नवाशिन / S. G. Nawaschin",
+        "ए. वॉन ल्यूवेनहॉक / A. von Leeuwenhoek"
+      ],
+      "answer": 2,
+      "explanation": "एस. जी. नवाशिन ने आवृतबीजी पादपों में द्विनिषेचन की खोज की थी।\nDouble fertilisation in angiosperms was discovered by S. G. Nawaschin."
+    },
+    {
+      "id": "C12BIO-01-109",
+      "q": "कच्चे नारियल का पानी (कोकोनट वॉटर) किस प्रकार के भ्रूणपोष का उदाहरण है? / Coconut water from tender coconut represents which type of endosperm?",
+      "options": [
+        "मुक्त-केंद्रकीय भ्रूणपोष / Free-nuclear endosperm",
+        "परिभ्रूणपोष / Perisperm",
+        "कोशिकीय भ्रूणपोष / Cellular endosperm",
+        "अभ्रूणपोषी / Non-endospermic"
+      ],
+      "answer": 0,
+      "explanation": "कच्चे नारियल का पानी मुक्त-केंद्रकीय भ्रूणपोष है जिसमें हजारों मुक्त केंद्रक होते हैं।\nCoconut water from tender coconut is free-nuclear endosperm made up of thousands of nuclei."
+    },
+    {
+      "id": "C12BIO-01-110",
+      "q": "नारियल की सफेद गिरी (कर्नल) किसका उदाहरण है? / The surrounding white kernel of coconut represents:",
+      "options": [
+        "अध्यावरण / Integument",
+        "फलभित्ति / Pericarp",
+        "कोशिकीय भ्रूणपोष / Cellular endosperm",
+        "मुक्त-केंद्रकीय भ्रूणपोष / Free-nuclear endosperm"
+      ],
+      "answer": 2,
+      "explanation": "नारियल की सफेद खाने योग्य गिरी कोशिकीय भ्रूणपोष है।\nThe surrounding white kernel of coconut is the cellular endosperm."
+    },
+    {
+      "id": "C12BIO-01-111",
+      "q": "किन पौधों के परिपक्व बीजों में भ्रूणपोष पूर्णतः उपभोग कर लिया जाता है (अभ्रूणपोषी बीज)? / In which group of plants is the endosperm completely consumed by the developing embryo before seed maturation?",
+      "options": [
+        "गेहूँ और मक्का / Wheat and maize",
+        "मटर, मूंगफली और सेम / Pea, groundnut and beans",
+        "जौ और अरंडी / Barley and castor",
+        "अरंडी और नारियल / Castor and coconut"
+      ],
+      "answer": 1,
+      "explanation": "मटर, मूंगफली और सेम जैसे बीजों में भ्रूणपोष पूरी तरह उपभोग हो जाता है; इन्हें अभ्रूणपोषी (नॉन-एल्ब्युमिनस) बीज कहते हैं।\nIn pea, groundnut, and beans, the endosperm is completely consumed by the developing embryo before seed maturation."
+    },
+    {
+      "id": "C12BIO-01-112",
+      "q": "किन पौधों के परिपक्व बीजों में भ्रूणपोष बचा रहता है (भ्रूणपोषी या एल्ब्युमिनस बीज)? / In which plants does endosperm persist in the mature seed?",
+      "options": [
+        "केवल मूंगफली / Groundnut only",
+        "केवल चना / Gram only",
+        "अरंडी, नारियल, गेहूँ और मक्का / Castor, coconut, wheat and maize",
+        "मटर और सेम / Pea and beans"
+      ],
+      "answer": 2,
+      "explanation": "अरंडी, नारियल, गेहूँ और मक्का के परिपक्व बीजों में भ्रूणपोष उपस्थित रहता है।\nEndosperm persists in mature seeds of castor, coconut, wheat, and maize."
+    },
+    {
+      "id": "C12BIO-01-113",
+      "q": "द्विबीजपत्री भ्रूण विकास की विभिन्न अवस्थाओं का सही क्रम क्या है? / What is the correct sequence of stages in dicot embryo development?",
+      "options": [
+        "गोलाकार → प्राक्भ्रूण → हृदयाकार → परिपक्व भ्रूण / Globular → proembryo → heart-shaped → mature embryo",
+        "परिपक्व भ्रूण → गोलाकार → हृदयाकार → प्राक्भ्रूण / Mature embryo → globular → heart-shaped → proembryo",
+        "हृदयाकार → गोलाकार → प्राक्भ्रूण → परिपक्व भ्रूण / Heart-shaped → globular → proembryo → mature embryo",
+        "प्राक्भ्रूण → गोलाकार → हृदयाकार → परिपक्व भ्रूण / Proembryo → globular → heart-shaped → mature embryo"
+      ],
+      "answer": 3,
+      "explanation": "युग्मनज विभाजन से पहले प्राक्भ्रूण, फिर गोलाकार, उसके बाद हृदयाकार और अंत में परिपक्व भ्रूण बनता है।\nThe zygote gives rise to the proembryo and subsequently to the globular, heart-shaped, and mature embryo."
+    },
+    {
+      "id": "C12BIO-01-114",
+      "q": "द्विबीजपत्री भ्रूण में बीजपत्रों के स्तर से ऊपर का भ्रूणीय अक्ष का भाग क्या कहलाता है? / What is the portion of the embryonal axis above the level of cotyledons in a dicot embryo called?",
+      "options": [
+        "बीजपत्रोपरिक (एपिकोटाइल) / Epicotyl",
+        "बीजपत्राधार (हाइपोकोटाइल) / Hypocotyl",
+        "मूलांकुर (रेडिकल) / Radicle",
+        "मूलांकुरचोल (कोलियोराइजा) / Coleorhiza"
+      ],
+      "answer": 0,
+      "explanation": "बीजपत्रों के स्तर से ऊपर स्थित भ्रूणीय अक्ष बीजपत्रोपरिक (एपिकोटाइल) कहलाता है जो प्रांकुर पर समाप्त होता है।\nThe portion of embryonal axis above the level of cotyledons is the epicotyl, which terminates with the plumule."
+    },
+    {
+      "id": "C12BIO-01-115",
+      "q": "द्विबीजपत्री भ्रूण में बीजपत्रों के स्तर से नीचे का बेलनाकार भाग क्या कहलाता है? / What is the cylindrical portion below the level of cotyledons in a dicot embryo called?",
+      "options": [
+        "प्रांकुर (प्लूम्यूल) / Plumule",
+        "स्कुटेलम / Scutellum",
+        "बीजपत्रोपरिक (एपिकोटाइल) / Epicotyl",
+        "बीजपत्राधार (हाइपोकोटाइल) / Hypocotyl"
+      ],
+      "answer": 3,
+      "explanation": "बीजपत्रों के नीचे का भाग बीजपत्राधार (हाइपोकोटाइल) है जो मूलांकुर (रेडिकल) पर समाप्त होता है।\nThe cylindrical portion below the level of cotyledons is the hypocotyl, terminating at its lower end in the radicle."
+    },
+    {
+      "id": "C12BIO-01-116",
+      "q": "घास कुल (एकबीजपत्री) के भ्रूण में एकल बीजपत्र को क्या कहा जाता है? / What is the single cotyledon of a grass (monocot) embryo called?",
+      "options": [
+        "स्कुटेलम (प्रशल्क) / Scutellum",
+        "एपिब्लास्ट / Epiblast",
+        "मूलांकुरचोल (कोलियोराइजा) / Coleorhiza",
+        "प्रांकुरचोल (कोलियोप्टाइल) / Coleoptile"
+      ],
+      "answer": 0,
+      "explanation": "घास कुल में एकल बीजपत्र भ्रूणीय अक्ष के एक पार्श्व में स्थित होता है जिसे स्कुटेलम कहते हैं।\nIn the grass family, the single cotyledon situated towards one side of the embryonal axis is called the scutellum."
+    },
+    {
+      "id": "C12BIO-01-117",
+      "q": "एकबीजपत्री भ्रूण में प्ररोह शीर्ष (प्रांकुर) और कुछ पर्ण आद्यकों को घेरने वाली खोखली पर्णीय संरचना क्या कहलाती है? / What is the hollow foliar structure enclosing the shoot apex and a few leaf primordia in a monocot embryo called?",
+      "options": [
+        "अंतःचोल / Intine",
+        "मूलांकुरचोल (कोलियोराइजा) / Coleorhiza",
+        "स्कुटेलम / Scutellum",
+        "प्रांकुरचोल (कोलियोप्टाइल) / Coleoptile"
+      ],
+      "answer": 3,
+      "explanation": "प्रांकुरचोल (कोलियोप्टाइल) एक खोखली पर्णीय संरचना है जो प्ररोह शीर्ष को ढकती है।\nColeoptile is a hollow foliar structure that encloses the shoot apex and a few leaf primordia."
+    },
+    {
+      "id": "C12BIO-01-118",
+      "q": "एकबीजपत्री भ्रूण में मूलांकुर और मूल गोप को घेरने वाला अविभेदित आवरण क्या कहलाता है? / What is the undifferentiated sheath enclosing the radicle and root cap in a monocot embryo called?",
+      "options": [
+        "स्कुटेलम / Scutellum",
+        "प्रांकुरचोल (कोलियोप्टाइल) / Coleoptile",
+        "बीज चोल / Seed coat",
+        "मूलांकुरचोल (कोलियोराइजा) / Coleorhiza"
+      ],
+      "answer": 3,
+      "explanation": "मूलांकुरचोल (कोलियोराइजा) मूलांकुर व मूल गोप को ढकने वाला अविभेदित आवरण है।\nThe coleorhiza is an undifferentiated sheath enclosing the radicle and root cap at the lower end of the embryonal axis."
+    },
+    {
+      "id": "C12BIO-01-119",
+      "q": "निषेचन के पश्चात बीजांड किस संरचना में विकसित होता है? / After fertilisation, the ovule develops into which structure?",
+      "options": [
+        "फल / Fruit",
+        "पुष्पासन / Thalamus",
+        "बीज / Seed",
+        "फलभित्ति / Pericarp"
+      ],
+      "answer": 2,
+      "explanation": "निषेचन के बाद बीजांड बीज में और अंडाशय फल में परिवर्तित हो जाता है।\nAfter fertilisation, the ovule matures into a seed, while the ovary develops into a fruit."
+    },
+    {
+      "id": "C12BIO-01-120",
+      "q": "निषेचन के पश्चात अंडाशय की भित्ति किस संरचना में विकसित होती है? / After fertilisation, the wall of the ovary develops into which structure?",
+      "options": [
+        "बीज चोल / Seed coat",
+        "स्कुटेलम / Scutellum",
+        "फलभित्ति (पेरिकार्प) / Pericarp",
+        "परिभ्रूणपोष / Perisperm"
+      ],
+      "answer": 2,
+      "explanation": "अंडाशय की भित्ति फल के आवरण अर्थात फलभित्ति (पेरिकार्प) का निर्माण करती है।\nThe wall of the ovary develops into the wall of the fruit, called the pericarp."
+    },
+    {
+      "id": "C12BIO-01-121",
+      "q": "काली मिर्च और चुकंदर के बीजों में बीजांडकाय (न्यूसेलस) के अवशिष्ट व स्थायी भाग को क्या कहते हैं? / What is the residual, persistent nucellus found in seeds of black pepper and beet called?",
+      "options": [
+        "परिभ्रूणपोष (पेरीस्पर्म) / Perisperm",
+        "भ्रूणपोष (एंडोस्पर्म) / Endosperm",
+        "अध्यावरण / Integument",
+        "फलभित्ति (पेरिकार्प) / Pericarp"
+      ],
+      "answer": 0,
+      "explanation": "काली मिर्च और चुकंदर के बीजों में बीजांडकाय का बचा हुआ स्थायी भाग परिभ्रूणपोष (पेरीस्पर्म) कहलाता है।\nThe residual, persistent nucellus in seeds like black pepper and beet is called perisperm."
+    },
+    {
+      "id": "C12BIO-01-122",
+      "q": "निम्नलिखित में से किस पौधे के बीज में परिभ्रूणपोष (पेरीस्पर्म) पाया जाता है? / Perisperm is present in the seeds of:",
+      "options": [
+        "आम और केला / Mango and banana",
+        "काली मिर्च और चुकंदर / Black pepper and beet",
+        "गेहूँ और धान / Wheat and paddy",
+        "मटर और मूंगफली / Pea and groundnut"
+      ],
+      "answer": 1,
+      "explanation": "काली मिर्च और चुकंदर परिभ्रूणपोषी (पेरीस्पर्मिक) बीजों के एनसीईआरटी उदाहरण हैं।\nBlack pepper and beet are the NCERT examples of seeds containing persistent nucellus (perisperm)."
+    },
+    {
+      "id": "C12BIO-01-123",
+      "q": "बीजांड में भ्रूणपोष के भीतर स्थित अंड कोशिका और दो सहायक कोशिकाएँ मिलकर क्या कहलाती हैं? / Inside the embryo sac of an ovule, the egg cell and two synergids together constitute the:",
+      "options": [
+        "अंड उपकरण / Egg apparatus",
+        "केंद्रीय कोशिका / Central cell",
+        "तंतुमय उपकरण / Filiform apparatus",
+        "प्रतिव्यासांत कोशिकाएँ / Antipodal cells"
+      ],
+      "answer": 0,
+      "explanation": "भ्रूणकोश के बीजांडद्वारी सिरे पर स्थित एक अंड कोशिका और दो सहायक कोशिकाएँ मिलकर अंड उपकरण बनाती हैं।\nAt the micropylar end of the embryo sac, one egg cell and two synergids together form the egg apparatus."
+    },
+    {
+      "id": "C12BIO-01-124",
+      "q": "कुछ बीजों (जैसे काली मिर्च और चुकंदर) में अवशिष्ट, स्थायी बीजांडकाय (nucellus) को क्या कहते हैं? / In some seeds (such as black pepper and beet), the residual, persistent nucellus is called:",
+      "options": [
+        "भ्रूणपोष / Endosperm",
+        "प्रांकुरचोल / Coleoptile",
+        "मूलांकुरचोल / Coleorhiza",
+        "परिभ्रूणपोष / Perisperm"
+      ],
+      "answer": 3,
+      "explanation": "काली मिर्च और चुकंदर में बीजांडकाय का कुछ भाग नष्ट नहीं होता और स्थायी रूप से बचा रहता है, जिसे परिभ्रूणपोष (perisperm) कहते हैं।\nIn black pepper and beet, remnants of the nucellus persist in the mature seed and are known as perisperm."
+    },
+    {
+      "id": "C12BIO-01-125",
+      "q": "परिपक्वता के समय बीज में जल की मात्रा घटकर लगभग कितनी रह जाती है? / As a seed matures, its water content is reduced to about what percentage of moisture by mass?",
+      "options": [
+        "75–85% / 75–85%",
+        "10–15% / 10–15%",
+        "1–2% / 1–2%",
+        "50–60% / 50–60%"
+      ],
+      "answer": 1,
+      "explanation": "परिपक्व होने पर बीज शुष्क हो जाता है और इसमें द्रव्यमान के अनुसार लगभग 10–15% नमी रह जाती है।\nAs the seed matures, its water content decreases to about 10–15 per cent moisture by mass."
+    },
+    {
+      "id": "C12BIO-01-126",
+      "q": "जिन फलों के बनने में अंडाशय के साथ पुष्पासन भी योगदान देता है, उन्हें क्या कहते हैं? / Fruits in which the thalamus also contributes to fruit formation are called:",
+      "options": [
+        "आभासी फल (फॉल्स फ्रूट) / False fruits",
+        "सत्य फल (ट्रू फ्रूट) / True fruits",
+        "बहुभ्रूणीय फल / Polyembryonic fruits",
+        "अनिषेकफल / Parthenocarpic fruits"
+      ],
+      "answer": 0,
+      "explanation": "सेब, स्ट्रॉबेरी और काजू में अंडाशय के अतिरिक्त पुष्पासन भी फल बनाने में भाग लेता है, अतः इन्हें आभासी फल कहते हैं।\nIn apple, strawberry, and cashew, the thalamus contributes to fruit formation, so they are called false fruits."
+    },
+    {
+      "id": "C12BIO-01-127",
+      "q": "आभासी फलों का सही एनसीईआरटी समूह कौन सा है? / Which is the correct NCERT group of false fruits?",
+      "options": [
+        "सेब, स्ट्रॉबेरी और काजू / Apple, strawberry and cashew",
+        "आम, संतरा और अंगूर / Mango, orange and grape",
+        "टमाटर, बैंगन और केला / Tomato, brinjal and banana",
+        "केला, सेब और आम / Banana, apple and mango"
+      ],
+      "answer": 0,
+      "explanation": "सेब, स्ट्रॉबेरी और काजू आभासी फल के प्रमुख उदाहरण हैं।\nApple, strawberry, and cashew are the NCERT examples of false fruits."
+    },
+    {
+      "id": "C12BIO-01-128",
+      "q": "बिना निषेचन के विकसित होने वाले फल क्या कहलाते हैं? / Fruits that develop without fertilisation are called:",
+      "options": [
+        "आभासी फल / False fruits",
+        "अनिषेकफल (पार्थेनोकार्पिक फ्रूट्स) / Parthenocarpic fruits",
+        "सत्य फल / True fruits",
+        "असंगजनित बीज / Apomictic seeds"
+      ],
+      "answer": 1,
+      "explanation": "अनिषेकफल बिना निषेचन के बनते हैं और प्रायः बीज रहित होते हैं, जैसे केला।\nParthenocarpic fruits develop without fertilisation and are usually seedless, such as banana."
+    },
+    {
+      "id": "C12BIO-01-129",
+      "q": "निम्नलिखित में से कौन सा अनिषेकफल (पार्थेनोकार्पिक फल) का प्राकृतिक उदाहरण है? / Which of the following is a natural example of a parthenocarpic fruit?",
+      "options": [
+        "सेब / Apple",
+        "आम / Mango",
+        "मटर / Pea",
+        "केला / Banana"
+      ],
+      "answer": 3,
+      "explanation": "केला प्राकृतिक रूप से अनिषेकफलन द्वारा विकसित होता है और बीज रहित होता है।\nBanana is an example of a parthenocarpic fruit that develops without fertilisation."
+    },
+    {
+      "id": "C12BIO-01-130",
+      "q": "अनिषेकफलन को किन पादप हार्मोनों के उपयोग से प्रेरित किया जा सकता है? / Parthenocarpy can be induced through the application of:",
+      "options": [
+        "विटामिन / Vitamins",
+        "वृद्धि हार्मोन (जैसे ऑक्सिन) / Growth hormones",
+        "एंजाइम / Enzymes",
+        "प्रतिजैविक / Antibiotics"
+      ],
+      "answer": 1,
+      "explanation": "वृद्धि हार्मोनों (ऑक्सिन आदि) के उपयोग से अनिषेकफलन प्रेरित कर बीज रहित फल प्राप्त किए जा सकते हैं।\nParthenocarpy can be induced by applying plant growth hormones to obtain seedless fruits."
+    },
+    {
+      "id": "C12BIO-01-131",
+      "q": "सबसे पुराने जीवनक्षम बीज लुपिनस आर्कटिकस (आर्कटिक टुंड्रा) की जीवनक्षमता अवधि लगभग कितनी पाई गई? / What was the estimated dormancy/viability record of Lupinus arcticus seeds excavated from the Arctic Tundra?",
+      "options": [
+        "लगभग 2,000 वर्ष / About 2,000 years",
+        "लगभग 500 वर्ष / About 500 years",
+        "लगभग 100 वर्ष / About 100 years",
+        "लगभग 10,000 वर्ष / About 10,000 years"
+      ],
+      "answer": 3,
+      "explanation": "आर्कटिक टुंड्रा से प्राप्त लुपिनस आर्कटिकस का बीज लगभग 10,000 वर्ष की सुप्तता के बाद अंकुरित और पुष्पित हुआ।\nSeeds of Lupinus arcticus excavated from Arctic Tundra germinated and flowered after an estimated record of 10,000 years of dormancy."
+    },
+    {
+      "id": "C12BIO-01-132",
+      "q": "मृत सागर के पास किंग हेरोड के महल से प्राप्त खजूर (फीनिक्स डैक्टाइलफेरा) का जीवनक्षम बीज कितने वर्ष पुराना था? / A viable seed of date palm (Phoenix dactylifera) discovered at King Herod's palace near the Dead Sea was about how old?",
+      "options": [
+        "लगभग 10,000 वर्ष / About 10,000 years",
+        "लगभग 50 वर्ष / About 50 years",
+        "लगभग 2,000 वर्ष / About 2,000 years",
+        "लगभग 200 वर्ष / About 200 years"
+      ],
+      "answer": 2,
+      "explanation": "फीनिक्स डैक्टाइलफेरा का लगभग 2,000 वर्ष पुराना बीज जीवनक्षम पाया गया।\nA 2,000-year-old viable seed of date palm (Phoenix dactylifera) was discovered during excavations at King Herod's palace near the Dead Sea."
+    },
+    {
+      "id": "C12BIO-01-133",
+      "q": "ऑर्किड और परजीवी जातियों जैसे ओरोबैंकी तथा स्ट्राइगा के फलों की विशेषता क्या है? / What is a notable feature of fruits in orchids and parasitic plants like Orobanche and Striga?",
+      "options": [
+        "केवल एक बड़ा बीज / Only one large seed",
+        "प्रत्येक फल में हजारों अत्यंत छोटे बीज / Thousands of tiny seeds per fruit",
+        "बीजों का पूर्ण अभाव / Complete absence of seeds",
+        "केवल आभासी फल / Only false fruits"
+      ],
+      "answer": 1,
+      "explanation": "ऑर्किड, ओरोबैंकी और स्ट्राइगा के प्रत्येक फल में हजारों अत्यंत सूक्ष्म बीज होते हैं।\nFruits of orchids and parasitic species like Orobanche and Striga contain thousands of tiny seeds."
+    },
+    {
+      "id": "C12BIO-01-134",
+      "q": "निम्नलिखित में से किस पौधे के बीज में सूखे रूप में कठोर बीज आवरण होने के बावजूद नमी सोखने पर अंकुरण होता है? / In dicot seeds, the cotyledons are generally thick and swollen due to:",
+      "options": [
+        "वायु का संचय / Storage of air",
+        "जल का संचय / Storage of water",
+        "क्लोरोफिल की उपस्थिति / Presence of chlorophyll",
+        "संचित खाद्य भंडार / Storage of food reserves"
+      ],
+      "answer": 3,
+      "explanation": "दालों (लेग्यूम्स) जैसे द्विबीजपत्री बीजों के बीजपत्र खाद्य भंडार के संचय के कारण मोटे और फूले हुए होते हैं।\nThe cotyledons of the embryo are thick and swollen due to storage of food reserves, as seen in legumes."
+    },
+    {
+      "id": "C12BIO-01-135",
+      "q": "पुष्पी पादपों में लैंगिक जनन के फलस्वरूप बने बीज का कृषि में मुख्य लाभ क्या है? / What is the major agricultural advantage of seeds formed in angiosperms?",
+      "options": [
+        "केवल जलीय प्रसार / Aquatic dispersal only",
+        "परागकणों की तुरंत मृत्यु / Immediate death of pollen",
+        "निर्जलीकरण और सुप्तता के कारण लंबे समय तक भंडारण / Dehydration and dormancy allowing long-term storage",
+        "आनुवंशिक विविधता का अभाव / Lack of genetic variation"
+      ],
+      "answer": 2,
+      "explanation": "परिपक्व बीजों में निर्जलीकरण और सुप्तता के गुण उन्हें पूरे वर्ष भंडारित रखने और अगली फसल हेतु बोने योग्य बनाते हैं।\nDehydration and dormancy of mature seeds are crucial for storage of seeds, making them the basis of agriculture."
+    },
+    {
+      "id": "C12BIO-01-136",
+      "q": "निम्नलिखित में से कौन सा कथन भ्रूणपोष के बारे में सही है? / Which statement about endosperm is correct?",
+      "options": [
+        "यह सदैव अगुणित होता है / It is always haploid",
+        "यह विकासशील भ्रूण को पोषण प्रदान करता है / It provides nutrition to the developing embryo",
+        "यह युग्मनज से बनता है / It develops from the zygote",
+        "यह केवल एकबीजपत्रियों में बनता है / It forms only in monocots"
+      ],
+      "answer": 1,
+      "explanation": "भ्रूणपोष की कोशिकाएँ खाद्य सामग्री से भरी होती हैं और विकासशील भ्रूण को पोषण प्रदान करती हैं।\nEndosperm cells are filled with reserve food materials and are used for the nutrition of the developing embryo."
+    },
+    {
+      "id": "C12BIO-01-137",
+      "q": "मुक्त-केंद्रकीय भ्रूणपोष विकास में क्या होता है? / What happens in free-nuclear endosperm development?",
+      "options": [
+        "प्राथमिक भ्रूणपोष केंद्रक बिना तुरंत भित्ति निर्माण के अनेक केंद्रक बनाता है / PEN undergoes successive nuclear divisions to give rise to free nuclei",
+        "प्रत्येक विभाजन पर तुरंत कोशिका भित्ति बनती है / Cell wall forms immediately after each division",
+        "भ्रूणपोष सीधे फलभित्ति बन जाता है / Endosperm directly becomes pericarp",
+        "केवल एक केंद्रक बनता है / Only one nucleus is formed"
+      ],
+      "answer": 0,
+      "explanation": "मुक्त-केंद्रकीय भ्रूणपोष में PEN अनेक क्रमिक मुक्त-केंद्रकीय विभाजनों से गुजरता है और बाद में कोशिका भित्ति निर्माण होता है।\nIn free-nuclear endosperm, the PEN undergoes successive nuclear divisions to give free nuclei before cellularisation occurs."
+    },
+    {
+      "id": "C12BIO-01-138",
+      "q": "अधिकांश आवृतबीजी पादपों में भ्रूण किस सिरे पर विकसित होता है? / In angiosperms, the embryo develops at which end of the embryo sac?",
+      "options": [
+        "निभागी सिरा / Chalazal end",
+        "बीजांडवृंत सिरा / Funicular end",
+        "बाहरी अध्यावरण / Outer integument",
+        "बीजांडद्वारी सिरा जहाँ युग्मनज स्थित होता है / Micropylar end where the zygote is situated"
+      ],
+      "answer": 3,
+      "explanation": "युग्मनज बीजांडद्वारी सिरे पर स्थित होता है और यहीं पर भ्रूण का विकास होता है।\nThe embryo develops at the micropylar end of the embryo sac where the zygote is situated."
+    },
+    {
+      "id": "C12BIO-01-139",
+      "q": "सत्य फल (ट्रू फ्रूट) केवल किस भाग से विकसित होते हैं? / True fruits develop exclusively from which part of the flower?",
+      "options": [
+        "अंडाशय / Ovary",
+        "पुष्पासन / Thalamus",
+        "बाह्यदलपुंज / Calyx",
+        "दलपुंज / Corolla"
+      ],
+      "answer": 0,
+      "explanation": "अधिकांश पौधों में फल केवल अंडाशय से विकसित होता है और अन्य पुष्पीय भाग झड़ जाते हैं; इन्हें सत्य फल कहते हैं।\nMost fruits develop only from the ovary and are called true fruits."
+    },
+    {
+      "id": "C12BIO-01-140",
+      "q": "एकलिंगी एवं उभयलिंगी संरचना के संदर्भ में, फाइकस के एक फल में बीजों की संख्या से क्या पता चलता है? / In fruits like Ficus, the presence of thousands of tiny seeds indicates:",
+      "options": [
+        "एक अंडाशय में अनेक बीजांडों का निषेचन / Fertilisation of many ovules in the ovary",
+        "एकल बीजांड की उपस्थिति / Presence of a single ovule",
+        "केवल वायु परागण / Wind pollination only",
+        "बिना निषेचन के फल निर्माण / Fruit formation without fertilisation"
+      ],
+      "answer": 0,
+      "explanation": "जितने अधिक बीजांड निषेचित होते हैं, फल में उतने ही अधिक बीज बनते हैं।\nEach fertilised ovule develops into a seed, so thousands of seeds reflect thousands of fertilised ovules."
+    },
+    {
+      "id": "C12BIO-01-141",
+      "q": "द्विबीजपत्री भ्रूण में बीजपत्रोपरिक (एपिकोटाइल) का शीर्ष सिरा क्या बनाता है? / The epicotyl terminates into which structure in a dicot embryo?",
+      "options": [
+        "प्रांकुर (प्लूम्यूल) / Plumule",
+        "बीज चोल / Seed coat",
+        "मूल गोप (रूट कैप) / Root cap",
+        "मूलांकुर (रेडिकल) / Radicle"
+      ],
+      "answer": 0,
+      "explanation": "बीजपत्रोपरिक का अंत प्रांकुर या स्तंभ शीर्ष पर होता है जो आगे चलकर प्ररोह बनाता है।\nThe epicotyl terminates with the plumule or stem tip."
+    },
+    {
+      "id": "C12BIO-01-142",
+      "q": "द्विबीजपत्री भ्रूण में मूलांकुर (रेडिकल) के सिरे को कौन ढकता है? / What covers the tip of the radicle in a dicot embryo?",
+      "options": [
+        "प्रांकुरचोल (कोलियोप्टाइल) / Coleoptile",
+        "मूल गोप (रूट कैप) / Root cap",
+        "स्कुटेलम / Scutellum",
+        "बाह्यचोल / Exine"
+      ],
+      "answer": 1,
+      "explanation": "मूलांकुर का सिरा मूल गोप (रूट कैप) द्वारा ढका रहता है।\nThe lower end of the radicle is covered with a root cap."
+    },
+    {
+      "id": "C12BIO-01-143",
+      "q": "पुष्पीय पादपों में बीजांड के भीतर भ्रूण निर्माण और परागण का कौन सा क्रम सही है? / What is the correct chronological order of reproductive events in angiosperms?",
+      "options": [
+        "निषेचन → परागण → भ्रूण विकास → भ्रूणपोष निर्माण / Fertilisation → pollination → embryo development → endosperm formation",
+        "परागण → भ्रूणपोष निर्माण → निषेचन → भ्रूण विकास / Pollination → endosperm formation → fertilisation → embryo development",
+        "परागण → निषेचन → भ्रूणपोष निर्माण → भ्रूण विकास / Pollination → fertilisation → endosperm formation → embryo development",
+        "भ्रूण विकास → निषेचन → परागण → भ्रूणपोष निर्माण / Embryo development → fertilisation → pollination → endosperm formation"
+      ],
+      "answer": 2,
+      "explanation": "लैंगिक जनन में पहले परागण, फिर द्विनिषेचन, तत्पश्चात भ्रूणपोष निर्माण और भ्रूण विकास होता है।\nThe correct sequence of events is pollination, fertilisation, endosperm formation, and embryo development."
+    },
+    {
+      "id": "C12BIO-01-144",
+      "q": "बिना निषेचन के बीज निर्माण की प्रक्रिया क्या कहलाती है? / What is the production of seeds without fertilisation called?",
+      "options": [
+        "युग्मक संलयन / Syngamy",
+        "असंगजनन (एपोमिक्सिस) / Apomixis",
+        "अनिषेकफलन (पार्थेनोकार्पी) / Parthenocarpy",
+        "स्वयुग्मन / Autogamy"
+      ],
+      "answer": 1,
+      "explanation": "एस्टरेसी कुल और घासों की कुछ जातियों में बिना निषेचन के बीज बनते हैं; इसे असंगजनन (एपोमिक्सिस) कहते हैं।\nApomixis is a special mechanism of producing seeds without fertilisation, seen in some species of Asteraceae and grasses."
+    },
+    {
+      "id": "C12BIO-01-145",
+      "q": "असंगजनन (एपोमिक्सिस) वास्तव में किस प्रकार के जनन का एक रूप है जो लैंगिक जनन की नकल करता है? / Apomixis is a form of which type of reproduction that mimics sexual reproduction?",
+      "options": [
+        "द्विनिषेचन / Double fertilisation",
+        "परनिषेचन / Xenogamy",
+        "लैंगिक जनन / Sexual reproduction",
+        "अलैंगिक जनन / Asexual reproduction"
+      ],
+      "answer": 3,
+      "explanation": "असंगजनन अलैंगिक जनन का एक रूप है जो लैंगिक जनन की नकल करता है।\nApomixis is a form of asexual reproduction that mimics sexual reproduction."
+    },
+    {
+      "id": "C12BIO-01-146",
+      "q": "एक ही बीज में एक से अधिक भ्रूणों की उपस्थिति क्या कहलाती है? / What is the occurrence of more than one embryo in a single seed called?",
+      "options": [
+        "बहुभ्रूणता (पॉलीएम्ब्रियोनी) / Polyembryony",
+        "अनिषेकफलन / Parthenocarpy",
+        "द्विनिषेचन / Double fertilisation",
+        "असंगजनन (एपोमिक्सिस) / Apomixis"
+      ],
+      "answer": 0,
+      "explanation": "एक बीज के भीतर एक से अधिक भ्रूणों की उपस्थिति बहुभ्रूणता (पॉलीएम्ब्रियोनी) कहलाती है, जैसे नींबू (सिट्रस) और आम में।\nThe occurrence of more than one embryo in a seed is referred to as polyembryony, commonly observed in Citrus and mango."
+    },
+    {
+      "id": "C12BIO-01-147",
+      "q": "बहुभ्रूणता (पॉलीएम्ब्रियोनी) के एनसीईआरटी उदाहरण कौन से हैं? / Which of the following are NCERT examples of polyembryony?",
+      "options": [
+        "गेहूँ और धान / Wheat and paddy",
+        "सिट्रस (नींबू/संतरा) और आम / Citrus and mango",
+        "केला और पपीता / Banana and papaya",
+        "मटर और सेम / Pea and beans"
+      ],
+      "answer": 1,
+      "explanation": "सिट्रस (नींबू, संतरा) और आम में बीजांडकाय की कोशिकाएँ विभाजित होकर भ्रूणकोष में उभर आती हैं और बहुभ्रूणता दर्शाती हैं।\nIn many Citrus and mango varieties, some nucellar cells divide and protrude into the embryo sac to develop into extra embryos (polyembryony)."
+    },
+    {
+      "id": "C12BIO-01-148",
+      "q": "सिट्रस और आम में अतिरिक्त भ्रूण सामान्यतः किस ऊतक से विकसित होते हैं? / In Citrus and mango, the additional embryos commonly develop from which tissue?",
+      "options": [
+        "बीजांडकाय की कोशिकाएँ / Nucellar cells",
+        "पुंतंतु / Filament",
+        "परागकण / Pollen grains",
+        "फलभित्ति / Pericarp"
+      ],
+      "answer": 0,
+      "explanation": "भ्रूणकोष के चारों ओर स्थित कुछ बीजांडकाय कोशिकाएँ विभाजित होकर अतिरिक्त भ्रूण बनाती हैं।\nIn Citrus and mango, some of the nucellar cells surrounding the embryo sac start dividing and develop into embryos."
+    },
+    {
+      "id": "C12BIO-01-149",
+      "q": "संकर बीजों को असंगजनन (एपोमिक्सिस) में बदलने का किसानों को सबसे बड़ा लाभ क्या होगा? / What is the main advantage of making hybrid crop varieties apomictic?",
+      "options": [
+        "हर वर्ष महँगे संकर बीज खरीदने पड़ेंगे / Farmers must buy costly hybrid seeds every year",
+        "पौधे बाँझ हो जाएँगे / Plants will become sterile",
+        "संकर बीजों में लक्षणों का पृथक्करण नहीं होगा और किसान हर वर्ष स्वयं बीज उपयोग कर सकेंगे / No segregation of characters in hybrid progeny, allowing farmers to reuse seeds every year",
+        "फल छोटे हो जाएँगे / Fruits will become smaller"
+      ],
+      "answer": 2,
+      "explanation": "यदि संकर बीजों में असंगजनन विकसित हो जाए तो संतति में लक्षणों का पृथक्करण नहीं होता और किसान प्रतिवर्ष नए बीज खरीदने से बच जाते हैं।\nIf hybrids are made into apomicts, there is no segregation of characters in the hybrid progeny, so farmers can keep using the hybrid seeds year after year."
+    },
+    {
+      "id": "C12BIO-01-150",
+      "q": "निम्नलिखित में से किन कुलों में असंगजनन (एपोमिक्सिस) प्राकृतिक रूप से पाया जाता है? / Apomixis has naturally evolved in some species of:",
+      "options": [
+        "केवल मटर कुल / Leguminosae only",
+        "सिट्रस और सोलेनेसी / Citrus and Solanaceae",
+        "केवल गुलाब कुल / Rosaceae only",
+        "एस्टरेसी और घासें / Asteraceae and grasses"
+      ],
+      "answer": 3,
+      "explanation": "एस्टरेसी कुल और घासों की कुछ जातियों में असंगजनन की प्राकृतिक क्रियाविधि विकसित हुई है।\nA few flowering plants such as some species of Asteraceae and grasses have evolved apomixis."
+    },
+    {
+      "id": "C12BIO-01-151",
+      "q": "कथन (A): असंगजनित बीजों का उपयोग संकर बीज उद्योग में अत्यधिक महत्वपूर्ण हो सकता है। कारण (R): असंगजनन में अर्धसूत्री विभाजन और निषेचन के बिना बीज बनते हैं जिससे लक्षणों का पृथक्करण नहीं होता। सही विकल्प चुनिए। / Assertion (A): Apomictic seeds are highly valuable for the hybrid seed industry. Reason (R): Apomixis produces seeds without meiosis and fertilisation, preventing segregation of traits. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A गलत है किंतु R सही है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "असंगजनन में बिना अर्धसूत्री विभाजन और निषेचन के बीज बनने के कारण संतति आनुवंशिक रूप से मातृ पौधे के समान रहती है और लक्षणों का पृथक्करण नहीं होता।\nBecause apomixis bypasses meiosis and fertilisation, progeny remain genetically identical to the parent with no segregation of hybrid traits."
+    }
+  ]
+}

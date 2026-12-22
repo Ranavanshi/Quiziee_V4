@@ -1,0 +1,1867 @@
+{
+  "chapter": 4,
+  "chapterName": "वंशागति तथा विविधता के सिद्धांत / Principles of Inheritance and Variation",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-04-001",
+      "q": "ग्रेगर जॉन मेंडल ने उद्यान मटर (पाइसम सैटाइवम) पर संकरण प्रयोग किस अवधि के दौरान किए थे? / During which period did Gregor Mendel conduct hybridisation experiments on garden peas?",
+      "options": [
+        "1880–1890 / 1880–1890",
+        "1900–1907 / 1900–1907",
+        "1800–1810 / 1800–1810",
+        "1856–1863 / 1856–1863"
+      ],
+      "answer": 3,
+      "explanation": "मेंडल ने सात वर्षों (1856–1863) तक उद्यान मटर पर संकरण प्रयोग किए और वंशागति के नियम प्रस्तावित किए।\nMendel conducted hybridisation experiments on garden peas for seven years (1856–1863) and proposed the laws of inheritance."
+    },
+    {
+      "id": "C12BIO-04-002",
+      "q": "मेंडल ने अपने प्रयोगों के लिए उद्यान मटर की कितनी तद्रूप-प्रजनन (ट्रू-ब्रीडिंग) किस्मों का चयन किया था? / How many true-breeding pea plant varieties did Mendel select for his experiments?",
+      "options": [
+        "28 / 28",
+        "4 / 4",
+        "14 (सात जोड़ी विपर्यासी लक्षण) / 14 (seven pairs of contrasting traits)",
+        "7 / 7"
+      ],
+      "answer": 2,
+      "explanation": "मेंडल ने सात जोड़ी विपर्यासी लक्षणों वाली 14 तद्रूप-प्रजनन मटर किस्मों का चयन किया था।\nMendel selected 14 true-breeding pea plant varieties as pairs representing seven contrasting traits."
+    },
+    {
+      "id": "C12BIO-04-003",
+      "q": "उद्यान मटर में निम्नलिखित में से कौन सा लक्षण प्रभावी (डॉमिनेन्ट) है? / Which of the following is a DOMINANT trait in garden pea studied by Mendel?",
+      "options": [
+        "हरा बीज और झुर्रीदार आकार / Green seed colour and wrinkled shape",
+        "अग्रस्थ पुष्प और सिकुड़ी फली / Terminal flower and constricted pod",
+        "पीला बीज और गोल आकार / Yellow seed colour and round shape",
+        "सफेद पुष्प और बौना तना / White flower and dwarf stem"
+      ],
+      "answer": 2,
+      "explanation": "मटर में पीला बीज, गोल आकार, लंबा तना, बैंगनी पुष्प, कक्षीय पुष्प, फूली फली और हरा फली रंग प्रभावी लक्षण हैं।\nYellow seed colour, round seed shape, tall stem, violet flower, axial position, inflated pod, and green pod colour are dominant traits in pea."
+    },
+    {
+      "id": "C12BIO-04-004",
+      "q": "मटर में फली के रंग के लिए प्रभावी और अप्रभावी लक्षण क्रमशः कौन से हैं? / In garden pea, the dominant and recessive traits for pod colour are respectively:",
+      "options": [
+        "पीला (प्रभावी) और हरा (अप्रभावी) / Yellow (dominant) and green (recessive)",
+        "बैंगनी (प्रभावी) और सफेद (अप्रभावी) / Violet (dominant) and white (recessive)",
+        "हरा (प्रभावी) और पीला (अप्रभावी) / Green (dominant) and yellow (recessive)",
+        "लाल (प्रभावी) और सफेद (अप्रभावी) / Red (dominant) and white (recessive)"
+      ],
+      "answer": 2,
+      "explanation": "बीज के रंग में पीला प्रभावी है, जबकि फली के रंग में हरा प्रभावी और पीला अप्रभावी लक्षण है।\nFor seed colour yellow is dominant, whereas for pod colour green is dominant and yellow is recessive."
+    },
+    {
+      "id": "C12BIO-04-005",
+      "q": "मटर में एकसंकर क्रॉस (मोनोहाइब्रिड क्रॉस) की F2 पीढ़ी का लक्षणप्ररूप (फीनोटाइपिक) अनुपात क्या होता है? / What is the F2 phenotypic ratio of a Mendelian monohybrid cross?",
+      "options": [
+        "3 : 1 / 3 : 1",
+        "9 : 3 : 3 : 1 / 9 : 3 : 3 : 1",
+        "1 : 2 : 1 / 1 : 2 : 1",
+        "1 : 1 / 1 : 1"
+      ],
+      "answer": 0,
+      "explanation": "मेंडल के एकसंकर क्रॉस में F2 पीढ़ी में 3/4 लंबे और 1/4 बौने पौधे प्राप्त होते हैं (3:1)।\nIn a Mendelian monohybrid cross, the F2 phenotypic ratio is 3:1 (three dominant to one recessive)."
+    },
+    {
+      "id": "C12BIO-04-006",
+      "q": "मटर में एकसंकर क्रॉस की F2 पीढ़ी का जीनप्ररूप (जीनोटाइपिक) अनुपात क्या होता है? / What is the F2 genotypic ratio of a Mendelian monohybrid cross?",
+      "options": [
+        "1 : 2 : 1 / 1 : 2 : 1",
+        "3 : 1 / 3 : 1",
+        "9 : 3 : 3 : 1 / 9 : 3 : 3 : 1",
+        "1 : 1 / 1 : 1"
+      ],
+      "answer": 0,
+      "explanation": "F2 पीढ़ी में 1 TT : 2 Tt : 1 tt अर्थात 1:2:1 जीनप्ररूप अनुपात मिलता है।\nThe F2 genotypic ratio of a monohybrid cross is 1:2:1 (TT : Tt : tt)."
+    },
+    {
+      "id": "C12BIO-04-007",
+      "q": "Tt युग्मविकल्पी (एलील) जोड़ा किस अवस्था को दर्शाता है? / What does the allele pair 'Tt' represent?",
+      "options": [
+        "विषमयुग्मजी लंबा / Heterozygous tall",
+        "विषमयुग्मजी बौना / Heterozygous dwarf",
+        "समयुग्मजी बौना / Homozygous dwarf",
+        "समयुग्मजी लंबा / Homozygous tall"
+      ],
+      "answer": 0,
+      "explanation": "Tt में दो भिन्न एलील (T प्रभावी, t अप्रभावी) हैं; अतः यह विषमयुग्मजी लंबा पौधा है।\nTt contains two dissimilar alleles for height (dominant T and recessive t), so it is heterozygous tall."
+    },
+    {
+      "id": "C12BIO-04-008",
+      "q": "एकसंकर परीक्षण संकरण (टेस्ट क्रॉस) का अनुपात क्या होता है? / What is the ratio obtained in a monohybrid test cross between a heterozygous tall (Tt) and homozygous dwarf (tt) plant?",
+      "options": [
+        "3 : 1 / 3 : 1",
+        "1 : 1 / 1 : 1",
+        "9 : 3 : 3 : 1 / 9 : 3 : 3 : 1",
+        "1 : 2 : 1 / 1 : 2 : 1"
+      ],
+      "answer": 1,
+      "explanation": "Tt × tt से 50% लंबे (Tt) और 50% बौने (tt) पौधे बनते हैं, अतः अनुपात 1:1 होता है।\nA monohybrid test cross (Tt × tt) gives 50% Tt and 50% tt, yielding a 1:1 ratio."
+    },
+    {
+      "id": "C12BIO-04-009",
+      "q": "परीक्षण संकरण (टेस्ट क्रॉस) का मुख्य उद्देश्य क्या होता है? / What is the main purpose of performing a test cross?",
+      "options": [
+        "रक्त समूह बदलना / To change blood group",
+        "नए गुणसूत्र बनाना / To create new chromosomes",
+        "प्रभावी लक्षणप्ररूप वाले जीव का जीनप्ररूप ज्ञात करना / To determine the genotype of an organism showing dominant phenotype",
+        "लिंग निर्धारण करना / To determine sex"
+      ],
+      "answer": 2,
+      "explanation": "अज्ञात प्रभावी जीनप्ररूप वाले जीव का समयुग्मजी अप्रभावी जनक से संकरण कराकर यह जाना जाता है कि वह TT है या Tt।\nIn a test cross, an organism showing a dominant phenotype is crossed with a recessive parent to determine its genotype."
+    },
+    {
+      "id": "C12BIO-04-010",
+      "q": "पुनेट वर्ग (Punnett square) की विधि किस ब्रिटिश आनुवंशिकीविद् ने विकसित की थी? / The Punnett square was developed by which British geneticist?",
+      "options": [
+        "रेजिनाल्ड सी. पुनेट / Reginald C. Punnett",
+        "थॉमस हंट मॉर्गन / Thomas Hunt Morgan",
+        "मेंडल / Gregor Mendel",
+        "वाल्टर सटन / Walter Sutton"
+      ],
+      "answer": 0,
+      "explanation": "रेजिनाल्ड सी. पुनेट ने आनुवंशिक संकरणों में संभावित सभी जीनप्ररूपों की गणना के लिए पुनेट वर्ग विकसित किया था।\nThe Punnett square was developed by British geneticist Reginald C. Punnett to calculate the probability of all possible genotypes."
+    },
+    {
+      "id": "C12BIO-04-011",
+      "q": "मेंडल का कौन सा नियम युग्मकों की शुद्धता के नियम के रूप में जाना जाता है? / Which of Mendel's laws is also known as the 'law of purity of gametes'?",
+      "options": [
+        "प्रभाविता का नियम / Law of Dominance",
+        "स्वतंत्र अपव्यूहन का नियम / Law of Independent Assortment",
+        "सहलग्नता का नियम / Law of Linkage",
+        "पृथक्करण का नियम (विसंयोजन नियम) / Law of Segregation"
+      ],
+      "answer": 3,
+      "explanation": "पृथक्करण के नियम के अनुसार युग्मक निर्माण के दौरान एलील आपस में मिश्रित हुए बिना अलग हो जाते हैं, इसलिए प्रत्येक युग्मक शुद्ध होता है।\nAccording to the Law of Segregation, alleles do not show any blending and segregate during gamete formation, so each gamete carries only one pure allele."
+    },
+    {
+      "id": "C12BIO-04-012",
+      "q": "द्विसंकर क्रॉस (डाइहाइब्रिड क्रॉस) की F2 पीढ़ी का लक्षणप्ररूप अनुपात क्या होता है? / What is the F2 phenotypic ratio of a Mendelian dihybrid cross?",
+      "options": [
+        "1 : 2 : 1 / 1 : 2 : 1",
+        "1 : 1 : 1 : 1 / 1 : 1 : 1 : 1",
+        "9 : 3 : 3 : 1 / 9 : 3 : 3 : 1",
+        "3 : 1 / 3 : 1"
+      ],
+      "answer": 2,
+      "explanation": "दो जोड़ी विपरीत लक्षणों (गोल पीला × झुर्रीदार हरा) के द्विसंकर क्रॉस में F2 लक्षणप्ररूप अनुपात 9:3:3:1 होता है।\nThe F2 phenotypic ratio of a dihybrid cross is 9:3:3:1."
+    },
+    {
+      "id": "C12BIO-04-013",
+      "q": "एक द्विसंकर परीक्षण संकरण (RrYy × rryy) में संततियों का लक्षणप्ररूप अनुपात क्या होगा? / What is the phenotypic ratio of offspring in a dihybrid test cross (RrYy × rryy)?",
+      "options": [
+        "1 : 1 : 1 : 1 / 1 : 1 : 1 : 1",
+        "3 : 1 / 3 : 1",
+        "9 : 3 : 3 : 1 / 9 : 3 : 3 : 1",
+        "1 : 2 : 1 / 1 : 2 : 1"
+      ],
+      "answer": 0,
+      "explanation": "RrYy चार प्रकार के युग्मक (RY, Ry, rY, ry) समान अनुपात में बनाता है, अतः rryy से क्रॉस पर 1:1:1:1 अनुपात मिलता है।\nA dihybrid test cross (RrYy × rryy) yields four phenotypes in a 1:1:1:1 ratio."
+    },
+    {
+      "id": "C12BIO-04-014",
+      "q": "मेंडल का स्वतंत्र अपव्यूहन का नियम (लॉ ऑफ इंडिपेंडेंट असॉर्टमेंट) किस क्रॉस पर आधारित था? / Mendel's Law of Independent Assortment was derived from:",
+      "options": [
+        "एकसंकर क्रॉस / Monohybrid cross",
+        "रक्त समूह अध्ययन / Blood group study",
+        "द्विसंकर क्रॉस / Dihybrid cross",
+        "केवल परीक्षण संकरण / Test cross only"
+      ],
+      "answer": 2,
+      "explanation": "स्वतंत्र अपव्यूहन का नियम द्विसंकर क्रॉस के प्रेक्षणों पर आधारित है जिसमें दो जोड़ी लक्षण स्वतंत्र रूप से संयोजित होते हैं।\nThe Law of Independent Assortment is based on observations from dihybrid crosses."
+    },
+    {
+      "id": "C12BIO-04-015",
+      "q": "मेंडल के कार्य को सन् 1900 में किन तीन वैज्ञानिकों ने स्वतंत्र रूप से पुनः खोजा था? / Which three scientists independently rediscovered Mendel's results on inheritance in 1900?",
+      "options": [
+        "डी व्रीज, कॉरेन्स और वॉन शर्मार्क / de Vries, Correns and von Tschermak",
+        "वाटसन, क्रिक और विल्किंस / Watson, Crick and Wilkins",
+        "सटन, बोवेरी और मॉर्गन / Sutton, Boveri and Morgan",
+        "जैकोब, मोनोड और हर्षे / Jacob, Monod and Hershey"
+      ],
+      "answer": 0,
+      "explanation": "1900 में ह्यूगो डी व्रीज, कार्ल कॉरेन्स और एरिक वॉन शर्मार्क ने स्वतंत्र रूप से मेंडल के परिणामों की पुनः खोज की थी।\nIn 1900, Hugo de Vries, Carl Correns, and Erich von Tschermak independently rediscovered Mendel's results."
+    },
+    {
+      "id": "C12BIO-04-016",
+      "q": "मेंडल द्वारा जिन इकाइयों को 'कारक' (फैक्टर्स) कहा गया था, उन्हें आज हम किस नाम से जानते हैं? / What are the 'factors' proposed by Mendel now known as?",
+      "options": [
+        "जीन / Genes",
+        "प्रोटीन / Proteins",
+        "हार्मोन / Hormones",
+        "एंजाइम / Enzymes"
+      ],
+      "answer": 0,
+      "explanation": "मेंडल के 'कारक' को आधुनिक आनुवंशिकी में जीन कहा जाता है जो वंशागति की मूल इकाई है।\nMendel's 'factors' are now called genes, the units of inheritance."
+    },
+    {
+      "id": "C12BIO-04-017",
+      "q": "एक ही जीन के थोड़े भिन्न रूप क्या कहलाते हैं? / Slightly different forms of the same gene are called:",
+      "options": [
+        "युग्मनज / Zygotes",
+        "समजात गुणसूत्र / Homologous chromosomes",
+        "युग्मक / Gametes",
+        "युग्मविकल्पी (एलील्स) / Alleles"
+      ],
+      "answer": 3,
+      "explanation": "किसी जीन के वैकल्पिक या थोड़े भिन्न रूपों को युग्मविकल्पी (एलील्स) कहते हैं।\nGenes that code for a pair of contrasting traits are known as alleles."
+    },
+    {
+      "id": "C12BIO-04-018",
+      "q": "मेंडल ने मटर के कुल 7 लक्षणों में से फूल से संबंधित कौन से दो लक्षण चुने थे? / Which two flower traits were selected by Mendel in Pisum sativum?",
+      "options": [
+        "पुष्प का रंग और पुष्प की स्थिति / Flower colour and flower position",
+        "परागकण आकार और संख्या / Pollen size and number",
+        "केवल दल संख्या / Petal number only",
+        "पुष्प की गंध और आकार / Flower odour and size"
+      ],
+      "answer": 0,
+      "explanation": "मेंडल ने पुष्प का रंग (बैंगनी/सफेद) और पुष्प की स्थिति (कक्षीय/अग्रस्थ) का अध्ययन किया था।\nMendel selected flower colour (violet/white) and flower position (axial/terminal)."
+    },
+    {
+      "id": "C12BIO-04-019",
+      "q": "जब एक शुद्ध लंबे (TT) और शुद्ध बौने (tt) मटर के पौधे का क्रॉस कराया जाता है, तो F1 पीढ़ी में सभी पौधे लंबे (Tt) होते हैं। यह कौन सा नियम दर्शाता है? / Crossing TT with tt yields all tall (Tt) F1 plants. This demonstrates:",
+      "options": [
+        "स्वतंत्र अपव्यूहन / Independent assortment",
+        "अपूर्ण प्रभाविता / Incomplete dominance",
+        "प्रभाविता का नियम / Law of Dominance",
+        "सहप्रभाविता / Co-dominance"
+      ],
+      "answer": 2,
+      "explanation": "विषमयुग्मजी अवस्था (Tt) में केवल प्रभावी एलील (T) स्वयं को व्यक्त करता है और अप्रभावी (t) दब जाता है।\nIn a dissimilar pair of factors, one member dominates the other (Law of Dominance)."
+    },
+    {
+      "id": "C12BIO-04-020",
+      "q": "स्नैपड्रैगन (एंटीराइनम मेजस / श्वान पुष्प) में पुष्प रंग की वंशागति किसका प्रसिद्ध उदाहरण है? / Inheritance of flower colour in Snapdragon (Antirrhinum majus / dog flower) is a classic example of:",
+      "options": [
+        "सहप्रभाविता / Co-dominance",
+        "सहलग्नता / Linkage",
+        "अपूर्ण प्रभाविता (इनकम्प्लीट डॉमिनेन्स) / Incomplete dominance",
+        "बहु-एलीलता / Multiple allelism"
+      ],
+      "answer": 2,
+      "explanation": "स्नैपड्रैगन में लाल (RR) और सफेद (rr) पुष्पों के क्रॉस से F1 में गुलाबी (Rr) पुष्प मिलते हैं; इसे अपूर्ण प्रभाविता कहते हैं।\nIn Snapdragon, crossing red (RR) and white (rr) yields pink (Rr) F1 flowers, demonstrating incomplete dominance."
+    },
+    {
+      "id": "C12BIO-04-021",
+      "q": "अपूर्ण प्रभाविता के क्रॉस में F2 पीढ़ी का लक्षणप्ररूप और जीनप्ररूप अनुपात क्या होता है? / What are the F2 phenotypic and genotypic ratios in incomplete dominance?",
+      "options": [
+        "दोनों 1 : 2 : 1 होते हैं / Both are 1 : 2 : 1",
+        "3 : 1 और 1 : 2 : 1 / 3 : 1 and 1 : 2 : 1",
+        "1 : 1 / 1 : 1",
+        "9 : 3 : 3 : 1 / 9 : 3 : 3 : 1"
+      ],
+      "answer": 0,
+      "explanation": "अपूर्ण प्रभाविता में F2 पीढ़ी में 1 लाल (RR) : 2 गुलाबी (Rr) : 1 सफेद (rr) प्राप्त होता है, अतः दोनों अनुपात समान (1:2:1) होते हैं।\nIn incomplete dominance, both the phenotypic and genotypic ratios in F2 are 1:2:1."
+    },
+    {
+      "id": "C12BIO-04-022",
+      "q": "मनुष्य में ABO रक्त समूह किस आनुवंशिक घटना का उत्कृष्ट उदाहरण है? / ABO blood grouping in humans is a classic example of:",
+      "options": [
+        "सहप्रभाविता और बहु-एलीलता दोनों / Both co-dominance and multiple allelism",
+        "बहुभ्रूणता / Polyembryony",
+        "असंगजनन / Apomixis",
+        "अपूर्ण प्रभाविता / Incomplete dominance"
+      ],
+      "answer": 0,
+      "explanation": "ABO रक्त समूह में तीन एलील ($I^A, I^B, i$) हैं जो बहु-एलीलता दर्शाते हैं, और $I^A I^B$ (AB वर्ग) सहप्रभाविता दर्शाता है।\nABO blood grouping shows both multiple allelism (three alleles $I^A, I^B, i$) and co-dominance (both $I^A$ and $I^B$ expressed in AB group)."
+    },
+    {
+      "id": "C12BIO-04-023",
+      "q": "मनुष्य में ABO रक्त समूह के तीन एलीलों ($I^A, I^B, i$) से कुल कितने संभव जीनप्ररूप और लक्षणप्ररूप बनते हैं? / How many different genotypes and phenotypes are possible for human ABO blood groups?",
+      "options": [
+        "6 जीनप्ररूप और 4 लक्षणप्ररूप / 6 genotypes and 4 phenotypes",
+        "3 जीनप्ररूप और 3 लक्षणप्ररूप / 3 genotypes and 3 phenotypes",
+        "9 जीनप्ररूप और 4 लक्षणप्ररूप / 9 genotypes and 4 phenotypes",
+        "4 जीनप्ररूप और 6 लक्षणप्ररूप / 4 genotypes and 6 phenotypes"
+      ],
+      "answer": 0,
+      "explanation": "ABO रक्त समूह में 6 जीनप्ररूप ($I^AI^A, I^Ai, I^BI^B, I^Bi, I^AI^B, ii$) और 4 लक्षणप्ररूप (A, B, AB, O) संभव हैं।\nThere are six possible genotypes and four phenotypes (A, B, AB, O) in human ABO blood grouping."
+    },
+    {
+      "id": "C12BIO-04-024",
+      "q": "जब एक जीन में उत्परिवर्तन से एक साथ अनेक लक्षणप्ररूप प्रभावित होते हैं, तो इस घटना को क्या कहते हैं? / When a single gene exhibits multiple phenotypic expressions, the phenomenon is called:",
+      "options": [
+        "अपूर्ण प्रभाविता / Incomplete dominance",
+        "सहप्रभाविता / Co-dominance",
+        "बहुजीनी वंशागति / Polygenic inheritance",
+        "बहुप्रभाविता (प्लीयोट्रॉपी) / Pleiotropy"
+      ],
+      "answer": 3,
+      "explanation": "जब एक एकल जीन अनेक लक्षणों को प्रभावित करता है तो इसे बहुप्रभाविता (प्लीयोट्रॉपी) कहते हैं, जैसे फिनाइलकीटोन्यूरिया।\nPleiotropy occurs when a single gene produces multiple phenotypic effects, as in phenylketonuria."
+    },
+    {
+      "id": "C12BIO-04-025",
+      "q": "मटर के बीजों में स्टार्च संश्लेषण को नियंत्रित करने वाला B जीन किस घटना को दर्शाता है कि प्रभाविता स्वतंत्र गुण नहीं है? / Starch synthesis in pea seeds controlled by the 'B' gene shows:",
+      "options": [
+        "सभी लक्षणों हेतु पूर्ण अप्रभाविता / Complete recessiveness for all traits",
+        "बीज आकार हेतु पूर्ण प्रभाविता, किंतु स्टार्च कण आकार हेतु अपूर्ण प्रभाविता / Complete dominance for seed shape, but incomplete dominance for starch grain size",
+        "लिंग सहलग्नता / Sex linkage",
+        "सहलग्नता / Linkage"
+      ],
+      "answer": 1,
+      "explanation": "Bb जीनप्ररूप वाले बीज गोल (प्रभावी) होते हैं पर उनमें स्टार्च कण मध्यम आकार के (अपूर्ण प्रभावी) होते हैं।\nPea seeds with Bb genotype are round (dominant) yet produce intermediate-sized starch grains (incomplete dominance)."
+    },
+    {
+      "id": "C12BIO-04-026",
+      "q": "जब कोई लक्षण तीन या अधिक जीनों द्वारा नियंत्रित होता है और वातावरण का भी प्रभाव पड़ता है, तो उसे क्या कहते हैं? / Traits controlled by three or more genes and influenced by the environment show:",
+      "options": [
+        "अपूर्ण प्रभाविता / Incomplete dominance",
+        "एकल जीन वंशागति / Monogenic inheritance",
+        "बहुप्रभाविता / Pleiotropy",
+        "बहुजीनी वंशागति (पॉलीजेनिक इनहेरिटेंस) / Polygenic inheritance"
+      ],
+      "answer": 3,
+      "explanation": "मानव लंबाई और त्वचा का रंग बहुजीनी वंशागति के उदाहरण हैं जिनमें प्रत्येक जीन का प्रभाव योगात्मक होता है।\nHuman height and skin colour are classic examples of polygenic inheritance where each allele has an additive effect."
+    },
+    {
+      "id": "C12BIO-04-027",
+      "q": "मनुष्य में त्वचा के रंग की वंशागति किसका उदाहरण है? / Inheritance of human skin colour is an example of:",
+      "options": [
+        "बहुजीनी वंशागति / Polygenic inheritance",
+        "लिंग सहलग्नता / Sex linkage",
+        "बहुप्रभाविता / Pleiotropy",
+        "अपूर्ण प्रभाविता / Incomplete dominance"
+      ],
+      "answer": 0,
+      "explanation": "मानव त्वचा का रंग कम से कम तीन जीनों (A, B, C) द्वारा नियंत्रित बहुजीनी लक्षण है।\nHuman skin colour is a classic polygenic trait controlled by three genes (A, B, C)."
+    },
+    {
+      "id": "C12BIO-04-028",
+      "q": "मेंडल का कार्य 1900 तक अज्ञात रहने का मुख्य कारण क्या नहीं था? / Which was NOT a reason Mendel's work remained unrecognised until 1900?",
+      "options": [
+        "संचार साधनों का अभाव / Poor communication in those days",
+        "मटर के पौधे की अनुपलब्धता / Unavailability of pea plants",
+        "जीव विज्ञान में गणित के प्रयोग की अस्वीकार्यता / Unacceptable use of mathematics in biology",
+        "जीन के भौतिक प्रमाण का अभाव / Lack of physical proof for discrete factors"
+      ],
+      "answer": 1,
+      "explanation": "मटर आसानी से उपलब्ध था; संचार की कमी, असंतत कारकों पर संशय, गणितीय दृष्टिकोण और भौतिक प्रमाण न होना मुख्य कारण थे।\nPea plants were easily available; limited communication, discrete non-blending factors, statistical methods, and lack of physical proof delayed recognition."
+    },
+    {
+      "id": "C12BIO-04-029",
+      "q": "एक AaBb जीव कितने प्रकार के युग्मक उत्पन्न कर सकता है? / How many types of gametes can be produced by a diploid organism heterozygous for two independent genes (AaBb)?",
+      "options": [
+        "1 / 1",
+        "2 / 2",
+        "8 / 8",
+        "4 (AB, Ab, aB, ab) / 4 (AB, Ab, aB, ab)"
+      ],
+      "answer": 3,
+      "explanation": "सूत्र $2^n$ (जहाँ n = विषमयुग्मजी जोड़ों की संख्या = 2) से $2^2 = 4$ प्रकार के युग्मक बनते हैं।\nUsing $2^n$ where n = 2 heterozygous loci, an AaBb organism produces 4 types of gametes."
+    },
+    {
+      "id": "C12BIO-04-030",
+      "q": "यदि किसी बच्चे का रक्त समूह O है और माता का रक्त समूह A तथा पिता का B है, तो माता-पिता के जीनप्ररूप क्या होंगे? / If a child has blood group O while mother is A and father is B, what are the parents' genotypes?",
+      "options": [
+        "$I^A I^A$ और $I^B I^B$ / $I^A I^A$ and $I^B I^B$",
+        "$I^A i$ और $I^B i$ / $I^A i$ and $I^B i$",
+        "$I^A I^A$ और $I^B i$ / $I^A I^A$ and $I^B i$",
+        "$I^A I^B$ और $ii$ / $I^A I^B$ and $ii$"
+      ],
+      "answer": 1,
+      "explanation": "O रक्त समूह का जीनप्ररूप ii होता है, जिसके लिए दोनों जनकों के पास एक-एक i एलील ($I^Ai$ और $I^Bi$) होना आवश्यक है।\nBlood group O (ii) requires each parent to contribute one recessive i allele, so genotypes are $I^A i$ and $I^B i$."
+    },
+    {
+      "id": "C12BIO-04-031",
+      "q": "मेंडल के एकसंकर क्रॉस में F2 पीढ़ी में कुल 100 पौधे उगाने पर लगभग कितने पौधे विषमयुग्मजी लंबे (Tt) होने की अपेक्षा है? / In a Mendelian monohybrid cross, out of 100 F2 plants, approximately how many are expected to be heterozygous tall (Tt)?",
+      "options": [
+        "50 / 50",
+        "25 / 25",
+        "75 / 75",
+        "100 / 100"
+      ],
+      "answer": 0,
+      "explanation": "F2 जीनप्ररूप अनुपात 1 TT : 2 Tt : 1 tt है, इसलिए 50% (लगभग 50) पौधे Tt होंगे।\nSince the F2 genotypic ratio is 1 TT : 2 Tt : 1 tt, 50% (about 50) plants are expected to be Tt."
+    },
+    {
+      "id": "C12BIO-04-032",
+      "q": "द्विसंकर क्रॉस में कुल 16 संयोजनों में से कितने पौधे दोनों प्रभावी लक्षण (गोल पीले) दर्शाते हैं? / Out of 16 possible combinations in an F2 dihybrid cross, how many show both dominant traits (round yellow)?",
+      "options": [
+        "12 / 12",
+        "1 / 1",
+        "3 / 3",
+        "9 / 9"
+      ],
+      "answer": 3,
+      "explanation": "9:3:3:1 अनुपात के अनुसार 16 में से 9 संयोजन दोनों प्रभावी लक्षण (गोल और पीले बीज) दर्शाते हैं।\nAccording to the 9:3:3:1 ratio, 9 out of 16 offspring display both dominant traits."
+    },
+    {
+      "id": "C12BIO-04-033",
+      "q": "वंशागति की वह इकाई जो बिना मिश्रित हुए एक पीढ़ी से दूसरी पीढ़ी में स्थानांतरित होती है, क्या कहलाती है? / A stable, discrete unit of inheritance transferred unchanged from parent to offspring is a:",
+      "options": [
+        "कोशिकाद्रव्य / Cytoplasm",
+        "रिक्ति / Vacuole",
+        "जीन / Gene",
+        "माइटोकॉन्ड्रिया / Mitochondrion"
+      ],
+      "answer": 2,
+      "explanation": "मेंडल ने सिद्ध किया कि कारक (जीन) युग्मकजनन में बिना मिश्रित हुए स्वतंत्र रूप से स्थानांतरित होते हैं।\nGenes are discrete units of inheritance passed unchanged through gametes."
+    },
+    {
+      "id": "C12BIO-04-034",
+      "q": "निम्नलिखित में से किसने सिद्ध किया कि लाल रक्त कोशिकाओं की प्लाज्मा झिल्ली में शर्करा बहुलक का प्रकार I जीन से नियंत्रित होता है? / The ABO blood grouping gene 'I' controls the type of which molecule on the plasma membrane of RBCs?",
+      "options": [
+        "सेल्यूलोज / Cellulose",
+        "केवल खनिज / Minerals only",
+        "केवल वसा / Fats only",
+        "शर्करा बहुलक (शुगर पॉलिमर) / Sugar polymers"
+      ],
+      "answer": 3,
+      "explanation": "लाल रक्त कोशिकाओं की सतह पर शर्करा बहुलकों के प्रकार का नियंत्रण I जीन द्वारा किया जाता है।\nGene I controls the kind of sugar polymers protruding from the surface of RBC plasma membranes."
+    },
+    {
+      "id": "C12BIO-04-035",
+      "q": "बैक क्रॉस (प्रतीप संकरण) किसे कहते हैं? / What is a back cross?",
+      "options": [
+        "F1 संकर का उसके किसी भी जनक (प्रभावी या अप्रभावी) से संकरण / Crossing F1 hybrid with either of its parents",
+        "केवल दो शुद्ध बौनों का संकरण / Crossing two pure dwarfs",
+        "स्वपरागण / Self-pollination",
+        "केवल दो F2 पौधों का संकरण / Crossing two F2 plants only"
+      ],
+      "answer": 0,
+      "explanation": "F1 संतति का उसके किसी भी जनक से संकरण बैक क्रॉस कहलाता है; जब यह अप्रभावी जनक से हो तो इसे टेस्ट क्रॉस कहते हैं।\nCrossing the F1 hybrid with either parent is a back cross; when crossed with the recessive parent, it is a test cross."
+    },
+    {
+      "id": "C12BIO-04-036",
+      "q": "वंशागति का गुणसूत्र सिद्धांत (क्रोमोसोमल थ्योरी ऑफ इनहेरिटेंस) किसने प्रस्तावित किया था? / Who proposed the chromosomal theory of inheritance?",
+      "options": [
+        "वाटसन और क्रिक / Watson and Crick",
+        "जॉर्ज और जैकोब / George and Jacob",
+        "वाल्टर सटन और थियोडोर बोवेरी / Walter Sutton and Theodore Boveri",
+        "डी व्रीज और कॉरेन्स / de Vries and Correns"
+      ],
+      "answer": 2,
+      "explanation": "1902 में वाल्टर सटन और थियोडोर बोवेरी ने मेंडल के सिद्धांतों को गुणसूत्रों के व्यवहार से जोड़ते हुए वंशागति का गुणसूत्र सिद्धांत दिया।\nWalter Sutton and Theodore Boveri proposed the chromosomal theory of inheritance in 1902."
+    },
+    {
+      "id": "C12BIO-04-037",
+      "q": "थॉमस हंट मॉर्गन ने अपने आनुवंशिक प्रयोगों के लिए किस जीव का चयन किया था? / Which organism did Thomas Hunt Morgan select for his genetic experiments on linkage and recombination?",
+      "options": [
+        "खरगोश / Rabbit",
+        "ड्रोसोफिला मेलानोगास्टर (फलमक्खी) / Drosophila melanogaster (fruit fly)",
+        "मधुमक्खी / Honeybee",
+        "उद्यान मटर / Garden pea"
+      ],
+      "answer": 1,
+      "explanation": "मॉर्गन ने फलमक्खी (ड्रोसोफिला मेलानोगास्टर) पर कार्य किया क्योंकि इसका जीवन चक्र छोटा (~2 सप्ताह) होता है और एक बार में बड़ी संख्या में संतति बनती है।\nT. H. Morgan worked with the tiny fruit fly, Drosophila melanogaster, due to its short life cycle (~2 weeks) and ease of laboratory culture."
+    },
+    {
+      "id": "C12BIO-04-038",
+      "q": "एक ही गुणसूत्र पर स्थित जीनों के आपस में भौतिक जुड़ाव को क्या कहते हैं? / The physical association of two genes located on the same chromosome is termed:",
+      "options": [
+        "सहलग्नता (लिंकेज) / Linkage",
+        "पुनर्योजन (रिकॉम्बिनेशन) / Recombination",
+        "उत्परिवर्तन / Mutation",
+        "असंगजनन / Apomixis"
+      ],
+      "answer": 0,
+      "explanation": "मॉर्गन ने एक ही गुणसूत्र पर स्थित जीनों के भौतिक जुड़ाव के लिए 'सहलग्नता' (लिंकेज) शब्द दिया।\nMorgan coined the term 'linkage' to describe the physical association of genes on a chromosome."
+    },
+    {
+      "id": "C12BIO-04-039",
+      "q": "अजनक (नॉन-पैरेंटल) जीन संयोजनों के उत्पन्न होने की प्रक्रिया को क्या कहते हैं? / The generation of non-parental gene combinations during meiosis is called:",
+      "options": [
+        "प्रभाविता / Dominance",
+        "सहलग्नता (लिंकेज) / Linkage",
+        "पुनर्योजन (रिकॉम्बिनेशन) / Recombination",
+        "स्वयुग्मन / Autogamy"
+      ],
+      "answer": 2,
+      "explanation": "मॉर्गन ने समजात गुणसूत्रों में विनिमय से नए जीन संयोजन बनने को 'पुनर्योजन' (रिकॉम्बिनेशन) नाम दिया।\nMorgan coined the term 'recombination' to describe the generation of non-parental gene combinations."
+    },
+    {
+      "id": "C12BIO-04-040",
+      "q": "मॉर्गन के प्रयोगों में जब दो जीन एक ही गुणसूत्र पर एक-दूसरे के अत्यंत निकट (सघन सहलग्न) थे, तो पुनर्योजन की आवृत्ति कैसी थी? / When two genes were tightly linked on the same chromosome in Morgan's crosses, the percentage of recombination was:",
+      "options": [
+        "अत्यंत कम (जैसे सफेद व पीले के बीच 1.3%) / Very low (e.g., 1.3% between white and yellow)",
+        "90% / 90%",
+        "100% / 100%",
+        "50% / 50%"
+      ],
+      "answer": 0,
+      "explanation": "मॉर्गन ने पाया कि पीले शरीर और सफेद आँख के जीन अत्यंत पास थे और उनमें केवल 1.3% पुनर्योजन दिखा।\nGenes for yellow body and white eye were very tightly linked and showed only 1.3% recombination."
+    },
+    {
+      "id": "C12BIO-04-041",
+      "q": "मॉर्गन के प्रयोगों में सफेद आँख और लघु पंख (मिनिएचर विंग) जीनों के बीच पुनर्योजन प्रतिशत कितना मिला था? / What percentage of recombination did Morgan observe between white eye and miniature wing genes?",
+      "options": [
+        "1.3% / 1.3%",
+        "37.2% / 37.2%",
+        "9.5% / 9.5%",
+        "50% / 50%"
+      ],
+      "answer": 1,
+      "explanation": "सफेद आँख और लघु पंख जीन दूर-दूर (शिथिल सहलग्न) थे अतः उनमें 37.2% पुनर्योजन पाया गया।\nWhite and miniature wing genes were loosely linked and showed 37.2% recombination."
+    },
+    {
+      "id": "C12BIO-04-042",
+      "q": "गुणसूत्र पर जीनों की दूरी मापने और आनुवंशिक मानचित्र बनाने हेतु पुनर्योजन आवृत्ति का उपयोग सर्वप्रथम किसने किया? / Who first used the frequency of recombination between gene pairs to map their position on the chromosome?",
+      "options": [
+        "अल्फ्रेड स्टर्टेवेंट / Alfred Sturtevant",
+        "मेंडल / Mendel",
+        "टी. एच. मॉर्गन / T. H. Morgan",
+        "वाल्टर सटन / Walter Sutton"
+      ],
+      "answer": 0,
+      "explanation": "मॉर्गन के छात्र अल्फ्रेड स्टर्टेवेंट ने पुनर्योजन आवृत्ति को जीनों के बीच दूरी का माप मानते हुए आनुवंशिक मानचित्रण की शुरुआत की।\nAlfred Sturtevant, a student of Morgan, first used recombination frequency as a measure of distance between genes to map chromosomes."
+    },
+    {
+      "id": "C12BIO-04-043",
+      "q": "दो जीनों के बीच पुनर्योजन आवृत्ति अधिक होने का क्या अर्थ है? / A higher recombination frequency between two genes indicates that they are:",
+      "options": [
+        "गुणसूत्र पर एक-दूसरे से अधिक दूरी पर स्थित हैं / Located far apart on the chromosome",
+        "अक्रिय हैं / Inactive",
+        "एक-दूसरे से चिपके हुए हैं / Tightly linked together",
+        "अलग-अलग कोशिकाओं में हैं / Present in different cells"
+      ],
+      "answer": 0,
+      "explanation": "जीनों के बीच दूरी जितनी अधिक होती है, जीन विनिमय और पुनर्योजन की संभावना उतनी ही अधिक होती है।\nGreater distance between linked genes increases the probability of crossing over and recombination."
+    },
+    {
+      "id": "C12BIO-04-044",
+      "q": "निम्नलिखित में से कौन सी ड्रोसोफिला की विशेषता उसे आनुवंशिक अध्ययन हेतु आदर्श बनाती है? / Which feature makes Drosophila melanogaster ideal for genetic studies?",
+      "options": [
+        "कम जीवन चक्र, प्रयोगशाला में सरल पालन और स्पष्ट लिंग भेद / Short life cycle, easy culturing and clear sexual dimorphism",
+        "एक वर्ष में केवल एक संतान / One offspring per year",
+        "बहुत बड़ा आकार / Very large body size",
+        "केवल अलैंगिक जनन / Only asexual reproduction"
+      ],
+      "answer": 0,
+      "explanation": "ड्रोसोफिला दो सप्ताह में जीवन चक्र पूरा करती है, एक संभोग में अनेक संतति देती है और नर-मादा स्पष्ट दिखते हैं।\nDrosophila completes its life cycle in about two weeks, produces many progeny per mating, and shows clear sexual dimorphism."
+    },
+    {
+      "id": "C12BIO-04-045",
+      "q": "ड्रोसोफिला में पीले शरीर, सफेद आँख और लघु पंख के जीन किस गुणसूत्र पर स्थित थे? / In Morgan's experiments, genes for yellow body, white eye, and miniature wing were located on which chromosome?",
+      "options": [
+        "माइटोकॉन्ड्रिया / Mitochondrion",
+        "X गुणसूत्र / X chromosome",
+        "Y गुणसूत्र / Y chromosome",
+        "ऑटोसोम / Autosome"
+      ],
+      "answer": 1,
+      "explanation": "मॉर्गन ने ड्रोसोफिला के X-सहलग्न (सेक्स-लिंक्ड) जीनों पर द्विसंकर क्रॉस किया था।\nMorgan carried out dihybrid crosses with X-linked genes in Drosophila."
+    },
+    {
+      "id": "C12BIO-04-046",
+      "q": "समजात गुणसूत्रों का व्यवहार मेंडल के जीनों के व्यवहार के समानांतर है — यह मुख्य निष्कर्ष किसका था? / 'Behaviour of chromosomes is parallel to the behaviour of genes.' This was noted by:",
+      "options": [
+        "सटन और बोवेरी / Sutton and Boveri",
+        "बेटसन / Bateson",
+        "हेकिंग / Henking",
+        "वाटसन और क्रिक / Watson and Crick"
+      ],
+      "answer": 0,
+      "explanation": "सटन और बोवेरी ने देखा कि युग्मक निर्माण में गुणसूत्र और जीन दोनों जोड़ों में अलग होते हैं और निषेचन पर पुनः जोड़े बनाते हैं।\nSutton and Boveri noted that the pairing and separation of a pair of chromosomes mirrors the segregation of a pair of factors."
+    },
+    {
+      "id": "C12BIO-04-047",
+      "q": "जीनों के स्वतंत्र अपव्यूहन में गुणसूत्र जोड़ों का कौन सा व्यवहार सहायक होता है? / Independent assortment of genes located on different chromosomes occurs because:",
+      "options": [
+        "DNA नष्ट हो जाता है / DNA degrades",
+        "केवल समसूत्री विभाजन होता है / Only mitosis occurs",
+        "सभी गुणसूत्र चिपक जाते हैं / All chromosomes fuse together",
+        "अर्धसूत्री मध्यावस्था-I पर समजात गुणसूत्र जोड़े स्वतंत्र रूप से संरेखित होते हैं / Non-homologous chromosome pairs align independently at metaphase I"
+      ],
+      "answer": 3,
+      "explanation": "अर्धसूत्री विभाजन के दौरान गुणसूत्रों के विभिन्न जोड़े एक-दूसरे से स्वतंत्र रूप से पृथक होते हैं।\nDifferent chromosome pairs segregate independently of each other during meiosis."
+    },
+    {
+      "id": "C12BIO-04-048",
+      "q": "निम्नलिखित में से किस कारण से सटन व बोवेरी ने गुणसूत्र सिद्धांत के प्रयोगात्मक सत्यापन का श्रेय मॉर्गन को जाता है? / Experimental verification of the chromosomal theory of inheritance was provided by:",
+      "options": [
+        "डार्विन / Darwin",
+        "मेंडल / Mendel",
+        "टी. एच. मॉर्गन और उनके सहयोगी / T. H. Morgan and his colleagues",
+        "हेकिंग / Henking"
+      ],
+      "answer": 2,
+      "explanation": "थॉमस हंट मॉर्गन और उनके सहयोगियों ने ड्रोसोफिला पर प्रयोगों द्वारा गुणसूत्र सिद्धांत का प्रायोगिक सत्यापन किया।\nExperimental verification of the chromosomal theory of inheritance was done by T. H. Morgan and his colleagues."
+    },
+    {
+      "id": "C12BIO-04-049",
+      "q": "निम्नलिखित में से किस स्थिति में 9:3:3:1 अनुपात से विचलन दिखाई देगा? / In which situation does the F2 dihybrid ratio deviate significantly from 9:3:3:1?",
+      "options": [
+        "जब पूर्ण प्रभाविता हो / When there is complete dominance",
+        "जब दोनों जीन एक ही गुणसूत्र पर सहलग्न हों / When the two genes are linked on the same chromosome",
+        "जब पर्याप्त संतति हों / When progeny size is large",
+        "जब दोनों जीन अलग-अलग गुणसूत्रों पर हों / When the two genes are on different chromosomes"
+      ],
+      "answer": 1,
+      "explanation": "सहलग्न जीन स्वतंत्र रूप से अपव्यूहित नहीं होते अतः पैतृक संयोजन अधिक और पुनर्योजन कम मिलते हैं।\nLinked genes on the same chromosome do not assort independently, causing deviation from 9:3:3:1."
+    },
+    {
+      "id": "C12BIO-04-050",
+      "q": "निम्नलिखित में से 'सहलग्नता समूह' का अर्थ क्या है? / Genes located close together on the same chromosome tend to be inherited together because of:",
+      "options": [
+        "कम जीन विनिमय (क्रॉसिंग ओवर) / Low frequency of crossing over",
+        "अधिक उत्परिवर्तन / High mutation rate",
+        "शून्य निषेचन / Zero fertilisation",
+        "बहुप्रभाविता / Pleiotropy"
+      ],
+      "answer": 0,
+      "explanation": "दो जीनों के बीच दूरी कम होने से उनके बीच क्रॉसिंग ओवर की संभावना घट जाती है और वे साथ-साथ वंशागत होते हैं।\nClose proximity reduces the chance of crossing over between linked genes, keeping them together."
+    },
+    {
+      "id": "C12BIO-04-051",
+      "q": "कीटों में शुक्राणुजनन के दौरान एक विशिष्ट नाभिकीय संरचना को 1891 में 'X काय' (X-body) नाम किसने दिया था? / Who traced a specific nuclear structure called the 'X-body' in insects in 1891?",
+      "options": [
+        "बोवेरी / Boveri",
+        "हेनकिंग (Henking) / Henking",
+        "सटन / Sutton",
+        "मॉर्गन / Morgan"
+      ],
+      "answer": 1,
+      "explanation": "1891 में हेनकिंग ने देखा कि कीटों के 50% शुक्राणुओं में एक विशिष्ट संरचना होती है जिसे उन्होंने 'X काय' कहा; बाद में इसे X गुणसूत्र कहा गया।\nHenking (1891) first traced the X-body in insect spermatogenesis, later identified as the X chromosome."
+    },
+    {
+      "id": "C12BIO-04-052",
+      "q": "टिड्डे (ग्रासहॉपर) में लिंग निर्धारण की कौन सी प्रणाली पाई जाती है? / Which type of sex determination mechanism is found in grasshoppers?",
+      "options": [
+        "ZW प्रकार / ZW type",
+        "अगुणित-द्विगुणित प्रकार / Haplodiploid type",
+        "XY प्रकार / XY type",
+        "XO प्रकार (नर विषमयुग्मकता) / XO type (male heterogamety)"
+      ],
+      "answer": 3,
+      "explanation": "टिड्डे में मादा XX होती है और नर में केवल एक X गुणसूत्र (XO) होता है।\nGrasshoppers show the XO type of sex determination, where males have only one X chromosome (XO) and females have XX."
+    },
+    {
+      "id": "C12BIO-04-053",
+      "q": "पक्षियों में लिंग निर्धारण किस प्रकार का होता है? / Which type of sex determination mechanism operates in birds?",
+      "options": [
+        "ZW प्रकार (मादा विषमयुग्मकता) / ZW type (female heterogamety)",
+        "अगुणित-द्विगुणित प्रकार / Haplodiploid type",
+        "XY प्रकार / XY type",
+        "XO प्रकार / XO type"
+      ],
+      "answer": 0,
+      "explanation": "पक्षियों में मादा विषमयुग्मकी (ZW) और नर समयुग्मकी (ZZ) होते हैं, अतः संतति का लिंग अंडाणु से तय होता है।\nBirds exhibit the ZW type of sex determination with female heterogamety (females ZW, males ZZ)."
+    },
+    {
+      "id": "C12BIO-04-054",
+      "q": "मनुष्य और ड्रोसोफिला में किस प्रकार का लिंग निर्धारण होता है? / Humans and Drosophila exhibit which type of sex determination?",
+      "options": [
+        "अगुणित-द्विगुणित प्रकार / Haplodiploid type",
+        "XO प्रकार / XO type",
+        "XY प्रकार (नर विषमयुग्मकता) / XY type (male heterogamety)",
+        "ZW प्रकार / ZW type"
+      ],
+      "answer": 2,
+      "explanation": "मनुष्य और ड्रोसोफिला दोनों में नर विषमयुग्मकी (XY) और मादा समयुग्मकी (XX) होती है।\nBoth humans and Drosophila have the XY type of sex determination with male heterogamety."
+    },
+    {
+      "id": "C12BIO-04-055",
+      "q": "मधुमक्खी में लिंग निर्धारण की प्रणाली क्या कहलाती है? / What is the sex determination mechanism in honeybees called?",
+      "options": [
+        "XO प्रकार / XO type",
+        "ZW प्रकार / ZW type",
+        "अगुणित-द्विगुणित प्रणाली (हैप्लोडाइप्लॉइडी) / Haplodiploid sex-determination system",
+        "XY प्रकार / XY type"
+      ],
+      "answer": 2,
+      "explanation": "मधुमक्खी में मादा (रानी व श्रमिक) द्विगुणित (32) और नर (ड्रोन) अगुणित (16) होते हैं।\nHoneybees follow the haplodiploid sex-determination system."
+    },
+    {
+      "id": "C12BIO-04-056",
+      "q": "मधुमक्खी में नर (ड्रोन) और मादा (रानी/श्रमिक) में गुणसूत्रों की संख्या क्रमशः कितनी होती है? / What is the chromosome number in male (drone) and female honeybees respectively?",
+      "options": [
+        "8 और 16 / 8 and 16",
+        "16 और 32 / 16 and 32",
+        "23 और 46 / 23 and 46",
+        "32 और 16 / 32 and 16"
+      ],
+      "answer": 1,
+      "explanation": "मधुमक्खी में अनिषेचित अंडे से अगुणित नर (16) बनता है और निषेचित अंडे से द्विगुणित मादा (32) बनती है।\nIn honeybees, unfertilised eggs develop into haploid males (n = 16) and fertilised eggs into diploid females (2n = 32)."
+    },
+    {
+      "id": "C12BIO-04-057",
+      "q": "मधुमक्खी में नर (ड्रोन) किस प्रक्रिया द्वारा विकसित होते हैं? / Male honeybees (drones) develop from unfertilised eggs by the process of:",
+      "options": [
+        "द्विनिषेचन / Double fertilisation",
+        "अर्धसूत्री विभाजन / Meiosis",
+        "संयुग्मन / Conjugation",
+        "अनिषेकजनन (पार्थेनोजेनेसिस) / Parthenogenesis"
+      ],
+      "answer": 3,
+      "explanation": "अनिषेचित अंडाणु से बिना निषेचन के नर ड्रोन विकसित होने को अनिषेकजनन कहते हैं।\nDrones in honeybees develop from unfertilised eggs through parthenogenesis."
+    },
+    {
+      "id": "C12BIO-04-058",
+      "q": "मधुमक्खी के नर (ड्रोन) में युग्मक (शुक्राणु) किस कोशिका विभाजन से बनते हैं? / By which cell division do male honeybees produce sperms?",
+      "options": [
+        "अर्धसूत्री विभाजन (मियोसिस) / Meiosis",
+        "असूत्री विभाजन / Amitosis",
+        "बहुविखंडन / Multiple fission",
+        "समसूत्री विभाजन (माइटोसिस) / Mitosis"
+      ],
+      "answer": 3,
+      "explanation": "चूँकि नर मधुमक्खी स्वयं अगुणित (n=16) होता है, इसलिए वह समसूत्री विभाजन द्वारा शुक्राणु बनाता है।\nBecause drones are haploid (16), they produce sperms by mitosis."
+    },
+    {
+      "id": "C12BIO-04-059",
+      "q": "मनुष्य में प्रत्येक गर्भधारण में बालक या बालिका उत्पन्न होने की प्रायिकता कितनी होती है? / In humans, what is the probability of having a male or female child in each pregnancy?",
+      "options": [
+        "100% बालक / 100% male",
+        "50% बालक और 50% बालिका / 50% male and 50% female",
+        "25% बालक और 75% बालिका / 25% male and 75% female",
+        "75% बालक और 25% बालिका / 75% male and 25% female"
+      ],
+      "answer": 1,
+      "explanation": "50% शुक्राणुओं में X और 50% में Y गुणसूत्र होता है, अतः प्रत्येक गर्भधारण में बालक या बालिका की संभावना बराबर (50%) होती है।\nSince 50% of sperms carry X and 50% carry Y, there is an equal 50% probability of either sex in each pregnancy."
+    },
+    {
+      "id": "C12BIO-04-060",
+      "q": "मनुष्य के समाज में केवल लड़कियाँ पैदा होने का दोष महिलाओं को देना वैज्ञानिक रूप से गलत क्यों है? / Why is it scientifically incorrect to blame women for giving birth to daughters?",
+      "options": [
+        "क्योंकि X गुणसूत्र केवल पुरुषों में होता है / Because X is only in males",
+        "क्योंकि यह जलवायु पर निर्भर है / Because it depends on climate",
+        "क्योंकि माँ में गुणसूत्र नहीं होते / Because mothers lack chromosomes",
+        "क्योंकि बच्चे का लिंग पिता से प्राप्त X या Y शुक्राणु द्वारा तय होता है / Because the sex of the child is determined by the X or Y sperm contributed by the father"
+      ],
+      "answer": 3,
+      "explanation": "माँ सदैव X गुणसूत्र देती है; पिता से X मिलने पर पुत्री (XX) और Y मिलने पर पुत्र (XY) बनता है।\nMothers only contribute an X chromosome; the father's sperm (X or Y) determines the child's sex."
+    },
+    {
+      "id": "C12BIO-04-061",
+      "q": "मनुष्य में कितने जोड़े अलिंग गुणसूत्र (ऑटोसोम्स) और कितने जोड़े लिंग गुणसूत्र होते हैं? / How many pairs of autosomes and sex chromosomes are present in a normal human cell?",
+      "options": [
+        "23 जोड़े ऑटोसोम और 0 लिंग गुणसूत्र / 23 pairs of autosomes",
+        "21 जोड़े ऑटोसोम और 2 जोड़े लिंग गुणसूत्र / 21 pairs of autosomes and 2 pairs of sex chromosomes",
+        "22 जोड़े ऑटोसोम और 1 जोड़ी लिंग गुणसूत्र / 22 pairs of autosomes and 1 pair of sex chromosomes",
+        "11 जोड़े ऑटोसोम और 11 जोड़े लिंग गुणसूत्र / 11 pairs each"
+      ],
+      "answer": 2,
+      "explanation": "मनुष्य के 46 गुणसूत्रों (23 जोड़ों) में से 22 जोड़े ऑटोसोम और 1 जोड़ी लिंग गुणसूत्र (XX या XY) होते हैं।\nOut of 23 pairs of chromosomes in humans, 22 pairs are autosomes and 1 pair comprises sex chromosomes."
+    },
+    {
+      "id": "C12BIO-04-062",
+      "q": "मादा विषमयुग्मकता (फीमेल हेटेरोगामेटी) किसमें पाई जाती है? / Female heterogamety is observed in:",
+      "options": [
+        "पक्षियों में (ZW प्रकार) / Birds (ZW type)",
+        "ड्रोसोफिला में / Drosophila",
+        "टिड्डे में (XO प्रकार) / Grasshoppers (XO type)",
+        "मनुष्यों में (XY प्रकार) / Humans (XY type)"
+      ],
+      "answer": 0,
+      "explanation": "पक्षियों में मादा दो भिन्न प्रकार के अंडाणु (Z और W) बनाती है जबकि नर केवल Z शुक्राणु बनाते हैं।\nIn birds, females produce two different types of gametes (Z and W), exhibiting female heterogamety."
+    },
+    {
+      "id": "C12BIO-04-063",
+      "q": "मधुमक्खी में नर के पास न तो पिता होते हैं और न ही पुत्र हो सकते हैं, किंतु उसके नाना और नाती होते हैं। यह कथन कैसा है? / 'A male honeybee does not have a father and cannot have sons, but has a grandfather and grandsons.' This statement is:",
+      "options": [
+        "असत्यापित / Unverified",
+        "पूर्णतः सही / Completely true",
+        "केवल श्रमिकों के लिए सही / True only for workers",
+        "पूर्णतः गलत / Completely false"
+      ],
+      "answer": 1,
+      "explanation": "ड्रोन अनिषेचित अंडे से बनता है (पिता नहीं), और वह केवल निषेचित अंडे से पुत्री बनाता है (पुत्र नहीं); अतः नाना और नाती होते हैं।\nDrones develop parthenogenetically from unfertilised eggs and pass genes only to daughters, so they have no father or sons, but have grandfathers and grandsons."
+    },
+    {
+      "id": "C12BIO-04-064",
+      "q": "निम्नलिखित में से किसमें नर में केवल एक लिंग गुणसूत्र पाया जाता है? / In which organism does the male have only one sex chromosome (XO)?",
+      "options": [
+        "मटर / Pea",
+        "मनुष्य / Human",
+        "मुर्गी / Fowl",
+        "टिड्डा (ग्रासहॉपर) / Grasshopper"
+      ],
+      "answer": 3,
+      "explanation": "टिड्डे में नर XO होता है, जिसमें केवल एक X गुणसूत्र होता है।\nMale grasshoppers are XO, possessing only a single X chromosome."
+    },
+    {
+      "id": "C12BIO-04-065",
+      "q": "एकल क्षार युग्म के परिवर्तन से उत्पन्न होने वाला उत्परिवर्तन क्या कहलाता है? / A mutation arising due to change in a single base pair of DNA is called:",
+      "options": [
+        "असुगुणिता (एन्यूप्लॉइडी) / Aneuploidy",
+        "बहुगुणिता (पॉलीप्लॉइडी) / Polyploidy",
+        "बिंदु उत्परिवर्तन (पॉइंट म्यूटेशन) / Point mutation",
+        "सहलग्नता / Linkage"
+      ],
+      "answer": 2,
+      "explanation": "DNA में एक एकल क्षार युग्म में बदलाव बिंदु उत्परिवर्तन कहलाता है; इसका प्रसिद्ध उदाहरण दात्र कोशिका अरक्तता है।\nA change in a single base pair of DNA is known as a point mutation, classically illustrated by sickle-cell anaemia."
+    },
+    {
+      "id": "C12BIO-04-066",
+      "q": "दात्र कोशिका अरक्तता (सिकल-सेल एनीमिया) किस प्रकार के उत्परिवर्तन का उत्कृष्ट उदाहरण है? / Sickle-cell anaemia is a classic example of:",
+      "options": [
+        "बहुगुणिता / Polyploidy",
+        "स्थानांतरण / Translocation",
+        "असुगुणिता / Aneuploidy",
+        "बिंदु उत्परिवर्तन (पॉइंट म्यूटेशन) / Point mutation"
+      ],
+      "answer": 3,
+      "explanation": "बीटा-ग्लोबिन जीन में एकल क्षार प्रतिस्थापन (GAG से GUG) के कारण छठे स्थान पर ग्लूटामिक अम्ल के स्थान पर वैलीन आ जाता है।\nSickle-cell anaemia results from a single base substitution (GAG → GUG) causing substitution of Glutamic acid by Valine at the 6th position of beta-globin."
+    },
+    {
+      "id": "C12BIO-04-067",
+      "q": "दात्र कोशिका अरक्तता में हीमोग्लोबिन की बीटा-ग्लोबिन श्रृंखला के छठे स्थान पर कौन सा अमीनो अम्ल किस अमीनो अम्ल द्वारा प्रतिस्थापित हो जाता है? / In sickle-cell anaemia, which amino acid substitution occurs at the 6th position of the beta-globin chain?",
+      "options": [
+        "ग्लूटामिक अम्ल (Glu) के स्थान पर वैलीन (Val) / Glutamic acid (Glu) replaced by Valine (Val)",
+        "वैलीन के स्थान पर लाइसिन / Valine replaced by Lysine",
+        "सेरीन के स्थान पर ग्लाइसीन / Serine replaced by Glycine",
+        "ग्लूटामिक अम्ल के स्थान पर एलानीन / Glutamic acid replaced by Alanine"
+      ],
+      "answer": 0,
+      "explanation": "बीटा-ग्लोबिन श्रृंखला के 6ठे स्थान पर Glu (GAG) का प्रतिस्थापन Val (GUG) से होने पर HbS बनता है जो कम ऑक्सीजन पर हँसिये जैसा आकार ले लेता है।\nSubstitution of Glutamic acid (Glu) by Valine (Val) at the 6th position of beta-globin causes RBCs to become sickle-shaped under low oxygen."
+    },
+    {
+      "id": "C12BIO-04-068",
+      "q": "DNA क्षार युग्मों के निवेशन या विलोपन (इन्सर्शन या डिलीशन) से उत्पन्न उत्परिवर्तन को क्या कहते हैं? / Deletions and insertions of base pairs of DNA cause:",
+      "options": [
+        "फ्रेम-शिफ्ट उत्परिवर्तन / Frame-shift mutations",
+        "अपूर्ण प्रभाविता / Incomplete dominance",
+        "केवल बिंदु उत्परिवर्तन / Point mutations only",
+        "बहुगुणिता / Polyploidy"
+      ],
+      "answer": 0,
+      "explanation": "एक या दो क्षार युग्मों के जुड़ने या हटने से पठन ढाँचा (रीडिंग फ्रेम) बदल जाता है जिसे फ्रेम-शिफ्ट उत्परिवर्तन कहते हैं।\nInsertions or deletions of base pairs shift the reading frame of the gene, causing frame-shift mutations."
+    },
+    {
+      "id": "C12BIO-04-069",
+      "q": "उत्परिवर्तन प्रेरित करने वाले भौतिक एवं रासायनिक कारकों (जैसे पराबैंगनी किरणें) को क्या कहते हैं? / Chemical and physical factors that induce mutations (such as UV radiations) are called:",
+      "options": [
+        "एंजाइम / Enzymes",
+        "हार्मोन / Hormones",
+        "उत्परिवर्तजन (म्यूटाजेंस) / Mutagens",
+        "प्रतिरक्षी / Antibodies"
+      ],
+      "answer": 2,
+      "explanation": "पराबैंगनी विकिरण और कुछ रसायन जो उत्परिवर्तन उत्पन्न करते हैं, उत्परिवर्तजन (म्यूटाजेंस) कहलाते हैं।\nChemical and physical factors that induce mutations are called mutagens, e.g., UV radiation."
+    },
+    {
+      "id": "C12BIO-04-070",
+      "q": "कई पीढ़ियों तक किसी परिवार में किसी विशेष लक्षण का आनुवंशिक विश्लेषण क्या कहलाता है? / Analysis of traits in several generations of a human family is called:",
+      "options": [
+        "उल्बवेधन / Amniocentesis",
+        "परीक्षण संकरण / Test cross",
+        "वंशावली विश्लेषण (पेडिग्री एनालिसिस) / Pedigree analysis",
+        "पुनेट वर्ग / Punnett square"
+      ],
+      "answer": 2,
+      "explanation": "मानव में नियंत्रित संकरण संभव न होने के कारण आनुवंशिक विकारों के अध्ययन हेतु वंशावली विश्लेषण (पेडिग्री चार्ट) प्रयुक्त होता है।\nPedigree analysis studies the inheritance pattern of a trait over generations in a family tree."
+    },
+    {
+      "id": "C12BIO-04-071",
+      "q": "वंशावली चार्ट (पेडिग्री) में एक भरे हुए वर्ग (सॉलिड स्क्वायर) का क्या अर्थ होता है? / In a pedigree chart, what does a solid (shaded) square represent?",
+      "options": [
+        "प्रभावित नर / Affected male",
+        "अनिर्दिष्ट लिंग / Sex unspecified",
+        "प्रभावित मादा / Affected female",
+        "सामान्य नर / Normal male"
+      ],
+      "answer": 0,
+      "explanation": "पेडिग्री में वर्ग नर का, वृत्त मादा का और भरा हुआ (छायांकित) चिह्न प्रभावित व्यक्ति का सूचक होता है।\nIn pedigree analysis, a square denotes a male, a circle a female, and shading indicates an affected individual."
+    },
+    {
+      "id": "C12BIO-04-072",
+      "q": "निम्नलिखित में से कौन से दो रोग लिंग-सहलग्न अप्रभावी (X-लिंक्ड रिसेसिव) विकार हैं? / Which two disorders are X-linked recessive Mendelian disorders?",
+      "options": [
+        "थैलेसीमिया और मधुमेह / Thalassemia and diabetes",
+        "डाउन सिंड्रोम और टर्नर सिंड्रोम / Down syndrome and Turner syndrome",
+        "वर्णांधता और हीमोफीलिया / Colour blindness and haemophilia",
+        "दात्र कोशिका अरक्तता और फिनाइलकीटोन्यूरिया / Sickle-cell anaemia and phenylketonuria"
+      ],
+      "answer": 2,
+      "explanation": "वर्णांधता और हीमोफीलिया दोनों X-गुणसूत्र पर स्थित अप्रभावी जीनों से होते हैं; इसलिए ये पुरुषों में अधिक दिखाई देते हैं।\nBoth colour blindness and haemophilia are sex-linked (X-linked) recessive disorders."
+    },
+    {
+      "id": "C12BIO-04-073",
+      "q": "वर्णांधता (कलर ब्लाइंडनेस) में रोगी किन रंगों में भेद करने में असमर्थ होता है? / A person with colour blindness fails to discriminate between which colours?",
+      "options": [
+        "नीला और काला / Blue and black",
+        "लाल और हरा / Red and green",
+        "पीला और सफेद / Yellow and white",
+        "केवल नारंगी / Orange only"
+      ],
+      "answer": 1,
+      "explanation": "वर्णांधता में आँख की शंकु कोशिकाओं में दोष के कारण रोगी लाल और हरे रंग में अंतर नहीं कर पाता।\nColour blindness is due to a defect in red or green cone cells, causing failure to discriminate between red and green."
+    },
+    {
+      "id": "C12BIO-04-074",
+      "q": "वर्णांधता सामान्यतः लगभग कितने प्रतिशत पुरुषों और महिलाओं में पाई जाती है? / Colour blindness occurs in about what percentage of males and females respectively?",
+      "options": [
+        "लगभग 0.4% पुरुष और 8% महिलाएँ / About 0.4% males and 8% females",
+        "लगभग 20% पुरुष और 20% महिलाएँ / About 20% each",
+        "लगभग 8% पुरुष और लगभग 0.4% महिलाएँ / About 8% males and about 0.4% females",
+        "लगभग 50% पुरुष और 50% महिलाएँ / About 50% males and 50% females"
+      ],
+      "answer": 2,
+      "explanation": "X-सहलग्न अप्रभावी होने के कारण पुरुषों में एक ही दोषपूर्ण X से रोग दिखता है (~8%), जबकि महिलाओं में दो होने चाहिए (~0.4%)।\nColour blindness affects about 8% of males and only about 0.4% of females."
+    },
+    {
+      "id": "C12BIO-04-075",
+      "q": "हीमोफीलिया रोग में किस महत्वपूर्ण शारीरिक प्रक्रिया में दोष आ जाता है? / In haemophilia, a single protein involved in which process is affected?",
+      "options": [
+        "रक्त का थक्का जमना (ब्लड क्लॉटिंग) / Clotting of blood",
+        "मूत्र निर्माण / Urine formation",
+        "पाचन / Digestion",
+        "श्वसन / Respiration"
+      ],
+      "answer": 0,
+      "explanation": "हीमोफीलिया में रक्त के थक्के जमाने वाले प्रोटीन में कमी होती है जिससे एक छोटे से कट से भी लगातार रक्त बहता रहता है।\nIn haemophilia, a single protein involved in the clotting of blood is affected, causing non-stop bleeding from a simple cut."
+    },
+    {
+      "id": "C12BIO-04-076",
+      "q": "हीमोफीलिया को प्रायः 'शाही रोग' भी कहा जाता है क्योंकि इसकी वंशावली किस रानी के परिवार में देखी गई थी? / Haemophilia is famously tracked in the pedigree of which royal family?",
+      "options": [
+        "महारानी विक्टोरिया / Queen Victoria",
+        "क्लियोपेट्रा / Cleopatra",
+        "रानी लक्ष्मीबाई / Rani Lakshmibai",
+        "इनमें से कोई नहीं / None of these"
+      ],
+      "answer": 0,
+      "explanation": "महारानी विक्टोरिया हीमोफीलिया की वाहक थीं और उनके कई वंशजों में यह रोग देखा गया।\nQueen Victoria was a carrier of haemophilia, and her family pedigree shows several affected descendants."
+    },
+    {
+      "id": "C12BIO-04-077",
+      "q": "फिनाइलकीटोन्यूरिया (PKU) रोगी में किस एंजाइम की कमी हो जाती है? / Phenylketonuria is an inborn error of metabolism caused by lack of an enzyme that converts:",
+      "options": [
+        "ग्लूकोज को स्टार्च में / Glucose into starch",
+        "वसा को प्रोटीन में / Fat into protein",
+        "फिनाइलएलानीन को टाइरोसिन में / Phenylalanine into tyrosine",
+        "यूरिया को अमोनिया में / Urea into ammonia"
+      ],
+      "answer": 2,
+      "explanation": "फिनाइलकीटोन्यूरिया में फिनाइलएलानीन को टाइरोसिन में बदलने वाला एंजाइम अनुपस्थित होता है, जिससे मस्तिष्क में जमाव होकर मानसिक मंदता आती है।\nIn PKU, the affected individual lacks an enzyme that converts phenylalanine into tyrosine, causing mental retardation."
+    },
+    {
+      "id": "C12BIO-04-078",
+      "q": "फिनाइलकीटोन्यूरिया (PKU) किस प्रकार का विकार है? / Phenylketonuria is inherited as an:",
+      "options": [
+        "अलिंग गुणसूत्री प्रभावी लक्षण / Autosomal dominant trait",
+        "X-सहलग्न प्रभावी लक्षण / X-linked dominant trait",
+        "अलिंग गुणसूत्री अप्रभावी लक्षण / Autosomal recessive trait",
+        "गुणसूत्री असुगुणिता / Chromosomal aneuploidy"
+      ],
+      "answer": 2,
+      "explanation": "फिनाइलकीटोन्यूरिया और दात्र कोशिका अरक्तता दोनों अलिंग गुणसूत्री अप्रभावी (ऑटोसोमल रिसेसिव) मेंडेलियन विकार हैं।\nPhenylketonuria is an inborn error of metabolism inherited as an autosomal recessive trait."
+    },
+    {
+      "id": "C12BIO-04-079",
+      "q": "थैलेसीमिया किस प्रकार का रोग है? / Thalassemia is quantitatively different from sickle-cell anaemia because it is caused by:",
+      "options": [
+        "हीमोग्लोबिन की ग्लोबिन श्रृंखला के कम संश्लेषण (मात्रात्मक दोष) से / Reduced rate of synthesis of globin chains (quantitative problem)",
+        "विटामिन सी की कमी से / Vitamin C deficiency",
+        "अमीनो अम्ल प्रतिस्थापन (गुणात्मक दोष) से / Qualitative amino acid substitution",
+        "विषाणु संक्रमण से / Viral infection"
+      ],
+      "answer": 0,
+      "explanation": "थैलेसीमिया में अल्फा या बीटा ग्लोबिन श्रृंखलाओं का संश्लेषण कम हो जाता है (मात्रात्मक), जबकि दात्र कोशिका अरक्तता गुणात्मक दोष है।\nThalassemia is a quantitative problem of synthesising too few globin molecules, unlike qualitative sickle-cell anaemia."
+    },
+    {
+      "id": "C12BIO-04-080",
+      "q": "मानव में अल्फा-थैलेसीमिया और बीटा-थैलेसीमिया से संबंधित जीन क्रमशः किन गुणसूत्रों पर स्थित होते हैं? / In humans, α-thalassemia and β-thalassemia genes are located on which chromosomes respectively?",
+      "options": [
+        "गुणसूत्र 16 और गुणसूत्र 11 / Chromosome 16 and chromosome 11",
+        "गुणसूत्र 21 और गुणसूत्र 18 / Chromosome 21 and chromosome 18",
+        "X और Y गुणसूत्र / X and Y chromosomes",
+        "गुणसूत्र 1 और गुणसूत्र 2 / Chromosome 1 and chromosome 2"
+      ],
+      "answer": 0,
+      "explanation": "α-थैलेसीमिया गुणसूत्र 16 पर दो जीनों (HBA1, HBA2) से और β-थैलेसीमिया गुणसूत्र 11 पर एकल जीन (HBB) से नियंत्रित होता है।\nα-thalassemia is controlled by HBA1 and HBA2 on chromosome 16, whereas β-thalassemia is controlled by HBB on chromosome 11."
+    },
+    {
+      "id": "C12BIO-04-081",
+      "q": "कोशिका विभाजन में क्रोमेटिड पृथक्करण विफल होने पर एक या अधिक गुणसूत्र की अधिकता या कमी को क्या कहते हैं? / Failure of segregation of chromatids during cell division resulting in gain or loss of a chromosome is called:",
+      "options": [
+        "पुनर्योजन / Recombination",
+        "बिंदु उत्परिवर्तन / Point mutation",
+        "असुगुणिता (एन्यूप्लॉइडी) / Aneuploidy",
+        "बहुगुणिता (पॉलीप्लॉइडी) / Polyploidy"
+      ],
+      "answer": 2,
+      "explanation": "असुगुणिता (एन्यूप्लॉइडी) में गुणसूत्रों की संख्या में 1 या 2 की वृद्धि या कमी होती है, जैसे डाउन या टर्नर सिंड्रोम।\nAneuploidy is the gain or loss of one or more chromosomes due to failure of chromatid segregation."
+    },
+    {
+      "id": "C12BIO-04-082",
+      "q": "कोशिकाद्रव्य विभाजन न होने से गुणसूत्रों के पूरे समुच्चय (सेट) की वृद्धि हो जाना क्या कहलाता है? / An increase in a whole set of chromosomes in an organism (often seen in plants) is called:",
+      "options": [
+        "बहुगुणिता (पॉलीप्लॉइडी) / Polyploidy",
+        "त्रिसूत्रता / Trisomy",
+        "असुगुणिता (एन्यूप्लॉइडी) / Aneuploidy",
+        "एकलसूत्रता / Monosomy"
+      ],
+      "answer": 0,
+      "explanation": "गुणसूत्रों के संपूर्ण सेट की वृद्धि बहुगुणिता (पॉलीप्लॉइडी) कहलाती है, जो पौधों में प्रायः देखी जाती है।\nPolyploidy is an increase in a whole set of chromosomes, commonly observed in plants."
+    },
+    {
+      "id": "C12BIO-04-083",
+      "q": "डाउन सिंड्रोम (Down's syndrome) किस गुणसूत्रीय असामान्यता के कारण होता है? / Down's syndrome is caused by which chromosomal abnormality?",
+      "options": [
+        "गुणसूत्र 11 का विलोपन / Deletion on chromosome 11",
+        "गुणसूत्र संख्या 21 की त्रिसूत्रता (ट्राइसोमी 21) / Trisomy of chromosome 21",
+        "45, XO अवस्था / 45, XO condition",
+        "47, XXY अवस्था / 47, XXY condition"
+      ],
+      "answer": 1,
+      "explanation": "डाउन सिंड्रोम का वर्णन लैंगडन डाउन ने 1866 में किया था; यह 21वें गुणसूत्र की एक अतिरिक्त प्रति (47 गुणसूत्र) से होता है।\nDown's syndrome (first described by Langdon Down in 1866) results from the presence of an additional copy of chromosome 21 (trisomy 21)."
+    },
+    {
+      "id": "C12BIO-04-084",
+      "q": "डाउन सिंड्रोम से ग्रसित व्यक्ति के प्रमुख लक्षण कौन से हैं? / Which are characteristic features of a person with Down's syndrome?",
+      "options": [
+        "केवल लाल-हरा रंग न पहचानना / Only red-green colour blindness",
+        "बहुत लंबा कद और दाढ़ी का अभाव / Very tall stature only",
+        "छोटा कद, गोल सिर, खुँटा हुआ मुँह, चौड़ी हथेली व मानसिक विकास मंद / Short stature, small round head, furrowed tongue, broad palm and retarded mental development",
+        "केवल रक्त का थक्का न जमना / Only clotting defect"
+      ],
+      "answer": 2,
+      "explanation": "डाउन सिंड्रोम के व्यक्ति छोटे कद, गोल सिर, झुर्रीदार जीभ, चौड़ी हथेली और शारीरिक व मानसिक विकास में मंदता दर्शाते हैं।\nAffected individuals show short stature, small round head, furrowed tongue, broad palm with palm crease, and retarded psychomotor/mental development."
+    },
+    {
+      "id": "C12BIO-04-085",
+      "q": "क्लाइनफेल्टर सिंड्रोम (Klinefelter's syndrome) में गुणसूत्रों की संख्या और लिंग संरचना क्या होती है? / What is the karyotype and chromosome count in Klinefelter's syndrome?",
+      "options": [
+        "45 गुणसूत्र (44 + XO) / 45 chromosomes (44 + XO)",
+        "47 गुणसूत्र (44 + XXY) / 47 chromosomes (44 + XXY)",
+        "46 गुणसूत्र (44 + XY) / 46 chromosomes (44 + XY)",
+        "47 गुणसूत्र (ट्राइसोमी 21) / 47 chromosomes (trisomy 21)"
+      ],
+      "answer": 1,
+      "explanation": "क्लाइनफेल्टर सिंड्रोम में एक अतिरिक्त X गुणसूत्र होता है (47, XXY); ऐसे पुरुष बंध्या होते हैं और उनमें स्त्री सुलभ लक्षण (गाइनेकोमैस्टिया) विकसित हो जाते हैं।\nKlinefelter's syndrome results from an extra X chromosome (47, XXY), leading to masculine development with gynaecomastia and sterility."
+    },
+    {
+      "id": "C12BIO-04-086",
+      "q": "क्लाइनफेल्टर सिंड्रोम से ग्रसित पुरुष में स्तनों का विकास क्या कहलाता है? / Development of breasts in a male with Klinefelter's syndrome is called:",
+      "options": [
+        "गाइनेकोमैस्टिया / Gynaecomastia",
+        "बहुभ्रूणता / Polyembryony",
+        "अनिषेकजनन / Parthenogenesis",
+        "बहुप्रभाविता / Pleiotropy"
+      ],
+      "answer": 0,
+      "explanation": "क्लाइनफेल्टर सिंड्रोम (XXY) में स्त्री सुलभ लक्षण जैसे स्तनों का विकास गाइनेकोमैस्टिया कहलाता है।\nDevelopment of breast tissue in Klinefelter's males is termed gynaecomastia."
+    },
+    {
+      "id": "C12BIO-04-087",
+      "q": "टर्नर सिंड्रोम (Turner's syndrome) में गुणसूत्रों की संख्या और लिंग संरचना क्या होती है? / What is the karyotype and chromosome number in Turner's syndrome?",
+      "options": [
+        "45 गुणसूत्र (44 + XO) / 45 chromosomes (44 + XO)",
+        "47 गुणसूत्र (ट्राइसोमी 21) / 47 chromosomes (trisomy 21)",
+        "46 गुणसूत्र (44 + XX) / 46 chromosomes (44 + XX)",
+        "47 गुणसूत्र (44 + XXY) / 47 chromosomes (44 + XXY)"
+      ],
+      "answer": 0,
+      "explanation": "टर्नर सिंड्रोम में एक X गुणसूत्र की अनुपस्थिति (45, XO) होती है; ऐसी स्त्रियाँ बंध्या होती हैं और उनके अंडाशय अल्पविकसित होते हैं।\nTurner's syndrome is caused by the absence of one X chromosome (45, XO), leading to sterile females with rudimentary ovaries."
+    },
+    {
+      "id": "C12BIO-04-088",
+      "q": "निम्नलिखित में से किस विकार में रोगी 'बाँझ मादा' (स्टाइल फीमेल) होता है जिसके अंडाशय अल्पविकसित रहते हैं? / Which chromosomal disorder results in sterile females with rudimentary ovaries?",
+      "options": [
+        "टर्नर सिंड्रोम (45, XO) / Turner's syndrome (45, XO)",
+        "डाउन सिंड्रोम / Down's syndrome",
+        "हीमोफीलिया / Haemophilia",
+        "क्लाइनफेल्टर सिंड्रोम / Klinefelter's syndrome"
+      ],
+      "answer": 0,
+      "explanation": "टर्नर सिंड्रोम (45, XO) से ग्रसित स्त्रियाँ बंध्या होती हैं क्योंकि उनके अंडाशय अल्पविकसित होते हैं।\nTurner's syndrome females are sterile with rudimentary ovaries and lack secondary sexual characters."
+    },
+    {
+      "id": "C12BIO-04-089",
+      "q": "लैंगडन डाउन ने डाउन सिंड्रोम का सर्वप्रथम वर्णन किस वर्ष किया था? / In which year did Langdon Down first describe Down's syndrome?",
+      "options": [
+        "1953 / 1953",
+        "1866 / 1866",
+        "1902 / 1902",
+        "1856 / 1856"
+      ],
+      "answer": 1,
+      "explanation": "लैंगडन डाउन ने 1866 में इस गुणसूत्रीय विकार का सर्वप्रथम वर्णन किया था।\nDown's syndrome was first described by Langdon Down in 1866."
+    },
+    {
+      "id": "C12BIO-04-090",
+      "q": "मटर में लंबाई के जीन T का अप्रभावी युग्मविकल्पी t होने का रासायनिक कारण सामान्यतः क्या होता है? / A recessive allele is usually modified to produce:",
+      "options": [
+        "केवल ग्लूकोज / Only glucose",
+        "दोगुना सक्रिय एंजाइम / Twice as efficient enzyme",
+        "अक्रियाशील या कम कुशल एंजाइम या कोई एंजाइम नहीं / Less efficient enzyme, non-functional enzyme, or no enzyme",
+        "दो नए गुणसूत्र / Two new chromosomes"
+      ],
+      "answer": 2,
+      "explanation": "प्रायः रूपांतरित (उत्परिवर्तित) अप्रभावी एलील कम कुशल, अक्रियाशील एंजाइम बनाता है या कोई एंजाइम नहीं बनाता।\nModified recessive alleles typically produce a less efficient enzyme, non-functional enzyme, or no enzyme at all."
+    },
+    {
+      "id": "C12BIO-04-091",
+      "q": "कथन (A): सामान्यतः एक वर्णांध महिला का पिता वर्णांध होता है। कारण (R): महिला में वर्णांधता तभी प्रकट होती है जब उसके दोनों X गुणसूत्रों पर अप्रभावी जीन हों। सही विकल्प चुनिए। / Assertion (A): A colour-blind female usually has a colour-blind father. Reason (R): Females express colour blindness only when both X chromosomes carry the recessive allele. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A गलत है किंतु R सही है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "महिला को दोनों X गुणसूत्रों पर दोषपूर्ण जीन चाहिए — एक माँ से और एक पिता से; पिता में एक ही X होने से वह वर्णांध होगा।\nA female needs two recessive alleles (one from each parent); receiving the allele from her father implies he is colour blind."
+    },
+    {
+      "id": "C12BIO-04-092",
+      "q": "निम्नलिखित में से कौन सा मेंडेलियन विकार है, गुणसूत्रीय विकार नहीं? / Which of the following is a Mendelian disorder rather than a chromosomal disorder?",
+      "options": [
+        "डाउन सिंड्रोम / Down's syndrome",
+        "थैलेसीमिया / Thalassemia",
+        "टर्नर सिंड्रोम / Turner's syndrome",
+        "क्लाइनफेल्टर सिंड्रोम / Klinefelter's syndrome"
+      ],
+      "answer": 1,
+      "explanation": "थैलेसीमिया एकल जीन में परिवर्तन से होने वाला मेंडेलियन विकार है, जबकि अन्य तीनों गुणसूत्र संख्या में परिवर्तन से होते हैं।\nThalassemia is a single-gene Mendelian disorder; Down's, Klinefelter's, and Turner's are chromosomal disorders."
+    },
+    {
+      "id": "C12BIO-04-093",
+      "q": "मनुष्य में 45, XO अवस्था में किसकी कमी होती है? / A person with Turner's syndrome lacks:",
+      "options": [
+        "एक 21वाँ गुणसूत्र / One chromosome 21",
+        "एक X गुणसूत्र / One X chromosome",
+        "एक Y गुणसूत्र / One Y chromosome",
+        "सभी गुणसूत्र / All chromosomes"
+      ],
+      "answer": 1,
+      "explanation": "टर्नर सिंड्रोम में 46 के बजाय 45 गुणसूत्र होते हैं क्योंकि एक X गुणसूत्र अनुपस्थित होता है।\nTurner's syndrome results from monosomy of the X chromosome (45, XO)."
+    },
+    {
+      "id": "C12BIO-04-094",
+      "q": "जब एक वाहक स्त्री (XX^c) और सामान्य पुरुष (XY) का विवाह होता है, तो पुत्रों में वर्णांधता की संभावना कितनी होती है? / When a carrier female ($X^C X^c$) marries a normal male ($X^C Y$), what percentage of their sons are expected to be colour blind?",
+      "options": [
+        "0% / 0%",
+        "50% / 50%",
+        "100% / 100%",
+        "25% / 25%"
+      ],
+      "answer": 1,
+      "explanation": "पुत्रों को Y पिता से और X माँ से मिलता है; माँ के आधे अंडाणु $X^c$ होते हैं, अतः 50% पुत्र वर्णांध होंगे।\nSons inherit their single X chromosome from the carrier mother, so 50% of sons are expected to be colour blind."
+    },
+    {
+      "id": "C12BIO-04-095",
+      "q": "जब एक सामान्य स्त्री (XX) और वर्णांध पुरुष (X^c Y) की संतानें होंगी, तो कितनी प्रतिशत पुत्रियाँ वाहक होंगी? / If a normal homozygous female ($X^C X^C$) marries a colour-blind male ($X^c Y$), what percentage of their daughters will be carriers?",
+      "options": [
+        "50% / 50%",
+        "100% / 100%",
+        "25% / 25%",
+        "0% / 0%"
+      ],
+      "answer": 1,
+      "explanation": "प्रत्येक पुत्री को पिता से $X^c$ और माँ से $X^C$ मिलेगा, अतः सभी (100%) पुत्रियाँ वाहक होंगी।\nEvery daughter receives $X^c$ from her father and $X^C$ from her mother, so 100% of daughters will be carriers."
+    },
+    {
+      "id": "C12BIO-04-096",
+      "q": "अल्फ्रेड स्टर्टेवेंट द्वारा निर्मित आनुवंशिक मानचित्र का उपयोग आज किसमें किया जाता है? / Genetic maps prepared using recombination frequencies are extensively used as a starting point in:",
+      "options": [
+        "कीटनाशक बनाने में / Making pesticides",
+        "संपूर्ण जीनोम के अनुक्रमण (जैसे ह्यूमन जीनोम प्रोजेक्ट) में / Sequencing of whole genomes (e.g., Human Genome Project)",
+        "फसल सिंचाई में / Crop irrigation",
+        "मृदा निर्माण में / Soil formation"
+      ],
+      "answer": 1,
+      "explanation": "आनुवंशिक मानचित्र संपूर्ण जीनोम अनुक्रमण परियोजनाओं में प्रारंभिक बिंदु के रूप में उपयोग किए जाते हैं।\nGenetic maps are extensively used as a starting point in sequencing of whole genomes, as in the Human Genome Project."
+    },
+    {
+      "id": "C12BIO-04-097",
+      "q": "निम्नलिखित में से किस विकार में रोगी के मूत्र के हवा के संपर्क में आने पर काला पड़ सकता है? (नोट: एनसीईआरटी में फिनाइलकीटोन्यूरिया में मूत्र में क्या उत्सर्जित होता है?) / In phenylketonuria, accumulation of which substance in the brain leads to mental retardation and excretion in urine?",
+      "options": [
+        "लैक्टिक अम्ल / Lactic acid",
+        "ग्लूकोज / Glucose",
+        "फिनाइलपाइरूविक अम्ल और इसके व्युत्पन्न / Phenylpyruvic acid and its derivatives",
+        "यूरिक अम्ल / Uric acid"
+      ],
+      "answer": 2,
+      "explanation": "एंजाइम की कमी से फिनाइलएलानीन फिनाइलपाइरूविक अम्ल में बदल जाता है जो मस्तिष्क में जमा होकर मानसिक मंदता लाता है और मूत्र में भी उत्सर्जित होता है।\nPhenylalanine gets converted into phenylpyruvic acid and derivatives, accumulating in the brain and getting excreted through urine."
+    },
+    {
+      "id": "C12BIO-04-098",
+      "q": "वंशावली विश्लेषण में सामान्य विवाह के अतिरिक्त 'रक्त संबंधी विवाह' (कंसैंगुइनस मैरिज) को किस चिह्न से दिखाया जाता है? / In pedigree analysis, mating between relatives (consanguineous mating) is shown by:",
+      "options": [
+        "वृत्त के अंदर वर्ग से / A square inside a circle",
+        "एकल रेखा से / A single line",
+        "बिंदुदार ऊर्ध्वाधर रेखा से / A dotted vertical line",
+        "दो समानांतर क्षैतिज रेखाओं से / Two parallel horizontal lines"
+      ],
+      "answer": 3,
+      "explanation": "रक्त संबंधी (सहोदर/रिश्तेदार) विवाह को नर और मादा के चिह्नों के बीच दोहरी क्षैतिज रेखा से दर्शाया जाता है।\nConsanguineous mating (mating between relatives) is represented by a double horizontal line linking the symbols."
+    },
+    {
+      "id": "C12BIO-04-099",
+      "q": "समुदाय में एक संभावित अप्रभावी लक्षण पीढ़ी दर पीढ़ी छोड़ सकता है, इसे क्या कहते हैं? / An autosomal recessive trait in a pedigree typically:",
+      "options": [
+        "पीढ़ियाँ छोड़ सकता है (स्किप जेनरेशंस) / May skip generations",
+        "सदैव हर पीढ़ी में दिखता है / Always appears in every generation",
+        "केवल मादाओं में होता है / Occurs only in females",
+        "केवल नरों में होता है / Occurs only in males"
+      ],
+      "answer": 0,
+      "explanation": "अप्रभावी लक्षण विषमयुग्मजी वाहकों में छिपे रह सकते हैं इसलिए वंशावली में पीढ़ियाँ छोड़ सकते हैं।\nRecessive traits can remain masked in heterozygous carriers and therefore skip generations."
+    },
+    {
+      "id": "C12BIO-04-100",
+      "q": "मटर में बीज के आकार (गोल R / झुर्रीदार r) और रंग (पीला Y / हरा y) के लिए संकर (RrYy) में 'r' और 'y' क्या दर्शाते हैं? / In a pea plant genotype RrYy, what do 'r' and 'y' represent?",
+      "options": [
+        "केवल बीज आवरण / Seed coat only",
+        "गोल और पीला / Round and yellow",
+        "लंबा और बैंगनी / Tall and violet",
+        "क्रमशः झुर्रीदार आकार और हरा रंग (अप्रभावी) / Wrinkled shape and green colour (recessive)"
+      ],
+      "answer": 3,
+      "explanation": "r अप्रभावी झुर्रीदार आकार और y अप्रभावी हरा बीज रंग दर्शाता है।\nr denotes wrinkled seed shape and y denotes green seed colour (both recessive)."
+    },
+    {
+      "id": "C12BIO-04-101",
+      "q": "मेंडल का प्रभाविता का नियम निम्नलिखित में से किस स्थिति में लागू नहीं होता? / Mendel's Law of Dominance does NOT apply strictly in:",
+      "options": [
+        "मटर के बीज आकार में / Pea seed shape",
+        "अपूर्ण प्रभाविता (जैसे स्नैपड्रैगन) / Incomplete dominance (e.g., Snapdragon)",
+        "मटर के लंबे-बौने क्रॉस में / Pea tall-dwarf cross",
+        "मटर की फली के रंग में / Pea pod colour"
+      ],
+      "answer": 1,
+      "explanation": "स्नैपड्रैगन में लाल और सफेद के क्रॉस से गुलाबी F1 पुष्प प्राप्त होते हैं, जो अपूर्ण प्रभाविता है।\nIn Snapdragon, F1 shows an intermediate pink phenotype, deviating from strict dominance."
+    },
+    {
+      "id": "C12BIO-04-102",
+      "q": "यदि शुद्ध पीले (YY) और हरे (yy) मटर के पौधे का क्रॉस कराया जाए, तो F2 पीढ़ी में पीले बीजों की कुल प्रतिशत संख्या कितनी होगी? / Crossing pure yellow (YY) and green (yy) peas yields what percentage of yellow seeds in F2?",
+      "options": [
+        "75% / 75%",
+        "25% / 25%",
+        "50% / 50%",
+        "100% / 100%"
+      ],
+      "answer": 0,
+      "explanation": "F2 में 3/4 (75%) पीले (1 YY + 2 Yy) और 1/4 (25%) हरे (yy) बीज प्राप्त होते हैं।\nIn F2, 3/4 (75%) of seeds are yellow (YY or Yy) and 1/4 (25%) are green (yy)."
+    },
+    {
+      "id": "C12BIO-04-103",
+      "q": "निम्नलिखित में से कौन सी स्थिति एक जीन की 'अनेक अभिव्यक्तियों' (प्लियोट्रॉपी) का उदाहरण है? / Which is a direct example of pleiotropy cited in NCERT?",
+      "options": [
+        "केवल ABO रक्त समूह / Only ABO blood group",
+        "केवल मटर का लंबा तना / Only tall pea stem",
+        "फिनाइलकीटोन्यूरिया (मानसिक मंदता, बाल व त्वचा रंजकता में कमी) / Phenylketonuria (mental retardation, reduced hair and skin pigmentation)",
+        "केवल पक्षियों में ZW / Only ZW in birds"
+      ],
+      "answer": 2,
+      "explanation": "PKU में एक ही जीन में उत्परिवर्तन से मानसिक मंदता और बाल/त्वचा रंजकता में कमी दोनों होते हैं।\nIn PKU, a single mutation leads to mental retardation as well as reduced hair and skin pigmentation."
+    },
+    {
+      "id": "C12BIO-04-104",
+      "q": "निम्नलिखित में से किसने सिद्ध किया कि गुणसूत्रों की संख्या अर्धसूत्री विभाजन के दौरान आधी हो जाती है? / Meiosis reduces the chromosome number from diploid to haploid in gametes, explaining:",
+      "options": [
+        "बहुभ्रूणता / Polyembryony",
+        "असंगजनन / Apomixis",
+        "मेंडल का पृथक्करण नियम / Mendel's Law of Segregation",
+        "सहप्रभाविता / Co-dominance"
+      ],
+      "answer": 2,
+      "explanation": "अर्धसूत्री विभाजन में समजात गुणसूत्रों का पृथक्करण ही मेंडल के पृथक्करण नियम का भौतिक आधार है।\nSeparation of homologous chromosomes during meiosis forms the physical basis of Mendel's Law of Segregation."
+    },
+    {
+      "id": "C12BIO-04-105",
+      "q": "मटर के पौधे में तने की लंबाई के लिए 'TT' और 'tt' क्रमशः क्या दर्शाते हैं? / In Mendel's pea plants, TT and tt represent:",
+      "options": [
+        "विषमयुग्मजी जोड़े / Heterozygous pairs",
+        "समयुग्मजी प्रभावी और समयुग्मजी अप्रभावी जीनप्ररूप / Homozygous dominant and homozygous recessive genotypes",
+        "दोनों प्रभावी / Both dominant",
+        "दोनों अप्रभावी / Both recessive"
+      ],
+      "answer": 1,
+      "explanation": "समान एलील वाले जोड़े समयुग्मजी कहलाते हैं; TT समयुग्मजी प्रभावी और tt समयुग्मजी अप्रभावी है।\nIdentical allele pairs are homozygous: TT is homozygous dominant and tt is homozygous recessive."
+    },
+    {
+      "id": "C12BIO-04-106",
+      "q": "रक्त समूह AB वाले व्यक्ति के लाल रक्त कणिकाओं पर कौन से प्रतिजन (एंटीजन) उपस्थित होते हैं? / Which antigens are present on the RBC surface of a person with blood group AB?",
+      "options": [
+        "A और B दोनों / Both A and B",
+        "केवल A / Only A",
+        "केवल B / Only B",
+        "कोई नहीं / None"
+      ],
+      "answer": 0,
+      "explanation": "AB रक्त समूह सहप्रभाविता दर्शाता है, इसलिए RBC सतह पर A और B दोनों शर्कराएँ उपस्थित होती हैं।\nBlood group AB exhibits co-dominance, expressing both A and B sugars on RBCs."
+    },
+    {
+      "id": "C12BIO-04-107",
+      "q": "मनुष्य में 21वें गुणसूत्र की अतिरिक्त प्रति को रोकने हेतु सामान्य अर्धसूत्री विभाजन में क्या होना आवश्यक है? / Trisomy 21 (Down's syndrome) arises from non-disjunction during:",
+      "options": [
+        "अंकुरण / Germination",
+        "श्वसन / Respiration",
+        "युग्मक निर्माण (अर्धसूत्री विभाजन) / Gamete formation (meiosis)",
+        "पाचन / Digestion"
+      ],
+      "answer": 2,
+      "explanation": "अर्धसूत्री विभाजन के दौरान 21वें गुणसूत्र के पृथक न हो पाने (नॉन-डिस्जंक्शन) से ट्राइसोमी 21 होती है।\nNon-disjunction of chromosome 21 during meiosis causes Down's syndrome."
+    },
+    {
+      "id": "C12BIO-04-108",
+      "q": "निम्नलिखित में से किस विकार में रोगी के शरीर में कुल 45 गुणसूत्र होते हैं? / Which disorder has a total of 45 chromosomes?",
+      "options": [
+        "हीमोफीलिया / Haemophilia",
+        "डाउन सिंड्रोम / Down's syndrome",
+        "टर्नर सिंड्रोम / Turner's syndrome",
+        "क्लाइनफेल्टर सिंड्रोम / Klinefelter's syndrome"
+      ],
+      "answer": 2,
+      "explanation": "टर्नर सिंड्रोम (44 + XO = 45) में एक X गुणसूत्र कम होता है।\nTurner's syndrome has 45 chromosomes (44 + XO)."
+    },
+    {
+      "id": "C12BIO-04-109",
+      "q": "निम्नलिखित में से किसमें कुल 47 गुणसूत्र होते हैं? / Which chromosomal disorders have a total of 47 chromosomes?",
+      "options": [
+        "केवल हीमोफीलिया / Haemophilia only",
+        "टर्नर सिंड्रोम / Turner's syndrome",
+        "डाउन सिंड्रोम और क्लाइनफेल्टर सिंड्रोम / Down's syndrome and Klinefelter's syndrome",
+        "केवल वर्णांधता / Colour blindness only"
+      ],
+      "answer": 2,
+      "explanation": "डाउन सिंड्रोम (ट्राइसोमी 21) और क्लाइनफेल्टर सिंड्रोम (XXY) दोनों में कुल 47 गुणसूत्र होते हैं।\nBoth Down's syndrome (trisomy 21) and Klinefelter's syndrome (47, XXY) have 47 chromosomes."
+    },
+    {
+      "id": "C12BIO-04-110",
+      "q": "कथन (A): मेंडल ने मटर का चयन किया क्योंकि यह स्वतः परागित होने वाला द्विलिंगी पौधा है। कारण (R): इससे शुद्ध वंशक्रम बनाए रखना आसान था और कृत्रिम पर-परागण भी संभव था। सही विकल्प चुनिए। / Assertion (A): Mendel chose garden pea because it is a naturally self-pollinating bisexual plant. Reason (R): This made maintaining pure lines easy while also allowing controlled cross-pollination. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A गलत है किंतु R सही है / A is false but R is true"
+      ],
+      "answer": 1,
+      "explanation": "मटर का स्व-परागित होना और छोटा जीवन चक्र मेंडल के प्रयोगों की सफलता का महत्वपूर्ण कारण था।\nGarden pea's natural self-pollination and ease of emasculation made both pure lines and controlled crosses straightforward."
+    },
+    {
+      "id": "C12BIO-04-111",
+      "q": "जीनों के वे जोड़े जो एक ही गुणसूत्र पर स्थित नहीं होते, क्या दर्शाते हैं? / Two genes situated on two different non-homologous chromosomes show:",
+      "options": [
+        "स्वतंत्र अपव्यूहन (50% पुनर्योजन) / Independent assortment (50% recombination)",
+        "बहुभ्रूणता / Polyembryony",
+        "पूर्ण सहलग्नता (0% पुनर्योजन) / Complete linkage",
+        "असंगजनन / Apomixis"
+      ],
+      "answer": 0,
+      "explanation": "अलग-अलग गुणसूत्रों पर स्थित जीन अर्धसूत्री विभाजन में स्वतंत्र रूप से अपव्यूहित होते हैं।\nGenes on different chromosomes assort independently during meiosis."
+    },
+    {
+      "id": "C12BIO-04-112",
+      "q": "एक संकर (Aa) का स्वयं से संकरण (Aa × Aa) करने पर अप्रभावी लक्षणप्ररूप (aa) किस अनुपात में मिलेगा? / In a cross Aa × Aa, what proportion of offspring will show the recessive phenotype (aa)?",
+      "options": [
+        "0% / 0%",
+        "50% (1/2) / 50% (1/2)",
+        "25% (1/4) / 25% (1/4)",
+        "75% (3/4) / 75% (3/4)"
+      ],
+      "answer": 2,
+      "explanation": "Aa × Aa से 1 AA : 2 Aa : 1 aa मिलता है, अतः 1/4 (25%) संततियाँ अप्रभावी होंगी।\nA cross Aa × Aa yields 1 AA : 2 Aa : 1 aa, so 1/4 (25%) show the recessive phenotype."
+    },
+    {
+      "id": "C12BIO-04-113",
+      "q": "अल्फ्रेड स्टर्टेवेंट किस वैज्ञानिक के छात्र थे? / Alfred Sturtevant was a student of which famous geneticist?",
+      "options": [
+        "वाल्टर सटन / Walter Sutton",
+        "ग्रेगर मेंडल / Gregor Mendel",
+        "थॉमस हंट मॉर्गन / Thomas Hunt Morgan",
+        "ह्यूगो डी व्रीज / Hugo de Vries"
+      ],
+      "answer": 2,
+      "explanation": "अल्फ्रेड स्टर्टेवेंट टी. एच. मॉर्गन के शिष्य थे जिन्होंने प्रथम गुणसूत्र मानचित्र बनाया।\nAlfred Sturtevant was a student of T. H. Morgan."
+    },
+    {
+      "id": "C12BIO-04-114",
+      "q": "अचानक उत्पन्न होने वाली आनुवंशिक विविधता जो DNA अनुक्रम में परिवर्तन से होती है, क्या कहलाती है? / Sudden heritable alteration in DNA sequences resulting in phenotypic change is called:",
+      "options": [
+        "परागण / Pollination",
+        "उत्परिवर्तन (म्यूटेशन) / Mutation",
+        "विदलन / Cleavage",
+        "पुनर्योजन / Recombination"
+      ],
+      "answer": 1,
+      "explanation": "DNA अनुक्रमों में परिवर्तन से जीनप्ररूप व लक्षणप्ररूप में होने वाला वंशागत बदलाव उत्परिवर्तन कहलाता है।\nMutation is a phenomenon resulting in alteration of DNA sequences and consequently genotype and phenotype."
+    },
+    {
+      "id": "C12BIO-04-115",
+      "q": "दात्र कोशिका अरक्तता से ग्रसित व्यक्ति में मलेरिया के प्रति क्या विशेष देखा गया है? / In sickle-cell anaemia, the mutant haemoglobin molecule polymerises specifically under:",
+      "options": [
+        "उच्च ताप केवल / High temperature only",
+        "उच्च ऑक्सीजन तनाव / High oxygen tension",
+        "निम्न ऑक्सीजन तनाव (लो ऑक्सीजन टेंशन) / Low oxygen tension",
+        "केवल अम्लीय माध्यम / Acidic medium only"
+      ],
+      "answer": 2,
+      "explanation": "निम्न ऑक्सीजन तनाव पर उत्परिवर्ती हीमोग्लोबिन (HbS) बहुलकीकृत होकर लाल रक्त कणिकाओं को द्विअवतल से हँसिये के आकार का कर देता है।\nUnder low oxygen tension, the mutant haemoglobin (HbS) undergoes polymerisation, changing RBC shape to sickle-like."
+    },
+    {
+      "id": "C12BIO-04-116",
+      "q": "मानव में ऑटोसोमल प्रभावी और ऑटोसोमल अप्रभावी लक्षणों के बीच मुख्य अंतर क्या है? / A trait that never skips generations and affects both sexes equally is typically:",
+      "options": [
+        "अलिंग गुणसूत्री अप्रभावी / Autosomal recessive",
+        "Y-सहलग्न / Y-linked",
+        "X-सहलग्न अप्रभावी / X-linked recessive",
+        "अलिंग गुणसूत्री प्रभावी (ऑटोसोमल डॉमिनेन्ट) / Autosomal dominant"
+      ],
+      "answer": 3,
+      "explanation": "ऑटोसोमल प्रभावी लक्षण सामान्यतः हर पीढ़ी में दिखते हैं और नर व मादा दोनों को समान रूप से प्रभावित करते हैं।\nAutosomal dominant traits usually appear in every generation and affect males and females equally."
+    },
+    {
+      "id": "C12BIO-04-117",
+      "q": "मनुष्य के किस गुणसूत्र पर स्थित जीन से पुत्री हमेशा प्रभावित नहीं होती यदि पिता प्रभावित हो पर माँ सामान्य हो (वर्णांधता में)? / Which sex chromosome carries the defective gene responsible for haemophilia and colour blindness?",
+      "options": [
+        "X गुणसूत्र / X chromosome",
+        "Y गुणसूत्र / Y chromosome",
+        "गुणसूत्र 21 / Chromosome 21",
+        "गुणसूत्र 16 / Chromosome 16"
+      ],
+      "answer": 0,
+      "explanation": "हीमोफीलिया और वर्णांधता दोनों X गुणसूत्र से जुड़े अप्रभावी विकार हैं।\nBoth haemophilia and colour blindness are X-linked recessive disorders."
+    },
+    {
+      "id": "C12BIO-04-118",
+      "q": "थैलेसीमिया और दात्र कोशिका अरक्तता दोनों किस रक्त प्रोटीन को प्रभावित करते हैं? / Both thalassemia and sickle-cell anaemia affect which blood protein?",
+      "options": [
+        "कोलेजन / Collagen",
+        "हीमोग्लोबिन / Haemoglobin",
+        "इंसुलिन / Insulin",
+        "केराटिन / Keratin"
+      ],
+      "answer": 1,
+      "explanation": "ये दोनों आनुवंशिक विकार लाल रक्त कणिकाओं में उपस्थित हीमोग्लोबिन से संबंधित हैं।\nBoth disorders affect haemoglobin in red blood cells."
+    },
+    {
+      "id": "C12BIO-04-119",
+      "q": "NCERT में वर्णित किस जीव समूह में नर समयुग्मकी (ZZ) तथा मादा विषमयुग्मकी (ZW) होते हैं? / In which group of organisms described in NCERT are males homogametic (ZZ) and females heterogametic (ZW)?",
+      "options": [
+        "टिड्डा (ग्रासहॉपर) / Grasshopper",
+        "पक्षी / Birds",
+        "मानव / Humans",
+        "ड्रोसोफिला / Drosophila"
+      ],
+      "answer": 1,
+      "explanation": "पक्षियों में ZW/ZZ प्रकार का लिंग निर्धारण होता है, जहाँ नर में दो समान Z गुणसूत्र (ZZ) और मादा में एक Z तथा एक W गुणसूत्र (ZW) होते हैं।\nBirds exhibit female heterogamety (ZW/ZZ): males are homogametic with ZZ chromosomes, while females are heterogametic with ZW chromosomes."
+    },
+    {
+      "id": "C12BIO-04-120",
+      "q": "मेंडल ने किस पौधे पर प्रयोग करके 'प्रभाविता' और 'पृथक्करण' के नियम दिए थे? / What is the scientific name of the garden pea plant used by Mendel?",
+      "options": [
+        "एंटीराइनम मेजस / Antirrhinum majus",
+        "लुपिनस आर्कटिकस / Lupinus arcticus",
+        "पाइसम सैटाइवम / Pisum sativum",
+        "ड्रोसोफिला मेलानोगास्टर / Drosophila melanogaster"
+      ],
+      "answer": 2,
+      "explanation": "मेंडल ने उद्यान मटर (पाइसम सैटाइवम) पर अपने प्रसिद्ध संकरण प्रयोग किए थे।\nMendel performed his classic inheritance experiments on garden pea (Pisum sativum)."
+    },
+    {
+      "id": "C12BIO-04-121",
+      "q": "स्नैपड्रैगन (श्वान पुष्प) का वैज्ञानिक नाम क्या है? / What is the scientific name of snapdragon (dog flower)?",
+      "options": [
+        "सोलेनम ट्यूबरोसम / Solanum tuberosum",
+        "पाइसम सैटाइवम / Pisum sativum",
+        "मंगीफेरा इंडिका / Mangifera indica",
+        "एंटीराइनम मेजस / Antirrhinum majus"
+      ],
+      "answer": 3,
+      "explanation": "स्नैपड्रैगन का वैज्ञानिक नाम एंटीराइनम मेजस है जो अपूर्ण प्रभाविता दर्शाता है।\nAntirrhinum majus is the scientific name of snapdragon (dog flower)."
+    },
+    {
+      "id": "C12BIO-04-122",
+      "q": "मटर में द्विसंकर क्रॉस में झुर्रीदार और हरे बीज (rryy) का अनुपात F2 पीढ़ी में कितना होता है? / What proportion of F2 plants in a dihybrid cross (RrYy × RrYy) are wrinkled and green (rryy)?",
+      "options": [
+        "3/16 / 3/16",
+        "1/16 / 1/16",
+        "9/16 / 9/16",
+        "1/4 / 1/4"
+      ],
+      "answer": 1,
+      "explanation": "9:3:3:1 अनुपात में दोनों अप्रभावी लक्षणों (rryy) वाला केवल 1/16 संयोजन होता है।\nOnly 1 out of 16 F2 plants shows both recessive traits (wrinkled green, rryy)."
+    },
+    {
+      "id": "C12BIO-04-123",
+      "q": "किस घटना के कारण मटर की दो अलग-अलग जोड़ी विशेषताओं का संयोजन जनकों से भिन्न होता है? / New combinations like round-green and wrinkled-yellow in a dihybrid cross arise due to:",
+      "options": [
+        "अपूर्ण प्रभाविता / Incomplete dominance",
+        "स्वतंत्र अपव्यूहन (इंडिपेंडेंट असॉर्टमेंट) / Independent assortment",
+        "असंगजनन / Apomixis",
+        "सहप्रभाविता / Co-dominance"
+      ],
+      "answer": 1,
+      "explanation": "दो जोड़ी लक्षणों के स्वतंत्र अपव्यूहन के कारण पैतृक के अलावा दो नए संयोजन बनते हैं।\nIndependent assortment produces new non-parental combinations (round-green and wrinkled-yellow)."
+    },
+    {
+      "id": "C12BIO-04-124",
+      "q": "मेंडल ने अपने प्रयोगों में किस विधि द्वारा अवांछित परागण को रोका था? / Mendel performed controlled crosses in peas primarily by using:",
+      "options": [
+        "जल परागण / Water pollination",
+        "स्वयुग्मन केवल / Autogamy only",
+        "वायु परागण / Wind pollination",
+        "विपुंसन (इमैस्कुलेशन) और कृत्रिम परागण / Emasculation and artificial cross-pollination"
+      ],
+      "answer": 3,
+      "explanation": "मेंडल ने द्विलिंगी मटर पुष्पों से परागकोश हटाकर (विपुंसन) नियंत्रित कृत्रिम परागण कराया था।\nMendel used emasculation and controlled artificial cross-pollination to execute his crosses."
+    },
+    {
+      "id": "C12BIO-04-125",
+      "q": "एक संकर और द्विसंकर क्रॉस के आधार पर मेंडल ने कुल कितने मुख्य नियम/सिद्धांत प्रस्तावित किए थे? / How many fundamental principles/laws of inheritance are traditionally attributed to Mendel?",
+      "options": [
+        "तीन (प्रभाविता, पृथक्करण, स्वतंत्र अपव्यूहन) / Three (Dominance, Segregation, Independent Assortment)",
+        "दो / Two",
+        "एक / One",
+        "पाँच / Five"
+      ],
+      "answer": 0,
+      "explanation": "मेंडल के तीन प्रसिद्ध नियम हैं: प्रभाविता का नियम, पृथक्करण का नियम और स्वतंत्र अपव्यूहन का नियम।\nMendel's three classic laws are Dominance, Segregation, and Independent Assortment."
+    },
+    {
+      "id": "C12BIO-04-126",
+      "q": "यदि किसी व्यक्ति में दात्र कोशिका अरक्तता के लिए विषमयुग्मजी जीनप्ररूप ($Hb^A Hb^S$) है, तो वह कैसा होगा? / An individual heterozygous ($Hb^A Hb^S$) for the sickle-cell anaemia gene is:",
+      "options": [
+        "तुरंत मृत / Instantly lethal",
+        "रोग का वाहक (अप्रभावित, किंतु उत्परिवर्ती जीन संतान को दे सकता है) / A carrier (unaffected, yet can pass the mutant gene to progeny)",
+        "केवल वर्णांध / Colour blind",
+        "पूर्णतः सामान्य बिना जीन के / Completely devoid of mutant gene"
+      ],
+      "answer": 1,
+      "explanation": "$Hb^A Hb^S$ व्यक्ति वाहक होता है और 50% संभावना से उत्परिवर्ती जीन अगली पीढ़ी में दे सकता है।\nHeterozygous individuals ($Hb^A Hb^S$) appear unaffected but are carriers of the disease gene."
+    },
+    {
+      "id": "C12BIO-04-127",
+      "q": "दोनों जनक दात्र कोशिका अरक्तता के वाहक ($Hb^A Hb^S$) हों, तो उनकी संतान के रोगग्रस्त ($Hb^S Hb^S$) होने की संभावना कितनी होगी? / If both parents are carriers ($Hb^A Hb^S$) for sickle-cell anaemia, what is the probability of an affected child ($Hb^S Hb^S$)?",
+      "options": [
+        "75% (3/4) / 75% (3/4)",
+        "100% / 100%",
+        "50% (1/2) / 50% (1/2)",
+        "25% (1/4) / 25% (1/4)"
+      ],
+      "answer": 3,
+      "explanation": "दोनों वाहकों के क्रॉस से 1 $Hb^A Hb^A$ : 2 $Hb^A Hb^S$ : 1 $Hb^S Hb^S$ मिलता है, अतः 25% संतान रोगग्रस्त हो सकती है।\nCross between two carriers yields 25% affected ($Hb^S Hb^S$) offspring."
+    },
+    {
+      "id": "C12BIO-04-128",
+      "q": "वंशावली विश्लेषण में सामान्य स्त्री और प्रभावित नर के बीच विवाह का परिणाम यदि केवल पुत्रियाँ वाहक हों और कोई पुत्र प्रभावित न हो तो यह लक्षण क्या हो सकता है? / If an affected father passes a trait to his carrier daughters but not to his sons, the trait is most likely:",
+      "options": [
+        "माइटोकॉन्ड्रियल / Mitochondrial",
+        "अलिंग गुणसूत्री प्रभावी / Autosomal dominant",
+        "X-सहलग्न अप्रभावी / X-linked recessive",
+        "Y-सहलग्न / Y-linked"
+      ],
+      "answer": 2,
+      "explanation": "पिता अपना X गुणसूत्र केवल पुत्रियों को देता है और Y गुणसूत्र पुत्रों को; अतः X-सहलग्न लक्षण पुत्र से नहीं बल्कि पुत्री के माध्यम से आगे बढ़ता है।\nFathers transmit their X chromosome only to daughters, matching X-linked recessive inheritance."
+    },
+    {
+      "id": "C12BIO-04-129",
+      "q": "रक्त समूह 'O' वाले व्यक्ति में कौन सा जीनप्ररूप होता है? / What is the genotype of a person with blood group O?",
+      "options": [
+        "$I^A I^B$ / $I^A I^B$",
+        "$I^A I^A$ / $I^A I^A$",
+        "$I^B i$ / $I^B i$",
+        "ii / ii"
+      ],
+      "answer": 3,
+      "explanation": "O रक्त समूह केवल समयुग्मजी अप्रभावी (ii) अवस्था में ही प्रकट होता है।\nBlood group O occurs only in the homozygous recessive genotype (ii)."
+    },
+    {
+      "id": "C12BIO-04-130",
+      "q": "निम्नलिखित में से किस जोड़े में गुणसूत्र संख्या की असुगुणिता (एन्यूप्लॉइडी) का उदाहरण है? / Which pair consists strictly of aneuploidy disorders?",
+      "options": [
+        "फिनाइलकीटोन्यूरिया और थैलेसीमिया / PKU and thalassemia",
+        "डाउन सिंड्रोम और टर्नर सिंड्रोम / Down's syndrome and Turner's syndrome",
+        "हीमोफीलिया और वर्णांधता / Haemophilia and colour blindness",
+        "मलेरिया और एड्स / Malaria and AIDS"
+      ],
+      "answer": 1,
+      "explanation": "डाउन सिंड्रोम (2n+1 = 47) और टर्नर सिंड्रोम (2n-1 = 45) दोनों असुगुणिता के उदाहरण हैं।\nDown's syndrome (trisomy 21) and Turner's syndrome (monosomy X) are both examples of aneuploidy."
+    },
+    {
+      "id": "C12BIO-04-131",
+      "q": "मेंडल के प्रयोगों में मटर के बीज का झुर्रीदार आकार किस गुणसूत्र पर स्थित स्टार्च निर्माण में कमी से जुड़ा है? / Wrinkled seed shape in pea is associated with inability to convert sugar into starch properly, resulting in:",
+      "options": [
+        "पीला रंग / Yellow colour",
+        "बड़े स्टार्च कण और गोल बीज / Larger starch grains and round seeds",
+        "हरा रंग / Green colour",
+        "छोटे स्टार्च कण और झुर्रीदार बीज / Smaller starch grains and wrinkled seeds"
+      ],
+      "answer": 3,
+      "explanation": "bb जीनप्ररूप में स्टार्च संश्लेषण कम कुशल होता है, अतः छोटे स्टार्च कण बनते हैं और परिपक्व बीज झुर्रीदार हो जाते हैं।\nIn bb homozygotes, starch synthesis is less efficient, producing smaller starch grains and wrinkled seeds."
+    },
+    {
+      "id": "C12BIO-04-132",
+      "q": "ड्रोसोफिला में नर और मादा में अंतर कैसे पहचाना जा सकता है? / How are male and female Drosophila distinguished easily?",
+      "options": [
+        "मादा आकार में नर से बड़ी होती है / Females are larger than males",
+        "नर में पंख नहीं होते / Males lack wings",
+        "मादा में आँखें नहीं होतीं / Females lack eyes",
+        "नर आकार में बहुत बड़ा होता है / Males are much larger"
+      ],
+      "answer": 0,
+      "explanation": "फलमक्खी में मादा नर से आकार में स्पष्ट रूप से बड़ी होती है।\nFemale Drosophila are noticeably larger than male Drosophila."
+    },
+    {
+      "id": "C12BIO-04-133",
+      "q": "निम्नलिखित में से कौन सा लक्षण ड्रोसोफिला में 'आनुवंशिक विविधता' के अंतर्गत कम-शक्ति सूक्ष्मदर्शी से आसानी से देखा जा सकता है? / Hereditary variations in Drosophila can be easily observed with:",
+      "options": [
+        "उपग्रह कैमरे से / Satellite cameras",
+        "बिना लेंस के केवल अँधेरे में / Only in the dark",
+        "इलेक्ट्रॉन सूक्ष्मदर्शी से ही / Only electron microscopes",
+        "कम शक्ति वाले सूक्ष्मदर्शी से / Low power microscopes"
+      ],
+      "answer": 3,
+      "explanation": "ड्रोसोफिला की अनेक आनुवंशिक विविधताएँ कम शक्ति वाले सूक्ष्मदर्शी से सरलतापूर्वक देखी जा सकती हैं।\nDrosophila has many types of hereditary variations that can be seen with low-power microscopes."
+    },
+    {
+      "id": "C12BIO-04-134",
+      "q": "द्विसंकर क्रॉस में संयुग्मित जीनों के लिए 'सहलग्नता' का विचार किसने प्रतिपादित किया? / Who proved that Mendelian factors are located on chromosomes and showed linkage in Drosophila?",
+      "options": [
+        "आर. सी. पुनेट / R. C. Punnett",
+        "जी. जे. मेंडल / G. J. Mendel",
+        "चार्ल्स डार्विन / Charles Darwin",
+        "टी. एच. मॉर्गन / T. H. Morgan"
+      ],
+      "answer": 3,
+      "explanation": "टी. एच. मॉर्गन ने ड्रोसोफिला में प्रयोगों द्वारा गुणसूत्र सिद्धांत सत्यापित किया और सहलग्नता की अवधारणा दी।\nT. H. Morgan experimentally verified the chromosomal theory and formulated the concept of linkage."
+    },
+    {
+      "id": "C12BIO-04-135",
+      "q": "मनुष्य के लाल-हरा वर्णांधता और हीमोफीलिया किस प्रकार के रोग हैं? / Both red-green colour blindness and haemophilia are:",
+      "options": [
+        "गुणसूत्र विलोपन रोग / Deletion disorders",
+        "X-सहलग्न अप्रभावी रोग / X-linked recessive disorders",
+        "संक्रामक रोग / Infectious diseases",
+        "Y-सहलग्न रोग / Y-linked disorders"
+      ],
+      "answer": 1,
+      "explanation": "ये दोनों X गुणसूत्र से जुड़े अप्रभावी मेंडेलियन विकार हैं।\nBoth are X-linked recessive Mendelian disorders."
+    },
+    {
+      "id": "C12BIO-04-136",
+      "q": "निम्नलिखित में से किस विकार में गुणसूत्र संख्या सामान्य (46) रहती है? / In which genetic disorder does the total chromosome number remain normal (46)?",
+      "options": [
+        "टर्नर सिंड्रोम / Turner's syndrome",
+        "क्लाइनफेल्टर सिंड्रोम / Klinefelter's syndrome",
+        "डाउन सिंड्रोम / Down's syndrome",
+        "फिनाइलकीटोन्यूरिया और दात्र कोशिका अरक्तता / Phenylketonuria and sickle-cell anaemia"
+      ],
+      "answer": 3,
+      "explanation": "मेंडेलियन विकार (PKU, दात्र कोशिका अरक्तता, थैलेसीमिया) एकल जीन उत्परिवर्तन से होते हैं; इनमें कुल गुणसूत्र संख्या 46 ही रहती है।\nMendelian disorders result from single-gene mutations while keeping the chromosome count normal at 46."
+    },
+    {
+      "id": "C12BIO-04-137",
+      "q": "एक संकर और द्विसंकर दोनों क्रॉसों में 'पृथक्करण' किसके निर्माण के दौरान होता है? / Segregation of alleles occurs during:",
+      "options": [
+        "युग्मक निर्माण (अर्धसूत्री विभाजन) / Gamete formation (meiosis)",
+        "निषेचन के बाद / After fertilisation",
+        "अंकुरण के समय / During germination",
+        "प्रसव के समय / During parturition"
+      ],
+      "answer": 0,
+      "explanation": "युग्मकजनन (अर्धसूत्री विभाजन) के समय प्रत्येक एलील जोड़ा अलग-अलग युग्मकों में चला जाता है।\nAlleles segregate into separate gametes during meiosis."
+    },
+    {
+      "id": "C12BIO-04-138",
+      "q": "आनुवंशिकी में संकरण (हाइब्रिडाइजेशन) प्रयोगों में मेंडल ने संख्यात्मक विश्लेषण का उपयोग किया। यह बात कैसी थी? / Applying statistical analysis and mathematical logic to problems in biology was first pioneered by:",
+      "options": [
+        "अरस्तू / Aristotle",
+        "लुई पाश्चर / Louis Pasteur",
+        "चार्ल्स डार्विन / Charles Darwin",
+        "ग्रेगर मेंडल / Gregor Mendel"
+      ],
+      "answer": 3,
+      "explanation": "मेंडल ने जीव विज्ञान में पहली बार सांख्यिकीय विश्लेषण और गणितीय तर्क का प्रयोग किया था।\nMendel was the first to apply statistical analysis and mathematical logic to biological inheritance problems."
+    },
+    {
+      "id": "C12BIO-04-139",
+      "q": "कथन (A): थैलेसीमिया और दात्र कोशिका अरक्तता दोनों रक्त से जुड़े आनुवंशिक रोग हैं। कारण (R): दोनों में हीमोग्लोबिन की संरचना या मात्रा प्रभावित होती है। सही विकल्प चुनिए। / Assertion (A): Both thalassemia and sickle-cell anaemia are genetic blood disorders. Reason (R): Both affect haemoglobin synthesis or structure. Choose the correct option.",
+      "options": [
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "दोनों विकार ऑटोसोमल अप्रभावी हैं और हीमोग्लोबिन की मात्रा (थैलेसीमिया) या गुणवत्ता (दात्र कोशिका अरक्तता) को प्रभावित करते हैं।\nBoth disorders affect haemoglobin quantitatively or qualitatively."
+    },
+    {
+      "id": "C12BIO-04-140",
+      "q": "निम्नलिखित में से कौन सी स्थिति बहुगुणिता (पॉलीप्लॉइडी) को दर्शाती है? / Which chromosomal constitution represents polyploidy?",
+      "options": [
+        "2n - 1 / 2n - 1",
+        "2n + 1 / 2n + 1",
+        "2n / 2n",
+        "3n या 4n / 3n or 4n"
+      ],
+      "answer": 3,
+      "explanation": "गुणसूत्रों के संपूर्ण सेट की वृद्धि (जैसे 3n, 4n) बहुगुणिता कहलाती है।\nPresence of whole extra sets of chromosomes (3n, 4n) represents polyploidy."
+    },
+    {
+      "id": "C12BIO-04-141",
+      "q": "मानव में 22वें या 21वें जोड़े के ऑटोसोम के न अलग हो पाने पर क्या हो सकता है? / Non-disjunction of chromosome 21 results in:",
+      "options": [
+        "क्लाइनफेल्टर सिंड्रोम / Klinefelter's syndrome",
+        "वर्णांधता / Colour blindness",
+        "टर्नर सिंड्रोम / Turner's syndrome",
+        "डाउन सिंड्रोम (ट्राइसोमी 21) / Down's syndrome (trisomy 21)"
+      ],
+      "answer": 3,
+      "explanation": "21वें गुणसूत्र की त्रिसूत्रता डाउन सिंड्रोम उत्पन्न करती है।\nTrisomy of chromosome 21 causes Down's syndrome."
+    },
+    {
+      "id": "C12BIO-04-142",
+      "q": "निम्नलिखित में से किसमें एक ही जीन के दो से अधिक विकल्प (एलील) समष्टि में पाए जाते हैं? / Presence of more than two alleles of a gene in a population is called:",
+      "options": [
+        "बहु-एलीलता (मल्टीपल एलीलिज्म) / Multiple allelism",
+        "अपूर्ण प्रभाविता / Incomplete dominance",
+        "सहलग्नता / Linkage",
+        "एकल जीन दोष / Single-gene defect"
+      ],
+      "answer": 0,
+      "explanation": "किसी समष्टि में एक जीन के दो से अधिक एलील उपस्थित होना बहु-एलीलता कहलाता है, जैसे ABO रक्त समूह।\nMultiple allelism occurs when more than two alleles exist for a gene in a population, as in ABO blood groups."
+    },
+    {
+      "id": "C12BIO-04-143",
+      "q": "ABO रक्त समूह में एक व्यक्तिगत मनुष्य में अधिकतम कितने एलील हो सकते हैं? / A single human individual possesses how many alleles of the ABO blood group gene?",
+      "options": [
+        "दो (द्विगुणित होने के कारण) / Two (being diploid)",
+        "चार / Four",
+        "छह / Six",
+        "तीन / Three"
+      ],
+      "answer": 0,
+      "explanation": "समष्टि में 3 एलील होते हैं, किंतु एक व्यक्ति द्विगुणित होने के कारण केवल 2 ही एलील धारण कर सकता है।\nAlthough the population has three alleles ($I^A, I^B, i$), any diploid individual carries only two."
+    },
+    {
+      "id": "C12BIO-04-144",
+      "q": "ड्रोसोफिला पर कार्य करते समय टी. एच. मॉर्गन ने किस आनुवंशिक परिघटना की खोज के लिए 'सहलग्नता' (linkage) शब्द दिया? / Working with Drosophila, T. H. Morgan coined the term 'linkage' to describe:",
+      "options": [
+        "एक ही गुणसूत्र पर दो जीनों का भौतिक जुड़ाव / Physical association of two genes on the same chromosome",
+        "बहुप्रभाविता / Pleiotropy",
+        "बिंदु उत्परिवर्तन / Point mutation",
+        "युग्मविकल्पियों का स्वतंत्र पृथक्करण / Independent assortment of alleles"
+      ],
+      "answer": 0,
+      "explanation": "मॉर्गन ने ड्रोसोफिला में देखा कि एक ही गुणसूत्र पर स्थित दो जीन हमेशा स्वतंत्र रूप से अपव्यूहित नहीं होते; इस भौतिक जुड़ाव को सहलग्नता कहते हैं।\nMorgan observed in Drosophila that two genes located close together on the same chromosome tend to be inherited together, calling this physical association linkage."
+    },
+    {
+      "id": "C12BIO-04-145",
+      "q": "मेंडल के मटर में बैंगनी पुष्प (प्रभावी) और सफेद पुष्प (अप्रभावी) के क्रॉस से F1 में सभी बैंगनी पौधे मिलते हैं। F1 का स्वपरागण करने पर F2 में कितने सफेद पुष्प मिलेंगे? / Crossing violet and white pea flowers gives all violet F1. On selfing F1, what fraction of F2 will have white flowers?",
+      "options": [
+        "1/2 (50%) / 1/2 (50%)",
+        "3/4 (75%) / 3/4 (75%)",
+        "1/4 (25%) / 1/4 (25%)",
+        "0% / 0%"
+      ],
+      "answer": 2,
+      "explanation": "3:1 अनुपात के अनुसार F2 में 1/4 (25%) पौधे सफेद पुष्प वाले होंगे।\nAccording to the 3:1 ratio, 1/4 (25%) of F2 plants will bear white flowers."
+    },
+    {
+      "id": "C12BIO-04-146",
+      "q": "मटर के पौधे में तने की लंबाई (लंबा T/बौना t) के लिए क्रॉस TT × tt से प्राप्त F1 का परीक्षण संकरण कराने पर कौन सा जीनप्ररूप अनुपात मिलेगा? / Test-crossing the F1 (Tt) from TT × tt yields which genotypic ratio?",
+      "options": [
+        "सभी TT / All TT",
+        "1 Tt : 1 tt / 1 Tt : 1 tt",
+        "3 Tt : 1 tt / 3 Tt : 1 tt",
+        "1 TT : 2 Tt : 1 tt / 1 TT : 2 Tt : 1 tt"
+      ],
+      "answer": 1,
+      "explanation": "Tt × tt के संकरण से आधे Tt और आधे tt प्राप्त होते हैं, अतः जीनप्ररूप अनुपात 1:1 है।\nTest-crossing Tt with tt produces equal numbers of Tt and tt (1:1)."
+    },
+    {
+      "id": "C12BIO-04-147",
+      "q": "मेंडल ने मटर के कुल 7 विपर्यासी लक्षणों का अध्ययन किया; इनमें बीज से संबंधित दो लक्षण कौन से हैं? / Which two seed-related traits in garden pea did Mendel study?",
+      "options": [
+        "केवल बीज आवरण / Seed coat only",
+        "बीज का आकार और बीज का रंग / Seed shape and seed colour",
+        "बीज का स्वाद और वजन / Seed taste and weight",
+        "बीज की गंध और कठोरता / Seed odour and hardness"
+      ],
+      "answer": 1,
+      "explanation": "मेंडल ने बीज का आकार (गोल/झुर्रीदार) और बीज का रंग (पीला/हरा) का अध्ययन किया था।\nMendel studied seed shape (round/wrinkled) and seed colour (yellow/green)."
+    },
+    {
+      "id": "C12BIO-04-148",
+      "q": "मेंडल के फली संबंधी दो लक्षण कौन से थे? / Which two pod-related traits did Mendel select in Pisum sativum?",
+      "options": [
+        "फली की कठोरता और स्वाद / Pod hardness and taste",
+        "फली का आकार और फली का रंग / Pod shape and pod colour",
+        "फली की लंबाई और गंध / Pod length and odour",
+        "केवल फली की संख्या / Pod number only"
+      ],
+      "answer": 1,
+      "explanation": "फली का आकार (फूली/सिकुड़ी) और फली का रंग (हरा/पीला) मेंडल द्वारा चुने गए लक्षण थे।\nMendel selected pod shape (inflated/constricted) and pod colour (green/yellow)."
+    },
+    {
+      "id": "C12BIO-04-149",
+      "q": "हीमोफीलिया रोग मानव में किस प्रकार का आनुवंशिक विकार है? / Haemophilia in humans is an example of which type of genetic disorder?",
+      "options": [
+        "X-सहलग्न प्रभावी विकार / X-linked dominant disorder",
+        "अलिंगसूत्री अप्रभावी विकार / Autosomal recessive disorder",
+        "अलिंगसूत्री प्रभावी विकार / Autosomal dominant disorder",
+        "X-सहलग्न अप्रभावी विकार / X-linked recessive disorder"
+      ],
+      "answer": 3,
+      "explanation": "हीमोफीलिया एक लिंग-सहलग्न (X-सहलग्न) अप्रभावी रोग है, जिसमें रक्त का थक्का जमाने वाला एक प्रमुख प्रोटीन प्रभावित होता है।\nHaemophilia is an X-linked recessive disorder in which a single protein involved in the blood clotting cascade is affected."
+    },
+    {
+      "id": "C12BIO-04-150",
+      "q": "यदि किसी जीव में तीन विषमयुग्मजी जीन जोड़े (AaBbCc) स्वतंत्र रूप से अपव्यूहित हों, तो वह कितने प्रकार के युग्मक बनाएगा? / How many types of gametes are formed by a trihybrid AaBbCc undergoing independent assortment?",
+      "options": [
+        "4 / 4",
+        "8 / 8",
+        "3 / 3",
+        "6 / 6"
+      ],
+      "answer": 1,
+      "explanation": "सूत्र 2^n से n=3 रखने पर 2^3 = 8 प्रकार के युग्मक बनेंगे।\nUsing 2^n with n = 3 heterozygous pairs yields 8 types of gametes."
+    },
+    {
+      "id": "C12BIO-04-151",
+      "q": "निम्नलिखित में से किस वैज्ञानिक ने 'पृथक्करण' और 'प्रभाविता' की गणितीय संभावना दिखाने हेतु वर्ग आरेख बनाया? / Who introduced the graphical square diagram to calculate probable genotypes in genetic crosses?",
+      "options": [
+        "अल्फ्रेड स्टर्टेवेंट / Alfred Sturtevant",
+        "डार्विन / Darwin",
+        "आर. सी. पुनेट / R. C. Punnett",
+        "हेनकिंग / Henking"
+      ],
+      "answer": 2,
+      "explanation": "ब्रिटिश आनुवंशिकीविद् रेजिनाल्ड सी. पुनेट ने पुनेट वर्ग बनाया था।\nBritish geneticist R. C. Punnett devised the Punnett square."
+    },
+    {
+      "id": "C12BIO-04-152",
+      "q": "यदि माता का रक्त समूह O (ii) और पिता का रक्त समूह AB ($I^A I^B$) हो, तो बच्चों में कौन से रक्त समूह संभव हैं? / If the mother has blood group O (ii) and father has AB ($I^A I^B$), which blood groups are possible in their children?",
+      "options": [
+        "केवल A और B / Only A and B",
+        "केवल AB / Only AB",
+        "केवल O और AB / Only O and AB",
+        "A, B, AB और O सभी / All four"
+      ],
+      "answer": 0,
+      "explanation": "ii × $I^A I^B$ से केवल $I^A i$ (A) और $I^B i$ (B) जीनप्ररूप बनते हैं, अतः केवल A और B समूह संभव हैं।\nThe cross ii × $I^A I^B$ produces only $I^A i$ (group A) and $I^B i$ (group B)."
+    },
+    {
+      "id": "C12BIO-04-153",
+      "q": "थैलेसीमिया में हीमोग्लोबिन की α-श्रृंखला के जीन HBA1 और HBA2 किस गुणसूत्र पर स्थित होते हैं? / Which chromosome carries the HBA1 and HBA2 genes linked to α-thalassemia?",
+      "options": [
+        "गुणसूत्र 21 / Chromosome 21",
+        "गुणसूत्र 11 / Chromosome 11",
+        "गुणसूत्र 16 / Chromosome 16",
+        "X गुणसूत्र / X chromosome"
+      ],
+      "answer": 2,
+      "explanation": "α-थैलेसीमिया गुणसूत्र 16 पर स्थित दो निकटवर्ती जीनों (HBA1, HBA2) द्वारा नियंत्रित होता है।\nα-thalassemia is controlled by HBA1 and HBA2 located on chromosome 16."
+    },
+    {
+      "id": "C12BIO-04-154",
+      "q": "बीटा-थैलेसीमिया के लिए उत्तरदायी HBB जीन किस गुणसूत्र पर स्थित होता है? / Which chromosome carries the HBB gene linked to β-thalassemia?",
+      "options": [
+        "गुणसूत्र 11 / Chromosome 11",
+        "गुणसूत्र 21 / Chromosome 21",
+        "Y गुणसूत्र / Y chromosome",
+        "गुणसूत्र 16 / Chromosome 16"
+      ],
+      "answer": 0,
+      "explanation": "β-थैलेसीमिया गुणसूत्र 11 पर स्थित एकल जीन HBB द्वारा नियंत्रित होता है।\nβ-thalassemia is controlled by a single gene HBB on chromosome 11."
+    },
+    {
+      "id": "C12BIO-04-155",
+      "q": "एक संकर क्रॉस की F2 पीढ़ी में शुद्ध प्रभावी (TT) और शुद्ध अप्रभावी (tt) का अनुपात कितना होता है? / In a monohybrid cross F2 generation, what is the ratio of homozygous dominant (TT) to homozygous recessive (tt)?",
+      "options": [
+        "1 : 1 / 1 : 1",
+        "3 : 1 / 3 : 1",
+        "4 : 1 / 4 : 1",
+        "2 : 1 / 2 : 1"
+      ],
+      "answer": 0,
+      "explanation": "1 TT : 2 Tt : 1 tt जीनप्ररूप में TT और tt दोनों की संख्या बराबर (1:1) होती है।\nFrom 1 TT : 2 Tt : 1 tt, the ratio of TT to tt is 1:1."
+    }
+  ]
+}

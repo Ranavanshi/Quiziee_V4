@@ -1,0 +1,1867 @@
+{
+  "chapter": 5,
+  "chapterName": "वंशागति का आणविक आधार / Molecular Basis of Inheritance",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-05-001",
+      "q": "न्यूक्लियोसाइड (nucleoside) में कौन से दो घटक होते हैं? / Which two components form a nucleoside?",
+      "options": [
+        "नाइट्रोजनी क्षार और पेंटोस शर्करा / Nitrogenous base and pentose sugar",
+        "नाइट्रोजनी क्षार और फॉस्फेट समूह / Nitrogenous base and phosphate group",
+        "पेंटोस शर्करा और फॉस्फेट समूह / Pentose sugar and phosphate group",
+        "केवल अमीनो अम्ल / Amino acids only"
+      ],
+      "answer": 0,
+      "explanation": "जब नाइट्रोजनी क्षार N-ग्लाइकोसिडिक बंध द्वारा पेंटोस शर्करा से जुड़ता है तो न्यूक्लियोसाइड बनता है।\nA nitrogenous base linked to a pentose sugar through an N-glycosidic linkage forms a nucleoside."
+    },
+    {
+      "id": "C12BIO-05-002",
+      "q": "न्यूक्लियोटाइड में न्यूक्लियोसाइड से फॉस्फेट समूह किस बंध द्वारा जुड़ता है? / By which linkage does a phosphate group attach to the 5'-OH of a nucleoside to form a nucleotide?",
+      "options": [
+        "आयनिक बंध / Ionic bond",
+        "फॉस्फोएस्टर बंध / Phosphoester linkage",
+        "पेप्टाइड बंध / Peptide bond",
+        "हाइड्रोजन बंध / Hydrogen bond"
+      ],
+      "answer": 1,
+      "explanation": "न्यूक्लियोसाइड के 5'-OH समूह से फॉस्फेट समूह फॉस्फोएस्टर बंध द्वारा जुड़कर न्यूक्लियोटाइड बनाता है।\nA phosphate group linked to the 5'-OH of a nucleoside through a phosphoester linkage forms a nucleotide."
+    },
+    {
+      "id": "C12BIO-05-003",
+      "q": "दो न्यूक्लियोटाइड आपस में किस बंध द्वारा जुड़कर डाइन्यूक्लियोटाइड बनाते हैं? / Two nucleotides are linked through which bond to form a dinucleotide?",
+      "options": [
+        "डाइसल्फाइड बंध / Disulfide bond",
+        "हाइड्रोजन बंध / Hydrogen bond",
+        "3'-5' फॉस्फोडाइएस्टर बंध / 3'-5' phosphodiester linkage",
+        "N-ग्लाइकोसिडिक बंध / N-glycosidic linkage"
+      ],
+      "answer": 2,
+      "explanation": "दो न्यूक्लियोटाइड 3'-5' फॉस्फोडाइएस्टर बंध द्वारा जुड़कर पॉलीन्यूक्लियोटाइड श्रृंखला की रीढ़ बनाते हैं।\nTwo nucleotides join via a 3'-5' phosphodiester linkage to form a dinucleotide."
+    },
+    {
+      "id": "C12BIO-05-004",
+      "q": "DNA में निम्नलिखित में से कौन से प्यूरीन क्षार उपस्थित होते हैं? / Which purine nitrogenous bases are present in DNA?",
+      "options": [
+        "साइटोसिन और थायमीन / Cytosine and Thymine",
+        "एडेनीन और ग्वानीन / Adenine and Guanine",
+        "एडेनीन और यूरैसिल / Adenine and Uracil",
+        "ग्वानीन और साइटोसिन / Guanine and Cytosine"
+      ],
+      "answer": 1,
+      "explanation": "DNA और RNA दोनों में प्यूरीन क्षार एडेनीन (A) और ग्वानीन (G) होते हैं।\nPurines common to both DNA and RNA are Adenine and Guanine."
+    },
+    {
+      "id": "C12BIO-05-005",
+      "q": "DNA और RNA में पाया जाने वाला प्रमुख पिरामिडीन अंतर कौन सा है? / Which pyrimidine base is present in DNA in place of uracil in RNA?",
+      "options": [
+        "थायमीन (5-मेथिल यूरैसिल) / Thymine (5-methyl uracil)",
+        "साइटोसिन / Cytosine",
+        "एडेनीन / Adenine",
+        "ग्वानीन / Guanine"
+      ],
+      "answer": 0,
+      "explanation": "DNA में थायमीन (5-मेथिल यूरैसिल) होता है, जबकि RNA में थायमीन के स्थान पर यूरैसिल पाया जाता है।\nThymine (5-methyl uracil) is found in DNA at the place where uracil occurs in RNA."
+    },
+    {
+      "id": "C12BIO-05-006",
+      "q": "केंद्रक में अम्लीय पदार्थ 'न्यूक्लिन' की पहचान सर्वप्रथम 1869 में किस वैज्ञानिक ने की थी? / Who first identified DNA as an acidic substance in the nucleus and named it 'Nuclein' in 1869?",
+      "options": [
+        "अर्विन चारगाफ / Erwin Chargaff",
+        "एलेक जेफ्रीज / Alec Jeffreys",
+        "फ्रेडरिक मिशर / Friedrich Meischer",
+        "वाटसन और क्रिक / Watson and Crick"
+      ],
+      "answer": 2,
+      "explanation": "1869 में फ्रेडरिक मिशर ने केंद्रक में उपस्थित अम्लीय पदार्थ की पहचान कर उसे 'न्यूक्लिन' नाम दिया था।\nFriedrich Meischer first identified DNA as an acidic substance in the nucleus in 1869 and called it 'Nuclein'."
+    },
+    {
+      "id": "C12BIO-05-007",
+      "q": "DNA के द्विकुंडलिनी (डबल हेलिक्स) मॉडल का प्रतिपादन 1953 में किसने किया था? / Who proposed the double helix model for the structure of DNA in 1953?",
+      "options": [
+        "मेसल्सन और स्टाह्ल / Meselson and Stahl",
+        "जेम्स वाटसन और फ्रांसिस क्रिक / James Watson and Francis Crick",
+        "जैकब और मोनोड / Jacob and Monod",
+        "हर्षे और चेज / Hershey and Chase"
+      ],
+      "answer": 1,
+      "explanation": "विल्किंस और रोजालिंड फ्रैंकलिन के एक्स-रे विवर्तन आँकड़ों के आधार पर वाटसन और क्रिक ने 1953 में DNA का द्विकुंडलिनी मॉडल दिया।\nWatson and Crick proposed the double helix model of DNA in 1953 based on X-ray diffraction data from Wilkins and Rosalind Franklin."
+    },
+    {
+      "id": "C12BIO-05-008",
+      "q": "अर्विन चारगाफ के नियम के अनुसार द्विरज्जुकीय DNA में किन क्षारों का अनुपात स्थिर और 1 के बराबर होता है? / According to Chargaff's rule, in double-stranded DNA which ratios are constant and equal to one?",
+      "options": [
+        "A/U और G/C / A/U and G/C",
+        "A/G और T/C / A/G and T/C",
+        "A/C और G/T / A/C and G/T",
+        "A/T और G/C / A/T and G/C"
+      ],
+      "answer": 3,
+      "explanation": "चारगाफ के नियम के अनुसार dwistanded DNA में एडेनीन (A) के बराबर थायमीन (T) और ग्वानीन (G) के बराबर साइटोसिन (C) होता है।\nAccording to Chargaff's rule, the ratios between Adenine and Thymine, and Guanine and Cytosine, are constant and equal to one."
+    },
+    {
+      "id": "C12BIO-05-009",
+      "q": "DNA के एक द्विरज्जुकीय अणु में एडेनीन और थायमीन तथा ग्वानीन और साइटोसिन के बीच क्रमशः कितने हाइड्रोजन बंध होते हैं? / How many hydrogen bonds exist between A–T and G–C base pairs respectively in DNA?",
+      "options": [
+        "एक और दो / One and two",
+        "दो और दो / Two and two",
+        "तीन और दो / Three and two",
+        "दो (A=T) और तीन (G≡C) / Two (A=T) and three (G≡C)"
+      ],
+      "answer": 3,
+      "explanation": "एडेनीन और थायमीन दो हाइड्रोजन बंधों से तथा ग्वानीन और साइटोसिन तीन हाइड्रोजन बंधों से जुड़े होते हैं।\nAdenine forms two hydrogen bonds with Thymine, while Guanine forms three hydrogen bonds with Cytosine."
+    },
+    {
+      "id": "C12BIO-05-010",
+      "q": "B-DNA द्विकुंडलिनी के एक पूर्ण चक्कर (पिच) की लंबाई और उसमें उपस्थित क्षार युग्मों की संख्या कितनी होती है? / What is the pitch of a B-DNA helix and the number of base pairs in each turn?",
+      "options": [
+        "34 nm और 100 क्षार युग्म / 34 nm and 100 bp",
+        "3.4 nm और लगभग 10 क्षार युग्म / 3.4 nm and roughly 10 bp",
+        "2.0 nm और 20 क्षार युग्म / 2.0 nm and 20 bp",
+        "0.34 nm और 10 क्षार युग्म / 0.34 nm and 10 bp"
+      ],
+      "answer": 1,
+      "explanation": "कुंडलिनी का एक मोड़ (पिच) 3.4 nm होता है जिसमें लगभग 10 क्षार युग्म होते हैं; अतः दो क्रमिक क्षार युग्मों की दूरी 0.34 nm होती है।\nThe pitch of the helix is 3.4 nm with roughly 10 bp per turn, so the distance between adjacent bp is approximately 0.34 nm."
+    },
+    {
+      "id": "C12BIO-05-011",
+      "q": "दो क्रमागत क्षार युग्मों के बीच की दूरी DNA कुंडलिनी में लगभग कितनी होती है? / What is the distance between two consecutive base pairs in a DNA double helix?",
+      "options": [
+        "2.2 nm / 2.2 nm",
+        "10 nm / 10 nm",
+        "0.34 nm (3.4 Å) / 0.34 nm (3.4 Å)",
+        "3.4 nm / 3.4 nm"
+      ],
+      "answer": 2,
+      "explanation": "DNA में दो क्रमागत क्षार युग्मों के बीच की दूरी लगभग 0.34 nm (0.34 × 10^-9 मीटर) होती है।\nThe distance between two adjacent base pairs in DNA is approximately 0.34 nm."
+    },
+    {
+      "id": "C12BIO-05-012",
+      "q": "एक द्विगुणित मानव कोशिका में कुल क्षार युग्मों की संख्या और DNA की कुल लंबाई लगभग कितनी होती है? / What are the total base pairs and approximate length of DNA in a diploid human cell?",
+      "options": [
+        "6.6 × 10^9 bp और लगभग 2.2 मीटर / 6.6 × 10^9 bp and about 2.2 m",
+        "5386 bp और 2 मिमी / 5386 bp and 2 mm",
+        "4.6 × 10^6 bp और 1.36 मिमी / 4.6 × 10^6 bp and 1.36 mm",
+        "3.3 × 10^9 bp और 1.1 सेमी / 3.3 × 10^9 bp and 1.1 cm"
+      ],
+      "answer": 0,
+      "explanation": "द्विगुणित मानव कोशिका में 6.6 × 10^9 क्षार युग्म होते हैं और DNA की लंबाई लगभग 2.2 मीटर होती है।\nA diploid human cell contains 6.6 × 10^9 bp, giving a total DNA length of approximately 2.2 metres."
+    },
+    {
+      "id": "C12BIO-05-013",
+      "q": "ई. कोलाई (E. coli) के DNA में लगभग कितने क्षार युग्म होते हैं? / Approximately how many base pairs are present in the DNA of E. coli?",
+      "options": [
+        "5386 bp / 5386 bp",
+        "48502 bp / 48502 bp",
+        "4.6 × 10^6 bp / 4.6 × 10^6 bp",
+        "6.6 × 10^9 bp / 6.6 × 10^9 bp"
+      ],
+      "answer": 2,
+      "explanation": "जीवाणु ई. कोलाई में 4.6 × 10^6 क्षार युग्म (लगभग 1.36 मिमी लंबा DNA) पाए जाते हैं।\nEscherichia coli has 4.6 × 10^6 base pairs of DNA."
+    },
+    {
+      "id": "C12BIO-05-014",
+      "q": "आणविक जीव विज्ञान का 'केंद्रीय सिद्धांत' (Central Dogma) किसने प्रस्तावित किया था? / Who proposed the Central Dogma of molecular biology?",
+      "options": [
+        "फ्रेडरिक ग्रिफिथ / Frederick Griffith",
+        "फ्रांसिस क्रिक / Francis Crick",
+        "जेम्स वाटसन / James Watson",
+        "मेंडल / Mendel"
+      ],
+      "answer": 1,
+      "explanation": "फ्रांसिस क्रिक ने केंद्रीय सिद्धांत दिया जिसके अनुसार आनुवंशिक सूचना DNA → RNA → प्रोटीन की दिशा में प्रवाहित होती है।\nFrancis Crick proposed the Central Dogma: genetic information flows from DNA to RNA to protein."
+    },
+    {
+      "id": "C12BIO-05-015",
+      "q": "हिस्टोन प्रोटीन धनावेशित क्यों होते हैं? / Why are histone proteins positively charged?",
+      "options": [
+        "ये केवल वसा होते हैं / They are made of lipids",
+        "इनमें फॉस्फेट अधिक होता है / They are rich in phosphate",
+        "इनमें क्षारीय अमीनो अम्ल लाइसिन और आर्जिनिन की अधिकता होती है / They are rich in basic amino acids lysine and arginine",
+        "ये अम्लीय अमीनो अम्लों से बने होते हैं / They contain acidic amino acids"
+      ],
+      "answer": 2,
+      "explanation": "हिस्टोन में धनावेशित क्षारीय अमीनो अम्ल अवशेष (लाइसिन और आर्जिनिन) प्रचुर मात्रा में होते हैं।\nHistones are rich in the basic amino acid residues lysine and arginine, giving them a positive charge."
+    },
+    {
+      "id": "C12BIO-05-016",
+      "q": "एक हिस्टोन अष्टक (ऑक्टामर) में कुल कितने हिस्टोन अणु होते हैं? / How many histone molecules form a histone octamer?",
+      "options": [
+        "दस / Ten",
+        "आठ / Eight",
+        "दो / Two",
+        "चार / Four"
+      ],
+      "answer": 1,
+      "explanation": "हिस्टोन अष्टक H2A, H2B, H3 और H4 की दो-दो प्रतियों (कुल 8 अणुओं) से मिलकर बनता है।\nA histone octamer consists of eight histone molecules around which negatively charged DNA wraps."
+    },
+    {
+      "id": "C12BIO-05-017",
+      "q": "एक प्रारूपिक न्यूक्लियोसोम में DNA कुंडलिनी के लगभग कितने क्षार युग्म लिपटे होते हैं? / A typical nucleosome contains approximately how many base pairs of DNA helix?",
+      "options": [
+        "2000 bp / 2000 bp",
+        "10 bp / 10 bp",
+        "20 bp / 20 bp",
+        "200 bp / 200 bp"
+      ],
+      "answer": 3,
+      "explanation": "एक न्यूक्लियोसोम में धनावेशित हिस्टोन अष्टक के चारों ओर ऋणावेशित DNA के लगभग 200 क्षार युग्म लिपटे रहते हैं।\nA typical nucleosome contains 200 bp of DNA helix wrapped around a histone octamer."
+    },
+    {
+      "id": "C12BIO-05-018",
+      "q": "क्रोमैटिन का वह ढीला-ढाला पैक किया गया हल्का अभिरंजित भाग जो अनुलेखन की दृष्टि से सक्रिय होता है, क्या कहलाता है? / The loosely packed, lightly stained, transcriptionally active region of chromatin is called:",
+      "options": [
+        "न्यूक्लियोसोम / Nucleosome",
+        "हेटेरोक्रोमैटिन / Heterochromatin",
+        "सेंट्रोमियर / Centromere",
+        "यूक्रोमैटिन / Euchromatin"
+      ],
+      "answer": 3,
+      "explanation": "यूक्रोमैटिन ढीला पैक और हल्का अभिरंजित होता है तथा अनुलेखन रूप से सक्रिय होता है।\nEuchromatin is loosely packed, stains light, and is transcriptionally active."
+    },
+    {
+      "id": "C12BIO-05-019",
+      "q": "क्रोमैटिन का सघन पैक किया गया गहरा अभिरंजित व अनुलेखन रूप से अक्रिय भाग क्या कहलाता है? / The densely packed, darkly stained, transcriptionally inactive chromatin is called:",
+      "options": [
+        "यूक्रोमैटिन / Euchromatin",
+        "ऑपेरॉन / Operon",
+        "हेटेरोक्रोमैटिन / Heterochromatin",
+        "इंट्रॉन / Intron"
+      ],
+      "answer": 2,
+      "explanation": "हेटेरोक्रोमैटिन सघन पैक व गहरा अभिरंजित होता है और अनुलेखन की दृष्टि से निष्क्रिय होता है।\nHeterochromatin is densely packed, stains dark, and is transcriptionally inactive."
+    },
+    {
+      "id": "C12BIO-05-020",
+      "q": "यूकैरियोट्स में उच्च स्तर पर क्रोमैटिन की पैकेजिंग के लिए हिस्टोन के अतिरिक्त किन प्रोटीनों की आवश्यकता होती है? / Packaging of chromatin at a higher level requires an additional set of proteins called:",
+      "options": [
+        "इंसुलिन / Insulin",
+        "गैर-हिस्टोन क्रोमोसोमल (NHC) प्रोटीन / Non-histone chromosomal (NHC) proteins",
+        "हीमोग्लोबिन / Haemoglobin",
+        "इम्युनोग्लोबुलिन / Immunoglobulins"
+      ],
+      "answer": 1,
+      "explanation": "उच्च स्तरीय क्रोमैटिन संघनन के लिए गैर-हिस्टोन क्रोमोसोमल (NHC) प्रोटीन आवश्यक होते हैं।\nPackaging of chromatin at higher levels requires non-histone chromosomal (NHC) proteins."
+    },
+    {
+      "id": "C12BIO-05-021",
+      "q": "यदि किसी द्विरज्जुकीय DNA में साइटोसिन (C) की मात्रा 20% है, तो एडेनीन (A) की मात्रा कितनी होगी? / If a double-stranded DNA contains 20% cytosine, what percentage of adenine will it have?",
+      "options": [
+        "20% / 20%",
+        "30% / 30%",
+        "40% / 40%",
+        "60% / 60%"
+      ],
+      "answer": 1,
+      "explanation": "C = 20% है तो G = 20% (कुल G+C = 40%)। शेष A+T = 60%, इसलिए A = 30% और T = 30%।\nBy Chargaff's rule, G = C = 20%, so A + T = 60%, meaning A = 30%."
+    },
+    {
+      "id": "C12BIO-05-022",
+      "q": "DNA की दोनों पॉलिन्यूक्लियोटाइड श्रृंखलाओं की ध्रुवता (पोलैरिटी) कैसी होती है? / The two chains of a DNA double helix have:",
+      "options": [
+        "केवल 3'→3' / Only 3'→3'",
+        "प्रतिसमानांतर ध्रुवता (एक 5'→3' और दूसरी 3'→5') / Anti-parallel polarity (one 5'→3' and the other 3'→5')",
+        "समान ध्रुवता (दोनों 5'→3') / Parallel polarity",
+        "कोई ध्रुवता नहीं / No polarity"
+      ],
+      "answer": 1,
+      "explanation": "DNA के दोनों रज्जुक प्रतिसमानांतर होते हैं; एक श्रृंखला 5'→3' दिशा में और दूसरी 3'→5' दिशा में चलती है।\nThe two chains of DNA run anti-parallel to each other (one 5'→3' and the other 3'→5')."
+    },
+    {
+      "id": "C12BIO-05-023",
+      "q": "RNA में प्रत्येक न्यूक्लियोटाइड अवशेष में अतिरिक्त -OH समूह किस कार्बन पर होता है? / In RNA, every nucleotide residue has an additional -OH group present at which position of ribose?",
+      "options": [
+        "1'-स्थिति / 1'-position",
+        "5'-स्थिति / 5'-position",
+        "2'-स्थिति / 2'-position",
+        "3'-स्थिति / 3'-position"
+      ],
+      "answer": 2,
+      "explanation": "RNA की राइबोस शर्करा के 2'-कार्बन पर अतिरिक्त -OH समूह होता है जो इसे अधिक अभिक्रियाशील और कम स्थिर बनाता है।\nEvery nucleotide in RNA has an additional -OH group at the 2'-position in the ribose sugar."
+    },
+    {
+      "id": "C12BIO-05-024",
+      "q": "निम्नलिखित में से कौन सा न्यूक्लिक अम्ल रासायनिक रूप से कम अभिक्रियाशील और संरचनात्मक रूप से अधिक स्थिर है? / Which nucleic acid is chemically less reactive and structurally more stable as genetic material?",
+      "options": [
+        "RNA / RNA",
+        "दोनों समान / Both equal",
+        "कोई नहीं / None",
+        "DNA / DNA"
+      ],
+      "answer": 3,
+      "explanation": "2'-OH की अनुपस्थिति और यूरैसिल के स्थान पर थायमीन की उपस्थिति DNA को अधिक स्थिर बनाती है।\nDNA is chemically less reactive and structurally more stable due to the absence of 2'-OH and presence of thymine."
+    },
+    {
+      "id": "C12BIO-05-025",
+      "q": "अनावश्यक RNA अणुओं की अपेक्षा DNA आनुवंशिक पदार्थ के संग्रहण हेतु श्रेष्ठ क्यों माना जाता है? / Why is DNA preferred over RNA for long-term storage of genetic information?",
+      "options": [
+        "DNA केवल जीवाणुओं में होता है / DNA is only in bacteria",
+        "RNA में क्षार नहीं होते / RNA lacks bases",
+        "DNA अधिक स्थिर है, जबकि RNA उत्प्रेरक भी होने से अधिक अभिक्रियाशील है / DNA is more stable, whereas RNA is reactive and catalytic",
+        "RNA द्विकुंडलित होता है / RNA is double-stranded"
+      ],
+      "answer": 2,
+      "explanation": "आनुवंशिक जानकारी के संग्रहण हेतु DNA स्थिरता के कारण श्रेष्ठ है, जबकि उसके संचरण हेतु RNA बेहतर है।\nDNA is preferred for storage of genetic information due to stability; RNA is better for transmission."
+    },
+    {
+      "id": "C12BIO-05-026",
+      "q": "फ्रेडरिक ग्रिफिथ (1928) ने रूपांतरण प्रयोग (Transforming Principle) किस जीवाणु पर किया था? / On which bacterium did Frederick Griffith perform his transforming principle experiment in 1928?",
+      "options": [
+        "साल्मोनेला टाइफी / Salmonella typhi",
+        "बैसिलस थुरिंजिएंसिस / Bacillus thuringiensis",
+        "स्ट्रेप्टोकोकस न्यूमोनियाई / Streptococcus pneumoniae",
+        "ई. कोलाई / E. coli"
+      ],
+      "answer": 2,
+      "explanation": "ग्रिफिथ ने निमोनिया उत्पन्न करने वाले स्ट्रेप्टोकोकस न्यूमोनियाई (S और R प्रभेद) पर रूपांतरण प्रयोग किया था।\nFrederick Griffith conducted his transforming principle experiment on Streptococcus pneumoniae (S and R strains)."
+    },
+    {
+      "id": "C12BIO-05-027",
+      "q": "ग्रिफिथ के प्रयोग में चूहों को किस संयोजन के इंजेक्शन लगाने पर उनकी मृत्यु हो गई थी? / In Griffith's experiment, mice died when injected with:",
+      "options": [
+        "ताप-मृत S प्रभेद + जीवित R प्रभेद / Heat-killed S strain + live R strain",
+        "केवल ताप-मृत S प्रभेद / Heat-killed S strain only",
+        "शुद्ध जल / Pure water",
+        "केवल जीवित R प्रभेद / Live R strain only"
+      ],
+      "answer": 0,
+      "explanation": "ताप-मृत S प्रभेद ने जीवित R प्रभेद को घातक S प्रभेद में रूपांतरित कर दिया, जिससे चूहे मर गए।\nHeat-killed S strain bacteria transformed live R strain into virulent S strain, killing the mice."
+    },
+    {
+      "id": "C12BIO-05-028",
+      "q": "ग्रिफिथ के रूपांतरण सिद्धांत की जैव-रासायनिक प्रकृति (DNA) का पता किसने लगाया था? / Who determined the biochemical nature (DNA) of Griffith's transforming principle?",
+      "options": [
+        "एवरी, मैकलियोड और मैकार्टी / Avery, MacLeod and McCarty",
+        "हर्षे और चेज / Hershey and Chase",
+        "जैकब और मोनोड / Jacob and Monod",
+        "वाटसन और क्रिक / Watson and Crick"
+      ],
+      "answer": 0,
+      "explanation": "ओसवाल्ड एवरी, कॉलिन मैकलियोड और मैकलिन मैकार्टी (1933–44) ने सिद्ध किया कि केवल DNase रूपांतरण रोकता है, प्रोटीएज या RNase नहीं।\nAvery, MacLeod, and McCarty proved that DNA alone causes transformation, since DNase (not proteases or RNases) inhibited it."
+    },
+    {
+      "id": "C12BIO-05-029",
+      "q": "यह अंतिम और निर्विवाद प्रमाण कि DNA ही आनुवंशिक पदार्थ है, 1952 में किस प्रयोग से प्राप्त हुआ? / The unequivocal proof that DNA is the genetic material came from the 1952 experiment of:",
+      "options": [
+        "अल्फ्रेड हर्षे और मार्था चेज / Alfred Hershey and Martha Chase",
+        "फ्रेडरिक ग्रिफिथ / Frederick Griffith",
+        "टेलर / Taylor",
+        "मेंडल / Mendel"
+      ],
+      "answer": 0,
+      "explanation": "हर्षे और चेज (1952) ने जीवाणुभोजी (बैक्टीरियोफेज) तथा रेडियोधर्मी $^{32}$P व $^{35}$S का उपयोग कर यह निर्विवाद प्रमाण दिया।\nHershey and Chase (1952) provided unequivocal proof that DNA is the genetic material using bacteriophages."
+    },
+    {
+      "id": "C12BIO-05-030",
+      "q": "हर्षे और चेज के प्रयोग में रेडियोधर्मी फॉस्फोरस ($^{32}$P) और रेडियोधर्मी सल्फर ($^{35}$S) का उपयोग क्रमशः किसे चिह्नित करने हेतु किया गया था? / In the Hershey-Chase experiment, radioactive $^{32}$P and $^{35}$S were used to label respectively:",
+      "options": [
+        "वसा और कार्बोहाइड्रेट / Lipid and carbohydrate",
+        "प्रोटीन और DNA / Protein and DNA",
+        "DNA और प्रोटीन / DNA and protein",
+        "RNA और वसा / RNA and lipid"
+      ],
+      "answer": 2,
+      "explanation": "DNA में फॉस्फोरस होता है (सल्फर नहीं) और प्रोटीन में सल्फर होता है (फॉस्फोरस नहीं); अतः $^{32}$P से DNA और $^{35}$S से प्रोटीन चिह्नित किया गया।\nDNA contains phosphorus but no sulphur, while proteins contain sulphur but no phosphorus."
+    },
+    {
+      "id": "C12BIO-05-031",
+      "q": "हर्षे और चेज के प्रयोग में जीवाणुओं के भीतर कौन सा रेडियोधर्मी तत्व पाया गया था? / After centrifugation in the Hershey-Chase experiment, which radioactive label was found inside the bacteria?",
+      "options": [
+        "$^{32}$P (DNA) / $^{32}$P (DNA)",
+        "$^{35}$S (प्रोटीन) / $^{35}$S (protein)",
+        "दोनों / Both",
+        "कोई नहीं / None"
+      ],
+      "answer": 0,
+      "explanation": "केवल $^{32}$P युक्त जीवाणुभोजी DNA ही जीवाणु कोशिका में प्रविष्ट हुआ, जिससे सिद्ध हुआ कि DNA ही आनुवंशिक पदार्थ है।\nBacteria infected with viruses having radioactive DNA ($^{32}$P) were radioactive, proving DNA enters the host."
+    },
+    {
+      "id": "C12BIO-05-032",
+      "q": "निम्नलिखित में से किस विषाणु में RNA आनुवंशिक पदार्थ के रूप में कार्य करता है? / In which viruses does RNA act as the genetic material?",
+      "options": [
+        "केवल मानव / Humans only",
+        "केवल ई. कोलाई / E. coli only",
+        "केवल मटर / Pea only",
+        "टोबैको मोजेक वायरस (TMV) और QB बैक्टीरियोफेज / Tobacco Mosaic Virus (TMV) and QB bacteriophage"
+      ],
+      "answer": 3,
+      "explanation": "TMV और QB बैक्टीरियोफेज जैसे विषाणुओं में RNA आनुवंशिक पदार्थ होता है।\nViruses such as Tobacco Mosaic Virus (TMV) and QB bacteriophage use RNA as their genetic material."
+    },
+    {
+      "id": "C12BIO-05-033",
+      "q": "रूपांतरण के लिए जिम्मेदार पदार्थ ज्ञात करते समय प्रोटीएज और RNase डालने से रूपांतरण पर क्या प्रभाव पड़ा? / When Avery, MacLeod, and McCarty treated the transforming extract with proteases and RNases:",
+      "options": [
+        "केवल R प्रभेद मर गया / Only R strain died",
+        "रूपांतरण तुरंत रुक गया / Transformation stopped immediately",
+        "जीवाणु उड़ गए / Bacteria vanished",
+        "रूपांतरण प्रभावित नहीं हुआ / Transformation was not affected"
+      ],
+      "answer": 3,
+      "explanation": "प्रोटीएज और RNase ने रूपांतरण नहीं रोका, किंतु DNase ने रोक दिया — जिससे DNA के आनुवंशिक पदार्थ होने की पुष्टि हुई।\nDigestion with proteases and RNases did not affect transformation, whereas DNase inhibited it."
+    },
+    {
+      "id": "C12BIO-05-034",
+      "q": "कौन सा आनुवंशिक पदार्थ अधिक तेजी से उत्परिवर्तित होता है और इसलिए RNA विषाणुओं का जीवनकाल छोटा होता है? / Which genetic material mutates at a faster rate?",
+      "options": [
+        "RNA / RNA",
+        "प्रोटीन / Protein",
+        "स्टार्च / Starch",
+        "DNA / DNA"
+      ],
+      "answer": 0,
+      "explanation": "अस्थिर होने के कारण RNA तेजी से उत्परिवर्तित होता है।\nBeing unstable, RNA mutates at a faster rate than DNA."
+    },
+    {
+      "id": "C12BIO-05-035",
+      "q": "DNA प्रतिकृति (रेप्लिकेशन) अर्ध-संरक्षी (सेमी-कंजरवेटिव) होती है — यह ई. कोलाई में सर्वप्रथम किसने सिद्ध किया था? / Who first proved experimentally in E. coli that DNA replicates semiconservatively?",
+      "options": [
+        "टेलर / Taylor",
+        "मैथ्यू मेसल्सन और फ्रैंकलिन स्टाह्ल / Matthew Meselson and Franklin Stahl",
+        "जैकब और मोनोड / Jacob and Monod",
+        "हर्षे और चेज / Hershey and Chase"
+      ],
+      "answer": 1,
+      "explanation": "1958 में मेसल्सन और स्टाह्ल ने $^{15}$N और $^{14}$N युक्त ई. कोलाई का CsCl घनत्व प्रवणता अपकेंद्रण कर अर्ध-संरक्षी प्रतिकृति सिद्ध की।\nMeselson and Stahl (1958) proved semiconservative DNA replication in E. coli using $^{15}$N and CsCl density gradient centrifugation."
+    },
+    {
+      "id": "C12BIO-05-036",
+      "q": "मेसल्सन और स्टाह्ल ने DNA के भारी और हल्के अणुओं को अलग करने के लिए किस घनत्व प्रवणता का उपयोग किया था? / Which density gradient centrifugation medium did Meselson and Stahl use?",
+      "options": [
+        "ग्लूकोज / Glucose",
+        "सीजियम क्लोराइड (CsCl) / Caesium chloride (CsCl)",
+        "सोडियम क्लोराइड (NaCl) / Sodium chloride (NaCl)",
+        "पोटैशियम क्लोराइड (KCl) / Potassium chloride (KCl)"
+      ],
+      "answer": 1,
+      "explanation": "भारी $^{15}$N-DNA को हल्के $^{14}$N-DNA से पृथक करने हेतु सीजियम क्लोराइड (CsCl) घनत्व प्रवणता अपकेंद्रण का प्रयोग किया गया।\nHeavy $^{15}$N DNA was separated from normal $^{14}$N DNA using CsCl density gradient centrifugation."
+    },
+    {
+      "id": "C12BIO-05-037",
+      "q": "ई. कोलाई में एक पीढ़ी (20 मिनट) के बाद $^{15}$N से $^{14}$N माध्यम में स्थानांतरित करने पर DNA की कैसी पट्टी मिली? / After one generation (20 minutes) in $^{14}$N medium, Meselson and Stahl observed:",
+      "options": [
+        "केवल भारी पट्टी / Heavy band only",
+        "केवल हल्की पट्टी / Light band only",
+        "संकर (मध्यवर्ती) घनत्व की एक पट्टी / Hybrid or intermediate density band",
+        "कोई पट्टी नहीं / No band"
+      ],
+      "answer": 2,
+      "explanation": "पहली पीढ़ी (20 मिनट) के बाद सभी DNA अणु संकर ($^{15}$N/$^{14}$N) मध्यवर्ती घनत्व के पाए गए।\nAfter one generation (20 minutes), DNA had an intermediate hybrid density ($^{15}$N/$^{14}$N)."
+    },
+    {
+      "id": "C12BIO-05-038",
+      "q": "दूसरी पीढ़ी (40 मिनट) में मेसल्सन और स्टाह्ल के प्रयोग में संकर DNA और हल्के DNA का अनुपात क्या मिला था? / After two generations (40 minutes) in $^{14}$N medium, what ratio of hybrid to light DNA was observed?",
+      "options": [
+        "100% हल्का / 100% light",
+        "3 : 1 / 3 : 1",
+        "1 : 1 (50% संकर और 50% हल्का) / 1 : 1 (equal amounts of hybrid and light)",
+        "1 : 3 / 1 : 3"
+      ],
+      "answer": 2,
+      "explanation": "40 मिनट के बाद 50% संकर और 50% हल्का DNA प्राप्त हुआ।\nAfter 40 minutes, equal amounts of hybrid DNA and light DNA (1:1) were observed."
+    },
+    {
+      "id": "C12BIO-05-039",
+      "q": "यूकेरियोट्स में अर्ध-संरक्षी DNA प्रतिकृति को रेडियोधर्मी थाइमिडीन द्वारा विसिया फाबा (Vicia faba) में किसने सिद्ध किया था? / Who proved semiconservative DNA replication in chromosomes of Vicia faba (faba beans) using radioactive thymidine?",
+      "options": [
+        "वाटसन और क्रिक / Watson and Crick",
+        "मेसल्सन और स्टाह्ल / Meselson and Stahl",
+        "टेलर और उनके सहयोगी (1958) / Taylor and colleagues (1958)",
+        "ग्रिफिथ / Griffith"
+      ],
+      "answer": 2,
+      "explanation": "टेलर व सहयोगियों ने 1958 में विसिया फाबा पर रेडियोधर्मी थाइमिडीन के प्रयोग से गुणसूत्रों में अर्ध-संरक्षी प्रतिकृति सिद्ध की।\nTaylor and colleagues (1958) proved semiconservative replication in Vicia faba using radioactive thymidine."
+    },
+    {
+      "id": "C12BIO-05-040",
+      "q": "DNA प्रतिकृति का मुख्य एंजाइम कौन सा है जो नए रज्जुक का बहुलकीकरण केवल 5'→3' दिशा में करता है? / Which main enzyme catalyses DNA polymerisation only in the 5'→3' direction?",
+      "options": [
+        "RNA पॉलीमरेज / RNA polymerase",
+        "हेलीकेज / Helicase",
+        "DNA-निर्भर DNA पॉलीमरेज / DNA-dependent DNA polymerase",
+        "DNA लाइगेज / DNA ligase"
+      ],
+      "answer": 2,
+      "explanation": "DNA-निर्भर DNA पॉलीमरेज केवल 5'→3' दिशा में बहुलकीकरण करता है।\nDNA-dependent DNA polymerase catalyses polymerisation strictly in the 5'→3' direction."
+    },
+    {
+      "id": "C12BIO-05-041",
+      "q": "प्रतिकृति द्विशाख (रेप्लिकेशन फोर्क) में असतत रूप से संश्लेषित होने वाले DNA खंडों को आपस में कौन सा एंजाइम जोड़ता है? / Which enzyme joins the discontinuously synthesised DNA fragments (Okazaki fragments)?",
+      "options": [
+        "प्राइमेज / Primase",
+        "DNA लाइगेज / DNA ligase",
+        "RNase / RNase",
+        "DNA पॉलीमरेज / DNA polymerase"
+      ],
+      "answer": 1,
+      "explanation": "असतत खंडों (ओकाजाकी खंडों) को बाद में DNA लाइगेज एंजाइम द्वारा जोड़ा जाता है।\nDiscontinuously synthesised DNA fragments are joined together by the enzyme DNA ligase."
+    },
+    {
+      "id": "C12BIO-05-042",
+      "q": "DNA प्रतिकृति के लिए प्रतिकृति की उत्पत्ति वाला विशिष्ट स्थल क्या कहलाता है? / The definite region in DNA where replication originates is called:",
+      "options": [
+        "ऑपरेटर / Operator",
+        "प्रतिकृति उद्भव स्थल (Ori) / Origin of replication (ori)",
+        "प्रमोटर / Promoter",
+        "टर्मिनेटर / Terminator"
+      ],
+      "answer": 1,
+      "explanation": "DNA में प्रतिकृति जिस निश्चित बिंदु से प्रारंभ होती है उसे प्रतिकृति का उद्भव (Ori) कहते हैं।\nDNA replication starts at a specific site termed the origin of replication (ori)."
+    },
+    {
+      "id": "C12BIO-05-043",
+      "q": "DNA प्रतिकृति के समय डीऑक्सीराइबोन्यूक्लियोसाइड ट्राइफॉस्फेट (dNTPs) कौन से दोहरे कार्य करते हैं? / What dual role do deoxyribonucleoside triphosphates (dNTPs) play during DNA replication?",
+      "options": [
+        "क्रियाधार (सब्सट्रेट) के रूप में कार्य और बहुलकीकरण हेतु ऊर्जा प्रदान करना / Acting as substrates and providing energy for polymerisation",
+        "एंजाइम नष्ट करना / Destroying enzymes",
+        "केवल प्रोटीन बनाना / Only forming protein",
+        "केवल DNA काटना / Only cutting DNA"
+      ],
+      "answer": 0,
+      "explanation": "dNTPs क्रियाधार भी हैं और दो अंतिम फॉस्फेट बंध टूटने से बहुलकीकरण हेतु ऊर्जा भी देते हैं।\ndNTPs serve both as substrates and as energy providers for DNA polymerisation."
+    },
+    {
+      "id": "C12BIO-05-044",
+      "q": "प्रतिकृति द्विशाख में किस टेम्पलेट रज्जुक पर DNA का संश्लेषण सतत (continuous) और किस पर असतत (discontinuous) होता है? / On which template strand is DNA synthesis continuous and discontinuous respectively?",
+      "options": [
+        "5'→3' पर सतत और 3'→5' पर असतत / Continuous on 5'→3' and discontinuous on 3'→3'",
+        "दोनों पर असतत / Discontinuous on both",
+        "3'→5' पर सतत और 5'→3' पर असतत / Continuous on 3'→5' and discontinuous on 5'→3'",
+        "दोनों पर सतत / Continuous on both"
+      ],
+      "answer": 2,
+      "explanation": "DNA पॉलीमरेज केवल 5'→3' दिशा में कार्य करता है; अतः 3'→5' टेम्पलेट पर संश्लेषण सतत और 5'→3' टेम्पलेट पर असतत होता है।\nReplication is continuous on the 3'→5' template and discontinuous on the 5'→3' template."
+    },
+    {
+      "id": "C12BIO-05-045",
+      "q": "प्रोकैरियोट्स (जैसे ई. कोलाई) में DNA प्रतिकृति के दौरान औसतन कितने क्षार युग्म प्रति सेकंड जुड़ते हैं? / What is the approximate rate of DNA polymerisation by E. coli DNA polymerase?",
+      "options": [
+        "लगभग 2000 bp प्रति सेकंड / About 2000 bp per second",
+        "लगभग 200,000 bp प्रति सेकंड / About 200,000 bp per second",
+        "लगभग 2 bp प्रति सेकंड / About 2 bp per second",
+        "लगभग 20 bp प्रति सेकंड / About 20 bp per second"
+      ],
+      "answer": 0,
+      "explanation": "ई. कोलाई में 4.6×10^6 bp की प्रतिकृति लगभग 18 मिनट में होती है, अर्थात औसत दर ~2000 bp प्रति सेकंड होती है।\nThe average rate of polymerisation in E. coli has to be approximately 2000 bp per second."
+    },
+    {
+      "id": "C12BIO-05-046",
+      "q": "DNA के एक रज्जुक से आनुवंशिक सूचना का RNA में प्रतिलिपिकरण क्या कहलाता है? / The process of copying genetic information from one strand of DNA into RNA is called:",
+      "options": [
+        "स्थानांतरण (ट्रांसलेशन) / Translation",
+        "प्रतिकृति (रेप्लिकेशन) / Replication",
+        "अनुलेखन (ट्रांसक्रिप्शन) / Transcription",
+        "पुनर्योजन / Recombination"
+      ],
+      "answer": 2,
+      "explanation": "DNA के एक रज्जुक से RNA के निर्माण की प्रक्रिया अनुलेखन (ट्रांसक्रिप्शन) कहलाती है।\nTranscription is the process of copying genetic information from one strand of DNA into RNA."
+    },
+    {
+      "id": "C12BIO-05-047",
+      "q": "एक अनुलेखन इकाई (ट्रांसक्रिप्शन यूनिट) के तीन मुख्य क्षेत्र कौन से हैं? / What are the three regions of a transcription unit in DNA?",
+      "options": [
+        "ऑपरेटर, रिप्रेसर और इंट्रॉन / Operator, repressor and intron",
+        "Ori, क्लोनिंग स्थल और वर्णयोग्य चिह्नक / Ori, cloning site and selectable marker",
+        "कोडॉन, एंटीकोडॉन और राइबोसोम / Codon, anticodon and ribosome",
+        "उन्नायक (प्रमोटर), संरचनात्मक जीन और समापक (टर्मिनेटर) / Promoter, structural gene and terminator"
+      ],
+      "answer": 3,
+      "explanation": "एक अनुलेखन इकाई में प्रमोटर, संरचनात्मक जीन और टर्मिनेटर तीनों क्षेत्र होते हैं।\nA transcription unit consists of three regions: a promoter, the structural gene, and a terminator."
+    },
+    {
+      "id": "C12BIO-05-048",
+      "q": "अनुलेखन में जिस DNA रज्जुक की ध्रुवता 3'→5' होती है और जो RNA बनाने हेतु साँचे का कार्य करता है, उसे क्या कहते हैं? / The DNA strand with 3'→5' polarity that acts as a template during transcription is called:",
+      "options": [
+        "कोडिंग रज्जुक / Coding strand",
+        "अग्रणी रज्जुक / Leading strand",
+        "विलंबित रज्जुक / Lagging strand",
+        "टेम्पलेट रज्जुक / Template strand"
+      ],
+      "answer": 3,
+      "explanation": "3'→5' ध्रुवता वाला रज्जुक टेम्पलेट रज्जुक कहलाता है, जबकि 5'→3' वाला कोडिंग रज्जुक कहलाता है।\nThe 3'→5' strand acts as the template strand, and the 5'→3' strand is termed the coding strand."
+    },
+    {
+      "id": "C12BIO-05-049",
+      "q": "जीवाणुओं में कौन से कारक RNA पॉलीमरेज से जुड़कर क्रमशः अनुलेखन के प्रारंभन (initiation) और समापन (termination) में सहायता करते हैं? / In bacteria, which factors transiently associate with RNA polymerase to initiate and terminate transcription respectively?",
+      "options": [
+        "अल्फा और बीटा कारक / Alpha and Beta factors",
+        "सिग्मा (σ) कारक और रो (ρ) कारक / Sigma (σ) factor and Rho (ρ) factor",
+        "H1 और H2 / H1 and H2",
+        "रो (ρ) कारक और सिग्मा (σ) कारक / Rho (ρ) factor and Sigma (σ) factor"
+      ],
+      "answer": 1,
+      "explanation": "सिग्मा (σ) कारक अनुलेखन प्रारंभ करता है और रो (ρ) कारक इसका समापन कराता है।\nSigma factor initiates transcription and Rho factor terminates it in prokaryotes."
+    },
+    {
+      "id": "C12BIO-05-050",
+      "q": "यूकैरियोट्स में केंद्रक के भीतर पाई जाने वाली कौन सी RNA पॉलीमरेज hnRNA (mRNA का पूर्ववर्ती) का अनुलेखन करती है? / In eukaryotes, which RNA polymerase transcribes hnRNA (precursor of mRNA)?",
+      "options": [
+        "RNA पॉलीमरेज II / RNA polymerase II",
+        "RNA पॉलीमरेज III / RNA polymerase III",
+        "DNA पॉलीमरेज / DNA polymerase",
+        "RNA पॉलीमरेज I / RNA polymerase I"
+      ],
+      "answer": 0,
+      "explanation": "RNA पॉलीमरेज I rRNAs (28S, 18S, 5.8S), पॉलीमरेज II hnRNA, और पॉलीमरेज III tRNA, 5srRNA व snRNAs का अनुलेखन करती है।\nRNA polymerase II transcribes the precursor of mRNA (hnRNA) in eukaryotes."
+    },
+    {
+      "id": "C12BIO-05-051",
+      "q": "यूकैरियोट्स में tRNA, 5srRNA और snRNAs के अनुलेखन के लिए कौन सा एंजाइम उत्तरदायी है? / Which enzyme transcribes tRNA, 5srRNA, and snRNAs in eukaryotes?",
+      "options": [
+        "RNA पॉलीमरेज III / RNA polymerase III",
+        "रिवर्स ट्रांसक्रिपटेज / Reverse transcriptase",
+        "RNA पॉलीमरेज I / RNA polymerase I",
+        "RNA पॉलीमरेज II / RNA polymerase II"
+      ],
+      "answer": 0,
+      "explanation": "RNA पॉलीमरेज III tRNA, 5srRNA और snRNAs का अनुलेखन करता है।\nRNA polymerase III is responsible for transcription of tRNA, 5srRNA, and snRNAs."
+    },
+    {
+      "id": "C12BIO-05-052",
+      "q": "यूकैरियोट्स में RNA पॉलीमरेज I किसका अनुलेखन करती है? / RNA polymerase I transcribes which RNAs in eukaryotes?",
+      "options": [
+        "DNA / DNA",
+        "rRNAs (28S, 18S और 5.8S) / rRNAs (28S, 18S and 5.8S)",
+        "tRNA / tRNA",
+        "hnRNA / hnRNA"
+      ],
+      "answer": 1,
+      "explanation": "RNA पॉलीमरेज I राइबोसोमल RNA (28S, 18S और 5.8S) का अनुलेखन करती है।\nRNA polymerase I transcribes rRNAs (28S, 18S, and 5.8S)."
+    },
+    {
+      "id": "C12BIO-05-053",
+      "q": "यूकैरियोटिक hnRNA से अव्यक्तेक (इंट्रॉन) को हटाकर व्यक्तेक (एक्सॉन) को जोड़ने की प्रक्रिया क्या कहलाती है? / Removal of introns and joining of exons in a defined order in hnRNA is called:",
+      "options": [
+        "स्थानांतरण / Translation",
+        "पुच्छन (टेलिंग) / Tailing",
+        "संबंधन (स्प्लाइसिंग) / Splicing",
+        "आच्छादन (कैपिंग) / Capping"
+      ],
+      "answer": 2,
+      "explanation": "स्प्लाइसिंग द्वारा गैर-कोडिंग इंट्रॉन हटाए जाते हैं और कोडिंग एक्सॉन आपस में जोड़े जाते हैं।\nSplicing removes introns and joins exons in a defined order to form mature mRNA."
+    },
+    {
+      "id": "C12BIO-05-054",
+      "q": "आच्छादन (कैपिंग) में hnRNA के 5'-सिरे पर कौन सा असामान्य न्यूक्लियोटाइड जोड़ा जाता है? / Which unusual nucleotide is added to the 5'-end of hnRNA during capping?",
+      "options": [
+        "मेथिल ग्वानोसिन ट्राइफॉस्फेट / Methyl guanosine triphosphate",
+        "पॉली-एडेनाइलेट / Poly-adenylate",
+        "साइटिडीन / Cytidine",
+        "थायमिडीन / Thymidine"
+      ],
+      "answer": 0,
+      "explanation": "कैपिंग में 5'-सिरे पर मेथिल ग्वानोसिन ट्राइफॉस्फेट (mGppp) जोड़ा जाता है।\nIn capping, an unusual nucleotide (methyl guanosine triphosphate) is added to the 5'-end of hnRNA."
+    },
+    {
+      "id": "C12BIO-05-055",
+      "q": "पुच्छन (टेलिंग) में hnRNA के 3'-सिरे पर कितने एडेनाइलेट अवशेष स्वतंत्र रूप से जोड़े जाते हैं? / In tailing, approximately how many adenylate residues are added at the 3'-end of hnRNA?",
+      "options": [
+        "10–20 / 10–20",
+        "2000–3000 / 2000–3000",
+        "5–10 / 5–10",
+        "200–300 / 200–300"
+      ],
+      "answer": 3,
+      "explanation": "टेलिंग के दौरान 3'-सिरे पर 200–300 एडेनाइलेट अवशेष टेम्पलेट-स्वतंत्र रूप से जोड़े जाते हैं।\nIn tailing, 200–300 adenylate residues are added at the 3'-end in a template-independent manner."
+    },
+    {
+      "id": "C12BIO-05-056",
+      "q": "प्रोकैरियोट्स में संरचनात्मक जीन प्रायः किस प्रकार के होते हैं? / Structural genes in prokaryotes (bacteria) are mostly:",
+      "options": [
+        "इंट्रॉनयुक्त / Split genes with introns",
+        "बहुसिस्ट्रॉनी (पॉलिसिस्ट्रॉनिक) / Polycistronic",
+        "निष्क्रिय / Inactive",
+        "एकलसिस्ट्रॉनी (मोनोसिस्ट्रॉनिक) / Monocistronic"
+      ],
+      "answer": 1,
+      "explanation": "जीवाणुओं में एक ही प्रमोटर के अधीन अनेक संरचनात्मक जीन होते हैं, अतः इन्हें पॉलिसिस्ट्रॉनिक कहते हैं।\nStructural genes in prokaryotes are usually polycistronic."
+    },
+    {
+      "id": "C12BIO-05-057",
+      "q": "यूकैरियोट्स में विभाजित जीन (स्प्लिट जीन) के कौन से खंड परिपक्व mRNA में उपस्थित रहते हैं? / Which sequences of eukaryotic split genes appear in mature/processed RNA?",
+      "options": [
+        "अव्यक्तेक (इंट्रॉन) / Introns",
+        "कोई नहीं / None",
+        "दोनों / Both",
+        "व्यक्तेक (एक्सॉन) / Exons"
+      ],
+      "answer": 3,
+      "explanation": "एक्सॉन कोडिंग अनुक्रम हैं जो परिपक्व mRNA में रहते हैं, जबकि इंट्रॉन स्प्लाइसिंग से हटा दिए जाते हैं।\nExons are the coding sequences that appear in mature RNA, while introns are spliced out."
+    },
+    {
+      "id": "C12BIO-05-058",
+      "q": "यदि DNA के कोडिंग रज्जुक का अनुक्रम 5'-ATGCATGC-3' हो, तो बनने वाले RNA का अनुक्रम क्या होगा? / If the sequence of the coding strand is 5'-ATGCATGC-3', what is the sequence of the transcribed RNA?",
+      "options": [
+        "5'-TACGTACG-3' / 5'-TACGTACG-3'",
+        "5'-AUGCAUGC-3' / 5'-AUGCAUGC-3'",
+        "5'-UACGUACG-3' / 5'-UACGUACG-3'",
+        "3'-AUGCAUGC-5' / 3'-AUGCAUGC-5'"
+      ],
+      "answer": 1,
+      "explanation": "RNA का अनुक्रम कोडिंग रज्जुक के समान ही होता है, केवल थायमीन (T) के स्थान पर यूरैसिल (U) आ जाता है।\nThe transcribed RNA has the same sequence as the coding strand, except with Uracil (U) replacing Thymine (T)."
+    },
+    {
+      "id": "C12BIO-05-059",
+      "q": "प्रोकैरियोट्स में अनुलेखन और स्थानांतरण (ट्रांसलेशन) एक ही कक्ष में साथ-साथ क्यों हो सकते हैं? / Why can transcription and translation be coupled in bacteria?",
+      "options": [
+        "क्योंकि ATP नहीं बनता / Because ATP is absent",
+        "क्योंकि राइबोसोम नहीं होते / Because bacteria lack ribosomes",
+        "क्योंकि DNA नहीं होता / Because bacteria lack DNA",
+        "क्योंकि केंद्रकीय झिल्ली नहीं होती और mRNA को संसाधन की आवश्यकता नहीं होती / Because there is no separation of cytosol and nucleus, and mRNA needs no processing"
+      ],
+      "answer": 3,
+      "explanation": "जीवाणुओं में mRNA सक्रिय रूप में बनता है और केंद्रक-कोशिकाद्रव्य अलग न होने से अनुलेखन के तुरंत बाद ही अनुवाद शुरू हो जाता है।\nIn bacteria, mRNA does not require processing and there is no nuclear membrane separating transcription from translation."
+    },
+    {
+      "id": "C12BIO-05-060",
+      "q": "प्रोकैरियोट्स में मुख्यतः कितने प्रकार के RNA पाए जाते हैं? / How many major types of RNA are present in bacteria?",
+      "options": [
+        "दो / Two",
+        "एक / One",
+        "तीन (mRNA, tRNA, rRNA) / Three (mRNA, tRNA, rRNA)",
+        "पाँच / Five"
+      ],
+      "answer": 2,
+      "explanation": "जीवाणुओं में सभी प्रोटीन संश्लेषण के लिए तीन प्रकार के RNA आवश्यक हैं: mRNA, tRNA और rRNA।\nThere are three major types of RNAs in bacteria: mRNA, tRNA, and rRNA."
+    },
+    {
+      "id": "C12BIO-05-061",
+      "q": "आनुवंशिक कूट (जेनेटिक कोड) में कुल कितने कोडॉन होते हैं और उनमें से कितने अमीनो अम्लों को कोडित करते हैं? / How many total codons exist in the genetic code, and how many code for amino acids?",
+      "options": [
+        "64 कुल और 64 अमीनो अम्लों के लिए / 64 total and 64 coding",
+        "20 कुल और 20 अमीनो अम्लों के लिए / 20 total and 20 coding",
+        "61 कुल और 3 समापक / 61 total and 3 stop",
+        "64 कुल और 61 अमीनो अम्लों के लिए / 64 total and 61 coding for amino acids"
+      ],
+      "answer": 3,
+      "explanation": "कुल 64 त्रिक कोडॉन होते हैं जिनमें से 61 अमीनो अम्लों को कोडित करते हैं और 3 समापक (स्टॉप) कोडॉन होते हैं।\nOut of 64 codons, 61 code for amino acids and 3 function as stop codons."
+    },
+    {
+      "id": "C12BIO-05-062",
+      "q": "निम्नलिखित में से कौन सा प्रारंभन कोडॉन (Initiation codon) है? / Which of the following is the initiation codon?",
+      "options": [
+        "UAA / UAA",
+        "UAG / UAG",
+        "UGA / UGA",
+        "AUG / AUG"
+      ],
+      "answer": 3,
+      "explanation": "AUG प्रारंभन कोडॉन है जो मेथियोनीन अमीनो अम्ल को भी कोडित करता है (दोहरा कार्य)।\nAUG acts as the initiator codon and also codes for methionine (dual function)."
+    },
+    {
+      "id": "C12BIO-05-063",
+      "q": "निम्नलिखित में से कौन से तीन समापक (स्टॉप/नॉनसेंस) कोडॉन हैं? / Which three codons act as stop (termination) codons?",
+      "options": [
+        "GUG, UAG और AUG / GUG, UAG and AUG",
+        "UUU, CCC और GGG / UUU, CCC and GGG",
+        "UAA, UAG और UGA / UAA, UAG and UGA",
+        "AUG, UAA और UGG / AUG, UAA and UGG"
+      ],
+      "answer": 2,
+      "explanation": "UAA, UAG और UGA किसी भी अमीनो अम्ल को कोडित नहीं करते अतः समापक कोडॉन कहलाते हैं।\nUAA, UAG, and UGA do not code for any amino acid and function as stop codons."
+    },
+    {
+      "id": "C12BIO-05-064",
+      "q": "आनुवंशिक कूट की उस विशेषता को क्या कहते हैं जिसमें एक ही अमीनो अम्ल को एक से अधिक कोडॉन द्वारा कोडित किया जाता है? / The feature of the genetic code where some amino acids are coded by more than one codon is called:",
+      "options": [
+        "अपह्रासित (डिजेनरेट) / Degenerate",
+        "असंदिग्ध (अनएम्बिगुअस) / Unambiguous",
+        "विरामयुक्त / Punctuated",
+        "सार्वभौमिक / Universal"
+      ],
+      "answer": 0,
+      "explanation": "कुछ अमीनो अम्ल एक से अधिक कोडॉन द्वारा कोडित होते हैं; अतः आनुवंशिक कूट अपह्रासित (डिजेनरेट) होता है।\nSome amino acids are coded by more than one codon, making the genetic code degenerate."
+    },
+    {
+      "id": "C12BIO-05-065",
+      "q": "यह प्रस्ताव किस भौतिक विज्ञानी ने दिया था कि 20 अमीनो अम्लों को कोडित करने हेतु कोडॉन तीन न्यूक्लियोटाइड (त्रिक) का होना चाहिए? / Which physicist suggested that the genetic code should be made up of three nucleotides (triplet)?",
+      "options": [
+        "सेवेरो ओकोआ / Severo Ochoa",
+        "जॉर्ज गैमो / George Gamow",
+        "हरगोबिंद खुराना / Har Gobind Khorana",
+        "मार्शल नीरेनबर्ग / Marshall Nirenberg"
+      ],
+      "answer": 1,
+      "explanation": "जॉर्ज गैमो ने तर्क दिया कि 4 क्षारों से 20 अमीनो अम्ल कोड करने हेतु $4^3 = 64$ त्रिक संयोजन आवश्यक हैं।\nGeorge Gamow argued that a triplet code ($4^3 = 64$ codons) is necessary to code for 20 amino acids."
+    },
+    {
+      "id": "C12BIO-05-066",
+      "q": "RNA को टेम्पलेट-स्वतंत्र रूप से निश्चित अनुक्रम में बहुलकीकृत करने वाला एंजाइम 'पॉलीन्यूक्लियोटाइड फॉस्फोराइलेज' क्या कहलाता है? / The enzyme polynucleotide phosphorylase used for template-independent RNA synthesis is known as:",
+      "options": [
+        "रिवर्स ट्रांसक्रिपटेज / Reverse transcriptase",
+        "कॉर्नबर्ग एंजाइम / Kornberg enzyme",
+        "सेवेरो ओकोआ एंजाइम / Severo Ochoa enzyme",
+        "टैक पॉलीमरेज / Taq polymerase"
+      ],
+      "answer": 2,
+      "explanation": "सेवेरो ओकोआ एंजाइम (पॉलीन्यूक्लियोटाइड फॉस्फोराइलेज) ने बिना टेम्पलेट के RNA बनाने में मदद की।\nSevero Ochoa enzyme (polynucleotide phosphorylase) polymerises RNA with defined sequences in a template-independent manner."
+    },
+    {
+      "id": "C12BIO-05-067",
+      "q": "किस RNA अणु को 'अनुकूलक अणु' (Adapter molecule) कहा जाता है? / Which RNA molecule is known as the 'adapter molecule'?",
+      "options": [
+        "rRNA / rRNA",
+        "hnRNA / hnRNA",
+        "tRNA / tRNA",
+        "mRNA / mRNA"
+      ],
+      "answer": 2,
+      "explanation": "tRNA एक ओर mRNA के कोडॉन को पढ़ता है और दूसरी ओर विशिष्ट अमीनो अम्ल से जुड़ता है, अतः इसे अनुकूलक अणु कहते हैं।\ntRNA acts as an adapter molecule that reads the genetic code and binds specific amino acids."
+    },
+    {
+      "id": "C12BIO-05-068",
+      "q": "tRNA की द्वितीयक संरचना सामान्यतः किसके जैसी दिखाई देती है? / The secondary structure of tRNA looks like a:",
+      "options": [
+        "द्विकुंडलिनी / Double helix",
+        "उल्टा L / Inverted L",
+        "क्लोवर-लीफ (तिपतिया पत्ती) / Clover-leaf",
+        "वलय / Ring"
+      ],
+      "answer": 2,
+      "explanation": "tRNA की द्वितीयक संरचना क्लोवर-लीफ जैसी होती है, जबकि त्रिविमीय (वास्तविक) संरचना उल्टे 'L' जैसी होती है।\nThe secondary structure of tRNA looks like a clover-leaf, while its compact 3D structure looks like an inverted L."
+    },
+    {
+      "id": "C12BIO-05-069",
+      "q": "जीवाणुओं में पेप्टाइड बंध निर्माण को उत्प्रेरित करने वाला राइबोजाइम कौन सा rRNA है? / Which rRNA acts as a catalyst (ribozyme) for peptide bond formation in bacteria?",
+      "options": [
+        "16S rRNA / 16S rRNA",
+        "5S rRNA / 5S rRNA",
+        "23S rRNA / 23S rRNA",
+        "18S rRNA / 18S rRNA"
+      ],
+      "answer": 2,
+      "explanation": "जीवाणुओं में 23S rRNA एक राइबोजाइम की तरह कार्य कर पेप्टाइड बंध निर्माण को उत्प्रेरित करता है।\nIn bacteria, 23S rRNA acts as a ribozyme catalysing peptide bond formation."
+    },
+    {
+      "id": "C12BIO-05-070",
+      "q": "mRNA पर प्रारंभन कोडॉन से पहले और समापक कोडॉन के बाद के अननुवादित क्षेत्र क्या कहलाते हैं? / Additional sequences on mRNA that are not translated are called:",
+      "options": [
+        "अननुवादित क्षेत्र (UTRs) / Untranslated regions (UTRs)",
+        "इंट्रॉन / Introns",
+        "एक्सॉन / Exons",
+        "ऑपरेटर / Operators"
+      ],
+      "answer": 0,
+      "explanation": "UTRs 5'-सिरे (प्रारंभन कोडॉन से पहले) और 3'-सिरे (समापक कोडॉन के बाद) पर होते हैं जो कुशल अनुवाद हेतु आवश्यक हैं।\nUntranslated regions (UTRs) at both 5' and 3' ends are required for an efficient translation process."
+    },
+    {
+      "id": "C12BIO-05-071",
+      "q": "अनुवाद (ट्रांसलेशन) के दौरान अमीनो अम्लों को ATP की उपस्थिति में सक्रिय कर उनके संज्ञाती tRNA से जोड़ने की प्रक्रिया क्या कहलाती है? / Charging of tRNA (linking an amino acid to its cognate tRNA using ATP) is called:",
+      "options": [
+        "कैपिंग / Capping",
+        "अमीनोएसाइलेशन (tRNA आवेशन) / Aminoacylation of tRNA",
+        "टेलिंग / Tailing",
+        "स्प्लाइसिंग / Splicing"
+      ],
+      "answer": 1,
+      "explanation": "ATP की उपस्थिति में अमीनो अम्ल का सक्रिय होकर tRNA से जुड़ना अमीनोएसाइलेशन कहलाता है।\nAminoacylation of tRNA activates amino acids in the presence of ATP and links them to their cognate tRNAs."
+    },
+    {
+      "id": "C12BIO-05-072",
+      "q": "निम्नलिखित में से कौन सा कथन आनुवंशिक कूट के बारे में गलत है? / Which statement about the genetic code is FALSE?",
+      "options": [
+        "यह संदिग्ध (एम्बिगुअस) होता है / It is ambiguous",
+        "यह त्रिक (ट्रिप्लेट) होता है / It is a triplet",
+        "यह लगभग सार्वभौमिक होता है / It is nearly universal",
+        "यह अपह्रासित (डिजेनरेट) होता है / It is degenerate"
+      ],
+      "answer": 0,
+      "explanation": "आनुवंशिक कूट असंदिग्ध (विशिष्ट) होता है — एक कोडॉन केवल एक ही अमीनो अम्ल को कोडित करता है।\nThe genetic code is unambiguous and specific, not ambiguous."
+    },
+    {
+      "id": "C12BIO-05-073",
+      "q": "यदि mRNA पर कोई समापक कोडॉन (जैसे UAA) पहुँचता है, तो राइबोसोम से कौन सा कारक जुड़कर अनुवाद समाप्त करता है? / At the end of translation, what binds to the stop codon to terminate translation?",
+      "options": [
+        "सिग्मा कारक / Sigma factor",
+        "DNA लाइगेज / DNA ligase",
+        "विमोचन कारक (रिलीज फैक्टर) / Release factor",
+        "इनिशिएटर tRNA / Initiator tRNA"
+      ],
+      "answer": 2,
+      "explanation": "समापक कोडॉन पर कोई tRNA नहीं आता; रिलीज फैक्टर जुड़कर पॉलीपेप्टाइड श्रृंखला को मुक्त कर देता है।\nA release factor binds to the stop codon, terminating translation and releasing the complete polypeptide."
+    },
+    {
+      "id": "C12BIO-05-074",
+      "q": "अमीनो अम्ल मेथियोनीन और ट्रिप्टोफैन के लिए क्रमशः कितने कोडॉन होते हैं? / How many codons code for methionine and tryptophan respectively?",
+      "options": [
+        "एक और एक (AUG व UGG) / One each (AUG and UGG)",
+        "चार और चार / Four each",
+        "छह और छह / Six each",
+        "दो और दो / Two each"
+      ],
+      "answer": 0,
+      "explanation": "मेथियोनीन (AUG) और ट्रिप्टोफैन (UGG) केवल एक-एक कोडॉन द्वारा कोडित होते हैं।\nMethionine (AUG) and tryptophan (UGG) are each coded by only a single codon."
+    },
+    {
+      "id": "C12BIO-05-075",
+      "q": "अनुवाद (प्रोटीन संश्लेषण) किस कोशिकीय अंगक पर संपन्न होता है? / Which cellular factory is responsible for synthesising proteins (translation)?",
+      "options": [
+        "राइबोसोम / Ribosome",
+        "हरितलवक झिल्ली / Chloroplast envelope",
+        "गॉल्जीकाय / Golgi body",
+        "लाइसोसोम / Lysosome"
+      ],
+      "answer": 0,
+      "explanation": "राइबोसोम प्रोटीन संश्लेषण का कोशिकीय कारखाना है।\nThe ribosome is the cellular factory responsible for synthesising proteins."
+    },
+    {
+      "id": "C12BIO-05-076",
+      "q": "आनुवंशिक कूट को 'कॉमाहीन' (अविराम) क्यों कहा जाता है? / The genetic code is read in mRNA in a contiguous fashion without:",
+      "options": [
+        "शर्करा के / Sugar",
+        "पेप्टाइड बंधों के / Peptide bonds",
+        "नाइट्रोजनी क्षारों के / Nitrogenous bases",
+        "किसी विराम चिह्न (पंक्चुएशन) के / Any punctuations"
+      ],
+      "answer": 3,
+      "explanation": "mRNA पर कोडॉन लगातार बिना किसी विराम चिह्न के पढ़े जाते हैं।\nThe codon is read in mRNA in a contiguous fashion with no punctuations."
+    },
+    {
+      "id": "C12BIO-05-077",
+      "q": "प्रथम ज्ञात कोडॉन 'UUU' किस अमीनो अम्ल को कोडित करता है? / Which amino acid is coded by the codon UUU?",
+      "options": [
+        "फिनाइलएलानीन / Phenylalanine",
+        "मेथियोनीन / Methionine",
+        "वैलीन / Valine",
+        "ग्लूटामिक अम्ल / Glutamic acid"
+      ],
+      "answer": 0,
+      "explanation": "UUU का दोहरा कार्य नहीं है; यह फिनाइलएलानीन (Phe) को कोडित करता है।\nUUU codes for the amino acid phenylalanine."
+    },
+    {
+      "id": "C12BIO-05-078",
+      "q": "राइबोसोम किसकी बनी एक संरचना होती है? / A ribosome consists of:",
+      "options": [
+        "संरचनात्मक RNA और लगभग 80 विभिन्न प्रोटीन / Structural RNAs and about 80 different proteins",
+        "केवल कार्बोहाइड्रेट / Only carbohydrates",
+        "केवल वसा / Only lipids",
+        "केवल DNA / Only DNA"
+      ],
+      "answer": 0,
+      "explanation": "राइबोसोम में संरचनात्मक rRNA और लगभग 80 विभिन्न प्रोटीन होते हैं।\nThe ribosome consists of structural RNAs and about 80 different proteins."
+    },
+    {
+      "id": "C12BIO-05-079",
+      "q": "लैक ऑपेरॉन (Lac operon) की अवधारणा किसने प्रतिपादित की थी? / Who elucidated the lac operon model for gene regulation in bacteria?",
+      "options": [
+        "वाटसन और क्रिक / Watson and Crick",
+        "फ्रांस्वा जैकोब और जैक्स मोनोड / Francois Jacob and Jacque Monod",
+        "मेसल्सन और स्टाह्ल / Meselson and Stahl",
+        "हर्षे और चेज / Hershey and Chase"
+      ],
+      "answer": 1,
+      "explanation": "फ्रांस्वा जैकोब और जैक्स मोनोड ने ई. कोलाई में लैक्टोज उपापचय के नियमन हेतु लैक ऑपेरॉन प्रस्तुत किया था।\nFrancois Jacob and Jacque Monod elucidated the transcriptionally regulated lac operon system."
+    },
+    {
+      "id": "C12BIO-05-080",
+      "q": "लैक ऑपेरॉन में कौन सा नियामक जीन (regulator gene) दमनकारी प्रोटीन (repressor) का संश्लेषण करता है? / Which regulator gene in the lac operon synthesises the repressor protein?",
+      "options": [
+        "y जीन / y gene",
+        "a जीन / a gene",
+        "z जीन / z gene",
+        "i जीन / i gene"
+      ],
+      "answer": 3,
+      "explanation": "i जीन (inhibitor) सतत रूप से दमनकारी (रिप्रेसर) प्रोटीन का संश्लेषण करता है।\nThe i gene codes for the repressor protein of the lac operon."
+    },
+    {
+      "id": "C12BIO-05-081",
+      "q": "लैक ऑपेरॉन में z, y और a संरचनात्मक जीन क्रमशः किन एंजाइमों का कूटलेखन करते हैं? / In the lac operon, the structural genes z, y, and a code for which enzymes respectively?",
+      "options": [
+        "परमिएज, β-गैलेक्टोसिडेज और लाइगेज / Permease, β-galactosidase and ligase",
+        "ट्रांसएसिटाइलेज, लाइगेज और पेप्सिन / Transacetylase, ligase and pepsin",
+        "हेलीकेज, परमिएज और पॉलीमरेज / Helicase, permease and polymerase",
+        "β-गैलेक्टोसिडेज, परमिएज और ट्रांसएसिटाइलेज / β-galactosidase, permease and transacetylase"
+      ],
+      "answer": 3,
+      "explanation": "z जीन β-गैलेक्टोसिडेज, y जीन परमिएज और a जीन ट्रांसएसिटाइलेज का निर्माण करता है।\nThe z gene codes for β-galactosidase, y for permease, and a for transacetylase."
+    },
+    {
+      "id": "C12BIO-05-082",
+      "q": "लैक ऑपेरॉन में 'प्रेरक' (inducer) के रूप में कौन सा अणु कार्य करता है? / Which molecule acts as the inducer in the lac operon?",
+      "options": [
+        "लैक्टोज (या एलोलैक्टोज) / Lactose (or allolactose)",
+        "सुक्रोज / Sucrose",
+        "स्टार्च / Starch",
+        "ग्लूकोज / Glucose"
+      ],
+      "answer": 0,
+      "explanation": "लैक्टोज (β-गैलेक्टोसिडेज का क्रियाधार) रिप्रेसर से जुड़कर उसे निष्क्रिय कर देता है और ऑपेरॉन को चालू कर देता है।\nLactose is the substrate for β-galactosidase and acts as the inducer regulating switching on/off of the lac operon."
+    },
+    {
+      "id": "C12BIO-05-083",
+      "q": "लैक ऑपेरॉन के संदर्भ में दमनकारी प्रोटीन (रिप्रेसर) किस क्षेत्र से जुड़ता है जिससे RNA पॉलीमरेज रुक जाता है? / The repressor protein binds to which region of the lac operon to prevent transcription?",
+      "options": [
+        "कोडिंग रज्जुक / Coding strand",
+        "संरचनात्मक जीन z / Structural gene z",
+        "प्रचालक (ऑपरेटर) क्षेत्र / Operator region",
+        "a जीन / a gene"
+      ],
+      "answer": 2,
+      "explanation": "लैक्टोज की अनुपस्थिति में रिप्रेसर ऑपरेटर से जुड़कर RNA पॉलीमरेज को आगे बढ़ने से रोकता है।\nIn the absence of inducer, the repressor binds to the operator region and prevents transcription."
+    },
+    {
+      "id": "C12BIO-05-084",
+      "q": "दमनकारी प्रोटीन द्वारा लैक ऑपेरॉन का नियमन किस प्रकार का नियमन कहलाता है? / Regulation of the lac operon by repressor is referred to as:",
+      "options": [
+        "निष्क्रिय नियमन / Passive regulation",
+        "ऋणात्मक नियमन (निगेटिव रेगुलेशन) / Negative regulation",
+        "धनात्मक नियमन / Positive regulation",
+        "अपघटन / Decomposition"
+      ],
+      "answer": 1,
+      "explanation": "रिप्रेसर द्वारा अनुलेखन को बंद करना ऋणात्मक नियमन (निगेटिव रेगुलेशन) कहलाता है।\nRegulation of lac operon by the repressor protein is termed negative regulation."
+    },
+    {
+      "id": "C12BIO-05-085",
+      "q": "लैक ऑपेरॉन में लैक्टोज को कोशिका में प्रवेश कराने में कौन सा एंजाइम सहायता करता है? / Which enzyme in the lac operon increases cell permeability to β-galactosides (lactose)?",
+      "options": [
+        "ट्रांसएसिटाइलेज / Transacetylase",
+        "परमिएज (permease) / Permease",
+        "लाइगेज / Ligase",
+        "β-गैलेक्टोसिडेज / β-galactosidase"
+      ],
+      "answer": 1,
+      "explanation": "परमिएज कोशिका झिल्ली की β-गैलेक्टोसाइड (लैक्टोज) के प्रति पारगम्यता बढ़ाता है।\nPermease increases permeability of the cell to β-galactosides."
+    },
+    {
+      "id": "C12BIO-05-086",
+      "q": "लैक ऑपेरॉन में कौन सा एंजाइम लैक्टोज को ग्लूकोज और गैलेक्टोज में जल-अपघटित करता है? / Which enzyme hydrolyses lactose into galactose and glucose?",
+      "options": [
+        "एमाइलेज / Amylase",
+        "ट्रांसएसिटाइलेज / Transacetylase",
+        "β-गैलेक्टोसिडेज / β-galactosidase",
+        "परमिएज / Permease"
+      ],
+      "answer": 2,
+      "explanation": "z जीन द्वारा निर्मित β-गैलेक्टोसिडेज लैक्टोज को ग्लूकोज व गैलेक्टोज में तोड़ता है।\nβ-galactosidase hydrolyses the disaccharide lactose into galactose and glucose."
+    },
+    {
+      "id": "C12BIO-05-087",
+      "q": "मानव जीनोम परियोजना (HGP) किस वर्ष प्रारंभ और किस वर्ष पूर्ण हुई थी? / In which years was the Human Genome Project (HGP) launched and completed?",
+      "options": [
+        "1980 से 1990 / 1980 to 1990",
+        "2000 से 2015 / 2000 to 2015",
+        "1953 से 1966 / 1953 to 1966",
+        "1990 से 2003 / 1990 to 2003"
+      ],
+      "answer": 3,
+      "explanation": "मानव जीनोम परियोजना (HGP) एक 13-वर्षीय महापरियोजना थी जो 1990 में शुरू हुई और 2003 में पूर्ण हुई।\nThe Human Genome Project was a 13-year project launched in 1990 and completed in 2003."
+    },
+    {
+      "id": "C12BIO-05-088",
+      "q": "मानव जीनोम में कुल कितने न्यूक्लियोटाइड क्षार युग्म उपस्थित हैं? / Approximately how many nucleotide base pairs are contained in the human genome?",
+      "options": [
+        "4.6 मिलियन क्षार युग्म / 4.6 million bp",
+        "50 मिलियन क्षार युग्म / 50 million bp",
+        "3164.7 मिलियन क्षार युग्म / 3164.7 million bp",
+        "100 बिलियन क्षार युग्म / 100 billion bp"
+      ],
+      "answer": 2,
+      "explanation": "मानव जीनोम में 3164.7 मिलियन (लगभग 3 अरब) क्षार युग्म पाए जाते हैं।\nThe human genome contains 3164.7 million nucleotide bases."
+    },
+    {
+      "id": "C12BIO-05-089",
+      "q": "मानव जीनोम में अनुमानित कुल जीनों की संख्या लगभग कितनी पाई गई? / Approximately how many total genes are estimated to exist in the human genome?",
+      "options": [
+        "लगभग 5,00,000 / About 5,00,000",
+        "लगभग 30,000 / About 30,000",
+        "लगभग 1,40,000 / About 1,40,000",
+        "लगभग 3,000 / About 3,000"
+      ],
+      "answer": 1,
+      "explanation": "पूर्वानुमान 80,000–1,40,000 था, किंतु HGP के अनुसार कुल जीनों की संख्या लगभग 30,000 ही है।\nThe total number of genes in the human genome is estimated at about 30,000."
+    },
+    {
+      "id": "C12BIO-05-090",
+      "q": "मानव जीनोम में प्रोटीन को कोडित करने वाला भाग कुल जीनोम का कितना प्रतिशत है? / Less than what percentage of the human genome actually codes for proteins?",
+      "options": [
+        "90% / 90%",
+        "25% / 25%",
+        "2% से भी कम / Less than 2%",
+        "50% से अधिक / More than 50%"
+      ],
+      "answer": 2,
+      "explanation": "मानव जीनोम का 2% से भी कम भाग प्रोटीन का कूटलेखन करता है।\nLess than 2 per cent of the human genome codes for proteins."
+    },
+    {
+      "id": "C12BIO-05-091",
+      "q": "मानव शरीर में सबसे बड़ा ज्ञात जीन कौन सा है? / Which is the largest known human gene?",
+      "options": [
+        "कोलेजन / Collagen",
+        "डिस्ट्रोफिन (2.4 मिलियन क्षार) / Dystrophin (2.4 million bases)",
+        "इंसुलिन / Insulin",
+        "हीमोग्लोबिन / Haemoglobin"
+      ],
+      "answer": 1,
+      "explanation": "डिस्ट्रोफिन सबसे बड़ा ज्ञात मानव जीन है जिसमें 2.4 मिलियन क्षार होते हैं।\nThe largest known human gene is dystrophin at 2.4 million bases."
+    },
+    {
+      "id": "C12BIO-05-092",
+      "q": "मानव के किन गुणसूत्रों में क्रमशः सर्वाधिक और सबसे कम जीन होते हैं? / Which human chromosomes have the most genes and the fewest genes respectively?",
+      "options": [
+        "Y गुणसूत्र और गुणसूत्र 1 / Y and Chromosome 1",
+        "गुणसूत्र 21 और X गुणसूत्र / Chromosome 21 and X",
+        "गुणसूत्र 16 और गुणसूत्र 11 / Chromosome 16 and 11",
+        "गुणसूत्र 1 (2968) और Y गुणसूत्र (231) / Chromosome 1 (2968) and Y chromosome (231)"
+      ],
+      "answer": 3,
+      "explanation": "गुणसूत्र 1 में सर्वाधिक (2968) जीन और Y गुणसूत्र में सबसे कम (231) जीन होते हैं।\nChromosome 1 has the most genes (2968), and the Y chromosome has the fewest (231)."
+    },
+    {
+      "id": "C12BIO-05-093",
+      "q": "मानव जीनोम में एकल क्षार अंतर (SNPs - सिंगल न्यूक्लियोटाइड पॉलीमॉर्फिज्म) के लगभग कितने स्थान पहचाने गए हैं? / Scientists have identified about how many locations of Single Nucleotide Polymorphisms (SNPs) in humans?",
+      "options": [
+        "लगभग 50 मिलियन / About 50 million",
+        "लगभग 1.4 मिलियन / About 1.4 million",
+        "लगभग 1,000 / About 1,000",
+        "लगभग 500 / About 500"
+      ],
+      "answer": 1,
+      "explanation": "मानव में लगभग 1.4 मिलियन स्थानों पर एकल क्षार DNA अंतर (SNPs) पाए गए हैं।\nScientists identified about 1.4 million locations where single-base DNA differences (SNPs) occur in humans."
+    },
+    {
+      "id": "C12BIO-05-094",
+      "q": "HGP में DNA के बड़े खंडों की क्लोनिंग हेतु सामान्यतः किन दो वाहकों (वेक्टर्स) का उपयोग किया गया था? / Which two specialised vectors were commonly used for cloning DNA fragments in HGP?",
+      "options": [
+        "केवल राइबोसोम / Ribosomes only",
+        "BAC (बैक्टीरियल आर्टिफिशियल क्रोमोसोम) और YAC (यीस्ट आर्टिफिशियल क्रोमोसोम) / BAC and YAC",
+        "pBR322 और केवल वायरस / pBR322 and virus only",
+        "केवल माइटोकॉन्ड्रिया / Mitochondria only"
+      ],
+      "answer": 1,
+      "explanation": "HGP में BAC और YAC वाहकों का उपयोग क्लोनिंग व अनुक्रमण के लिए किया गया।\nBAC (bacterial artificial chromosomes) and YAC (yeast artificial chromosomes) were commonly used as vectors in HGP."
+    },
+    {
+      "id": "C12BIO-05-095",
+      "q": "मानव जीनोम परियोजना के लिए प्रयुक्त स्वचालित DNA अनुक्रमण विधि किस वैज्ञानिक के सिद्धांत पर आधारित थी? / The automated DNA sequencers used in HGP worked on the principle developed by:",
+      "options": [
+        "जॉर्ज गैमो / George Gamow",
+        "अर्विन चारगाफ / Erwin Chargaff",
+        "एलेक जेफ्रीज / Alec Jeffreys",
+        "फ्रेडरिक सेंगर / Frederick Sanger"
+      ],
+      "answer": 3,
+      "explanation": "फ्रेडरिक सेंगर की विधि पर आधारित स्वचालित DNA अनुक्रमकों का प्रयोग HGP में किया गया।\nThe fragments were sequenced using automated DNA sequencers working on the principle developed by Frederick Sanger."
+    },
+    {
+      "id": "C12BIO-05-096",
+      "q": "HGP में सभी व्यक्त होने वाले जीनों को पहचानने की विधि को क्या कहा जाता है? / Identifying all the genes that are expressed as RNA in HGP is referred to as:",
+      "options": [
+        "PCR / PCR",
+        "सीक्वेंस एनोटेशन / Sequence Annotation",
+        "VNTR / VNTR",
+        "व्यक्त अनुक्रम टैग्स (ESTs) / Expressed Sequence Tags (ESTs)"
+      ],
+      "answer": 3,
+      "explanation": "RNA के रूप में व्यक्त सभी जीनों की पहचान को व्यक्त अनुक्रम टैग्स (ESTs) कहते हैं।\nIdentifying all genes expressed as RNA is referred to as Expressed Sequence Tags (ESTs)."
+    },
+    {
+      "id": "C12BIO-05-097",
+      "q": "DNA फिंगरप्रिंटिंग तकनीक का विकास सर्वप्रथम किस वैज्ञानिक ने किया था? / Who initially developed the technique of DNA fingerprinting?",
+      "options": [
+        "एलेक जेफ्रीज / Alec Jeffreys",
+        "फ्रेडरिक सेंगर / Frederick Sanger",
+        "वाटसन / Watson",
+        "कैरी मुलिस / Kary Mullis"
+      ],
+      "answer": 0,
+      "explanation": "DNA फिंगरप्रिंटिंग तकनीक का विकास एलेक जेफ्रीज ने किया था जिसमें VNTR को प्रोब के रूप में प्रयोग किया गया।\nDNA fingerprinting was initially developed by Alec Jeffreys using VNTR as a probe."
+    },
+    {
+      "id": "C12BIO-05-098",
+      "q": "DNA फिंगरप्रिंटिंग में किस प्रकार के अनुक्रमों में अंतर की पहचान की जाती है? / DNA fingerprinting involves identifying differences in specific regions in DNA sequence called:",
+      "options": [
+        "केवल हिस्टोन प्रोटीन / Only histones",
+        "पुनरावृत्ति DNA (रिपीटिटिव DNA / VNTR) / Repetitive DNA (VNTR)",
+        "केवल mRNA / Only mRNA",
+        "केवल tRNA / Only tRNA"
+      ],
+      "answer": 1,
+      "explanation": "DNA फिंगरप्रिंटिंग पुनरावृत्ति DNA (जैसे सैटेलाइट DNA और VNTR) में बहुरूपता (पॉलीमॉर्फिज्म) पर आधारित है।\nDNA fingerprinting identifies differences in repetitive DNA regions called satellite DNA / VNTRs."
+    },
+    {
+      "id": "C12BIO-05-099",
+      "q": "VNTR का पूरा नाम क्या है? / What is the full form of VNTR?",
+      "options": [
+        "परिवर्ती संख्या अनुबद्ध पुनरावृत्ति (वेरिएबल नंबर ऑफ टैंडेम रिपीट्स) / Variable Number of Tandem Repeats",
+        "विषाणु न्यूक्लिक ऊतक अनुसंधान / Viral Nucleic Tissue Research",
+        "अतिरिक्त न्यूक्लियोटाइड अनुलेखन दर / Variable Nucleotide Transcription Rate",
+        "इनमें से कोई नहीं / None of these"
+      ],
+      "answer": 0,
+      "explanation": "VNTR (Variable Number of Tandem Repeats) मिनी-सैटेलाइट DNA है जिसकी प्रति संख्या व्यक्तियों में भिन्न होती है।\nVNTR stands for Variable Number of Tandem Repeats."
+    },
+    {
+      "id": "C12BIO-05-100",
+      "q": "DNA फिंगरप्रिंटिंग में अलग किए गए DNA खंडों को नाइट्रोसेल्यूलोज या नायलॉन झिल्ली पर स्थानांतरित करने की विधि क्या कहलाती है? / Transferring separated DNA fragments from gel to synthetic membranes like nitrocellulose or nylon is called:",
+      "options": [
+        "वेस्टर्न ब्लॉटिंग / Western blotting",
+        "सदर्न ब्लॉटिंग (Southern blotting) / Southern blotting",
+        "कैपिंग / Capping",
+        "नॉर्दर्न ब्लॉटिंग / Northern blotting"
+      ],
+      "answer": 1,
+      "explanation": "जेल से DNA खंडों को झिल्ली पर स्थानांतरित करने को सदर्न ब्लॉटिंग कहते हैं।\nTransferring separated DNA fragments to nitrocellulose or nylon membranes is termed Southern blotting."
+    },
+    {
+      "id": "C12BIO-05-101",
+      "q": "DNA फिंगरप्रिंटिंग में संकरित DNA खंडों को देखने हेतु किस तकनीक का प्रयोग किया जाता है? / Detection of hybridised DNA fragments in DNA fingerprinting is performed by:",
+      "options": [
+        "स्वविकिरणी चित्रण (ऑटोरेडियोग्राफी) / Autoradiography",
+        "क्रोमैटोग्राफी / Chromatography",
+        "इलेक्ट्रोलाइटिक विघटन / Electrolysis",
+        "आसवन / Distillation"
+      ],
+      "answer": 0,
+      "explanation": "रेडियोधर्मी VNTR प्रोब से संकरण के बाद ऑटोरेडियोग्राफी द्वारा बैंड पैटर्न देखा जाता है।\nHybridised DNA fragments are detected using autoradiography."
+    },
+    {
+      "id": "C12BIO-05-102",
+      "q": "DNA फिंगरप्रिंटिंग का संवेदनशीलता स्तर बढ़ाने के लिए किस तकनीक ने क्रांति ला दी है? / Which technique dramatically increased the sensitivity of DNA fingerprinting?",
+      "options": [
+        "अवसादन / Sedimentation",
+        "अपकेंद्रण केवल / Centrifugation only",
+        "निस्पंदन / Filtration",
+        "पॉलीमरेज श्रृंखला अभिक्रिया (PCR) / Polymerase Chain Reaction (PCR)"
+      ],
+      "answer": 3,
+      "explanation": "PCR द्वारा एक अकेली कोशिका से प्राप्त DNA को भी प्रवर्धित कर फिंगरप्रिंटिंग की जा सकती है।\nPCR amplified tiny DNA samples even from a single cell, greatly boosting DNA fingerprinting sensitivity."
+    },
+    {
+      "id": "C12BIO-05-103",
+      "q": "दो व्यक्तियों के DNA अनुक्रम लगभग कितने प्रतिशत समान होते हैं? / What percentage of the bulk DNA base sequence is identical among all human beings?",
+      "options": [
+        "75% / 75%",
+        "50% / 50%",
+        "90% / 90%",
+        "99.9% / 99.9%"
+      ],
+      "answer": 3,
+      "explanation": "सभी मनुष्यों में 99.9% DNA क्षार अनुक्रम समान होता है; केवल 0.1% अंतर प्रत्येक व्यक्ति को अद्वितीय बनाता है।\n99.9 per cent of base sequence among humans is the same."
+    },
+    {
+      "id": "C12BIO-05-104",
+      "q": "क्या एकयुग्मज (मोनोजाइगोटिक/आइडेंटिकल) जुड़वाँ बच्चों का DNA फिंगरप्रिंट समान होता है? / Do monozygotic (identical) twins have identical DNA fingerprints?",
+      "options": [
+        "केवल 50% समान होता है / Only 50% similar",
+        "नहीं, सदैव भिन्न होता है / No, always different",
+        "हाँ, पूर्णतः समान होता है / Yes, completely identical",
+        "केवल रक्त समूह समान होता है / Only blood group is same"
+      ],
+      "answer": 2,
+      "explanation": "एकयुग्मज जुड़वाँ एक ही युग्मनज से बनते हैं अतः उनका DNA फिंगरप्रिंट बिल्कुल समान होता है।\nMonozygotic twins share the exact same DNA sequence and thus identical DNA fingerprints."
+    },
+    {
+      "id": "C12BIO-05-105",
+      "q": "कथन (A): मानव जीनोम परियोजना से प्राप्त ज्ञान का उपयोग रोगों के निदान व उपचार में किया जाता है। कारण (R): इससे रोगजनित जीनों व SNPs की पहचान आसान हुई है। सही विकल्प चुनिए। / Assertion (A): Knowledge from the Human Genome Project aids disease diagnosis and therapy. Reason (R): It helps identify disease-associated genes and SNPs. Choose the correct option.",
+      "options": [
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "HGP से आनुवंशिक रोगों से जुड़े जीन व SNPs पहचानने और उपचार विकसित करने में सहायता मिली।\nIdentifying disease-linked genes and SNPs directly aids diagnosis and targeted therapies."
+    },
+    {
+      "id": "C12BIO-05-106",
+      "q": "लैक ऑपेरॉन में 'ओपेरॉन' शब्द का अर्थ क्या है? / What is an operon in prokaryotes?",
+      "options": [
+        "एक नियामक प्रमोटर और ऑपरेटर के अधीन कार्य करने वाले संबंधित जीनों का समूह / A group of linked structural genes regulated together by a common promoter and operator",
+        "केवल एक प्रोटीन / A single protein only",
+        "केवल एक एकल जीन / A single gene only",
+        "केवल राइबोसोम / A ribosome only"
+      ],
+      "answer": 0,
+      "explanation": "एक पॉलीसिस्ट्रॉनिक संरचनात्मक जीन जो साझा प्रमोटर व नियामक जीनों द्वारा नियंत्रित होता है, ऑपेरॉन कहलाता है।\nA polycistronic structural gene regulated by a common promoter and regulatory genes constitutes an operon."
+    },
+    {
+      "id": "C12BIO-05-107",
+      "q": "HGP के साथ जन्मे उस नए क्षेत्र का नाम क्या है जिसमें विशाल DNA डेटा के भंडारण व विश्लेषण हेतु कंप्यूटर का प्रयोग होता है? / The new scientific field associated with HGP that uses computational tools to store and analyse biological data is:",
+      "options": [
+        "एम्ब्रियोलॉजी / Embryology",
+        "जैव-सूचना विज्ञान (बायोइनफॉर्मेटिक्स) / Bioinformatics",
+        "इम्यूनोलॉजी / Immunology",
+        "इकोलॉजी / Ecology"
+      ],
+      "answer": 1,
+      "explanation": "जैव-सूचना विज्ञान (बायोइनफॉर्मेटिक्स) HGP से जुड़े उच्च-गति कंप्यूटर आधारित डेटा विश्लेषण से विकसित हुआ।\nBioinformatics developed closely with HGP to manage and analyse vast genome sequence data."
+    },
+    {
+      "id": "C12BIO-05-108",
+      "q": "मानव जीनोम में पहचाने गए कुल जीनों में से लगभग कितने प्रतिशत जीनों के कार्य आज भी अज्ञात हैं? / For over what percentage of discovered human genes are the functions still unknown?",
+      "options": [
+        "10% / 10%",
+        "99% / 99%",
+        "50% से अधिक / Over 50%",
+        "5% से कम / Less than 5%"
+      ],
+      "answer": 2,
+      "explanation": "HGP के मुख्य निष्कर्षों के अनुसार खोजे गए 50% से अधिक जीनों के कार्य अभी अज्ञात हैं।\nFunctions are unknown for over 50 per cent of the discovered human genes."
+    },
+    {
+      "id": "C12BIO-05-109",
+      "q": "DNA के दोनों रज्जुकों में से केवल एक का अनुलेखन होता है, दोनों का एक साथ नहीं। ऐसा क्यों? / Why are both strands of DNA NOT copied simultaneously during transcription?",
+      "options": [
+        "क्योंकि केवल एक रज्जुक में क्षार होते हैं / Only one strand has bases",
+        "क्योंकि इससे दो भिन्न प्रोटीन बनते और पूरक RNA आपस में जुड़कर द्विरज्जुकीय RNA बना लेते / Because it would yield two different proteins and complementary dsRNA preventing translation",
+        "क्योंकि ऊर्जा कम होती है / Low energy",
+        "क्योंकि DNA टूट जाता है / DNA breaks immediately"
+      ],
+      "answer": 1,
+      "explanation": "दोनों रज्जुक अनुलेखित होने पर दो अलग प्रोटीन बनेंगे और दोनों पूरक RNA जुड़कर dsRNA बना लेंगे जिससे अनुवाद रुक जाएगा।\nCopying both strands would produce two different proteins and complementary RNAs that hybridise into dsRNA, preventing translation."
+    },
+    {
+      "id": "C12BIO-05-110",
+      "q": "हिस्टोन अष्टक के साथ मिलकर एक न्यूक्लियोसोम को स्थिर रखने वाला बाहरी हिस्टोन प्रोटीन कौन सा है? / Which linker histone protein helps stabilise the DNA wrapping around a nucleosome?",
+      "options": [
+        "H4 / H4",
+        "H3 / H3",
+        "H2A / H2A",
+        "H1 हिस्टोन / H1 histone"
+      ],
+      "answer": 3,
+      "explanation": "H1 हिस्टोन लिंकर DNA और न्यूक्लियोसोम कोर से जुड़कर संरचना को स्थिर करता है।\nH1 histone binds the linker DNA to stabilise the nucleosome structure."
+    },
+    {
+      "id": "C12BIO-05-111",
+      "q": "लैक ओपेरॉन (Lac operon) में β-गैलेक्टोसिडेज़ एंजाइम का कूटलेखन कौन-सा संरचनात्मक जीन करता है? / Which structural gene of the lac operon codes for the enzyme β-galactosidase?",
+      "options": [
+        "i जीन / i gene",
+        "z जीन / z gene",
+        "y जीन / y gene",
+        "a जीन / a gene"
+      ],
+      "answer": 1,
+      "explanation": "लैक ओपेरॉन में z जीन β-गैलेक्टोसिडेज़, y जीन परमीएज़ और a जीन ट्रांसएसिटाइलेज़ का कूटलेखन करता है, जबकि i जीन दमनकारी (repressor) बनाता है।\nIn the lac operon, the z gene codes for β-galactosidase, y for permease, a for transacetylase, and the i gene codes for the repressor protein."
+    },
+    {
+      "id": "C12BIO-05-112",
+      "q": "DNA और RNA में पाए जाने वाले उस नाइट्रोजनी क्षार का नाम बताइए जो केवल पिरामिडीन है और दोनों में समान रूप से पाया जाता है। / Which pyrimidine base is common to both DNA and RNA?",
+      "options": [
+        "एडेनीन / Adenine",
+        "यूरैसिल / Uracil",
+        "साइटोसिन / Cytosine",
+        "थायमीन / Thymine"
+      ],
+      "answer": 2,
+      "explanation": "साइटोसिन (C) DNA और RNA दोनों में पाया जाने वाला साझा पिरामिडीन क्षार है।\nCytosine is the pyrimidine base common to both DNA and RNA."
+    },
+    {
+      "id": "C12BIO-05-113",
+      "q": "प्यूरीन क्षारों की संरचना में कितने वलय (रिंग) होते हैं जबकि पिरामिडीन में कितने? / How many rings are present in purines and pyrimidines respectively?",
+      "options": [
+        "प्यूरीन में दो और पिरामिडीन में एक / Two in purines and one in pyrimidines",
+        "दोनों में एक / One in both",
+        "दोनों में दो / Two in both",
+        "प्यूरीन में एक और पिरामिडीन में दो / One in purines and two in pyrimidines"
+      ],
+      "answer": 0,
+      "explanation": "प्यूरीन (A, G) द्विवलयी होते हैं और पिरामिडीन (C, T, U) एकवलयी होते हैं; इसी से DNA का व्यास समान रहता है।\nPurines are double-ringed and pyrimidines are single-ringed, maintaining a uniform diameter across the DNA helix."
+    },
+    {
+      "id": "C12BIO-05-114",
+      "q": "DNA की आनुवंशिक स्थिरता में कौन सा रासायनिक अंतर महत्वपूर्ण योगदान देता है? / Which chemical difference between DNA and RNA contributes to DNA's greater stability?",
+      "options": [
+        "2'-OH की अनुपस्थिति और यूरैसिल के स्थान पर थायमीन / Absence of 2'-OH and presence of thymine instead of uracil",
+        "उच्च अभिक्रियाशीलता / High reactivity",
+        "2'-OH की उपस्थिति / Presence of 2'-OH",
+        "एकल रज्जुकीय संरचना / Single-stranded structure"
+      ],
+      "answer": 0,
+      "explanation": "थायमीन की उपस्थिति और 2'-OH समूह न होना DNA को रासायनिक रूप से अधिक स्थिर बनाते हैं।\nThymine and the lack of a 2'-OH group confer superior chemical stability on DNA."
+    },
+    {
+      "id": "C12BIO-05-115",
+      "q": "निम्नलिखित में से किस चरण में RNA पॉलीमरेज केवल अनुलेखन की लंबीकरण प्रक्रिया (elongation) को उत्प्रेरित करता है? / During transcription, elongation of the RNA chain in the 5'→3' direction is catalysed by:",
+      "options": [
+        "RNA पॉलीमरेज / RNA polymerase",
+        "DNA पॉलीमरेज / DNA polymerase",
+        "हेलीकेज / Helicase",
+        "DNA लाइगेज / DNA ligase"
+      ],
+      "answer": 0,
+      "explanation": "RNA पॉलीमरेज न्यूक्लियोसाइड ट्राइफॉस्फेट का उपयोग करके 5'→3' दिशा में RNA श्रृंखला का दीर्घीकरण करता है।\nRNA polymerase facilitates elongation by adding ribonucleotides in the 5'→3' direction."
+    },
+    {
+      "id": "C12BIO-05-116",
+      "q": "निम्नलिखित में से किसका निर्माण अनुलेखन के दौरान नहीं होता? / Which molecule is NOT a direct product of transcription?",
+      "options": [
+        "mRNA / mRNA",
+        "tRNA / tRNA",
+        "rRNA / rRNA",
+        "प्रोटीन / Protein"
+      ],
+      "answer": 3,
+      "explanation": "प्रोटीन अनुवाद (ट्रांसलेशन) का उत्पाद है, अनुलेखन (ट्रांसक्रिप्शन) का नहीं।\nProteins are products of translation, whereas mRNA, tRNA, and rRNA are products of transcription."
+    },
+    {
+      "id": "C12BIO-05-117",
+      "q": "आनुवंशिक कूट में कोडॉन 'GGG', 'CCC' और 'AAA' जैसे समबहुलक संश्लेषण में किसकी रासायनिक विधि निर्णायक रही? / Which scientist's chemical method enabled synthesis of RNA molecules with defined combinations of bases (homopolymers and copolymers)?",
+      "options": [
+        "हरगोबिंद खुराना / Har Gobind Khorana",
+        "फ्रेडरिक मिशर / Friedrich Meischer",
+        "अर्विन चारगाफ / Erwin Chargaff",
+        "जॉर्ज गैमो / George Gamow"
+      ],
+      "answer": 0,
+      "explanation": "हरगोबिंद खुराना की रासायनिक विधि ने निश्चित क्षार अनुक्रम वाले RNA बहुलक तैयार करने में निर्णायक योगदान दिया।\nHar Gobind Khorana developed chemical methods to synthesise RNA molecules with defined base combinations."
+    },
+    {
+      "id": "C12BIO-05-118",
+      "q": "मार्शल नीरेनबर्ग की कोशिका-मुक्त प्रोटीन संश्लेषण प्रणाली ने किसे सुलझाने में मुख्य भूमिका निभाई? / Marshall Nirenberg's cell-free system for protein synthesis directly helped in:",
+      "options": [
+        "DNA फिंगरप्रिंटिंग में / DNA fingerprinting",
+        "अर्ध-संरक्षी प्रतिकृति में / Semiconservative replication",
+        "लैक ऑपेरॉन में / Lac operon",
+        "आनुवंशिक कूट को समझने (डिकोड करने) में / Deciphering the genetic code"
+      ],
+      "answer": 3,
+      "explanation": "नीरेनबर्ग की कोशिका-मुक्त प्रणाली से आनुवंशिक कूट (प्रत्येक कोडॉन का अमीनो अम्ल) को डिकोड किया गया।\nNirenberg's cell-free system for protein synthesis helped decipher the genetic code."
+    },
+    {
+      "id": "C12BIO-05-119",
+      "q": "उत्परिवर्तन के संदर्भ में यदि DNA में एक या दो क्षार जुड़ते या हटते हैं तो क्या होता है? / Insertion or deletion of one or two bases in a coding sequence alters the reading frame from the point of mutation, called:",
+      "options": [
+        "सहलग्नता / Linkage",
+        "फ्रेम-शिफ्ट उत्परिवर्तन / Frame-shift insertion or deletion mutation",
+        "बहुगुणिता / Polyploidy",
+        "समीकरण उत्परिवर्तन / Silent mutation"
+      ],
+      "answer": 1,
+      "explanation": "एक या दो क्षारों का निवेशन या विलोपन आगे के सभी त्रिक कोडॉनों का पठन ढाँचा बदल देता है।\nInsertion or deletion of one or two bases shifts the reading frame, causing a frame-shift mutation."
+    },
+    {
+      "id": "C12BIO-05-120",
+      "q": "DNA फिंगरप्रिंटिंग में यदि कोई बच्चा माता-पिता से DNA की तुलना कराए तो बच्चे के प्रत्येक VNTR बैंड कहाँ से आते हैं? / In DNA fingerprinting for paternity testing, each band of the child's DNA comes from:",
+      "options": [
+        "केवल पिता से / Only from the father",
+        "आधे पिता से और आधे माता से / Either the mother or the father",
+        "किसी पड़ोसी से / From a neighbour",
+        "केवल माता से / Only from the mother"
+      ],
+      "answer": 1,
+      "explanation": "बच्चे में गुणसूत्रों का एक सेट माता से और एक सेट पिता से आता है, अतः उसके बैंड माता या पिता के पैटर्न से मेल खाते हैं।\nEach VNTR allele in a child is inherited from either the mother or the father."
+    },
+    {
+      "id": "C12BIO-05-121",
+      "q": "DNA और RNA में से कौन सा न्यूक्लिक अम्ल स्वयं उत्प्रेरक (catalytic) के रूप में भी कार्य कर सकता है? / Which nucleic acid can also act as a catalyst (ribozyme) in biological systems?",
+      "options": [
+        "कोई नहीं / None",
+        "DNA / DNA",
+        "RNA / RNA",
+        "दोनों / Both"
+      ],
+      "answer": 2,
+      "explanation": "RNA कुछ महत्वपूर्ण जैव-रासायनिक अभिक्रियाओं (जैसे 23S rRNA) में उत्प्रेरक का कार्य करता है।\nRNA can act as a catalyst (ribozyme) in certain biochemical reactions."
+    },
+    {
+      "id": "C12BIO-05-122",
+      "q": "मानव जीनोम में कुल कितने प्रतिशत भाग में 'पुनरावृत्ति अनुक्रम' (रिपीटिटिव सीक्वेंसेज) पाए जाते हैं? / Repetitive sequences make up what kind of portion of the human genome?",
+      "options": [
+        "बिल्कुल शून्य / Zero",
+        "केवल 1% / Only 1%",
+        "एक बहुत बड़ा भाग / A very large portion",
+        "0.1% से भी कम / Less than 0.1%"
+      ],
+      "answer": 2,
+      "explanation": "मानव जीनोम का बहुत बड़ा भाग पुनरावृत्ति DNA अनुक्रमों से बना होता है जो गुणसूत्र संरचना व विकास को समझने में मदद करते हैं।\nRepeated sequences make up a very large portion of the human genome."
+    },
+    {
+      "id": "C12BIO-05-123",
+      "q": "DNA फिंगरप्रिंटिंग तकनीक का विकास मूल रूप से किस वैज्ञानिक ने किया था? / Who originally developed the technique of DNA fingerprinting?",
+      "options": [
+        "हरगोबिंद खुराना / Har Gobind Khorana",
+        "एलेक जेफ्रीज़ / Alec Jeffreys",
+        "फ्रेडरिक ग्रिफिथ / Frederick Griffith",
+        "आर्थर कोर्नबर्ग / Arthur Kornberg"
+      ],
+      "answer": 1,
+      "explanation": "DNA फिंगरप्रिंटिंग (VNTR आधारित) का विकास एलेक जेफ्रीज़ ने किया था, जो विभिन्न व्यक्तियों के DNA अनुक्रमों के अंतर को त्वरित रूप से पहचानती है।\nDNA fingerprinting using Variable Number of Tandem Repeats (VNTR) probes was originally developed by Alec Jeffreys."
+    },
+    {
+      "id": "C12BIO-05-124",
+      "q": "कथन (A): लैक्टोज की उपस्थिति में लैक ऑपेरॉन चालू (switch on) हो जाता है। कारण (R): लैक्टोज दमनकारी प्रोटीन से जुड़कर उसे निष्क्रिय कर देता है। सही विकल्प चुनिए। / Assertion (A): The lac operon is switched on in the presence of lactose. Reason (R): Lactose binds to the repressor protein and inactivates it. Choose the correct option.",
+      "options": [
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 1,
+      "explanation": "लैक्टोज रिप्रेसर को निष्क्रिय कर देता है जिससे RNA पॉलीमरेज प्रमोटर तक पहुँचकर z, y, a जीनों का अनुलेखन करता है।\nLactose inactivates the repressor, allowing RNA polymerase access to the promoter for transcription."
+    },
+    {
+      "id": "C12BIO-05-125",
+      "q": "निम्नलिखित में से कौन सा HGP का मुख्य लक्ष्य नहीं था? / Which of the following was NOT a major goal of the Human Genome Project (HGP)?",
+      "options": [
+        "3 बिलियन क्षार युग्मों का अनुक्रम निर्धारित करना / Determining sequences of 3 billion chemical base pairs",
+        "ELSI (नैतिक, कानूनी व सामाजिक मुद्दों) का समाधान / Addressing ELSI issues",
+        "मानव DNA के सभी लगभग 20,000–25,000 जीनों की पहचान / Identifying all human genes",
+        "सभी मनुष्यों के क्लोन तैयार करना / Cloning all human beings"
+      ],
+      "answer": 3,
+      "explanation": "मानव क्लोनिंग HGP का लक्ष्य कभी नहीं था; डेटा संग्रहण, विश्लेषण, जीन पहचान और ELSI समाधान इसके मुख्य लक्ष्य थे।\nHuman cloning was never a goal of HGP."
+    },
+    {
+      "id": "C12BIO-05-126",
+      "q": "ELSI का पूरा नाम जो मानव जीनोम परियोजना से जुड़ा है, क्या है? / What does the abbreviation ELSI stand for in the context of HGP?",
+      "options": [
+        "विकासवादी स्तर और संरचना जांच / Evolutionary Level and Structural Index",
+        "एंजाइम, लिपिड और शर्करा सूचकांक / Enzyme, Lipid and Sugar Index",
+        "आर्थिक, स्थानीय और वैज्ञानिक संस्थान / Economic, Local and Scientific Institutes",
+        "नैतिक, कानूनी और सामाजिक मुद्दे / Ethical, Legal and Social Issues"
+      ],
+      "answer": 3,
+      "explanation": "ELSI (Ethical, Legal and Social Issues) परियोजना से उत्पन्न नैतिक, कानूनी और सामाजिक प्रश्नों से संबंधित है।\nELSI stands for Ethical, Legal, and Social Issues."
+    },
+    {
+      "id": "C12BIO-05-127",
+      "q": "सैटेलाइट DNA के घनत्व प्रवणता अपकेंद्रण में प्राप्त छोटे शिखर किस आधार पर मुख्य बल्क DNA से अलग किए जाते हैं? / Satellite DNA is separated from bulk genomic DNA during density gradient centrifugation based on:",
+      "options": [
+        "केवल रंग / Colour only",
+        "केवल pH / pH only",
+        "क्षार संघटन (A:T समृद्ध बनाम G:C समृद्ध), खंड की लंबाई और पुनरावृत्ति इकाइयों की संख्या / Base composition (A:T rich vs G:C rich), length of segment and number of repetitive units",
+        "केवल तापमान / Temperature only"
+      ],
+      "answer": 2,
+      "explanation": "सैटेलाइट DNA (माइक्रो और मिनी-सैटेलाइट) A:T या G:C समृद्धता, लंबाई और पुनरावृत्ति संख्या के आधार पर वर्गीकृत होते हैं।\nSatellite DNA is classified into micro-satellites and mini-satellites based on base composition, segment length, and repetitive units."
+    },
+    {
+      "id": "C12BIO-05-128",
+      "q": "बैक्टीरियोफेज Φ×174 के जीनोम में कितने न्यूक्लियोटाइड होते हैं? / How many nucleotides are present in the bacteriophage Φ×174?",
+      "options": [
+        "48502 क्षार युग्म / 48502 base pairs",
+        "4.6 × 10^6 bp / 4.6 × 10^6 bp",
+        "3.3 × 10^9 bp / 3.3 × 10^9 bp",
+        "5386 न्यूक्लियोटाइड / 5386 nucleotides"
+      ],
+      "answer": 3,
+      "explanation": "एकलरज्जुकीय जीवाणुभोजी Φ×174 में 5386 न्यूक्लियोटाइड होते हैं।\nBacteriophage Φ×174 contains 5386 nucleotides."
+    },
+    {
+      "id": "C12BIO-05-129",
+      "q": "लैम्ब्डा जीवाणुभोजी (Bacteriophage lambda) में कितने क्षार युग्म होते हैं? / How many base pairs are present in bacteriophage lambda?",
+      "options": [
+        "4.6 × 10^6 bp / 4.6 × 10^6 bp",
+        "5386 bp / 5386 bp",
+        "6.6 × 10^9 bp / 6.6 × 10^9 bp",
+        "48502 bp / 48502 bp"
+      ],
+      "answer": 3,
+      "explanation": "लैम्ब्डा जीवाणुभोजी में 48,502 क्षार युग्म पाए जाते हैं।\nBacteriophage lambda has 48,502 base pairs."
+    },
+    {
+      "id": "C12BIO-05-130",
+      "q": "अनुलेखन इकाई में जीन के अंत में स्थित क्षेत्र क्या कहलाता है? / Which region of a transcription unit defines the end of the process of transcription?",
+      "options": [
+        "इंट्रॉन / Intron",
+        "उन्नायक (प्रमोटर) / Promoter",
+        "समापक (टर्मिनेटर) / Terminator",
+        "ऑपरेटर / Operator"
+      ],
+      "answer": 2,
+      "explanation": "समापक (टर्मिनेटर) कोडिंग रज्जुक के 3'-सिरे की ओर स्थित होता है और अनुलेखन समाप्त होने की सीमा तय करता है।\nThe terminator is located towards the 3'-end of the coding strand and defines the end of transcription."
+    },
+    {
+      "id": "C12BIO-05-131",
+      "q": "प्रमोटर (उन्नायक) कोडिंग रज्जुक के किस सिरे की ओर स्थित होता है? / The promoter is located towards which end of the structural gene (with reference to the coding strand)?",
+      "options": [
+        "5'-सिरा (अपस्ट्रीम) / 5'-end (upstream)",
+        "मध्य में / In the middle",
+        "3'-सिरा (डाउनस्ट्रीम) / 3'-end (downstream)",
+        "गुणसूत्र के बाहर / Outside the chromosome"
+      ],
+      "answer": 0,
+      "explanation": "प्रमोटर संरचनात्मक जीन के 5'-सिरे (अपस्ट्रीम) की ओर स्थित होता है जहाँ RNA पॉलीमरेज जुड़ता है।\nThe promoter lies towards the 5'-end (upstream) of the coding strand and provides a binding site for RNA polymerase."
+    },
+    {
+      "id": "C12BIO-05-132",
+      "q": "एक जीन का वह खंड जो एक पॉलीपेप्टाइड का कूटलेखन करता है, सामान्यतः क्या कहलाता है? / A segment of DNA coding for a polypeptide is defined as a:",
+      "options": [
+        "प्रमोटर / Promoter",
+        "सिस्ट्रॉन / Cistron",
+        "टर्मिनेटर / Terminator",
+        "इंट्रॉन / Intron"
+      ],
+      "answer": 1,
+      "explanation": "सिस्ट्रॉन DNA का वह खंड है जो एक पॉलीपेप्टाइड श्रृंखला के लिए कूटलेखन करता है।\nA cistron is a segment of DNA coding for a polypeptide."
+    },
+    {
+      "id": "C12BIO-05-133",
+      "q": "RNA पॉलीमरेज के साथ अस्थायी रूप से जुड़ने वाले किस कारक की अनुपस्थिति में जीवाणुओं में अनुलेखन प्रारंभ नहीं हो सकता? / Which factor must bind to bacterial RNA polymerase for initiation of transcription?",
+      "options": [
+        "रिलीज फैक्टर / Release factor",
+        "DNA लाइगेज / DNA ligase",
+        "रो (ρ) कारक / Rho (ρ) factor",
+        "सिग्मा (σ) कारक / Sigma (σ) factor"
+      ],
+      "answer": 3,
+      "explanation": "सिग्मा कारक प्रमोटर को पहचान कर अनुलेखन की शुरुआत कराता है।\nSigma factor associates with RNA polymerase to initiate transcription at the promoter."
+    },
+    {
+      "id": "C12BIO-05-134",
+      "q": "एक द्विरज्जुकीय DNA की दो विपरीत श्रृंखलाओं के बीच स्थिरता किस कारण से बनी रहती है? / Stability of the DNA double helix is conferred by hydrogen bonds and:",
+      "options": [
+        "वसा आवरण / Lipid covering",
+        "फॉस्फेट का निष्कासन / Removal of phosphate",
+        "जल का पूर्ण अभाव / Total absence of water",
+        "क्षार युग्मों का एक के ऊपर एक स्टैकिंग (चट्टान की भाँति व्यवस्था) / Stacking of base pairs one over the other"
+      ],
+      "answer": 3,
+      "explanation": "हाइड्रोजन बंधों के साथ-साथ एक क्षार युग्म का दूसरे के ऊपर समतल संरेखण (स्टैकिंग) द्विकुंडलिनी को अतिरिक्त स्थिरता देता है।\nIn addition to hydrogen bonds, the stacking of one base pair over another confers stability to the helical structure."
+    },
+    {
+      "id": "C12BIO-05-135",
+      "q": "यदि यूकेरियोटिक DNA में 2×10^9 क्षार युग्म हों, तो लगभग कितने न्यूक्लियोसोम होंगे? (1 न्यूक्लियोसोम ≈ 200 bp) / Approximately how many nucleosomes are present in a diploid human cell containing 6.6 × 10^9 bp?",
+      "options": [
+        "लगभग 3.3 × 10^7 न्यूक्लियोसोम / About 3.3 × 10^7 nucleosomes",
+        "लगभग 6.6 × 10^9 न्यूक्लियोसोम / About 6.6 × 10^9 nucleosomes",
+        "लगभग 1000 न्यूक्लियोसोम / About 1000 nucleosomes",
+        "लगभग 200 न्यूक्लियोसोम / About 200 nucleosomes"
+      ],
+      "answer": 0,
+      "explanation": "6.6 × 10^9 bp ÷ 200 bp प्रति न्यूक्लियोसोम = लगभग 3.3 × 10^7 न्यूक्लियोसोम।\n6.6 × 10^9 bp / 200 bp ≈ 3.3 × 10^7 nucleosomes."
+    },
+    {
+      "id": "C12BIO-05-136",
+      "q": "RNA पॉलीमरेज के अतिरिक्त प्रोकैरियोटिक DNA प्रतिकृति में किस अन्य एंजाइम का मुख्य योगदान होता है जो हाइड्रोजन बंध तोड़कर रज्जुक अलग करता है? / Which enzyme unwinds the DNA double helix at the replication fork?",
+      "options": [
+        "हेलीकेज / Helicase",
+        "राइबोजाइम / Ribozyme",
+        "लाइगेज / Ligase",
+        "एमाइलेज / Amylase"
+      ],
+      "answer": 0,
+      "explanation": "DNA हेलीकेज दो रज्जुकों के बीच के हाइड्रोजन बंध तोड़कर प्रतिकृति द्विशाख को खोलता है।\nDNA helicase unwinds the double helix by breaking hydrogen bonds between complementary strands."
+    },
+    {
+      "id": "C12BIO-05-137",
+      "q": "यदि किसी द्विरज्जुकीय DNA में एडेनीन (A) 15% है, तो ग्वानीन (G) का प्रतिशत क्या होगा? / If adenine makes up 15% of a double-stranded DNA, what percentage will be guanine?",
+      "options": [
+        "15% / 15%",
+        "35% / 35%",
+        "30% / 30%",
+        "70% / 70%"
+      ],
+      "answer": 1,
+      "explanation": "A = T = 15%, अतः A+T = 30%। शेष G+C = 70%, इसलिए G = C = 35%।\nBy Chargaff's rule, A = T = 15% (30%), so G + C = 70%, meaning G = 35%."
+    },
+    {
+      "id": "C12BIO-05-138",
+      "q": "DNA के दोनों रज्जुकों में फॉस्फेट समूह किस सिरे पर मुक्त होता है और हाइड्रॉक्सिल (-OH) समूह किस सिरे पर? / In a polynucleotide chain, the free phosphate moiety and free -OH group lie respectively at which ends of the sugar?",
+      "options": [
+        "दोनों 5'-सिरे पर / Both at 5'-end",
+        "3'-सिरे पर फॉस्फेट और 5'-सिरे पर -OH / 3'-end phosphate and 5'-end -OH",
+        "5'-सिरे पर फॉस्फेट और 3'-सिरे पर -OH / 5'-end phosphate and 3'-end -OH",
+        "दोनों 3'-सिरे पर / Both at 3'-end"
+      ],
+      "answer": 2,
+      "explanation": "पॉलीन्यूक्लियोटाइड के 5'-सिरे पर मुक्त फॉस्फेट समूह और 3'-सिरे पर मुक्त 3'-OH समूह होता है।\nA polynucleotide chain has a free phosphate at the 5'-end and a free -OH group at the 3'-end."
+    },
+    {
+      "id": "C12BIO-05-139",
+      "q": "आनुवंशिक पदार्थ के रूप में RNA के बजाय DNA के चयन का कौन सा मानदंड नहीं है? / Which is NOT a required criterion for a molecule to act as genetic material?",
+      "options": [
+        "धीमे उत्परिवर्तन का अवसर देना / Scope for slow changes (mutations)",
+        "रासायनिक व संरचनात्मक स्थिरता / Chemical and structural stability",
+        "उच्च अस्थिरता और तुरंत विघटन / High instability and rapid degradation",
+        "स्वयं की प्रतिकृति बनाने में सक्षम होना / Able to generate its replica"
+      ],
+      "answer": 2,
+      "explanation": "आनुवंशिक पदार्थ स्थिर होना चाहिए, अस्थिर नहीं; साथ ही उसे प्रतिकृति, धीमे उत्परिवर्तन और मेंडेलियन लक्षण अभिव्यक्ति में सक्षम होना चाहिए।\nGenetic material must be chemically and structurally stable, not rapidly degraded."
+    },
+    {
+      "id": "C12BIO-05-140",
+      "q": "ग्रिफिथ के प्रयोग में S (स्मूथ) प्रभेद के जीवाणु उग्र (विषाक्त) क्यों थे? / Why were S-strain Streptococcus pneumoniae colonies smooth and virulent in Griffith's experiment?",
+      "options": [
+        "क्योंकि उनमें क्लोरोफिल था / Because they had chlorophyll",
+        "क्योंकि वे प्रकाश संश्लेषक थे / Because they were photosynthetic",
+        "क्योंकि उनमें कोशिका भित्ति नहीं थी / Because they lacked a cell wall",
+        "क्योंकि उनके पास श्लेष्मी (पॉलीसैकेराइड) आवरण था / Because they possessed a mucous (polysaccharide) coat"
+      ],
+      "answer": 3,
+      "explanation": "S प्रभेद के चारों ओर चिकना पॉलीसैकेराइड (श्लेष्मी) कैप्सूल होता है जो उन्हें रोगजनक बनाता है।\nThe S-strain produces smooth shiny colonies because of a mucous (polysaccharide) coat."
+    },
+    {
+      "id": "C12BIO-05-141",
+      "q": "मेसल्सन और स्टाह्ल के प्रयोग में ई. कोलाई को अनेक पीढ़ियों तक किस भारी समस्थानिक वाले माध्यम में उगाया गया था? / Meselson and Stahl initially grew E. coli for many generations in a medium containing which heavy isotope?",
+      "options": [
+        "$^{32}$P / $^{32}$P",
+        "$^{35}$S / $^{35}$S",
+        "$^{15}$NH4Cl / $^{15}$NH4Cl",
+        "$^{14}$NH4Cl / $^{14}$NH4Cl"
+      ],
+      "answer": 2,
+      "explanation": "भारी नाइट्रोजन $^{15}$N को $^{15}$NH4Cl के रूप में एकमात्र नाइट्रोजन स्रोत के रूप में उपयोग किया गया था।\nE. coli was grown in a medium containing $^{15}$NH4Cl as the only nitrogen source."
+    },
+    {
+      "id": "C12BIO-05-142",
+      "q": "अनुलेखन (ट्रांसक्रिप्शन) में RNA संश्लेषण के दौरान कौन सा क्षार एडेनीन (A) के साथ युग्मित होता है? / During transcription, which ribonucleotide base pairs with adenine (A) on the DNA template strand?",
+      "options": [
+        "थायमीन (T) / Thymine (T)",
+        "ग्वानीन (G) / Guanine (G)",
+        "साइटोसिन (C) / Cytosine (C)",
+        "यूरैसिल (U) / Uracil (U)"
+      ],
+      "answer": 3,
+      "explanation": "RNA में थायमीन नहीं होता; अतः DNA टेम्पलेट के एडेनीन के सामने RNA में यूरैसिल जुड़ता है।\nUracil replaces thymine in RNA, so A in the DNA template pairs with U in RNA."
+    },
+    {
+      "id": "C12BIO-05-143",
+      "q": "कोशिका के भीतर DNA से RNA और फिर प्रोटीन बनाने का अनुक्रम क्या कहलाता है? / What is the directional flow of genetic information described by the Central Dogma?",
+      "options": [
+        "DNA → लिपिड → प्रोटीन / DNA → Lipid → Protein",
+        "प्रोटीन → mRNA → DNA / Protein → mRNA → DNA",
+        "mRNA → DNA → लिपिड / mRNA → DNA → Lipid",
+        "DNA → mRNA → प्रोटीन / DNA → mRNA → Protein"
+      ],
+      "answer": 3,
+      "explanation": "केंद्रीय सिद्धांत के अनुसार सूचना DNA से अनुलेखन द्वारा mRNA और अनुवाद द्वारा प्रोटीन में जाती है।\nInformation flows from DNA (transcription) to mRNA (translation) to protein."
+    },
+    {
+      "id": "C12BIO-05-144",
+      "q": "लैक ऑपेरॉन में कौन सा जीन लैक्टोज के प्रति कोशिका की पारगम्यता बढ़ाने वाले परमिएज एंजाइम का कूटलेखन करता है? / Which structural gene of the lac operon codes for permease?",
+      "options": [
+        "z जीन / z gene",
+        "i जीन / i gene",
+        "a जीन / a gene",
+        "y जीन / y gene"
+      ],
+      "answer": 3,
+      "explanation": "y जीन परमिएज एंजाइम का कूटलेखन करता है जो β-गैलेक्टोसाइड के प्रवेश को सुगम बनाता है।\nThe y gene of the lac operon encodes permease."
+    },
+    {
+      "id": "C12BIO-05-145",
+      "q": "लैक ऑपेरॉन में कौन सा जीन ट्रांसएसिटाइलेज एंजाइम का कूटलेखन करता है? / Which structural gene of the lac operon codes for transacetylase?",
+      "options": [
+        "z जीन / z gene",
+        "a जीन / a gene",
+        "y जीन / y gene",
+        "i जीन / i gene"
+      ],
+      "answer": 1,
+      "explanation": "a जीन ट्रांसएसिटाइलेज का निर्माण करता है।\nThe a gene encodes the enzyme transacetylase."
+    },
+    {
+      "id": "C12BIO-05-146",
+      "q": "DNA के किस गुण के कारण वाटसन और क्रिक को अर्ध-संरक्षी प्रतिकृति का विचार सूझा? / Which feature of the DNA double helix suggested semiconservative replication to Watson and Crick?",
+      "options": [
+        "पूरक क्षार युग्मन (complementary base pairing) / Complementary base pairing",
+        "केवल फॉस्फेट की उपस्थिति / Presence of phosphate only",
+        "केवल लंबाई / Length only",
+        "द्विवलयी प्यूरीन / Double-ringed purines"
+      ],
+      "answer": 0,
+      "explanation": "पूरक क्षार युग्मन के कारण प्रत्येक रज्जुक नए पूरक रज्जुक के निर्माण हेतु साँचे का कार्य कर सकता है।\nSpecific complementary base pairing allowed each strand to act as a template for synthesising a new strand."
+    },
+    {
+      "id": "C12BIO-05-147",
+      "q": "प्रोकैरियोट्स में DNA केंद्रक के बिना किस क्षेत्र में धनावेशित प्रोटीनों के साथ संगठित रहता है? / In prokaryotes like E. coli, negatively charged DNA is held with positively charged proteins in a region termed:",
+      "options": [
+        "न्यूक्लियोसोम / Nucleosome",
+        "गॉल्जीकाय / Golgi body",
+        "राइबोसोम / Ribosome",
+        "केंद्रकाभ (न्यूक्लियोइड) / Nucleoid"
+      ],
+      "answer": 3,
+      "explanation": "प्रोकैरियोट्स में सुस्पष्ट केंद्रक नहीं होता और DNA न्यूक्लियोइड क्षेत्र में बड़े लूपों में व्यवस्थित रहता है।\nIn prokaryotes, DNA is organised in large loops held by proteins in the nucleoid."
+    },
+    {
+      "id": "C12BIO-05-148",
+      "q": "अनावश्यक त्रिक (नॉनसेंस/समापक) कोडॉन की संख्या कितनी होती है? / How many stop (nonsense) codons exist in the universal genetic code?",
+      "options": [
+        "दो / Two",
+        "एक / One",
+        "चार / Four",
+        "तीन / Three"
+      ],
+      "answer": 3,
+      "explanation": "UAA, UAG और UGA तीन समापक कोडॉन होते हैं जो किसी अमीनो अम्ल को कोडित नहीं करते।\nThere are three stop codons: UAA, UAG, and UGA."
+    },
+    {
+      "id": "C12BIO-05-149",
+      "q": "अनुवाद (प्रोटीन संश्लेषण) के दौरान एक पॉलीपेप्टाइड श्रृंखला में अमीनो अम्लों को जोड़ने वाला बंध कौन सा है? / Which chemical bond links two adjacent amino acids during translation?",
+      "options": [
+        "एस्टर बंध / Ester bond",
+        "ग्लाइकोसिडिक बंध / Glycosidic bond",
+        "फॉस्फोडाइएस्टर बंध / Phosphodiester bond",
+        "पेप्टाइड बंध / Peptide bond"
+      ],
+      "answer": 3,
+      "explanation": "राइबोसोम पर अमीनो अम्ल आपस में पेप्टाइड बंध द्वारा जुड़कर पॉलीपेप्टाइड बनाते हैं।\nAmino acids are joined by peptide bonds to form a polypeptide chain."
+    },
+    {
+      "id": "C12BIO-05-150",
+      "q": "यूकैरियोट्स में hnRNA के 5'-सिरे पर कैपिंग और 3'-सिरे पर टेलिंग का मुख्य उद्देश्य क्या है? / What is the primary role of capping and tailing in eukaryotic hnRNA processing?",
+      "options": [
+        "पॉलीप्लॉइडी रोकना / Preventing polyploidy",
+        "कोशिका विभाजन / Cell division",
+        "परिपक्व mRNA को स्थायित्व प्रदान करना और अनुवाद में सहायता / Protecting mRNA from degradation and aiding translation",
+        "DNA की प्रतिकृति / DNA replication"
+      ],
+      "answer": 2,
+      "explanation": "कैपिंग और टेलिंग mRNA को अपघटन से बचाते हैं और केंद्रक से बाहर निकलकर राइबोसोम से जुड़ने में सहायता करते हैं।\nCapping and tailing stabilise mRNA and aid in nuclear export and translation initiation."
+    },
+    {
+      "id": "C12BIO-05-151",
+      "q": "DNA फिंगरप्रिंटिंग का एक महत्वपूर्ण न्यायालयिक (फोरेंसिक) उपयोग क्या है? / What is a major forensic application of DNA fingerprinting?",
+      "options": [
+        "फसल उत्पादन बढ़ाना / Increasing crop yield",
+        "दूध उत्पादन बढ़ाना / Increasing milk yield",
+        "पैतृत्व विवादों का निपटारा और अपराधियों की पहचान / Solving paternity disputes and identifying criminals",
+        "परागकण भंडारण / Pollen storage"
+      ],
+      "answer": 2,
+      "explanation": "VNTR पैटर्न की विशिष्टता के कारण DNA फिंगरप्रिंटिंग का उपयोग पितृत्व निर्धारण और अपराध जाँच में होता है।\nDNA fingerprinting is widely used in forensics and resolving paternity disputes."
+    },
+    {
+      "id": "C12BIO-05-152",
+      "q": "HGP के अनुमान के अनुसार मानव जीनोम के एक क्षार युग्म के अनुक्रमण की लागत लगभग कितनी डॉलर आंकी गई थी? / At the start of HGP, the estimated cost of sequencing was approximately how much per base pair?",
+      "options": [
+        "30 अमेरिकी डॉलर / 30 US dollars",
+        "300 अमेरिकी डॉलर / 300 US dollars",
+        "3 अमेरिकी डॉलर / 3 US dollars",
+        "0.03 अमेरिकी डॉलर / 0.03 US dollars"
+      ],
+      "answer": 2,
+      "explanation": "लगभग 3 × 10^9 bp के लिए $3 प्रति क्षार की दर से परियोजना की कुल अनुमानित लागत लगभग 9 बिलियन अमेरिकी डॉलर थी।\nAt $3 per bp, the estimated cost of the Human Genome Project was about 9 billion US dollars."
+    },
+    {
+      "id": "C12BIO-05-153",
+      "q": "मानव में किस प्रकार की जीनोम अनुक्रमण विधि में पूरे जीनोम (कोडिंग और नॉन-कोडिंग दोनों) का अनुक्रमण करके फिर कार्यों का निर्धारण किया गया? / The HGP approach of blindly sequencing the whole genome and later assigning functions is called:",
+      "options": [
+        "ESTs / ESTs",
+        "सदर्न ब्लॉटिंग / Southern blotting",
+        "अनुक्रम टिप्पण (सीक्वेंस एनोटेशन) / Sequence Annotation",
+        "VNTR / VNTR"
+      ],
+      "answer": 2,
+      "explanation": "संपूर्ण जीनोम (कोडिंग व नॉन-कोडिंग) को अनुक्रमित कर उनके कार्य निर्दिष्ट करने की विधि सीक्वेंस एनोटेशन कहलाती है।\nSequence annotation sequences the entire genome before assigning functions to regions."
+    },
+    {
+      "id": "C12BIO-05-154",
+      "q": "डीएनए प्रतिकृति के दौरान प्रतिकृति द्विशाख में 'अर्ध-संरक्षी' (semiconservative) शब्द का अर्थ क्या है? / What does 'semiconservative' DNA replication mean?",
+      "options": [
+        "प्रत्येक नए DNA अणु में एक पुराना (पैतृक) और एक नया संश्लेषित रज्जुक होता है / Each daughter DNA molecule retains one parental strand and one newly synthesised strand",
+        "दोनों रज्जुक पुराने होते हैं / Both strands are old",
+        "केवल एक DNA बनता है / Only one DNA forms",
+        "दोनों रज्जुक नए होते हैं / Both strands are new"
+      ],
+      "answer": 0,
+      "explanation": "अर्ध-संरक्षी प्रतिकृति में संतति DNA का प्रत्येक अणु एक पैतृक रज्जुक और एक नव-संश्लेषित रज्जुक रखता है।\nIn semiconservative replication, each daughter DNA retains one original parental strand and one newly synthesised strand."
+    },
+    {
+      "id": "C12BIO-05-155",
+      "q": "निम्नलिखित में से किस जीव में 100 से कम नहीं, बल्कि 4.6 मिलियन क्षार युग्म होते हैं? / What is the haploid genome size of E. coli compared to humans?",
+      "options": [
+        "ई. कोलाई में 4.6 × 10^6 bp और मानव अगुणित में 3.3 × 10^9 bp / E. coli has 4.6 × 10^6 bp and haploid human has 3.3 × 10^9 bp",
+        "मानव में 5386 bp / 5386 bp in humans",
+        "दोनों में समान / Equal in both",
+        "ई. कोलाई में अधिक / Higher in E. coli"
+      ],
+      "answer": 0,
+      "explanation": "ई. कोलाई का जीनोम 4.6 × 10^6 bp का होता है जो मानव अगुणित जीनोम (3.3 × 10^9 bp) से काफी छोटा है।\nE. coli has 4.6 × 10^6 bp, far smaller than the haploid human genome of 3.3 × 10^9 bp."
+    }
+  ]
+}

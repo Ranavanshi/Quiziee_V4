@@ -1,0 +1,1807 @@
+{
+  "chapter": 12,
+  "chapterName": "पारितंत्र / Ecosystem",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-12-001",
+      "q": "निम्नलिखित में से कौन सा मानव-निर्मित (man-made) पारितंत्र का उदाहरण है? / Which of the following is an example of a man-made ecosystem?",
+      "options": [
+        "वन और घास का मैदान / Forest and grassland",
+        "फसल का खेत और एक्वेरियम / Crop field and aquarium",
+        "नदी और मुहाना / River and estuary",
+        "मरुस्थल और झील / Desert and lake"
+      ],
+      "answer": 1,
+      "explanation": "फसल के खेत और एक्वेरियम (जलजीवशाला) को मानव-निर्मित पारितंत्र माना जा सकता है।\nCrop fields and an aquarium may be considered as man-made ecosystems."
+    },
+    {
+      "id": "C12BIO-12-002",
+      "q": "एक पारितंत्र के चार प्रमुख कार्यात्मक घटक कौन से हैं? / What are the four functional components of an ecosystem according to NCERT?",
+      "options": [
+        "जन्म, मृत्यु, आप्रवासन और उत्प्रवासन / Birth, death, immigration and emigration",
+        "श्वसन, उत्सर्जन, पाचन और परिसंचरण / Respiration, excretion, digestion and circulation",
+        "उत्पादकता, अपघटन, ऊर्जा प्रवाह और पोषक चक्रण / Productivity, decomposition, energy flow and nutrient cycling",
+        "प्रकाश संश्लेषण, परागण, निषेचन और प्रकीर्णन / Photosynthesis, pollination, fertilisation and dispersal"
+      ],
+      "answer": 2,
+      "explanation": "NCERT के अनुसार किसी पारितंत्र के चार प्रमुख कार्यात्मक पक्ष हैं: (i) उत्पादकता, (ii) अपघटन, (iii) ऊर्जा प्रवाह, और (iv) पोषक चक्रण।\nThe four functional aspects of an ecosystem are productivity, decomposition, energy flow and nutrient cycling."
+    },
+    {
+      "id": "C12BIO-12-003",
+      "q": "विभिन्न स्तरों पर विभिन्न जातियों के ऊर्ध्वाधर वितरण (vertical distribution) को क्या कहते हैं? / The vertical distribution of different species occupying different levels in an ecosystem is called?",
+      "options": [
+        "अपघटन (Decomposition) / Decomposition",
+        "अवसादन (Sedimentation) / Sedimentation",
+        "उत्पादकता (Productivity) / Productivity",
+        "स्तरविन्यास (Stratification) / Stratification"
+      ],
+      "answer": 3,
+      "explanation": "विभिन्न स्तरों पर विभिन्न जातियों के ऊर्ध्वाधर वितरण को स्तरविन्यास (stratification) कहते हैं; जैसे वन में शीर्ष पर वृक्ष, मध्य में झाड़ियाँ व नीचे शाक/घास।\nVertical distribution of different species occupying different levels is called stratification."
+    },
+    {
+      "id": "C12BIO-12-004",
+      "q": "एक वन पारितंत्र में स्तरविन्यास का सही क्रम (ऊपर से नीचे की ओर) क्या है? / What is the correct top-to-bottom vertical stratification in a forest ecosystem?",
+      "options": [
+        "घास → वृक्ष → झाड़ियाँ / Grasses → Trees → Shrubs",
+        "शाक → झाड़ियाँ → वृक्ष / Herbs → Shrubs → Trees",
+        "झाड़ियाँ → वृक्ष → शाक / Shrubs → Trees → Herbs",
+        "वृक्ष → झाड़ियाँ → शाक और घास / Trees → Shrubs → Herbs and grasses"
+      ],
+      "answer": 3,
+      "explanation": "वन में वृक्ष सबसे ऊपरी स्तर, झाड़ियाँ द्वितीय स्तर और शाक व घास सबसे निचला स्तर बनाते हैं।\nTrees occupy the top vertical strata, shrubs the second, and herbs and grasses the bottom layers."
+    },
+    {
+      "id": "C12BIO-12-005",
+      "q": "एक तालाब पारितंत्र में स्वपोषी घटक मुख्यतः कौन होते हैं? / What are the primary autotrophic components of a pond ecosystem?",
+      "options": [
+        "पादपप्लवक (phytoplankton), कुछ शैवाल तथा तैरने वाले/जलमग्न/सीमांत पादप / Phytoplankton, some algae and floating/submerged/marginal plants",
+        "केवल मछलियाँ और मेंढक / Only fish and frogs",
+        "केवल कवक और जीवाणु / Only fungi and bacteria",
+        "केवल प्राणिप्लवक / Only zooplankton"
+      ],
+      "answer": 0,
+      "explanation": "तालाब में स्वपोषी घटक पादपप्लवक, कुछ शैवाल तथा तैरने वाले, जलमग्न और किनारों पर पाए जाने वाले पादप होते हैं।\nAutotrophic components of a pond include phytoplankton, algae and floating, submerged and marginal plants."
+    },
+    {
+      "id": "C12BIO-12-006",
+      "q": "तालाब पारितंत्र में प्रमुख अपघटक (decomposers) कौन से जीव होते हैं? / Who are the main decomposers in a pond ecosystem?",
+      "options": [
+        "कवक, जीवाणु और कशाभिक (flagellates) / Fungi, bacteria and flagellates",
+        "पादपप्लवक और शैवाल / Phytoplankton and algae",
+        "केवल बड़ी मछलियाँ / Only large fish",
+        "केवल पक्षी / Only birds"
+      ],
+      "answer": 0,
+      "explanation": "तालाब के तल में विशेष रूप से प्रचुर मात्रा में पाए जाने वाले कवक, जीवाणु और कशाभिक प्रमुख अपघटक होते हैं।\nThe decomposers in a pond are fungi, bacteria and flagellates especially abundant in the bottom."
+    },
+    {
+      "id": "C12BIO-12-007",
+      "q": "प्रकाश संश्लेषण के दौरान पौधों द्वारा एक निश्चित समय में प्रति इकाई क्षेत्र में उत्पादित जैवभार या कार्बनिक पदार्थ की मात्रा क्या कहलाती है? / The amount of biomass or organic matter produced per unit area over a time period by plants during photosynthesis is called?",
+      "options": [
+        "प्राथमिक उत्पादन (Primary production) / Primary production",
+        "द्वितीयक उत्पादकता (Secondary productivity) / Secondary productivity",
+        "ह्यूमिफिकेशन (Humification) / Humification",
+        "अपघटन (Decomposition) / Decomposition"
+      ],
+      "answer": 0,
+      "explanation": "प्राथमिक उत्पादन प्रति इकाई क्षेत्र में एक समयावधि में पौधों द्वारा प्रकाश संश्लेषण से उत्पन्न जैवभार या कार्बनिक पदार्थ की मात्रा है।\nPrimary production is the amount of biomass/organic matter produced per unit area over a time period by plants during photosynthesis."
+    },
+    {
+      "id": "C12BIO-12-008",
+      "q": "जैवभार उत्पादन की दर (rate of biomass production) को किस रूप में व्यक्त किया जाता है? / Productivity (rate of biomass production) is expressed in terms of?",
+      "options": [
+        "g m⁻² yr⁻¹ या (kcal m⁻²) yr⁻¹ / g m⁻² yr⁻¹ or (kcal m⁻²) yr⁻¹",
+        "केवल डिग्री सेल्सियस / Only °C",
+        "केवल लीटर प्रति सेकंड / Only L/s",
+        "केवल मीटर या सेंटीमीटर / Only m or cm"
+      ],
+      "answer": 0,
+      "explanation": "उत्पादकता को विभिन्न पारितंत्रों की तुलना हेतु भार (g m⁻² yr⁻¹) या ऊर्जा ((kcal m⁻²) yr⁻¹) की दर के रूप में व्यक्त किया जाता है।\nProductivity is expressed in terms of g m⁻² yr⁻¹ or (kcal m⁻²) yr⁻¹."
+    },
+    {
+      "id": "C12BIO-12-009",
+      "q": "सकल प्राथमिक उत्पादकता (GPP) और नेट प्राथमिक उत्पादकता (NPP) के बीच सही संबंध क्या है? / What is the correct relationship between GPP, R and NPP?",
+      "options": [
+        "GPP × R = NPP / GPP × R = NPP",
+        "NPP - R = GPP / NPP - R = GPP",
+        "GPP - R = NPP / GPP - R = NPP",
+        "GPP + R = NPP / GPP + R = NPP"
+      ],
+      "answer": 2,
+      "explanation": "पौधों द्वारा प्रकाश संश्लेषण से उत्पन्न कुल कार्बनिक पदार्थ (GPP) में से श्वसन हानि (R) घटाने पर उपलब्ध जैवभार (NPP) प्राप्त होता है: GPP - R = NPP।\nGross primary productivity minus respiration losses is net primary productivity: GPP - R = NPP."
+    },
+    {
+      "id": "C12BIO-12-010",
+      "q": "उपभोक्ताओं (विषमपोषियों) द्वारा नए कार्बनिक पदार्थ के निर्माण की दर क्या कहलाती है? / The rate of formation of new organic matter by consumers is called?",
+      "options": [
+        "नेट प्राथमिक उत्पादकता (NPP) / Net primary productivity (NPP)",
+        "खनिजीकरण (Mineralisation) / Mineralisation",
+        "द्वितीयक उत्पादकता (Secondary productivity) / Secondary productivity",
+        "सकल प्राथमिक उत्पादकता (GPP) / Gross primary productivity (GPP)"
+      ],
+      "answer": 2,
+      "explanation": "द्वितीयक उत्पादकता उपभोक्ताओं (विषमपोषियों) द्वारा नए कार्बनिक पदार्थ के निर्माण की दर के रूप में परिभाषित है।\nSecondary productivity is defined as the rate of formation of new organic matter by consumers."
+    },
+    {
+      "id": "C12BIO-12-011",
+      "q": "समग्र जीवमंडल की वार्षिक शुद्ध प्राथमिक उत्पादकता (शुष्क भार) लगभग कितनी होती है? / The annual net primary productivity (dry weight) of the whole biosphere is approximately?",
+      "options": [
+        "55 बिलियन टन / 55 billion tons",
+        "115 बिलियन टन / 115 billion tons",
+        "170 बिलियन टन / 170 billion tons",
+        "500 बिलियन टन / 500 billion tons"
+      ],
+      "answer": 2,
+      "explanation": "संपूर्ण जीवमंडल की वार्षिक नेट प्राथमिक उत्पादकता (शुष्क भार) लगभग 170 बिलियन टन है।\nThe annual net primary productivity of the whole biosphere is approximately 170 billion tons (dry weight)."
+    },
+    {
+      "id": "C12BIO-12-012",
+      "q": "पृथ्वी की सतह का लगभग 70% भाग घेरने वाले महासागरों की वार्षिक उत्पादकता लगभग कितनी है? / Despite occupying about 70% of Earth's surface, the productivity of the oceans is only?",
+      "options": [
+        "55 बिलियन टन / 55 billion tons",
+        "115 बिलियन टन / 115 billion tons",
+        "200 बिलियन टन / 200 billion tons",
+        "170 बिलियन टन / 170 billion tons"
+      ],
+      "answer": 0,
+      "explanation": "महासागर पृथ्वी की सतह का 70% होने के बावजूद केवल 55 बिलियन टन उत्पादकता देते हैं, जबकि शेष 115 बिलियन टन भूमि से आता है।\nThe productivity of the oceans is only 55 billion tons; the rest is on land (115 billion tons)."
+    },
+    {
+      "id": "C12BIO-12-013",
+      "q": "भूमि (terrestrial ecosystems) की वार्षिक नेट प्राथमिक उत्पादकता लगभग कितनी है? / What is the approximate annual net primary productivity of land?",
+      "options": [
+        "55 बिलियन टन / 55 billion tons",
+        "170 बिलियन टन / 170 billion tons",
+        "15 बिलियन टन / 15 billion tons",
+        "115 बिलियन टन / 115 billion tons"
+      ],
+      "answer": 3,
+      "explanation": "कुल 170 बिलियन टन में से महासागर 55 बिलियन टन और भूमि 115 बिलियन टन वार्षिक नेट प्राथमिक उत्पादकता योगदान देती है।\nOf 170 billion tons total, land contributes 115 billion tons (170 - 55 = 115)."
+    },
+    {
+      "id": "C12BIO-12-014",
+      "q": "अपघटन की क्रिया के लिए कच्चा माल (dead plant/animal remains and fecal matter) क्या कहलाता है? / What is the raw material for decomposition?",
+      "options": [
+        "खड़ी फसल (Standing crop) / Standing crop",
+        "अपरद (Detritus) / Detritus",
+        "ह्यूमस (Humus) / Humus",
+        "प्राणिप्लवक (Zooplankton) / Zooplankton"
+      ],
+      "answer": 1,
+      "explanation": "मृत पादप अवशेष (पत्तियाँ, छाल, पुष्प), मृत जंतु अवशेष और मल पदार्थ मिलकर अपरद (detritus) बनाते हैं जो अपघटन का कच्चा माल है।\nDetritus (dead plant/animal remains and fecal matter) is the raw material for decomposition."
+    },
+    {
+      "id": "C12BIO-12-015",
+      "q": "अपघटन के महत्वपूर्ण चरणों का सही क्रम क्या है? / What is the correct sequence of the important steps in decomposition?",
+      "options": [
+        "खनिजीकरण → ह्यूमिफिकेशन → अपचयन → निक्षालन → खंडन / Mineralisation → Humification → Catabolism → Leaching → Fragmentation",
+        "खंडन → निक्षालन → अपचयन → ह्यूमिफिकेशन → खनिजीकरण / Fragmentation → Leaching → Catabolism → Humification → Mineralisation",
+        "निक्षालन → खनिजीकरण → खंडन → ह्यूमिफिकेशन → अपचयन / Leaching → Mineralisation → Fragmentation → Humification → Catabolism",
+        "ह्यूमिफिकेशन → खंडन → अपचयन → निक्षालन → खनिजीकरण / Humification → Fragmentation → Catabolism → Leaching → Mineralisation"
+      ],
+      "answer": 1,
+      "explanation": "अपघटन के चरण हैं: खंडन (fragmentation), निक्षालन (leaching), अपचयन (catabolism), ह्यूमिफिकेशन (humification) और खनिजीकरण (mineralisation)।\nThe steps are fragmentation, leaching, catabolism, humification and mineralisation."
+    },
+    {
+      "id": "C12BIO-12-016",
+      "q": "केंचुए जैसे अपरदाहारी (detritivores) अपरद को छोटे कणों में तोड़ते हैं; इस प्रक्रिया को क्या कहते हैं? / Detritivores like earthworms break down detritus into smaller particles; this process is called?",
+      "options": [
+        "खनिजीकरण (Mineralisation) / Mineralisation",
+        "खंडन (Fragmentation) / Fragmentation",
+        "अपचयन (Catabolism) / Catabolism",
+        "निक्षालन (Leaching) / Leaching"
+      ],
+      "answer": 1,
+      "explanation": "केंचुए जैसे अपरदाहारियों द्वारा अपरद को छोटे-छोटे कणों में तोड़ने की प्रक्रिया खंडन (fragmentation) कहलाती है।\nFragmentation is the breakdown of detritus into smaller particles by detritivores such as earthworms."
+    },
+    {
+      "id": "C12BIO-12-017",
+      "q": "निक्षालन (Leaching) प्रक्रिया में क्या होता है? / What occurs during the process of leaching?",
+      "options": [
+        "केंचुआ पत्तियों को चबाता है / Earthworms chew dead leaves",
+        "CO2 हवा में उड़ती है / CO2 escapes into air",
+        "ह्यूमस का निर्माण होता है / Humus is formed",
+        "जल में घुलनशील अकार्बनिक पोषक तत्व मृदा संस्तर में नीचे जाकर अनुपलब्ध लवणों के रूप में अवक्षेपित हो जाते हैं / Water-soluble inorganic nutrients go down into soil horizon and precipitate as unavailable salts"
+      ],
+      "answer": 3,
+      "explanation": "निक्षालन में जल-घुलनशील अकार्बनिक पोषक तत्व मृदा के निचले स्तरों में जाकर अनुपलब्ध लवण के रूप में अवक्षेपित हो जाते हैं।\nBy leaching, water-soluble inorganic nutrients go down into the soil horizon and get precipitated as unavailable salts."
+    },
+    {
+      "id": "C12BIO-12-018",
+      "q": "जीवाणु और कवक के एंजाइमों द्वारा अपरद को सरल अकार्बनिक पदार्थों में निम्नीकृत करने की क्रिया क्या कहलाती है? / Degradation of detritus into simpler inorganic substances by bacterial and fungal enzymes is called?",
+      "options": [
+        "खंडन (Fragmentation) / Fragmentation",
+        "अपचयन (Catabolism) / Catabolism",
+        "ह्यूमिफिकेशन (Humification) / Humification",
+        "निक्षालन (Leaching) / Leaching"
+      ],
+      "answer": 1,
+      "explanation": "जीवाणु एवं कवक एंजाइमों द्वारा अपरद का सरल अकार्बनिक पदार्थों में अपघटन अपचयन (catabolism) कहलाता है।\nCatabolism is the enzymatic degradation of detritus into simpler inorganic substances by bacteria and fungi."
+    },
+    {
+      "id": "C12BIO-12-019",
+      "q": "ह्यूमस (Humus) की प्रमुख विशेषता क्या है? / Which is a characteristic feature of humus?",
+      "options": [
+        "तेजी से एक दिन में नष्ट हो जाता है / Decomposes completely within a day",
+        "गहरे रंग का अक्रिस्टलीय पदार्थ जो सूक्ष्मजीवी क्रिया के प्रति अत्यधिक प्रतिरोधी होता है / Dark-coloured amorphous substance highly resistant to microbial action",
+        "सफेद रंग का जल-घुलनशील लवण / White water-soluble salt",
+        "पोषक तत्वों का कोई भंडार नहीं है / Contains zero nutrients"
+      ],
+      "answer": 1,
+      "explanation": "ह्यूमस एक गहरे रंग का अक्रिस्टलीय (amorphous) पदार्थ है जो सूक्ष्मजीवी क्रिया के प्रति अत्यधिक प्रतिरोधी होता है और पोषक तत्वों का भंडार है।\nHumus is a dark-coloured amorphous substance highly resistant to microbial action and serves as a reservoir of nutrients."
+    },
+    {
+      "id": "C12BIO-12-020",
+      "q": "ह्यूमस के धीमे अपघटन द्वारा अकार्बनिक पोषक तत्वों के मुक्त होने की प्रक्रिया क्या कहलाती है? / Release of inorganic nutrients from humus by further microbial degradation is called?",
+      "options": [
+        "उत्पादकता (Productivity) / Productivity",
+        "निक्षालन (Leaching) / Leaching",
+        "खनिजीकरण (Mineralisation) / Mineralisation",
+        "खंडन (Fragmentation) / Fragmentation"
+      ],
+      "answer": 2,
+      "explanation": "ह्यूमस के सूक्ष्मजीवी अपघटन से अकार्बनिक पोषक तत्वों का मुक्त होना खनिजीकरण (mineralisation) कहलाता है।\nMineralisation is the release of inorganic nutrients from humus by microbes."
+    },
+    {
+      "id": "C12BIO-12-021",
+      "q": "अपघटन मुख्य रूप से किस प्रकार की प्रक्रिया है? / Decomposition is largely which type of process?",
+      "options": [
+        "अवायवीय प्रक्रिया / Anaerobic process",
+        "प्रकाश संश्लेषी प्रक्रिया / Photosynthetic process",
+        "ऑक्सीजन-आवश्यक (वायवीय) प्रक्रिया / Oxygen-requiring (aerobic) process",
+        "अजैविक रासायनिक विस्फोट / Abiotic explosion"
+      ],
+      "answer": 2,
+      "explanation": "अपघटन मुख्यतः एक ऑक्सीजन-आवश्यक (oxygen-requiring) प्रक्रिया है; अवायवीयता (anaerobiosis) इसे बाधित करती है।\nDecomposition is largely an oxygen-requiring process; anaerobiosis inhibits it."
+    },
+    {
+      "id": "C12BIO-12-022",
+      "q": "किस स्थिति में अपघटन की दर सबसे धीमी होती है? / When is the rate of decomposition slowest?",
+      "options": [
+        "जब अपरद शर्करा से समृद्ध हो / When detritus is rich in sugars",
+        "जब वातावरण गर्म और नम हो / When environment is warm and moist",
+        "जब अपरद लिग्निन और काइटिन से समृद्ध हो / When detritus is rich in lignin and chitin",
+        "जब अपरद नाइट्रोजन से समृद्ध हो / When detritus is rich in nitrogen"
+      ],
+      "answer": 2,
+      "explanation": "लिग्निन और काइटिन की अधिकता होने पर अपघटन धीमा होता है, जबकि नाइट्रोजन व जल-घुलनशील पदार्थों (शर्करा) की अधिकता से यह तीव्र होता है।\nDecomposition rate is slower if detritus is rich in lignin and chitin."
+    },
+    {
+      "id": "C12BIO-12-023",
+      "q": "कौन से जलवायु कारक अपघटन की दर को सबसे अधिक बढ़ाते हैं? / Which climatic conditions favour faster decomposition?",
+      "options": [
+        "अत्यधिक ठंडा और शुष्क वातावरण / Very cold and dry environment",
+        "बर्फ़ीला मरुस्थल / Frozen desert",
+        "उष्ण और नम (Warm and moist) वातावरण / Warm and moist environment",
+        "कम तापमान और अवायवीयता / Low temperature and anaerobiosis"
+      ],
+      "answer": 2,
+      "explanation": "गर्म और नम वातावरण अपघटन को तीव्र करता है, जबकि कम तापमान और अवायवीयता (anaerobiosis) इसे धीमा कर देते हैं।\nWarm and moist environment favours decomposition, whereas low temperature and anaerobiosis inhibit it."
+    },
+    {
+      "id": "C12BIO-12-024",
+      "q": "गहरे समुद्र के जल-तापीय पारितंत्र को छोड़कर पृथ्वी के सभी पारितंत्रों के लिए ऊर्जा का एकमात्र स्रोत क्या है? / Except for the deep-sea hydrothermal ecosystem, what is the only source of energy for all ecosystems on Earth?",
+      "options": [
+        "सूर्य (Sun) / The Sun",
+        "समुद्री लवण / Sea salt",
+        "चंद्रमा / The Moon",
+        "भू-तापीय गैस / Geothermal gas"
+      ],
+      "answer": 0,
+      "explanation": "सूर्य पृथ्वी के सभी पारितंत्रों (गहरे समुद्र के जल-तापीय पारितंत्र को छोड़कर) के लिए ऊर्जा का एकमात्र स्रोत है।\nExcept for the deep-sea hydrothermal ecosystem, the Sun is the only source of energy for all ecosystems on Earth."
+    },
+    {
+      "id": "C12BIO-12-025",
+      "q": "आपतित सौर विकिरण (incident solar radiation) का कितना प्रतिशत प्रकाश संश्लेषणात्मक सक्रिय विकिरण (PAR) होता है? / What percentage of incident solar radiation is photosynthetically active radiation (PAR)?",
+      "options": [
+        "50% से कम / Less than 50%",
+        "90% से अधिक / More than 90%",
+        "केवल 1% / Only 1%",
+        "लगभग 75% / About 75%"
+      ],
+      "answer": 0,
+      "explanation": "आपतित सौर विकिरण में से 50% से कम भाग प्रकाश संश्लेषणात्मक सक्रिय विकिरण (PAR) होता है।\nOf the incident solar radiation, less than 50 per cent of it is photosynthetically active radiation (PAR)."
+    },
+    {
+      "id": "C12BIO-12-026",
+      "q": "पौधे PAR (प्रकाश संश्लेषणात्मक सक्रिय विकिरण) का केवल कितना प्रतिशत ग्रहण कर पाते हैं? / Plants capture only what percentage of PAR to sustain the entire living world?",
+      "options": [
+        "80–90% / 80–90%",
+        "0.01% / 0.01%",
+        "2–10% / 2–10%",
+        "50–60% / 50–60%"
+      ],
+      "answer": 2,
+      "explanation": "पौधे केवल 2 से 10% PAR ही ग्रहण करते हैं और यही थोड़ी सी ऊर्जा संपूर्ण जीव जगत का भरण-पोषण करती है।\nPlants capture only 2–10 per cent of the PAR, and this small amount sustains the entire living world."
+    },
+    {
+      "id": "C12BIO-12-027",
+      "q": "सूर्य से उत्पादकों और फिर उपभोक्ताओं तक ऊर्जा का प्रवाह कैसा होता है? / How does energy flow in an ecosystem from sun to producers to consumers?",
+      "options": [
+        "द्विदिशीय (Bidirectional) / Bidirectional",
+        "यादृच्छिक (Random) / Random",
+        "चक्रीय (Cyclic) / Cyclic",
+        "एकदिशीय (Unidirectional) / Unidirectional"
+      ],
+      "answer": 3,
+      "explanation": "किसी पारितंत्र में सूर्य से उत्पादकों और उत्पादकों से उपभोक्ताओं तक ऊर्जा का प्रवाह सदैव एकदिशीय (unidirectional) होता है।\nEnergy flow in an ecosystem is always unidirectional."
+    },
+    {
+      "id": "C12BIO-12-028",
+      "q": "स्थलीय पारितंत्र में ऊर्जा प्रवाह का प्रमुख वाहक (major conduit) कौन सी खाद्य श्रृंखला है? / In a terrestrial ecosystem, which food chain is the major conduit for energy flow?",
+      "options": [
+        "परजीवी खाद्य श्रृंखला / Parasitic food chain",
+        "चारण खाद्य श्रृंखला (GFC) / Grazing food chain (GFC)",
+        "कृत्रिम खाद्य श्रृंखला / Artificial food chain",
+        "अपरद खाद्य श्रृंखला (DFC) / Detritus food chain (DFC)"
+      ],
+      "answer": 3,
+      "explanation": "स्थलीय पारितंत्र में चारण खाद्य श्रृंखला (GFC) की अपेक्षा अपरद खाद्य श्रृंखला (DFC) से होकर बहुत अधिक ऊर्जा प्रवाहित होती है।\nIn a terrestrial ecosystem, a much larger fraction of energy flows through the detritus food chain than through the GFC."
+    },
+    {
+      "id": "C12BIO-12-029",
+      "q": "जलीय पारितंत्र (aquatic ecosystem) में ऊर्जा प्रवाह का प्रमुख वाहक कौन सी खाद्य श्रृंखला है? / In an aquatic ecosystem, which is the major conduit for energy flow?",
+      "options": [
+        "अपरद खाद्य श्रृंखला (DFC) / Detritus food chain (DFC)",
+        "चारण खाद्य श्रृंखला (GFC) / Grazing food chain (GFC)",
+        "परजीवी श्रृंखला / Parasitic chain",
+        "अजैविक श्रृंखला / Abiotic chain"
+      ],
+      "answer": 1,
+      "explanation": "जलीय पारितंत्र में चारण खाद्य श्रृंखला (GFC) ऊर्जा प्रवाह का प्रमुख वाहक (major conduit) होती है।\nIn an aquatic ecosystem, the Grazing Food Chain (GFC) is the major conduit for energy flow."
+    },
+    {
+      "id": "C12BIO-12-030",
+      "q": "किसी विशिष्ट समय पर प्रत्येक पोषी स्तर पर जीवित पदार्थ की कुछ मात्रा को क्या कहते हैं? / Each trophic level has a certain mass of living material at a particular time called?",
+      "options": [
+        "खड़ी फसल (Standing crop) / Standing crop",
+        "अपरद (Detritus) / Detritus",
+        "ह्यूमस (Humus) / Humus",
+        "स्थायी अवस्था (Standing state) / Standing state"
+      ],
+      "answer": 0,
+      "explanation": "प्रत्येक पोषी स्तर पर किसी विशिष्ट समय पर उपस्थित जीवित पदार्थ की मात्रा को खड़ी फसल (standing crop) कहते हैं।\nThe mass of living material at a trophic level at a particular time is called standing crop."
+    },
+    {
+      "id": "C12BIO-12-031",
+      "q": "जैवभार (biomass) का अधिक यथार्थ माप किस रूप में लिया जाता है? / Measurement of biomass in terms of which weight is more accurate?",
+      "options": [
+        "ताजा भार (Fresh weight) / Fresh weight",
+        "वायु भार / Air weight",
+        "शुष्क भार (Dry weight) / Dry weight",
+        "जल भार / Water weight"
+      ],
+      "answer": 2,
+      "explanation": "जीवों में जल की मात्रा बदलती रहती है, इसलिए शुष्क भार (dry weight) के रूप में जैवभार मापना अधिक सटीक है।\nMeasurement of biomass in terms of dry weight is more accurate than fresh weight."
+    },
+    {
+      "id": "C12BIO-12-032",
+      "q": "10 प्रतिशत नियम (10% law) के अनुसार एक पोषी स्तर से अगले पोषी स्तर में कितनी प्रतिशत ऊर्जा स्थानांतरित होती है? / According to the 10 per cent law, what percentage of energy is transferred to each subsequent trophic level?",
+      "options": [
+        "90% / 90%",
+        "केवल 10% / Only 10%",
+        "100% / 100%",
+        "50% / 50%"
+      ],
+      "answer": 1,
+      "explanation": "ऊर्जा स्थानांतरण के 10% नियम के अनुसार प्रत्येक पोषी स्तर पर केवल 10% ऊर्जा ही निचले स्तर से अगले स्तर में स्थानांतरित होती है।\nOnly 10 per cent of the energy is transferred to each trophic level from the lower trophic level."
+    },
+    {
+      "id": "C12BIO-12-033",
+      "q": "पारिस्थितिक पिरामिडों में कौन सा पिरामिड सदैव सीधा (upright) होता है और कभी उल्टा नहीं हो सकता? / Which ecological pyramid is ALWAYS upright and can never be inverted?",
+      "options": [
+        "संख्या का पिरामिड (Pyramid of number) / Pyramid of number",
+        "जैवभार का पिरामिड (Pyramid of biomass) / Pyramid of biomass",
+        "ऊर्जा का पिरामिड (Pyramid of energy) / Pyramid of energy",
+        "आयु पिरामिड (Age pyramid) / Age pyramid"
+      ],
+      "answer": 2,
+      "explanation": "ऊर्जा का पिरामिड सदैव सीधा होता है क्योंकि ऊर्जा जब एक पोषी स्तर से अगले स्तर में जाती है तो प्रत्येक चरण पर ऊष्मा के रूप में कुछ ऊर्जा अवश्य हानि होती है।\nPyramid of energy is always upright and can never be inverted because energy is always lost as heat at each step."
+    },
+    {
+      "id": "C12BIO-12-034",
+      "q": "समुद्र (sea) के पारितंत्र में जैवभार का पिरामिड सामान्यतः कैसा होता है? / What is the shape of the pyramid of biomass in the sea?",
+      "options": [
+        "गोलाकार / Circular",
+        "उल्टा (Inverted) / Inverted",
+        "सदैव सीधा (Upright) / Always upright",
+        "तर्कु आकार (Spindle-shaped) / Spindle-shaped"
+      ],
+      "answer": 1,
+      "explanation": "समुद्र में जैवभार का पिरामिड सामान्यतः उल्टा (inverted) होता है क्योंकि मछलियों का जैवभार पादपप्लवकों से कहीं अधिक होता है।\nThe pyramid of biomass in sea is generally inverted because the biomass of fishes far exceeds that of phytoplankton."
+    },
+    {
+      "id": "C12BIO-12-035",
+      "q": "एक बड़े वृक्ष (single tree) पर निर्भर कीटों और पक्षियों की संख्या का पिरामिड कैसा हो सकता है? / The pyramid of numbers for insects feeding on a big tree is?",
+      "options": [
+        "सदैव सीधा / Always upright",
+        "उल्टा या तर्कु आकार / Inverted or spindle-shaped",
+        "सदैव चपटा / Always flat",
+        "शून्य आकार / Zero shape"
+      ],
+      "answer": 1,
+      "explanation": "एक अकेले बड़े वृक्ष (1 उत्पादक) पर असंख्य कीट व अनेक पक्षी निर्भर रहते हैं, इसलिए संख्या पिरामिड उल्टा या तर्कु आकार बनता है।\nA single large tree supporting numerous insects forms an inverted/spindle-shaped pyramid of numbers."
+    },
+    {
+      "id": "C12BIO-12-036",
+      "q": "घास के मैदान (grassland ecosystem) में संख्या का पिरामिड कैसा होता है? / What is the shape of the pyramid of numbers in a grassland ecosystem?",
+      "options": [
+        "उल्टा (Inverted) / Inverted",
+        "अनियमित / Irregular",
+        "केवल रेखीय / Linear only",
+        "सीधा (Upright) / Upright"
+      ],
+      "answer": 3,
+      "explanation": "घास के मैदान में उत्पादकों (घासों) की संख्या सर्वाधिक होती है और उच्च स्तरों की ओर घटती जाती है; अतः संख्या पिरामिड सीधा होता है।\nIn a grassland ecosystem, the pyramid of numbers is upright."
+    },
+    {
+      "id": "C12BIO-12-037",
+      "q": "पारिस्थितिक पिरामिडों की एक प्रमुख सीमा (limitation) क्या है? / Which is a major limitation of ecological pyramids mentioned in NCERT?",
+      "options": [
+        "अपघटकों/मृतजीवियों को कोई स्थान नहीं दिया गया है / Saprophytes are not given any place in ecological pyramids",
+        "इसमें ऊर्जा की गणना नहीं होती / Energy is never counted",
+        "इसमें उत्पादकों को शामिल नहीं किया गया है / Producers are excluded",
+        "यह केवल पौधों पर लागू होता है / It applies only to plants"
+      ],
+      "answer": 0,
+      "explanation": "पारिस्थितिक पिरामिड में मृतजीवियों (saprophytes) को कोई स्थान नहीं दिया गया है, यद्यपि वे पारितंत्र में महत्वपूर्ण भूमिका निभाते हैं।\nSaprophytes are not given any place in ecological pyramids even though they play a vital role in the ecosystem."
+    },
+    {
+      "id": "C12BIO-12-038",
+      "q": "खाद्य श्रृंखला में यदि एक गौरैया बीज खाए और दूसरी समय पर कीट खाए, तो वह एक ही समय पर कितने पोषी स्तरों पर आ सकती है? / If a sparrow eats seeds sometimes and insects at other times, what does it illustrate?",
+      "options": [
+        "खाद्य जाल असंभव है / Food webs are impossible",
+        "पक्षी उत्पादक होते हैं / Birds are producers",
+        "एक ही जाति एक से अधिक पोषी स्तरों पर हो सकती है / A single species may occupy more than one trophic level",
+        "बीज मांसाहारी होते हैं / Seeds are carnivores"
+      ],
+      "answer": 2,
+      "explanation": "गौरैया जब बीज (प्राथमिक उपभोक्ता) और जब कीट (द्वितीयक उपभोक्ता) खाती है, तो वह एक ही पारितंत्र में अलग-अलग पोषी स्तरों पर होती है।\nA sparrow is a primary consumer when eating seeds/fruits and a secondary consumer when eating insects."
+    },
+    {
+      "id": "C12BIO-12-039",
+      "q": "चारण खाद्य श्रृंखला (GFC) में द्वितीय पोषी स्तर (T2) पर कौन होते हैं? / In a grazing food chain (GFC), which organisms occupy the second trophic level (T2)?",
+      "options": [
+        "शाकाहारी / प्राथमिक उपभोक्ता (Herbivores) / Herbivores (primary consumers)",
+        "अपघटक (Decomposers) / Decomposers",
+        "उत्पादक (Producers) / Producers",
+        "शीर्ष मांसाहारी (Top carnivores) / Top carnivores"
+      ],
+      "answer": 0,
+      "explanation": "उत्पादक प्रथम पोषी स्तर (T1), शाकाहारी/प्राथमिक उपभोक्ता द्वितीय (T2), और मांसाहारी तृतीय/चतुर्थ पोषी स्तर पर होते हैं।\nHerbivores (primary consumers) occupy the second trophic level (T2)."
+    },
+    {
+      "id": "C12BIO-12-040",
+      "q": "यदि उत्पादकों में 10,000 J ऊर्जा हो, तो 10% नियम के अनुसार तृतीय पोषी स्तर (द्वितीयक उपभोक्ता) को कितनी ऊर्जा मिलेगी? / If producers hold 10,000 J of energy, how much energy reaches the third trophic level (secondary consumers) under the 10% law?",
+      "options": [
+        "1000 J / 1000 J",
+        "100 J / 100 J",
+        "1 J / 1 J",
+        "10 J / 10 J"
+      ],
+      "answer": 1,
+      "explanation": "T1 = 10,000 J → T2 (10%) = 1,000 J → T3 (10%) = 100 J।\nT1: 10,000 J → T2: 1,000 J → T3: 100 J."
+    },
+    {
+      "id": "C12BIO-12-041",
+      "q": "खाद्य श्रृंखला में पोषी स्तरों की संख्या सीमित क्यों होती है? / Why is the number of trophic levels in a grazing food chain restricted?",
+      "options": [
+        "क्योंकि शाकाहारी कभी नहीं मरते / Because herbivores never die",
+        "क्योंकि पौधे केवल एक वर्ष जीते हैं / Because plants live only one year",
+        "क्योंकि सूर्य ऊर्जा देना बंद कर देता है / Because the Sun stops shining",
+        "क्योंकि प्रत्येक स्थानांतरण पर ऊर्जा की भारी हानि होती है (10% नियम) / Because transfer of energy follows the 10% law with loss at each step"
+      ],
+      "answer": 3,
+      "explanation": "प्रत्येक पोषी स्तर पर केवल 10% ऊर्जा स्थानांतरित होने से उच्च स्तरों के लिए पर्याप्त ऊर्जा नहीं बचती, जिससे पोषी स्तर सीमित रहते हैं।\nBecause only 10% of energy is transferred at each step, very little energy remains for higher levels."
+    },
+    {
+      "id": "C12BIO-12-042",
+      "q": "प्राकृतिक पारस्परिक अंतर्संबंध से बने खाद्य श्रृंखलाओं के जाल को क्या कहते हैं? / The natural interconnection of food chains forms a?",
+      "options": [
+        "खाद्य जाल (Food web) / Food web",
+        "स्तरविन्यास / Stratification",
+        "खाद्य पिरामिड / Food pyramid",
+        "अपघटन / Decomposition"
+      ],
+      "answer": 0,
+      "explanation": "विभिन्न खाद्य श्रृंखलाओं के प्राकृतिक अंतर्संबंध से खाद्य जाल (food web) का निर्माण होता है।\nThe natural interconnection of food chains forms a food web."
+    },
+    {
+      "id": "C12BIO-12-043",
+      "q": "निम्नलिखित में से कौन सा कथन 'असत्य' है? / Which statement about ecological pyramids is FALSE?",
+      "options": [
+        "ऊर्जा का पिरामिड सदैव सीधा होता है / The pyramid of energy is always upright",
+        "घास के मैदान में संख्या का पिरामिड सीधा होता है / The pyramid of numbers in a grassland is upright",
+        "समुद्र में जैवभार का पिरामिड सदैव सीधा होता है / The pyramid of biomass in the sea is always upright",
+        "मृतजीवियों को पारिस्थितिक पिरामिडों में स्थान नहीं दिया गया है / Saprophytes are not included in ecological pyramids"
+      ],
+      "answer": 2,
+      "explanation": "समुद्र में जैवभार का पिरामिड सामान्यतः उल्टा (inverted) होता है, न कि सीधा।\nThe pyramid of biomass in the sea is generally inverted, not upright."
+    },
+    {
+      "id": "C12BIO-12-044",
+      "q": "अभिकथन (A): ऊर्जा का पिरामिड सदैव सीधा होता है। कारण (R): प्रत्येक पोषी स्तर पर ऊर्जा ऊष्मा के रूप में कुछ मात्रा में नष्ट हो जाती है। / Assertion (A): The pyramid of energy is always upright. Reason (R): Some energy is always lost as heat at each trophic level.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 1,
+      "explanation": "प्रत्येक पोषी स्तर पर ऊर्जा के स्थानांतरण के दौरान ऊष्मा के रूप में ऊर्जा की हानि होने के कारण ऊर्जा का पिरामिड कभी उल्टा नहीं हो सकता।\nBecause energy is always lost as heat during transfer, energy always decreases upward, keeping the pyramid upright."
+    },
+    {
+      "id": "C12BIO-12-045",
+      "q": "अभिकथन (A): ह्यूमस का अपघटन बहुत तेजी से होता है। कारण (R): यह सूक्ष्मजीवी क्रिया के प्रति अत्यधिक संवेदनशील है। / Assertion (A): Humus undergoes very rapid decomposition. Reason (R): It is highly susceptible to microbial action.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों असत्य हैं / Both A and R are false"
+      ],
+      "answer": 3,
+      "explanation": "ह्यूमस सूक्ष्मजीवी क्रिया के प्रति अत्यधिक प्रतिरोधी होता है और इसका अपघटन अत्यंत धीमी गति से होता है।\nBoth statements are false: humus is highly resistant to microbial action and decomposes extremely slowly."
+    },
+    {
+      "id": "C12BIO-12-046",
+      "q": "अभिकथन (A): महासागर पृथ्वी की सतह का 70% हैं पर उनकी वार्षिक उत्पादकता भूमि से कम है। कारण (R): महासागरों की वार्षिक उत्पादकता लगभग 55 बिलियन टन है जबकि भूमि की 115 बिलियन टन है। / Assertion (A): Oceans cover 70% of Earth's surface yet have lower productivity than land. Reason (R): Ocean productivity is ~55 billion tons while land is ~115 billion tons.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 1,
+      "explanation": "कुल 170 बिलियन टन में से महासागर केवल 55 बिलियन टन उत्पादकता योगदान देते हैं और भूमि 115 बिलियन टन।\nOceans contribute only 55 billion tons compared to 115 billion tons on land."
+    },
+    {
+      "id": "C12BIO-12-047",
+      "q": "अभिकथन (A): अपघटन के लिए लिग्निन और काइटिन अनुकूल होते हैं। कारण (R): वे पानी में तुरंत घुल जाते हैं। / Assertion (A): Lignin and chitin accelerate decomposition. Reason (R): They dissolve rapidly in water.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों असत्य हैं / Both A and R are false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 1,
+      "explanation": "लिग्निन और काइटिन की अधिकता होने पर अपघटन दर धीमी हो जाती है; जल में घुलनशील पदार्थ (जैसे शर्करा) और नाइट्रोजन अपघटन को तेज करते हैं।\nBoth are false: lignin and chitin slow down decomposition."
+    },
+    {
+      "id": "C12BIO-12-048",
+      "q": "अभिकथन (A): पौधे आपतित सौर विकिरण के 50% से कम PAR में से केवल 2–10% ग्रहण करते हैं। कारण (R): यही छोटी ऊर्जा संपूर्ण जीव जगत को बनाए रखती है। / Assertion (A): Plants capture only 2–10% of PAR. Reason (R): This small fraction sustains the entire living world.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 1,
+      "explanation": "दोनों कथन NCERT के अनुसार सत्य हैं, परंतु संपूर्ण जीव जगत को बनाए रखना केवल 2–10% ग्रहण करने का कारण नहीं बल्कि परिणाम है।\nBoth facts are true, though R is the consequence rather than the cause of A."
+    },
+    {
+      "id": "C12BIO-12-049",
+      "q": "किसी पारितंत्र को प्रकृति की कैसी इकाई माना जाता है? / How is an ecosystem visualised by ecologists?",
+      "options": [
+        "प्रकृति की एक कार्यात्मक इकाई (Functional unit of nature) / Functional unit of nature",
+        "एक मृत रासायनिक ढेर / A dead chemical pile",
+        "केवल जंतुओं का समूह / Only a group of animals",
+        "केवल पौधों का समूह / Only a group of plants"
+      ],
+      "answer": 0,
+      "explanation": "पारितंत्र को प्रकृति की एक कार्यात्मक इकाई के रूप में देखा जा सकता है जहाँ जीवित जीव आपस में तथा अपने भौतिक पर्यावरण से अंतःक्रिया करते हैं।\nAn ecosystem is visualised as a functional unit of nature where living organisms interact among themselves and with the physical environment."
+    },
+    {
+      "id": "C12BIO-12-050",
+      "q": "वैश्विक पारितंत्र (global ecosystem) को सुविधा के लिए किन दो मूल श्रेणियों में बाँटा जाता है? / The global ecosystem is conveniently divided into which two basic categories?",
+      "options": [
+        "कृत्रिम और जहरीले / Artificial and toxic",
+        "पहाड़ी और मरुस्थलीय / Mountain and desert",
+        "छोटे और बड़े / Small and large",
+        "स्थलीय और जलीय (Terrestrial and aquatic) / Terrestrial and aquatic"
+      ],
+      "answer": 3,
+      "explanation": "सुविधा के लिए वैश्विक पारितंत्र को स्थलीय (वन, घास का मैदान, मरुस्थल) और जलीय (तालाब, झील, नदी, मुहाना) दो श्रेणियों में बाँटा गया है।\nThe two basic categories are terrestrial and aquatic ecosystems."
+    },
+    {
+      "id": "C12BIO-12-051",
+      "q": "निम्नलिखित में से कौन सा स्थलीय पारितंत्र (terrestrial ecosystem) नहीं है? / Which of the following is NOT a terrestrial ecosystem?",
+      "options": [
+        "मुहाना (Estuary) / Estuary",
+        "घास का मैदान (Grassland) / Grassland",
+        "वन (Forest) / Forest",
+        "मरुस्थल (Desert) / Desert"
+      ],
+      "answer": 0,
+      "explanation": "मुहाना (estuary) जलीय पारितंत्र का उदाहरण है, जबकि वन, घास का मैदान और मरुस्थल स्थलीय पारितंत्र हैं।\nEstuary is an aquatic ecosystem."
+    },
+    {
+      "id": "C12BIO-12-052",
+      "q": "निम्नलिखित में से कौन सा जलीय पारितंत्र (aquatic ecosystem) है? / Which of the following is an aquatic ecosystem?",
+      "options": [
+        "आर्द्रभूमि (Wetland) / Wetland",
+        "मरुस्थल (Desert) / Desert",
+        "घास का मैदान (Grassland) / Grassland",
+        "उष्णकटिबंधीय वन / Tropical forest"
+      ],
+      "answer": 0,
+      "explanation": "तालाब, झील, आर्द्रभूमि (wetland), नदी और मुहाना जलीय पारितंत्र के उदाहरण हैं।\nWetland is an aquatic ecosystem."
+    },
+    {
+      "id": "C12BIO-12-053",
+      "q": "एक तालाब पारितंत्र में अजैविक घटक कौन सा है? / Which is the primary abiotic component of a pond ecosystem?",
+      "options": [
+        "सभी घुले हुए अकार्बनिक/कार्बनिक पदार्थों सहित जल और तली की समृद्ध मृदा / Water with all dissolved inorganic/organic substances and rich soil deposit at bottom",
+        "केवल मछलियाँ / Only fish",
+        "केवल पादपप्लवक / Only phytoplankton",
+        "केवल कवक / Only fungi"
+      ],
+      "answer": 0,
+      "explanation": "तालाब में घुले पदार्थों युक्त जल तथा तल की मृदा जमाव मुख्य अजैविक घटक होते हैं।\nThe abiotic component is water with dissolved inorganic/organic substances and the rich soil deposit at the bottom."
+    },
+    {
+      "id": "C12BIO-12-054",
+      "q": "किसान का मित्र (farmer's friend) किसे कहा जाता है क्योंकि वह जटिल कार्बनिक पदार्थों को तोड़ता है और मिट्टी को ढीला करता है? / Who is referred to as the 'farmer's friend' in NCERT for aiding breakdown of organic matter and loosening soil?",
+      "options": [
+        "मधुमक्खी / Honeybee",
+        "टिड्डी / Locust",
+        "चूहा / Rat",
+        "केंचुआ (Earthworm) / Earthworm"
+      ],
+      "answer": 3,
+      "explanation": "केंचुआ जटिल कार्बनिक पदार्थों के अपघटन और मिट्टी को ढीला करने में मदद करता है, इसलिए इसे किसान का मित्र कहते हैं।\nThe earthworm is referred to as the farmer's friend."
+    },
+    {
+      "id": "C12BIO-12-055",
+      "q": "प्राथमिक उत्पादकता (primary productivity) किस पर निर्भर करती है? / On what factors does primary productivity depend?",
+      "options": [
+        "केवल समुद्र की गहराई / Only depth of sea",
+        "पादप जाति, पर्यावरणीय कारक, पोषक तत्वों की उपलब्धता और प्रकाश संश्लेषण क्षमता / Plant species, environmental factors, availability of nutrients and photosynthetic capacity",
+        "केवल हवा की आवाज / Only sound of wind",
+        "केवल जानवरों का रंग / Only colour of animals"
+      ],
+      "answer": 1,
+      "explanation": "प्राथमिक उत्पादकता किसी क्षेत्र में रहने वाली पादप जाति, पर्यावरणीय कारकों, पोषक तत्वों की उपलब्धता तथा पौधों की प्रकाश संश्लेषण क्षमता पर निर्भर करती है।\nPrimary productivity depends on plant species, environmental factors, nutrient availability and photosynthetic capacity."
+    },
+    {
+      "id": "C12BIO-12-056",
+      "q": "प्राथमिक उत्पादकता को ऊर्जा के रूप में दर्शाने हेतु किस इकाई का उपयोग किया जाता है? / What unit is used to express primary production in terms of energy?",
+      "options": [
+        "kg/s / kg/s",
+        "m/s² / m/s²",
+        "cm/hr / cm/hr",
+        "kcal m⁻² / kcal m⁻²"
+      ],
+      "answer": 3,
+      "explanation": "प्राथमिक उत्पादन भार (g m⁻²) या ऊर्जा (kcal m⁻²) के रूप में व्यक्त किया जाता है।\nPrimary production is expressed in terms of weight (g m⁻²) or energy (kcal m⁻²)."
+    },
+    {
+      "id": "C12BIO-12-057",
+      "q": "विषमपोषी जीवों (उपभोक्ताओं) के उपभोग के लिए उपलब्ध जैवभार कौन सा है? / Which measure of productivity represents the available biomass for consumption to heterotrophs?",
+      "options": [
+        "नेट प्राथमिक उत्पादकता (NPP) / Net primary productivity (NPP)",
+        "सकल प्राथमिक उत्पादकता (GPP) / Gross primary productivity (GPP)",
+        "केवल श्वसन हानि (R) / Only respiration loss (R)",
+        "खनिजीकरण / Mineralisation"
+      ],
+      "answer": 0,
+      "explanation": "GPP में से श्वसन हानि (R) घटने के बाद बचा हुआ जैवभार (NPP) विषमपोषी (शाकाहारी व अपघटक) के उपभोग हेतु उपलब्ध होता है।\nNPP is the available biomass for consumption to heterotrophs (herbivores and decomposers)."
+    },
+    {
+      "id": "C12BIO-12-058",
+      "q": "स्थलीय पारितंत्र में श्वसन हानि (R) को किसके द्वारा पूरा किया जाता है? / What does 'R' represent in the equation GPP - R = NPP?",
+      "options": [
+        "वर्षा की मात्रा / Rainfall amount",
+        "जड़ की लंबाई / Root length",
+        "श्वसन हानि (Respiration losses) / Respiration losses",
+        "प्रजनन दर / Reproduction rate"
+      ],
+      "answer": 2,
+      "explanation": "समीकरण GPP - R = NPP में R का अर्थ श्वसन में होने वाली ऊर्जा/पदार्थ की हानि (respiration losses) है।\nR stands for respiration losses by plants."
+    },
+    {
+      "id": "C12BIO-12-059",
+      "q": "अपघटन के किन चरणों की प्रक्रिया अपरद पर एक साथ (simultaneously) कार्य करती है? / Which decomposition steps operate simultaneously on detritus?",
+      "options": [
+        "केवल प्रकाश संश्लेषण / Only photosynthesis",
+        "केवल परागण / Only pollination",
+        "खंडन, निक्षालन और अपचयन / Fragmentation, leaching and catabolism",
+        "केवल वाष्पोत्सर्जन / Only transpiration"
+      ],
+      "answer": 2,
+      "explanation": "खंडन, निक्षालन और अपचयन सभी प्रक्रियाएँ अपरद (detritus) पर एक साथ (simultaneously) कार्य करती हैं।\nFragmentation, leaching and catabolism all operate simultaneously on detritus."
+    },
+    {
+      "id": "C12BIO-12-060",
+      "q": "मिट्टी में ह्यूमस के संचय की प्रक्रिया क्या कहलाती है? / The process leading to accumulation of a dark coloured amorphous substance called humus is?",
+      "options": [
+        "खनिजीकरण (Mineralisation) / Mineralisation",
+        "खंडन (Fragmentation) / Fragmentation",
+        "निक्षालन (Leaching) / Leaching",
+        "ह्यूमिफिकेशन (Humification) / Humification"
+      ],
+      "answer": 3,
+      "explanation": "ह्यूमिफिकेशन से गहरे रंग के अक्रिस्टलीय पदार्थ ह्यूमस का संचय होता है जो धीरे-धीरे अपघटित होकर पोषक तत्व प्रदान करता है।\nHumification leads to accumulation of humus."
+    },
+    {
+      "id": "C12BIO-12-061",
+      "q": "ह्यूमस किस भौतिक प्रकृति का होने के कारण पोषक तत्वों का अच्छा भंडार है? / What physical nature of humus helps it serve as a reservoir of nutrients?",
+      "options": [
+        "पूर्णतः क्रिस्टलीय लवण / Purely crystalline salt",
+        "कोलॉइडी प्रकृति (Colloidal in nature) / Colloidal in nature",
+        "धात्विक प्रकृति / Metallic in nature",
+        "गैसीय प्रकृति / Gaseous in nature"
+      ],
+      "answer": 1,
+      "explanation": "कोलॉइडी प्रकृति (colloidal in nature) का होने के कारण ह्यूमस पोषक तत्वों के भंडार के रूप में कार्य करता है।\nBeing colloidal in nature, humus serves as a reservoir of nutrients."
+    },
+    {
+      "id": "C12BIO-12-062",
+      "q": "अपघटन के दौरान कौन सा पदार्थ होने पर अपघटन की दर बहुत तेज हो जाती है? / Which chemical composition of detritus speeds up decomposition at a given climatic condition?",
+      "options": [
+        "केवल प्लास्टिक / Only plastic",
+        "केवल कांच के कण / Only glass particles",
+        "नाइट्रोजन और जल में घुलनशील पदार्थ जैसे शर्करा / Nitrogen and water-soluble substances like sugars",
+        "लिग्निन और काइटिन / Lignin and chitin"
+      ],
+      "answer": 2,
+      "explanation": "एक विशेष जलवायु परिस्थिति में यदि अपरद नाइट्रोजन और शर्करा जैसे जल-घुलनशील पदार्थों से समृद्ध हो तो अपघटन तीव्र होता है।\nDecomposition rate is quicker if detritus is rich in nitrogen and water-soluble substances like sugars."
+    },
+    {
+      "id": "C12BIO-12-063",
+      "q": "कौन से दो कारक मृदा सूक्ष्मजीवों की गतिविधि को नियंत्रित करके अपघटन की दर को नियंत्रित करते हैं? / Which two climatic factors are the most important in regulating decomposition?",
+      "options": [
+        "चंद्रमा का आकार और प्रकाश / Moon phase and light",
+        "तापमान और मृदा नमी (Temperature and soil moisture) / Temperature and soil moisture",
+        "केवल पहाड़ों की ऊँचाई / Only mountain height",
+        "हवा की दिशा और ध्वनि / Wind direction and sound"
+      ],
+      "answer": 1,
+      "explanation": "तापमान और मृदा नमी (soil moisture) सबसे महत्वपूर्ण जलवायु कारक हैं जो मृदा सूक्ष्मजीवों की सक्रियता के माध्यम से अपघटन को नियंत्रित करते हैं।\nTemperature and soil moisture are the most important climatic factors regulating decomposition."
+    },
+    {
+      "id": "C12BIO-12-064",
+      "q": "अपघटन के दौरान 'अवायवीयता' (anaerobiosis) का क्या प्रभाव पड़ता है? / What is the effect of anaerobiosis (lack of oxygen) on decomposition?",
+      "options": [
+        "यह अपघटन को रोकती/धीमा करती है और कार्बनिक पदार्थ जमा हो जाता है / It inhibits decomposition resulting in buildup of organic materials",
+        "कोई प्रभाव नहीं पड़ता / It has no effect",
+        "यह अपघटन को दोगुना तेज करती है / It doubles the rate of decomposition",
+        "यह तुरंत ह्यूमस को नष्ट कर देती है / It destroys humus immediately"
+      ],
+      "answer": 0,
+      "explanation": "कम तापमान और अवायवीयता अपघटन को रोक देते हैं जिससे मिट्टी में कार्बनिक पदार्थों का संचय (build up) हो जाता है।\nLow temperature and anaerobiosis inhibit decomposition resulting in build up of organic materials."
+    },
+    {
+      "id": "C12BIO-12-065",
+      "q": "किसी पारितंत्र में सूर्य की ऊर्जा को रासायनिक ऊर्जा में बदलने वाले हरे पौधे क्या कहलाते हैं? / Green plants in an ecosystem that capture solar energy to produce food are called?",
+      "options": [
+        "द्वितीयक उपभोक्ता / Secondary consumers",
+        "अपघटक / Decomposers",
+        "उत्पादक (Producers) / Producers",
+        "प्राथमिक उपभोक्ता / Primary consumers"
+      ],
+      "answer": 2,
+      "explanation": "हरे पौधे पारितंत्र के उत्पादक (producers) कहलाते हैं जो प्रकाश संश्लेषण से अपना भोजन स्वयं बनाते हैं।\nThe green plants in the ecosystem are called producers."
+    },
+    {
+      "id": "C12BIO-12-066",
+      "q": "स्थलीय पारितंत्र में प्रमुख उत्पादक कौन से पौधे होते हैं? / What are the major producers in a terrestrial ecosystem?",
+      "options": [
+        "केवल पादपप्लवक / Only phytoplankton",
+        "केवल कवक / Only fungi",
+        "केवल जीवाणु / Only bacteria",
+        "शाकीय और काष्ठीय पौधे (Herbaceous and woody plants) / Herbaceous and woody plants"
+      ],
+      "answer": 3,
+      "explanation": "स्थलीय पारितंत्र में प्रमुख उत्पादक शाकीय और काष्ठीय पौधे (herbaceous and woody plants) होते हैं।\nMajor producers in a terrestrial ecosystem are herbaceous and woody plants."
+    },
+    {
+      "id": "C12BIO-12-067",
+      "q": "जलीय पारितंत्र में प्राथमिक उत्पादक मुख्यतः कौन होते हैं? / Primary producers in an aquatic ecosystem are mainly?",
+      "options": [
+        "पादपप्लवक, शैवाल और उच्च पादप / Phytoplankton, algae and higher plants",
+        "केवल शेर और बाघ / Only lions and tigers",
+        "केवल बड़ी मछलियाँ / Only large fish",
+        "केवल केंचुए / Only earthworms"
+      ],
+      "answer": 0,
+      "explanation": "जलीय पारितंत्र में प्राथमिक उत्पादक विभिन्न जातियाँ जैसे पादपप्लवक, शैवाल और उच्च पादप होते हैं।\nPrimary producers in aquatic ecosystems include phytoplankton, algae and higher plants."
+    },
+    {
+      "id": "C12BIO-12-068",
+      "q": "सभी जंतु अपनी भोजन आवश्यकताओं के लिए प्रत्यक्ष या अप्रत्यक्ष रूप से पौधों पर निर्भर होते हैं, इसलिए उन्हें क्या कहते हैं? / Because all animals depend directly or indirectly on plants for food, they are called?",
+      "options": [
+        "स्वपोषी (Autotrophs) / Autotrophs",
+        "उपभोक्ता (Consumers / Heterotrophs) / Consumers (heterotrophs)",
+        "अजैविक कारक / Abiotic factors",
+        "उत्पादक (Producers) / Producers"
+      ],
+      "answer": 1,
+      "explanation": "सभी जंतु प्रत्यक्ष या अप्रत्यक्ष रूप से भोजन हेतु पौधों पर निर्भर होते हैं, इसलिए उन्हें उपभोक्ता (विषमपोषी) कहते हैं।\nAll animals depend on plants directly or indirectly for food, hence are called consumers (heterotrophs)."
+    },
+    {
+      "id": "C12BIO-12-069",
+      "q": "प्राथमिक उपभोक्ता (primary consumers) सदैव किस पोषण प्रकार के जीव होते हैं? / Primary consumers in a grazing food chain are always?",
+      "options": [
+        "मृतजीवी (Saprotrophs) / Saprotrophs",
+        "शीर्ष मांसाहारी (Top carnivores) / Top carnivores",
+        "शाकाहारी (Herbivores) / Herbivores",
+        "अपघटक (Decomposers) / Decomposers"
+      ],
+      "answer": 2,
+      "explanation": "यदि जीव उत्पादकों (पौधों) को सीधे खाते हैं तो वे प्राथमिक उपभोक्ता अर्थात शाकाहारी कहलाते हैं।\nAnimals that feed directly on producers are primary consumers (herbivores)."
+    },
+    {
+      "id": "C12BIO-12-070",
+      "q": "स्थलीय पारितंत्र में कुछ सामान्य शाकाहारी कौन से हैं? / Which of the following are common herbivores in a terrestrial ecosystem?",
+      "options": [
+        "केवल मोलस्क / Only molluscs",
+        "केवल विषाणु / Only viruses",
+        "केवल कवक / Only fungi",
+        "कीट, पक्षी और स्तनधारी / Insects, birds and mammals"
+      ],
+      "answer": 3,
+      "explanation": "स्थलीय पारितंत्र में कीट, पक्षी और स्तनधारी सामान्य शाकाहारी होते हैं, जबकि जलीय पारितंत्र में मोलस्क सामान्य शाकाहारी हैं।\nIn terrestrial ecosystems, insects, birds and mammals are common herbivores."
+    },
+    {
+      "id": "C12BIO-12-071",
+      "q": "जलीय पारितंत्र में एक सामान्य शाकाहारी (primary consumer) वर्ग कौन सा है? / Which is a common herbivore group in aquatic ecosystems mentioned in NCERT?",
+      "options": [
+        "मोलस्क (Molluscs) / Molluscs",
+        "हाथी / Elephants",
+        "शेर और बाघ / Lions and tigers",
+        "पक्षी / Birds"
+      ],
+      "answer": 0,
+      "explanation": "NCERT के अनुसार जलीय पारितंत्र में मोलस्क (molluscs) एक सामान्य शाकाहारी समूह हैं।\nMolluscs are cited as common herbivores in aquatic ecosystems."
+    },
+    {
+      "id": "C12BIO-12-072",
+      "q": "चारण खाद्य श्रृंखला (GFC) का एक सरल उदाहरण कौन सा है? / Which is a classic example of a Grazing Food Chain (GFC)?",
+      "options": [
+        "सूर्य → मिट्टी → पत्थर / Sun → Soil → Stone",
+        "मृत पत्तियाँ → कवक → जीवाणु / Dead leaves → Fungi → Bacteria",
+        "मनुष्य → बकरी → घास / Man → Goat → Grass",
+        "घास → बकरी → मनुष्य / Grass → Goat → Man"
+      ],
+      "answer": 3,
+      "explanation": "घास (उत्पादक) → बकरी (प्राथमिक उपभोक्ता) → मनुष्य (द्वितीयक उपभोक्ता) चारण खाद्य श्रृंखला (GFC) का सरल उदाहरण है।\nGrass → Goat → Man is a simple grazing food chain (GFC)."
+    },
+    {
+      "id": "C12BIO-12-073",
+      "q": "अपरद खाद्य श्रृंखला (DFC) की शुरुआत किससे होती है? / What does the Detritus Food Chain (DFC) begin with?",
+      "options": [
+        "सूर्य की किरण / Sunlight",
+        "बड़ी मछली / Large fish",
+        "मृत कार्बनिक पदार्थ (Dead organic matter) / Dead organic matter",
+        "हरी घास / Green grass"
+      ],
+      "answer": 2,
+      "explanation": "अपरद खाद्य श्रृंखला (DFC) मृत कार्बनिक पदार्थ से प्रारंभ होती है जो मुख्यतः कवकों व जीवाणुओं (अपघटकों/मृतजीवियों) से बनी होती है।\nThe DFC begins with dead organic matter."
+    },
+    {
+      "id": "C12BIO-12-074",
+      "q": "अपघटकों को 'मृतजीवी' (saprotrophs) भी क्यों कहा जाता है? / Why are decomposers (fungi and bacteria) also known as saprotrophs?",
+      "options": [
+        "क्योंकि वे केवल पानी में तैरते हैं / Because they only float in water",
+        "क्योंकि वे प्रकाश संश्लेषण करते हैं / Because they photosynthesise",
+        "क्योंकि वे मृत कार्बनिक पदार्थ को पाचक एंजाइम स्रावित कर सरल अकार्बनिक में बदलकर अवशोषित करते हैं / Because they secrete digestive enzymes breaking dead organic matter into simple inorganic materials absorbed by them",
+        "क्योंकि वे शिकार का पीछा करते हैं / Because they hunt live prey"
+      ],
+      "answer": 2,
+      "explanation": "sapro का अर्थ अपघटन/सड़न है; ये जीव मृत कार्बनिक पदार्थ पर पाचक एंजाइम स्रावित कर सरल तत्व अवशोषित करते हैं।\nSaprotrophs secrete digestive enzymes to break down dead and waste materials into simple inorganic materials, which are absorbed by them."
+    },
+    {
+      "id": "C12BIO-12-075",
+      "q": "प्रत्येक पोषी स्तर में निचले पोषी स्तर से आने वाली ऊर्जा की मात्रा क्या होती है? / What happens to the amount of energy available at successive trophic levels?",
+      "options": [
+        "सदैव समान रहती है / Remains constant",
+        "दोगुनी हो जाती है / Doubles",
+        "बढ़ती जाती है / Increases",
+        "क्रमिक पोषी स्तरों पर घटती जाती है / Decreases at successive trophic levels"
+      ],
+      "answer": 3,
+      "explanation": "प्रत्येक पोषी स्तर पर कुछ ऊर्जा ऊष्मा के रूप में निकल जाती है, इसलिए क्रमिक पोषी स्तरों पर ऊर्जा की मात्रा घटती जाती है।\nThe amount of energy decreases at successive trophic levels."
+    },
+    {
+      "id": "C12BIO-12-076",
+      "q": "जब कोई जीव मर जाता है तो वह किस खाद्य श्रृंखला का आधार बन जाता है? / When any organism dies, it becomes the beginning of which food chain?",
+      "options": [
+        "अपरद खाद्य श्रृंखला (DFC) / Detritus food chain (DFC)",
+        "केवल चारण खाद्य श्रृंखला / Only GFC",
+        "ऊर्जा पिरामिड का शीर्ष / Top of energy pyramid",
+        "कोई खाद्य श्रृंखला नहीं / No food chain"
+      ],
+      "answer": 0,
+      "explanation": "जब कोई जीव मरता है तो वह अपरद (detritus) या मृत जैवभार में बदल जाता है जो अपघटकों हेतु ऊर्जा स्रोत का कार्य करता है।\nWhen any organism dies, it is converted to detritus or dead biomass that serves as an energy source for decomposers."
+    },
+    {
+      "id": "C12BIO-12-077",
+      "q": "ऊर्जा का पिरामिड बनाते समय समय सीमा के अतिरिक्त किस इकाई का उपयोग किया जा सकता है? / How is a pyramid of energy represented?",
+      "options": [
+        "केवल जीवों की कुल संख्या / Only total count",
+        "प्रति इकाई क्षेत्र में प्रति इकाई समय में ऊर्जा की मात्रा / Amount of energy per unit area per unit time",
+        "केवल जीवों की लंबाई / Only length of organisms",
+        "केवल मिट्टी का रंग / Only soil colour"
+      ],
+      "answer": 1,
+      "explanation": "ऊर्जा पिरामिड एक निश्चित समयावधि में प्रति इकाई क्षेत्र में विभिन्न पोषी स्तरों पर मौजूद ऊर्जा को दर्शाता है।\nA pyramid of energy represents energy content per unit area per unit time across trophic levels."
+    },
+    {
+      "id": "C12BIO-12-078",
+      "q": "जैवभार पिरामिड में आधार (base) और शीर्ष (apex) क्रमशः किन्हें दर्शाते हैं? / What do the base and apex of an ecological pyramid represent?",
+      "options": [
+        "आधार अपघटकों को और शीर्ष मिट्टी को / Base represents decomposers and apex represents soil",
+        "आधार उत्पादकों को और शीर्ष सर्वोच्च उपभोक्ताओं को / Base represents producers and apex represents top-level consumers",
+        "आधार जल को और शीर्ष वायु को / Base represents water and apex represents air",
+        "आधार शीर्ष उपभोक्ताओं को और शीर्ष उत्पादकों को / Base represents top consumers and apex represents producers"
+      ],
+      "answer": 1,
+      "explanation": "पारिस्थितिक पिरामिड का आधार उत्पादक या प्रथम पोषी स्तर होता है और शीर्ष तृतीयक या शीर्ष स्तर के उपभोक्ता होते हैं।\nThe base of each pyramid represents producers/first trophic level while the apex represents top-level consumers."
+    },
+    {
+      "id": "C12BIO-12-079",
+      "q": "निम्नलिखित में से किस खाद्य श्रृंखला में द्वितीयक उपभोक्ता (secondary consumer) कौन होगा? घास → टिड्डा → मेंढक → साँप / In the chain Grass → Grasshopper → Frog → Snake, which is the secondary consumer?",
+      "options": [
+        "टिड्डा (Grasshopper) / Grasshopper",
+        "साँप (Snake) / Snake",
+        "घास (Grass) / Grass",
+        "मेंढक (Frog) / Frog"
+      ],
+      "answer": 3,
+      "explanation": "घास (उत्पादक/T1) → टिड्डा (प्राथमिक उपभोक्ता/T2) → मेंढक (द्वितीयक उपभोक्ता/T3) → साँप (तृतीयक उपभोक्ता/T4)।\nFrog is the secondary consumer (third trophic level, T3)."
+    },
+    {
+      "id": "C12BIO-12-080",
+      "q": "यदि एक उत्पादक में 1,000,000 J सूर्य प्रकाश आपतित हो और वह उसका 1% रासायनिक ऊर्जा में बदले, तो उत्पादक में कितनी ऊर्जा होगी? / If 1,000,000 J of sunlight hits plants and they convert 1% into NPP, how much energy is in producers?",
+      "options": [
+        "100,000 J / 100,000 J",
+        "10,000 J / 10,000 J",
+        "100 J / 100 J",
+        "1,000 J / 1,000 J"
+      ],
+      "answer": 1,
+      "explanation": "1,000,000 J का 1% = 10,000 J।\n1% of 1,000,000 J = 10,000 J."
+    },
+    {
+      "id": "C12BIO-12-081",
+      "q": "पारितंत्र में ऊर्जा प्रवाह किस भौतिक नियम का पालन करता है? / Energy flow in ecosystems follows which fundamental laws of physics?",
+      "options": [
+        "ओम का नियम / Ohm's law",
+        "केवल गुरुत्वाकर्षण नियम / Only law of gravitation",
+        "केवल आर्किमिडीज सिद्धांत / Only Archimedes' principle",
+        "ऊष्मागतिकी का प्रथम और द्वितीय नियम / First and Second Laws of Thermodynamics"
+      ],
+      "answer": 3,
+      "explanation": "पारितंत्र ऊर्जा प्रवाह में ऊष्मागतिकी के प्रथम (ऊर्जा संरक्षण) और द्वितीय नियम (अधिकतम अव्यवस्था/ऊष्मा हानि) का पालन करते हैं।\nEcosystems are not exempt from the First and Second Laws of Thermodynamics."
+    },
+    {
+      "id": "C12BIO-12-082",
+      "q": "खड़ी फसल (standing crop) को किस प्रकार मापा जाता है? / How is standing crop measured?",
+      "options": [
+        "जीवित जीवों के द्रव्यमान (जैवभार) या प्रति इकाई क्षेत्र में संख्या के रूप में / As the mass of living organisms (biomass) or the number in a unit area",
+        "केवल दिन के तापमान द्वारा / Only by daytime temperature",
+        "केवल हवा की गति द्वारा / Only by wind speed",
+        "केवल मिट्टी के pH द्वारा / Only by soil pH"
+      ],
+      "answer": 0,
+      "explanation": "खड़ी फसल को जीवित जीवों के द्रव्यमान (बायोमास) या प्रति इकाई क्षेत्र में संख्या के रूप में मापा जाता है।\nStanding crop is measured as the mass of living organisms (biomass) or the number in a unit area."
+    },
+    {
+      "id": "C12BIO-12-083",
+      "q": "एक तालाब पारितंत्र में अपघटन और खनिजीकरण द्वारा मुक्त हुए अकार्बनिक पदार्थों का पुनः उपयोग कौन करते हैं? / In a pond ecosystem, who reuses the inorganic materials released by decomposers?",
+      "options": [
+        "स्वपोषी (Autotrophs) / Autotrophs",
+        "कोई नहीं / None",
+        "केवल मांसाहारी / Only carnivores",
+        "केवल पक्षी / Only birds"
+      ],
+      "answer": 0,
+      "explanation": "अपघटकों द्वारा खनिजीकरण से मुक्त अकार्बनिक पोषक तत्वों का पुनः उपयोग तालाब के स्वपोषी (पादपप्लवक व शैवाल) द्वारा किया जाता है।\nAutotrophs reuse the inorganic nutrients released by mineralisation."
+    },
+    {
+      "id": "C12BIO-12-084",
+      "q": "ऊर्जा प्रवाह की प्रक्रिया में क्या किसी पारितंत्र के भीतर पोषी स्तर एक सरल खाद्य श्रृंखला की बजाय खाद्य जाल बनाते हैं? / Why do ecological pyramids fall short of representing real ecosystems accurately?",
+      "options": [
+        "क्योंकि वे केवल समुद्र पर लागू होते हैं / Because they apply only to oceans",
+        "क्योंकि उनमें समय नहीं होता / Because they exclude time",
+        "क्योंकि उनमें पौधे नहीं होते / Because they exclude plants",
+        "क्योंकि वे एक सरल खाद्य श्रृंखला मान लेते हैं, न कि खाद्य जाल / Because they assume a simple food chain, something that almost never exists in nature"
+      ],
+      "answer": 3,
+      "explanation": "पारिस्थितिक पिरामिडों की एक मुख्य सीमा यह है कि वे सरल खाद्य श्रृंखला मानकर चलते हैं और खाद्य जाल (food web) को समायोजित नहीं करते।\nEcological pyramids assume a simple food chain and do not accommodate a food web."
+    },
+    {
+      "id": "C12BIO-12-085",
+      "q": "जलीय पारितंत्र में कुछ अपवादों को छोड़कर प्राथमिक उत्पादक कौन होते हैं? / Who are the primary producers in a grazing food chain in a lake?",
+      "options": [
+        "पादपप्लवक (Phytoplankton) / Phytoplankton",
+        "केंचुए / Earthworms",
+        "मछलियाँ / Fishes",
+        "प्राणिप्लवक (Zooplankton) / Zooplankton"
+      ],
+      "answer": 0,
+      "explanation": "झील या समुद्र जैसे जलीय पारितंत्रों में पादपप्लवक (phytoplankton) प्रमुख प्राथमिक उत्पादक होते हैं।\nPhytoplankton are the primary producers in aquatic grazing food chains."
+    },
+    {
+      "id": "C12BIO-12-086",
+      "q": "NCERT चित्र 12.4(b) के अनुसार, यदि किसी स्थलीय पारिस्थितिकी तंत्र में उत्पादकों का शुष्क भार 809 kg m⁻² और प्राथमिक उपभोक्ताओं का 37 kg m⁻² है, तो जैवभार का पिरामिड कैसा होगा? / Per NCERT Figure 12.4(b), if the dry weight biomass of producers is 809 kg m⁻² and that of primary consumers is 37 kg m⁻², the pyramid of biomass is:",
+      "options": [
+        "सीधा (Upright) / Upright",
+        "अनिश्चित / Indeterminate",
+        "तर्कु-आकार (Spindle-shaped) / Spindle-shaped",
+        "उल्टा (Inverted) / Inverted"
+      ],
+      "answer": 0,
+      "explanation": "उच्च पोषी स्तरों की ओर शुष्क जैवभार में तीव्र गिरावट (809 → 37 → 11 → 1.5 kg m⁻², NCERT चित्र 12.4b के अनुसार) एक सीधे पिरामिड को दर्शाती है।\nThe sharp decrease in dry-weight biomass at higher trophic levels (809 → 37 → 11 → 1.5 kg m⁻², as depicted in NCERT Fig. 12.4b) produces an upright pyramid of biomass."
+    },
+    {
+      "id": "C12BIO-12-087",
+      "q": "यदि पादपप्लवक का जैवभार 4 g m⁻² और प्राणिप्लवक का 21 g m⁻² हो, तो समुद्र में जैवभार का पिरामिड कैसा बनेगा? / If phytoplankton biomass is 4 g m⁻² and zooplankton biomass is 21 g m⁻², the pyramid is?",
+      "options": [
+        "उल्टा (Inverted) / Inverted",
+        "सीधा (Upright) / Upright",
+        "तर्कु आकार / Spindle-shaped",
+        "असमतल / Flat"
+      ],
+      "answer": 0,
+      "explanation": "आधार छोटा (4 g m⁻²) और ऊपर का स्तर बड़ा (21 g m⁻²) होने के कारण यह उल्टा (inverted) जैवभार पिरामिड है।\nA smaller base supporting a larger upper biomass forms an inverted pyramid."
+    },
+    {
+      "id": "C12BIO-12-088",
+      "q": "अभिकथन (A): शुष्क भार के रूप में जैवभार मापना ताजा भार की अपेक्षा अधिक सटीक है। कारण (R): जीवों में जल की मात्रा बदलती रहती है। / Assertion (A): Measuring biomass as dry weight is more accurate than fresh weight. Reason (R): Water content in organisms fluctuates.",
+      "options": [
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "जल की मात्रा मौसम व स्थिति के अनुसार बदल सकती है, इसलिए शुष्क भार जैवभार का अधिक विश्वसनीय माप है।\nDry weight eliminates variations caused by fluctuating water content."
+    },
+    {
+      "id": "C12BIO-12-089",
+      "q": "अभिकथन (A): स्थलीय पारितंत्र में अधिकांश ऊर्जा GFC से प्रवाहित होती है। कारण (R): स्थलीय पारितंत्र में DFC अनुपस्थित होता है। / Assertion (A): In terrestrial ecosystems, most energy flows through GFC. Reason (R): DFC is absent in terrestrial ecosystems.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों असत्य हैं / Both A and R are false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 2,
+      "explanation": "स्थलीय पारितंत्र में ऊर्जा का बहुत बड़ा भाग अपरद खाद्य श्रृंखला (DFC) से होकर प्रवाहित होता है; जलीय पारितंत्र में GFC प्रमुख वाहक है।\nBoth statements are false: DFC is the major conduit in terrestrial ecosystems."
+    },
+    {
+      "id": "C12BIO-12-090",
+      "q": "अभिकथन (A): अपघटन एक ऑक्सीजन-आवश्यक प्रक्रिया है। कारण (R): अवायवीयता अपघटन की दर को धीमा करती है। / Assertion (A): Decomposition is an oxygen-requiring process. Reason (R): Anaerobiosis inhibits decomposition.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "ऑक्सीजन आवश्यक होने के कारण अवायवीयता (ऑक्सीजन का अभाव) अपघटन की दर को बाधित करता है।\nBecause decomposition requires oxygen, anaerobic conditions inhibit it."
+    },
+    {
+      "id": "C12BIO-12-091",
+      "q": "अभिकथन (A): पोषी स्तर एक प्रजाति को नहीं बल्कि कार्यात्मक स्तर को दर्शाता है। कारण (R): एक ही प्रजाति एक ही समय में अलग-अलग पोषी स्तरों पर हो सकती है। / Assertion (A): A trophic level represents a functional level, not a species as such. Reason (R): A single species may occupy more than one trophic level at the same time.",
+      "options": [
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "जैसे गौरैया बीज खाकर प्राथमिक उपभोक्ता और कीट खाकर द्वितीयक उपभोक्ता बनती है; अतः पोषी स्तर एक कार्यात्मक स्तर है।\nA trophic level represents a functional role, as shown by a sparrow occupying two levels simultaneously."
+    },
+    {
+      "id": "C12BIO-12-092",
+      "q": "निम्नलिखित में से किस कार्य से अपघटन के दौरान कार्बनिक पदार्थों का संचय (buildup) नहीं होता? / Which condition accelerates decomposition instead of causing organic buildup?",
+      "options": [
+        "बहुत कम तापमान / Very low temperature",
+        "अवायवीयता / Anaerobiosis",
+        "लिग्निन और काइटिन की अधिकता / High lignin and chitin content",
+        "उष्ण और नम जलवायु तथा नाइट्रोजन-समृद्ध अपरद / Warm and moist climate with nitrogen-rich detritus"
+      ],
+      "answer": 3,
+      "explanation": "गर्म व नम वातावरण तथा नाइट्रोजन व शर्करा से भरपूर अपरद अपघटन को तेज करते हैं।\nWarm and moist conditions with nitrogen-rich detritus accelerate decomposition."
+    },
+    {
+      "id": "C12BIO-12-093",
+      "q": "किसी पारितंत्र में 'प्राथमिक उत्पादन' के अंतर्गत GPP का अर्थ क्या है? / What is the full form of GPP?",
+      "options": [
+        "सामान्य पौध उत्पादन / General Plant Production",
+        "सकल प्राथमिक उत्पादकता / Gross Primary Productivity",
+        "वैश्विक जनसंख्या वृद्धि / Global Population Growth",
+        "हरित प्रकाश संश्लेषण पथ / Green Photosynthesis Path"
+      ],
+      "answer": 1,
+      "explanation": "GPP का अर्थ सकल प्राथमिक उत्पादकता (Gross Primary Productivity) है जो प्रकाश संश्लेषण के दौरान कार्बनिक पदार्थ उत्पादन की कुल दर है।\nGPP stands for Gross Primary Productivity."
+    },
+    {
+      "id": "C12BIO-12-094",
+      "q": "सकल प्राथमिक उत्पादकता (GPP), श्वसन हानि (R) और शुद्ध प्राथमिक उत्पादकता (NPP) के बीच सही संबंध क्या है? / What is the correct equation relating GPP, respiratory loss (R), and NPP?",
+      "options": [
+        "NPP = GPP + R",
+        "R = NPP + GPP",
+        "GPP = NPP − R",
+        "NPP = GPP − R"
+      ],
+      "answer": 3,
+      "explanation": "पौधे द्वारा प्रकाश संश्लेषण में संचित कुल ऊर्जा (GPP) में से श्वसन हानि (R) घटाने पर उपभोक्ताओं के लिए उपलब्ध जैवभार (NPP) प्राप्त होता है।\nNet primary productivity equals gross primary productivity minus respiratory losses: NPP = GPP − R."
+    },
+    {
+      "id": "C12BIO-12-095",
+      "q": "एक तालाब पारितंत्र में कौन सा घटक सौर ऊर्जा का उपयोग करके सरल अकार्बनिक पदार्थों से कार्बनिक पदार्थ बनाता है? / Which component converts inorganic material into organic material using solar energy in a pond?",
+      "options": [
+        "अपघटक / Decomposers",
+        "स्वपोषी (पादपप्लवक व शैवाल) / Autotrophs (phytoplankton and algae)",
+        "मृतजीवी / Saprotrophs",
+        "द्वितीयक उपभोक्ता / Secondary consumers"
+      ],
+      "answer": 1,
+      "explanation": "सौर ऊर्जा की सहायता से स्वपोषी घटक अकार्बनिक पदार्थों को कार्बनिक पदार्थों में परिवर्तित करते हैं।\nAutotrophs convert inorganic into organic material using radiant energy of the Sun."
+    },
+    {
+      "id": "C12BIO-12-096",
+      "q": "निम्नलिखित में से किस खाद्य स्तर को 'द्वितीय पोषी स्तर (T2)' कहा जाता है? / Zooplankton in an aquatic ecosystem belong to which trophic level?",
+      "options": [
+        "प्रथम पोषी स्तर (उत्पादक) / First trophic level (producers)",
+        "तृतीय पोषी स्तर / Third trophic level",
+        "चतुर्थ पोषी स्तर / Fourth trophic level",
+        "द्वितीय पोषी स्तर (प्राथमिक उपभोक्ता) / Second trophic level (primary consumers)"
+      ],
+      "answer": 3,
+      "explanation": "प्राणिप्लवक (zooplankton) पादपप्लवकों पर भोजन करते हैं, इसलिए वे प्राथमिक उपभोक्ता अर्थात द्वितीय पोषी स्तर (T2) पर आते हैं।\nZooplankton feed on phytoplankton and occupy the second trophic level (T2)."
+    },
+    {
+      "id": "C12BIO-12-097",
+      "q": "'घास → हिरण → शेर' आहार श्रृंखला में शेर किस पोषी स्तर पर स्थित होता है? / In the food chain 'Grass → Deer → Lion', which trophic level does the lion occupy?",
+      "options": [
+        "तीसरा पोषी स्तर (द्वितीयक उपभोक्ता) / Third trophic level (secondary consumer)",
+        "दूसरा पोषी स्तर (प्राथमिक उपभोक्ता) / Second trophic level (primary consumer)",
+        "चौथा पोषी स्तर (तृतीयक उपभोक्ता) / Fourth trophic level (tertiary consumer)",
+        "पहला पोषी स्तर (उत्पादक) / First trophic level (producer)"
+      ],
+      "answer": 0,
+      "explanation": "इस निश्चित आहार श्रृंखला में घास उत्पादक (पहला), हिरण शाकाहारी (दूसरा) और शेर माँसाहारी होने के नाते तीसरे पोषी स्तर (द्वितीयक उपभोक्ता) पर है।\nIn this specific food chain, grass is the producer (1st), deer is the primary consumer (2nd), and lion is the secondary consumer at the third trophic level."
+    },
+    {
+      "id": "C12BIO-12-098",
+      "q": "पारितंत्र में 'उत्पादकता' को सामान्यतः प्रति वर्ष क्यों मापा जाता है? / Why is primary productivity expressed per year (yr⁻¹)?",
+      "options": [
+        "विभिन्न पारितंत्रों की उत्पादकता की आपसी तुलना करने के लिए / To compare the productivity of different ecosystems",
+        "केवल मिट्टी की नमी के लिए / Only for soil moisture",
+        "केवल पक्षियों की गिनती के लिए / Only for counting birds",
+        "केवल तापमान ज्ञात करने के लिए / Only to measure temperature"
+      ],
+      "answer": 0,
+      "explanation": "अलग-अलग पारितंत्रों की उत्पादकता की तुलना करने के लिए इसे प्रति इकाई क्षेत्र प्रति वर्ष (g m⁻² yr⁻¹ या kcal m⁻² yr⁻¹) के रूप में व्यक्त किया जाता है।\nProductivity is expressed per year to allow comparison across different ecosystems."
+    },
+    {
+      "id": "C12BIO-12-099",
+      "q": "अपरद (detritus) के अंतर्गत निम्नलिखित में से क्या शामिल नहीं होता? / Which of the following is NOT part of detritus?",
+      "options": [
+        "मृत जंतु अवशेष / Dead remains of animals",
+        "मृत पत्तियाँ और छाल / Dead leaves and bark",
+        "सजीव हरे वृक्ष / Living green trees",
+        "मल पदार्थ (Fecal matter) / Fecal matter"
+      ],
+      "answer": 2,
+      "explanation": "मृत पादप अवशेष, मृत जंतु अवशेष और मल पदार्थ अपरद (detritus) कहलाते हैं; सजीव हरे वृक्ष इसमें शामिल नहीं हैं।\nLiving green trees are not detritus; detritus comprises dead remains and fecal matter."
+    },
+    {
+      "id": "C12BIO-12-100",
+      "q": "गहरे समुद्र के जल-तापीय पारितंत्र (deep-sea hydrothermal ecosystem) के लिए ऊर्जा का स्रोत सूर्य नहीं है—यह कथन कैसा है? / Is the Sun the source of energy for the deep-sea hydrothermal ecosystem?",
+      "options": [
+        "हाँ, केवल गर्मियों में / Yes, only in summer",
+        "हाँ, केवल रात में / Yes, only at night",
+        "हाँ, सूर्य ही एकमात्र स्रोत है / Yes, the Sun is the source there too",
+        "नहीं, यह एकमात्र अपवाद है जहाँ सूर्य ऊर्जा का स्रोत नहीं है / No, it is the sole exception where the Sun is not the energy source"
+      ],
+      "answer": 3,
+      "explanation": "NCERT के अनुसार गहरे समुद्र के जल-तापीय पारितंत्र को छोड़कर सूर्य पृथ्वी के सभी पारितंत्रों के लिए ऊर्जा का एकमात्र स्रोत है।\nDeep-sea hydrothermal ecosystems are the exception where sunlight is not the energy source."
+    },
+    {
+      "id": "C12BIO-12-101",
+      "q": "मृत कार्बनिक पदार्थ से प्रारंभ होने वाली खाद्य श्रृंखला में प्रमुख अपघटक जीव कौन होते हैं? / Which two major groups of decomposers form the base of the detritus food chain?",
+      "options": [
+        "कवक और जीवाणु / Fungi and bacteria",
+        "शेर और बाघ / Lions and tigers",
+        "हिरण और गाय / Deer and cows",
+        "घास और वृक्ष / Grass and trees"
+      ],
+      "answer": 0,
+      "explanation": "अपरद खाद्य श्रृंखला में कवक और जीवाणु प्रमुख अपघटक (मृतजीवी) होते हैं।\nFungi and bacteria are the primary decomposers in the detritus food chain."
+    },
+    {
+      "id": "C12BIO-12-102",
+      "q": "निम्नलिखित में से किस पारितंत्र में संख्या का पिरामिड सीधा नहीं होता? / In which ecosystem is the pyramid of numbers inverted/spindle-shaped?",
+      "options": [
+        "तालाब / Pond",
+        "फसल का खेत / Crop field",
+        "घास का मैदान / Grassland",
+        "एक विशाल वृक्ष पारितंत्र / A single big tree ecosystem"
+      ],
+      "answer": 3,
+      "explanation": "एक विशाल वृक्ष पर अनेक कीट और उन पर पक्षी निर्भर रहते हैं, जिससे संख्या पिरामिड उल्टा या तर्कु आकार बनता है।\nA single large tree supporting numerous insects gives an inverted or spindle-shaped pyramid of numbers."
+    },
+    {
+      "id": "C12BIO-12-103",
+      "q": "घास → बकरी → मनुष्य श्रृंखला में बकरी किस पोषी स्तर पर है? / In Grass → Goat → Man, which trophic level does the goat occupy?",
+      "options": [
+        "प्रथम पोषी स्तर (T1) / First trophic level (T1)",
+        "द्वितीय पोषी स्तर (T2) / Second trophic level (T2)",
+        "तृतीय पोषी स्तर (T3) / Third trophic level (T3)",
+        "चतुर्थ पोषी स्तर (T4) / Fourth trophic level (T4)"
+      ],
+      "answer": 1,
+      "explanation": "बकरी शाकाहारी (प्राथमिक उपभोक्ता) है, इसलिए यह द्वितीय पोषी स्तर (T2) पर होती है।\nGoat is a primary consumer (herbivore) at trophic level T2."
+    },
+    {
+      "id": "C12BIO-12-104",
+      "q": "अपघटन की किस प्रक्रिया के दौरान गहरे रंग का अक्रिस्टलीय पदार्थ ह्यूमस बनता है जो सूक्ष्मजीवी क्रिया के प्रति अत्यधिक प्रतिरोधी होता है? / Which step of decomposition forms a dark-coloured amorphous substance called humus that is highly resistant to microbial action?",
+      "options": [
+        "ह्यूमीफिकेशन (ह्यूमसभवन) / Humification",
+        "निक्षालन (लीचिंग) / Leaching",
+        "अपचयन (कैटाबोलिज़्म) / Catabolism",
+        "विखंडन (फ्रैगमेंटेशन) / Fragmentation"
+      ],
+      "answer": 0,
+      "explanation": "ह्यूमीफिकेशन के दौरान गहरे रंग के अक्रिस्टलीय कोलाइडल पदार्थ ह्यूमस का संचय होता है, जो पोषक तत्वों का भंडार होता है।\nHumification leads to the accumulation of a dark, amorphous substance called humus, which resists microbial decomposition and serves as a nutrient reservoir."
+    },
+    {
+      "id": "C12BIO-12-105",
+      "q": "अपघटन में खंडन (fragmentation) की क्रिया मुख्य रूप से किन जीवों द्वारा की जाती है? / Which organism is given as a key example of a detritivore performing fragmentation?",
+      "options": [
+        "बाघ (Tiger) / Tiger",
+        "पादपप्लवक (Phytoplankton) / Phytoplankton",
+        "केंचुआ (Earthworm) / Earthworm",
+        "बर्र (Wasp) / Wasp"
+      ],
+      "answer": 2,
+      "explanation": "केंचुआ (earthworm) जैसे अपरदाहारी अपरद को छोटे-छोटे कणों में तोड़ते हैं (खंडन)।\nEarthworm is a classic example of a detritivore."
+    },
+    {
+      "id": "C12BIO-12-106",
+      "q": "किसी स्थलीय पारिस्थितिकी तंत्र में ऊर्जा प्रवाह का मुख्य माध्यम कौन-सी आहार श्रृंखला है? / In a terrestrial ecosystem, a much larger fraction of energy flows through which food chain?",
+      "options": [
+        "अपरद आहार श्रृंखला (DFC) / Detritus food chain (DFC)",
+        "परजीवी आहार श्रृंखला / Parasitic food chain",
+        "कृत्रिम आहार श्रृंखला / Artificial food chain",
+        "चारण आहार श्रृंखला (GFC) / Grazing food chain (GFC)"
+      ],
+      "answer": 0,
+      "explanation": "स्थलीय पारिस्थितिकी तंत्रों में चारण आहार श्रृंखला की तुलना में ऊर्जा का एक बहुत बड़ा भाग अपरद आहार श्रृंखला (DFC) से होकर प्रवाहित होता है।\nIn terrestrial ecosystems, a much larger fraction of energy flows through the detritus food chain (DFC) than through the grazing food chain (GFC)."
+    },
+    {
+      "id": "C12BIO-12-107",
+      "q": "खड़ी फसल (standing crop) की तुलना में निम्नलिखित में से कौन सा सही कथन है? / Which statement accurately describes standing crop?",
+      "options": [
+        "यह केवल हवा में नाइट्रोजन की मात्रा है / Nitrogen content in air only",
+        "यह केवल मृत पत्तियों का भार है / Weight of dead leaves only",
+        "यह प्रत्येक पोषी स्तर पर एक विशिष्ट समय में जीवित पदार्थ का द्रव्यमान है / Mass of living material at each trophic level at a particular time",
+        "यह केवल वार्षिक वर्षा है / Annual rainfall only"
+      ],
+      "answer": 2,
+      "explanation": "प्रत्येक पोषी स्तर पर किसी विशिष्ट समय में मौजूद जीवित पदार्थ के द्रव्यमान को खड़ी फसल (standing crop) कहते हैं।\nStanding crop is the mass of living material at a trophic level at a particular time."
+    },
+    {
+      "id": "C12BIO-12-108",
+      "q": "किसी पारितंत्र में ऊर्जा का प्रवाह हमेशा एकदिशीय होता है और क्या होता है? / Besides being unidirectional, what happens to energy at each trophic transfer?",
+      "options": [
+        "कुछ ऊर्जा ऊष्मा के रूप में पर्यावरण में नष्ट हो जाती है / Some energy is lost as heat into the environment",
+        "ऊर्जा बिना हानि के 100% आगे जाती है / 100% transfers without loss",
+        "ऊर्जा दोगुनी हो जाती है / Energy doubles",
+        "ऊर्जा पुनः सूर्य में चली जाती है / Energy returns to the Sun"
+      ],
+      "answer": 0,
+      "explanation": "प्रत्येक पोषी स्तर से अगले स्तर तक ऊर्जा जाते समय कुछ ऊर्जा ऊष्मा के रूप में नष्ट हो जाती है।\nAt every step of energy transfer, some energy is always lost as heat."
+    },
+    {
+      "id": "C12BIO-12-109",
+      "q": "निम्नलिखित में से किस खाद्य स्तर में अधिकतम ऊर्जा उपलब्ध होती है? / Which trophic level holds the maximum available energy in an ecosystem?",
+      "options": [
+        "तृतीय पोषी स्तर / Third trophic level",
+        "चतुर्थ पोषी स्तर / Fourth trophic level",
+        "द्वितीय पोषी स्तर / Second trophic level",
+        "प्रथम पोषी स्तर (उत्पादक) / First trophic level (producers)"
+      ],
+      "answer": 3,
+      "explanation": "10% नियम के कारण ऊर्जा प्रत्येक स्तर पर घटती जाती है, इसलिए प्रथम पोषी स्तर (उत्पादक) के पास सर्वाधिक ऊर्जा होती है।\nProducers (first trophic level) possess the maximum energy."
+    },
+    {
+      "id": "C12BIO-12-110",
+      "q": "पारितंत्र में 'उत्पादक' से 'प्राथमिक उपभोक्ता' तक ऊर्जा प्रवाह के लिए कौन सा शब्द प्रयुक्त होता है? / What are animals that feed on primary consumers (herbivores) called?",
+      "options": [
+        "द्वितीयक उपभोक्ता / प्राथमिक मांसाहारी (Secondary consumers) / Secondary consumers (primary carnivores)",
+        "शाकाहारी / Herbivores",
+        "अपरदाहारी / Detritivores",
+        "उत्पादक / Producers"
+      ],
+      "answer": 0,
+      "explanation": "शाकाहारियों (प्राथमिक उपभोक्ताओं) को खाने वाले जंतु द्वितीयक उपभोक्ता या प्राथमिक मांसाहारी कहलाते हैं।\nAnimals that eat herbivores are secondary consumers (primary carnivores)."
+    },
+    {
+      "id": "C12BIO-12-111",
+      "q": "द्वितीयक उत्पादकता (secondary productivity) का अर्थ क्या है? / Who generates secondary productivity?",
+      "options": [
+        "सूर्य प्रकाश / Sunlight",
+        "केवल मिट्टी / Only soil",
+        "उपभोक्ता (Consumers) / Consumers",
+        "उत्पादक (Producers) / Producers"
+      ],
+      "answer": 2,
+      "explanation": "उपभोक्ताओं द्वारा नए कार्बनिक पदार्थ के निर्माण की दर द्वितीयक उत्पादकता कहलाती है।\nSecondary productivity is the rate of formation of new organic matter by consumers."
+    },
+    {
+      "id": "C12BIO-12-112",
+      "q": "किसी पारितंत्र में 'प्राथमिक उत्पादन' मापने में कौन सी इकाई भार (weight) दर्शाती है? / Which unit expresses primary production in terms of weight?",
+      "options": [
+        "°C / °C",
+        "g m⁻² / g m⁻²",
+        "L/hr / L/hr",
+        "kcal m⁻² / kcal m⁻²"
+      ],
+      "answer": 1,
+      "explanation": "प्राथमिक उत्पादन भार के रूप में g m⁻² और ऊर्जा के रूप में kcal m⁻² में व्यक्त किया जाता है।\nPrimary production in terms of weight is expressed in g m⁻²."
+    },
+    {
+      "id": "C12BIO-12-113",
+      "q": "निम्नलिखित में से किस पारितंत्र में जैवभार का पिरामिड सीधा होता है? / In which ecosystem is the pyramid of biomass upright?",
+      "options": [
+        "घास का मैदान और वन / Grassland and forest",
+        "समुद्र (Sea) / Sea",
+        "गहरा महासागर / Deep ocean",
+        "उपर्युक्त में से कोई नहीं / None of the above"
+      ],
+      "answer": 0,
+      "explanation": "स्थलीय पारितंत्रों (घास के मैदान, वन) में जैवभार का पिरामिड सीधा होता है, जबकि समुद्र में प्रायः उल्टा होता है।\nGrassland and forest ecosystems have upright pyramids of biomass."
+    },
+    {
+      "id": "C12BIO-12-114",
+      "q": "अभिकथन (A): जलीय पारितंत्र में पादपप्लवक को आधार माना जाता है। कारण (R): वे प्राथमिक उत्पादक हैं जो प्रकाश संश्लेषण करते हैं। / Assertion (A): Phytoplankton form the base of aquatic ecological pyramids. Reason (R): They are primary producers performing photosynthesis.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 2,
+      "explanation": "पादपप्लवक प्राथमिक उत्पादक हैं, इसलिए वे जलीय पारिस्थितिक पिरामिड का आधार बनाते हैं।\nPhytoplankton are photosynthetic primary producers forming the base of aquatic pyramids."
+    },
+    {
+      "id": "C12BIO-12-115",
+      "q": "कौन सा शब्द एक तालाब पारितंत्र में विभिन्न प्रकार के जंतुओं जैसे मछली, कीट और प्राणिप्लवक के समग्र समूह का प्रतिनिधित्व करता है? / Which functional group comprises animals that eat plants or other animals in a pond ecosystem?",
+      "options": [
+        "अजैविक घटक / Abiotic components",
+        "ह्यूमस / Humus",
+        "उपभोक्ता (Consumers) / Consumers",
+        "उत्पादक (Producers) / Producers"
+      ],
+      "answer": 2,
+      "explanation": "जंतु (प्राणिप्लवक, मुक्त तैरने वाले व तल पर रहने वाले रूप) तालाब के उपभोक्ता घटक हैं।\nZooplankton and free-swimming/bottom-dwelling animals represent consumers in a pond."
+    },
+    {
+      "id": "C12BIO-12-116",
+      "q": "PAR का पूरा नाम क्या है? / What is the full form of PAR?",
+      "options": [
+        "पादप सक्रिय श्वसन / Plant Active Respiration",
+        "प्राथमिक वायु प्रतिक्रिया / Primary Air Reaction",
+        "प्रकाश संश्लेषणात्मक सक्रिय विकिरण / Photosynthetically Active Radiation",
+        "प्रकाश अवशोषण अनुपात / Photon Absorption Ratio"
+      ],
+      "answer": 2,
+      "explanation": "PAR का पूरा नाम प्रकाश संश्लेषणात्मक सक्रिय विकिरण (Photosynthetically Active Radiation) है।\nPAR stands for Photosynthetically Active Radiation."
+    },
+    {
+      "id": "C12BIO-12-117",
+      "q": "यदि एक पारितंत्र के किसी पोषी स्तर पर जीवित जैवभार को 10 kg ताजा या शुष्क रूप में मापा जाए, तो दोनों में से अधिक विश्वसनीय कौन होगा? / Between fresh weight and dry weight, which is preferred for accurate biomass calculations?",
+      "options": [
+        "दोनों बराबर सटीक हैं / Both are equally accurate",
+        "शुष्क भार (Dry weight) / Dry weight",
+        "ताजा भार (Fresh weight) / Fresh weight",
+        "कोई नहीं / Neither"
+      ],
+      "answer": 1,
+      "explanation": "शुष्क भार जल मात्रा में होने वाले उतार-चढ़ाव को दूर करता है, इसलिए यह अधिक सटीक माप है।\nDry weight is more accurate because it avoids fluctuations due to water content."
+    },
+    {
+      "id": "C12BIO-12-118",
+      "q": "पृथ्वी पर उपलब्ध कुल वार्षिक NPP (170 बिलियन टन) में महासागरों का प्रतिशत योगदान लगभग कितना है? / Roughly what percentage of the biosphere's 170 billion tons annual NPP comes from oceans (55 billion tons)?",
+      "options": [
+        "लगभग 5% / About 5%",
+        "लगभग 70% / About 70%",
+        "लगभग 90% / About 90%",
+        "लगभग 32% / About 32%"
+      ],
+      "answer": 3,
+      "explanation": "(55 / 170) × 100 ≈ 32.35% (लगभग 32%)।\nOcean share is approximately (55 / 170) × 100 ≈ 32%."
+    },
+    {
+      "id": "C12BIO-12-119",
+      "q": "पृथ्वी के कुल वार्षिक NPP में स्थलीय (भूमि) पारितंत्र का योगदान लगभग कितना प्रतिशत है? / Roughly what percentage of global NPP comes from land (115 out of 170 billion tons)?",
+      "options": [
+        "लगभग 68% / About 68%",
+        "लगभग 95% / About 95%",
+        "लगभग 10% / About 10%",
+        "लगभग 32% / About 32%"
+      ],
+      "answer": 0,
+      "explanation": "(115 / 170) × 100 ≈ 67.65% (लगभग 68%)।\nLand share is approximately (115 / 170) × 100 ≈ 68%."
+    },
+    {
+      "id": "C12BIO-12-120",
+      "q": "लिंडमैन के 10% नियम के अनुसार, यदि पादपों के पास 20,000 J ऊर्जा है, तो तृतीयक उपभोक्ता (चौथे पोषी स्तर) तक लगभग कितनी ऊर्जा पहुँचेगी? / According to Lindeman's 10% law, if producers hold 20,000 J of energy, roughly how much reaches the tertiary consumer (4th trophic level)?",
+      "options": [
+        "200 J",
+        "2 J",
+        "2,000 J",
+        "20 J"
+      ],
+      "answer": 3,
+      "explanation": "प्रत्येक पोषी स्तर पर केवल 10% ऊर्जा स्थानांतरित होती है: 20,000 J → 2,000 J (PC) → 200 J (SC) → 20 J (TC)।\nWith 10% transfer at each step: 20,000 J (producers) → 2,000 J (primary consumers) → 200 J (secondary consumers) → 20 J (tertiary consumers)."
+    },
+    {
+      "id": "C12BIO-12-121",
+      "q": "पारितंत्र में 'स्थलीय खाद्य जाल' की क्या विशेषता होती है? / How are GFC and DFC connected in real ecosystems?",
+      "options": [
+        "दोनों कभी आपस में नहीं जुड़ते / They never interact",
+        "GFC हमेशा DFC को नष्ट कर देता है / GFC destroys DFC",
+        "DFC केवल समुद्र में होता है / DFC exists only in oceans",
+        "DFC कुछ जीवों के माध्यम से GFC से जुड़कर खाद्य जाल बनाता है / DFC is connected with GFC at some levels forming a food web"
+      ],
+      "answer": 3,
+      "explanation": "DFC के कुछ जीव (जैसे तिलचट्टे, कौए) सर्वभक्षी होते हैं जो GFC से जुड़कर प्राकृतिक खाद्य जाल बनाते हैं।\nSome organisms of DFC are prey to GFC animals, naturally interconnecting them into a food web."
+    },
+    {
+      "id": "C12BIO-12-122",
+      "q": "निम्नलिखित में से कौन सा जंतु सर्वभक्षी (omnivore) होने के कारण DFC और GFC को जोड़ता है? / Which omnivores cited in NCERT connect the detritus and grazing food chains?",
+      "options": [
+        "गाय और बकरी / Cows and goats",
+        "शेर और बाघ / Lions and tigers",
+        "पादपप्लवक / Phytoplankton",
+        "तिलचट्टे और कौए / Cockroaches and crows"
+      ],
+      "answer": 3,
+      "explanation": "NCERT के अनुसार तिलचट्टे (cockroaches) और कौए (crows) सर्वभक्षी हैं जो DFC और GFC को जोड़ते हैं।\nCockroaches and crows are cited as omnivores bridging DFC and GFC."
+    },
+    {
+      "id": "C12BIO-12-123",
+      "q": "निम्नलिखित में से किस कार्य से पारिस्थितिक पिरामिड का आकार प्रभावित नहीं होता? / Which unit is NOT one of the three common types of ecological pyramids?",
+      "options": [
+        "तापमान का पिरामिड (Pyramid of temperature) / Pyramid of temperature",
+        "संख्या का पिरामिड (Pyramid of number) / Pyramid of number",
+        "ऊर्जा का पिरामिड (Pyramid of energy) / Pyramid of energy",
+        "जैवभार का पिरामिड (Pyramid of biomass) / Pyramid of biomass"
+      ],
+      "answer": 0,
+      "explanation": "तीन पारिस्थितिक पिरामिड संख्या, जैवभार और ऊर्जा के पिरामिड होते हैं; तापमान का पिरामिड नहीं होता।\nThe three ecological pyramids are of number, biomass and energy."
+    },
+    {
+      "id": "C12BIO-12-124",
+      "q": "तालाब पारितंत्र में कौन सा एकमात्र उत्पादक नहीं बल्कि उपभोक्ता है? / Which organism in a pond ecosystem is a primary consumer rather than a producer?",
+      "options": [
+        "प्राणिप्लवक (Zooplankton) / Zooplankton",
+        "शैवाल (Algae) / Algae",
+        "जलमग्न पौधे (Submerged plants) / Submerged plants",
+        "पादपप्लवक (Phytoplankton) / Phytoplankton"
+      ],
+      "answer": 0,
+      "explanation": "पादपप्लवक, शैवाल और जलमग्न पौधे उत्पादक हैं, जबकि प्राणिप्लवक (zooplankton) उपभोक्ता होते हैं।\nZooplankton are consumers, not producers."
+    },
+    {
+      "id": "C12BIO-12-125",
+      "q": "किसी पारितंत्र में 'प्राथमिक उत्पादकता' किस पर सबसे अधिक सीमित हो सकती है? / What can act as a limiting factor reducing ocean productivity compared to land?",
+      "options": [
+        "अधिक मछलियाँ / Too many fish",
+        "केवल चंद्रमा का गुरुत्व / Only lunar gravity",
+        "प्रकाश और पोषक तत्वों (जैसे नाइट्रोजन) की सीमित उपलब्धता / Limited availability of light and nutrients",
+        "अत्यधिक पानी / Too much water"
+      ],
+      "answer": 2,
+      "explanation": "गहरे महासागरों में सूर्य के प्रकाश और आवश्यक पोषक तत्वों की सीमित उपलब्धता के कारण उत्पादकता अपेक्षाकृत कम होती है।\nLimited light and nutrients keep ocean productivity lower than land."
+    },
+    {
+      "id": "C12BIO-12-126",
+      "q": "उत्पादकों की 'अजैविक घटकों' से अंतरक्रिया का मुख्य परिणाम क्या है? / What happens when decomposers break down dead plant and animal remains in a pond?",
+      "options": [
+        "अकार्बनिक पोषक तत्व पुनः मुक्त होकर स्वपोषियों के लिए उपलब्ध हो जाते हैं / Inorganic nutrients are released back for reuse by autotrophs",
+        "तालाब सूख जाता है / The pond dries up",
+        "सभी मछलियाँ मर जाती हैं / All fish die",
+        "ऊर्जा उल्टी बहने लगती है / Energy flows backward"
+      ],
+      "answer": 0,
+      "explanation": "अपघटन व खनिजीकरण द्वारा मृत कार्बनिक पदार्थ से अकार्बनिक पोषक तत्व मुक्त होकर पुनः स्वपोषियों को उपलब्ध होते हैं।\nDecomposition releases inorganic materials back into the system for reuse by autotrophs."
+    },
+    {
+      "id": "C12BIO-12-127",
+      "q": "ऊर्जा प्रवाह में '10% नियम' किस पारिस्थितिकीय अवधारणा को स्पष्ट करता है? / What ecological pattern does the 10% law explain?",
+      "options": [
+        "पेड़ का आकार / Size of a banyan tree",
+        "समुद्र में मछलियों का अधिक भार / High biomass of fish in the sea",
+        "ह्यूमस का गहरा रंग / Dark colour of humus",
+        "खाद्य श्रृंखला में पोषी स्तरों की संख्या सीमित रहना / Limited number of trophic levels in a food chain"
+      ],
+      "answer": 3,
+      "explanation": "प्रत्येक चरण में केवल 10% ऊर्जा स्थानांतरित होने से खाद्य श्रृंखला में पोषी स्तरों की संख्या सीमित रहती है।\nThe 10% law explains why trophic levels in a grazing food chain are restricted."
+    },
+    {
+      "id": "C12BIO-12-128",
+      "q": "एक तालाब पारितंत्र में कौन सा जैविक घटक सभी दिशाओं में फैला होता है, विशेष रूप से तल में प्रचुर होता है? / Which organisms are especially abundant at the bottom of a pond ecosystem?",
+      "options": [
+        "अपघटक (कवक, जीवाणु और कशाभिक) / Decomposers (fungi, bacteria and flagellates)",
+        "उड़ने वाले पक्षी / Flying birds",
+        "शीर्ष मांसाहारी / Top carnivores",
+        "तैरने वाले पौधे / Floating plants"
+      ],
+      "answer": 0,
+      "explanation": "कवक, जीवाणु और कशाभिक विशेषकर तालाब की तली में प्रचुर मात्रा में पाए जाने वाले अपघटक हैं।\nDecomposers (fungi, bacteria and flagellates) are especially abundant in the bottom of the pond."
+    },
+    {
+      "id": "C12BIO-12-129",
+      "q": "उष्णकटिबंधीय वन में यदि तापमान और नमी दोनों अधिक हों तो अपघटन की दर कैसी होगी? / In a warm and moist tropical forest, the rate of decomposition is?",
+      "options": [
+        "अत्यधिक तीव्र (Very fast) / Very fast",
+        "बर्फ जैसा स्थिर / Frozen",
+        "शून्य / Zero",
+        "अत्यधिक धीमी / Very slow"
+      ],
+      "answer": 0,
+      "explanation": "गर्म और नम वातावरण सूक्ष्मजीवों की सक्रियता के लिए आदर्श होता है, इसलिए अपघटन तीव्र होता है।\nWarm and moist conditions favour very rapid decomposition."
+    },
+    {
+      "id": "C12BIO-12-130",
+      "q": "समुद्र में उल्टा जैवभार पिरामिड (inverted pyramid of biomass) बनने का मुख्य कारण क्या है? / Why is the biomass pyramid inverted in the sea?",
+      "options": [
+        "समुद्र में सूर्य का प्रकाश नहीं जाता / No sunlight enters the sea",
+        "कम खड़ी फसल वाले पादपप्लवक तेजी से प्रजनन कर अधिक जैवभार वाले प्राणिप्लवक/मछलियों का पोषण करते हैं / A small standing crop of phytoplankton supports a larger standing crop of zooplankton/fishes",
+        "पादपप्लवक मांसाहारी हैं / Phytoplankton are carnivores",
+        "मछलियाँ प्रकाश संश्लेषण करती हैं / Fishes perform photosynthesis"
+      ],
+      "answer": 1,
+      "explanation": "समुद्र में मछलियों व प्राणिप्लवक का जैवभार पादपप्लवक से कहीं अधिक होता है, जिससे जैवभार पिरामिड उल्टा दिखता है।\nA small standing crop of phytoplankton supports a much larger standing crop of zooplankton and fishes."
+    },
+    {
+      "id": "C12BIO-12-131",
+      "q": "खाद्य श्रृंखला में एक 'मृतजीवी' (saprotroph) ऊर्जा किससे प्राप्त करता है? / From what source do saprotrophs obtain energy?",
+      "options": [
+        "मृत एवं अपशिष्ट कार्बनिक पदार्थ से / From dead and waste organic matter",
+        "सीधे सूर्य के प्रकाश से / Directly from sunlight",
+        "केवल पत्थर खाकर / Only by eating stones",
+        "केवल जीवित जानवरों का शिकार करके / Only by hunting live animals"
+      ],
+      "answer": 0,
+      "explanation": "मृतजीवी (कवक व जीवाणु) मृत कार्बनिक पदार्थ एवं अपशिष्ट पर एंजाइम स्रावित कर उससे ऊर्जा व पोषण प्राप्त करते हैं।\nSaprotrophs meet their energy and nutrient requirements by degrading dead organic matter or detritus."
+    },
+    {
+      "id": "C12BIO-12-132",
+      "q": "अपरद के सरल अकार्बनिक पदार्थों में टूटने के दौरान जीवाणु और कवक किस प्रकार के एंजाइम का उपयोग करते हैं? / Enzymes secreted by bacteria and fungi during catabolism degrade detritus into?",
+      "options": [
+        "केवल प्रोटीन क्रिस्टल / Only protein crystals",
+        "सरल अकार्बनिक पदार्थ (Simpler inorganic substances) / Simpler inorganic substances",
+        "केवल लिग्निन / Only lignin",
+        "केवल प्लास्टिक बहुलक / Only plastic polymers"
+      ],
+      "answer": 1,
+      "explanation": "अपचयन (catabolism) में जीवाणु व कवकीय एंजाइम अपरद को सरल अकार्बनिक पदार्थों में विघटित करते हैं।\nBacterial and fungal enzymes degrade detritus into simpler inorganic substances."
+    },
+    {
+      "id": "C12BIO-12-133",
+      "q": "उत्पादकता, अपघटन और ऊर्जा प्रवाह किस प्रकार मिलकर तालाब पारितंत्र को संचालित करते हैं? / In a pond ecosystem, energy flows?",
+      "options": [
+        "चक्रीय रूप में बार-बार / Cyclically forever",
+        "केवल तल के नीचे / Only below the bottom",
+        "स्वपोषी से विषमपोषी की ओर एकदिशीय रूप में / Unidirectionally from autotrophs to heterotrophs",
+        "अपघटकों से सूर्य की ओर / From decomposers to the Sun"
+      ],
+      "answer": 2,
+      "explanation": "तालाब पारितंत्र में उच्च पोषी स्तरों की ओर ऊर्जा का प्रवाह एकदिशीय होता है और वातावरण में ऊष्मा के रूप में क्षय होता है।\nThere is unidirectional movement of energy towards the higher trophic levels with dissipation as heat."
+    },
+    {
+      "id": "C12BIO-12-134",
+      "q": "एक पारितंत्र के 'कार्यात्मक घटक' के रूप में ऊर्जा प्रवाह की शुरुआत कहाँ से होती है? / In most ecosystems, what is the entry point of energy into the food web?",
+      "options": [
+        "द्वितीयक उपभोक्ता का श्वसन / Respiration of secondary consumers",
+        "उत्पादकों (हरे पौधों / पादपप्लवक) द्वारा सौर ऊर्जा का स्थिरीकरण / Capture of solar energy by producers",
+        "निक्षालन / Leaching",
+        "मृत जीवों का खनिजीकरण / Mineralisation of dead organisms"
+      ],
+      "answer": 1,
+      "explanation": "उत्पादक (हरे पौधे/शैवाल) सौर ऊर्जा ग्रहण कर उसे कार्बनिक भोजन में परिवर्तित करते हैं जहाँ से ऊर्जा प्रवाह शुरू होता है।\nEnergy enters the ecosystem when producers capture solar radiation and convert it into chemical energy."
+    },
+    {
+      "id": "C12BIO-12-135",
+      "q": "निम्नलिखित में से किस खाद्य स्तर पर अपघटक सीधे कार्य नहीं करते, बल्कि मरने के बाद करते हैं? / Which statement about decomposers in ecosystems is TRUE?",
+      "options": [
+        "वे केवल पौधों को खाते हैं / They only eat living plants",
+        "वे केवल प्रकाश में काम करते हैं / They work only in bright sunlight",
+        "वे सभी पोषी स्तरों के मृत अवशेषों का अपघटन करते हैं / They decompose dead remains from all trophic levels",
+        "वे पारिस्थितिक पिरामिड के शीर्ष पर रहते हैं / They sit at the apex of ecological pyramids"
+      ],
+      "answer": 2,
+      "explanation": "उत्पादक से लेकर शीर्ष उपभोक्ता तक प्रत्येक पोषी स्तर के मृत अवशेष अपघटकों द्वारा विघटित किए जाते हैं।\nDecomposers act on dead remains from every trophic level."
+    },
+    {
+      "id": "C12BIO-12-136",
+      "q": "अधिकांश पारिस्थितिक तंत्रों में सभी पिरामिड (संख्या, ऊर्जा और जैवभार) सामान्यतः कैसे होते हैं? / In most ecosystems, all the pyramids (number, energy and biomass) are?",
+      "options": [
+        "असमान / Irregular",
+        "सीधे (Upright) / Upright",
+        "उल्टे (Inverted) / Inverted",
+        "गोलाकार (Circular) / Circular"
+      ],
+      "answer": 1,
+      "explanation": "अधिकांश पारितंत्रों में संख्या, जैवभार और ऊर्जा के सभी पिरामिड सीधे (upright) होते हैं क्योंकि उत्पादक उपभोक्ताओं से अधिक संख्या/जैवभार रखते हैं।\nIn most ecosystems, all pyramids (number, energy and biomass) are upright."
+    },
+    {
+      "id": "C12BIO-12-137",
+      "q": "अभिकथन (A): जलीय पारितंत्र में चारण खाद्य श्रृंखला (GFC) प्रमुख होती है। कारण (R): स्थलीय पारितंत्र में अपरद खाद्य श्रृंखला (DFC) से अधिक ऊर्जा प्रवाहित होती है। / Assertion (A): In aquatic ecosystems, GFC is the major conduit for energy flow. Reason (R): In terrestrial ecosystems, a larger fraction of energy flows through DFC.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 1,
+      "explanation": "दोनों कथन स्वतंत्र रूप से सत्य हैं और जलीय व स्थलीय पारितंत्रों के बीच ऊर्जा प्रवाह के अंतर को दर्शाते हैं।\nBoth statements are individually true facts about aquatic vs terrestrial energy flow."
+    },
+    {
+      "id": "C12BIO-12-138",
+      "q": "निम्नलिखित में से किस कार्य से खड़ी फसल (standing crop) सीधे निर्धारित नहीं होती? / Standing crop is NOT measured in terms of?",
+      "options": [
+        "प्रति इकाई क्षेत्र में जीवों की संख्या / Number of organisms per unit area",
+        "शुष्क भार (Dry weight) / Dry weight",
+        "जीवित जीवों का जैवभार / Biomass of living organisms",
+        "मिट्टी में अकार्बनिक फॉस्फोरस की मात्रा / Amount of inorganic phosphorus in soil"
+      ],
+      "answer": 3,
+      "explanation": "खड़ी फसल जीवित पदार्थ के द्रव्यमान या संख्या को दर्शाती है; मृदा में अकार्बनिक पोषक तत्वों की मात्रा को स्थायी अवस्था (standing state) कहते हैं।\nInorganic nutrient amount in soil is not standing crop (living biomass)."
+    },
+    {
+      "id": "C12BIO-12-139",
+      "q": "समुद्र में जैवभार का पिरामिड सामान्यतः उल्टा क्यों होता है? / Why is the pyramid of biomass in the sea generally inverted?",
+      "options": [
+        "मछलियों का जैवभार पादपप्लवकों के जैवभार से कहीं अधिक होता है / The biomass of fishes far exceeds that of phytoplankton",
+        "समुद्र में कोई उत्पादक नहीं होते / Oceans lack primary producers",
+        "ऊर्जा का पिरामिड समुद्र में उल्टा होता है / The pyramid of energy is inverted in oceans",
+        "पादपप्लवकों का जैवभार मछलियों से अधिक होता है / The biomass of phytoplankton exceeds that of fishes"
+      ],
+      "answer": 0,
+      "explanation": "समुद्र में किसी समय विशेष पर पादपप्लवकों का खड़ी फसल (standing crop) कम होता है, किंतु उच्च प्रजनन दर से वे मछलियों के बड़े जैवभार को सहारा देते हैं।\nIn marine ecosystems, phytoplankton have a smaller standing biomass than fishes at any instant, producing an inverted pyramid of biomass."
+    },
+    {
+      "id": "C12BIO-12-140",
+      "q": "तालाब पारितंत्र में सूर्य का प्रकाश किस कार्य हेतु अनिवार्य है? / In a pond ecosystem, solar input drives which primary process?",
+      "options": [
+        "स्वपोषियों द्वारा प्रकाश संश्लेषण / Photosynthesis by autotrophs",
+        "मृदा में निक्षालन / Leaching in soil",
+        "केंचुओं द्वारा खंडन / Fragmentation by earthworms",
+        "कवक द्वारा अपघटन / Decomposition by fungi"
+      ],
+      "answer": 0,
+      "explanation": "सौर ऊर्जा के द्वारा ही तालाब के स्वपोषी (पादपप्लवक व शैवाल) अकार्बनिक पदार्थों को कार्बनिक पदार्थों में बदलते हैं।\nSolar input drives photosynthesis by autotrophs."
+    },
+    {
+      "id": "C12BIO-12-141",
+      "q": "यदि एक पारितंत्र में उत्पादकों का जैवभार 1000 g m⁻² है और प्राथमिक उपभोक्ता का 100 g m⁻², तो यह पिरामिड किस रूप का होगा? / Producer biomass 1000 g m⁻² and primary consumer biomass 100 g m⁻² produces what pyramid shape?",
+      "options": [
+        "तर्कु आकार / Spindle-shaped",
+        "रेखीय / Linear",
+        "उल्टा (Inverted) / Inverted",
+        "सीधा (Upright) / Upright"
+      ],
+      "answer": 3,
+      "explanation": "आधार बड़ा और ऊपरी स्तर छोटा होने के कारण यह सीधा पिरामिड बनाता है।\nA larger producer base supporting a smaller consumer biomass is upright."
+    },
+    {
+      "id": "C12BIO-12-142",
+      "q": "अपरद के छोटे कणों में टूटने से किस प्रक्रिया का सतह क्षेत्र बढ़ जाता है? / How does fragmentation by earthworms aid catabolism?",
+      "options": [
+        "लिग्निन की मात्रा बढ़ाकर / By adding lignin",
+        "कणों का पृष्ठीय क्षेत्रफल बढ़ाकर जीवाणु व कवकीय एंजाइमों की क्रिया को सुगम बनाकर / Increasing surface area for bacterial and fungal enzymatic action",
+        "ऑक्सीजन को समाप्त करके / By removing oxygen",
+        "मिट्टी को पूरी तरह सूखाकर / By completely drying soil"
+      ],
+      "answer": 1,
+      "explanation": "खंडन से अपरद छोटे कणों में टूट जाता है, जिससे अपचयन करने वाले सूक्ष्मजीवी एंजाइमों के लिए सतह क्षेत्र बढ़ जाता है।\nFragmentation increases surface area for microbial enzymatic breakdown."
+    },
+    {
+      "id": "C12BIO-12-143",
+      "q": "किस पारितंत्र में सामान्यतः संख्या, जैवभार और ऊर्जा तीनों के पिरामिड सीधे होते हैं? / In which ecosystem are all three ecological pyramids (number, biomass, energy) upright?",
+      "options": [
+        "घास का मैदान (Grassland ecosystem) / Grassland ecosystem",
+        "समुद्र (जैवभार उल्टा) / Sea (biomass inverted)",
+        "एकल विशाल वृक्ष (संख्या उल्टा/तर्कु) / Single big tree (numbers inverted)",
+        "उपरोक्त में से कोई नहीं / None of the above"
+      ],
+      "answer": 0,
+      "explanation": "घास के मैदान पारितंत्र में संख्या, जैवभार और ऊर्जा तीनों पिरामिड सीधे होते हैं।\nAll three pyramids are upright in a grassland ecosystem."
+    },
+    {
+      "id": "C12BIO-12-144",
+      "q": "अभिकथन (A): ह्यूमस सूक्ष्मजीवी क्रिया के प्रति अत्यधिक प्रतिरोधी होता है। कारण (R): इसके फलस्वरूप पोषक तत्वों का भंडारण लंबे समय तक बना रहता है। / Assertion (A): Humus is highly resistant to microbial action. Reason (R): As a result, it serves as a long-term reservoir of nutrients.",
+      "options": [
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 1,
+      "explanation": "सूक्ष्मजीवी क्रिया के प्रति प्रतिरोधी होने व कोलॉइडी प्रकृति के कारण ह्यूमस धीमे-धीमे अपघटित होता है और पोषक तत्वों का भंडार बनाता है।\nResistance to microbial action allows humus to act as a reservoir of nutrients."
+    },
+    {
+      "id": "C12BIO-12-145",
+      "q": "निम्नलिखित में से किस खाद्य श्रृंखला में द्वितीयक उपभोक्ता 'छोटी मछली' हो सकती है? / In Phytoplankton → Zooplankton → Small fish → Large fish, what is the small fish?",
+      "options": [
+        "शीर्ष उपभोक्ता / Top consumer",
+        "उत्पादक / Producer",
+        "प्राथमिक उपभोक्ता / Primary consumer",
+        "द्वितीयक उपभोक्ता (तृतीय पोषी स्तर) / Secondary consumer (third trophic level)"
+      ],
+      "answer": 3,
+      "explanation": "पादपप्लवक (T1) → प्राणिप्लवक (T2) → छोटी मछली (T3/द्वितीयक उपभोक्ता) → बड़ी मछली (T4)।\nSmall fish is a secondary consumer at the third trophic level (T3)."
+    },
+    {
+      "id": "C12BIO-12-146",
+      "q": "एक तालाब पारितंत्र में सबसे नीचे पाया जाने वाला अजैविक कारक कौन सा है? / At the bottom of a pond ecosystem, which abiotic feature is prominent?",
+      "options": [
+        "केवल प्रकाश संश्लेषण / Only photosynthesis",
+        "केवल बर्फ / Only ice",
+        "केवल हवा / Only air",
+        "समृद्ध मृदा जमाव (Rich soil deposit) / Rich soil deposit"
+      ],
+      "answer": 3,
+      "explanation": "तालाब के तल में समृद्ध मृदा जमाव (rich soil deposit) होता है जहाँ अपघटक प्रचुर मात्रा में सक्रिय रहते हैं।\nRich soil deposit lies at the bottom of the pond."
+    },
+    {
+      "id": "C12BIO-12-147",
+      "q": "अपघटन के दौरान कौन सा चरण मिट्टी में अकार्बनिक लवणों को नीचे ले जाता है? / Which decomposition step carries water-soluble inorganic nutrients downward into the soil horizon?",
+      "options": [
+        "निक्षालन (Leaching) / Leaching",
+        "ह्यूमिफिकेशन (Humification) / Humification",
+        "खंडन (Fragmentation) / Fragmentation",
+        "अपचयन (Catabolism) / Catabolism"
+      ],
+      "answer": 0,
+      "explanation": "निक्षालन (leaching) के द्वारा जल-घुलनशील अकार्बनिक पोषक तत्व मृदा संस्तर में नीचे जाकर अनुपलब्ध लवण बन जाते हैं।\nLeaching moves water-soluble inorganic nutrients down into the soil horizon."
+    },
+    {
+      "id": "C12BIO-12-148",
+      "q": "पारिस्थितिकी पिरामिडों की एक प्रमुख सीमा यह है कि वे किसे कोई स्थान नहीं देते? / One major limitation of ecological pyramids is that they do not give any place to:",
+      "options": [
+        "उत्पादक / Producers",
+        "माँसाहारी / Carnivores",
+        "शाकाहारी / Herbivores",
+        "मृतोपजीवी (अपघटक) / Saprophytes (decomposers)"
+      ],
+      "answer": 3,
+      "explanation": "पारिस्थितिकी तंत्र में अत्यंत महत्वपूर्ण भूमिका निभाने के बावजूद अपघटकों (मृतोपजीवियों) को पारिस्थितिकी पिरामिडों में कोई स्थान नहीं दिया गया है।\nSaprophytes (decomposers) are not given any place in ecological pyramids even though they play a vital role in ecosystem functioning."
+    },
+    {
+      "id": "C12BIO-12-149",
+      "q": "एक खाद्य श्रृंखला में T1, T2, T3 और T4 के क्रम में 'T1' किसे दर्शाता है? / In a food chain sequence T1 → T2 → T3 → T4, what is T1?",
+      "options": [
+        "तृतीयक उपभोक्ता / Tertiary consumers",
+        "द्वितीयक उपभोक्ता / Secondary consumers",
+        "प्रथम पोषी स्तर (उत्पादक) / First trophic level (producers)",
+        "प्राथमिक उपभोक्ता / Primary consumers"
+      ],
+      "answer": 2,
+      "explanation": "T1 सदैव प्रथम पोषी स्तर अर्थात उत्पादकों (हरे पौधों/शैवाल) को दर्शाता है।\nT1 always represents the first trophic level (producers)."
+    },
+    {
+      "id": "C12BIO-12-150",
+      "q": "ऊर्जा पिरामिड के संदर्भ में निम्नलिखित में से कौन सा कथन पूर्णतः सत्य है? / Which statement about the pyramid of energy is completely accurate?",
+      "options": [
+        "यह सदैव सीधा होता है क्योंकि ऊर्जा का प्रवाह एकदिशीय है और प्रत्येक चरण पर ऊष्मा हानि होती है / It is always upright due to unidirectional energy flow and heat loss at every step",
+        "यह वृक्ष पारितंत्र में उल्टा होता है / It is inverted in a tree ecosystem",
+        "यह समुद्र में उल्टा होता है / It is inverted in the sea",
+        "यह केवल रात में सीधा होता है / It is upright only at night"
+      ],
+      "answer": 0,
+      "explanation": "ऊर्जा का पिरामिड सदैव सीधा होता है और कभी भी उल्टा नहीं हो सकता।\nThe pyramid of energy is always upright and can never be inverted."
+    }
+  ]
+}

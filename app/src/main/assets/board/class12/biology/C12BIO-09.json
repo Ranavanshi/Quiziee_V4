@@ -1,0 +1,1855 @@
+{
+  "chapter": 9,
+  "chapterName": "जैव प्रौद्योगिकी – सिद्धांत व प्रक्रम / Biotechnology: Principles and Processes",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-09-001",
+      "q": "आधुनिक जैव प्रौद्योगिकी (Biotechnology) की दो प्रमुख आधारभूत तकनीकें कौन सी हैं? / What are the two core techniques that enabled the birth of modern biotechnology?",
+      "options": [
+        "क्लोनिंग और उत्परिवर्तन / Cloning and mutation",
+        "किण्वन और आसवन / Fermentation and distillation",
+        "आनुवंशिक इंजीनियरिंग और जैव-प्रक्रम इंजीनियरिंग / Genetic engineering and bioprocess engineering",
+        "ऊतक संवर्धन और संकरण / Tissue culture and hybridisation"
+      ],
+      "answer": 2,
+      "explanation": "आधुनिक जैव प्रौद्योगिकी को जन्म देने वाली दो प्रमुख तकनीकें आनुवंशिक इंजीनियरिंग और जैव-प्रक्रम इंजीनियरिंग (रोगाणुमुक्त वातावरण) हैं।\nThe two core techniques of modern biotechnology are genetic engineering and bioprocess engineering."
+    },
+    {
+      "id": "C12BIO-09-002",
+      "q": "EFB का पूरा नाम क्या है जिसने जैव प्रौद्योगिकी की मानक परिभाषा दी? / What is the full form of EFB, which gave the definition of biotechnology?",
+      "options": [
+        "यूरोपियन फेडरेशन ऑफ बायोटेक्नोलॉजी / European Federation of Biotechnology",
+        "इंटरनेशनल फेडरेशन ऑफ बायोसाइंस / International Federation of Bioscience",
+        "एनवायरनमेंटल फोरम ऑफ बायोलॉजी / Environmental Forum of Biology",
+        "इकोलॉजिकल फाउंडेशन ऑफ बायोटेक्नोलॉजी / Ecological Foundation of Biotechnology"
+      ],
+      "answer": 0,
+      "explanation": "EFB का पूरा नाम यूरोपियन फेडरेशन ऑफ बायोटेक्नोलॉजी (European Federation of Biotechnology) है।\nEFB stands for the European Federation of Biotechnology."
+    },
+    {
+      "id": "C12BIO-09-003",
+      "q": "प्रथम पुनर्योगज DNA (recombinant DNA) अणु का निर्माण 1972 में किन वैज्ञानिकों ने किया था? / Which scientists constructed the first recombinant DNA molecule in 1972?",
+      "options": [
+        "वाटसन और क्रिक / Watson and Crick",
+        "कैरी मुलिस और स्मिथ / Kary Mullis and Smith",
+        "हर्शे और चेज़ / Hershey and Chase",
+        "स्टेनली कोहेन और हर्बर्ट बॉयर / Stanley Cohen and Herbert Boyer"
+      ],
+      "answer": 3,
+      "explanation": "स्टेनली कोहेन और हर्बर्ट बॉयर ने 1972 में साल्मोनेला टाइफीम्यूरियम के प्लाज्मिड का उपयोग कर प्रथम पुनर्योगज DNA बनाया था।\nStanley Cohen and Herbert Boyer constructed the first recombinant DNA molecule in 1972."
+    },
+    {
+      "id": "C12BIO-09-004",
+      "q": "कोहेन और बॉयर ने 1972 में प्रथम पुनर्योगज DNA बनाने के लिए किस जीवाणु के प्लाज्मिड का उपयोग किया था? / Which bacterium's plasmid was used by Cohen and Boyer in 1972 to make the first recombinant DNA?",
+      "options": [
+        "स्ट्रेप्टोकोकस न्यूमोनी / Streptococcus pneumoniae",
+        "साल्मोनेला टाइफीम्यूरियम / Salmonella typhimurium",
+        "एस्चेरिचिया कोलाई / Escherichia coli",
+        "बैसिलस थुरिंजिएंसिस / Bacillus thuringiensis"
+      ],
+      "answer": 1,
+      "explanation": "उन्होंने साल्मोनेला टाइफीम्यूरियम के देशी प्लाज्मिड से प्रतिजैविक प्रतिरोधी जीन को अलग कर उसे पुनर्योगज DNA में जोड़ा था।\nThey isolated an antibiotic resistance gene from the native plasmid of Salmonella typhimurium."
+    },
+    {
+      "id": "C12BIO-09-005",
+      "q": "प्रतिबंधन एंजाइमों (Restriction enzymes) को सामान्यतः क्या कहा जाता है? / What are restriction enzymes commonly called?",
+      "options": [
+        "आणविक वाहक (Molecular vectors) / Molecular vectors",
+        "आणविक सूचक (Molecular markers) / Molecular markers",
+        "आणविक कैंची (Molecular scissors) / Molecular scissors",
+        "आणविक गोंद (Molecular glue) / Molecular glue"
+      ],
+      "answer": 2,
+      "explanation": "प्रतिबंधन एंजाइम DNA को विशिष्ट स्थानों पर काटते हैं, इसलिए इन्हें आणविक कैंची (molecular scissors) कहते हैं।\nRestriction enzymes cut DNA at specific locations and are called molecular scissors."
+    },
+    {
+      "id": "C12BIO-09-006",
+      "q": "DNA के कटे हुए सिरों को जोड़ने के लिए किस एंजाइम (आणविक गोंद) का उपयोग किया जाता है? / Which enzyme acts as molecular glue to join cut DNA fragments?",
+      "options": [
+        "हेलिकेज / Helicase",
+        "DNA पॉलीमरेज / DNA polymerase",
+        "प्रतिबंधन एंडोन्यूक्लिएज / Restriction endonuclease",
+        "DNA लाइगेज / DNA ligase"
+      ],
+      "answer": 3,
+      "explanation": "DNA लाइगेज एंजाइम DNA खंडों के कटे सिरों को फॉस्फोडाइएस्टर बंध द्वारा जोड़कर पुनर्योगज DNA बनाता है।\nDNA ligase joins the cut ends of DNA molecules together, acting as molecular glue."
+    },
+    {
+      "id": "C12BIO-09-007",
+      "q": "खोजा गया पहला प्रतिबंधन एंडोन्यूक्लिएज (restriction endonuclease) कौन सा था? / Which was the first restriction endonuclease to be discovered?",
+      "options": [
+        "Hind II / Hind II",
+        "EcoRI / EcoRI",
+        "PstI / PstI",
+        "BamHI / BamHI"
+      ],
+      "answer": 0,
+      "explanation": "पहला प्रतिबंधन एंडोन्यूक्लिएज Hind II था, जो हमेशा 6 क्षार युग्मों के एक विशिष्ट अनुक्रम को पहचानकर DNA को काटता है।\nThe first restriction endonuclease discovered was Hind II, which recognises a specific sequence of 6 base pairs."
+    },
+    {
+      "id": "C12BIO-09-008",
+      "q": "Hind II प्रतिबंधन एंजाइम कितने क्षार युग्मों (base pairs) के विशिष्ट अनुक्रम को पहचानता है? / How many base pairs long is the recognition sequence of Hind II?",
+      "options": [
+        "12 क्षार युग्म / 12 base pairs",
+        "6 क्षार युग्म / 6 base pairs",
+        "4 क्षार युग्म / 4 base pairs",
+        "8 क्षार युग्म / 8 base pairs"
+      ],
+      "answer": 1,
+      "explanation": "Hind II सदैव DNA अणु को उस विशेष बिंदु पर काटता है जहाँ 6 क्षार युग्मों का विशिष्ट पहचान अनुक्रम उपस्थित होता है।\nHind II always cuts DNA molecules at a particular point by recognising a specific sequence of 6 base pairs."
+    },
+    {
+      "id": "C12BIO-09-009",
+      "q": "प्रतिबंधन एंजाइम EcoRI किस जीवाणु से प्राप्त किया गया है? / From which bacterium is the restriction enzyme EcoRI isolated?",
+      "options": [
+        "Bacillus amyloliquefaciens / Bacillus amyloliquefaciens",
+        "Thermus aquaticus / Thermus aquaticus",
+        "Escherichia coli RY13 / Escherichia coli RY13",
+        "Haemophilus influenzae / Haemophilus influenzae"
+      ],
+      "answer": 2,
+      "explanation": "EcoRI नाम Escherichia coli के प्रभेद (strain) RY13 से लिया गया है।\nEcoRI comes from Escherichia coli strain RY13."
+    },
+    {
+      "id": "C12BIO-09-010",
+      "q": "प्रतिबंधन एंजाइम EcoRI के नाम में 'R' अक्षर क्या दर्शाता है? / In the restriction enzyme EcoRI, what does the letter 'R' represent?",
+      "options": [
+        "जीनस का नाम / Name of the genus",
+        "प्रभेद (Strain) RY13 का नाम / Name of the strain RY13",
+        "पृथक्करण का क्रम / Order of isolation",
+        "प्रजाति का नाम / Name of the species"
+      ],
+      "answer": 1,
+      "explanation": "EcoRI में 'E' वंश, 'co' जाति, 'R' प्रभेद (RY13) और रोमन अंक 'I' पृथक्करण के क्रम को दर्शाता है।\nIn EcoRI, 'E' is genus, 'co' is species, 'R' is derived from the strain RY13, and 'I' indicates order of isolation."
+    },
+    {
+      "id": "C12BIO-09-011",
+      "q": "प्रतिबंधन एंजाइम EcoRI में रोमन संख्या 'I' क्या इंगित करती है? / What does the Roman numeral 'I' indicate in EcoRI?",
+      "options": [
+        "DNA में कटाई की संख्या / Number of cuts made in DNA",
+        "क्षार युग्मों की संख्या / Number of base pairs recognised",
+        "जीवाणु के उस प्रभेद से एंजाइमों के पृथक्करण का क्रम / The order in which the enzyme was isolated from that strain",
+        "एंजाइम का आणविक भार / Molecular weight of the enzyme"
+      ],
+      "answer": 2,
+      "explanation": "प्रतिबंधन एंजाइमों के नामकरण में रोमन अंक यह दर्शाते हैं कि उस जीवाणु प्रभेद से वे किस क्रम में अलग किए गए थे।\nRoman numbers indicate the order in which the enzymes were isolated from that strain of bacteria."
+    },
+    {
+      "id": "C12BIO-09-012",
+      "q": "एक्सोन्यूक्लिएज (Exonucleases) और एंडोन्यूक्लिएज (Endonucleases) में मुख्य अंतर क्या है? / What is the main difference between exonucleases and endonucleases?",
+      "options": [
+        "एंडोन्यूक्लिएज DNA को जोड़ते हैं / Endonucleases join DNA fragments",
+        "एक्सोन्यूक्लिएज सिरों से न्यूक्लियोटाइड हटाते हैं, जबकि एंडोन्यूक्लिएज DNA के भीतर विशिष्ट स्थानों पर काटते हैं / Exonucleases remove nucleotides from the ends, while endonucleases cut at specific positions within DNA",
+        "दोनों में कोई अंतर नहीं है / There is no difference between them",
+        "एक्सोन्यूक्लिएज केवल RNA काटते हैं / Exonucleases cut only RNA"
+      ],
+      "answer": 1,
+      "explanation": "एक्सोन्यूक्लिएज DNA के सिरों से न्यूक्लियोटाइड हटाते हैं, जबकि एंडोन्यूक्लिएज DNA के भीतर विशिष्ट पहचान स्थानों पर कट लगाते हैं।\nExonucleases remove nucleotides from the ends of DNA, whereas endonucleases make cuts at specific positions within the DNA."
+    },
+    {
+      "id": "C12BIO-09-013",
+      "q": "DNA में पैलिंड्रोमिक न्यूक्लियोटाइड अनुक्रम (palindromic sequence) की क्या विशेषता होती है? / What is the characteristic feature of a palindromic nucleotide sequence in DNA?",
+      "options": [
+        "इसे प्रतिबंधन एंजाइम नहीं पहचानते / It is not recognised by restriction enzymes",
+        "यह केवल एक रज्जुक में पाया जाता है / It is found only on a single strand",
+        "दोनों रज्जुकों को समान दिशा (जैसे 5'→3') में पढ़ने पर समान अक्षर क्रम / It reads the same on both strands when orientation of reading is kept the same (e.g. 5'→3')",
+        "इसमें केवल एडेनीन और ग्वानीन होते हैं / It contains only adenine and guanine"
+      ],
+      "answer": 2,
+      "explanation": "पैलिंड्रोमिक अनुक्रम वह होता है जिसमें दोनों रज्जुकों को समान ध्रुवता (5'→3' या 3'→5') में पढ़ने पर समान क्षार क्रम प्राप्त होता है।\nA palindromic DNA sequence reads the same on both strands when the orientation of reading is kept the same."
+    },
+    {
+      "id": "C12BIO-09-014",
+      "q": "EcoRI का विशिष्ट पैलिंड्रोमिक पहचान अनुक्रम क्या है? / What is the specific palindromic recognition sequence for EcoRI?",
+      "options": [
+        "5'-CTGCAG-3' और 3'-GACGTC-5' / 5'-CTGCAG-3' and 3'-GACGTC-5'",
+        "5'-GGATCC-3' और 3'-CCTAGG-5' / 5'-GGATCC-3' and 3'-CCTAGG-5'",
+        "5'-AAGCTT-3' और 3'-TTCGAA-5' / 5'-AAGCTT-3' and 3'-TTCGAA-5'",
+        "5'-GAATTC-3' और 3'-CTTAAG-5' / 5'-GAATTC-3' and 3'-CTTAAG-5'"
+      ],
+      "answer": 3,
+      "explanation": "EcoRI 5'-GAATTC-3' और 3'-CTTAAG-5' अनुक्रम को पहचानता है और दोनों रज्जुकों पर G तथा A के बीच कट लगाता है।\nEcoRI recognises 5'-GAATTC-3' / 3'-CTTAAG-5' and cuts between G and A on both strands."
+    },
+    {
+      "id": "C12BIO-09-015",
+      "q": "EcoRI द्वारा DNA के दोनों रज्जुकों को G और A के बीच काटने से बने एकल-रज्जुकी सिरे क्या कहलाते हैं? / The overhanging single-stranded stretches produced by EcoRI cutting between G and A are called?",
+      "options": [
+        "चिपचिपे सिरे (Sticky ends) / Sticky ends",
+        "कुंद सिरे (Blunt ends) / Blunt ends",
+        "प्राइमर सिरे (Primer ends) / Primer ends",
+        "बंद सिरे (Closed ends) / Closed ends"
+      ],
+      "answer": 0,
+      "explanation": "जब प्रतिबंधन एंजाइम केंद्र से थोड़ा दूर दोनों रज्जुकों को काटता है तो एकल-रज्जुकी सिरे बचते हैं जिन्हें चिपचिपे सिरे (sticky ends) कहते हैं।\nThese overhanging stretches are called sticky ends because they form hydrogen bonds with their complementary cut counterparts."
+    },
+    {
+      "id": "C12BIO-09-016",
+      "q": "पुनर्योगज DNA बनाने के लिए वाहक DNA और वांछित DNA दोनों को किससे काटा जाना चाहिए? / To create a recombinant DNA molecule, both vector DNA and foreign DNA should be cut with?",
+      "options": [
+        "केवल DNA पॉलीमरेज से / Only DNA polymerase",
+        "समान प्रतिबंधन एंजाइम से / The same restriction enzyme",
+        "केवल एक्सोन्यूक्लिएज से / Only exonuclease",
+        "दो अलग-अलग प्रतिबंधन एंजाइमों से / Two completely unrelated restriction enzymes"
+      ],
+      "answer": 1,
+      "explanation": "एक ही प्रतिबंधन एंजाइम से काटने पर दोनों DNA में पूरक चिपचिपे सिरे बनते हैं जो DNA लाइगेज की मदद से आसानी से जुड़ जाते हैं।\nCutting both DNAs with the same restriction enzyme produces complementary sticky ends that can be joined by DNA ligase."
+    },
+    {
+      "id": "C12BIO-09-017",
+      "q": "जेल वैद्युतकणसंचलन (Gel electrophoresis) में DNA खंडों को अलग करने के लिए किस माध्यम (matrix) का उपयोग सबसे अधिक होता है? / Which matrix is most commonly used in gel electrophoresis to separate DNA fragments?",
+      "options": [
+        "सेलुलोज़ पाउडर / Cellulose powder",
+        "ग्लूकोज़ विलयन / Glucose solution",
+        "काइटिन परत / Chitin layer",
+        "एगारोज़ जेल (Agarose gel) / Agarose gel"
+      ],
+      "answer": 3,
+      "explanation": "जेल वैद्युतकणसंचलन में समुद्री खरपतवार (sea weeds) से प्राप्त प्राकृतिक बहुलक एगारोज़ का उपयोग किया जाता है।\nAgarose, a natural polymer extracted from sea weeds, is the most commonly used matrix in gel electrophoresis."
+    },
+    {
+      "id": "C12BIO-09-018",
+      "q": "एगारोज़ जेल वैद्युतकणसंचलन में DNA खंड किस इलेक्ट्रोड की ओर गति करते हैं? / Towards which electrode do DNA fragments move during agarose gel electrophoresis?",
+      "options": [
+        "यादृच्छिक रूप से दोनों ओर / Randomly toward both electrodes",
+        "किसी भी दिशा में नहीं / They do not move",
+        "एनोड (धनात्मक इलेक्ट्रोड) की ओर / Towards the anode (positive electrode)",
+        "कैथोड (ऋणात्मक इलेक्ट्रोड) की ओर / Towards the cathode (negative electrode)"
+      ],
+      "answer": 2,
+      "explanation": "DNA अणु ऋणात्मक आवेशित (negatively charged) होते हैं, इसलिए विद्युत क्षेत्र में वे एनोड (धनात्मक सिरे) की ओर गति करते हैं।\nSince DNA fragments are negatively charged molecules, they move towards the anode under an electric field."
+    },
+    {
+      "id": "C12BIO-09-019",
+      "q": "जेल वैद्युतकणसंचलन में छोटे DNA खंड बड़े खंडों की अपेक्षा अधिक दूर तक क्यों जाते हैं? / Why do smaller DNA fragments move farther than larger ones in agarose gel electrophoresis?",
+      "options": [
+        "छोटे खंडों पर धनात्मक आवेश के कारण / Because smaller fragments are positively charged",
+        "गुरुत्वाकर्षण बल के कारण / Due to gravity",
+        "एगारोज़ जेल के छलनी प्रभाव (sieving effect) के कारण / Due to the sieving effect of the agarose gel",
+        "बड़े खंडों के वाष्पीकरण के कारण / Because larger fragments evaporate"
+      ],
+      "answer": 2,
+      "explanation": "एगारोज़ जेल एक छलनी (sieve) का कार्य करता है, जिससे छोटा DNA खंड तेजी से आगे निकल जाता है और बड़ा खंड पीछे रह जाता है।\nThe smaller the fragment size, the farther it moves because of the sieving effect provided by the agarose gel."
+    },
+    {
+      "id": "C12BIO-09-020",
+      "q": "जेल वैद्युतकणसंचलन के बाद पृथक हुए DNA बैंडों को देखने के लिए किस रंजक (stain) का उपयोग होता है? / Which stain is used to visualise DNA bands after agarose gel electrophoresis?",
+      "options": [
+        "सैफ्रानिन / Safranin",
+        "मेथिलीन ब्लू / Methylene blue",
+        "आयोडीन / Iodine",
+        "एथिडियम ब्रोमाइड (Ethidium bromide) / Ethidium bromide"
+      ],
+      "answer": 3,
+      "explanation": "DNA खंडों को एथिडियम ब्रोमाइड से अभिरंजित कर पराबैंगनी (UV) विकिरण में देखा जाता है जिससे चमकीली नारंगी पट्टियाँ दिखती हैं।\nDNA fragments are stained with ethidium bromide followed by exposure to UV radiation."
+    },
+    {
+      "id": "C12BIO-09-021",
+      "q": "एथिडियम ब्रोमाइड से अभिरंजित DNA बैंड UV प्रकाश में किस रंग के दिखाई देते हैं? / What colour do ethidium bromide-stained DNA bands appear under UV light?",
+      "options": [
+        "गहरे नीले रंग के / Dark blue",
+        "चमकीले नारंगी रंग के / Bright orange",
+        "चमकीले हरे रंग के / Bright green",
+        "काले रंग के / Black"
+      ],
+      "answer": 1,
+      "explanation": "एथिडियम ब्रोमाइड से अभिरंजित DNA बैंड UV प्रकाश के संपर्क में आने पर चमकीले नारंगी (bright orange) रंग के दिखाई देते हैं।\nYou can see bright orange coloured bands of DNA in an ethidium bromide-stained gel exposed to UV light."
+    },
+    {
+      "id": "C12BIO-09-022",
+      "q": "एगारोज़ जेल के टुकड़े से पृथक DNA बैंड को काटकर बाहर निकालने की प्रक्रिया क्या कहलाती है? / The step of cutting out DNA bands from agarose gel and extracting them is called?",
+      "options": [
+        "क्षालन (Elution) / Elution",
+        "एनीलिंग (Annealing) / Annealing",
+        "विकृतीकरण (Denaturation) / Denaturation",
+        "लिगेशन (Ligation) / Ligation"
+      ],
+      "answer": 0,
+      "explanation": "जेल के टुकड़े से पृथक किए गए DNA बैंडों को काटकर निकालना और शुद्ध करना क्षालन (elution) कहलाता है।\nThe separated bands of DNA are cut out from the agarose gel and extracted from the gel piece; this step is known as elution."
+    },
+    {
+      "id": "C12BIO-09-023",
+      "q": "क्लोनिंग वाहक (cloning vector) में वह अनुक्रम जहाँ से प्रतिकृति की शुरुआत होती है, क्या कहलाता है? / The sequence in a cloning vector from where replication starts is called?",
+      "options": [
+        "वरणीय चिन्हक (Selectable marker) / Selectable marker",
+        "प्रमोटर स्थल (Promoter site) / Promoter site",
+        "क्लोनिंग स्थल (Cloning site) / Cloning site",
+        "प्रतिकृति का उद्भव (Origin of replication - ori) / Origin of replication (ori)"
+      ],
+      "answer": 3,
+      "explanation": "ori वह अनुक्रम है जहाँ से प्रतिकृति प्रारंभ होती है और यह जुड़े हुए DNA की प्रतिलिपि संख्या (copy number) को भी नियंत्रित करता है।\nOrigin of replication (ori) is the sequence from where replication starts and also controls the copy number of the linked DNA."
+    },
+    {
+      "id": "C12BIO-09-024",
+      "q": "pBR322 वाहक में कौन से दो प्रतिजैविक प्रतिरोधी जीन वरणीय चिन्हक (selectable markers) के रूप में उपस्थित हैं? / Which two antibiotic resistance genes act as selectable markers in plasmid pBR322?",
+      "options": [
+        "kanR और cmlR / kanR and cmlR",
+        "cryIAc और cryIIAb / cryIAc and cryIIAb",
+        "lacZ और rop / lacZ and rop",
+        "ampR और tetR / ampR and tetR"
+      ],
+      "answer": 3,
+      "explanation": "E. coli के क्लोनिंग वाहक pBR322 में एम्पीसिलीन (ampR) और टेट्रासाइक्लिन (tetR) प्रतिरोधी जीन वरणीय चिन्हक के रूप में होते हैं।\nPlasmid pBR322 contains ampicillin (ampR) and tetracycline (tetR) resistance genes as selectable markers."
+    },
+    {
+      "id": "C12BIO-09-025",
+      "q": "pBR322 वाहक में 'rop' जीन किसके लिए कूटलेखन (code) करता है? / In vector pBR322, what does 'rop' code for?",
+      "options": [
+        "टेट्रासाइक्लिन प्रतिरोधकता / Tetracycline resistance",
+        "एम्पीसिलीन प्रतिरोधकता / Ampicillin resistance",
+        "इंसुलिन संश्लेषण / Insulin synthesis",
+        "प्लाज्मिड की प्रतिकृति में शामिल प्रोटीन / Proteins involved in the replication of the plasmid"
+      ],
+      "answer": 3,
+      "explanation": "pBR322 में 'rop' उन प्रोटीनों का कूटलेखन करता है जो प्लाज्मिड की प्रतिकृति में शामिल होते हैं।\nIn pBR322, 'rop' codes for the proteins involved in the replication of the plasmid."
+    },
+    {
+      "id": "C12BIO-09-026",
+      "q": "यदि एक विजातीय DNA को pBR322 के टेट्रासाइक्लिन प्रतिरोधी जीन (tetR) में स्थित BamHI स्थल पर जोड़ा जाए, तो पुनर्योगज प्लाज्मिड किस प्रतिजैविक के प्रति प्रतिरोध खो देगा? / If foreign DNA is ligated at the BamHI site of tetR gene in pBR322, the recombinant plasmid loses resistance to?",
+      "options": [
+        "क्लोरैम्फेनिकॉल / Chloramphenicol",
+        "टेट्रासाइक्लिन / Tetracycline",
+        "एम्पीसिलीन / Ampicillin",
+        "कैनामाइसिन / Kanamycin"
+      ],
+      "answer": 1,
+      "explanation": "BamHI स्थल tetR जीन के भीतर होता है; अतः विजातीय DNA के प्रवेश से tetR जीन निष्क्रिय हो जाता है और पुनर्योगज टेट्रासाइक्लिन प्रतिरोध खो देता है।\nLigation at the BamHI site inactivates the tetR gene, so the recombinant plasmid loses tetracycline resistance but retains ampicillin resistance."
+    },
+    {
+      "id": "C12BIO-09-027",
+      "q": "निवेशी निष्क्रियता (Insertional inactivation) का उपयोग किस लिए किया जाता है? / What is the purpose of insertional inactivation?",
+      "options": [
+        "कोशिका भित्ति तोड़ने के लिए / To break cell walls",
+        "DNA को छोटे टुकड़ों में काटने के लिए / To cut DNA into small fragments",
+        "पुनर्योगज (recombinants) को अपुनर्योगज (non-recombinants) से अलग पहचानने के लिए / To differentiate recombinants from non-recombinants",
+        "PCR में तापमान बढ़ाने के लिए / To raise temperature in PCR"
+      ],
+      "answer": 2,
+      "explanation": "विजातीय DNA के प्रवेश से किसी जीन (जैसे β-गैलेक्टोसिडेज़) का निष्क्रिय होना निवेशी निष्क्रियता कहलाता है और यह पुनर्योगज की पहचान सरल बनाता है।\nInsertional inactivation allows easy selection/identification of recombinants based on the loss of a gene's function (e.g. colour production)."
+    },
+    {
+      "id": "C12BIO-09-028",
+      "q": "β-गैलेक्टोसिडेज़ जीन के निवेशी निष्क्रियता परीक्षण में क्रोमोजेनिक पदार्थ की उपस्थिति में पुनर्योगज कॉलोनियाँ किस रंग की दिखती हैं? / In blue-white screening using β-galactosidase, what colour do recombinant colonies produce?",
+      "options": [
+        "नीली / Blue",
+        "रंगहीन (सफेद) / White (no colour)",
+        "हरी / Green",
+        "लाल / Red"
+      ],
+      "answer": 1,
+      "explanation": "पुनर्योगज कॉलोनियों में β-गैलेक्टोसिडेज़ जीन निष्क्रिय हो जाता है इसलिए वे कोई रंग उत्पन्न नहीं करतीं (सफेद रहती हैं), जबकि अपुनर्योगज नीली होती हैं।\nRecombinants show insertional inactivation of β-galactosidase and do not produce any colour (white colonies), while non-recombinants are blue."
+    },
+    {
+      "id": "C12BIO-09-029",
+      "q": "द्विबीजपत्री पादपों में जीन स्थानांतरण हेतु किस जीवाणु का Ti प्लाज्मिड प्राकृतिक आनुवंशिक इंजीनियर के रूप में उपयोग होता है? / Which bacterium's Ti plasmid is used as a vector to deliver genes into dicot plants?",
+      "options": [
+        "बैसिलस थुरिंजिएंसिस / Bacillus thuringiensis",
+        "एस्चेरिचिया कोलाई / Escherichia coli",
+        "राइज़ोबियम / Rhizobium",
+        "एग्रोबैक्टीरियम ट्यूमीफेशियंस / Agrobacterium tumefaciens"
+      ],
+      "answer": 3,
+      "explanation": "एग्रोबैक्टीरियम ट्यूमीफेशियंस के Ti (Tumor inducing) प्लाज्मिड को रोगजनकता रहित (disarmed) कर पादपों में वांछित जीन पहुँचाने के लिए उपयोग किया जाता है।\nThe Ti plasmid of Agrobacterium tumefaciens has been modified into a cloning vector to deliver genes into dicot plants."
+    },
+    {
+      "id": "C12BIO-09-030",
+      "q": "जंतु कोशिकाओं में सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदलने वाले किन विषाणुओं को रूपांतरित कर वाहक के रूप में उपयोग किया जाता है? / Which animal viruses have been disarmed and used to deliver desirable genes into animal cells?",
+      "options": [
+        "बकुलोवायरस (Baculoviruses) / Baculoviruses",
+        "रिट्रोवायरस (Retroviruses) / Retroviruses",
+        "TMV / TMV",
+        "बैक्टीरियोफेज / Bacteriophages"
+      ],
+      "answer": 1,
+      "explanation": "रिट्रोवायरस को रोगजनकता रहित (disarmed) करके जंतु कोशिकाओं में वांछित जीन पहुँचाने के लिए उपयोग किया जाता है।\nRetroviruses have been disarmed and are now used to deliver desirable genes into animal cells."
+    },
+    {
+      "id": "C12BIO-09-031",
+      "q": "जीवाणु कोशिका को DNA ग्रहण करने हेतु सक्षम (competent) बनाने के लिए किस द्विसंयोजी धनायन से उपचारित किया जाता है? / Which divalent cation is used to make bacterial cells competent to take up DNA?",
+      "options": [
+        "सोडियम (Na+) / Sodium (Na+)",
+        "फ्लोराइड (F-) / Fluoride (F-)",
+        "पोटेशियम (K+) / Potassium (K+)",
+        "कैल्शियम (Ca2+) / Calcium (Ca2+)"
+      ],
+      "answer": 3,
+      "explanation": "जीवाणु कोशिकाओं को कैल्शियम (Ca2+) जैसे द्विसंयोजी धनायन की विशिष्ट सांद्रता से उपचारित करने पर DNA का कोशिका भित्ति छिद्रों से प्रवेश सुगम होता है।\nTreating bacterial cells with divalent cations such as calcium increases the efficiency with which DNA enters the bacterium."
+    },
+    {
+      "id": "C12BIO-09-032",
+      "q": "सक्षम जीवाणु कोशिकाओं को बर्फ पर रखकर 42°C पर हीट शॉक देने और पुनः बर्फ पर रखने का उद्देश्य क्या है? / What is the purpose of placing competent cells on ice, giving a 42°C heat shock, and returning them to ice?",
+      "options": [
+        "जीवाणुओं को नष्ट करना / To kill the bacteria",
+        "प्रोटीन संश्लेषण रोकना / To stop protein synthesis",
+        "जीवाणुओं को पुनर्योगज DNA ग्रहण करने में सक्षम बनाना / To enable bacteria to take up the recombinant DNA",
+        "DNA को काटना / To cut the DNA"
+      ],
+      "answer": 2,
+      "explanation": "बर्फ → 42°C ताप आघात (heat shock) → पुनः बर्फ की प्रक्रिया से जीवाणु कोशिकाएँ पुनर्योगज DNA को अपने अंदर ग्रहण कर लेती हैं।\nHeat shock at 42°C after incubation on ice enables the competent bacteria to take up the recombinant DNA."
+    },
+    {
+      "id": "C12BIO-09-033",
+      "q": "जीन गन (बायोलिस्टिक्स) विधि में DNA को किस धातु के सूक्ष्म कणों पर लेपित किया जाता है? / In the biolistics (gene gun) method, DNA is coated onto microparticles of which metals?",
+      "options": [
+        "सीसा या पारा / Lead or mercury",
+        "लोहा या एल्युमिनियम / Iron or aluminium",
+        "सोना या टंगस्टन / Gold or tungsten",
+        "ताँबा या जस्ता / Copper or zinc"
+      ],
+      "answer": 2,
+      "explanation": "पादप कोशिकाओं के लिए प्रयुक्त जीन गन (बायोलिस्टिक्स) विधि में DNA से लेपित सोने या टंगस्टन के उच्च वेग वाले सूक्ष्म कणों की बमबारी की जाती है।\nIn biolistics or gene gun, cells are bombarded with high velocity micro-particles of gold or tungsten coated with DNA."
+    },
+    {
+      "id": "C12BIO-09-034",
+      "q": "जंतु कोशिका के केंद्रक में पुनर्योगज DNA को सीधे इंजेक्ट करने की विधि क्या कहलाती है? / The method of directly injecting recombinant DNA into the nucleus of an animal cell is called?",
+      "options": [
+        "हीट शॉक / Heat shock",
+        "बायोलिस्टिक्स (जीन गन) / Biolistics (gene gun)",
+        "क्षालन (Elution) / Elution",
+        "माइक्रो-इंजेक्शन (सूक्ष्म-अंतःक्षेपण) / Micro-injection"
+      ],
+      "answer": 3,
+      "explanation": "माइक्रो-इंजेक्शन विधि में पुनर्योगज DNA को सीधे एक जंतु कोशिका के केंद्रक के अंदर इंजेक्ट किया जाता है।\nIn micro-injection, recombinant DNA is directly injected into the nucleus of an animal cell."
+    },
+    {
+      "id": "C12BIO-09-035",
+      "q": "कोशिका भित्ति तोड़कर DNA मुक्त करने के लिए जीवाणु, पादप और कवक कोशिकाओं पर क्रमशः कौन से एंजाइम उपयोग होते हैं? / Which enzymes are used respectively to break cell walls of bacteria, plants and fungi for DNA isolation?",
+      "options": [
+        "सेल्यूलेज, काइटिनेज और लाइसोजाइम / Cellulase, chitinase and lysozyme",
+        "प्रोटीएज, लाइपेज और एमाइलेज / Protease, lipase and amylase",
+        "लाइसोजाइम, सेल्यूलेज और काइटिनेज / Lysozyme, cellulase and chitinase",
+        "काइटिनेज, लाइसोजाइम और सेल्यूलेज / Chitinase, lysozyme and cellulase"
+      ],
+      "answer": 2,
+      "explanation": "जीवाणु भित्ति के लिए लाइसोजाइम, पादप भित्ति के लिए सेल्यूलेज और कवक भित्ति के लिए काइटिनेज एंजाइम का प्रयोग किया जाता है।\nLysozyme breaks bacterial cell walls, cellulase breaks plant cell walls, and chitinase breaks fungal cell walls."
+    },
+    {
+      "id": "C12BIO-09-036",
+      "q": "DNA पृथक्करण के दौरान शुद्ध DNA को अवक्षेपित करने के लिए क्या मिलाया जाता है? / What is added to precipitate purified DNA during DNA isolation?",
+      "options": [
+        "सामान्य नमक का घोल / Normal salt solution",
+        "ठंडा एथेनॉल (Chilled ethanol) / Chilled ethanol",
+        "उबलता जल / Boiling water",
+        "हाइड्रोक्लोरिक अम्ल / Hydrochloric acid"
+      ],
+      "answer": 1,
+      "explanation": "अंत में ठंडा एथेनॉल मिलाने पर शुद्ध DNA महीन धागों के रूप में अवक्षेपित होकर बाहर आ जाता है, जिसे स्पूलिंग द्वारा अलग किया जाता है।\nChilled ethanol is added so that purified DNA precipitates out as a collection of fine threads in suspension."
+    },
+    {
+      "id": "C12BIO-09-037",
+      "q": "PCR का पूरा नाम क्या है? / What is the full form of PCR?",
+      "options": [
+        "प्लाज्मिड चेन रेप्लिकेशन / Plasmid Chain Replication",
+        "प्रोटीन क्लोनिंग रिएक्शन / Protein Cloning Reaction",
+        "प्राइमर कंडेंसेशन रिएक्शन / Primer Condensation Reaction",
+        "पॉलीमरेज चेन रिएक्शन / Polymerase Chain Reaction"
+      ],
+      "answer": 3,
+      "explanation": "PCR का पूरा नाम पॉलीमरेज चेन रिएक्शन (Polymerase Chain Reaction) है, जिसका उपयोग पात्रे (in vitro) विधि द्वारा DNA की कई प्रतियाँ बनाने में होता है।\nPCR stands for Polymerase Chain Reaction, used to synthesise multiple copies of a gene of interest in vitro."
+    },
+    {
+      "id": "C12BIO-09-038",
+      "q": "PCR चक्र के तीन चरणों का सही क्रम क्या है? / What is the correct sequence of the three steps in a PCR cycle?",
+      "options": [
+        "तापानुशीलन → विस्तार → विकृतीकरण / Annealing → Extension → Denaturation",
+        "विकृतीकरण → तापानुशीलन → विस्तार / Denaturation → Annealing → Extension",
+        "विस्तार → विकृतीकरण → तापानुशीलन / Extension → Denaturation → Annealing",
+        "विकृतीकरण → विस्तार → तापानुशीलन / Denaturation → Extension → Annealing"
+      ],
+      "answer": 1,
+      "explanation": "PCR के प्रत्येक चक्र में पहले विकृतीकरण (denaturation), फिर प्राइमरों का तापानुशीलन (annealing) और अंत में विस्तार (extension) होता है।\nThe three steps of PCR in order are Denaturation → Annealing → Extension."
+    },
+    {
+      "id": "C12BIO-09-039",
+      "q": "PCR में उपयोग किया जाने वाला तापस्थायी (thermostable) DNA पॉलीमरेज किस जीवाणु से प्राप्त किया जाता है? / From which bacterium is the thermostable DNA polymerase (Taq polymerase) used in PCR isolated?",
+      "options": [
+        "थर्मस एक्वेटिकस (Thermus aquaticus) / Thermus aquaticus",
+        "साल्मोनेला टाइफीम्यूरियम / Salmonella typhimurium",
+        "एस्चेरिचिया कोलाई / Escherichia coli",
+        "लैक्टोबैसिलस / Lactobacillus"
+      ],
+      "answer": 0,
+      "explanation": "Taq पॉलीमरेज जीवाणु थर्मस एक्वेटिकस से अलग किया जाता है और उच्च तापमान (द्विरज्जुकी DNA विकृतीकरण के दौरान) पर भी सक्रिय रहता है।\nThermostable DNA polymerase is isolated from Thermus aquaticus and remains active during high-temperature denaturation."
+    },
+    {
+      "id": "C12BIO-09-040",
+      "q": "यदि PCR प्रक्रिया को 30 बार दोहराया जाए तो DNA खंड की लगभग कितनी प्रतियाँ बन सकती हैं? / If the PCR process is repeated 30 times, roughly how many copies of DNA can be made?",
+      "options": [
+        "1 बिलियन (100 करोड़) / 1 billion",
+        "100 / 100",
+        "1 हज़ार / 1 thousand",
+        "1 लाख / 1 lakh"
+      ],
+      "answer": 0,
+      "explanation": "PCR चक्र को अनेक बार (लगभग 30 बार) दोहराने पर DNA खंड को लगभग एक बिलियन (1 billion) गुना प्रवर्धित किया जा सकता है।\nRepeated amplification in PCR allows the DNA segment to be amplified to approximately a billion times (1 billion copies)."
+    },
+    {
+      "id": "C12BIO-09-041",
+      "q": "पुनर्योगज प्रोटीन के बड़े पैमाने पर उत्पादन (100–1000 लीटर) के लिए प्रयुक्त पात्र क्या कहलाते हैं? / Large vessels (100–1000 litres) used to produce large quantities of recombinant protein are called?",
+      "options": [
+        "पेट्री डिश / Petri dishes",
+        "बायोरिएक्टर (Bioreactors) / Bioreactors",
+        "टेस्ट ट्यूब / Test tubes",
+        "थर्मोसाइक्लर / Thermocyclers"
+      ],
+      "answer": 1,
+      "explanation": "बायोरिएक्टर ऐसे बड़े पात्र होते हैं जिनमें 100–1000 लीटर तक संवर्धन को संसाधित करके वांछित उत्पाद बड़ी मात्रा में प्राप्त किया जाता है।\nBioreactors are vessels in which large volumes (100–1000 litres) of culture can be processed."
+    },
+    {
+      "id": "C12BIO-09-042",
+      "q": "निम्नलिखित में से कौन सा बायोरिएक्टर का मुख्य प्रकार है? / Which is the most commonly used type of bioreactor?",
+      "options": [
+        "सौर भट्ठी बायोरिएक्टर / Solar furnace bioreactor",
+        "विलोडित हौज (Stirred-tank) बायोरिएक्टर / Stirred-tank bioreactor",
+        "वैक्यूम चैंबर / Vacuum chamber",
+        "चुंबकीय ट्यूब बायोरिएक्टर / Magnetic tube bioreactor"
+      ],
+      "answer": 1,
+      "explanation": "सबसे अधिक उपयोग किए जाने वाले बायोरिएक्टर विलोडित हौज (stirred-tank) प्रकार के होते हैं, जो सामान्यतः बेलनाकार या घुमावदार आधार वाले होते हैं।\nThe most commonly used bioreactors are of the stirring type (simple stirred-tank and sparged stirred-tank bioreactors)."
+    },
+    {
+      "id": "C12BIO-09-043",
+      "q": "डाउनस्ट्रीम प्रोसेसिंग (Downstream processing) में कौन से दो प्रमुख प्रक्रम शामिल होते हैं? / Which two major processes are collectively referred to as downstream processing?",
+      "options": [
+        "क्लोनिंग और प्रतिकृति / Cloning and replication",
+        "पृथक्करण और शोधन / Separation and purification",
+        "काटना और जोड़ना / Cutting and ligation",
+        "विकृतीकरण और तापानुशीलन / Denaturation and annealing"
+      ],
+      "answer": 1,
+      "explanation": "जैव-संश्लेषण अवस्था पूर्ण होने के बाद उत्पाद के विपणन हेतु पृथक्करण और शोधन की प्रक्रियाओं को डाउनस्ट्रीम प्रोसेसिंग कहते हैं।\nAfter completion of the biosynthetic stage, separation and purification are collectively referred to as downstream processing."
+    },
+    {
+      "id": "C12BIO-09-044",
+      "q": "प्रतिबंधन एंजाइम जीवाणुओं में प्राकृतिक रूप से किस कार्य के लिए पाए जाते हैं? / What is the natural function of restriction enzymes in bacteria?",
+      "options": [
+        "कवकनाशी बनाना / Producing fungicides",
+        "बैक्टीरियोफेज की वृद्धि को सीमित करना / Restricting the growth of bacteriophages",
+        "प्रकाश संश्लेषण करना / Performing photosynthesis",
+        "नाइट्रोजन स्थिरीकरण करना / Fixing atmospheric nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "1963 में पाया गया कि ये एंजाइम E. coli में बैक्टीरियोफेज की वृद्धि को रोकते हैं; एक DNA में मेथिल समूह जोड़ता है और दूसरा DNA काटता है।\nRestriction enzymes naturally protect bacteria by restricting the growth of bacteriophages."
+    },
+    {
+      "id": "C12BIO-09-045",
+      "q": "1963 में E. coli से अलग किए गए दो एंजाइमों के क्या कार्य थे जो बैक्टीरियोफेज की वृद्धि को रोकते थे? / What were the functions of the two enzymes isolated from E. coli in 1963?",
+      "options": [
+        "एक DNA में मेथिल समूह जोड़ता था और दूसरा DNA काटता था / One added methyl groups to DNA, while the other cut DNA",
+        "दोनों RNA बनाते थे / Both synthesised RNA",
+        "दोनों प्रोटीन का पाचन करते थे / Both digested proteins",
+        "एक लिपिड जोड़ता था और दूसरा हटाता था / One added lipids and the other removed them"
+      ],
+      "answer": 0,
+      "explanation": "इनमें से एक एंजाइम DNA में मेथिल समूह जोड़ता था (मिथाइलेज़), जबकि दूसरा DNA को काटता था (प्रतिबंधन एंडोन्यूक्लिएज)।\nOne enzyme added methyl groups to DNA, while the other cut DNA (restriction endonuclease)."
+    },
+    {
+      "id": "C12BIO-09-046",
+      "q": "आनुवंशिक इंजीनियरिंग के अंतर्गत जीव में बाहरी DNA प्रविष्ट कराने पर उसकी संतति में भी वह बनाए रखने के लिए किससे जोड़ना आवश्यक है? / To ensure alien DNA replicates inside a host cell, it must be linked to?",
+      "options": [
+        "माइटोकॉन्ड्रियल झिल्ली से / To the mitochondrial membrane",
+        "राइबोसोम से / To a ribosome",
+        "प्रतिकृति उद्भव स्थल (ori) वाले गुणसूत्र या प्लाज्मिड से / A chromosome or plasmid containing an origin of replication (ori)",
+        "केवल कोशिका भित्ति से / Only to the cell wall"
+      ],
+      "answer": 2,
+      "explanation": "यदि बाहरी DNA को प्रतिकृति उद्भव (ori) स्थल वाले गुणसूत्र या प्लाज्मिड से जोड़ा जाए तो वह मेज़बान कोशिका में गुणन और वंशागति कर सकता है।\nLinking alien DNA to an origin of replication (ori) allows it to multiply and be inherited inside the host organism."
+    },
+    {
+      "id": "C12BIO-09-047",
+      "q": "पुनर्योगज प्रोटीन किसे कहते हैं? / What is a recombinant protein?",
+      "options": [
+        "जीवाणुओं द्वारा निर्मित कार्बोहाइड्रेट / Carbohydrate made by bacteria",
+        "केवल DNA का शुद्ध रूप / Pure form of DNA only",
+        "विषमजातीय परपोषी में अभिव्यक्त कोई भी प्रोटीन-कूटलेखन जीन उत्पाद / Any protein-encoding gene expressed in a heterologous host",
+        "केवल पौधों में बनने वाला स्टार्च / Starch made only in plants"
+      ],
+      "answer": 2,
+      "explanation": "यदि कोई प्रोटीन-कूटलेखन जीन किसी विषमजातीय परपोषी (heterologous host) में अभिव्यक्त होता है तो उसे पुनर्योगज प्रोटीन कहते हैं।\nIf any protein-encoding gene is expressed in a heterologous host, it is called a recombinant protein."
+    },
+    {
+      "id": "C12BIO-09-048",
+      "q": "सतत संवर्धन प्रणाली (Continuous culture system) में प्रयुक्त माध्यम के साथ क्या किया जाता है? / What is done in a continuous culture system?",
+      "options": [
+        "एक बार माध्यम भरकर कभी नहीं बदला जाता / Medium is filled once and never replaced",
+        "प्रयुक्त माध्यम को एक तरफ से निकालकर दूसरी तरफ से ताजा माध्यम मिलाया जाता है / Used medium is drained out from one side while fresh medium is added from the other",
+        "ऑक्सीजन पूर्णतः रोक दी जाती है / Oxygen is completely blocked",
+        "तापमान लगातार 100°C रखा जाता है / Temperature is kept constantly at 100°C"
+      ],
+      "answer": 1,
+      "explanation": "सतत संवर्धन प्रणाली में कोशिकाओं को उनकी सर्वाधिक सक्रिय (चरघातांकी/log) प्रावस्था में बनाए रखने हेतु ताजा माध्यम लगातार मिलाया जाता है।\nIn a continuous culture system, used medium is drained from one side while fresh medium is added from the other to keep cells in the log/exponential phase."
+    },
+    {
+      "id": "C12BIO-09-049",
+      "q": "स्पार्ज्ड स्टर्ड-टैंक (Sparged stirred-tank) बायोरिएक्टर में ऑक्सीजन अंतरण का सतह क्षेत्र कैसे बढ़ाया जाता है? / How is the surface area for oxygen transfer increased in a sparged stirred-tank bioreactor?",
+      "options": [
+        "टैंक को पूरी तरह बंद करके / By completely sealing the tank",
+        "UV प्रकाश डालकर / By shining UV light",
+        "हवा के बुलबुलों को टैंक के माध्यम से प्रवाहित करके / By passing sterile air bubbles through the tank",
+        "टैंक में बर्फ डालकर / By adding ice into the tank"
+      ],
+      "answer": 2,
+      "explanation": "स्पार्ज्ड स्टर्ड-टैंक बायोरिएक्टर में रोगाणुमुक्त हवा के बुलबुले प्रवाहित किए जाते हैं जिससे ऑक्सीजन अंतरण के लिए सतह क्षेत्र नाटकीय रूप से बढ़ जाता है।\nIn a sparged stirred-tank bioreactor, sterile air bubbles dramatically increase the oxygen transfer area."
+    },
+    {
+      "id": "C12BIO-09-050",
+      "q": "सामान्यतः बायो-प्रक्रमों में कोशिकाओं के विकास के लिए बायोरिएक्टर में किन इष्टतम स्थितियों का नियंत्रण आवश्यक है? / Which optimum conditions are regulated inside a bioreactor?",
+      "options": [
+        "केवल तापमान और रंग / Only temperature and colour",
+        "केवल ध्वनि तरंगें / Only sound waves",
+        "तापमान, pH, सब्सट्रेट, लवण, विटामिन और ऑक्सीजन / Temperature, pH, substrate, salts, vitamins and oxygen",
+        "केवल चुंबकीय क्षेत्र / Only magnetic field"
+      ],
+      "answer": 2,
+      "explanation": "बायोरिएक्टर वांछित उत्पाद प्राप्त करने हेतु तापमान, pH, सब्सट्रेट, लवण, विटामिन तथा ऑक्सीजन जैसी इष्टतम वृद्धि स्थितियाँ प्रदान करता है।\nA bioreactor provides optimum growth conditions: temperature, pH, substrate, salts, vitamins and oxygen."
+    },
+    {
+      "id": "C12BIO-09-051",
+      "q": "अभिकथन (A): जंतु कोशिकाओं में जीन स्थानांतरण के लिए निष्क्रिय (disarmed) रिट्रोवायरस का उपयोग वाहक के रूप में किया जाता है। कारण (R): रोग उत्पन्न करने की क्षमता हटा दिए जाने पर रिट्रोवायरस सामान्य कोशिकाओं को कैंसर कोशिकाओं में बदले बिना वांछित जीन पहुँचा सकते हैं। / Assertion (A): Disarmed retroviruses are used as vectors to deliver desirable genes into animal cells. Reason (R): Once disarmed, they can transfer DNA without transforming normal cells into cancerous cells.",
+      "options": [
+        "A सत्य है, किंतु R असत्य है / A is true but R is false",
+        "A असत्य है, किंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं, किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "रिट्रोवायरस को निष्क्रिय (disarm) करके उनकी रोगजनकता समाप्त कर दी जाती है, जिससे वे सुरक्षित रूप से वांछित जीन को जंतु कोशिकाओं में पहुँचा पाते हैं।\nRetroviruses are disarmed by removing their disease-causing genes so they can safely deliver foreign DNA into animal cells without causing cancerous transformation."
+    },
+    {
+      "id": "C12BIO-09-052",
+      "q": "अभिकथन (A): एगारोज़ जेल वैद्युतकणसंचलन में DNA एनोड की ओर बढ़ता है। कारण (R): DNA धनात्मक आवेशित अणु है। / Assertion (A): DNA moves toward the anode in agarose gel electrophoresis. Reason (R): DNA is a positively charged molecule.",
+      "options": [
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 2,
+      "explanation": "DNA ऋणात्मक आवेशित (negatively charged) अणु है, इसी कारण यह धनात्मक इलेक्ट्रोड (एनोड) की ओर गति करता है।\nDNA moves toward the anode precisely because it is negatively charged, not positively charged."
+    },
+    {
+      "id": "C12BIO-09-053",
+      "q": "अभिकथन (A): Taq पॉलीमरेज PCR में अत्यंत उपयोगी है। कारण (R): यह उच्च तापमान पर भी निष्क्रिय नहीं होता। / Assertion (A): Taq polymerase is very useful in PCR. Reason (R): It remains active even at high temperatures.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 0,
+      "explanation": "थर्मस एक्वेटिकस से प्राप्त Taq पॉलीमरेज तापस्थायी होता है और द्विरज्जुकी DNA के उच्च तापमान वाले विकृतीकरण चरण में भी सक्रिय रहता है।\nTaq polymerase is thermostable and remains active during high-temperature denaturation in PCR."
+    },
+    {
+      "id": "C12BIO-09-054",
+      "q": "अभिकथन (A): प्लाज्मिड वाहक में अनेक पहचान स्थल होने चाहिए। कारण (R): कई पहचान स्थलों की उपस्थिति से जीन क्लोनिंग जटिल हो जाती है। / Assertion (A): A plasmid vector should have multiple recognition sites for each restriction enzyme. Reason (R): Presence of several recognition sites complicates gene cloning.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 2,
+      "explanation": "सामान्यतः एक अच्छे वाहक में प्रत्येक प्रतिबंधन एंजाइम के लिए केवल एकल (single) पहचान स्थल होना चाहिए; एक से अधिक स्थल वाहक के कई टुकड़े करके क्लोनिंग को जटिल बना देते हैं।\nA vector should preferably have a single recognition site per enzyme; multiple sites generate several fragments and complicate cloning."
+    },
+    {
+      "id": "C12BIO-09-055",
+      "q": "निम्नलिखित में से कौन सा सही मिलान नहीं है? / Which of the following is NOT correctly matched?",
+      "options": [
+        "DNA लाइगेज — DNA काटना / DNA ligase — Cutting DNA",
+        "Ti प्लाज्मिड — एग्रोबैक्टीरियम ट्यूमीफेशियंस / Ti plasmid — Agrobacterium tumefaciens",
+        "एगारोज़ — समुद्री खरपतवार / Agarose — Sea weeds",
+        "Taq पॉलीमरेज — थर्मस एक्वेटिकस / Taq polymerase — Thermus aquaticus"
+      ],
+      "answer": 0,
+      "explanation": "DNA लाइगेज DNA खंडों को जोड़ता है, जबकि काटने का कार्य प्रतिबंधन एंडोन्यूक्लिएज करते हैं।\nDNA ligase joins DNA fragments; restriction endonucleases cut DNA."
+    },
+    {
+      "id": "C12BIO-09-056",
+      "q": "पुनर्योगज DNA प्रौद्योगिकी में 'प्राइमर' (Primers) क्या होते हैं? / What are 'primers' in PCR?",
+      "options": [
+        "छोटे रासायनिक संश्लेषित ओलिगोन्यूक्लियोटाइड जो DNA के पूरक होते हैं / Small chemically synthesised oligonucleotides complementary to regions of DNA",
+        "बड़े प्रोटीन अणु / Large protein molecules",
+        "लिपिड की परतें / Lipid layers",
+        "कोशिका भित्ति तोड़ने वाले एंजाइम / Cell-wall degrading enzymes"
+      ],
+      "answer": 0,
+      "explanation": "PCR में प्राइमर छोटे रासायनिक रूप से संश्लेषित ओलिगोन्यूक्लियोटाइड होते हैं जो DNA के विशिष्ट क्षेत्रों के पूरक होते हैं और Taq पॉलीमरेज को संश्लेषण शुरू करने का सिरा देते हैं।\nPrimers are small chemically synthesised oligonucleotides complementary to regions of the template DNA."
+    },
+    {
+      "id": "C12BIO-09-057",
+      "q": "निम्नलिखित में से कौन सा कथन पारंपरिक संकरण (traditional hybridisation) की कमी को दर्शाता है जिसे आनुवंशिक इंजीनियरिंग दूर करती है? / Which limitation of traditional hybridisation is overcome by genetic engineering?",
+      "options": [
+        "वांछित जीन के साथ अवांछित जीन का भी समावेश और गुणन / Inclusion and multiplication of undesirable genes along with desirable ones",
+        "इसमें कभी भी कोई जीन स्थानांतरित नहीं होता / No gene is ever transferred",
+        "यह केवल जीवाणुओं में संभव है / It is possible only in bacteria",
+        "यह बिल्कुल समय नहीं लेता / It takes zero time"
+      ],
+      "answer": 0,
+      "explanation": "पारंपरिक संकरण में प्रायः वांछित जीन के साथ अवांछित जीन भी आ जाते हैं, जबकि आनुवंशिक इंजीनियरिंग हमें केवल एक या अधिक वांछित जीन पृथक कर प्रवेश कराने की अनुमति देती है।\nTraditional hybridisation often includes undesirable genes; genetic engineering allows introduction of only desirable genes."
+    },
+    {
+      "id": "C12BIO-09-058",
+      "q": "आज लगभग कितने प्रतिबंधन एंजाइम 230 से अधिक जीवाणु प्रभेदों से अलग किए जा चुके हैं? / Roughly how many restriction enzymes have been isolated from over 230 bacterial strains?",
+      "options": [
+        "900 से अधिक / More than 900",
+        "केवल 50 / Only 50",
+        "केवल 10 / Only 10",
+        "लगभग 100 / About 100"
+      ],
+      "answer": 0,
+      "explanation": "NCERT के अनुसार आज हम 900 से अधिक प्रतिबंधन एंजाइमों को जानते हैं जो 230 से अधिक जीवाणु प्रभेदों से अलग किए गए हैं।\nMore than 900 restriction enzymes have been isolated from over 230 strains of bacteria."
+    },
+    {
+      "id": "C12BIO-09-059",
+      "q": "किस वैज्ञानिक संस्था ने डाउनस्ट्रीम प्रोसेसिंग के बाद औषधि निर्माण हेतु सख्त गुणवत्ता नियंत्रण परीक्षण अनिवार्य किया है? / After downstream processing of a drug product, what must every product undergo before marketing?",
+      "options": [
+        "सीधे पैकेजिंग बिना जाँच के / Direct packaging without testing",
+        "सख्त गुणवत्ता नियंत्रण परीक्षण और नैदानिक परीक्षण / Strict quality control testing and clinical trials",
+        "केवल पानी से धुलाई / Only washing with water",
+        "केवल रंग मिलाना / Only adding colour"
+      ],
+      "answer": 1,
+      "explanation": "डाउनस्ट्रीम प्रोसेसिंग के बाद औषधि को उचित परिरक्षकों के साथ तैयार कर नैदानिक परीक्षण (clinical trials) और प्रत्येक उत्पाद हेतु सख्त गुणवत्ता नियंत्रण परीक्षण से गुजरना पड़ता है।\nDrugs must undergo clinical trials and strict quality control testing before marketing."
+    },
+    {
+      "id": "C12BIO-09-060",
+      "q": "बायो-प्रक्रम में कोशिकाएँ किस वृद्धि अवस्था में सर्वाधिक सक्रिय और तेजी से विभाजित होती हैं? / In which growth phase are cells maintained in a continuous culture system for highest yield?",
+      "options": [
+        "मृत्यु प्रावस्था / Death phase",
+        "सुप्त प्रावस्था / Stationary phase",
+        "चरघातांकी या लॉग प्रावस्था (Log/exponential phase) / Log/exponential phase",
+        "लैग प्रावस्था / Lag phase"
+      ],
+      "answer": 2,
+      "explanation": "सतत संवर्धन प्रणाली में कोशिकाओं को उनके शारीरिक रूप से सबसे सक्रिय लॉग/एक्सपोनेंशियल चरण में बनाए रखा जाता है।\nCells are maintained in their physiologically most active log/exponential phase to yield larger biomass."
+    },
+    {
+      "id": "C12BIO-09-061",
+      "q": "जैव प्रौद्योगिकी में 'जीन क्लोनिंग' का क्या अर्थ है? / What is meant by 'gene cloning' in biotechnology?",
+      "options": [
+        "DNA को पूरी तरह नष्ट करना / Completely destroying DNA",
+        "केवल प्रोटीन को उबालना / Only boiling proteins",
+        "किसी भी टेम्पलेट DNA की अनेक समरूप प्रतियाँ बनाना / Making multiple identical copies of any template DNA",
+        "कोशिका भित्ति का निर्माण करना / Synthesising a cell wall"
+      ],
+      "answer": 2,
+      "explanation": "जीन क्लोनिंग वह प्रक्रिया है जिसके द्वारा किसी टेम्पलेट DNA या वांछित जीन की अनेक समरूप प्रतियाँ तैयार की जाती हैं।\nCloning refers to making multiple identical copies of any template DNA."
+    },
+    {
+      "id": "C12BIO-09-062",
+      "q": "कोहेन और बॉयर के प्रयोग में किस प्रतिबंधन एंजाइम ने प्रतिजैविक प्रतिरोधी जीन को प्लाज्मिड से काटा था? / Which type of enzyme made it possible for Cohen and Boyer to cut out the antibiotic resistance gene from the plasmid?",
+      "options": [
+        "सेल्यूलेज / Cellulase",
+        "प्रतिबंधन एंजाइम (आणविक कैंची) / Restriction enzymes (molecular scissors)",
+        "लाइसोजाइम / Lysozyme",
+        "काइटिनेज / Chitinase"
+      ],
+      "answer": 1,
+      "explanation": "प्रतिबंधन एंजाइमों की खोज से DNA के विशिष्ट स्थानों पर कटाई संभव हुई, जिससे कोहेन और बॉयर ने प्रतिजैविक प्रतिरोधी जीन अलग किया।\nCutting of DNA at specific locations became possible with the discovery of restriction enzymes."
+    },
+    {
+      "id": "C12BIO-09-063",
+      "q": "साल्मोनेला टाइफीम्यूरियम के पुनर्योगज DNA को किस जीवाणु में प्रविष्ट कराया गया था? / Into which host bacterium was the first recombinant plasmid transferred by Cohen and Boyer?",
+      "options": [
+        "बैसिलस थुरिंजिएंसिस / Bacillus thuringiensis",
+        "एस्चेरिचिया कोलाई (E. coli) / Escherichia coli (E. coli)",
+        "राइज़ोबियम / Rhizobium",
+        "लैक्टोबैसिलस / Lactobacillus"
+      ],
+      "answer": 1,
+      "explanation": "बने हुए पुनर्योगज DNA को E. coli में स्थानांतरित किया गया जहाँ वह नए परपोषी के DNA पॉलीमरेज की मदद से प्रतिकृति कर सका।\nThe recombinant plasmid was transferred into E. coli, where it could replicate using the host's DNA polymerase enzyme."
+    },
+    {
+      "id": "C12BIO-09-064",
+      "q": "किसी जीव के आनुवंशिक रूपांतरण के तीन मूलभूत चरणों में से प्रथम चरण क्या है? / What is the first of the three basic steps in genetically modifying an organism?",
+      "options": [
+        "स्पूलिंग / Spooling",
+        "बायोरिएक्टर में संवर्धन / Culture in a bioreactor",
+        "डाउनस्ट्रीम प्रोसेसिंग / Downstream processing",
+        "वांछित जीन युक्त DNA की पहचान / Identification of DNA with desirable genes"
+      ],
+      "answer": 3,
+      "explanation": "तीन मूलभूत चरण हैं: (i) वांछित जीन युक्त DNA की पहचान, (ii) पहचाने गए DNA का मेज़बान में प्रवेश, और (iii) मेज़बान में DNA का रखरखाव व संतति में स्थानांतरण।\nThe three steps are: (i) identification of DNA with desirable genes, (ii) introduction into host, and (iii) maintenance and transfer to progeny."
+    },
+    {
+      "id": "C12BIO-09-065",
+      "q": "प्रतिबंधन एंजाइम किस बड़े एंजाइम वर्ग से संबंधित होते हैं? / To which larger class of enzymes do restriction enzymes belong?",
+      "options": [
+        "न्यूक्लिएज (Nucleases) / Nucleases",
+        "लाइपेज (Lipases) / Lipases",
+        "प्रोटीएज (Proteases) / Proteases",
+        "सेल्यूलेज (Cellulases) / Cellulases"
+      ],
+      "answer": 0,
+      "explanation": "प्रतिबंधन एंजाइम न्यूक्लिएज नामक एंजाइमों के बड़े वर्ग से संबंधित हैं जो दो प्रकार के होते हैं: एक्सोन्यूक्लिएज और एंडोन्यूक्लिएज।\nRestriction enzymes belong to a larger class of enzymes called nucleases (exonucleases and endonucleases)."
+    },
+    {
+      "id": "C12BIO-09-066",
+      "q": "DNA के एकल रज्जुक में प्रतिबंधन एंजाइम किस बंध को काटता है? / Which bond is cleaved by a restriction endonuclease in the sugar-phosphate backbone of DNA?",
+      "options": [
+        "हाइड्रोजन बंध / Hydrogen bond",
+        "पेप्टाइड बंध / Peptide bond",
+        "ग्लाइकोसिडिक बंध / Glycosidic bond",
+        "फॉस्फोडाइएस्टर बंध / Phosphodiester bond"
+      ],
+      "answer": 3,
+      "explanation": "प्रत्येक प्रतिबंधन एंडोन्यूक्लिएज पैलिंड्रोमिक पहचान अनुक्रम पर दोनों रज्जुकों की शर्करा-फॉस्फेट रीढ़ (फॉस्फोडाइएस्टर बंध) को काटता है।\nRestriction endonucleases cleave the sugar-phosphate backbone (phosphodiester bonds) of both strands."
+    },
+    {
+      "id": "C12BIO-09-067",
+      "q": "चिपचिपे सिरे (sticky ends) DNA लाइगेज के कार्य को कैसे आसान बनाते हैं? / Why do sticky ends facilitate the action of the enzyme DNA ligase?",
+      "options": [
+        "वे DNA को पिघला देते हैं / They melt the DNA completely",
+        "वे एनोड को विकर्षित करते हैं / They repel the anode",
+        "वे RNA में बदल जाते हैं / They convert into RNA",
+        "वे अपने पूरक सिरों के साथ हाइड्रोजन बंध बना सकते हैं / They form hydrogen bonds with their complementary cut counterparts"
+      ],
+      "answer": 3,
+      "explanation": "चिपचिपे सिरे अपने पूरक कटे हुए सिरों के साथ हाइड्रोजन बंध बना लेते हैं, जिससे DNA लाइगेज द्वारा उन्हें जोड़ना आसान हो जाता है।\nSticky ends readily form hydrogen bonds with complementary cut ends, facilitating DNA ligase action."
+    },
+    {
+      "id": "C12BIO-09-068",
+      "q": "एक अच्छे पैलिंड्रोमिक शब्द का उदाहरण जो आगे और पीछे दोनों ओर से समान पढ़ा जाता है, NCERT में क्या दिया गया है? / Which English word example of a palindrome is given in NCERT?",
+      "options": [
+        "MALAYALAM / MALAYALAM",
+        "BIOLOGY / BIOLOGY",
+        "GENOME / GENOME",
+        "PLASMID / PLASMID"
+      ],
+      "answer": 0,
+      "explanation": "NCERT में पैलिंड्रोम को समझाने के लिए 'MALAYALAM' शब्द का उदाहरण दिया गया है जिसे दोनों दिशाओं से समान पढ़ा जाता है।\nNCERT illustrates palindromes using the word 'MALAYALAM', which reads the same forwards and backwards."
+    },
+    {
+      "id": "C12BIO-09-069",
+      "q": "EcoRI के पहचान अनुक्रम में यह किसके बीच कट लगाता है? / Between which two bases does EcoRI cut on both strands of its recognition sequence?",
+      "options": [
+        "C और G के बीच / Between C and G",
+        "T और C के बीच / Between T and C",
+        "G और A के बीच / Between G and A",
+        "A और T के बीच / Between A and T"
+      ],
+      "answer": 2,
+      "explanation": "EcoRI 5'-GAATTC-3' और 3'-CTTAAG-5' दोनों रज्जुकों में G और A के बीच कट लगाता है।\nEcoRI cuts between G and A bases only when the sequence GAATTC is present in the DNA."
+    },
+    {
+      "id": "C12BIO-09-070",
+      "q": "जेल वैद्युतकणसंचलन में बिना अभिरंजित किए साधारण दृश्य प्रकाश में DNA बैंड क्यों नहीं दिखते? / Why can't you see pure DNA fragments in visible light without staining?",
+      "options": [
+        "DNA अत्यधिक काला होता है / DNA is pitch black",
+        "DNA रंगहीन होता है / Pure DNA fragments are colourless",
+        "DNA प्रकाश को परावर्तित कर देता है / DNA reflects all light as a mirror",
+        "DNA गैस अवस्था में होता है / DNA is in gaseous state"
+      ],
+      "answer": 1,
+      "explanation": "पृथक हुए DNA खंडों को केवल एथिडियम ब्रोमाइड से अभिरंजित करने के बाद UV प्रकाश में देखा जा सकता है; दृश्य प्रकाश में वे दिखाई नहीं देते।\nSeparated DNA fragments cannot be seen in visible light without staining; they require ethidium bromide staining and UV exposure."
+    },
+    {
+      "id": "C12BIO-09-071",
+      "q": "पुनर्योगज DNA बनाने में शुद्ध DNA प्राप्त करते समय RNA और प्रोटीन को हटाने के लिए क्रमशः किन एंजाइमों से उपचारित किया जाता है? / Which enzymes remove RNA and proteins respectively during DNA isolation?",
+      "options": [
+        "काइटिनेज और लाइसोजाइम / Chitinase and lysozyme",
+        "एमाइलेज और पेक्टिनेज / Amylase and pectinase",
+        "लाइपेज और सेल्यूलेज / Lipase and cellulase",
+        "राइबोन्यूक्लिएज और प्रोटीएज / Ribonuclease and protease"
+      ],
+      "answer": 3,
+      "explanation": "कोशिका से शुद्ध DNA निकालने के लिए RNA को राइबोन्यूक्लिएज से तथा प्रोटीन को प्रोटीएज एंजाइम से उपचारित कर हटाया जाता है।\nRNA is removed by treatment with ribonuclease whereas proteins are removed by treatment with protease."
+    },
+    {
+      "id": "C12BIO-09-072",
+      "q": "एगारोज़ जेल किस प्राकृतिक स्रोत से प्राप्त किया जाता है? / Agarose used in gel electrophoresis is extracted from?",
+      "options": [
+        "समुद्री खरपतवार (Sea weeds) / Sea weeds",
+        "ई-कोलाई जीवाणु / E. coli bacteria",
+        "कवक भित्ति / Fungal cell wall",
+        "मनुष्य की त्वचा / Human skin"
+      ],
+      "answer": 0,
+      "explanation": "एगारोज़ समुद्री खरपतवार (sea weeds) से निकाला जाने वाला एक प्राकृतिक बहुलक है।\nAgarose is a natural polymer extracted from sea weeds."
+    },
+    {
+      "id": "C12BIO-09-073",
+      "q": "उच्च प्रतिलिपि संख्या (high copy number) वाले कुछ प्लाज्मिडों की प्रति जीवाणु कोशिका कितनी प्रतियाँ हो सकती हैं? / How many copies per cell can some plasmids have?",
+      "options": [
+        "15–100 प्रतियाँ (या उससे भी अधिक) / 15–100 copies (or even higher)",
+        "हमेशा 1 लाख प्रतियाँ / Always 1 lakh copies",
+        "केवल 1 प्रति / Only 1 copy",
+        "शून्य प्रतियाँ / Zero copies"
+      ],
+      "answer": 0,
+      "explanation": "कुछ प्लाज्मिडों की केवल 1 या 2 प्रतियाँ होती हैं, जबकि अन्य की प्रति कोशिका 15–100 या इससे भी अधिक प्रतियाँ हो सकती हैं।\nSome plasmids may have only 1–2 copies per cell whereas others may have 15–100 copies per cell or even higher."
+    },
+    {
+      "id": "C12BIO-09-074",
+      "q": "क्लोनिंग वाहक में 'वरणीय चिन्हक' (selectable marker) का मुख्य कार्य क्या है? / What is the primary role of a selectable marker in a cloning vector?",
+      "options": [
+        "कोशिका को रंगहीन बनाना / Making cells colourless forever",
+        "वाहितमल साफ करना / Cleaning sewage water",
+        "अरूपांतरजों (non-transformants) की वृद्धि रोककर रूपांतरजों (transformants) की पहचान और चयन / Identifying and eliminating non-transformants and permitting growth of transformants",
+        "DNA का तापमान बढ़ाना / Raising the temperature of DNA"
+      ],
+      "answer": 2,
+      "explanation": "वरणीय चिन्हक अरूपांतरजों को पहचानकर समाप्त करने और रूपांतरजों की चयनात्मक वृद्धि में सहायता करता है।\nSelectable marker helps in identifying and eliminating non-transformants and selectively permitting the growth of transformants."
+    },
+    {
+      "id": "C12BIO-09-075",
+      "q": "E. coli के लिए सामान्यतः किन प्रतिजैविकों के प्रति प्रतिरोध दर्शाने वाले जीनों को वरणीय चिन्हक माना जाता है? / Genes encoding resistance to which antibiotics are considered useful selectable markers for E. coli?",
+      "options": [
+        "केवल यूरिया और अमोनिया / Only urea and ammonia",
+        "केवल इंसुलिन और एड्रेनालिन / Only insulin and adrenaline",
+        "एम्पीसिलीन, क्लोरैम्फेनिकॉल, टेट्रासाइक्लिन या कैनामाइसिन / Ampicillin, chloramphenicol, tetracycline or kanamycin",
+        "केवल ग्लूकोज और सुक्रोज / Only glucose and sucrose"
+      ],
+      "answer": 2,
+      "explanation": "एम्पीसिलीन, क्लोरैम्फेनिकॉल, टेट्रासाइक्लिन और कैनामाइसिन प्रतिरोधी जीन E. coli के लिए उपयोगी वरणीय चिन्हक हैं।\nAmpicillin, chloramphenicol, tetracycline and kanamycin resistance genes serve as useful selectable markers for E. coli."
+    },
+    {
+      "id": "C12BIO-09-076",
+      "q": "सामान्य E. coli कोशिकाओं में कौन सी प्रतिजैविक प्रतिरोधकता स्वाभाविक रूप से नहीं पाई जाती? / Do normal E. coli cells carry natural resistance against ampicillin or tetracycline?",
+      "options": [
+        "केवल एम्पीसिलीन से प्रतिरोधी / Only to ampicillin",
+        "हाँ, वे सभी प्रतिजैविकों से प्रतिरोधी होती हैं / Yes, they resist all antibiotics",
+        "केवल टेट्रासाइक्लिन से प्रतिरोधी / Only to tetracycline",
+        "नहीं, उनमें इनमें से किसी के प्रति प्रतिरोध नहीं होता / No, they do not carry resistance against any of these antibiotics"
+      ],
+      "answer": 3,
+      "explanation": "सामान्य E. coli कोशिकाओं में इन प्रतिजैविकों के प्रति प्रतिरोध नहीं होता, इसलिए इन जीनों को वाहक में चिन्हक के रूप में उपयोग किया जाता है।\nNormal E. coli cells do not carry resistance against any of these antibiotics."
+    },
+    {
+      "id": "C12BIO-09-077",
+      "q": "pBR322 वाहक में BamHI और SalI प्रतिबंधन स्थल किस प्रतिरोधी जीन के भीतर स्थित हैं? / In pBR322, the BamHI and SalI restriction sites are located within which gene?",
+      "options": [
+        "ori स्थल / ori site",
+        "टेट्रासाइक्लिन प्रतिरोधी जीन (tetR) / Tetracycline resistance gene (tetR)",
+        "एम्पीसिलीन प्रतिरोधी जीन (ampR) / Ampicillin resistance gene (ampR)",
+        "rop जीन / rop gene"
+      ],
+      "answer": 1,
+      "explanation": "pBR322 मानचित्र में BamHI और SalI स्थल tetR जीन के भीतर स्थित हैं।\nIn pBR322, BamHI and SalI recognition sites lie inside the tetR gene."
+    },
+    {
+      "id": "C12BIO-09-078",
+      "q": "pBR322 वाहक में PstI और PvuI प्रतिबंधन स्थल किस जीन में स्थित हैं? / In pBR322, PstI and PvuI sites are located within which selectable marker gene?",
+      "options": [
+        "ori स्थल / ori site",
+        "rop जीन / rop gene",
+        "टेट्रासाइक्लिन प्रतिरोधी जीन (tetR) / Tetracycline resistance gene (tetR)",
+        "एम्पीसिलीन प्रतिरोधी जीन (ampR) / Ampicillin resistance gene (ampR)"
+      ],
+      "answer": 3,
+      "explanation": "pBR322 में PstI और PvuI प्रतिबंधन स्थल ampR (एम्पीसिलीन प्रतिरोधी) जीन के भीतर स्थित हैं।\nIn pBR322, PstI and PvuI sites are within the ampR gene."
+    },
+    {
+      "id": "C12BIO-09-079",
+      "q": "Ti प्लाज्मिड का पूरा नाम क्या है? / What does Ti in 'Ti plasmid' stand for?",
+      "options": [
+        "ताप संवेदी (Temperature sensitive) / Temperature sensitive",
+        "ट्रांसक्रिप्शन आरंभक (Transcription initiator) / Transcription initiator",
+        "ट्यूमर प्रेरित करने वाला (Tumor inducing) / Tumor inducing",
+        "ऊतक अवरोधक (Tissue inhibiting) / Tissue inhibiting"
+      ],
+      "answer": 2,
+      "explanation": "Ti प्लाज्मिड का अर्थ ट्यूमर प्रेरित करने वाला प्लाज्मिड है जो एग्रोबैक्टीरियम ट्यूमीफेशियंस में पाया जाता है।\nTi stands for tumor inducing plasmid found in Agrobacterium tumefaciens."
+    },
+    {
+      "id": "C12BIO-09-080",
+      "q": "एग्रोबैक्टीरियम ट्यूमीफेशियंस द्विबीजपत्री पादपों में सामान्यतः कौन सा DNA खंड पहुंचाकर सामान्य कोशिकाओं को ट्यूमर में बदलता है? / Which DNA piece does Agrobacterium tumefaciens deliver into plant cells?",
+      "options": [
+        "mRNA / mRNA",
+        "cDNA / cDNA",
+        "T-DNA / T-DNA",
+        "tRNA / tRNA"
+      ],
+      "answer": 2,
+      "explanation": "एग्रोबैक्टीरियम ट्यूमीफेशियंस सामान्य पादप कोशिकाओं को ट्यूमर कोशिकाओं में बदलने हेतु 'T-DNA' नामक DNA खंड पहुँचाता है।\nAgrobacterium tumefaciens delivers a piece of DNA known as 'T-DNA' to transform normal plant cells into a tumor."
+    },
+    {
+      "id": "C12BIO-09-081",
+      "q": "DNA एक कैसा अणु है जो सामान्यतः कोशिका झिल्ली से सीधे नहीं गुजर सकता? / Why can't DNA pass directly through cell membranes?",
+      "options": [
+        "DNA अत्यधिक छोटा है / DNA is too tiny",
+        "DNA एक जलरागी (hydrophilic) अणु है / DNA is a hydrophilic molecule",
+        "DNA एक गैस है / DNA is a gas",
+        "DNA एक जलविरागी (hydrophobic) अणु है / DNA is a hydrophobic molecule"
+      ],
+      "answer": 1,
+      "explanation": "DNA एक जलरागी (hydrophilic) अणु है, इसलिए यह लिपिड झिल्लियों से सीधे नहीं गुजर सकता; इसके लिए कोशिकाओं को सक्षम बनाना आवश्यक है।\nSince DNA is a hydrophilic molecule, it cannot pass through cell membranes easily."
+    },
+    {
+      "id": "C12BIO-09-082",
+      "q": "आनुवंशिक रूप से रूपांतरित करने के बाद E. coli जैसी मेज़बान कोशिकाओं से पुनर्योगज प्रोटीन की अधिक मात्रा कैसे प्राप्त की जाती है? / How are large amounts of recombinant protein obtained from host cells?",
+      "options": [
+        "धूप में सुखाकर / By drying in sunlight",
+        "केवल पेट्री डिश में / Only in small petri dishes",
+        "उबलते पानी में रखकर / By keeping in boiling water",
+        "बायोरिएक्टर में संवर्धन द्वारा / By culturing them in bioreactors"
+      ],
+      "answer": 3,
+      "explanation": "छोटी प्रयोगशाला फ्लास्क में सीमित मात्रा ही मिलती है; बड़े पैमाने पर उत्पादन के लिए बायोरिएक्टर (100–1000 लीटर) का उपयोग होता है।\nLarge-scale production of recombinant proteins requires culturing transformed cells in bioreactors."
+    },
+    {
+      "id": "C12BIO-09-083",
+      "q": "पुनर्योगज DNA प्रौद्योगिकी में 'स्पूलिंग' (Spooling) किससे संबंधित है? / In recombinant DNA technology, 'spooling' refers to?",
+      "options": [
+        "DNA को PCR मशीन में गर्म करना / Heating DNA in a PCR machine",
+        "जेल से बैंड काटना / Cutting bands from agarose gel",
+        "जीन गन से सोने के कण दागना / Firing gold particles via gene gun",
+        "ठंडे एथेनॉल में अवक्षेपित शुद्ध DNA के धागों को कांच की छड़ पर लपेटना / Collecting precipitated pure DNA threads on a glass rod"
+      ],
+      "answer": 3,
+      "explanation": "ठंडा एथेनॉल मिलाने के बाद अवक्षेपित शुद्ध DNA को कांच की छड़ से महीन धागों के रूप में निकाला जाता है, जिसे स्पूलिंग कहते हैं।\nSpooling is the process of winding out purified DNA threads precipitated in chilled ethanol."
+    },
+    {
+      "id": "C12BIO-09-084",
+      "q": "PCR तकनीक में प्रत्येक चक्र के दौरान DNA का विकृतीकरण (denaturation) क्या करता है? / What happens during the denaturation step of PCR?",
+      "options": [
+        "प्राइमर DNA से जुड़ते हैं / Primers attach to DNA",
+        "द्विरज्जुकी DNA उच्च ताप पर दो एकल रज्जुकों में अलग हो जाता है / Double-stranded DNA separates into two single strands at high temperature",
+        "Taq पॉलीमरेज नया रज्जुक बनाता है / Taq polymerase synthesises new strand",
+        "DNA लाइगेज रज्जुक जोड़ता है / DNA ligase seals nicks"
+      ],
+      "answer": 1,
+      "explanation": "विकृतीकरण के दौरान उच्च तापमान के कारण द्विरज्जुकी DNA के हाइड्रोजन बंध टूट जाते हैं और दोनों रज्जुक अलग होकर टेम्पलेट बन जाते हैं।\nDuring denaturation, high temperature separates double-stranded DNA into two single-stranded templates."
+    },
+    {
+      "id": "C12BIO-09-085",
+      "q": "PCR में 'तापानुशीलन' (Annealing) के दौरान क्या होता है? / What occurs during the annealing step of PCR?",
+      "options": [
+        "प्रोटीन संश्लेषण होता है / Protein synthesis occurs",
+        "एथेनॉल अवक्षेपण होता है / Ethanol precipitation occurs",
+        "DNA दो भागों में टूटता है / DNA breaks into two strands",
+        "ओलिगोन्यूक्लियोटाइड प्राइमर पूरक एकल-रज्जुकी DNA से जुड़ते हैं / Oligonucleotide primers bind to complementary single-stranded DNA"
+      ],
+      "answer": 3,
+      "explanation": "तापानुशीलन चरण में दो सेट प्राइमर अपने पूरक DNA अनुक्रमों से जुड़ जाते हैं ताकि विस्तार प्रक्रिया शुरू हो सके।\nIn annealing, two sets of primers hybridise to their complementary sequences on the single-stranded DNA."
+    },
+    {
+      "id": "C12BIO-09-086",
+      "q": "PCR में 'विस्तार' (Extension) चरण किस एंजाइम द्वारा संपन्न होता है? / Which enzyme catalyses the extension step in PCR?",
+      "options": [
+        "DNA लाइगेज / DNA ligase",
+        "सेल्यूलेज / Cellulase",
+        "EcoRI / EcoRI",
+        "Taq पॉलीमरेज / Taq polymerase"
+      ],
+      "answer": 3,
+      "explanation": "विस्तार चरण में तापस्थायी Taq पॉलीमरेज जीनोमिक DNA को टेम्पलेट मानकर प्राइमरों का विस्तार करता है।\nExtension is catalysed by thermostable DNA polymerase (Taq polymerase) using dNTPs."
+    },
+    {
+      "id": "C12BIO-09-087",
+      "q": "प्रवर्धित वांछित DNA खंड का PCR के बाद सामान्यतः क्या उपयोग किया जा सकता है? / How can the amplified DNA fragment from PCR be used next?",
+      "options": [
+        "इसका उपयोग उर्वरक के रूप में होता है / It is used as fertiliser",
+        "इसे केवल जलाकर नष्ट किया जाता है / It is destroyed by burning",
+        "इसे सीधे पानी में घोलकर पिया जाता है / It is drunk dissolved in water",
+        "वाहक के साथ जोड़कर क्लोनिंग के लिए उपयोग किया जा सकता है / It can be ligated with a vector for further cloning"
+      ],
+      "answer": 3,
+      "explanation": "यदि PCR से प्रवर्धित DNA खंड प्राप्त होता है तो उसे आगे क्लोनिंग हेतु वाहक DNA से जोड़ा जा सकता है।\nThe amplified fragment from PCR can be used to ligate with a vector for further cloning."
+    },
+    {
+      "id": "C12BIO-09-088",
+      "q": "निम्नलिखित में से किस वाहक को सामान्यतः जीवाणु के भीतर स्वतंत्र रूप से प्रतिकृति करने में सक्षम माना जाता है? / Which extra-chromosomal circular DNA can replicate independently in bacteria?",
+      "options": [
+        "माइटोकॉन्ड्रिया (Mitochondria) / Mitochondria",
+        "राइबोसोम (Ribosome) / Ribosome",
+        "प्लाज्मिड (Plasmid) / Plasmid",
+        "लाइसोसोम (Lysosome) / Lysosome"
+      ],
+      "answer": 2,
+      "explanation": "प्लाज्मिड जीवाणुओं में पाया जाने वाला स्वायत्त प्रतिकृति करने वाला वृत्ताकार गुणसूत्रेतर DNA है।\nPlasmids are autonomously replicating circular extra-chromosomal DNA molecules in bacteria."
+    },
+    {
+      "id": "C12BIO-09-089",
+      "q": "जंतु कोशिकाओं में पुनर्योगज DNA पहुँचाने के लिए कौन सा तरीका उपयुक्त नहीं है? / Which method is primarily described in NCERT for plants rather than animals?",
+      "options": [
+        "पुनर्योगज प्लाज्मिड संवर्धन / Disarmed pathogen vector",
+        "जीन गन (बायोलिस्टिक्स) / Gene gun (biolistics)",
+        "डिसआर्म्ड रिट्रोवायरस / Disarmed retroviruses",
+        "माइक्रो-इंजेक्शन / Micro-injection"
+      ],
+      "answer": 1,
+      "explanation": "NCERT के अनुसार जीन गन (बायोलिस्टिक्स) विधि पौधों के लिए उपयुक्त है, जबकि माइक्रो-इंजेक्शन मुख्यतः जंतु कोशिकाओं के लिए प्रयुक्त होता है।\nBiolistics (gene gun) is described as suitable for plants, while micro-injection is for animal cells."
+    },
+    {
+      "id": "C12BIO-09-090",
+      "q": "बायोरिएक्टर में स्टिरर (विलोडन तंत्र) का मुख्य कार्य क्या है? / What is the main function of the agitator/stirrer system in a stirred-tank bioreactor?",
+      "options": [
+        "प्लाज्मिड नष्ट करना / Destroying plasmids",
+        "DNA को काटना / Cutting DNA molecules",
+        "संपूर्ण बायोरिएक्टर में समान मिश्रण और ऑक्सीजन की उपलब्धता सुनिश्चित करना / Ensuring even mixing and oxygen availability throughout the bioreactor",
+        "कोशिकाओं को सुखाना / Drying out the cells"
+      ],
+      "answer": 2,
+      "explanation": "स्टिरर (विलोडन तंत्र) संपूर्ण बायोरिएक्टर में पोषक तत्वों के समान मिश्रण तथा ऑक्सीजन की उपलब्धता को सुगम बनाता है।\nThe stirrer facilitates even mixing and oxygen availability throughout the bioreactor."
+    },
+    {
+      "id": "C12BIO-09-091",
+      "q": "बायोरिएक्टर में झाग नियंत्रण प्रणाली (foam control system) क्यों लगी होती है? / Why does a bioreactor include a foam control system?",
+      "options": [
+        "रंग बदलने हेतु / To change colour",
+        "बायोगैस जलाने हेतु / To burn biogas",
+        "विलोडन व वायु प्रवाह के दौरान बनने वाले अतिरिक्त झाग को नियंत्रित करने हेतु / To control excess foam generated during agitation and aeration",
+        "DNA को अलग करने हेतु / To separate DNA bands"
+      ],
+      "answer": 2,
+      "explanation": "हवा प्रवाहित करने व लगातार हिलाने से टैंक में झाग बन सकता है, जिसे नियंत्रित करने के लिए फोम कंट्रोल सिस्टम लगा होता है।\nThe foam control system prevents excessive foaming caused by agitation and air sparging."
+    },
+    {
+      "id": "C12BIO-09-092",
+      "q": "औद्योगिक रूप से प्राप्त किसी भी औषधि को विपणन से पहले किसके साथ संरूपित (formulated) किया जाता है? / Before marketing, a purified recombinant drug product must be formulated with?",
+      "options": [
+        "चीनी और नमक के साथ / Only with sugar and salt",
+        "केवल मिट्टी के साथ / Only with soil",
+        "उपयुक्त परिरक्षकों (preservatives) के साथ / Suitable preservatives",
+        "प्रतिबंधन एंजाइम के साथ / With restriction enzymes"
+      ],
+      "answer": 2,
+      "explanation": "डाउनस्ट्रीम प्रोसेसिंग में शोधन के बाद उत्पाद को उपयुक्त परिरक्षकों (preservatives) के साथ तैयार (formulate) किया जाता है।\nAfter purification, the product has to be formulated with suitable preservatives."
+    },
+    {
+      "id": "C12BIO-09-093",
+      "q": "कौन सा कथन 'असत्य' है? / Which statement about restriction enzymes is FALSE?",
+      "options": [
+        "EcoRI चिपचिपे सिरे बनाता है / EcoRI produces sticky ends",
+        "वे केवल DNA के बाहरी सिरों से न्यूक्लियोटाइड हटाते हैं / All restriction enzymes only remove nucleotides from the ends of DNA",
+        "वे आनुवंशिक इंजीनियरिंग में प्रयुक्त होते हैं / They are used in genetic engineering",
+        "वे पैलिंड्रोमिक अनुक्रमों को पहचानते हैं / Restriction endonucleases recognise palindromic sequences"
+      ],
+      "answer": 1,
+      "explanation": "DNA के सिरों से न्यूक्लियोटाइड हटाने का कार्य एक्सोन्यूक्लिएज करते हैं, जबकि प्रतिबंधन एंडोन्यूक्लिएज DNA के भीतर विशिष्ट स्थानों पर काटते हैं।\nRemoving nucleotides from the ends is the function of exonucleases, not restriction endonucleases."
+    },
+    {
+      "id": "C12BIO-09-094",
+      "q": "निम्नलिखित में से कौन सा सही अनुक्रम (sequence) है पुनर्योगज DNA प्रौद्योगिकी के चरणों का? / Which is the correct sequence of steps in recombinant DNA technology?",
+      "options": [
+        "DNA पृथक्करण → कटाई → PCR प्रवर्धन → वाहक से जोड़ना → मेज़बान में प्रवेश → डाउनस्ट्रीम प्रोसेसिंग / Isolation → Cutting → PCR amplification → Ligation → Insertion into host → Downstream processing",
+        "मेज़बान में प्रवेश → DNA पृथक्करण → PCR → कटाई / Host insertion → Isolation → PCR → Cutting",
+        "PCR → DNA पृथक्करण → कटाई → लिगेशन / PCR → Isolation → Cutting → Ligation",
+        "डाउनस्ट्रीम प्रोसेसिंग → DNA पृथक्करण → कटाई → मेज़बान में प्रवेश / Downstream processing → Isolation → Cutting → Host insertion"
+      ],
+      "answer": 0,
+      "explanation": "सही क्रम है: DNA पृथक्करण → विशिष्ट स्थल पर कटाई → वांछित जीन का प्रवर्धन → पुनर्योगज DNA का निर्माण व मेज़बान में प्रवेश → उत्पाद प्राप्ति व डाउनस्ट्रीम प्रोसेसिंग।\nThe logical order is isolation → cutting → PCR amplification → ligation → insertion into host → culturing & downstream processing."
+    },
+    {
+      "id": "C12BIO-09-095",
+      "q": "अभिकथन (A): क्लोनिंग में DNA लाइगेज आवश्यक है। कारण (R): यह वाहक DNA और वांछित DNA के कटे सिरों को जोड़ता है। / Assertion (A): DNA ligase is essential in cloning. Reason (R): It joins the cut ends of vector DNA and gene of interest.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "DNA लाइगेज वांछित DNA खंड और वाहक DNA को जोड़कर पुनर्योगज DNA अणु बनाता है।\nDNA ligase covalently joins the cut ends of vector and foreign DNA to form recombinant DNA."
+    },
+    {
+      "id": "C12BIO-09-096",
+      "q": "अभिकथन (A): एथिडियम ब्रोमाइड अभिरंजन बिना UV प्रकाश के भी नारंगी बैंड दिखाता है। कारण (R): DNA दृश्य प्रकाश में चमकीला दिखता है। / Assertion (A): Ethidium bromide staining shows orange bands without UV light. Reason (R): DNA glows brightly in visible light.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों असत्य हैं / Both A and R are false"
+      ],
+      "answer": 3,
+      "explanation": "DNA बैंड केवल एथिडियम ब्रोमाइड से अभिरंजन और पराबैंगनी (UV) प्रकाश के संपर्क में आने पर ही चमकीले नारंगी दिखते हैं।\nNeither statement is true: orange bands are visible only under UV exposure after ethidium bromide staining."
+    },
+    {
+      "id": "C12BIO-09-097",
+      "q": "अभिकथन (A): pBR322 में एकल पहचान स्थल वांछनीय होते हैं। कारण (R): अनेक स्थल वाहक को कई टुकड़ों में काट देंगे। / Assertion (A): Single recognition sites are preferred in vector pBR322. Reason (R): Multiple sites would generate several fragments.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 2,
+      "explanation": "वाहक में प्रत्येक प्रतिबंधन एंजाइम के लिए एक ही पहचान स्थल होना चाहिए ताकि क्लोनिंग प्रक्रिया सरल रहे।\nA single recognition site avoids cutting the vector into multiple fragments, simplifying gene cloning."
+    },
+    {
+      "id": "C12BIO-09-098",
+      "q": "अभिकथन (A): माइक्रो-इंजेक्शन में DNA को सीधे केंद्रक में प्रविष्ट कराया जाता है। कारण (R): यह विधि जंतु कोशिकाओं के लिए प्रयुक्त होती है। / Assertion (A): In micro-injection, DNA is directly injected into the nucleus. Reason (R): This method is used for animal cells.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 0,
+      "explanation": "माइक्रो-इंजेक्शन द्वारा पुनर्योगज DNA को सीधे जंतु कोशिका के केंद्रक में इंजेक्ट किया जाता है।\nMicro-injection delivers recombinant DNA directly into the nucleus of an animal cell."
+    },
+    {
+      "id": "C12BIO-09-099",
+      "q": "अभिकथन (A): लाइसोजाइम का उपयोग कवक कोशिका भित्ति तोड़ने में किया जाता है। कारण (R): कवक भित्ति काइटिन से बनी होती है। / Assertion (A): Lysozyme is used to break fungal cell walls. Reason (R): Fungal cell walls are made of chitin.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 3,
+      "explanation": "कवक की कोशिका भित्ति काइटिन से बनी होती है इसलिए उसे तोड़ने हेतु काइटिनेज (chitinase) उपयोग होता है, जबकि लाइसोजाइम जीवाणुओं के लिए है।\nFungal cell walls are made of chitin and are broken by chitinase, whereas lysozyme breaks bacterial cell walls."
+    },
+    {
+      "id": "C12BIO-09-100",
+      "q": "PCR के प्रत्येक चक्र में तीन मुख्य चरणों का सही क्रम क्या है? / What is the correct sequence of the three main steps in each PCR cycle?",
+      "options": [
+        "तापानुशीलन → निष्क्रियण → विस्तार / Annealing → Denaturation → Extension",
+        "निष्क्रियण → तापानुशीलन → विस्तार / Denaturation → Annealing → Extension",
+        "निष्क्रियण → विस्तार → तापानुशीलन / Denaturation → Extension → Annealing",
+        "विस्तार → निष्क्रियण → तापानुशीलन / Extension → Denaturation → Annealing"
+      ],
+      "answer": 1,
+      "explanation": "पोलिमरेज़ चेन रिएक्शन (PCR) का प्रत्येक चक्र निष्क्रियण (denaturation), तापानुशीलन (annealing) और विस्तार (extension) के क्रम में चलता है।\nEach cycle of Polymerase Chain Reaction (PCR) proceeds sequentially through denaturation, primer annealing, and extension."
+    },
+    {
+      "id": "C12BIO-09-101",
+      "q": "रोगजनकता रहित (disarmed) रोगजनक वाहक से क्या तात्पर्य है? / What is meant by a 'disarmed' pathogen vector?",
+      "options": [
+        "ऐसा वाहक जो रोग उत्पन्न नहीं कर सकता पर वांछित जीन पहुँचा सकता है / A vector unable to cause disease while still delivering desirable genes",
+        "ऐसा वाहक जो अत्यधिक विषैला होता है / A highly virulent vector",
+        "केवल मृत जीवाणु / Only dead bacteria",
+        "ऐसा वाहक जिसमें DNA नहीं होता / A vector lacking DNA"
+      ],
+      "answer": 0,
+      "explanation": "रोगजनकता रहित (disarmed) वाहक जैसे रूपांतरित Ti प्लाज्मिड या रिट्रोवायरस रोग नहीं फैलाते परंतु कोशिका में वांछित जीन स्थानांतरित कर देते हैं।\nDisarmed pathogen vectors cannot cause disease in hosts but can efficiently transfer desired genes."
+    },
+    {
+      "id": "C12BIO-09-102",
+      "q": "क्लोनिंग स्थल पर विजातीय DNA जोड़ने से जब β-गैलेक्टोसिडेज़ जीन निष्क्रिय हो जाता है, तो अपुनर्योगज कॉलोनियाँ कैसी दिखती हैं? / When β-galactosidase undergoes insertional inactivation in recombinants, what colour are non-recombinant colonies?",
+      "options": [
+        "पीली (Yellow) / Yellow",
+        "लाल (Red) / Red",
+        "नीली (Blue) / Blue",
+        "सफेद (White) / White"
+      ],
+      "answer": 2,
+      "explanation": "अपुनर्योगज कॉलोनियों में β-गैलेक्टोसिडेज़ जीन सक्रिय रहता है जिससे क्रोमोजेनिक सब्सट्रेट की उपस्थिति में नीला रंग बनता है।\nNon-recombinants retain an active β-galactosidase gene and produce blue-coloured colonies in presence of chromogenic substrate."
+    },
+    {
+      "id": "C12BIO-09-103",
+      "q": "जेल वैद्युतकणसंचलन में यदि दो DNA खंड क्रमशः 500 bp और 2000 bp के हों, तो एनोड के अधिक समीप कौन होगा? / Between a 500 bp DNA fragment and a 2000 bp fragment in agarose gel, which moves closer to the anode?",
+      "options": [
+        "2000 bp वाला बड़ा खंड / The larger 2000 bp fragment",
+        "500 bp वाला छोटा खंड / The smaller 500 bp fragment",
+        "दोनों एक ही स्थान पर रहेंगे / Both remain at the same position",
+        "दोनों कैथोड पर चले जाएँगे / Both move to the cathode"
+      ],
+      "answer": 1,
+      "explanation": "एगारोज़ जेल के छलनी प्रभाव के कारण छोटा DNA खंड (500 bp) बड़े खंड (2000 bp) की अपेक्षा अधिक दूर अर्थात एनोड के अधिक समीप पहुँचता है।\nThe smaller 500 bp fragment moves faster and farther, landing closer to the anode."
+    },
+    {
+      "id": "C12BIO-09-104",
+      "q": "PCR तकनीक के जनक (आविष्कारक) किसे माना जाता है? / Who developed the Polymerase Chain Reaction (PCR) technique?",
+      "options": [
+        "स्टेनली कोहेन / Stanley Cohen",
+        "कैरी मुलिस / Kary Mullis",
+        "हर्बर्ट बॉयर / Herbert Boyer",
+        "अलेक्जेंडर फ्लेमिंग / Alexander Fleming"
+      ],
+      "answer": 1,
+      "explanation": "PCR (पॉलीमरेज चेन रिएक्शन) तकनीक कैरी मुलिस द्वारा विकसित की गई थी।\nPolymerase Chain Reaction (PCR) was developed by Kary Mullis."
+    },
+    {
+      "id": "C12BIO-09-105",
+      "q": "किस चरण के बिना किसी जैव-प्रौद्योगिकी औषधि को बाजार में बेचा नहीं जा सकता? / Which post-biosynthetic stages are essential before a biotechnological product is ready for marketing?",
+      "options": [
+        "केवल जेल वैद्युतकणसंचलन / Only gel electrophoresis",
+        "डाउनस्ट्रीम प्रोसेसिंग और गुणवत्ता नियंत्रण परीक्षण / Downstream processing and quality control testing",
+        "केवल हीट शॉक उपचार / Only heat shock treatment",
+        "केवल स्पूलिंग / Only spooling"
+      ],
+      "answer": 1,
+      "explanation": "जैव-संश्लेषण के बाद पृथक्करण, शोधन (डाउनस्ट्रीम प्रोसेसिंग), संरक्षण और सख्त गुणवत्ता नियंत्रण परीक्षण अनिवार्य होते हैं।\nDownstream processing followed by formulation and strict quality control testing is mandatory before marketing."
+    },
+    {
+      "id": "C12BIO-09-106",
+      "q": "जैव-संश्लेषण में 'विषमजातीय परपोषी' (heterologous host) का क्या अर्थ है? / What does 'heterologous host' mean in recombinant protein production?",
+      "options": [
+        "मृत कोशिका / A dead cell",
+        "वह भिन्न जीव जिसमें किसी अन्य जीव का जीन अभिव्यक्त किया जाता है / A different organism in which a foreign protein-coding gene is expressed",
+        "अजैविक रासायनिक पदार्थ / An abiotic chemical",
+        "केवल वही जीव जिससे जीन लिया गया है / Only the exact same donor organism"
+      ],
+      "answer": 1,
+      "explanation": "यदि किसी जीव के प्रोटीन-कूटलेखन जीन को किसी अन्य भिन्न जीव (जैसे E. coli में मानव इंसुलिन जीन) में अभिव्यक्त किया जाए, तो उस मेज़बान को विषमजातीय परपोषी कहते हैं।\nA heterologous host is a different host species expressing a foreign gene."
+    },
+    {
+      "id": "C12BIO-09-107",
+      "q": "एगारोज़ जेल में DNA लोड करने के लिए किस स्थान का उपयोग किया जाता है? / Where are DNA samples loaded in an agarose gel?",
+      "options": [
+        "सीधे पावर सप्लाई में / Directly into power supply",
+        "एनोड के पास / Near the anode",
+        "जेल के बाहर हवा में / Outside the gel in air",
+        "कैथोड के पास बने कुओं (wells) में / Into wells near the cathode"
+      ],
+      "answer": 3,
+      "explanation": "DNA ऋणात्मक आवेशित होता है इसलिए इसे कैथोड की ओर बने कुओं (wells) में लोड किया जाता है ताकि यह विद्युत क्षेत्र में एनोड की ओर बढ़ सके।\nDNA is loaded into wells near the cathode so it migrates toward the anode when electric current is applied."
+    },
+    {
+      "id": "C12BIO-09-108",
+      "q": "निम्नलिखित में से कौन सा वाहक के लिए आवश्यक गुण नहीं है? / Which is NOT a desirable feature of a cloning vector?",
+      "options": [
+        "प्रतिकृति का उद्भव (ori) / Origin of replication (ori)",
+        "छोटा आकार और उच्च प्रतिलिपि संख्या / Small size and high copy number",
+        "प्रत्येक प्रतिबंधन एंजाइम के लिए अनेक पहचान स्थल / Multiple recognition sites for each restriction enzyme",
+        "वरणीय चिन्हक (Selectable marker) / Selectable marker"
+      ],
+      "answer": 2,
+      "explanation": "अनेक पहचान स्थल वाहक को कई टुकड़ों में काटकर क्लोनिंग जटिल बना देते हैं; अतः एकल पहचान स्थल ही वांछनीय होते हैं।\nMultiple recognition sites for the same enzyme complicate cloning by fragmenting the vector."
+    },
+    {
+      "id": "C12BIO-09-109",
+      "q": "बायोरिएक्टर में संवर्धन के दौरान नमूने (samples) लेने के लिए कौन सी व्यवस्था होती है? / Why does a bioreactor have sampling ports?",
+      "options": [
+        "बिजली की आपूर्ति हेतु / To supply electricity",
+        "अतिरिक्त धातु जोड़ने हेतु / To add heavy metals",
+        "गैस जलाने हेतु / To burn fuel gas",
+        "समय-समय पर संवर्धन के छोटे नमूने जाँच हेतु निकालने के लिए / To withdraw small volumes of the culture periodically"
+      ],
+      "answer": 3,
+      "explanation": "बायोरिएक्टर में सैंपलिंग पोर्ट होते हैं जिनसे समय-समय पर संवर्धन की थोड़ी मात्रा निकालकर वृद्धि व गुणवत्ता की जाँच की जा सके।\nSampling ports allow small volumes of the culture to be withdrawn periodically for monitoring."
+    },
+    {
+      "id": "C12BIO-09-110",
+      "q": "पुनर्योगज DNA बनाने में 'प्रतिजैविक प्रतिरोधी जीन' का प्रमुख लाभ क्या है? / What is the main advantage of inserting an antibiotic resistance gene into a cloning vector?",
+      "options": [
+        "PCR की गति बढ़ाना / Speeding up PCR",
+        "प्रोटीन को मीठा बनाना / Making proteins sweet",
+        "जेल को चमकाना / Making agarose gel glow",
+        "रूपांतरित कोशिकाओं को गैर-रूपांतरित कोशिकाओं से आसानी से चुनना / Easy selection of transformants from non-transformants"
+      ],
+      "answer": 3,
+      "explanation": "प्रतिजैविक युक्त संवर्धन माध्यम पर केवल वे कोशिकाएँ जीवित रहती हैं जिनमें प्रतिरोधी जीन वाला प्लाज्मिड सफलतापूर्वक प्रवेश कर चुका हो।\nOn antibiotic-containing media, only transformed cells survive and grow, enabling easy selection."
+    },
+    {
+      "id": "C12BIO-09-111",
+      "q": "प्रतिबंधन एंजाइमों द्वारा बनाए गए 'चिपचिपे सिरे' किस प्रकृति के होते हैं? / What is the structural nature of sticky ends generated by EcoRI?",
+      "options": [
+        "एकल-रज्जुकी (single-stranded) लटकते हुए सिरे / Single-stranded overhanging stretches",
+        "वृत्ताकार RNA लूप / Circular RNA loops",
+        "प्रोटीन श्रृंखलाएँ / Protein chains",
+        "द्विरज्जुकी (double-stranded) समतल सिरे / Double-stranded blunt ends"
+      ],
+      "answer": 0,
+      "explanation": "EcoRI जैसे एंजाइम DNA को केंद्र से थोड़ा दूर काटते हैं जिससे दोनों सिरों पर एकल-रज्जुकी लटकते हिस्से बनते हैं जो चिपचिपे सिरे कहलाते हैं।\nSticky ends are single-stranded overhanging stretches produced when restriction enzymes cut slightly away from the centre of the palindrome."
+    },
+    {
+      "id": "C12BIO-09-112",
+      "q": "निम्नलिखित में से किस प्रक्रम में 'ऊतक में रोगजनकों' को नहीं, बल्कि शुद्ध DNA अणु को विशिष्ट रूप से काटा जाता है? / Which tool specifically cuts a purified DNA molecule at defined palindromic sites?",
+      "options": [
+        "काइटिनेज / Chitinase",
+        "सेल्यूलेज / Cellulase",
+        "प्रतिबंधन एंडोन्यूक्लिएज / Restriction endonuclease",
+        "लाइसोजाइम / Lysozyme"
+      ],
+      "answer": 2,
+      "explanation": "प्रतिबंधन एंडोन्यूक्लिएज शुद्ध DNA को उसके विशिष्ट पैलिंड्रोमिक पहचान अनुक्रमों पर काटते हैं।\nRestriction endonucleases cut purified DNA at specific palindromic recognition sequences."
+    },
+    {
+      "id": "C12BIO-09-113",
+      "q": "जीवाणु कोशिका में DNA प्रवेश कराने से पूर्व उसे सामान्यतः किसमें ऊष्मायित (incubated) किया जाता है? / Before giving heat shock at 42°C, competent cells mixed with recombinant DNA are incubated on?",
+      "options": [
+        "उबलते जल में / In boiling water",
+        "बर्फ (Ice) पर / On ice",
+        "अम्लीय घोल में / In strong acid",
+        "UV कक्ष में / In a UV chamber"
+      ],
+      "answer": 1,
+      "explanation": "पुनर्योगज DNA को पहले बर्फ पर सक्षम कोशिकाओं के साथ ऊष्मायित किया जाता है, फिर 42°C पर संक्षिप्त ताप आघात दिया जाता है और पुनः बर्फ पर रखा जाता है।\nCells are first incubated with recombinant DNA on ice, then given heat shock at 42°C, and placed back on ice."
+    },
+    {
+      "id": "C12BIO-09-114",
+      "q": "समुद्री शैवाल से प्राप्त एगारोज़ जेल में DNA के पृथक्करण का सिद्धांत क्या है? / What physical property primarily determines separation speed of DNA fragments in agarose gel electrophoresis?",
+      "options": [
+        "स्वाद (Taste) / Taste",
+        "आकार (Size) / Fragment size",
+        "रंग (Colour) / Colour",
+        "गंध (Odour) / Odour"
+      ],
+      "answer": 1,
+      "explanation": "सभी DNA खंड ऋणात्मक आवेशित होते हैं; अतः एगारोज़ जेल में उनका पृथक्करण उनके आकार के आधार पर (छोटे खंड तेज और दूर) होता है।\nAll DNA fragments are negatively charged, so agarose gel separates them according to their size via a sieving effect."
+    },
+    {
+      "id": "C12BIO-09-115",
+      "q": "विलोडित हौज (stirred-tank) बायोरिएक्टर में आधार घुमावदार (curved base) क्यों बनाया जाता है? / Why is a stirred-tank bioreactor usually cylindrical or provided with a curved base?",
+      "options": [
+        "केवल सजावट के लिए / Purely for decoration",
+        "बाहरी धूप रोकने के लिए / To block sunlight",
+        "इसे भारी बनाने के लिए / To make it heavier",
+        "भीतर की सामग्री के बेहतर मिश्रण की सुविधा के लिए / To facilitate better mixing of the reactor contents"
+      ],
+      "answer": 3,
+      "explanation": "घुमावदार आधार बायोरिएक्टर के भीतर की सामग्री को भली-भाँति मिश्रित करने में सहायता करता है।\nA curved base facilitates even mixing of the reactor contents."
+    },
+    {
+      "id": "C12BIO-09-116",
+      "q": "यदि किसी पादप कोशिका में DNA पृथक्करण के लिए केवल लाइसोजाइम मिलाया जाए तो क्या होगा? / What happens if only lysozyme is added to plant cells during DNA isolation?",
+      "options": [
+        "DNA तुरंत बाहर आ जाएगा / DNA will immediately come out",
+        "RNA पूरी तरह नष्ट हो जाएगा / RNA will be completely digested",
+        "पादप कोशिका भित्ति नहीं टूटेगी क्योंकि उसमें सेलुलोज़ होता है / Plant cell wall will not break because it contains cellulose",
+        "कोशिकाएँ स्वतः विभाजित होंगी / Cells will divide spontaneously"
+      ],
+      "answer": 2,
+      "explanation": "लाइसोजाइम केवल जीवाणुओं की कोशिका भित्ति तोड़ता है; पादप कोशिका भित्ति तोड़ने के लिए सेल्यूलेज एंजाइम आवश्यक है।\nLysozyme breaks bacterial cell walls; plant cell walls require cellulase."
+    },
+    {
+      "id": "C12BIO-09-117",
+      "q": "आनुवंशिक अभियांत्रिकी में 'पुनर्योगज DNA' बनाने के लिए किन दो DNA अणुओं को जोड़ा जाता है? / Which two DNA molecules are joined to form a recombinant DNA molecule?",
+      "options": [
+        "RNA और लिपिड / RNA and lipid",
+        "वाहक DNA और वांछित (विजातीय) DNA / Vector DNA and foreign (desired) DNA",
+        "DNA और प्रोटीन / DNA and protein",
+        "दो अलग-अलग सेलुलोज़ अणु / Two different cellulose molecules"
+      ],
+      "answer": 1,
+      "explanation": "पुनर्योगज DNA में एक वाहक DNA (जैसे प्लाज्मिड) और एक वांछित विजातीय DNA खंड को DNA लाइगेज द्वारा जोड़ा जाता है।\nRecombinant DNA is formed by joining a vector DNA with a foreign/desired DNA fragment."
+    },
+    {
+      "id": "C12BIO-09-118",
+      "q": "आनुवंशिक रूप से रूपांतरित जीव बनाने में 'क्लोनिंग' क्यों महत्वपूर्ण है? / Why is cloning important after introducing alien DNA into a host?",
+      "options": [
+        "प्रोटीन संश्लेषण रोकने के लिए / To stop protein synthesis",
+        "वाहितमल प्रदूषण बढ़ाने के लिए / To increase sewage pollution",
+        "वांछित जीन को संरक्षित रखकर उसकी अनेक प्रतियाँ बनाने और संतति में स्थानांतरित करने के लिए / To multiply and preserve the desired gene and transfer it to progeny",
+        "कोशिका को मारने के लिए / To kill the host cell"
+      ],
+      "answer": 2,
+      "explanation": "क्लोनिंग द्वारा परपोषी कोशिका में वांछित DNA की अनेक प्रतियाँ बनाई जाती हैं जो संतति कोशिकाओं में वंशागत होती हैं।\nCloning produces multiple copies of the desired DNA that are maintained and inherited by host progeny."
+    },
+    {
+      "id": "C12BIO-09-119",
+      "q": "जीवाणुओं में प्रतिबंधन एंडोन्यूक्लिएज को 'प्रतिबंधन' (restriction) क्यों कहा जाता है? / Why are restriction enzymes called 'restriction' enzymes?",
+      "options": [
+        "क्योंकि वे पानी को रोकते हैं / Because they restrict water flow",
+        "क्योंकि वे जीवाणु में बैक्टीरियोफेज के विकास को प्रतिबंधित (रोकते) हैं / Because they restrict the growth of bacteriophages in bacteria",
+        "क्योंकि वे केवल प्रयोगशाला में ही काम करते हैं / Because they work only in labs",
+        "क्योंकि वे बहुत महंगे हैं / Because they are very expensive"
+      ],
+      "answer": 1,
+      "explanation": "1963 में पाया गया कि ये एंजाइम E. coli में बैक्टीरियोफेज की वृद्धि को प्रतिबंधित (restrict) करते हैं, इसलिए इन्हें प्रतिबंधन एंजाइम कहा गया।\nThey are named restriction enzymes because they restrict the growth of bacteriophages inside bacteria."
+    },
+    {
+      "id": "C12BIO-09-120",
+      "q": "निम्नलिखित में से किस वाहक को सामान्यतः 'बैक्टीरियोफेज' श्रेणी में रखा जाता है? / Why are bacteriophages used as cloning vectors in bacteria?",
+      "options": [
+        "जीवाणु कोशिका के भीतर उनकी प्रतिलिपि संख्या बहुत अधिक होती है / They have very high copy numbers within the bacterial cell",
+        "वे केवल पादपों में पाए जाते हैं / They are found only in plants",
+        "उनमें DNA नहीं होता / They lack DNA",
+        "वे एगारोज़ जेल में नहीं दिखते / They are invisible in gels"
+      ],
+      "answer": 0,
+      "explanation": "बैक्टीरियोफेज अपनी उच्च संख्या के कारण जीवाणु कोशिकाओं में प्रति कोशिका बहुत अधिक प्रतिलिपि संख्या (copy number) प्रदान करते हैं।\nBacteriophages have very high copy numbers within bacterial cells, making them effective cloning vectors."
+    },
+    {
+      "id": "C12BIO-09-121",
+      "q": "प्लाज्मिड pBR322 में प्रतिबंधन स्थल EcoRI, ClaI और HindIII की सही स्थिति क्या है? / What is the accurate position of the EcoRI, ClaI, and HindIII restriction sites in plasmid pBR322?",
+      "options": [
+        "तीनों स्थल ampR जीन के भीतर स्थित हैं / All three sites lie inside the ampR gene",
+        "तीनों स्थल ori क्षेत्र के भीतर स्थित हैं / All three sites lie inside the ori region",
+        "EcoRI दोनों प्रतिरोधक जीनों से बाहर है, जबकि ClaI और HindIII tetR जीन के प्रोमोटर क्षेत्र में स्थित हैं / EcoRI lies outside both ampR and tetR, while ClaI and HindIII lie in the promoter region of tetR",
+        "तीनों स्थल rop जीन के भीतर स्थित हैं / All three sites lie inside the rop gene"
+      ],
+      "answer": 2,
+      "explanation": "pBR322 में EcoRI स्थल ampR और tetR दोनों कोडिंग क्षेत्रों से बाहर होता है, जबकि ClaI और HindIII टेट्रासाइक्लिन प्रतिरोधक जीन (tetR) के प्रोमोटर क्षेत्र में स्थित होते हैं।\nIn pBR322, EcoRI lies outside both ampR and tetR genes, whereas ClaI and HindIII are positioned within the promoter region of the tetR gene."
+    },
+    {
+      "id": "C12BIO-09-122",
+      "q": "क्या एक ही प्रतिबंधन एंजाइम के द्वारा DNA के दोनों रज्जुक बिल्कुल एक ही बिंदु पर कट सकते हैं? / Do all restriction enzymes produce sticky ends?",
+      "options": [
+        "केवल जल में / Only in water",
+        "केवल RNA पर / Only on RNA",
+        "हाँ, केवल UV प्रकाश में / Yes, only in UV light",
+        "नहीं, कुछ कुंद सिरे (blunt ends) भी बनाते हैं, परंतु EcoRI जैसे चिपचिपे सिरे बनाते हैं / No, some can cut centrally while EcoRI cuts slightly away from centre forming sticky ends"
+      ],
+      "answer": 3,
+      "explanation": "EcoRI जैसे एंजाइम पैलिंड्रोम केंद्र से थोड़ा दूर काटकर चिपचिपे सिरे बनाते हैं जबकि कुछ एंजाइम सीधे केंद्र में काटकर कुंद सिरे बनाते हैं।\nSome enzymes like EcoRI cut away from the palindrome centre to create sticky ends, while others produce blunt ends."
+    },
+    {
+      "id": "C12BIO-09-123",
+      "q": "PCR तकनीक द्वारा कौन सा रोग/जीन बहुत कम मात्रा से भी पता लगाया जा सकता है? / Why is PCR also helpful in diagnostic testing?",
+      "options": [
+        "यह प्रोटीन को पचाता है / It digests proteins",
+        "यह रक्त को लाल करता है / It turns blood red",
+        "यह अत्यंत सूक्ष्म मात्रा के DNA को भी लाखों-करोड़ों गुना प्रवर्धित कर देता है / It amplifies even trace amounts of DNA millions/billions of times",
+        "यह केवल एंटीबॉडी बनाता है / It only synthesises antibodies"
+      ],
+      "answer": 2,
+      "explanation": "PCR की उच्च प्रवर्धन क्षमता के कारण अत्यंत कम मात्रा में उपस्थित रोगजनक DNA का भी आसानी से पता लगाया जा सकता है।\nPCR amplifies even trace amounts of target DNA to detectable levels."
+    },
+    {
+      "id": "C12BIO-09-124",
+      "q": "पुनर्योगज DNA को सीधे जंतु कोशिका के केंद्रक में सूक्ष्म सुई द्वारा प्रवेश कराने की विधि क्या कहलाती है? / Which technique introduces recombinant DNA directly into the nucleus of an animal cell using a fine needle?",
+      "options": [
+        "स्पूलिंग / Spooling",
+        "जेल इलेक्ट्रोफोरेसिस / Gel electrophoresis",
+        "सूक्ष्म-अंतःक्षेपण (माइक्रो-इंजेक्शन) / Micro-injection",
+        "एल्यूशन / Elution"
+      ],
+      "answer": 2,
+      "explanation": "सूक्ष्म-अंतःक्षेपण (micro-injection) विधि में पुनर्योगज DNA को बिना किसी वाहक के सीधे जंतु कोशिका के केंद्रक में इंजेक्ट किया जाता है।\nIn micro-injection, recombinant DNA is injected directly into the nucleus of an animal cell without using a vector."
+    },
+    {
+      "id": "C12BIO-09-125",
+      "q": "यदि एगारोज़ जेल में एथिडियम ब्रोमाइड अभिरंजन के बाद भी कोई बैंड नहीं दिखाई दे, तो संभावित कारण क्या हो सकता है? / If DNA bands are invisible after electrophoresis despite staining with ethidium bromide, what was likely missed?",
+      "options": [
+        "UV प्रकाश (पराबैंगनी विकिरण) में अनावरण / Exposure to UV radiation",
+        "42°C हीट शॉक / Heat shock at 42°C",
+        "चिल्ड एथेनॉल मिलाना / Adding chilled ethanol",
+        "बर्फ पर रखना / Placing on ice"
+      ],
+      "answer": 0,
+      "explanation": "एथिडियम ब्रोमाइड से अभिरंजित DNA बैंड केवल पराबैंगनी (UV) विकिरण में ही चमकीले नारंगी रंग के दिखाई देते हैं।\nDNA stained with ethidium bromide can only be visualised upon exposure to UV radiation."
+    },
+    {
+      "id": "C12BIO-09-126",
+      "q": "PCR प्रक्रिया में प्रयुक्त प्राइमर कितने प्रकार के (कितने सेट) होते हैं? / How many sets of primers are used in PCR?",
+      "options": [
+        "केवल एक सेट / Only one set",
+        "दस सेट / Ten sets",
+        "दो सेट / Two sets",
+        "सौ सेट / One hundred sets"
+      ],
+      "answer": 2,
+      "explanation": "PCR में दो सेट प्राइमर (रासायनिक रूप से संश्लेषित छोटे ओलिगोन्यूक्लियोटाइड) उपयोग किए जाते हैं जो DNA के दोनों रज्जुकों के पूरक होते हैं।\nPCR uses two sets of primers complementary to the target DNA strands."
+    },
+    {
+      "id": "C12BIO-09-127",
+      "q": "निम्नलिखित में से किस प्रक्रम में 'सक्रिय कोशिकाओं' के बड़े पैमाने पर उत्पादन हेतु ताजा माध्यम लगातार जोड़ा जाता है? / Which culture system maintains cells in their most active log phase continuously?",
+      "options": [
+        "सतत संवर्धन प्रणाली / Continuous culture system",
+        "हिमीकरण / Freezing",
+        "शुष्क भंडारण / Dry storage",
+        "स्थिर बैच प्रणाली / Static batch system"
+      ],
+      "answer": 0,
+      "explanation": "सतत संवर्धन प्रणाली में प्रयुक्त माध्यम निकालकर ताजा माध्यम लगातार जोड़ा जाता है ताकि कोशिकाएँ सर्वाधिक सक्रिय लॉग प्रावस्था में रहें।\nA continuous culture system continuously adds fresh medium and drains used medium to keep cells in the log phase."
+    },
+    {
+      "id": "C12BIO-09-128",
+      "q": "पुनर्योगज DNA प्रौद्योगिकी में 'क्षालन' (elution) किस चरण के तुरंत बाद किया जाता है? / In recombinant DNA technology, 'elution' is performed immediately after?",
+      "options": [
+        "डाउनस्ट्रीम प्रोसेसिंग / Downstream processing",
+        "जेल वैद्युतकणसंचलन से DNA बैंड पृथक्करण / Separation and visualisation of DNA bands in agarose gel",
+        "नैदानिक परीक्षण / Clinical trials",
+        "बायोरिएक्टर संवर्धन / Bioreactor culturing"
+      ],
+      "answer": 1,
+      "explanation": "एगारोज़ जेल पर DNA बैंडों को देखने के बाद वांछित बैंड वाले जेल के टुकड़े को काटकर DNA बाहर निकालना क्षालन (elution) कहलाता है।\nElution follows separation and visualisation of DNA bands on an agarose gel."
+    },
+    {
+      "id": "C12BIO-09-129",
+      "q": "DNA के किस गुण के कारण वह केवल विद्युत क्षेत्र में धनात्मक इलेक्ट्रोड की ओर ही बढ़ता है? / Which chemical group imparts negative charge to DNA?",
+      "options": [
+        "नाइट्रोजनस क्षार / Nitrogenous base",
+        "लिपिड पूँछ / Lipid tail",
+        "फॉस्फेट समूह (Phosphate group) / Phosphate group",
+        "पेप्टाइड बंध / Peptide bond"
+      ],
+      "answer": 2,
+      "explanation": "DNA में उपस्थित फॉस्फेट समूहों के कारण यह ऋणात्मक आवेशित होता है और एनोड की ओर गति करता है।\nPhosphate groups give DNA its negative charge, driving migration toward the anode."
+    },
+    {
+      "id": "C12BIO-09-130",
+      "q": "प्रतिबंधन एंजाइम Hind III के नामकरण में 'H' और 'in' क्रमशः क्या दर्शाते हैं? / In Hind III, what do 'H' and 'in' represent?",
+      "options": [
+        "मानव और इंसुलिन / Human and insulin",
+        "वंश Haemophilus और जाति influenzae / Genus Haemophilus and species influenzae",
+        "ऊष्मा और आयन / Heat and ion",
+        "हार्मोन और संदमक / Hormone and inhibitor"
+      ],
+      "answer": 1,
+      "explanation": "प्रतिबंधन एंजाइम के नाम में पहला अक्षर वंश (Haemophilus) से और अगले दो अक्षर जाति (influenzae) से लिए जाते हैं।\nIn enzyme nomenclature, the first letter comes from the genus and the next two letters come from the species."
+    },
+    {
+      "id": "C12BIO-09-131",
+      "q": "यदि एक जीवाणु में केवल एक ही प्लाज्मिड है और उसमें प्रतिबंधन स्थल नहीं है, तो क्या वह क्लोनिंग के लिए उपयुक्त है? / If a plasmid has zero recognition sites for a restriction enzyme, can that enzyme insert foreign DNA into it?",
+      "options": [
+        "हाँ, बर्फ पर रखने से / Yes, by incubating on ice",
+        "हाँ, UV प्रकाश में / Yes, under UV light",
+        "नहीं, क्योंकि वाहक को उस एंजाइम से काटा नहीं जा सकेगा / No, because the vector cannot be cut by that enzyme",
+        "हाँ, वह स्वतः जुड़ जाएगा / Yes, it will fuse spontaneously"
+      ],
+      "answer": 2,
+      "explanation": "विजातीय DNA को वाहक में जोड़ने के लिए वाहक में उस प्रतिबंधन एंजाइम का कम से कम एक पहचान (क्लोनिंग) स्थल होना अनिवार्य है।\nA vector needs at least one recognition site so the enzyme can open it for ligating foreign DNA."
+    },
+    {
+      "id": "C12BIO-09-132",
+      "q": "जीवाणु प्लाज्मिड में 'प्रतिलिपि संख्या' (Copy number) किस स्थल द्वारा नियंत्रित होती है? / Which site on a plasmid vector controls the copy number of the linked DNA?",
+      "options": [
+        "ampR जीन / ampR gene",
+        "lacZ जीन / lacZ gene",
+        "ori (प्रतिकृति का उद्भव) / ori (origin of replication)",
+        "tetR जीन / tetR gene"
+      ],
+      "answer": 2,
+      "explanation": "ori अनुक्रम से प्रतिकृति प्रारंभ होती है और यह जुड़े हुए विजातीय DNA की प्रतिलिपि संख्या (copy number) को नियंत्रित करता है।\nThe ori sequence is responsible for controlling the copy number of the linked DNA."
+    },
+    {
+      "id": "C12BIO-09-133",
+      "q": "पुनर्योगज DNA निर्माण में 'रूपांतरण' (Transformation) से क्या तात्पर्य है? / What is meant by 'transformation' in biotechnology?",
+      "options": [
+        "RNA का प्रोटीन में अनुवाद / Translation of RNA to protein",
+        "कोशिका भित्ति का काइटिन से बनना / Formation of chitin cell wall",
+        "जीवाणु का सूर्य के प्रकाश में सूखना / Drying of bacteria in sunlight",
+        "वह प्रक्रिया जिसके द्वारा DNA का एक टुकड़ा परपोषी जीवाणु में प्रविष्ट कराया जाता है / A procedure through which a piece of DNA is introduced into a host bacterium"
+      ],
+      "answer": 3,
+      "explanation": "रूपांतरण (transformation) वह प्रक्रिया है जिसके द्वारा DNA का एक टुकड़ा किसी परपोषी जीवाणु में प्रवेश कराया जाता है।\nTransformation is a procedure through which a piece of DNA is introduced into a host bacterium."
+    },
+    {
+      "id": "C12BIO-09-134",
+      "q": "pBR322 वाहक में 'P' और 'BR' अक्षरों का सामान्य प्रयोग किस संदर्भ में है? / In plasmid vector pBR322, what is it commonly classified as?",
+      "options": [
+        "प्राकृतिक पादप विषाणु / A natural plant virus",
+        "एक तापस्थायी पॉलीमरेज / A thermostable polymerase",
+        "एक प्रतिबंधन एंजाइम / A restriction enzyme",
+        "E. coli के लिए कृत्रिम रूप से निर्मित क्लोनिंग वाहक / An artificially constructed cloning vector for E. coli"
+      ],
+      "answer": 3,
+      "explanation": "pBR322 E. coli में क्लोनिंग के लिए व्यापक रूप से प्रयुक्त पहला कृत्रिम प्लाज्मिड वाहक है।\npBR322 is a widely used reconstructed cloning vector for E. coli."
+    },
+    {
+      "id": "C12BIO-09-135",
+      "q": "पौधों में आनुवंशिक रूपांतरण हेतु प्रयुक्त 'Ti प्लाज्मिड' प्राकृतिक रूप से किस रोग का कारक था? / Naturally, Agrobacterium tumefaciens's Ti plasmid caused what in dicot plants?",
+      "options": [
+        "पाउडरी मिल्ड्यू / Powdery mildew",
+        "क्राउन गॉल ट्यूमर / Crown gall tumor",
+        "जड़ सड़न / Root rot",
+        "पत्तियों का झुलसा रोग / Leaf blight"
+      ],
+      "answer": 1,
+      "explanation": "संशोधन से पूर्व एग्रोबैक्टीरियम का Ti प्लाज्मिड T-DNA स्थानांतरित करके द्विबीजपत्री पादपों में ट्यूमर (क्राउन गॉल) उत्पन्न करता था।\nNaturally, the Ti plasmid transforms normal dicot plant cells into tumor (crown gall) cells."
+    },
+    {
+      "id": "C12BIO-09-136",
+      "q": "यदि एग्रोबैक्टीरियम के Ti प्लाज्मिड से रोगजनक जीन हटा दिए जाएँ तो उसका क्या उपयोग होता है? / Once the Ti plasmid is disarmed of its tumor-causing genes, what is it used for?",
+      "options": [
+        "कीटों को मारने के लिए सीधे छिड़काव / Direct spraying to kill insects",
+        "मिट्टी को अम्लीय बनाने के लिए / To acidify soil",
+        "अवायवीय बायोगैस उत्पादन में / In anaerobic biogas production",
+        "विभिन्न पादपों में वांछित जीन पहुँचाने के लिए वाहक के रूप में / As a cloning vector to deliver genes of interest to a variety of plants"
+      ],
+      "answer": 3,
+      "explanation": "रोगजनकता रहित (disarmed) Ti प्लाज्मिड अब विभिन्न द्विबीजपत्री पादपों में वांछित जीनों को पहुँचाने के लिए उपयोग किया जाता है।\nDisarmed Ti plasmid is used to deliver genes of our interest into a variety of plants."
+    },
+    {
+      "id": "C12BIO-09-137",
+      "q": "आनुवंशिक इंजीनियरिंग में 'आणविक क्लोनिंग' के अंतर्गत 'पुनर्योगज' (recombinant) और 'अपुनर्योगज' (non-recombinant) कॉलोनियों में अंतर करने की वैकल्पिक वर्णजन विधि किस एंजाइम पर आधारित है? / Which enzyme forms the basis of the alternative colour-based selectable marker system?",
+      "options": [
+        "DNA लाइगेज / DNA ligase",
+        "Taq पॉलीमरेज / Taq polymerase",
+        "β-गैलेक्टोसिडेज़ / β-galactosidase",
+        "सेल्यूलेज / Cellulase"
+      ],
+      "answer": 2,
+      "explanation": "β-गैलेक्टोसिडेज़ एंजाइम के कोडिंग अनुक्रम में पुनर्योगज DNA डालने पर निवेशी निष्क्रियता होती है और क्रोमोजेनिक सब्सट्रेट से नीला रंग नहीं बनता।\nInsertional inactivation of β-galactosidase differentiates recombinants (white) from non-recombinants (blue)."
+    },
+    {
+      "id": "C12BIO-09-138",
+      "q": "निवेशी निष्क्रियता में प्रयुक्त प्रतिजैविक प्रतिरोधी चिन्हक की तुलना में वर्णजन (chromogenic) विधि क्यों बेहतर मानी जाती है? / Why is the chromogenic colour screening method simpler than antibiotic replica plating?",
+      "options": [
+        "क्योंकि यह बिना सूक्ष्मजीव के होती है / Because it works without microbes",
+        "क्योंकि इसमें DNA की आवश्यकता नहीं होती / Because DNA is not needed",
+        "क्योंकि इसमें केवल 1 मिनट लगता है / Because it takes only 1 minute",
+        "क्योंकि इसमें दो अलग-अलग प्रतिजैविक प्लेटों पर एक साथ प्लेटिंग नहीं करनी पड़ती / Because it avoids simultaneous plating on two plates having different antibiotics"
+      ],
+      "answer": 3,
+      "explanation": "प्रतिजैविक प्रतिरोध द्वारा चयन हेतु दो अलग-अलग प्रतिजैविक प्लेटों पर साथ-साथ प्लेटिंग करना बोझिल होता है; वर्णजन विधि एक ही प्लेट में रंग से पहचान कराती है।\nSimultaneous plating on two different antibiotic plates is cumbersome; colour-based screening identifies recombinants on a single plate."
+    },
+    {
+      "id": "C12BIO-09-139",
+      "q": "जीवाणु कोशिका भित्ति तोड़ने वाले लाइसोजाइम एंजाइम का प्रयोग किस चरण में होता है? / At which stage of rDNA technology is lysozyme used?",
+      "options": [
+        "बायोरिएक्टर में हवा देने में / During bioreactor aeration",
+        "PCR के विस्तार चरण में / During PCR extension",
+        "डाउनस्ट्रीम प्रोसेसिंग में / During downstream processing",
+        "आनुवंशिक पदार्थ (DNA) के पृथक्करण के चरण में / During isolation of the genetic material (DNA)"
+      ],
+      "answer": 3,
+      "explanation": "DNA निकालने से पहले कोशिका झिल्ली व भित्ति को तोड़ने हेतु जीवाणुओं पर लाइसोजाइम का उपयोग होता है।\nLysozyme is used in the very first step—isolation of genetic material (DNA) from bacterial cells."
+    },
+    {
+      "id": "C12BIO-09-140",
+      "q": "शुद्ध DNA के पृथक्करण में प्रयुक्त विभिन्न बृहत् अणुओं में से किसे अवक्षेपित नहीं होने दिया जाता और एंजाइमों से हटाया जाता है? / During DNA isolation, which macromolecules are removed using specific enzymes before ethanol precipitation?",
+      "options": [
+        "RNA और प्रोटीन (हिस्टोन सहित) / RNA and proteins (including histones)",
+        "केवल ऑक्सीजन / Only oxygen",
+        "केवल जल / Only water",
+        "केवल एथेनॉल / Only ethanol"
+      ],
+      "answer": 0,
+      "explanation": "राइबोन्यूक्लिएज द्वारा RNA और प्रोटीएज द्वारा प्रोटीन (हिस्टोन) को हटाने के बाद ही शुद्ध DNA एथेनॉल से अवक्षेपित किया जाता है।\nRNA (by RNase) and proteins (by protease) are removed before precipitating purified DNA with chilled ethanol."
+    },
+    {
+      "id": "C12BIO-09-141",
+      "q": "प्रतिबंधन एंजाइमों द्वारा पाचन (digestion) की प्रगति की जाँच किस तकनीक से की जाती है? / How is the progression of a restriction enzyme digestion checked?",
+      "options": [
+        "माइक्रो-इंजेक्शन द्वारा / By micro-injection",
+        "एगारोज़ जेल वैद्युतकणसंचलन द्वारा / By agarose gel electrophoresis",
+        "बायोरिएक्टर द्वारा / By bioreactor",
+        "जीन गन द्वारा / By gene gun"
+      ],
+      "answer": 1,
+      "explanation": "प्रतिबंधन एंजाइम से DNA के पाचन की प्रगति जाँचने के लिए एगारोज़ जेल वैद्युतकणसंचलन का उपयोग किया जाता है।\nAgarose gel electrophoresis is employed to check the progression of a restriction enzyme digestion."
+    },
+    {
+      "id": "C12BIO-09-142",
+      "q": "यदि एक विजातीय DNA को pBR322 के BamHI स्थल पर जोड़ा जाए, तो रूपांतरित कोशिकाओं को पहले किस माध्यम पर उगाया जाता है? / When foreign DNA is inserted at BamHI (tetR) of pBR322, transformants are first grown on which antibiotic medium?",
+      "options": [
+        "पेनिसिलिन युक्त माध्यम पर / Penicillin-containing medium",
+        "टेट्रासाइक्लिन युक्त माध्यम पर / Tetracycline-containing medium",
+        "बिना किसी प्रतिजैविक के माध्यम पर / Only distilled water",
+        "एम्पीसिलीन युक्त माध्यम पर / Ampicillin-containing medium"
+      ],
+      "answer": 3,
+      "explanation": "पुनर्योगज कोशिकाओं में ampR जीन सक्रिय रहता है; अतः उन्हें पहले एम्पीसिलीन माध्यम पर उगाया जाता है और फिर टेट्रासाइक्लिन प्लेट पर स्थानांतरित कर पहचाना जाता है।\nRecombinants grow on ampicillin medium because ampR is intact, and fail to grow when transferred to tetracycline medium."
+    },
+    {
+      "id": "C12BIO-09-143",
+      "q": "उपर्युक्त BamHI प्रयोग में जो कॉलोनियाँ एम्पीसिलीन पर उगती हैं परंतु टेट्रासाइक्लिन पर नहीं उगतीं, वे क्या होती हैं? / In the BamHI insertional inactivation experiment, colonies that grow on ampicillin but NOT on tetracycline are?",
+      "options": [
+        "मृत कवक / Dead fungi",
+        "अपुनर्योगज (Non-recombinants) / Non-recombinants",
+        "अरूपांतरज (Non-transformants) / Non-transformants",
+        "पुनर्योगज (Recombinants) / Recombinants"
+      ],
+      "answer": 3,
+      "explanation": "BamHI पर विजातीय DNA जुड़ने से tetR निष्क्रिय हो जाता है, अतः पुनर्योगज एम्पीसिलीन पर उगते हैं परंतु टेट्रासाइक्लिन पर नहीं उगते।\nRecombinants grow on ampicillin-containing medium but not on tetracycline-containing medium."
+    },
+    {
+      "id": "C12BIO-09-144",
+      "q": "निम्नलिखित में से कौन सा उपकरण बायोरिएक्टर में तापमान और pH को नियंत्रित करता है? / Which components of a bioreactor ensure optimum conditions like pH and temperature?",
+      "options": [
+        "तापमान नियंत्रण और pH नियंत्रण तंत्र / Temperature control and pH control systems",
+        "केवल UV लैंप / Only UV lamp",
+        "केवल माइक्रो-इंजेक्टर / Only micro-injector",
+        "केवल एगारोज़ जेल ट्रे / Only agarose gel tray"
+      ],
+      "answer": 0,
+      "explanation": "बायोरिएक्टर में तापमान नियंत्रण तंत्र, pH नियंत्रण तंत्र, ऑक्सीजन आपूर्ति तंत्र और झाग नियंत्रण तंत्र लगे होते हैं।\nA bioreactor is equipped with temperature control, pH control, oxygen delivery and foam control systems."
+    },
+    {
+      "id": "C12BIO-09-145",
+      "q": "सामान्यतः क्लोनिंग वाहक के रूप में प्रयुक्त प्लाज्मिड कैसा DNA अणु होता है? / Structurally, a plasmid cloning vector is?",
+      "options": [
+        "रैखिक एकल-रज्जुकी RNA / Linear single-stranded RNA",
+        "प्रोटीन का गोला / Globular protein",
+        "लिपिड बुलबुला / Lipid vesicle",
+        "वृत्ताकार द्विरज्जुकी DNA / Circular double-stranded DNA"
+      ],
+      "answer": 3,
+      "explanation": "प्लाज्मिड जीवाणुओं में पाया जाने वाला स्वायत्त प्रतिकृति करने वाला वृत्ताकार द्विरज्जुकी DNA अणु है।\nA plasmid is a circular double-stranded extra-chromosomal DNA molecule."
+    },
+    {
+      "id": "C12BIO-09-146",
+      "q": "PCR मशीन में यदि गलती से सामान्य E. coli DNA पॉलीमरेज डाल दिया जाए तो क्या होगा? / What would happen if normal E. coli DNA polymerase were used in PCR instead of Taq polymerase?",
+      "options": [
+        "उच्च तापमान विकृतीकरण चरण में वह निष्क्रिय (विकृत) हो जाएगा / It would denature and lose activity during high-temperature denaturation",
+        "यह एगारोज़ जेल को पिघला देगा / It would melt the agarose gel",
+        "यह DNA को दोगुनी गति से बनाएगा / It would work twice as fast",
+        "यह चिपचिपे सिरे बनाएगा / It would produce sticky ends"
+      ],
+      "answer": 0,
+      "explanation": "सामान्य DNA पॉलीमरेज उच्च ताप सहन नहीं कर सकता और विकृतीकरण चरण में निष्क्रिय हो जाता है, इसीलिए तापस्थायी Taq पॉलीमरेज आवश्यक है।\nNormal DNA polymerase is denatured by the high temperatures required to separate DNA strands in PCR."
+    },
+    {
+      "id": "C12BIO-09-147",
+      "q": "बायो-प्रक्रम में 'रोगाणुमुक्त (sterile) वातावरण' बनाए रखना क्यों आवश्यक है? / Why is maintaining sterile ambience essential in bioprocess engineering?",
+      "options": [
+        "ताकि अन्य सभी प्रकार के कवक भी साथ उग सकें / So all random fungi also grow",
+        "ताकि तापमान शून्य रहे / So temperature stays zero",
+        "ताकि DNA नष्ट हो जाए / So DNA breaks down",
+        "केवल वांछित सूक्ष्मजीव/सुकेन्द्रकी कोशिका की वृद्धि हेतु ताकि अवांछित संदूषण न हो / To enable growth of only the desired microbe/eukaryotic cell without contamination"
+      ],
+      "answer": 3,
+      "explanation": "रोगाणुमुक्त वातावरण यह सुनिश्चित करता है कि केवल वांछित सूक्ष्मजीव या कोशिका ही बड़ी मात्रा में बढ़े और प्रतिजैविक, टीके या एंजाइम शुद्ध प्राप्त हों।\nSterile ambience prevents contamination and allows large-scale growth of only the desired microbe or cell."
+    },
+    {
+      "id": "C12BIO-09-148",
+      "q": "EFB द्वारा दी गई जैव प्रौद्योगिकी की परिभाषा किन दो पक्षों के एकीकरण पर बल देती है? / The EFB definition of biotechnology integrates which two sciences?",
+      "options": [
+        "केवल रसायन और धातु विज्ञान / Only metallurgy",
+        "केवल भूविज्ञान और गणित / Only geology and mathematics",
+        "केवल भौतिकी और खगोल विज्ञान / Only physics and astronomy",
+        "प्राकृतिक विज्ञान और जीवों/कोशिकाओं/आणविक अनुरूपों का एकीकरण / Natural science and organisms, cells, parts thereof, and molecular analogues"
+      ],
+      "answer": 3,
+      "explanation": "EFB के अनुसार जैव प्रौद्योगिकी उत्पादों और सेवाओं के लिए प्राकृतिक विज्ञान तथा जीवों, कोशिकाओं, उनके अंगों व आणविक अनुरूपों का एकीकरण है।\nEFB defines biotechnology as the integration of natural science and organisms, cells, parts thereof, and molecular analogues for products and services."
+    },
+    {
+      "id": "C12BIO-09-149",
+      "q": "प्रतिबंधन एंजाइम DNA के किस भाग का निरीक्षण करते हैं? / What does each restriction endonuclease inspect along the length of a DNA sequence?",
+      "options": [
+        "केवल 3' सिरा / Only the 3' end",
+        "केवल हिस्टोन प्रोटीन / Only histone proteins",
+        "विशिष्ट पहचान अनुक्रम (specific recognition sequence) को खोजने हेतु पूरी लंबाई / The length of a DNA sequence to find its specific recognition sequence",
+        "केवल 5' सिरा / Only the 5' end"
+      ],
+      "answer": 2,
+      "explanation": "प्रत्येक प्रतिबंधन एंडोन्यूक्लिएज DNA की लंबाई का निरीक्षण करता है और विशिष्ट पैलिंड्रोमिक अनुक्रम मिलने पर ही जुड़कर दोनों रज्जुकों को काटता है।\nEach restriction endonuclease inspects the length of DNA and binds once it finds its specific palindromic recognition sequence."
+    },
+    {
+      "id": "C12BIO-09-150",
+      "q": "एगारोज़ जेल से वांछित DNA बैंड को काटकर निकालने की प्रक्रिया क्या कहलाती है? / Cutting out the separated DNA bands from the agarose gel and extracting them is known as:",
+      "options": [
+        "संहति (स्पूलिंग) / Spooling",
+        "निष्क्रियण / Denaturation",
+        "क्षालन (एल्यूशन) / Elution",
+        "रूपान्तरण / Transformation"
+      ],
+      "answer": 2,
+      "explanation": "UV प्रकाश में एथिडियम ब्रोमाइड से अभिरंजित DNA बैंडों को देखकर जेल के टुकड़े से बाहर निकालने की प्रक्रिया को क्षालन (elution) कहते हैं।\nAfter visualisation under UV light, extracting the desired DNA band from the agarose gel piece is called elution."
+    },
+    {
+      "id": "C12BIO-09-151",
+      "q": "क्लोनिंग में प्रयुक्त प्लाज्मिड के लिए छोटा आकार क्यों लाभकारी है? / Why is a smaller size advantageous for a plasmid cloning vector?",
+      "options": [
+        "यह UV प्रकाश में अदृश्य होता है / It is invisible under UV",
+        "पृथक्करण और मेज़बान कोशिका में प्रवेश कराना आसान होता है / Easier isolation and introduction into host cells",
+        "यह कभी प्रतिकृति नहीं करता / It never replicates",
+        "इसे लाइगेज नहीं जोड़ सकता / Ligase cannot act on it"
+      ],
+      "answer": 1,
+      "explanation": "छोटे आकार के वाहक DNA को आसानी से पृथक किया जा सकता है और मेज़बान कोशिका में रूपांतरित करना सरल होता है।\nA smaller plasmid vector is easier to isolate, manipulate, and transform into host cells."
+    },
+    {
+      "id": "C12BIO-09-152",
+      "q": "थर्मस एक्वाटिकस जीवाणु से प्राप्त Taq DNA पॉलीमरेज़ की मुख्य विशेषता क्या है? / What is the key property of Taq DNA polymerase isolated from Thermus aquaticus?",
+      "options": [
+        "यह केवल 4°C पर कार्य करता है / It works only at 4°C",
+        "यह DNA को पैलिन्ड्रोम स्थलों पर काटता है / It cuts DNA at palindromic sites",
+        "यह RNA को DNA में बदलता है / It converts RNA into DNA",
+        "यह उच्च तापमान पर भी सक्रिय (ऊष्मा-स्थायी) रहता है / It remains active at high temperatures (thermostable)"
+      ],
+      "answer": 3,
+      "explanation": "Taq पॉलीमरेज़ ऊष्मा-स्थायी एंजाइम है, इसलिए PCR के उच्च-तापमान वाले निष्क्रियण चरण के बाद भी यह सक्रिय बना रहता है।\nTaq polymerase is thermostable, allowing it to remain active during the high-temperature denaturation step of PCR."
+    },
+    {
+      "id": "C12BIO-09-153",
+      "q": "अभिकथन (A): क्लोनिंग में केवल वही वाहक चुना जाता है जिसमें प्रतिकृति उद्भव (ori) हो। कारण (R): ori के बिना बाहरी DNA मेज़बान कोशिका में गुणन नहीं कर सकता। / Assertion (A): A cloning vector must possess an origin of replication (ori). Reason (R): Without ori, alien DNA cannot replicate in the host cell.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "ori वह स्थल है जहाँ से प्रतिकृति आरंभ होती है; इसके बिना बाहरी DNA परपोषी में अपनी प्रतियाँ नहीं बना सकता।\nReplication initiates at ori, so alien DNA linked to it can multiply in the host organism."
+    },
+    {
+      "id": "C12BIO-09-154",
+      "q": "अभिकथन (A): बायोरिएक्टर 100–1000 लीटर संवर्धन संसाधित कर सकते हैं। कारण (R): वे छोटे स्तर के घरेलू उपकरण हैं। / Assertion (A): Bioreactors can process 100–1000 litres of culture. Reason (R): They are small-scale domestic kitchen tools.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "बायोरिएक्टर 100–1000 लीटर क्षमता वाले बड़े औद्योगिक पात्र हैं, न कि छोटे घरेलू उपकरण।\nBioreactors are large industrial vessels (100–1000 L), not domestic kitchen tools."
+    }
+  ]
+}

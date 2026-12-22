@@ -1,0 +1,1855 @@
+{
+  "chapter": 11,
+  "chapterName": "जीव और समष्टियाँ / Organisms and Populations",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-11-001",
+      "q": "किसी विशिष्ट क्षेत्र में एक ही प्रजाति के जीवों का समूह जो आपस में प्रजनन कर सकते हैं और संसाधनों के लिए प्रतिस्पर्धा करते हैं, क्या कहलाता है? / A group of individuals of the same species living in a well-defined geographical area sharing or competing for similar resources is called?",
+      "options": [
+        "समुदाय (Community) / Community",
+        "समष्टि (Population) / Population",
+        "पारितंत्र (Ecosystem) / Ecosystem",
+        "जीवोम (Biome) / Biome"
+      ],
+      "answer": 1,
+      "explanation": "किसी निश्चित भौगोलिक क्षेत्र में समान संसाधनों का उपयोग व संभावित रूप से अंतःप्रजनन करने वाले एक ही जाति के जीवों के समूह को समष्टि (population) कहते हैं।\nA population is a group of individuals of the same species inhabiting a given area, competing for resources and potentially interbreeding."
+    },
+    {
+      "id": "C12BIO-11-002",
+      "q": "निम्नलिखित में से कौन सा लक्षण एक अकेले जीव में नहीं बल्कि केवल समष्टि (population) में पाया जाता है? / Which attribute is characteristic of a population and NOT of an individual organism?",
+      "options": [
+        "केवल शरीर का आकार / Only body size",
+        "केवल रंग / Only colour",
+        "जन्म दर और मृत्यु दर (Birth rate and death rate) / Birth rate and death rate",
+        "जन्म और मृत्यु (Birth and death) / Birth and death"
+      ],
+      "answer": 2,
+      "explanation": "एक व्यक्ति में जन्म और मृत्यु होते हैं, परंतु जन्म दर (birth rate), मृत्यु दर (death rate) और लिंग अनुपात (sex ratio) केवल समष्टि के गुण हैं।\nAn individual experiences birth and death, whereas birth rate, death rate and sex ratio are population attributes."
+    },
+    {
+      "id": "C12BIO-11-003",
+      "q": "यदि एक तालाब में पिछले वर्ष 20 कमल के पौधे थे और जनन द्वारा 8 नए पौधे जुड़ गए, तो जन्म दर (birth rate) क्या होगी? / If a pond had 20 lotus plants last year and 8 new plants were added through reproduction, what is the birth rate?",
+      "options": [
+        "4.0 संतति प्रति कमल प्रति वर्ष / 4.0 offspring per lotus per year",
+        "2.5 संतति प्रति कमल प्रति वर्ष / 2.5 offspring per lotus per year",
+        "0.4 संतति प्रति कमल प्रति वर्ष / 0.4 offspring per lotus per year",
+        "0.04 संतति प्रति कमल प्रति वर्ष / 0.04 offspring per lotus per year"
+      ],
+      "answer": 2,
+      "explanation": "जन्म दर = नए जीव / प्रारंभिक संख्या = 8 / 20 = 0.4 संतति प्रति कमल प्रति वर्ष।\nBirth rate = 8 / 20 = 0.4 offspring per lotus per year."
+    },
+    {
+      "id": "C12BIO-11-004",
+      "q": "यदि किसी प्रयोगशाला समष्टि में 40 फल मक्खियों (fruitflies) में से एक सप्ताह में 4 मक्खियाँ मर जाती हैं, तो मृत्यु दर क्या होगी? / If 4 individuals in a laboratory population of 40 fruitflies died during a week, what is the death rate?",
+      "options": [
+        "0.4 जीव प्रति फल मक्खी प्रति सप्ताह / 0.4 individuals per fruitfly per week",
+        "1.0 जीव प्रति फल मक्खी प्रति सप्ताह / 1.0 individuals per fruitfly per week",
+        "10 जीव प्रति फल मक्खी प्रति सप्ताह / 10 individuals per fruitfly per week",
+        "0.1 जीव प्रति फल मक्खी प्रति सप्ताह / 0.1 individuals per fruitfly per week"
+      ],
+      "answer": 3,
+      "explanation": "मृत्यु दर = मरे हुए जीव / प्रारंभिक संख्या = 4 / 40 = 0.1 जीव प्रति फल मक्खी प्रति सप्ताह।\nDeath rate = 4 / 40 = 0.1 individuals per fruitfly per week."
+    },
+    {
+      "id": "C12BIO-11-005",
+      "q": "आयु पिरामिड (age pyramid) का आधार यदि चौड़ा और शीर्ष संकरा हो, तो वह किस प्रकार की समष्टि को दर्शाता है? / An age pyramid with a broad base and narrow top represents which type of population?",
+      "options": [
+        "घटती हुई (Declining) समष्टि / Declining population",
+        "स्थिर (Stable) समष्टि / Stable population",
+        "विलुप्त समष्टि / Extinct population",
+        "बढ़ती हुई (Expanding) समष्टि / Expanding population"
+      ],
+      "answer": 3,
+      "explanation": "त्रिकोणीय आकार का आयु पिरामिड जिसमें प्रजनन-पूर्व (pre-reproductive) व्यक्तियों की संख्या सर्वाधिक होती है, बढ़ती हुई (expanding) समष्टि दर्शाता है।\nA broad-based triangular age pyramid indicates an expanding population."
+    },
+    {
+      "id": "C12BIO-11-006",
+      "q": "घंटी के आकार (bell-shaped) का आयु पिरामिड किस प्रकार की समष्टि स्थिति को दर्शाता है? / A bell-shaped age pyramid represents which population status?",
+      "options": [
+        "घटती हुई (Declining) समष्टि / Declining population",
+        "स्थिर (Stable) समष्टि / Stable population",
+        "विस्फोटक समष्टि / Explosive population",
+        "बढ़ती हुई (Expanding) समष्टि / Expanding population"
+      ],
+      "answer": 1,
+      "explanation": "घंटी के आकार के आयु पिरामिड में प्रजनन-पूर्व और प्रजनन आयु वर्ग लगभग समान होते हैं, जो स्थिर (stable) समष्टि का संकेत है।\nA bell-shaped age pyramid indicates a stable population."
+    },
+    {
+      "id": "C12BIO-11-007",
+      "q": "कलश के आकार (urn-shaped) का आयु पिरामिड किस प्रकार की समष्टि को प्रदर्शित करता है? / An urn-shaped age pyramid depicts which type of population?",
+      "options": [
+        "असीमित समष्टि / Unlimited population",
+        "घटती हुई (Declining) समष्टि / Declining population",
+        "स्थिर (Stable) समष्टि / Stable population",
+        "बढ़ती हुई (Expanding) समष्टि / Expanding population"
+      ],
+      "answer": 1,
+      "explanation": "कलश के आकार (urn-shaped) के आयु पिरामिड में प्रजनन-पूर्व व्यक्तियों की संख्या प्रजनन वर्ग से कम होती है, जो घटती हुई समष्टि को दर्शाता है।\nAn urn-shaped age pyramid represents a declining population."
+    },
+    {
+      "id": "C12BIO-11-008",
+      "q": "एक विशाल बरगद के वृक्ष और उसके नीचे 200 पार्थेनियम पौधों की समष्टि घनत्व की तुलना करने हेतु कौन सा माप अधिक अर्थपूर्ण है? / For comparing 1 huge banyan tree with 200 Parthenium plants, which measure of population size is more meaningful?",
+      "options": [
+        "केवल व्यक्तियों की संख्या / Only total number of individuals",
+        "केवल मृत्यु दर / Only death rate",
+        "केवल लिंग अनुपात / Only sex ratio",
+        "प्रतिशत आवरण या जैवभार (Per cent cover or biomass) / Per cent cover or biomass"
+      ],
+      "answer": 3,
+      "explanation": "विशाल आकार वाले जीवों की तुलना के लिए संख्या के स्थान पर प्रतिशत आवरण (per cent cover) या जैवभार (biomass) अधिक उपयुक्त माप होता है।\nPer cent cover or biomass is a more meaningful measure of population size than pure numbers in such cases."
+    },
+    {
+      "id": "C12BIO-11-009",
+      "q": "हमारे राष्ट्रीय उद्यानों और टाइगर रिजर्व में बाघों की गणना अक्सर किस अप्रत्यक्ष विधि से की जाती है? / Tiger census in national parks and tiger reserves is often based on?",
+      "options": [
+        "केवल दाँतों की गिनती / Counting teeth",
+        "पग चिन्ह (pug marks) और मल गुटिकाएँ (fecal pellets) / Pug marks and fecal pellets",
+        "केवल दहाड़ की आवृत्ति / Frequency of roars",
+        "केवल भार तौलना / Weighing every tiger"
+      ],
+      "answer": 1,
+      "explanation": "बाघों की संख्या की गणना प्रायः उनके पग चिन्हों (pug marks) और मल गुटिकाओं (fecal pellets) पर आधारित होती है।\nThe tiger census in our national parks and tiger reserves is often based on pug marks and fecal pellets."
+    },
+    {
+      "id": "C12BIO-11-010",
+      "q": "निम्नलिखित में से कौन सी दो प्रक्रियाएँ समष्टि घनत्व (N) को बढ़ाती हैं? / Which two processes contribute to an increase in population density (N)?",
+      "options": [
+        "जन्म दर (Natality) और आप्रवासन (Immigration) / Natality and immigration",
+        "आप्रवासन और उत्प्रवासन / Immigration and emigration",
+        "मृत्यु दर (Mortality) और उत्प्रवासन (Emigration) / Mortality and emigration",
+        "जन्म दर और मृत्यु दर / Natality and mortality"
+      ],
+      "answer": 0,
+      "explanation": "जन्म दर (B) और आप्रवासन (I) से समष्टि में नए जीव जुड़ते हैं, जिससे समष्टि घनत्व बढ़ता है।\nNatality (B) and immigration (I) increase population density."
+    },
+    {
+      "id": "C12BIO-11-011",
+      "q": "निम्नलिखित में से कौन सी दो प्रक्रियाएँ समष्टि घनत्व (N) को घटाती हैं? / Which two processes contribute to a decrease in population density (N)?",
+      "options": [
+        "मृत्यु दर (Mortality) और उत्प्रवासन (Emigration) / Mortality and emigration",
+        "जन्म दर और आप्रवासन / Natality and immigration",
+        "जन्म दर और उत्प्रवासन / Natality and emigration",
+        "आप्रवासन और मृत्यु दर / Immigration and mortality"
+      ],
+      "answer": 0,
+      "explanation": "मृत्यु दर (D) और उत्प्रवासन (E) से समष्टि से जीव कम होते हैं, जिससे समष्टि घनत्व घटता है।\nMortality (D) and emigration (E) decrease population density."
+    },
+    {
+      "id": "C12BIO-11-012",
+      "q": "समय t + 1 पर समष्टि घनत्व ज्ञात करने का सही समीकरण कौन सा है? / Which equation correctly gives population density at time t + 1?",
+      "options": [
+        "N_{t+1} = N_t - [(B + I) + (D + E)] / N_{t+1} = N_t - [(B + I) + (D + E)]",
+        "N_{t+1} = N_t + [(B + I) - (D + E)] / N_{t+1} = N_t + [(B + I) - (D + E)]",
+        "N_{t+1} = N_t + [(B + D) - (I + E)] / N_{t+1} = N_t + [(B + D) - (I + E)]",
+        "N_{t+1} = N_t × [(B + I) ÷ (D + E)] / N_{t+1} = N_t × [(B + I) ÷ (D + E)]"
+      ],
+      "answer": 1,
+      "explanation": "समष्टि घनत्व का सूत्र है: N_{t+1} = N_t + [(B + I) - (D + E)], जहाँ B=जन्म दर, I=आप्रवासन, D=मृत्यु दर और E=उत्प्रवासन है।\nThe correct population density equation is N_{t+1} = N_t + [(B + I) - (D + E)]."
+    },
+    {
+      "id": "C12BIO-11-013",
+      "q": "जब किसी आवास में संसाधन असीमित हों, तो समष्टि किस प्रकार की वृद्धि दर्शाती है? / When resources in a habitat are unlimited, what type of growth does a population show?",
+      "options": [
+        "शून्य वृद्धि / Zero growth",
+        "लॉजिस्टिक वृद्धि (Logistic growth) / Logistic growth",
+        "चरघातांकी या ज्यामितीय वृद्धि (Exponential growth) / Exponential or geometric growth",
+        "ऋणात्मक वृद्धि / Negative growth"
+      ],
+      "answer": 2,
+      "explanation": "असीमित संसाधनों (भोजन और स्थान) की स्थिति में प्रत्येक प्रजाति चरघातांकी (exponential/J-shaped) वृद्धि दर्शाती है।\nWhen resources are unlimited, each species realises its full innate potential and grows exponentially."
+    },
+    {
+      "id": "C12BIO-11-014",
+      "q": "चरघातांकी वृद्धि (exponential growth) का अवकल समीकरण क्या है? / What is the differential equation for exponential population growth?",
+      "options": [
+        "dN/dt = r + N / dN/dt = r + N",
+        "dN/dt = rN / dN/dt = rN",
+        "dN/dt = rN((K-N)/K) / dN/dt = rN((K-N)/K)",
+        "dN/dt = K/N / dN/dt = K/N"
+      ],
+      "answer": 1,
+      "explanation": "चरघातांकी वृद्धि का समीकरण dN/dt = (b - d)N = rN है, जहाँ r प्राकृतिक वृद्धि की अंतर्निहित दर है।\nThe exponential growth equation is dN/dt = rN."
+    },
+    {
+      "id": "C12BIO-11-015",
+      "q": "चरघातांकी वृद्धि समीकरण N_t = N_0 e^{rt} में 'r' किसे दर्शाता है? / In the exponential growth equation N_t = N_0 e^{rt}, what does 'r' represent?",
+      "options": [
+        "पोषण क्षमता (Carrying capacity) / Carrying capacity",
+        "प्राकृतिक वृद्धि की अंतर्निहित दर (Intrinsic rate of natural increase) / Intrinsic rate of natural increase",
+        "प्राकृतिक लघुगणक आधार / Base of natural logarithm",
+        "प्रारंभिक घनत्व / Initial density"
+      ],
+      "answer": 1,
+      "explanation": "'r' प्राकृतिक वृद्धि की अंतर्निहित दर (intrinsic rate of natural increase) है जो जैविक व अजैविक कारकों के प्रभाव को दर्शाती है।\n'r' is the intrinsic rate of natural increase."
+    },
+    {
+      "id": "C12BIO-11-016",
+      "q": "नॉर्वे चूहे (Norway rat) के लिए 'r' का मान लगभग कितना होता है? / What is the approximate value of 'r' for the Norway rat?",
+      "options": [
+        "0.12 / 0.12",
+        "0.015 / 0.015",
+        "1.5 / 1.5",
+        "0.0205 / 0.0205"
+      ],
+      "answer": 1,
+      "explanation": "NCERT के अनुसार नॉर्वे चूहे के लिए r का मान 0.015 है, आटे के भृंग के लिए 0.12 और 1981 में भारत की मानव समष्टि के लिए 0.0205 था।\nFor the Norway rat, r is 0.015."
+    },
+    {
+      "id": "C12BIO-11-017",
+      "q": "आटे के भृंग (flour beetle) के लिए प्राकृतिक वृद्धि की अंतर्निहित दर (r) का मान कितना है? / What is the 'r' value for the flour beetle?",
+      "options": [
+        "0.0205 / 0.0205",
+        "0.50 / 0.50",
+        "0.015 / 0.015",
+        "0.12 / 0.12"
+      ],
+      "answer": 3,
+      "explanation": "आटे के भृंग (flour beetle) के लिए r = 0.12 होता है।\nFor the flour beetle, r is 0.12."
+    },
+    {
+      "id": "C12BIO-11-018",
+      "q": "1981 में भारत की मानव समष्टि के लिए 'r' का मान कितना दर्ज किया गया था? / What was the 'r' value for the human population in India in 1981?",
+      "options": [
+        "0.12 / 0.12",
+        "0.0205 / 0.0205",
+        "2.05 / 2.05",
+        "0.015 / 0.015"
+      ],
+      "answer": 1,
+      "explanation": "1981 में भारत में मानव समष्टि के लिए r का मान 0.0205 था।\nIn 1981, the r value for human population in India was 0.0205."
+    },
+    {
+      "id": "C12BIO-11-019",
+      "q": "चरघातांकी वृद्धि वक्र (exponential growth curve) का आकार कैसा होता है? / What is the shape of an exponential growth curve when N is plotted against time t?",
+      "options": [
+        "S-आकार या सिग्मॉइड (Sigmoid) / S-shaped (sigmoid)",
+        "J-आकार (J-shaped) / J-shaped",
+        "कलश-आकार (Urn-shaped) / Urn-shaped",
+        "घंटी-आकार (Bell-shaped) / Bell-shaped"
+      ],
+      "answer": 1,
+      "explanation": "असीमित संसाधनों में समय के साथ समष्टि घनत्व का ग्राफ J-आकार (J-shaped) का वक्र बनाता है।\nWhen resources are unlimited, plotting N against time gives a J-shaped curve."
+    },
+    {
+      "id": "C12BIO-11-020",
+      "q": "सीमित संसाधनों वाली प्रकृति में वर्हुल्स्ट-पर्ल लॉजिस्टिक वृद्धि (Verhulst-Pearl Logistic Growth) का समीकरण क्या है? / What is the Verhulst-Pearl Logistic Growth equation?",
+      "options": [
+        "dN/dt = rN / dN/dt = rN",
+        "dN/dt = K - N / dN/dt = K - N",
+        "N_t = N_0 e^{rt} / N_t = N_0 e^{rt}",
+        "dN/dt = rN((K - N)/K) / dN/dt = rN((K - N)/K)"
+      ],
+      "answer": 3,
+      "explanation": "वर्हुल्स्ट-पर्ल लॉजिस्टिक वृद्धि का समीकरण dN/dt = rN((K - N)/K) है, जहाँ K पर्यावरण की पोषण क्षमता (carrying capacity) है।\nThe Verhulst-Pearl Logistic Growth equation is dN/dt = rN((K - N)/K)."
+    },
+    {
+      "id": "C12BIO-11-021",
+      "q": "लॉजिस्टिक वृद्धि मॉडल में 'K' किसे दर्शाता है? / What does 'K' represent in the logistic growth model?",
+      "options": [
+        "पर्यावरण की पोषण क्षमता (Carrying capacity) / Carrying capacity",
+        "प्रजनन क्षमता / Fertility rate",
+        "वृद्धि की प्रारंभिक दर / Initial growth rate",
+        "मृत्यु दर / Death rate"
+      ],
+      "answer": 0,
+      "explanation": "K किसी आवास की वह अधिकतम संभावित संख्या (पोषण क्षमता / carrying capacity) है जिसका वह आवास पोषण कर सकता है।\nK denotes nature's carrying capacity—the maximum possible population size a habitat can support."
+    },
+    {
+      "id": "C12BIO-11-022",
+      "q": "लॉजिस्टिक वृद्धि वक्र का आकार कैसा होता है? / What is the shape of the logistic growth curve?",
+      "options": [
+        "J-आकार (J-shaped) / J-shaped",
+        "सीधी रेखा / Straight horizontal line",
+        "उल्टा V आकार / Inverted V-shape",
+        "सिग्मॉइड या S-आकार (Sigmoid) / Sigmoid (S-shaped)"
+      ],
+      "answer": 3,
+      "explanation": "संसाधन सीमित होने पर समष्टि पहले लैग, फिर त्वरण, फिर मंदन और अंत में अनंतस्पर्शी (asymptote) दर्शाती है जिससे S-आकार (सिग्मॉइड) वक्र बनता है।\nLogistic growth produces a sigmoid (S-shaped) curve."
+    },
+    {
+      "id": "C12BIO-11-023",
+      "q": "लॉजिस्टिक वृद्धि में समष्टि घनत्व जब पोषण क्षमता (K) के बराबर पहुँच जाता है, तो किस प्रावस्था तक पहुँचता है? / When N reaches carrying capacity (K) in logistic growth, the curve reaches?",
+      "options": [
+        "लैग प्रावस्था (Lag phase) / Lag phase",
+        "अनंतस्पर्शी प्रावस्था (Asymptote) / Asymptote",
+        "विलुप्ति प्रावस्था (Extinction phase) / Extinction phase",
+        "त्वरण प्रावस्था (Acceleration phase) / Acceleration phase"
+      ],
+      "answer": 1,
+      "explanation": "जब N = K हो जाता है तो (K-N)/K = 0 हो जाता है और वृद्धि रुक कर अनंतस्पर्शी (asymptote) प्रावस्था में पहुँच जाती है।\nWhen population density reaches carrying capacity, the curve reaches an asymptote."
+    },
+    {
+      "id": "C12BIO-11-024",
+      "q": "प्रकृति के संसाधन सीमित होने के कारण कौन सा वृद्धि मॉडल अधिक यथार्थवादी (realistic) माना जाता है? / Since resources for most animal populations are finite, which growth model is considered more realistic?",
+      "options": [
+        "चरघातांकी वृद्धि मॉडल / Exponential growth model",
+        "लॉजिस्टिक वृद्धि मॉडल (Logistic growth model) / Logistic growth model",
+        "असीमित J-वक्र मॉडल / Unlimited J-curve model",
+        "ज्यामितीय विस्फोट मॉडल / Geometric explosion model"
+      ],
+      "answer": 1,
+      "explanation": "संसाधन सीमित होने के कारण लॉजिस्टिक वृद्धि मॉडल प्रकृति में अधिक यथार्थवादी माना जाता है।\nThe logistic growth model is considered a more realistic one in nature."
+    },
+    {
+      "id": "C12BIO-11-025",
+      "q": "निम्नलिखित में से कौन से जीव अपने जीवनकाल में केवल एक बार प्रजनन करते हैं? / Which organisms breed only once in their lifetime?",
+      "options": [
+        "मनुष्य और कुत्ता / Humans and dogs",
+        "हाथी और शेर / Elephants and lions",
+        "अधिकांश पक्षी और स्तनधारी / Most birds and mammals",
+        "प्रशांत सामन मछली और बांस / Pacific salmon fish and bamboo"
+      ],
+      "answer": 3,
+      "explanation": "प्रशांत सामन मछली और बांस अपने जीवनकाल में केवल एक ही बार प्रजनन करते हैं।\nPacific salmon fish and bamboo breed only once in their lifetime."
+    },
+    {
+      "id": "C12BIO-11-026",
+      "q": "निम्नलिखित में से कौन से जीव बड़ी संख्या में छोटे आकार की संतति उत्पन्न करते हैं? / Which organisms produce a large number of small-sized offspring?",
+      "options": [
+        "सीप (ऑयस्टर) और पेलेजिक मछलियाँ / Oysters and pelagic fishes",
+        "मनुष्य और हाथी / Humans and elephants",
+        "गाय और घोड़े / Cows and horses",
+        "पक्षी और स्तनधारी / Birds and mammals"
+      ],
+      "answer": 0,
+      "explanation": "सीप (oysters) और पेलेजिक मछलियाँ बड़ी संख्या में छोटे आकार की संतति उत्पन्न करती हैं, जबकि पक्षी व स्तनधारी कम संख्या में बड़े आकार की संतति पैदा करते हैं।\nOysters and pelagic fishes produce a large number of small-sized offspring."
+    },
+    {
+      "id": "C12BIO-11-027",
+      "q": "सहोपकारिता (Mutualism) में दोनों अंतःक्रिया करने वाली जातियों को क्या प्रभाव होता है? / What is the sign representation for mutualism?",
+      "options": [
+        "-, - / -, -",
+        "+, + / +, +",
+        "+, - / +, -",
+        "+, 0 / +, 0"
+      ],
+      "answer": 1,
+      "explanation": "सहोपकारिता (+, +) में दोनों जातियों को लाभ होता है।\nIn mutualism (+, +), both interacting species benefit."
+    },
+    {
+      "id": "C12BIO-11-028",
+      "q": "परभक्षण (Predation) और परजीविता (Parasitism) में अंतःक्रिया का सही चिन्ह प्रतिनिधित्व क्या है? / What is the sign representation for both predation and parasitism?",
+      "options": [
+        "-, - / -, -",
+        "+, 0 / +, 0",
+        "+, + / +, +",
+        "+, - / +, -"
+      ],
+      "answer": 3,
+      "explanation": "परभक्षण और परजीविता दोनों में एक जाति को लाभ (+) और दूसरी को हानि (-) होती है।\nIn both predation and parasitism, one species benefits (+) and the other is harmed (-)."
+    },
+    {
+      "id": "C12BIO-11-029",
+      "q": "स्पर्धा (Competition) में दोनों जातियों पर क्या प्रभाव पड़ता है? / What is the sign representation for competition?",
+      "options": [
+        "+, + / +, +",
+        "-, - / -, -",
+        "-, 0 / -, 0",
+        "+, - / +, -"
+      ],
+      "answer": 1,
+      "explanation": "स्पर्धा में दोनों प्रतिस्पर्धी जातियों को हानि (-, -) होती है।\nIn competition (-, -), both interacting species suffer detriment."
+    },
+    {
+      "id": "C12BIO-11-030",
+      "q": "सहभोजिता (Commensalism) में दोनों जातियों पर क्या प्रभाव पड़ता है? / What is the sign representation for commensalism?",
+      "options": [
+        "+, 0 / +, 0",
+        "-, 0 / -, 0",
+        "+, - / +, -",
+        "-, - / -, -"
+      ],
+      "answer": 0,
+      "explanation": "सहभोजिता में एक जाति को लाभ (+) होता है और दूसरी को न लाभ होता है न हानि (0)।\nIn commensalism (+, 0), one species benefits and the other is neither benefited nor harmed."
+    },
+    {
+      "id": "C12BIO-11-031",
+      "q": "अंतरजातीय परजीविता या असहभोजिता (Amensalism) का सही चिन्ह प्रतिनिधित्व क्या है? / What is the sign representation for amensalism?",
+      "options": [
+        "-, - / -, -",
+        "+, 0 / +, 0",
+        "+, - / +, -",
+        "-, 0 / -, 0"
+      ],
+      "answer": 3,
+      "explanation": "असहभोजिता (amensalism) में एक जाति को हानि (-) होती है जबकि दूसरी अप्रभावित (0) रहती है।\nIn amensalism (-, 0), one species is harmed while the other remains unaffected."
+    },
+    {
+      "id": "C12BIO-11-032",
+      "q": "1920 के दशक के प्रारंभ में ऑस्ट्रेलिया में तेजी से फैली नागफनी (prickly pear cactus) को किसके द्वारा नियंत्रित किया गया था? / How was the invasive prickly pear cactus brought under control in Australia in the 1920s?",
+      "options": [
+        "जंगल जलाकर / By burning forests",
+        "कैक्टस खाने वाले शलभ (moth) परभक्षी को लाकर / By introducing a cactus-feeding moth predator",
+        "केवल रासायनिक छिड़काव से / Only by chemical spraying",
+        "बाढ़ लाकर / By flooding the desert"
+      ],
+      "answer": 1,
+      "explanation": "ऑस्ट्रेलिया में फैली आक्रामक नागफनी को उसके प्राकृतिक आवास से कैक्टस खाने वाले शलभ (moth) परभक्षी को लाकर नियंत्रित किया गया।\nThe prickly pear cactus was controlled by introducing a cactus-feeding predator (a moth) from its natural habitat."
+    },
+    {
+      "id": "C12BIO-11-033",
+      "q": "अमेरिकी प्रशांत तट के चट्टानी अंतःज्वारीय समुदायों से किस महत्वपूर्ण परभक्षी को हटाने पर 10 से अधिक अकशेरुकी जातियाँ एक वर्ष के भीतर विलुप्त हो गईं? / Removing which key predator from the rocky intertidal communities of the American Pacific Coast caused extinction of over 10 invertebrate species within a year?",
+      "options": [
+        "बैलेनस बार्नेकल / Balanus barnacle",
+        "सी-एनीमोन / Sea anemone",
+        "पाइसेस्टर तारामीन (Pisaster starfish) / Pisaster starfish",
+        "क्लाउन फिश / Clown fish"
+      ],
+      "answer": 2,
+      "explanation": "प्रयोग में जब पाइसेस्टर (Pisaster) तारामीन को हटाया गया, तो अंतर्जातीय स्पर्धा के कारण 10 से अधिक अकशेरुकी जातियाँ एक वर्ष में विलुप्त हो गईं।\nRemoving the starfish Pisaster led to extinction of more than 10 invertebrate species within a year due to interspecific competition."
+    },
+    {
+      "id": "C12BIO-11-034",
+      "q": "मोनार्क तितली (Monarch butterfly) पक्षियों के लिए अत्यंत अरुचिकर (distasteful) क्यों होती है? / Why is the Monarch butterfly highly distasteful to its bird predators?",
+      "options": [
+        "अपनी तेज गति के कारण / Because of high speed",
+        "अपने चमकदार रंग के कारण / Because of bright colour only",
+        "कैटरपिलर अवस्था में विषैली खरपतवार खाने से शरीर में विशेष रसायन संचित होने के कारण / Because of a special chemical acquired by feeding on a poisonous weed during caterpillar stage",
+        "अपने तेज दाँतों के कारण / Because of sharp teeth"
+      ],
+      "answer": 2,
+      "explanation": "मोनार्क तितली अपने कैटरपिलर चरण में एक विषैली खरपतवार पर भोजन करके अपने शरीर में विशेष रसायन अर्जित करती है जो इसे पक्षियों के लिए अरुचिकर बनाता है।\nThe Monarch butterfly acquires a special chemical during its caterpillar stage by feeding on a poisonous weed."
+    },
+    {
+      "id": "C12BIO-11-035",
+      "q": "मवेशी और बकरियाँ कैलोट्रोपिस (मदार / Calotropis) के पौधे को कभी क्यों नहीं चरते? / Why do cattle and goats never browse on Calotropis weeds?",
+      "options": [
+        "क्योंकि इसमें पत्तियाँ नहीं होतीं / Because it has no leaves",
+        "क्योंकि यह पत्थर जैसा कठोर है / Because it is hard as stone",
+        "क्योंकि यह अत्यधिक विषैला हृदयी ग्लाइकोसाइड (cardiac glycoside) उत्पन्न करता है / Because it produces highly poisonous cardiac glycosides",
+        "क्योंकि यह पानी के नीचे उगता है / Because it grows underwater"
+      ],
+      "answer": 2,
+      "explanation": "कैलोट्रोपिस पौधा अत्यधिक विषैले हृदयी ग्लाइकोसाइड (cardiac glycosides) उत्पन्न करता है, इसलिए मवेशी व बकरियाँ इसे नहीं खाते।\nCalotropis produces highly poisonous cardiac glycosides, deterring cattle and goats."
+    },
+    {
+      "id": "C12BIO-11-036",
+      "q": "निम्नलिखित में से कौन से रसायन पौधों द्वारा चरने वालों (grazers) से सुरक्षा हेतु उत्पन्न किए जाते हैं? / Which chemicals are produced by plants as defenses against grazers and browsers?",
+      "options": [
+        "इंसुलिन और ग्लूकागन / Insulin and glucagon",
+        "हीमोग्लोबिन और मायोग्लोबिन / Haemoglobin and myoglobin",
+        "निकोटीन, कैफीन, कुनैन, स्ट्राइकनिन और अफीम / Nicotine, caffeine, quinine, strychnine and opium",
+        "ऑक्सिन और साइटोकाइनिन / Auxin and cytokinin"
+      ],
+      "answer": 2,
+      "explanation": "निकोटीन, कैफीन, कुनैन, स्ट्राइकनिन और अफीम जैसे रासायनिक पदार्थ पौधों द्वारा स्वयं की रक्षा हेतु उत्पन्न किए जाते हैं।\nChemicals like nicotine, caffeine, quinine, strychnine and opium are plant defenses against grazers and browsers."
+    },
+    {
+      "id": "C12BIO-11-037",
+      "q": "गैलापागोस द्वीप पर बकरियों के आने के एक दशक के भीतर कौन सा जीव अपनी अधिक चरने की क्षमता के कारण विलुप्त हो गया? / Which species became extinct in Galapagos Islands within a decade after goats were introduced?",
+      "options": [
+        "पाइसेस्टर तारामीन / Pisaster starfish",
+        "मोनार्क तितली / Monarch butterfly",
+        "कैलोट्रोपिस पौधा / Calotropis weed",
+        "एबिंग्डन कछुआ (Abingdon tortoise) / Abingdon tortoise"
+      ],
+      "answer": 3,
+      "explanation": "बकरियों की अधिक चरने की दक्षता के कारण एबिंग्डन कछुआ गैलापागोस द्वीप पर एक दशक के भीतर विलुप्त हो गया।\nThe Abingdon tortoise in Galapagos Islands became extinct within a decade after goats were introduced due to their greater browsing efficiency."
+    },
+    {
+      "id": "C12BIO-11-038",
+      "q": "स्कॉटलैंड के चट्टानी समुद्री तट पर बड़े बार्नेकल बैलेनस (Balanus) और छोटे कैथेमालस (Chathamalus) पर किसने स्पर्धात्मक विमोचन (competitive release) दर्शाया? / Who demonstrated competitive release between Balanus and Chathamalus barnacles on the rocky sea coasts of Scotland?",
+      "options": [
+        "कॉनल (Connell) / Connell",
+        "डार्विन (Darwin) / Darwin",
+        "गॉज़ (Gause) / Gause",
+        "मैकआर्थर (MacArthur) / MacArthur"
+      ],
+      "answer": 0,
+      "explanation": "कॉनल के क्षेत्रीय प्रयोगों ने दर्शाया कि बड़े और श्रेष्ठ प्रतियोगी बैलेनस बार्नेकल की उपस्थिति में छोटा कैथेमालस वहाँ से निष्कासित हो जाता है।\nConnell's elegant field experiments showed competitive release between Balanus and Chathamalus."
+    },
+    {
+      "id": "C12BIO-11-039",
+      "q": "समान संसाधनों के लिए स्पर्धा करने वाली दो निकट संबंधी जातियाँ अनिश्चित काल तक एक साथ नहीं रह सकतीं—यह सिद्धांत किसका है? / Who stated that two closely related species competing for the same resources cannot co-exist indefinitely?",
+      "options": [
+        "मैकआर्थर का संसाधन विभाजन / MacArthur's resource partitioning",
+        "गॉज़ का स्पर्धात्मक अपवर्जन सिद्धांत (Gause's Competitive Exclusion Principle) / Gause's Competitive Exclusion Principle",
+        "कॉनल का प्रयोग / Connell's experiment",
+        "मेंडल का पृथक्करण नियम / Mendel's law of segregation"
+      ],
+      "answer": 1,
+      "explanation": "गॉज़ के स्पर्धात्मक अपवर्जन सिद्धांत के अनुसार सीमित संसाधनों के लिए समान प्रतिस्पर्धा करने वाली दो निकट संबंधी जातियाँ अनिश्चित काल तक सह-अस्तित्व नहीं रख सकतीं।\nGause's Competitive Exclusion Principle states that two closely related species competing for the same limiting resources cannot co-exist indefinitely."
+    },
+    {
+      "id": "C12BIO-11-040",
+      "q": "मैकआर्थर (MacArthur) ने एक ही वृक्ष पर रहने वाली 5 निकट संबंधी वार्बलर (warbler) पक्षी जातियों में सह-अस्तित्व कैसे सिद्ध किया? / How did MacArthur show five closely related species of warblers co-existing on the same tree?",
+      "options": [
+        "भोजन खोजने की गतिविधियों में व्यावहारिक अंतर (संसाधन विभाजन) द्वारा / By behavioural differences in foraging activities (resource partitioning)",
+        "भोजन छोड़ देने से / By stopping feeding",
+        "एक दूसरे को मारकर / By killing each other",
+        "अलग-अलग महाद्वीपों पर जाकर / By moving to different continents"
+      ],
+      "answer": 0,
+      "explanation": "मैकआर्थर ने दर्शाया कि 5 निकट संबंधी वार्बलर जातियाँ भोजन खोजने की गतिविधियों में व्यावहारिक अंतर (resource partitioning) के कारण स्पर्धा से बचती हैं।\nMacArthur showed co-existence via resource partitioning—behavioural differences in their foraging activities."
+    },
+    {
+      "id": "C12BIO-11-041",
+      "q": "अंडपरजीविता (Brood parasitism) का सर्वोत्तम उदाहरण कौन सा है? / Which is the classic example of brood parasitism?",
+      "options": [
+        "मलेरिया परजीवी का मच्छर में रहना / Plasmodium in mosquito",
+        "अमरबेल का झाड़ी पर लिपटना / Cuscuta growing on hedge plants",
+        "कोयल (cuckoo) का कौए (crow) के घोंसले में अंडे देना / Cuckoo (koel) laying its eggs in the nest of its host (crow)",
+        "आम की डाल पर आर्किड / Orchid growing on a mango branch"
+      ],
+      "answer": 2,
+      "explanation": "वसंत से ग्रीष्म ऋतु के दौरान कोयल अपने अंडे कौए के घोंसले में देती है ताकि कौआ उन्हें अपना समझकर सेए; यह अंडपरजीविता है।\nThe cuckoo lays its eggs in the crow's nest and lets the host incubate them—a classic example of brood parasitism."
+    },
+    {
+      "id": "C12BIO-11-042",
+      "q": "हेज (बाड़) के पौधों पर पाया जाने वाला पर्णहरित-रहित परजीवी पादप कौन सा है? / Which parasitic plant grows on hedge plants and has lost its chlorophyll and leaves?",
+      "options": [
+        "कैलोट्रोपिस / Calotropis",
+        "आर्किड (Orchid) / Orchid",
+        "पार्थेनियम / Parthenium",
+        "अमरबेल (Cuscuta) / Cuscuta (dodder)"
+      ],
+      "answer": 3,
+      "explanation": "अमरबेल (Cuscuta) एक परजीवी पौधा है जिसने विकास क्रम में अपना पर्णहरित और पत्तियाँ खो दी हैं तथा परपोषी पौधे से पोषण प्राप्त करता है।\nCuscuta is a parasitic plant commonly found growing on hedge plants, having lost its chlorophyll and leaves."
+    },
+    {
+      "id": "C12BIO-11-043",
+      "q": "निम्नलिखित में से कौन सा सहभोजिता (Commensalism) का उदाहरण नहीं है? / Which of the following is NOT an example of commensalism?",
+      "options": [
+        "लाइकेन (कवक और शैवाल) / Lichens (fungus and algae)",
+        "बगुला और चरने वाले मवेशी / Cattle egret and grazing cattle",
+        "व्हेल की पीठ पर बार्नेकल / Barnacles growing on the back of a whale",
+        "आम की शाखा पर उगता आर्किड / Orchid growing on a mango branch"
+      ],
+      "answer": 0,
+      "explanation": "लाइकेन सहोपकारिता (mutualism) का उदाहरण है जहाँ दोनों को लाभ होता है; बाकी सभी सहभोजिता (+, 0) हैं।\nLichens are mutualism (+, +); orchids on mango, barnacles on whales, and cattle egret with grazing cattle are commensalism (+, 0)."
+    },
+    {
+      "id": "C12BIO-11-044",
+      "q": "समुद्री एनीमोन (sea anemone) और क्लाउन फिश (clown fish) के बीच किस प्रकार का संबंध है? / What type of interaction exists between sea anemone and clown fish?",
+      "options": [
+        "सहभोजिता (Commensalism) / Commensalism",
+        "सहोपकारिता (Mutualism) / Mutualism",
+        "स्पर्धा (Competition) / Competition",
+        "परजीविता (Parasitism) / Parasitism"
+      ],
+      "answer": 0,
+      "explanation": "क्लाउन फिश एनीमोन के चुभने वाले स्पर्शकों के बीच रहकर परभक्षियों से सुरक्षित रहती है जबकि एनीमोन को कोई प्रत्यक्ष लाभ या हानि नहीं होती।\nSea anemone and clown fish show commensalism (+, 0)."
+    },
+    {
+      "id": "C12BIO-11-045",
+      "q": "अंजीर (Fig) और बर्र (Wasp) के बीच किस प्रकार का पारस्परिक संबंध है? / What type of population interaction is shown by the fig tree and its pollinator wasp?",
+      "options": [
+        "सहोपकारिता (Mutualism — एक-से-एक संबंध) / Mutualism (tight one-to-one relationship)",
+        "परभक्षण (Predation) / Predation",
+        "असहभोजिता (Amensalism) / Amensalism",
+        "सहभोजिता (Commensalism) / Commensalism"
+      ],
+      "answer": 0,
+      "explanation": "अंजीर की कई जातियों में मादा बर्र फल का उपयोग अंडे देने (oviposition) व लार्वा पोषण हेतु करती है और बदले में परागण करती है।\nFig and wasp show a tight one-to-one mutualistic relationship."
+    },
+    {
+      "id": "C12BIO-11-046",
+      "q": "भूमध्यसागरीय आर्किड ओफ्रिस (Ophrys) परागण सुनिश्चित करने हेतु किस अद्भुत युक्ति का उपयोग करता है? / Which mechanism does the Mediterranean orchid Ophrys employ to get pollinated by a species of bee?",
+      "options": [
+        "जल परागण (Hydrophily) / Hydrophily",
+        "वायु परागण (Anemophily) / Anemophily",
+        "लैंगिक कपट (Sexual deceit) / Sexual deceit",
+        "अंडपरजीविता (Brood parasitism) / Brood parasitism"
+      ],
+      "answer": 2,
+      "explanation": "ओफ्रिस आर्किड के फूल की एक पंखुड़ी आकार, रंग व चिह्नों में मादा मधुमक्खी जैसी दिखती है; नर मधुमक्खी 'कूट-मैथुन' (pseudocopulation) करके परागण करता है।\nOphrys employs 'sexual deceit', where one petal resembles the female bee and males pseudocopulate with it, achieving pollination."
+    },
+    {
+      "id": "C12BIO-11-047",
+      "q": "अभिकथन (A): संसाधन सीमित होने पर लॉजिस्टिक वृद्धि वक्र सिग्मॉइड होता है। कारण (R): पोषण क्षमता (K) पहुँचने पर समष्टि वृद्धि रुक जाती है। / Assertion (A): Logistic growth curve is sigmoid when resources are limited. Reason (R): Population growth halts as it reaches carrying capacity (K).",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 2,
+      "explanation": "संसाधन सीमित होने पर N का मान K तक पहुँचते ही वृद्धि रुक जाती है जिससे सिग्मॉइड (S-आकार) वक्र प्राप्त होता है।\nWhen resources are limited, growth decelerates and levels off at carrying capacity (K), producing a sigmoid curve."
+    },
+    {
+      "id": "C12BIO-11-048",
+      "q": "अभिकथन (A): परभक्षी पारिस्थितिकी में केवल ऊर्जा स्थानांतरण ही नहीं करते बल्कि शिकार समष्टि को भी नियंत्रित रखते हैं। कारण (R): परभक्षी की अनुपस्थिति में शिकार जातियाँ अत्यधिक घनत्व प्राप्त कर पारितंत्र को अस्थिर कर सकती हैं। / Assertion (A): Predators transfer energy and keep prey populations under control. Reason (R): Without predators, prey species could achieve very high densities and destabilise ecosystems.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "परभक्षी ऊर्जा प्रवाह के वाहक होते हैं और शिकार समष्टि को नियंत्रण में रखकर पारितंत्र की स्थिरता बनाए रखते हैं।\nPredators act as conduits for energy transfer and keep prey populations under control, maintaining ecosystem stability."
+    },
+    {
+      "id": "C12BIO-11-049",
+      "q": "अभिकथन (A): मानव यकृत कृमि (liver fluke) का जीवन चक्र एक ही परपोषी पर निर्भर करता है। कारण (R): यह केवल मनुष्य में रहता है। / Assertion (A): Human liver fluke depends on only one host. Reason (R): It lives solely in humans.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों असत्य हैं / Both A and R are false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 1,
+      "explanation": "मानव यकृत कृमि अपना जीवन चक्र पूर्ण करने हेतु दो मध्यस्थ परपोषियों (घोंघा और मछली) पर निर्भर करता है।\nThe human liver fluke depends on two intermediate hosts (a snail and a fish) to complete its life cycle."
+    },
+    {
+      "id": "C12BIO-11-050",
+      "q": "अभिकथन (A): कैलोट्रोपिस चरने वाले पशुओं से सुरक्षित रहता है। कारण (R): इसमें विषैला हृदयी ग्लाइकोसाइड पाया जाता है। / Assertion (A): Calotropis escapes browsing by cattle and goats. Reason (R): It produces poisonous cardiac glycosides.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "कैलोट्रोपिस विषैला हृदयी ग्लाइकोसाइड बनाता है जो मवेशियों व बकरियों को इसे खाने से रोकता है।\nPoisonous cardiac glycosides deter cattle and goats from browsing on Calotropis."
+    },
+    {
+      "id": "C12BIO-11-051",
+      "q": "समष्टि पारिस्थितिकी (Population ecology) किन दो विज्ञानों के बीच एक महत्वपूर्ण कड़ी है? / Population ecology is an important area linking ecology to?",
+      "options": [
+        "केवल कृषि और इंजीनियरिंग / Only agriculture and engineering",
+        "केवल भूगोल और खगोल विज्ञान / Only geography and astronomy",
+        "केवल रसायन विज्ञान और भौतिकी / Only chemistry and physics",
+        "समष्टि आनुवंशिकी और विकास (Population genetics and evolution) / Population genetics and evolution"
+      ],
+      "answer": 3,
+      "explanation": "प्राकृतिक चयन इच्छित विशेषकों के विकास हेतु समष्टि स्तर पर कार्य करता है; अतः समष्टि पारिस्थितिकी, पारिस्थितिकी को समष्टि आनुवंशिकी और विकास से जोड़ती है।\nPopulation ecology links ecology to population genetics and evolution."
+    },
+    {
+      "id": "C12BIO-11-052",
+      "q": "समष्टि में लिंग अनुपात (sex ratio) किस प्रकार व्यक्त किया जाता है? / How is sex ratio expressed as a population attribute?",
+      "options": [
+        "जैसे समष्टि में 60% मादा और 40% नर हैं / E.g. 60 per cent of the population are females and 40 per cent males",
+        "केवल एक व्यक्ति का लिंग / Sex of a single individual",
+        "केवल जन्म लेने वाले शिशुओं का भार / Weight of newborn babies",
+        "केवल मृत्यु संख्या / Total deaths only"
+      ],
+      "answer": 0,
+      "explanation": "लिंग अनुपात एक समष्टि गुण है जिसे समष्टि में नर और मादा के प्रतिशत/अनुपात (जैसे 60% मादा और 40% नर) द्वारा दर्शाया जाता है।\nSex ratio is expressed at population level (e.g., 60% females and 40% males)."
+    },
+    {
+      "id": "C12BIO-11-053",
+      "q": "मानव समष्टि के आयु पिरामिड में सामान्यतः कौन से तीन आयु वर्ग दिखाए जाते हैं? / Which three age groups are shown in an age pyramid?",
+      "options": [
+        "स्वस्थ, बीमार और मृत / Healthy, sick and dead",
+        "प्रजनन-पूर्व, प्रजनन और प्रजनन-पश्च / Pre-reproductive, reproductive and post-reproductive",
+        "शिशु, किशोर और छात्र / Infant, teen and student",
+        "अमीर, मध्यम और गरीब / Rich, middle and poor"
+      ],
+      "answer": 1,
+      "explanation": "आयु पिरामिड में किसी समष्टि के लिए प्रजनन-पूर्व, प्रजनन तथा प्रजनन-पश्च आयु वर्गों का वितरण दर्शाया जाता है।\nAge pyramids plot the distribution of pre-reproductive, reproductive and post-reproductive individuals."
+    },
+    {
+      "id": "C12BIO-11-054",
+      "q": "यदि एक तालाब में इतनी मछलियाँ हैं जिन्हें पकड़कर गिनना संभव न हो, तो समष्टि घनत्व का आकलन कैसे किया जाता है? / How is fish density measured in a lake when counting all individuals is impossible?",
+      "options": [
+        "केवल तापमान मापकर / Only by temperature",
+        "केवल पानी का रंग देखकर / Only by water colour",
+        "तालाब को पूरी तरह सुखाकर / By drying out the lake",
+        "प्रति जाल (per trap) पकड़ी गई मछलियों की संख्या से / Number of fish caught per trap"
+      ],
+      "answer": 3,
+      "explanation": "झील में मछलियों के कुल घनत्व का अनुमान लगाने के लिए प्रति जाल (per trap) पकड़ी गई मछलियों की संख्या एक अच्छा सापेक्ष घनत्व माप है।\nThe number of fish caught per trap is a good enough measure of its total population density in the lake."
+    },
+    {
+      "id": "C12BIO-11-055",
+      "q": "भरतपुर आर्द्रभूमि में किसी वर्ष साइबेरियाई सारसों की संख्या 10 से भी कम हो गई—यह क्या दर्शाता है? / The Siberian cranes at Bharatpur wetlands numbering <10 in any year indicates?",
+      "options": [
+        "केवल जैवभार ही गिना जाना चाहिए / Only biomass should be counted",
+        "सारस पूरी दुनिया से विलुप्त हो गए / Cranes are extinct worldwide",
+        "तालाब सूख गया है / The wetland is empty",
+        "अल्प समष्टि आकार भी कभी-कभी महत्वपूर्ण होता है / Even very small population numbers can be ecologically significant"
+      ],
+      "answer": 3,
+      "explanation": "समुद्री तट पर साइबेरियाई सारसों की संख्या 10 से कम हो सकती है, फिर भी यह समष्टि के लिए महत्वपूर्ण माप है।\nEven small numbers like <10 Siberian cranes at Bharatpur wetlands can represent meaningful population sizes."
+    },
+    {
+      "id": "C12BIO-11-056",
+      "q": "पेट्री डिश में जीवाणुओं की विशाल कॉलोनी की समष्टि गिनने के लिए किस संख्या माप का उपयोग होता है? / Which measure is difficult to use for millions of bacteria in a petri dish?",
+      "options": [
+        "व्यक्तिगत संख्या (Direct total count) / Direct absolute count of individuals",
+        "जैविक सूचकांक / Biological index",
+        "सापेक्ष घनत्व (Relative density) / Relative density",
+        "बायोमास आकलन / Biomass estimate"
+      ],
+      "answer": 0,
+      "explanation": "करोड़ों की संख्या वाली जीवाणु कॉलोनियों के लिए प्रत्यक्ष गिनती अत्यंत कठिन व समयसाध्य होती है।\nDirect counting of millions of bacteria in a culture plate is impractical."
+    },
+    {
+      "id": "C12BIO-11-057",
+      "q": "समष्टि में नए आवास में बसने पर प्रारंभ में कौन सी प्रक्रिया समष्टि वृद्धि में जन्म दर से अधिक योगदान दे सकती है? / If a new habitat is just being colonised, which process may contribute more significantly than birth rates to population growth?",
+      "options": [
+        "उत्प्रवासन (Emigration) / Emigration",
+        "मृत्यु दर (Mortality) / Mortality",
+        "अंतःप्रजनन / Inbreeding",
+        "आप्रवासन (Immigration) / Immigration"
+      ],
+      "answer": 3,
+      "explanation": "नए आवास के प्रारंभिक उपनिवेशीकरण के दौरान आप्रवासन (immigration) जन्म दर की अपेक्षा समष्टि वृद्धि में अधिक महत्वपूर्ण योगदान दे सकता है।\nIf a new habitat is just being colonised, immigration may contribute more significantly to population growth than birth rates."
+    },
+    {
+      "id": "C12BIO-11-058",
+      "q": "सामान्य परिस्थितियों में समष्टि घनत्व को प्रभावित करने वाले दो सबसे महत्वपूर्ण कारक कौन से हैं? / Under normal conditions, which two factors are the most important in influencing population density?",
+      "options": [
+        "आप्रवासन और उत्प्रवासन / Immigration and emigration",
+        "जन्म और मृत्यु (Births and deaths) / Births and deaths",
+        "केवल वायुदाब / Only air pressure",
+        "केवल तापमान / Only temperature"
+      ],
+      "answer": 1,
+      "explanation": "सामान्य परिस्थितियों में जन्म दर और मृत्यु दर ही समष्टि घनत्व को प्रभावित करने वाले दो प्रमुख कारक होते हैं।\nUnder normal conditions, births and deaths are the most important factors influencing population density."
+    },
+    {
+      "id": "C12BIO-11-059",
+      "q": "यदि किसी समष्टि में B + I = 50 और D + E = 30 हो, तथा प्रारंभिक घनत्व N_t = 100 हो, तो N_{t+1} क्या होगा? / If N_t = 100, B + I = 50, and D + E = 30, what is N_{t+1}?",
+      "options": [
+        "150 / 150",
+        "80 / 80",
+        "180 / 180",
+        "120 / 120"
+      ],
+      "answer": 3,
+      "explanation": "N_{t+1} = N_t + [(B+I) - (D+E)] = 100 + (50 - 30) = 120।\nN_{t+1} = 100 + (50 - 30) = 120."
+    },
+    {
+      "id": "C12BIO-11-060",
+      "q": "यदि किसी समष्टि में B + I < D + E हो, तो समष्टि घनत्व पर क्या प्रभाव पड़ेगा? / If B + I < D + E, what happens to the population density?",
+      "options": [
+        "समष्टि अनंत हो जाएगी / Population will become infinite",
+        "समष्टि घनत्व बढ़ेगा / Population density will increase",
+        "समष्टि घनत्व स्थिर रहेगा / Population density will stay constant",
+        "समष्टि घनत्व घटेगा / Population density will decrease"
+      ],
+      "answer": 3,
+      "explanation": "जब जोड़ने वाले कारक (जन्म + आप्रवासन) घटाने वाले कारकों (मृत्यु + उत्प्रवासन) से कम होते हैं तो समष्टि घटती है।\nWhen (B + I) < (D + E), population density decreases."
+    },
+    {
+      "id": "C12BIO-11-061",
+      "q": "डार्विन ने अपनी पुस्तक में दर्शाया कि असीमित संसाधनों में कौन सा धीमा प्रजनन करने वाला जंतु भी विशाल संख्या में पहुँच सकता है? / Which slow-growing animal did Darwin calculate could reach enormous numbers if unchecked?",
+      "options": [
+        "खरगोश (Rabbit) / Rabbit",
+        "मक्खी (Fly) / Fly",
+        "हाथी (Elephant) / Elephant",
+        "चूहा (Rat) / Rat"
+      ],
+      "answer": 2,
+      "explanation": "डार्विन ने दर्शाया कि हाथी जैसा अत्यंत धीमी गति से प्रजनन करने वाला पशु भी बिना रोक-टोक के विशाल संख्या में पहुँच सकता है।\nDarwin showed that even a slow-growing animal like the elephant could reach enormous numbers in the absence of checks."
+    },
+    {
+      "id": "C12BIO-11-062",
+      "q": "लॉजिस्टिक वृद्धि समीकरण में यदि N = K हो जाए, तो वृद्धि दर (dN/dt) क्या होगी? / In the logistic growth equation dN/dt = rN((K-N)/K), what is dN/dt when N = K?",
+      "options": [
+        "शून्य (0) / Zero (0)",
+        "ऋणात्मक (-r) / Negative (-r)",
+        "अनंत (∞) / Infinity (∞)",
+        "अधिकतम (rK) / Maximum (rK)"
+      ],
+      "answer": 0,
+      "explanation": "जब N = K होता है तो (K - N)/K = 0 हो जाता है, इसलिए dN/dt = 0 हो जाता है।\nWhen N = K, (K - N)/K becomes 0, so dN/dt = 0."
+    },
+    {
+      "id": "C12BIO-11-063",
+      "q": "चरघातांकी वृद्धि के समाकलित रूप N_t = N_0 e^{rt} में 'e' का मान लगभग कितना होता है? / In N_t = N_0 e^{rt}, what is 'e'?",
+      "options": [
+        "प्राकृतिक लघुगणक का आधार (~2.71828) / Base of natural logarithms (~2.71828)",
+        "प्रजनन काल / Gestation period",
+        "पर्यावरण की पोषण क्षमता / Carrying capacity",
+        "आयु अनुपात / Age ratio"
+      ],
+      "answer": 0,
+      "explanation": "'e' प्राकृतिक लघुगणक (natural logarithms) का आधार है जिसका मान लगभग 2.71828 होता है।\n'e' is the base of natural logarithms (2.71828)."
+    },
+    {
+      "id": "C12BIO-11-064",
+      "q": "जीव जिस आवास में रहते हैं वहाँ अपनी प्रजनन योग्यता (डार्विनियन योग्यता) को अधिकतम करने हेतु क्या विकसित करते हैं? / Populations evolve to maximise their reproductive fitness, also called Darwinian fitness, measured by?",
+      "options": [
+        "शून्य जन्म दर / Zero birth rate",
+        "अधिक मृत्यु दर / High death rate",
+        "निम्न 'r' मान / Low r value",
+        "उच्च 'r' मान (High r value) / High r value"
+      ],
+      "answer": 3,
+      "explanation": "डार्विनियन योग्यता (Darwinian fitness) का अर्थ उच्च 'r' मान (प्राकृतिक वृद्धि की उच्च अंतर्निहित दर) होता है।\nDarwinian fitness is represented by a high r value."
+    },
+    {
+      "id": "C12BIO-11-065",
+      "q": "अधिकांश पक्षी और स्तनधारी अपने जीवनकाल में कितनी बार प्रजनन करते हैं? / How often do most birds and mammals breed during their lifetime?",
+      "options": [
+        "कभी नहीं / Never",
+        "अनेक बार (Many times) / Many times",
+        "केवल दो बार / Strictly twice",
+        "केवल एक बार / Only once"
+      ],
+      "answer": 1,
+      "explanation": "प्रशांत सामन व बांस के विपरीत अधिकांश पक्षी और स्तनधारी अपने जीवनकाल में अनेक बार प्रजनन करते हैं।\nMost birds and mammals breed many times during their lifetime."
+    },
+    {
+      "id": "C12BIO-11-066",
+      "q": "प्रकृति में यदि एकल जाति के जीवों के पास कोई अन्य जीव न हो, तो क्या वह जीव अकेला जीवित रह सकता है? / Can any species survive completely alone in nature without interacting with other species?",
+      "options": [
+        "हाँ, केवल स्तनधारी / Yes, only mammals",
+        "हाँ, सभी जीव अकेले रह सकते हैं / Yes, all species survive completely isolated",
+        "हाँ, केवल पौधे / Yes, only plants",
+        "नहीं, कोई भी प्राकृतिक आवास केवल एक जाति का नहीं होता / No, no natural habitat is inhabited by just a single species"
+      ],
+      "answer": 3,
+      "explanation": "पृथ्वी पर कोई भी प्राकृतिक आवास ऐसा नहीं है जिसमें केवल एक ही जाति हो; पौधों को भी सूक्ष्मजीवों व परागणकों की आवश्यकता होती है।\nNo natural habitat has just a single species; interspecific interactions are universal."
+    },
+    {
+      "id": "C12BIO-11-067",
+      "q": "निम्नलिखित में से कौन सा अंतरजातीय अंतःक्रिया का उदाहरण 'शिकारी-शिकार' संबंध से मेल नहीं खाता? / Which is a plant-herbivore interaction acting ecologically like predation?",
+      "options": [
+        "अमरबेल का झाड़ी पर उगना / Cuscuta on hedge plants",
+        "लाइकेन में कवक-शैवाल / Fungus-algae in lichens",
+        "कीट और मवेशी द्वारा पौधों का खाया जाना / Insects and mammals feeding on plants",
+        "आर्किड का आम की डाल पर उगना / Orchid on mango branch"
+      ],
+      "answer": 2,
+      "explanation": "शाकाहारी जीवों (herbivores) द्वारा पौधों का उपभोग पारिस्थितिक संदर्भ में परभक्षण (predation) से अलग नहीं है।\nEcologically, herbivores are predators of plants."
+    },
+    {
+      "id": "C12BIO-11-068",
+      "q": "विदेशी जातियों के किसी नए क्षेत्र में अचानक बहुत तेजी से फैलने का मुख्य कारण क्या होता है? / Why do exotic species introduced into a new geographical area become invasive and spread fast?",
+      "options": [
+        "वे अपने आप अमर हो जाते हैं / Because they become immortal",
+        "वहाँ कोई पौधा नहीं होता / Because no plants exist there",
+        "नए क्षेत्र में उनके प्राकृतिक परभक्षी नहीं होते / Because the invaded land lacks their natural predators",
+        "वहाँ सूर्य का प्रकाश नहीं होता / Because there is no sunlight"
+      ],
+      "answer": 2,
+      "explanation": "विदेशी जातियों के आक्रामक रूप से फैलने का मुख्य कारण यह है कि नए क्षेत्र में उनके प्राकृतिक परभक्षी (natural predators) उपस्थित नहीं होते।\nExotic species spread fast because the invaded land does not have their natural predators."
+    },
+    {
+      "id": "C12BIO-11-069",
+      "q": "शिकार की कौन सी प्रजातियाँ परभक्षियों से बचने के लिए छद्मावरण (camouflage) का उपयोग करती हैं? / Why do some species of insects and frogs exhibit cryptic coloration (camouflage)?",
+      "options": [
+        "ठंड से बचने के लिए / To avoid cold",
+        "अधिक सूर्य प्रकाश सोखने के लिए / To absorb more sunlight",
+        "शिकार को आकर्षित करने के लिए / To attract prey",
+        "परभक्षी द्वारा आसानी से पहचाने जाने से बचने के लिए / To avoid being detected easily by the predator"
+      ],
+      "answer": 3,
+      "explanation": "कीटों व मेंढकों की कुछ जातियाँ परभक्षियों की पकड़ से बचने के लिए गुप्त रूप से रंगीन (छद्मावरण) होती हैं।\nSome insects and frogs are cryptically-coloured (camouflaged) to avoid detection by predators."
+    },
+    {
+      "id": "C12BIO-11-070",
+      "q": "पौधों के लिए शाकाहारी (herbivores) जीव अधिक गंभीर समस्या क्यों होते हैं? / Why are herbivores a greater problem for plants than predators for animals?",
+      "options": [
+        "क्योंकि पौधे विष नहीं बना सकते / Because plants cannot make toxins",
+        "क्योंकि शाकाहारी कभी भोजन नहीं खाते / Because herbivores never eat",
+        "क्योंकि पौधे भागकर शाकाहारियों से दूर नहीं जा सकते / Because plants cannot run away from their predators",
+        "क्योंकि पौधे बहुत छोटे होते हैं / Because plants are tiny"
+      ],
+      "answer": 2,
+      "explanation": "जंतुओं के विपरीत पौधे अपने परभक्षियों (शाकाहारियों) से भाग नहीं सकते, इसलिए वे काँटे और विषैले रसायन जैसे बचाव विकसित करते हैं।\nUnlike animals, plants cannot run away from predators, so they evolved morphological and chemical defenses."
+    },
+    {
+      "id": "C12BIO-11-071",
+      "q": "पौधों में आकारिकी (morphological) रक्षा का सबसे सामान्य उदाहरण क्या है? / What is the most common morphological means of defense in plants against herbivores?",
+      "options": [
+        "निकोटीन / Nicotine",
+        "कैफीन / Caffeine",
+        "काँटे (Thorns — जैसे बबूल, नागफनी) / Thorns (e.g., Acacia, Cactus)",
+        "हृदयी ग्लाइकोसाइड / Cardiac glycosides"
+      ],
+      "answer": 2,
+      "explanation": "बबूल (Acacia) और नागफनी (Cactus) में पाए जाने वाले काँटे आकारिकी रक्षा का सबसे सामान्य साधन हैं।\nThorns (Acacia, Cactus) are the most common morphological means of defense in plants."
+    },
+    {
+      "id": "C12BIO-11-072",
+      "q": "लगभग कितने प्रतिशत कीट 'पादपभक्षी' (phytophagous) होते हैं? / Nearly what percentage of all insects are known to be phytophagous (feeding on plant sap/parts)?",
+      "options": [
+        "लगभग 5% / Nearly 5%",
+        "लगभग 1% / Nearly 1%",
+        "लगभग 95% / Nearly 95%",
+        "लगभग 25% / Nearly 25%"
+      ],
+      "answer": 3,
+      "explanation": "NCERT के अनुसार लगभग 25% सभी कीट पादपभक्षी (phytophagous) होते हैं जो पादप रस और अन्य भागों पर भोजन करते हैं।\nNearly 25 per cent of all insects are known to be phytophagous."
+    },
+    {
+      "id": "C12BIO-11-073",
+      "q": "क्या स्पर्धा (competition) केवल निकट संबंधी जातियों के बीच ही होती है? / Does competition occur only between closely related species?",
+      "options": [
+        "हाँ, केवल स्तनधारियों में / Yes, only in mammals",
+        "नहीं, पूर्णतः असंबद्ध जातियाँ भी समान संसाधन हेतु स्पर्धा कर सकती हैं / No, totally unrelated species can also compete for the same resource",
+        "हाँ, केवल एक ही वंश की जातियों में / Yes, only within the same genus",
+        "हाँ, केवल वृक्षों में / Yes, only in trees"
+      ],
+      "answer": 1,
+      "explanation": "दक्षिण अमेरिकी झीलों में आगंतुक फ्लेमिंगो पक्षी और स्थानीय मछलियाँ समान भोजन (प्राणिप्लवक / zooplankton) के लिए स्पर्धा करते हैं।\nTotally unrelated species can compete too—e.g., visiting flamingoes and resident fishes competing for zooplankton."
+    },
+    {
+      "id": "C12BIO-11-074",
+      "q": "दक्षिण अमेरिकी झीलों में आगंतुक फ्लेमिंगो और निवासी मछलियाँ किस समान संसाधन के लिए प्रतिस्पर्धा करते हैं? / In some shallow South American lakes, visiting flamingoes and resident fishes compete for?",
+      "options": [
+        "पानी के नीचे की मिट्टी / Soil under water",
+        "घोंसला बनाने की जगह / Nesting sites",
+        "सूर्य का प्रकाश / Sunlight",
+        "झील में प्राणिप्लवक (Zooplankton) / Zooplankton in the lake"
+      ],
+      "answer": 3,
+      "explanation": "वे दोनों एक उथली झील में अपने सामान्य भोजन प्राणिप्लवक (zooplankton) के लिए स्पर्धा करते हैं।\nBoth compete for their common food, the zooplankton in the lake."
+    },
+    {
+      "id": "C12BIO-11-075",
+      "q": "स्पर्धात्मक विमोचन (competitive release) किसे कहते हैं? / What is meant by 'competitive release'?",
+      "options": [
+        "श्रेष्ठ प्रतियोगी के हटने पर छोटे क्षेत्र तक सीमित जाति का नाटकीय रूप से फैलना / A species restricted to a small area expands dramatically when a superior competitor is removed",
+        "शिकारी का मर जाना / Death of a predator",
+        "दोनों जातियों का परजीवी बनना / Both becoming parasites",
+        "दोनों जातियों का एक साथ विलुप्त होना / Extinction of both species"
+      ],
+      "answer": 0,
+      "explanation": "श्रेष्ठ प्रतिस्पर्धी जाति को प्रयोगात्मक रूप से हटाने पर दूसरी जाति का वितरण क्षेत्र नाटकीय रूप से फैल जाता है; इसे स्पर्धात्मक विमोचन कहते हैं।\nCompetitive release occurs when a species expands its distributional range dramatically after a competing species is removed."
+    },
+    {
+      "id": "C12BIO-11-076",
+      "q": "प्रकृति में सामान्यतः कौन से जीव स्पर्धा से सबसे अधिक प्रभावित होते हैं? / Which organisms appear to be more adversely affected by competition than carnivores?",
+      "options": [
+        "केवल विषाणु / Only viruses",
+        "शाकाहारी और पादप / Herbivores and plants",
+        "केवल कवक / Only fungi",
+        "केवल मांसाहारी / Only carnivores"
+      ],
+      "answer": 1,
+      "explanation": "सामान्यतः शाकाहारी और पौधे मांसाहारियों की अपेक्षा स्पर्धा से अधिक प्रतिकूल रूप से प्रभावित होते हैं।\nHerbivores and plants appear to be more adversely affected by competition than carnivores."
+    },
+    {
+      "id": "C12BIO-11-077",
+      "q": "परजीवी जीवन शैली के कारण अनेक परजीवियों में कौन सा विशिष्ट अनुकूलन नहीं पाया जाता? / Which adaptation is NOT typical of parasites?",
+      "options": [
+        "चूषक और आसंजक अंगों की उपस्थिति / Presence of adhesive organs or suckers",
+        "अत्यधिक विकसित संवेदी अंग और लंबा पाचन तंत्र / Highly developed sense organs and complex digestive system",
+        "अनावश्यक संवेदी अंगों का ह्रास / Loss of unnecessary sense organs",
+        "उच्च प्रजनन क्षमता / High reproductive capacity"
+      ],
+      "answer": 1,
+      "explanation": "परजीवी अनावश्यक संवेदी अंग और पाचन तंत्र खो देते हैं जबकि आसंजक अंग (चूषक) व उच्च प्रजनन क्षमता विकसित करते हैं।\nParasites lose unnecessary sense organs and digestive systems rather than developing complex ones."
+    },
+    {
+      "id": "C12BIO-11-078",
+      "q": "मलेरिया परजीवी को अन्य परपोषियों तक फैलने के लिए किस वाहक (vector) की आवश्यकता होती है? / Which vector is needed by the malarial parasite to spread to other hosts?",
+      "options": [
+        "घोंघा / Snail",
+        "घरेलू मक्खी / Housefly",
+        "मछली / Fish",
+        "मच्छर (मादा एनोफिलीज़) / Mosquito (female Anopheles)"
+      ],
+      "answer": 3,
+      "explanation": "मलेरिया परजीवी को अन्य परपोषियों में फैलने के लिए एक वाहक (मच्छर) की आवश्यकता होती है।\nThe malarial parasite needs a vector (mosquito) to spread to other hosts."
+    },
+    {
+      "id": "C12BIO-11-079",
+      "q": "निम्नलिखित में से कौन बाह्यपरजीवी (ectoparasite) का उदाहरण है? / Which is an example of an ectoparasite?",
+      "options": [
+        "मनुष्य के सिर की जूँ और कुत्तों पर किलनी (ticks) / Lice on humans and ticks on dogs",
+        "यकृत कृमि / Liver fluke",
+        "मलेरिया परजीवी / Malarial parasite",
+        "फीता कृमि / Tapeworm"
+      ],
+      "answer": 0,
+      "explanation": "परपोषी के शरीर की बाहरी सतह पर रहने वाले जीव (मनुष्य पर जूँ, कुत्तों पर किलनी, समुद्री मछलियों पर कोपीपॉड) बाह्यपरजीवी कहलाते हैं।\nLice on humans and ticks on dogs are classic ectoparasites."
+    },
+    {
+      "id": "C12BIO-11-080",
+      "q": "अनेक समुद्री मछलियाँ सामान्यतः किन बाह्यपरजीवियों से संक्रमित रहती हैं? / Many marine fish are commonly infested with which ectoparasites?",
+      "options": [
+        "मधुमक्खियाँ / Bees",
+        "चूहों के पिस्सू / Rat fleas",
+        "अमरबेल / Cuscuta",
+        "कोपीपॉड (Copepods) / Copepods"
+      ],
+      "answer": 3,
+      "explanation": "NCERT के अनुसार अनेक समुद्री मछलियाँ कोपीपॉड (copepods) बाह्यपरजीवियों से ग्रस्त रहती हैं।\nMany marine fish are infested with ectoparasitic copepods."
+    },
+    {
+      "id": "C12BIO-11-081",
+      "q": "क्या मादा मच्छर को मनुष्य के संदर्भ में सच्चा परजीवी माना जाता है? / Is the female mosquito considered a true parasite on humans according to NCERT?",
+      "options": [
+        "नहीं, क्योंकि इसे रक्त केवल प्रजनन (अंडे देने) के लिए चाहिए / No, because it needs our blood only for reproduction",
+        "हाँ, यह मनुष्य को मार देती है / Yes, it kills humans instantly",
+        "हाँ, यह स्थायी अंतःपरजीवी है / Yes, it is a permanent endoparasite",
+        "हाँ, यह मनुष्य में ही रहती है / Yes, it lives permanently inside humans"
+      ],
+      "answer": 0,
+      "explanation": "मादा मच्छर को परजीवी नहीं माना जाता यद्यपि उसे प्रजनन हेतु हमारे रक्त की आवश्यकता होती है।\nThe female mosquito is not considered a parasite, although it needs our blood for reproduction."
+    },
+    {
+      "id": "C12BIO-11-082",
+      "q": "अंतःपरजीवी (endoparasites) का जीवन चक्र अधिक जटिल क्यों होता है? / Why are the life cycles of endoparasites often more complex?",
+      "options": [
+        "क्योंकि वे प्रकाश संश्लेषण करते हैं / Because they photosynthesise",
+        "उनकी अत्यधिक विशिष्टता (extreme specialisation) के कारण / Because of their extreme specialisation",
+        "क्योंकि वे हवा में उड़ते हैं / Because they fly in air",
+        "क्योंकि वे परपोषी से बड़े होते हैं / Because they are larger than hosts"
+      ],
+      "answer": 1,
+      "explanation": "अंतःपरजीवी परपोषी के शरीर के विभिन्न अंगों (यकृत, वृक्क, फेफड़े, RBC) में रहते हैं और अत्यधिक विशिष्ट होने से उनका जीवन चक्र जटिल होता है।\nThe life cycles of endoparasites are more complex because of their extreme specialisation."
+    },
+    {
+      "id": "C12BIO-11-083",
+      "q": "कोयल के अंडे कौए के अंडों के समान दिखने के लिए विकसित हुए हैं—ऐसा क्यों? / Why have the cuckoo's eggs evolved to resemble the crow's eggs in size and colour?",
+      "options": [
+        "ताकि परपोषी कौआ विदेशी अंडे को पहचानकर घोंसले से बाहर न निकाल दे / To reduce chances of the host bird detecting foreign eggs and ejecting them",
+        "ताकि अंडे अधिक भारी हों / To make eggs heavier",
+        "ताकि अंडे पानी में तैर सकें / To make eggs float",
+        "ताकि अंडे धूप में न सूखें / To prevent drying in sun"
+      ],
+      "answer": 0,
+      "explanation": "अंडपरजीविता में कोयल के अंडे आकार व रंग में कौए के अंडों जैसे विकसित हुए हैं जिससे कौए द्वारा उन्हें पहचानकर निकालने की संभावना कम होती है।\nCuckoo eggs mimic host eggs in size and colour to avoid detection and ejection."
+    },
+    {
+      "id": "C12BIO-11-084",
+      "q": "चरागाह में चरने वाले मवेशियों के साथ हमेशा बगुला (cattle egret) क्यों रहता है? / Why do cattle egrets always forage close to grazing cattle?",
+      "options": [
+        "मवेशियों के शरीर पर घोंसला बनाने के लिए / To build nests on cattle",
+        "मवेशियों से छाया लेने के लिए / To get shade from cattle",
+        "मवेशियों के चलने से वनस्पति से बाहर आने वाले कीटों को खाने के लिए / To catch insects flushed out from vegetation by moving cattle",
+        "मवेशियों से दूध पीने के लिए / To drink milk from cattle"
+      ],
+      "answer": 2,
+      "explanation": "चरते समय मवेशी घास हिलाकर कीटों को बाहर निकालते हैं जिन्हें बगुले आसानी से खा लेते हैं; इसमें बगुले को लाभ और मवेशी को कोई लाभ/हानि नहीं होती।\nCattle stir up and flush out insects from vegetation that egrets feed on—an example of commensalism."
+    },
+    {
+      "id": "C12BIO-11-085",
+      "q": "कवक और प्रकाश संश्लेषी शैवाल या साइनोबैक्टीरिया का घनिष्ठ सहोपकारी संबंध क्या कहलाता है? / What is the intimate mutualistic relationship between a fungus and photosynthesising algae or cyanobacteria called?",
+      "options": [
+        "लाइकेन (Lichens) / Lichens",
+        "असहभोजिता (Amensalism) / Amensalism",
+        "माइकोराइजा (Mycorrhizae) / Mycorrhizae",
+        "सहभोजिता (Commensalism) / Commensalism"
+      ],
+      "answer": 0,
+      "explanation": "लाइकेन एक कवक और प्रकाश संश्लेषी शैवाल या साइनोबैक्टीरिया के बीच का घनिष्ठ सहोपकारी संबंध है।\nLichens represent an intimate mutualistic relationship between a fungus and photosynthesising algae or cyanobacteria."
+    },
+    {
+      "id": "C12BIO-11-086",
+      "q": "पौधों और उनके परागणकों/बीज प्रकीर्णकों के बीच विकास किस प्रकार होता है? / How do plants and their pollinators often evolve in mutualism?",
+      "options": [
+        "प्रतिस्पर्धी अपवर्जन / Competitive exclusion",
+        "सह-विकास (Co-evolution) / Co-evolution",
+        "अंडपरजीविता / Brood parasitism",
+        "विलुप्ति / Extinction"
+      ],
+      "answer": 1,
+      "explanation": "सहोपकारिता में पौधों और जंतुओं (परागणकों) के बीच सह-विकास (co-evolution) होता है जिससे वे एक-दूसरे पर निर्भर रहते हैं।\nPlant-animal mutualisms often involve co-evolution of the mutualists."
+    },
+    {
+      "id": "C12BIO-11-087",
+      "q": "यदि मादा मधुमक्खी के रंग पैटर्न में विकास के दौरान थोड़ा भी परिवर्तन हो जाए, तो आर्किड ओफ्रिस (Ophrys) पर क्या प्रभाव पड़ेगा? / In Ophrys sexual deceit, what happens if the female bee's colour patterns change slightly during evolution?",
+      "options": [
+        "परागण सफलता घट जाएगी यदि आर्किड की पंखुड़ी भी सह-विकसित न हो / Pollination success will be reduced unless the orchid flower co-evolves",
+        "कोई प्रभाव नहीं पड़ेगा / No effect at all",
+        "मधुमक्खी शाकाहारी बन जाएगी / Bees will stop flying",
+        "आर्किड का फल बड़ा हो जाएगा / Orchid fruit will become huge"
+      ],
+      "answer": 0,
+      "explanation": "यह सह-विकास का उत्कृष्ट उदाहरण है; यदि मादा मधुमक्खी का पैटर्न बदलता है तो आर्किड की पंखुड़ी में भी उसी के अनुरूप परिवर्तन आवश्यक है।\nPollination success will be reduced unless the orchid flower co-evolves to maintain resemblance."
+    },
+    {
+      "id": "C12BIO-11-088",
+      "q": "अंजीर के पुष्प में अंडे देने के साथ-साथ मादा बर्र फल के अंदर क्या कार्य करती है? / Besides using the fig fruit as an oviposition site, what does the wasp do inside the fig?",
+      "options": [
+        "कवक फैलाना / Spreading fungi",
+        "जड़ों को काटना / Cutting roots",
+        "परागण (Pollination) / Pollination",
+        "पत्तों को खाना / Eating leaves"
+      ],
+      "answer": 2,
+      "explanation": "अंजीर के पुष्पक्रम में अंडे देते समय मादा बर्र अंजीर के फूलों का परागण भी कर देती है; बदले में अंजीर विकसित हो रहे लार्वा को भोजन देता है।\nThe wasp pollinates the fig inflorescence while searching for suitable egg-laying sites."
+    },
+    {
+      "id": "C12BIO-11-089",
+      "q": "नर मधुमक्खी का आर्किड ओफ्रिस की पंखुड़ी के साथ मैथुन करने का व्यवहार क्या कहलाता है? / The male bee's mating behaviour with the Ophrys orchid petal is called?",
+      "options": [
+        "द्विनिषेचन / Double fertilisation",
+        "स्वपरागण / Self-pollination",
+        "असंगजनन / Apomixis",
+        "कूट-मैथुन (Pseudocopulation) / Pseudocopulation"
+      ],
+      "answer": 3,
+      "explanation": "मादा मधुमक्खी के समान दिखने वाली पंखुड़ी पर नर मधुमक्खी कूट-मैथुन (pseudocopulation) करता है और परागकण अपने शरीर पर चिपका लेता है।\nThe male bee 'pseudocopulates' with the flower, picking up pollen."
+    },
+    {
+      "id": "C12BIO-11-090",
+      "q": "जब एक ही जीव के शरीर की बाहरी सतह पर दूसरा जीव भोजन करता है, तो वह किस श्रेणी में आता है? / Parasites that feed on the external surface of the host organism are called?",
+      "options": [
+        "अंतःपरजीवी (Endoparasites) / Endoparasites",
+        "स्वपोषी / Autotrophs",
+        "मृतजीवी / Saprophytes",
+        "बाह्यपरजीवी (Ectoparasites) / Ectoparasites"
+      ],
+      "answer": 3,
+      "explanation": "बाहरी सतह पर पोषण लेने वाले परजीवी बाह्यपरजीवी (ectoparasites) कहलाते हैं।\nParasites feeding on the external surface of hosts are called ectoparasites."
+    },
+    {
+      "id": "C12BIO-11-091",
+      "q": "यदि एक तालाब में 200 मछलियों में से एक वर्ष में 40 नई मछलियाँ पैदा हुईं और 20 मर गईं, तो समष्टि घनत्व कितना हो जाएगा? / A pond has 200 fish. If 40 are born and 20 die in a year (I=0, E=0), what is the new population size?",
+      "options": [
+        "180 / 180",
+        "200 / 200",
+        "220 / 220",
+        "260 / 260"
+      ],
+      "answer": 2,
+      "explanation": "N_{t+1} = 200 + (40 - 20) = 220।\nNew population size = 200 + (40 - 20) = 220."
+    },
+    {
+      "id": "C12BIO-11-092",
+      "q": "यदि किसी समष्टि में जन्म दर 0.4 और मृत्यु दर 0.1 है, तो प्राकृतिक वृद्धि की दर (r = b - d) क्या होगी? / If per capita birth rate b = 0.4 and death rate d = 0.1, what is r?",
+      "options": [
+        "0.04 / 0.04",
+        "0.3 / 0.3",
+        "0.5 / 0.5",
+        "0.1 / 0.1"
+      ],
+      "answer": 1,
+      "explanation": "r = b - d = 0.4 - 0.1 = 0.3।\nr = b - d = 0.4 - 0.1 = 0.3."
+    },
+    {
+      "id": "C12BIO-11-093",
+      "q": "कौन सी पारस्परिक क्रिया कृषि के लिए 'जैव-नियंत्रण' (biocontrol) विधियों का मूल आधार है? / Which ecological interaction forms the basis of biological control methods in agriculture?",
+      "options": [
+        "सहोपकारिता (Mutualism) / Mutualism",
+        "सहभोजिता (Commensalism) / Commensalism",
+        "परभक्षण (Predation) / Predation",
+        "असहभोजिता (Amensalism) / Amensalism"
+      ],
+      "answer": 2,
+      "explanation": "कृषि नाशीजीव नियंत्रण में अपनाई जाने वाली जैव-नियंत्रण विधियाँ परभक्षी की शिकार समष्टि को नियंत्रित रखने की क्षमता पर आधारित हैं।\nBiological control methods in agriculture are based on the ability of predators to regulate prey populations."
+    },
+    {
+      "id": "C12BIO-11-094",
+      "q": "परजीवी अपने परपोषी पर क्या प्रभाव डालते हैं? / What effect do parasites generally have on their host?",
+      "options": [
+        "उत्तरजीविता, वृद्धि और जनन में कमी तथा परपोषी को शारीरिक रूप से कमजोर करना / Reduce survival, growth and reproduction of the host and make it physically weak",
+        "परपोषी को अमर बना देते हैं / Make the host immortal",
+        "परपोषी का आकार दोगुना करते हैं / Double the host's size",
+        "कोई प्रभाव नहीं डालते / Have zero effect"
+      ],
+      "answer": 0,
+      "explanation": "अधिकांश परजीवी परपोषी की उत्तरजीविता, वृद्धि व प्रजनन क्षमता को कम कर देते हैं तथा समष्टि घनत्व घटाते हैं।\nMajority of parasites harm the host by reducing its survival, growth and reproduction."
+    },
+    {
+      "id": "C12BIO-11-095",
+      "q": "दो भिन्न जातियाँ जब एक ही सीमित संसाधन हेतु लड़ती हैं, तो इसे क्या कहते हैं? / Competition between individuals of two different species is called?",
+      "options": [
+        "अंतःजातीय स्पर्धा (Intraspecific competition) / Intraspecific competition",
+        "सहोपकारिता (Mutualism) / Mutualism",
+        "अंतरजातीय स्पर्धा (Interspecific competition) / Interspecific competition",
+        "सहभोजिता (Commensalism) / Commensalism"
+      ],
+      "answer": 2,
+      "explanation": "दो भिन्न जातियों के बीच होने वाली स्पर्धा अंतरजातीय स्पर्धा (interspecific competition) कहलाती है।\nCompetition between two different species is called interspecific competition."
+    },
+    {
+      "id": "C12BIO-11-096",
+      "q": "संसाधन विभाजन (Resource partitioning) से प्रतिस्पर्धी जातियों को क्या लाभ होता है? / What is the benefit of resource partitioning to competing species?",
+      "options": [
+        "शिकारी गायब हो जाते हैं / Predators disappear",
+        "एक जाति तुरंत मर जाती है / One species dies immediately",
+        "भोजन दोगुना हो जाता है / Food magically doubles",
+        "दोनों जातियाँ स्पर्धा से बचकर एक ही आवास में सह-अस्तित्व बनाए रखती हैं / Species avoid competition and co-exist in the same habitat"
+      ],
+      "answer": 3,
+      "explanation": "संसाधन विभाजन (जैसे भोजन का अलग समय या अलग चारा खोजने के पैटर्न) स्पर्धा को कम करके सह-अस्तित्व को बढ़ावा देता है।\nResource partitioning promotes co-existence rather than exclusion."
+    },
+    {
+      "id": "C12BIO-11-097",
+      "q": "आयु पिरामिड का उपयोग करके मानव समष्टि के लिए किसका आकलन किया जा सकता है? / What can be reflected by the shape of the age pyramid for a human population?",
+      "options": [
+        "केवल वर्षा का स्तर / Only rainfall level",
+        "केवल लोगों की औसत लंबाई / Only average height of people",
+        "केवल मिट्टी का pH / Only soil pH",
+        "समष्टि की वृद्धि स्थिति (बढ़ती, स्थिर या घटती) / Growth status of the population (growing, stable or declining)"
+      ],
+      "answer": 3,
+      "explanation": "आयु पिरामिड का आकार मानव समष्टि की वृद्धि स्थिति (विस्तारशील, स्थिर या ह्रासमान) को दर्शाता है।\nThe shape of the pyramids reflects the growth status of the population."
+    },
+    {
+      "id": "C12BIO-11-098",
+      "q": "अभिकथन (A): आम की डाल पर उगा हुआ आर्किड सहभोजिता का उदाहरण है। कारण (R): आर्किड को लाभ होता है जबकि आम के पेड़ को न लाभ होता है न हानि। / Assertion (A): An orchid growing as an epiphyte on a mango branch shows commensalism. Reason (R): The orchid benefits while the mango tree is neither benefited nor harmed.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 0,
+      "explanation": "आम की डाल पर आर्किड को आश्रय/प्रकाश का लाभ (+) मिलता है और आम का वृक्ष अप्रभावित (0) रहता है, इसलिए यह सहभोजिता है।\nThe orchid benefits while the mango tree is unaffected, defining commensalism (+, 0)."
+    },
+    {
+      "id": "C12BIO-11-099",
+      "q": "अभिकथन (A): स्पर्धा में दोनों जातियों की योग्यता (r) कम होती है। कारण (R): स्पर्धा एक (-, -) अंतःक्रिया है। / Assertion (A): In competition, the fitness (r) of competing species is lowered. Reason (R): Competition is a (-, -) interaction.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 0,
+      "explanation": "स्पर्धा (-, -) में एक जाति की उपस्थिति दूसरी की अंतर्निहित वृद्धि दर (r) को कम करती है।\nCompetition is defined as a process where the fitness (measured as r) of one species is significantly lower in presence of another species."
+    },
+    {
+      "id": "C12BIO-11-100",
+      "q": "अभिकथन (A): गॉज़ का अपवर्जन सिद्धांत केवल असीमित संसाधनों में लागू होता है। कारण (R): सीमित संसाधनों में दोनों जातियाँ अनंत तक बढ़ती हैं। / Assertion (A): Gause's exclusion principle holds only when resources are unlimited. Reason (R): With limited resources, both species grow infinitely.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों असत्य हैं / Both A and R are false"
+      ],
+      "answer": 3,
+      "explanation": "गॉज़ का सिद्धांत तब सत्य होता है जब संसाधन सीमित हों, न कि असीमित; असीमित संसाधनों में अपवर्जन नहीं होता।\nGause's principle applies only when resources are limiting, not unlimited."
+    },
+    {
+      "id": "C12BIO-11-101",
+      "q": "अभिकथन (A): लाइकेन में कवक और शैवाल दोनों को लाभ होता है। कारण (R): यह सहोपकारिता (+, +) का उदाहरण है। / Assertion (A): In lichens, both fungus and algae benefit. Reason (R): It is an example of mutualism (+, +).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 0,
+      "explanation": "लाइकेन में कवक सुरक्षा व जल/खनिज अवशोषण देता है और शैवाल भोजन बनाता है; अतः दोनों को लाभ (+, +) होता है।\nLichens exemplify mutualism (+, +) where both partners benefit."
+    },
+    {
+      "id": "C12BIO-11-102",
+      "q": "निम्नलिखित में से कौन सा जोड़ा सही सुमेलित नहीं है? / Which pair is NOT correctly matched?",
+      "options": [
+        "ओफ्रिस और मधुमक्खी — लैंगिक कपट / Ophrys and bee — Sexual deceit",
+        "कोयल और कौआ — अंडपरजीविता / Cuckoo and crow — Brood parasitism",
+        "पाइसेस्टर और अकशेरुकी — परभक्षण / Pisaster and invertebrates — Predation",
+        "अंजीर और बर्र — सहभोजिता / Fig and wasp — Commensalism"
+      ],
+      "answer": 3,
+      "explanation": "अंजीर और बर्र के बीच सहोपकारिता (mutualism) होती है, न कि सहभोजिता।\nFig and wasp show mutualism (+, +), not commensalism."
+    },
+    {
+      "id": "C12BIO-11-103",
+      "q": "यदि किसी समष्टि में जन्म दर 0.25 और मृत्यु दर 0.25 हो, तो समष्टि में किस प्रकार की वृद्धि होगी? / If birth rate equals death rate (b = d), what is the population growth?",
+      "options": [
+        "J-आकार वृद्धि / J-shaped growth",
+        "शून्य वृद्धि (स्थिर समष्टि) / Zero growth (stable population)",
+        "तीव्र गिरावट / Rapid decline",
+        "चरघातांकी विस्फोट / Exponential explosion"
+      ],
+      "answer": 1,
+      "explanation": "जब b = d हो तो r = 0 होता है और समष्टि स्थिर रहती है।\nWhen b = d, r = 0 and population size stays stable."
+    },
+    {
+      "id": "C12BIO-11-104",
+      "q": "निम्नलिखित में से कौन सी समष्टि वृद्धि वक्र की विशेषता 'लॉजिस्टिक मॉडल' में है? / Which phase comes FIRST in a sigmoid logistic growth curve?",
+      "options": [
+        "मृत्यु प्रावस्था (Death phase) / Death phase",
+        "अनंतस्पर्शी (Asymptote) / Asymptote",
+        "मंदन प्रावस्था (Deceleration phase) / Deceleration phase",
+        "लैग प्रावस्था (Lag phase) / Lag phase"
+      ],
+      "answer": 3,
+      "explanation": "सीमित संसाधनों वाले आवास में लॉजिस्टिक वृद्धि पहले लैग प्रावस्था (lag phase), फिर त्वरण व मंदन और अंत में अनंतस्पर्शी दर्शाती है।\nLogistic growth begins with a lag phase, followed by acceleration, deceleration, and finally an asymptote."
+    },
+    {
+      "id": "C12BIO-11-105",
+      "q": "बबूल (Acacia) के पौधों में काँटे किस प्रकार की अनुकूलन रक्षा हैं? / Thorns in Acacia are what type of defense against herbivores?",
+      "options": [
+        "आणविक रक्षा / Molecular defense",
+        "आकारिकी (Morphological) रक्षा / Morphological defense",
+        "लैंगिक कपट / Sexual deceit",
+        "रासायनिक रक्षा / Chemical defense"
+      ],
+      "answer": 1,
+      "explanation": "बबूल और नागफनी में काँटे शाकाहारियों से बचने की सबसे सामान्य आकारिकी रक्षा हैं।\nThorns in Acacia are a morphological defense."
+    },
+    {
+      "id": "C12BIO-11-106",
+      "q": "असहभोजिता (Amensalism) का एक प्रसिद्ध सूक्ष्मजीवी उदाहरण कौन सा है? / What is a well-known example of amensalism (-, 0)?",
+      "options": [
+        "पेनिसिलियम द्वारा स्रावित पेनिसिलिन से स्टेफिलोकोकाई की मृत्यु / Penicillin secreted by Penicillium killing Staphylococci",
+        "बगुला और मवेशी / Cattle egret and cattle",
+        "माइकोराइजा / Mycorrhizae",
+        "लाइकेन / Lichens"
+      ],
+      "answer": 0,
+      "explanation": "पेनिसिलियम को कोई प्रभाव नहीं पड़ता (0) जबकि उसके प्रतिजैविक से जीवाणु मर जाते हैं (-); यह असहभोजिता का उदाहरण है।\nPenicillium is unaffected (0) while Staphylococci are killed (-), showing amensalism."
+    },
+    {
+      "id": "C12BIO-11-107",
+      "q": "दक्षिण अमेरिका में झीलों के संदर्भ में 'अंतरजातीय स्पर्धा' के लिए क्या सत्य है? / Which statement about interspecific competition is true?",
+      "options": [
+        "यह केवल पौधों में होती है / It occurs only in plants",
+        "यह केवल रात में होती है / It occurs only at night",
+        "यह केवल जल में होती है / It occurs only in water",
+        "यह दो पूर्णतः असंबद्ध जातियों में भी हो सकती है यदि संसाधन समान हो / It can occur between totally unrelated species sharing the same resource"
+      ],
+      "answer": 3,
+      "explanation": "फ्लेमिंगो पक्षी और स्थानीय मछलियों के बीच प्राणिप्लवक के लिए स्पर्धा दर्शाती है कि असंबद्ध जातियाँ भी प्रतिस्पर्धा कर सकती हैं।\nInterspecific competition can occur between totally unrelated species sharing a common resource."
+    },
+    {
+      "id": "C12BIO-11-108",
+      "q": "समष्टि वृद्धि के लॉजिस्टिक मॉडल dN/dt = rN((K-N)/K) में अक्षर 'K' क्या दर्शाता है? / In the logistic population growth equation dN/dt = rN((K-N)/K), what does 'K' represent?",
+      "options": [
+        "जन्म दर / Natality rate",
+        "आयु संरचना / Age structure",
+        "वहन क्षमता (carrying capacity) / Carrying capacity",
+        "मृत्यु दर / Mortality rate"
+      ],
+      "answer": 2,
+      "explanation": "प्रकृति में किसी आवास के पास एक सीमित संसाधन होते हैं, जो किसी जाति की अधिकतम संभव संख्या को सहारा देते हैं; इसे वहन क्षमता (K) कहते हैं।\nIn nature, a habitat has limited resources that support a maximum possible population size, known as its carrying capacity (K)."
+    },
+    {
+      "id": "C12BIO-11-109",
+      "q": "यदि किसी समष्टि में आयु वर्गों की संख्या समान है (प्रजनन-पूर्व ≈ प्रजनन), तो भविष्य में समष्टि कैसी रहेगी? / If pre-reproductive and reproductive age groups are roughly equal, the population is?",
+      "options": [
+        "तेजी से विलुप्त होती हुई / Rapidly declining",
+        "अनिर्धारित / Undefined",
+        "स्थिर (Stable) / Stable",
+        "तीव्रता से बढ़ती हुई / Rapidly expanding"
+      ],
+      "answer": 2,
+      "explanation": "जब प्रजनन-पूर्व व प्रजनन वर्ग लगभग बराबर होते हैं तो घंटी के आकार का पिरामिड बनता है जो स्थिर समष्टि को दर्शाता है।\nEqual pre-reproductive and reproductive cohorts produce a bell-shaped pyramid indicating a stable population."
+    },
+    {
+      "id": "C12BIO-11-110",
+      "q": "पशुधन की बाह्य त्वचा पर रहने वाले टिक्स (किलनी) और पशु के बीच किस प्रकार की अंतःक्रिया है? / Ticks living on dogs represent which interaction?",
+      "options": [
+        "बाह्यपरजीविता (+, -) / Ectoparasitism (+, -)",
+        "सहोपकारिता (+, +) / Mutualism (+, +)",
+        "स्पर्धा (-, -) / Competition (-, -)",
+        "सहभोजिता (+, 0) / Commensalism (+, 0)"
+      ],
+      "answer": 0,
+      "explanation": "टिक्स (किलनी) कुत्ते से रक्त चूसकर उसे हानि (-) पहुँचाते हैं और स्वयं लाभ (+) लेते हैं।\nTicks on dogs represent ectoparasitism (+, -)."
+    },
+    {
+      "id": "C12BIO-11-111",
+      "q": "निम्नलिखित में से कौन सी अंतःक्रिया 'अंतःसहज' रूप से सह-विकास (co-evolution) से सबसे अधिक जुड़ी है? / Which interaction most famously demonstrates tight one-to-one co-evolution?",
+      "options": [
+        "आम और आर्किड / Mango and orchid",
+        "अंजीर और बर्र की सहोपकारिता / Fig and wasp mutualism",
+        "बगुला और मवेशी / Cattle egret and cattle",
+        "व्हेल और बार्नेकल / Whale and barnacle"
+      ],
+      "answer": 1,
+      "explanation": "अंजीर और उसकी विशिष्ट बर्र प्रजाति के बीच गहरा एक-से-एक सह-विकास संबंध पाया जाता है।\nFig and wasp demonstrate tight one-to-one co-evolution."
+    },
+    {
+      "id": "C12BIO-11-112",
+      "q": "प्राकृतिक चयन किस स्तर पर कार्य करके इच्छित विशेषकों का विकास करता है? / At which ecological level does natural selection operate to evolve desired traits?",
+      "options": [
+        "केवल ग्रह स्तर पर / Only planetary level",
+        "समष्टि स्तर पर (Population level) / Population level",
+        "केवल कोशिकांग स्तर पर / Only organelle level",
+        "केवल अणु स्तर पर / Only molecular level"
+      ],
+      "answer": 1,
+      "explanation": "प्राकृतिक चयन समष्टि (population) स्तर पर कार्य करता है ताकि वांछित लक्षणों का विकास हो सके।\nNatural selection operates at the population level to evolve the desired traits."
+    },
+    {
+      "id": "C12BIO-11-113",
+      "q": "किस समष्टि अंतःक्रिया में केवल एक जाति प्रभावित होती है और वह भी लाभान्वित (+)? / In which interaction is one species benefited (+) while the other is unaffected (0)?",
+      "options": [
+        "परभक्षण (Predation) / Predation",
+        "असहभोजिता (Amensalism) / Amensalism",
+        "सहभोजिता (Commensalism) / Commensalism",
+        "स्पर्धा (Competition) / Competition"
+      ],
+      "answer": 2,
+      "explanation": "सहभोजिता (+, 0) में एक जाति लाभान्वित होती है और दूसरी अप्रभावित रहती है।\nCommensalism is (+, 0): one benefits and the other is unaffected."
+    },
+    {
+      "id": "C12BIO-11-114",
+      "q": "समष्टि में 'आपण' (immigration) का क्या अर्थ है? / What does 'immigration' refer to in population dynamics?",
+      "options": [
+        "समान जाति के जीवों का उस समय के दौरान अन्य स्थान से आवास में आना / Number of individuals of the same species entering the habitat from elsewhere during a given time",
+        "जीवों का आवास छोड़कर जाना / Leaving the habitat",
+        "नए बच्चों का जन्म / Birth of offspring",
+        "जीवों की मृत्यु / Death of individuals"
+      ],
+      "answer": 0,
+      "explanation": "आप्रवासन (immigration) किसी निश्चित समय में समान जाति के जीवों की वह संख्या है जो कहीं और से आवास में आते हैं।\nImmigration is the number of individuals of the same species that have come into the habitat from elsewhere."
+    },
+    {
+      "id": "C12BIO-11-115",
+      "q": "समष्टि में 'उत्प्रवासन' (emigration) का क्या अर्थ है? / What does 'emigration' refer to in population dynamics?",
+      "options": [
+        "केवल जन्म दर / Only birth rate",
+        "समान जाति के जीवों का दिए गए समय में आवास छोड़कर कहीं और जाना / Number of individuals leaving the habitat and going elsewhere during a given time",
+        "आवास में नए जीवों का प्रवेश / Entry of new individuals",
+        "केवल मृत्यु दर / Only death rate"
+      ],
+      "answer": 1,
+      "explanation": "उत्प्रवासन (emigration) समष्टि के उन जीवों की संख्या है जो दिए गए समय के दौरान आवास छोड़कर बाहर चले जाते हैं।\nEmigration is the number of individuals who left the habitat and gone elsewhere."
+    },
+    {
+      "id": "C12BIO-11-116",
+      "q": "मानव जनसंख्या की वृद्धि के अध्ययन में 'प्राकृतिक वृद्धि की दर' (r) किन दो दरों का अंतर है? / In population ecology, 'r' is the difference between?",
+      "options": [
+        "आयु और लिंग / Age and sex",
+        "प्रति व्यक्ति जन्म दर (b) और मृत्यु दर (d) / Per capita birth rate (b) and death rate (d)",
+        "आप्रवासन और उत्प्रवासन / Immigration and emigration",
+        "केवल K और N / K and N"
+      ],
+      "answer": 1,
+      "explanation": "यदि प्रति व्यक्ति जन्म दर 'b' और मृत्यु दर 'd' हो, तो प्राकृतिक वृद्धि की अंतर्निहित दर r = b - d होती है।\nr = b - d."
+    },
+    {
+      "id": "C12BIO-11-117",
+      "q": "चरघातांकी वृद्धि के अंतर्गत 'b - d' को सामान्यतः किस प्रतीक से दर्शाया जाता है? / What symbol represents (b - d) in the exponential growth equation?",
+      "options": [
+        "N / N",
+        "K / K",
+        "e / e",
+        "r / r"
+      ],
+      "answer": 3,
+      "explanation": "(b - d) को 'r' (प्राकृतिक वृद्धि की अंतर्निहित दर) से दर्शाया जाता है।\n(b - d) is represented by 'r'."
+    },
+    {
+      "id": "C12BIO-11-118",
+      "q": "एक व्यक्ति के लिए जन्म व मृत्यु की घटना होती है, जबकि 'जन्म दर' किस स्तर की अवधारणा है? / 'Birth rate' is strictly a characteristic of?",
+      "options": [
+        "एकल कोशिका (Single cell) / Single cell",
+        "केवल DNA अणु / DNA molecule only",
+        "समष्टि (Population) / Population",
+        "एकल जीव (Individual) / Individual"
+      ],
+      "answer": 2,
+      "explanation": "जन्म दर (प्रति व्यक्ति जन्म) एक समष्टि (population) गुण है, न कि व्यक्तिगत जीव का गुण।\nBirth rate is a population attribute, not an individual attribute."
+    },
+    {
+      "id": "C12BIO-11-119",
+      "q": "क्या दो विभिन्न जातियाँ एक ही संसाधन के लिए प्रतिस्पर्धा करते हुए हस्तक्षेप स्पर्धा (interference competition) कर सकती हैं? / In interference competition, what happens to the feeding efficiency of one species?",
+      "options": [
+        "दूसरी जाति की अवरोधक उपस्थिति के कारण कम हो जाती है / It is reduced due to the interfering and inhibitory presence of the other species",
+        "दोगुनी हो जाती है / It doubles",
+        "असीमित हो जाती है / It becomes infinite",
+        "बिल्कुल प्रभावित नहीं होती / It is unaffected"
+      ],
+      "answer": 0,
+      "explanation": "हस्तक्षेप स्पर्धा में एक जाति की भोजन दक्षता दूसरी जाति की अवरोधक उपस्थिति के कारण घट जाती है, भले ही संसाधन प्रचुर हों।\nIn interference competition, the feeding efficiency of one species is reduced by the inhibitory presence of another."
+    },
+    {
+      "id": "C12BIO-11-120",
+      "q": "समुद्री स्तनधारी व्हेल की पीठ पर बढ़ने वाले बार्नेकल (barnacles) व्हेल को क्या लाभ या हानि पहुँचाते हैं? / What effect do barnacles growing on the back of a whale have on the whale?",
+      "options": [
+        "व्हेल परजीवी बन जाती है / Whale becomes parasitic",
+        "कोई स्पष्ट लाभ या हानि नहीं (अप्रभावित) / Neither benefited nor harmed (unaffected)",
+        "व्हेल का भोजन दोगुना हो जाता है / Whale gets double food",
+        "व्हेल की मृत्यु हो जाती है / Whale dies"
+      ],
+      "answer": 1,
+      "explanation": "बार्नेकल को आश्रय व परिवहन का लाभ (+) मिलता है, जबकि व्हेल को कोई स्पष्ट लाभ नहीं होता (0); यह सहभोजिता है।\nBarnacles benefit while the whale does not derive any apparent benefit—commensalism (+, 0)."
+    },
+    {
+      "id": "C12BIO-11-121",
+      "q": "अधिकांश स्थलीय पादपों में जल एवं खनिज अवशोषण में सहायता करने वाला कवक-मूल सहोपकारी संबंध क्या है? / Which mutualistic association helps plants absorb essential nutrients from the soil?",
+      "options": [
+        "अंडपरजीविता / Brood parasitism",
+        "अमरबेल / Cuscuta",
+        "माइकोराइजा (Mycorrhizae) / Mycorrhizae",
+        "लाइकेन (Lichens) / Lichens"
+      ],
+      "answer": 2,
+      "explanation": "माइकोराइजा कवक और उच्च पादपों की जड़ों के बीच सहोपकारिता है; कवक आवश्यक पोषक तत्व अवशोषित करता है और पादप कार्बोहाइड्रेट देता है।\nMycorrhizae are mutualistic associations between fungi and roots of higher plants."
+    },
+    {
+      "id": "C12BIO-11-122",
+      "q": "अभिकथन (A): पेलेजिक मछलियाँ बड़ी संख्या में छोटे आकार के अंडे/संतति उत्पन्न करती हैं। कारण (R): यह एक जीवन-इतिहास विविधता अनुकूलन है। / Assertion (A): Pelagic fishes produce a large number of small-sized offspring. Reason (R): This is a life history variation adaptation.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "जीव जिस आवास में रहते हैं उसके चयन दबावों के अंतर्गत अपनी प्रजनन योग्यता अधिकतम करने हेतु विभिन्न जीवन-इतिहास रणनीतियों (जैसे बड़ी संख्या में छोटे संतति) का विकास करते हैं।\nProducing large numbers of small offspring is an evolved life history variation."
+    },
+    {
+      "id": "C12BIO-11-123",
+      "q": "कौन सा पक्षी अपने अंडों को कौए के घोंसले में रखता है ताकि कौआ उन्हें सेए? / Which bird practises brood parasitism on crows in India during spring to summer?",
+      "options": [
+        "कोयल (Cuckoo / Koel) / Cuckoo (Koel)",
+        "कबूतर (Pigeon) / Pigeon",
+        "मोर (Peacock) / Peacock",
+        "तोता (Parrot) / Parrot"
+      ],
+      "answer": 0,
+      "explanation": "वसंत से ग्रीष्म ऋतु में कोयल (cuckoo/koel) अपने अंडे कौए के घोंसले में रख देती है।\nThe cuckoo (koel) lays its eggs in the crow's nest."
+    },
+    {
+      "id": "C12BIO-11-124",
+      "q": "निम्नलिखित में से किस जाति ने अपने प्राकृतिक आवास में परभक्षी के रूप में कैक्टस-भक्षी शलभ को अपनाकर संतुलन बनाया? / Introducing a moth to control prickly pear cactus in Australia illustrates which ecological principle?",
+      "options": [
+        "शिकार समष्टि को नियंत्रित करने में परभक्षी की भूमिका / Role of predators in keeping prey populations under control",
+        "सहभोजिता / Commensalism",
+        "लैंगिक कपट / Sexual deceit",
+        "गॉज़ का अपवर्जन सिद्धांत / Gause's exclusion principle"
+      ],
+      "answer": 0,
+      "explanation": "नागफनी को कैक्टस-भक्षी शलभ द्वारा नियंत्रित करना शिकार समष्टि को नियंत्रित करने में परभक्षी की भूमिका को दर्शाता है।\nThis illustrates biological control via predation."
+    },
+    {
+      "id": "C12BIO-11-125",
+      "q": "समष्टि में यदि प्रजनन-पूर्व वर्ग की तुलना में प्रजनन आयु वर्ग अधिक हो, तो भविष्य में समष्टि आकार कैसा होगा? / If the pre-reproductive group is smaller than the reproductive group, the population is expected to?",
+      "options": [
+        "तेजी से बढ़ेगा (Expanding) / Expand rapidly",
+        "घटेगा (Declining) / Decline",
+        "असीमित बढ़ेगा / Grow infinitely",
+        "स्थिर रहेगा (Stable) / Remain stable"
+      ],
+      "answer": 1,
+      "explanation": "कम प्रजनन-पूर्व वर्ग कलश के आकार का आयु पिरामिड बनाता है जो घटती हुई (declining) समष्टि का संकेत है।\nA smaller pre-reproductive base forms an urn-shaped pyramid indicating a declining population."
+    },
+    {
+      "id": "C12BIO-11-126",
+      "q": "मवेशी द्वारा चरते समय बबूल से बचने और कैलोट्रोपिस से बचने का मुख्य कारण क्रमशः क्या है? / Cattle avoid Acacia and Calotropis respectively due to?",
+      "options": [
+        "काँटे (आकारिकी) और हृदयी ग्लाइकोसाइड (रासायनिक) / Thorns (morphological) and cardiac glycosides (chemical)",
+        "विष और काँटे / Toxins and thorns",
+        "केवल रंग / Only colour",
+        "केवल आकार / Only size"
+      ],
+      "answer": 0,
+      "explanation": "बबूल में काँटे (आकारिकी रक्षा) और कैलोट्रोपिस में विषैला हृदयी ग्लाइकोसाइड (रासायनिक रक्षा) पाया जाता है।\nAcacia has thorns; Calotropis produces cardiac glycosides."
+    },
+    {
+      "id": "C12BIO-11-127",
+      "q": "एक ही वृक्ष पर सह-अस्तित्व रखने वाली मैकआर्थर की 5 वार्बलर जातियाँ किसका उदाहरण हैं? / MacArthur's five closely related species of warblers living on the same tree exemplify?",
+      "options": [
+        "संसाधन विभाजन (Resource partitioning) / Resource partitioning",
+        "परजीविता / Parasitism",
+        "स्पर्धात्मक अपवर्जन / Competitive exclusion",
+        "सहोपकारिता / Mutualism"
+      ],
+      "answer": 0,
+      "explanation": "मैकआर्थर की 5 वार्बलर जातियाँ भोजन खोजने के व्यवहार में अंतर (resource partitioning) दर्शाती हैं।\nMacArthur's warblers exemplify resource partitioning."
+    },
+    {
+      "id": "C12BIO-11-128",
+      "q": "निम्नलिखित में से किसका माप सीधे 'समष्टि घनत्व (N)' को निर्धारित नहीं करता? / Which of the following is NOT used to measure population size/density in NCERT?",
+      "options": [
+        "प्रतिशत आवरण या जैवभार / Per cent cover or biomass",
+        "वायु का रंग / Colour of the air",
+        "कुल संख्या / Total number",
+        "अप्रत्यक्ष सापेक्ष घनत्व (पग चिन्ह/प्रति जाल मछली) / Indirect relative density (pug marks/fish per trap)"
+      ],
+      "answer": 1,
+      "explanation": "समष्टि घनत्व कुल संख्या, जैवभार/प्रतिशत आवरण या अप्रत्यक्ष सूचकांकों (पग चिन्ह, मल गुटिकाएँ, प्रति जाल मछली) से मापा जाता है।\nPopulation size is measured by count, biomass/percent cover, or relative/indirect indices."
+    },
+    {
+      "id": "C12BIO-11-129",
+      "q": "समुद्री मछली और उस पर चिपके कोपीपॉड में कोपीपॉड क्या है? / In the marine fish–copepod interaction, the copepod is a?",
+      "options": [
+        "अंतःपरजीवी (Endoparasite) / Endoparasite",
+        "परभक्षी (Predator) / Predator",
+        "सहभोजी (Commensal) / Commensal",
+        "बाह्यपरजीवी (Ectoparasite) / Ectoparasite"
+      ],
+      "answer": 3,
+      "explanation": "कोपीपॉड समुद्री मछलियों पर पाए जाने वाले सामान्य बाह्यपरजीवी हैं।\nCopepods are common ectoparasites on marine fish."
+    },
+    {
+      "id": "C12BIO-11-130",
+      "q": "अंजीर के पुष्पों का परागण कौन करता है? / Which organism specifically pollinates fig flowers?",
+      "options": [
+        "तितली / Butterfly",
+        "चमगादड़ / Bat",
+        "हवा / Wind",
+        "बर्र की विशिष्ट प्रजाति (Wasp species) / A specific wasp species"
+      ],
+      "answer": 3,
+      "explanation": "कई अंजीर प्रजातियों में प्रत्येक को केवल उसकी साथी बर्र प्रजाति द्वारा ही परागित किया जा सकता है।\nIn many fig species, there is a tight one-to-one relationship with a pollinator wasp species."
+    },
+    {
+      "id": "C12BIO-11-131",
+      "q": "क्या ओफ्रिस आर्किड अपने फूल के परागण हेतु मधुमक्खी को रस (मकरंद) प्रदान करता है? / Does the Mediterranean orchid Ophrys offer nectar reward to the male bee?",
+      "options": [
+        "हाँ, पत्तियाँ खाने को देता है / Yes, leaves to eat",
+        "हाँ, अंडे देने की जगह देता है / Yes, egg-laying sites",
+        "हाँ, प्रचुर मात्रा में शहद देता है / Yes, abundant honey",
+        "नहीं, यह केवल लैंगिक कपट का उपयोग करता है / No, it relies purely on sexual deceit"
+      ],
+      "answer": 3,
+      "explanation": "ओफ्रिस कोई मकरंद या खाद्य पुरस्कार नहीं देता, बल्कि मादा मधुमक्खी के समान पंखुड़ी दिखाकर लैंगिक कपट द्वारा परागण कराता है।\nOphrys uses sexual deceit rather than offering nectar."
+    },
+    {
+      "id": "C12BIO-11-132",
+      "q": "किसी भी जीव की समष्टि में 'पोषण क्षमता' (Carrying capacity - K) किस कारक पर निर्भर करती है? / Carrying capacity (K) of a habitat depends primarily on?",
+      "options": [
+        "जीव के रंग पर / Colour of the organism",
+        "आवास में उपलब्ध संसाधनों (भोजन, स्थान आदि) की सीमा / Available resources in the habitat",
+        "केवल दिन की लंबाई / Only length of day",
+        "केवल हवा की दिशा / Only wind direction"
+      ],
+      "answer": 1,
+      "explanation": "पोषण क्षमता (K) उस अधिकतम संख्या को दर्शाती है जिसे किसी दिए गए आवास के सीमित संसाधन सहारा दे सकते हैं।\nCarrying capacity (K) is determined by the finite resources available in a habitat."
+    },
+    {
+      "id": "C12BIO-11-133",
+      "q": "एक सीमित आवास में समय के साथ समष्टि वृद्धि का सही क्रम क्या है? / What is the correct order of phases in a logistic population growth curve?",
+      "options": [
+        "अनंतस्पर्शी → मंदन → त्वरण → लैग / Asymptote → Deceleration → Acceleration → Lag",
+        "लैग प्रावस्था → त्वरण → मंदन → अनंतस्पर्शी / Lag phase → Acceleration → Deceleration → Asymptote",
+        "मंदन → लैग → त्वरण → अनंतस्पर्शी / Deceleration → Lag → Acceleration → Asymptote",
+        "त्वरण → अनंतस्पर्शी → लैग → मंदन / Acceleration → Asymptote → Lag → Deceleration"
+      ],
+      "answer": 1,
+      "explanation": "लॉजिस्टिक वृद्धि में पहले लैग प्रावस्था, फिर त्वरण, फिर मंदन और अंत में अनंतस्पर्शी (asymptote) आता है।\nThe phases in order are lag → acceleration → deceleration → asymptote."
+    },
+    {
+      "id": "C12BIO-11-134",
+      "q": "चरघातांकी वृद्धि वक्र में 'b - d' का मान यदि धनात्मक हो तो समष्टि का आकार कैसा होगा? / If (b - d) > 0 in exponential growth, what happens to population size?",
+      "options": [
+        "शून्य रहेगा / It stays zero",
+        "घट जाएगा / It decreases",
+        "स्थिर रहेगा / It remains constant",
+        "तेजी से बढ़ेगा / It increases rapidly"
+      ],
+      "answer": 3,
+      "explanation": "धनात्मक 'r' (b > d) होने पर समष्टि का आकार समय के साथ तेजी से बढ़ता है।\nWhen r = (b - d) > 0, population size increases exponentially."
+    },
+    {
+      "id": "C12BIO-11-135",
+      "q": "लॉजिस्टिक वृद्धि समीकरण को किन दो वैज्ञानिकों के नाम से जाना जाता है? / The logistic growth model is named after which two scientists?",
+      "options": [
+        "कॉनल और मैकआर्थर / Connell and MacArthur",
+        "डार्विन और मेंडल / Darwin and Mendel",
+        "वर्हुल्स्ट और पर्ल (Verhulst and Pearl) / Verhulst and Pearl",
+        "वाटसन और क्रिक / Watson and Crick"
+      ],
+      "answer": 2,
+      "explanation": "लॉजिस्टिक वृद्धि को वर्हुल्स्ट-पर्ल लॉजिस्टिक वृद्धि (Verhulst-Pearl Logistic Growth) कहा जाता है।\nLogistic growth is called Verhulst-Pearl Logistic Growth."
+    },
+    {
+      "id": "C12BIO-11-136",
+      "q": "आम की शाखा पर उगने वाला ऑर्किड वृक्ष को न तो लाभ पहुँचाता है और न हानि। यह संबंध क्या कहलाता है? / An orchid growing as an epiphyte on a mango branch neither benefits nor harms the tree. This interaction is:",
+      "options": [
+        "प्रतिस्पर्धा / Competition",
+        "परजीविता / Parasitism",
+        "सहभोजिता (कमेंसलिज़्म) / Commensalism",
+        "असहमभोजिता / Amensalism"
+      ],
+      "answer": 2,
+      "explanation": "सहभोजिता (+, 0) में एक जाति को लाभ मिलता है जबकि दूसरी जाति को न लाभ होता है और न हानि।\nIn commensalism (+, 0), one species benefits while the other is neither benefited nor harmed."
+    },
+    {
+      "id": "C12BIO-11-137",
+      "q": "निम्नलिखित में से किसकी उपस्थिति से मानव समष्टि की वृद्धि दर को कम किया जा सकता है? / Decreasing birth rate (b) or increasing death rate (d) directly affects?",
+      "options": [
+        "सूर्य की ऊर्जा / Solar energy",
+        "प्राकृतिक वृद्धि की अंतर्निहित दर (r) / Intrinsic rate of natural increase (r)",
+        "महासागर का आयतन / Ocean volume",
+        "पर्यावरण की पोषण क्षमता (K) / Carrying capacity (K)"
+      ],
+      "answer": 1,
+      "explanation": "चूंकि r = b - d है, जन्म दर या मृत्यु दर में कोई भी बदलाव सीधे r को प्रभावित करता है।\nChanges in b or d directly alter the intrinsic rate of natural increase (r)."
+    },
+    {
+      "id": "C12BIO-11-138",
+      "q": "क्या एक ही जाति के दो जीवों के बीच भोजन के लिए संघर्ष अंतरजातीय स्पर्धा कहलाएगा? / Competition among individuals of the SAME species is called?",
+      "options": [
+        "अंतःजातीय स्पर्धा (Intraspecific competition) / Intraspecific competition",
+        "सहोपकारिता / Mutualism",
+        "सहभोजिता / Commensalism",
+        "अंतरजातीय स्पर्धा (Interspecific competition) / Interspecific competition"
+      ],
+      "answer": 0,
+      "explanation": "एक ही जाति के सदस्यों के बीच स्पर्धा को अंतःजातीय स्पर्धा कहते हैं, जबकि दो भिन्न जातियों के बीच स्पर्धा को अंतरजातीय स्पर्धा कहते हैं।\nCompetition within the same species is intraspecific competition."
+    },
+    {
+      "id": "C12BIO-11-139",
+      "q": "निम्नलिखित में से कौन सा 'जैव-नियंत्रण' और 'पारिस्थितिकी संतुलन' दोनों में सहायक है? / Which ecological role keeps prey populations from exceeding habitat limits and preserves species diversity?",
+      "options": [
+        "केवल परजीवी / Only parasites",
+        "परभक्षी (Predators) / Predators",
+        "केवल सहभोजी / Only commensals",
+        "केवल अपघटक / Only decomposers"
+      ],
+      "answer": 1,
+      "explanation": "परभक्षी शिकार समष्टि को नियंत्रित रखने के साथ-साथ प्रतिस्पर्धी शिकार जातियों के बीच स्पर्धा तीव्रता घटाकर जाति विविधता भी बनाए रखते हैं।\nPredators control prey populations and maintain species diversity by reducing competition intensity."
+    },
+    {
+      "id": "C12BIO-11-140",
+      "q": "किसी पारितंत्र में 'अतिरिक्त परभक्षण' (prudent predator) का क्या सिद्धांत है? / Why are predators in nature generally considered 'prudent'?",
+      "options": [
+        "वे शिकार को पूर्णतः समाप्त नहीं करते क्योंकि ऐसा करने से वे स्वयं भोजन के बिना विलुप्त हो जाएँगे / They do not overexploit prey, otherwise prey goes extinct followed by predator extinction",
+        "वे शिकार को कभी नहीं मारते / They never kill prey",
+        "वे केवल घास खाते हैं / They eat only grass",
+        "वे केवल दिन में सोते हैं / They sleep all day"
+      ],
+      "answer": 0,
+      "explanation": "प्रकृति में परभक्षी विवेकशील (prudent) होते हैं क्योंकि यदि वे शिकार का अति-दोहन कर दें तो शिकार विलुप्त हो जाएगा और भोजन के अभाव में परभक्षी भी समाप्त हो जाएगा।\nPredators are 'prudent' because overexploiting prey leads to extinction of both prey and predator."
+    },
+    {
+      "id": "C12BIO-11-141",
+      "q": "अभिकथन (A): संसाधन विभाजन स्पर्धात्मक अपवर्जन का विकल्प है। कारण (R): इससे संबंधित जातियाँ अलग-अलग समय या तरीकों से भोजन प्राप्त कर साथ रह सकती हैं। / Assertion (A): Resource partitioning is an alternative to competitive exclusion. Reason (R): It allows closely related species to co-exist by differing in foraging times or patterns.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सत्य है परंतु R असत्य है / A is true but R is false"
+      ],
+      "answer": 2,
+      "explanation": "संसाधन विभाजन द्वारा जातियाँ भोजन खोजने के समय या पैटर्न को बदलकर स्पर्धा से बचती हैं और सह-अस्तित्व रखती हैं।\nResource partitioning promotes co-existence by allowing species to avoid direct competition."
+    },
+    {
+      "id": "C12BIO-11-142",
+      "q": "पेनिसिलियम कवक द्वारा स्रावित पेनिसिलिन जीवाणु स्टेफिलोकोकस की वृद्धि रोकता है, जबकि स्वयं कवक अप्रभावित रहता है। यह अंतःक्रिया क्या है? / Penicillium secreting penicillin that inhibits Staphylococcus bacteria while remaining unaffected itself is an example of:",
+      "options": [
+        "सहभोजिता (कमेंसलिज़्म) / Commensalism",
+        "सहोपकारिता (म्यूचुअलिज़्म) / Mutualism",
+        "असहमभोजिता (अमेन्सलिज़्म) / Amensalism",
+        "परभक्षण (प्रिडेशन) / Predation"
+      ],
+      "answer": 2,
+      "explanation": "अमेन्सलिज़्म (-, 0) में एक जाति को हानि होती है और दूसरी अप्रभावित रहती है। (नोट: बड़े वृक्ष द्वारा छोटे पौधों को छाया देना कभी-कभी प्रकाश के लिए असममित प्रतिस्पर्धा माना जाता है; पेनिसिलियम-स्टेफिलोकोकस अधिक स्पष्ट उदाहरण है।)\nIn amensalism (-, 0), one species is harmed while the other is unaffected. (Note: Canopy shading is sometimes debated as asymmetric competition for light, whereas Penicillium inhibiting Staphylococcus is an unambiguous example.)"
+    },
+    {
+      "id": "C12BIO-11-143",
+      "q": "अंतिम समष्टि घनत्व ज्ञात करते समय यदि समय अंतराल t में आप्रवासन व उत्प्रवासन शून्य हों, तो सूत्र क्या बनेगा? / If immigration (I) and emigration (E) are zero, how does N_{t+1} depend on B and D?",
+      "options": [
+        "N_{t+1} = N_t - B + D / N_{t+1} = N_t - B + D",
+        "N_{t+1} = N_t + (B + D) / N_{t+1} = N_t + (B + D)",
+        "N_{t+1} = N_t + (B - D) / N_{t+1} = N_t + (B - D)",
+        "N_{t+1} = N_t × B × D / N_{t+1} = N_t × B × D"
+      ],
+      "answer": 2,
+      "explanation": "I = 0 और E = 0 होने पर समीकरण सरल होकर N_{t+1} = N_t + (B - D) बन जाता है।\nWhen I = 0 and E = 0, N_{t+1} = N_t + (B - D)."
+    },
+    {
+      "id": "C12BIO-11-144",
+      "q": "निम्नलिखित में से किस जाति का नाम 'माइकोराइजा' से जुड़ा है? / Fungi forming mycorrhizal associations with plant roots frequently belong to?",
+      "options": [
+        "बैसिलस / Bacillus",
+        "ऐज़ोटोबैक्टर / Azotobacter",
+        "लैक्टोबैसिलस / Lactobacillus",
+        "ग्लोमस (Glomus) / Glomus"
+      ],
+      "answer": 3,
+      "explanation": "ग्लोमस वंश के कवक उच्च पादपों की जड़ों के साथ माइकोराइजा बनाते हैं।\nFungi of genus Glomus commonly form mycorrhizal associations."
+    },
+    {
+      "id": "C12BIO-11-145",
+      "q": "मधुमक्खी और ऑर्किड (ऑफ्रीस) में पुष्प की एक पंखुड़ी का मादा मक्खी जैसा दिखना किसका उदाहरण है? / A petal of the Mediterranean orchid Ophrys resembling a female bee to ensure pollination is an example of:",
+      "options": [
+        "लैंगिक छद्मवेश (सेक्सुअल डिसीट) / Sexual deceit",
+        "असहमभोजिता / Amensalism",
+        "ऊपरी परजीविता / Ectoparasitism",
+        "स्पर्धात्मक बहिष्कार / Competitive exclusion"
+      ],
+      "answer": 0,
+      "explanation": "भूमध्यसागरीय ऑर्किड ऑफ्रीस में एक पंखुड़ी मादा मधुमक्खी के समान दिखती है; नर मधुमक्खी छद्ममैथुन (pseudocopulation) द्वारा परागण करता है।\nIn Ophrys, one petal mimics a female bee, inducing male bees to pseudocopulate and inadvertently pollinate the flower—an example of sexual deceit."
+    },
+    {
+      "id": "C12BIO-11-146",
+      "q": "सहोपकारिता (Mutualism) के संदर्भ में 'पादप-जंतु' अंतःक्रियाओं में पौधे जंतुओं को क्या पुरस्कार (rewards) प्रदान करते हैं? / What rewards do plants generally offer to animal pollinators and seed dispersers?",
+      "options": [
+        "हृदयी ग्लाइकोसाइड / Cardiac glycosides",
+        "विष और काँटे / Toxins and thorns",
+        "केवल सूखी छाल / Only dry bark",
+        "परागकण और मकरंद (तथा रसीले फल) / Pollen and nectar (and juicy/nutritious fruits)"
+      ],
+      "answer": 3,
+      "explanation": "पौधे परागणकों को परागकण व मकरंद और बीज प्रकीर्णकों को रसीले एवं पोषक फल पुरस्कार रूप में देते हैं।\nPlants offer pollen and nectar to pollinators, and juicy nutritious fruits to seed dispersers."
+    },
+    {
+      "id": "C12BIO-11-147",
+      "q": "कुछ पौधों की रक्षा हेतु उत्पादित रसायन 'कुनैन' (Quinine) किस श्रेणी का रक्षा तंत्र है? / Quinine produced by plants serves ecologically as?",
+      "options": [
+        "लैंगिक आकर्षण / Sexual attractant",
+        "आकारिकी रक्षा / Morphological defense",
+        "पोषक तत्व / Primary nutrient",
+        "शाकाहारियों से रासायनिक रक्षा / Chemical defense against grazers and browsers"
+      ],
+      "answer": 3,
+      "explanation": "कुनैन, कैफीन, निकोटीन, स्ट्राइकनिन और अफीम जैसे पदार्थ पौधों द्वारा चरने वालों से बचाव हेतु उत्पन्न किए जाते हैं।\nQuinine is a chemical defense against grazers and browsers."
+    },
+    {
+      "id": "C12BIO-11-148",
+      "q": "किसी भी जीव की समष्टि का 'घनत्व' (Population density) मापने के लिए सर्वाधिक प्रचलित सरल माप क्या है? / What is the simplest common way to express population density?",
+      "options": [
+        "केवल वर्षा / Rainfall only",
+        "प्रति इकाई क्षेत्र/आयतन में जीवों की कुल संख्या / Total number of individuals per unit area/volume",
+        "केवल सबसे बड़े जीव का भार / Weight of the largest individual only",
+        "केवल हवा की गति / Wind speed only"
+      ],
+      "answer": 1,
+      "explanation": "समष्टि का आकार या घनत्व सामान्यतः प्रति इकाई क्षेत्र या आयतन में जीवों की कुल संख्या द्वारा व्यक्त किया जाता है।\nPopulation density is most commonly expressed as total number of individuals per unit area or volume."
+    },
+    {
+      "id": "C12BIO-11-149",
+      "q": "एकल जीव की आयु की तुलना में 'समष्टि आयु वितरण' को ग्राफ पर दर्शाने से क्या बनता है? / Plotting the percentage of individuals of different ages in a population yields?",
+      "options": [
+        "ऊर्जा पिरामिड (Pyramid of energy) / Pyramid of energy",
+        "जैवभार पिरामिड (Pyramid of biomass) / Pyramid of biomass",
+        "खाद्य जाल (Food web) / Food web",
+        "आयु पिरामिड (Age pyramid) / Age pyramid"
+      ],
+      "answer": 3,
+      "explanation": "किसी समष्टि के विभिन्न आयु वर्गों के व्यक्तियों का वितरण ग्राफ पर दर्शाने पर आयु पिरामिड (age pyramid) बनता है।\nPlotting age distribution yields an age pyramid."
+    },
+    {
+      "id": "C12BIO-11-150",
+      "q": "कैलोपोट्रोपिस (आक) पौधे चरने वाले मवेशियों से अपनी रक्षा के लिए कौन-सा रासायनिक पदार्थ उत्पन्न करते हैं? / Which defensive chemical compound is produced by Calotropis plants to deter browsing cattle and goats?",
+      "options": [
+        "हृदयी ग्लाइकोसाइड्स (cardiac glycosides) / Cardiac glycosides",
+        "इंसुलिन / Insulin",
+        "पेप्सिन / Pepsin",
+        "लिग्नोसेलूलोज़ / Lignocellulose"
+      ],
+      "answer": 0,
+      "explanation": "कैलोट्रोपिस अत्यंत विषैले हृदयी ग्लाइकोसाइड्स का उत्पादन करता है, इसलिए मवेशी और बकरियाँ कभी इसे नहीं चरतीं।\nCalotropis produces highly poisonous cardiac glycosides, which deter grazing cattle and goats."
+    },
+    {
+      "id": "C12BIO-11-151",
+      "q": "सामान्यतः मानव द्वारा व्यावसायिक रूप से निकाले जाने वाले निकोटीन और कैफीन वास्तव में पौधों के लिए क्या कार्य करते हैं? / Nicotine and caffeine extracted commercially by humans actually act as what for the plants?",
+      "options": [
+        "परागणकों को बुलाने वाले इत्र / Perfume to attract pollinators",
+        "प्रकाश संश्लेषण के वर्णक / Photosynthetic pigments",
+        "बीज अंकुरण हार्मोन / Seed germination hormones",
+        "चरने वाले जंतुओं से सुरक्षा हेतु रासायनिक रक्षा / Chemical defenses against grazers and browsers"
+      ],
+      "answer": 3,
+      "explanation": "मनुष्य जिन रसायनों (निकोटीन, कैफीन, कुनैन, स्ट्राइकनिन, अफीम) को व्यावसायिक रूप से निकालता है, वे वास्तव में पौधों में शाकाहारियों से सुरक्षा हेतु बनते हैं।\nThey are produced by plants as defenses against grazers and browsers."
+    },
+    {
+      "id": "C12BIO-11-152",
+      "q": "परजीविता (+, -) और परभक्षण (+, -) में एक प्रमुख अंतर क्या है? / What is a major difference between predation and parasitism?",
+      "options": [
+        "परजीवी केवल हवा में रहते हैं / Parasites live only in air",
+        "परभक्षी सामान्यतः शिकार को तुरंत मार देता है, जबकि परजीवी परपोषी के साथ रहकर उसे धीरे-धीरे कमजोर करता है / Predators usually kill prey quickly, while parasites live on/in the host reducing fitness gradually",
+        "परभक्षी पौधे होते हैं / Predators are always plants",
+        "दोनों में कोई अंतर नहीं / No difference at all"
+      ],
+      "answer": 1,
+      "explanation": "परभक्षी प्रायः शिकार को मारकर खाते हैं, जबकि परजीवी परपोषी पर या उसके भीतर रहकर उसका शोषण करते हैं व धीरे-धीरे कमजोर बनाते हैं।\nPredators kill prey, whereas parasites typically weaken their hosts while living on or in them."
+    },
+    {
+      "id": "C12BIO-11-153",
+      "q": "सहोपकारिता (Mutualism) का उदाहरण नहीं है: / Which is NOT an example of mutualism?",
+      "options": [
+        "बगुला और चरने वाले मवेशी / Cattle egret and grazing cattle",
+        "लाइकेन / Lichens",
+        "अंजीर और बर्र / Fig and wasp",
+        "माइकोराइजा / Mycorrhizae"
+      ],
+      "answer": 0,
+      "explanation": "बगुला और चरने वाले मवेशी सहभोजिता (+, 0) का उदाहरण हैं, जबकि लाइकेन, माइकोराइजा व अंजीर-बर्र सहोपकारिता (+, +) हैं।\nCattle egret and grazing cattle represent commensalism, not mutualism."
+    },
+    {
+      "id": "C12BIO-11-154",
+      "q": "लॉजिस्टिक वृद्धि में किस बिंदु पर समष्टि की वास्तविक वृद्धि दर (dN/dt) अधिकतम होती है? / At which population size N is growth rate (dN/dt) maximum in the logistic model?",
+      "options": [
+        "K / 2 पर / At K / 2",
+        "N = 0 पर / At N = 0",
+        "N = 2K पर / At N = 2K",
+        "N = K पर / At N = K"
+      ],
+      "answer": 0,
+      "explanation": "वर्हुल्स्ट-पर्ल लॉजिस्टिक समीकरण में dN/dt का मान तब अधिकतम होता है जब N = K / 2 हो।\nIn logistic growth, dN/dt reaches its maximum value when N = K / 2."
+    }
+  ]
+}

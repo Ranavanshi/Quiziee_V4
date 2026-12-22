@@ -1,0 +1,1843 @@
+{
+  "chapter": 6,
+  "chapterName": "विकास / Evolution",
+  "subject": "Biology",
+  "questions": [
+    {
+      "id": "C12BIO-06-001",
+      "q": "ब्रह्मांड की उत्पत्ति को समझाने वाला महाविस्फोट सिद्धांत (बिग बैंग थ्योरी) लगभग कितने वर्ष पुराना है? / According to the Big Bang theory, the universe originated approximately how many years ago?",
+      "options": [
+        "लगभग 2 मिलियन वर्ष पूर्व / About 2 million years ago",
+        "लगभग 20 बिलियन वर्ष पूर्व / About 20 billion years ago",
+        "लगभग 500 मिलियन वर्ष पूर्व / About 500 million years ago",
+        "लगभग 4.5 बिलियन वर्ष पूर्व / About 4.5 billion years ago"
+      ],
+      "answer": 1,
+      "explanation": "बिग बैंग सिद्धांत के अनुसार ब्रह्मांड की उत्पत्ति लगभग 20 बिलियन वर्ष पूर्व हुई थी।\nAccording to the Big Bang theory, the universe originated around 20 billion years ago."
+    },
+    {
+      "id": "C12BIO-06-002",
+      "q": "सौर मंडल में पृथ्वी का निर्माण लगभग कितने वर्ष पूर्व हुआ था? / The Earth is supposed to have been formed about how many years ago?",
+      "options": [
+        "लगभग 1 बिलियन वर्ष पूर्व / About 1 billion years ago",
+        "लगभग 4.5 बिलियन वर्ष पूर्व / About 4.5 billion years ago",
+        "लगभग 20 बिलियन वर्ष पूर्व / About 20 billion years ago",
+        "लगभग 10,000 वर्ष पूर्व / About 10,000 years ago"
+      ],
+      "answer": 1,
+      "explanation": "मिल्की वे आकाशगंगा में पृथ्वी लगभग 4.5 बिलियन वर्ष पूर्व बनी थी और जीवन उसके ~500 मिलियन वर्ष बाद (~4 BYA) उत्पन्न हुआ।\nEarth formed about 4.5 billion years back, and life appeared roughly 500 million years after that (~4 BYA)."
+    },
+    {
+      "id": "C12BIO-06-003",
+      "q": "आदिम पृथ्वी के वातावरण में कौन सी गैस मुख्यतः अनुपस्थित थी (अपचायक वातावरण)? / Which gas was absent in the primitive reducing atmosphere of early Earth?",
+      "options": [
+        "हाइड्रोजन ($H_2$) / Hydrogen ($H_2$)",
+        "अमोनिया ($NH_3$) / Ammonia ($NH_3$)",
+        "मीथेन ($CH_4$) / Methane ($CH_4$)",
+        "मुक्त ऑक्सीजन ($O_2$) / Free oxygen ($O_2$)"
+      ],
+      "answer": 3,
+      "explanation": "प्रारंभिक पृथ्वी के वातावरण में मुक्त ऑक्सीजन नहीं थी; जलवाष्प, मीथेन, कार्बन डाइऑक्साइड और अमोनिया मौजूद थे।\nThere was no free oxygen atmosphere on early Earth; water vapour, methane, $CO_2$, and ammonia prevailed."
+    },
+    {
+      "id": "C12BIO-06-004",
+      "q": "लुई पाश्चर ने अपने सावधानीपूर्वक किए गए प्रयोगों द्वारा किस सिद्धांत को पूर्णतः गलत सिद्ध किया? / Louis Pasteur experimentally disproved which theory of origin of life?",
+      "options": [
+        "हार्डी-वाइनबर्ग सिद्धांत / Hardy-Weinberg principle",
+        "प्राकृतिक वरण / Natural selection",
+        "रासायनिक विकास सिद्धांत / Chemical evolution",
+        "स्वतः जनन सिद्धांत (स्पॉन्टेनियस जेनरेशन) / Theory of spontaneous generation"
+      ],
+      "answer": 3,
+      "explanation": "पाश्चर ने दिखाया कि पूर्व-रोगाणुहित फ्लास्क में मृत यीस्ट से जीव उत्पन्न नहीं होते; जीवन केवल पूर्व-स्थित जीवन से उत्पन्न होता है।\nLouis Pasteur demonstrated that life comes only from pre-existing life, disproving spontaneous generation."
+    },
+    {
+      "id": "C12BIO-06-005",
+      "q": "जीवन की उत्पत्ति 'रासायनिक विकास' द्वारा अजीवित कार्बनिक अणुओं से हुई — यह किसने प्रस्तावित किया था? / Who proposed that the first form of life originated from pre-existing non-living organic molecules (chemical evolution)?",
+      "options": [
+        "पाश्चर और मेंडल / Pasteur and Mendel",
+        "ओपेरिन (रूस) और हाल्डेन (इंग्लैंड) / Oparin (Russia) and Haldane (England)",
+        "डार्विन और लैमार्क / Darwin and Lamarck",
+        "वाटसन और क्रिक / Watson and Crick"
+      ],
+      "answer": 1,
+      "explanation": "ओपेरिन और हाल्डेन ने प्रस्तावित किया कि प्रथम जीवन पूर्व-स्थित निर्जीव कार्बनिक अणुओं (RNA, प्रोटीन आदि) से उत्पन्न हुआ।\nOparin and Haldane proposed that life arose from non-living organic molecules through chemical evolution."
+    },
+    {
+      "id": "C12BIO-06-006",
+      "q": "एस. एल. मिलर ने 1953 में अपने प्रयोगशाला प्रयोग में किन गैसों के मिश्रण से अमीनो अम्लों का संश्लेषण किया था? / In S. L. Miller's 1953 experiment, which mixture of gases produced amino acids in a closed flask at 800°C?",
+      "options": [
+        "$CO$, $O_2$ और $Cl_2$ / $CO$, $O_2$ and $Cl_2$",
+        "केवल $O_2$ और $H_2O$ / $O_2$ and $H_2O$ only",
+        "$O_2$, $N_2$ और $CO_2$ / $O_2$, $N_2$ and $CO_2$",
+        "$CH_4$, $H_2$, $NH_3$ और जलवाष्प / $CH_4$, $H_2$, $NH_3$ and water vapour"
+      ],
+      "answer": 3,
+      "explanation": "मिलर ने 800°C पर $CH_4$, $H_2$, $NH_3$ और जलवाष्प युक्त फ्लास्क में विद्युत विसर्जन कर अमीनो अम्लों का निर्माण देखा।\nS. L. Miller created electric discharge at 800°C in a closed flask containing $CH_4$, $H_2$, $NH_3$, and water vapour, observing formation of amino acids."
+    },
+    {
+      "id": "C12BIO-06-007",
+      "q": "एस. एल. मिलर के प्रयोग में गैसों के मिश्रण का तापमान लगभग कितना रखा गया था? / What temperature was maintained in S. L. Miller's closed flask experiment?",
+      "options": [
+        "2000°C / 2000°C",
+        "800°C / 800°C",
+        "100°C / 100°C",
+        "0°C / 0°C"
+      ],
+      "answer": 1,
+      "explanation": "मिलर ने प्रारंभिक पृथ्वी की परिस्थितियाँ दर्शाने हेतु फ्लास्क में 800°C तापमान बनाए रखा।\nMiller maintained a temperature of 800°C in the flask."
+    },
+    {
+      "id": "C12BIO-06-008",
+      "q": "कुछ वैज्ञानिकों की मान्यता कि जीवन के बीजाणु (स्पोर्स) बाहरी अंतरिक्ष से पृथ्वी पर आए, क्या कहलाती है? / The theory suggesting units of life called spores were transferred to different planets including Earth is called:",
+      "options": [
+        "अभिसारी विकास / Convergent evolution",
+        "सॉल्टेशन / Saltation",
+        "पैनस्पर्मिया (Panspermia) / Panspermia",
+        "बायोजेनेसिस / Biogenesis"
+      ],
+      "answer": 2,
+      "explanation": "ग्रीक विचारकों का पैनस्पर्मिया सिद्धांत मानता था कि जीवन की इकाइयाँ (स्पोर्स) अन्य ग्रहों से पृथ्वी पर आईं।\nPanspermia proposes that units of life called spores were transferred from outer space to Earth."
+    },
+    {
+      "id": "C12BIO-06-009",
+      "q": "पृथ्वी पर जीवन के प्रथम अकोशिकीय रूप (RNA, प्रोटीन, पॉलीसैकेराइड आदि के विशाल कैप्सूल) लगभग कब उत्पन्न हुए होंगे? / The first non-cellular forms of life could have originated approximately how long ago?",
+      "options": [
+        "लगभग 200 मिलियन वर्ष पूर्व / About 200 million years ago",
+        "लगभग 10,000 वर्ष पूर्व / About 10,000 years ago",
+        "लगभग 3 बिलियन वर्ष पूर्व / About 3 billion years ago",
+        "लगभग 20 बिलियन वर्ष पूर्व / About 20 billion years ago"
+      ],
+      "answer": 2,
+      "explanation": "जीवन के प्रथम अकोशिकीय रूप लगभग 3 बिलियन वर्ष पूर्व उत्पन्न हुए होंगे।\nThe first non-cellular forms of life could have originated about 3 billion years back."
+    },
+    {
+      "id": "C12BIO-06-010",
+      "q": "पृथ्वी पर प्रथम कोशिकीय जीवन रूप लगभग कब प्रकट हुए थे? / The first cellular forms of life appeared on Earth about:",
+      "options": [
+        "लगभग 4.5 बिलियन वर्ष पूर्व / About 4.5 billion years ago",
+        "लगभग 2000 मिलियन वर्ष पूर्व (2 BYA) / About 2000 million years ago",
+        "लगभग 500 मिलियन वर्ष पूर्व / About 500 million years ago",
+        "लगभग 65 मिलियन वर्ष पूर्व / About 65 million years ago"
+      ],
+      "answer": 1,
+      "explanation": "प्रथम कोशिकीय जीवन रूप लगभग 2000 मिलियन वर्ष पूर्व (2 बिलियन वर्ष पहले) प्रकट हुए थे।\nThe first cellular forms of life appeared on Earth about 2000 million years ago."
+    },
+    {
+      "id": "C12BIO-06-011",
+      "q": "चार्ल्स डार्विन ने विश्व भ्रमण किस प्रसिद्ध जहाज पर किया था? / On which famous ship did Charles Darwin make his sea voyage around the world?",
+      "options": [
+        "एच. एम. एस. बीगल (H.M.S. Beagle) / H.M.S. Beagle",
+        "विक्टोरिया / Victoria",
+        "टाइटैनिक / Titanic",
+        "डिस्कवरी / Discovery"
+      ],
+      "answer": 0,
+      "explanation": "चार्ल्स डार्विन ने एच. एम. एस. बीगल नामक जहाज से विश्व भ्रमण कर प्राकृतिक वरण के सिद्धांत की नींव रखी।\nCharles Darwin sailed around the world in the ship H.M.S. Beagle."
+    },
+    {
+      "id": "C12BIO-06-012",
+      "q": "डार्विन के अनुसार 'योग्यतम की उत्तरजीविता' (Fitness) का अंतिम और वास्तविक अर्थ क्या है? / According to Darwin, 'fitness' ultimately and only refers to:",
+      "options": [
+        "अधिकतम गति / Highest speed",
+        "जनन योग्यता (अधिक संतति छोड़ना) / Reproductive fitness",
+        "अधिकतम आयु / Longest lifespan",
+        "शारीरिक आकार / Physical size"
+      ],
+      "answer": 1,
+      "explanation": "डार्विन के अनुसार फिटनेस का अर्थ केवल जनन योग्यता (रिप्रोडक्टिव फिटनेस) है — जो अधिक संतानें छोड़ते हैं वे प्रकृति द्वारा चुने जाते हैं।\nAccording to Darwin, fitness refers ultimately and only to reproductive fitness."
+    },
+    {
+      "id": "C12BIO-06-013",
+      "q": "किस प्रकृतिविद् ने मलय द्वीपसमूह (Malay Archipelago) में कार्य कर डार्विन के समान ही निष्कर्ष निकाले थे? / Which naturalist worked in the Malay Archipelago and independently arrived at conclusions similar to Darwin's?",
+      "options": [
+        "ह्यूगो डी व्रीज / Hugo de Vries",
+        "अर्न्स्ट हेकेल / Ernst Haeckel",
+        "जीन बैपटिस्ट लैमार्क / Jean Baptiste Lamarck",
+        "अल्फ्रेड वालेस / Alfred Wallace"
+      ],
+      "answer": 3,
+      "explanation": "अल्फ्रेड वालेस ने मलय द्वीपसमूह में कार्य कर प्राकृतिक वरण के समान सिद्धांत प्रस्तुत किया था।\nAlfred Wallace worked in the Malay Archipelago and came to similar conclusions as Darwin."
+    },
+    {
+      "id": "C12BIO-06-014",
+      "q": "निम्नलिखित में से किसने विशेष सृष्टि सिद्धांत (Theory of Special Creation) का तीन मान्यताओं के रूप में उल्लेख किया है? / Special creation theory states that:",
+      "options": [
+        "सभी जीव आज वैसे ही बने हैं जैसे पहले थे, विविधता सदा समान रही, पृथ्वी ~4000 वर्ष पुरानी है / All living organisms were created as such, diversity was always the same, Earth is ~4000 years old",
+        "जीवन रसायनों से बना / Life evolved from chemicals",
+        "डार्विन ने सब कुछ बनाया / Darwin created everything",
+        "पृथ्वी 4.5 बिलियन वर्ष पुरानी है / Earth is 4.5 billion years old"
+      ],
+      "answer": 0,
+      "explanation": "विशेष सृष्टि सिद्धांत के तीनों विचारों को 19वीं सदी में वैज्ञानिक प्रमाणों द्वारा चुनौती दी गई।\nSpecial creation held that species are immutable, diversity is constant, and Earth is about 4,000 years old."
+    },
+    {
+      "id": "C12BIO-06-015",
+      "q": "मिलर के प्रयोग के पश्चात अन्य वैज्ञानिकों ने भी इसी प्रकार की परिस्थितियों में किन कार्बनिक अणुओं का निर्माण देखा? / Similar experiments following Miller's observed the formation of:",
+      "options": [
+        "शर्कराएँ, नाइट्रोजन क्षार, वर्णक और वसा / Sugars, nitrogen bases, pigments and fats",
+        "केवल पत्थर / Only rocks",
+        "केवल क्लोरीन / Only chlorine",
+        "केवल ऑक्सीजन / Only oxygen"
+      ],
+      "answer": 0,
+      "explanation": "मिलर जैसे प्रयोगों में अमीनो अम्लों के अतिरिक्त शर्करा, नाइट्रोजन क्षार, वर्णक और वसा भी बनते देखे गए।\nScientists observed formation of sugars, nitrogen bases, pigments, and fats in similar experiments."
+    },
+    {
+      "id": "C12BIO-06-016",
+      "q": "पृथ्वी की चट्टानों में पाए जाने वाले प्राचीन जीवों के कठोर अवशेष क्या कहलाते हैं? / Remains of hard parts of life-forms found in sedimentary rocks are called:",
+      "options": [
+        "अंग / Organs",
+        "युग्मक / Gametes",
+        "जीवाश्म (फॉसिल्स) / Fossils",
+        "एंजाइम / Enzymes"
+      ],
+      "answer": 2,
+      "explanation": "चट्टानों में संरक्षित प्राचीन जीवों के अवशेष जीवाश्म कहलाते हैं जो जीवाश्मिकी (पैलियंटोलॉजी) के प्रमाण हैं।\nFossils are remains of hard parts of life-forms found in rocks and provide paleontological evidence for evolution."
+    },
+    {
+      "id": "C12BIO-06-017",
+      "q": "जीवाश्मों की आयु का निर्धारण किस विधि से किया जाता है? / The age of fossils is calculated by which method?",
+      "options": [
+        "क्रोमैटोग्राफी / Chromatography",
+        "PCR / PCR",
+        "सूक्ष्मदर्शी / Microscopy",
+        "रेडियोधर्मी काल निर्धारण (रेडियोएक्टिव डेटिंग) / Radioactive dating"
+      ],
+      "answer": 3,
+      "explanation": "चट्टानों व जीवाश्मों की आयु का अनुमान रेडियोधर्मी समस्थानिकों की क्षय दर (रेडियोएक्टिव डेटिंग) से लगाया जाता है।\nAges of fossils and rocks are estimated using radioactive dating."
+    },
+    {
+      "id": "C12BIO-06-018",
+      "q": "विकास के लिए भ्रूणीय प्रमाण का प्रस्ताव किसने दिया था जिसे बाद में कार्ल अर्न्स्ट वॉन बेयर ने अस्वीकार कर दिया? / Embryological support for evolution was proposed by whom and later disapproved by Karl Ernst von Baer?",
+      "options": [
+        "लैमार्क / Lamarck",
+        "ह्यूगो डी व्रीज / Hugo de Vries",
+        "अर्न्स्ट हेकेल / Ernst Haeckel",
+        "चार्ल्स डार्विन / Charles Darwin"
+      ],
+      "answer": 2,
+      "explanation": "हेकेल के पुनरावृत्ति नियम को वॉन बेयर ने यह दिखाकर अस्वीकार किया कि भ्रूण अन्य जीवों के वयस्क चरण से कभी नहीं गुजरते।\nErnst Haeckel proposed embryological support, which Karl Ernst von Baer disapproved by noting embryos never pass through adult stages of other animals."
+    },
+    {
+      "id": "C12BIO-06-019",
+      "q": "वे अंग जिनकी आधारभूत संरचना व उत्पत्ति समान हो किंतु कार्य भिन्न हों, क्या कहलाते हैं? / Organs having the same anatomical structure and origin but performing different functions are called:",
+      "options": [
+        "अवशेषी अंग / Vestigial organs",
+        "सहलग्न अंग / Linked organs",
+        "समजात अंग (होमोलोगस ऑर्गन्स) / Homologous organs",
+        "समवृत्ति अंग (एनालोगस ऑर्गन्स) / Analogous organs"
+      ],
+      "answer": 2,
+      "explanation": "समजात अंग अपसारी विकास (divergent evolution) और समान पूर्वजता को दर्शाते हैं।\nHomologous organs share common ancestry and structure but perform different functions, indicating divergent evolution."
+    },
+    {
+      "id": "C12BIO-06-020",
+      "q": "समजात अंग (Homology) किस प्रकार के विकास को दर्शाते हैं? / Homology is based on which type of evolution?",
+      "options": [
+        "सॉल्टेशन / Saltation",
+        "अपसारी विकास (डाइवर्जेंट इवोल्यूशन) / Divergent evolution",
+        "अंतःप्रजनन / Inbreeding",
+        "अभिसारी विकास (कन्वर्जेंट इवोल्यूशन) / Convergent evolution"
+      ],
+      "answer": 1,
+      "explanation": "समान पूर्वज संरचनाएँ भिन्न आवश्यकताओं के अनुसार अलग-अलग दिशाओं में विकसित होती हैं, जिसे अपसारी विकास कहते हैं।\nHomology indicates divergent evolution from a common ancestor."
+    },
+    {
+      "id": "C12BIO-06-021",
+      "q": "बोगेनविलिया का काँटा और कुकुरबिटा का प्रतान (टेंड्रिल) किसका उदाहरण हैं? / Thorns of Bougainvillea and tendrils of Cucurbita represent:",
+      "options": [
+        "समजातता (अपसारी विकास) / Homology (divergent evolution)",
+        "सहजीविता / Mutualism",
+        "परजीविता / Parasitism",
+        "समवृत्तिता (अभिसारी विकास) / Analogy (convergent evolution)"
+      ],
+      "answer": 0,
+      "explanation": "बोगेनविलिया का काँटा और कुकुरबिटा का प्रतान दोनों कक्षीय कली (अंगीय संरचना) से विकसित हुए हैं किंतु कार्य भिन्न हैं, अतः ये समजात हैं।\nBoth thorns of Bougainvillea and tendrils of Cucurbita are modified axillary buds performing different functions, exemplifying homology."
+    },
+    {
+      "id": "C12BIO-06-022",
+      "q": "व्हेल, चमगादड़, चीता और मनुष्य के अग्रपाद (forelimbs) किस प्रकार के अंगों के उदाहरण हैं? / Forelimbs of whales, bats, cheetah, and humans are classic examples of:",
+      "options": [
+        "अक्रिय अंग / Inactive organs",
+        "समजात अंग / Homologous organs",
+        "अवशेषी अंग / Vestigial organs",
+        "समवृत्ति अंग / Analogous organs"
+      ],
+      "answer": 1,
+      "explanation": "इन सभी स्तनधारियों के अग्रपाद में ह्यूमरस, रेडियस, अल्ना, कार्पल्स, मेटाकार्पल्स और फैलेंजीज का समान अस्थि विन्यास है।\nThey share the same pattern of bones (humerus, radius, ulna, carpals, metacarpals, phalanges) adapted for different functions."
+    },
+    {
+      "id": "C12BIO-06-023",
+      "q": "वे अंग जिनकी संरचना व उत्पत्ति भिन्न हो किंतु कार्य समान हों, क्या कहलाते हैं? / Organs that are anatomically different in structure and origin but perform similar functions are called:",
+      "options": [
+        "समवृत्ति अंग (एनालोगस ऑर्गन्स) / Analogous organs",
+        "अवशेषी अंग / Vestigial organs",
+        "जीवाश्म / Fossils",
+        "समजात अंग (होमोलोगस ऑर्गन्स) / Homologous organs"
+      ],
+      "answer": 0,
+      "explanation": "समवृत्ति अंग अभिसारी विकास (convergent evolution) को दर्शाते हैं।\nAnalogous organs are not anatomically similar yet perform similar functions, reflecting convergent evolution."
+    },
+    {
+      "id": "C12BIO-06-024",
+      "q": "तितली के पंख और पक्षी के पंख किसका उदाहरण हैं? / Wings of butterfly and wings of birds represent:",
+      "options": [
+        "अनुकूली विकिरण / Adaptive radiation",
+        "उत्परिवर्तन / Mutation",
+        "समजातता (अपसारी विकास) / Homology (divergent evolution)",
+        "समवृत्तिता (अभिसारी विकास) / Analogy (convergent evolution)"
+      ],
+      "answer": 3,
+      "explanation": "दोनों के पंखों की शारीरिक संरचना भिन्न है पर उड़ने का कार्य समान है; अतः ये समवृत्ति अंग हैं।\nButterfly and bird wings differ anatomically but serve the same function (flight), showing analogy."
+    },
+    {
+      "id": "C12BIO-06-025",
+      "q": "ऑक्टोपस की आँख और स्तनधारियों की आँख तथा पेंगुइन और डॉल्फिन के फ्लिपर्स किसके उदाहरण हैं? / Eyes of octopus and mammals, and flippers of penguins and dolphins, are examples of:",
+      "options": [
+        "समजातता (अपसारी विकास) / Homology (divergent evolution)",
+        "असंगजनन / Apomixis",
+        "समवृत्तिता (अभिसारी विकास) / Analogy (convergent evolution)",
+        "सहप्रभाविता / Co-dominance"
+      ],
+      "answer": 2,
+      "explanation": "ये भिन्न वंशावली से उत्पन्न होकर समान अनुकूलन/कार्य के कारण एक जैसी दिखती हैं।\nThese pairs are structurally different yet adapted for similar functions, demonstrating analogy."
+    },
+    {
+      "id": "C12BIO-06-026",
+      "q": "शकरकंद (जड़ रूपांतरण) और आलू (तना रूपांतरण) किसका उदाहरण हैं? / Sweet potato (root modification) and potato (stem modification) exemplify:",
+      "options": [
+        "अपूर्ण प्रभाविता / Incomplete dominance",
+        "समवृत्तिता (अभिसारी विकास) / Analogy (convergent evolution)",
+        "समजातता / Homology",
+        "सॉल्टेशन / Saltation"
+      ],
+      "answer": 1,
+      "explanation": "शकरकंद जड़ है और आलू तना है, किंतु दोनों भोजन संचय का समान कार्य करते हैं।\nSweet potato is a modified root and potato is a modified stem, both modified for food storage (analogy)."
+    },
+    {
+      "id": "C12BIO-06-027",
+      "q": "इंग्लैंड में औद्योगीकरण (1850 vs 1920) के दौरान शलभ (Biston betularia) की आबादी में किस रंग के शलभ अधिक बचे? / During industrialisation in England (1920), which moths survived better on tree trunks?",
+      "options": [
+        "दोनों बराबर मर गए / Both died equally",
+        "दोनों उड़ गए / Both flew away",
+        "गहरे रंग के (मेलेनाइज्ड) शलभ / Dark-winged (melanised) moths",
+        "सफेद पंख वाले शलभ / White-winged moths"
+      ],
+      "answer": 2,
+      "explanation": "औद्योगिक धुएँ और कालिख से तनों के काले हो जाने पर गहरे रंग के शलभ छद्मावरण के कारण शिकारियों से बच गए।\nDark-winged moths blended with soot-covered tree trunks, escaping predators after industrialisation."
+    },
+    {
+      "id": "C12BIO-06-028",
+      "q": "औद्योगीकरण से पहले (1850 में) इंग्लैंड में पेड़ों पर कौन से जीव उगे हुए थे जिन्हें औद्योगिक प्रदूषण का सूचक माना जाता है? / Which organisms are reliable indicators of industrial pollution because they fail to grow in polluted areas?",
+      "options": [
+        "मॉस / Mosses",
+        "कवक केवल / Fungi only",
+        "लाइकेन / Lichens",
+        "फर्न / Ferns"
+      ],
+      "answer": 2,
+      "explanation": "लाइकेन स्वच्छ वातावरण में उगते हैं और प्रदूषित क्षेत्रों में नष्ट हो जाते हैं; अतः वे औद्योगिक प्रदूषण के सूचक हैं।\nLichens do not grow in polluted areas and therefore serve as reliable industrial pollution indicators."
+    },
+    {
+      "id": "C12BIO-06-029",
+      "q": "शाकनाशियों, कीटनाशकों और प्रतिजैविकों के अत्यधिक प्रयोग से प्रतिरोधी किस्मों का बहुत कम समय में चयन होना किस प्रकार का विकास है? / Rapid appearance of herbicide-, pesticide-, or antibiotic-resistant varieties exemplifies evolution by:",
+      "options": [
+        "स्वतः जनन / Spontaneous generation",
+        "पैनस्पर्मिया / Panspermia",
+        "महाविस्फोट / Big Bang",
+        "मानवजनित क्रिया (एंथ्रोपोजेनिक एक्शन) / Anthropogenic action"
+      ],
+      "answer": 3,
+      "explanation": "मानव गतिविधियों के कारण प्रतिरोधी किस्मों का कम समय में उभरना मानवजनित क्रिया द्वारा विकास दर्शाता है।\nResistant varieties appearing quickly due to human usage of chemicals represent evolution by anthropogenic action."
+    },
+    {
+      "id": "C12BIO-06-030",
+      "q": "कशेरुकियों के हृदय और मस्तिष्क की तुलनात्मक संरचना किसे दर्शाती है? / Comparative anatomy of vertebrate hearts and brains illustrates:",
+      "options": [
+        "समजातता (अपसारी विकास) / Homology (divergent evolution)",
+        "अवशेषी अंग / Vestigial organs",
+        "कृत्रिम चयन / Artificial selection",
+        "समवृत्तिता / Analogy"
+      ],
+      "answer": 0,
+      "explanation": "कशेरुकी हृदय और मस्तिष्क एक समान मूल योजना से विकसित होकर जटिलता में भिन्न हुए हैं।\nVertebrate hearts and brains are homologous organs showing divergent evolution."
+    },
+    {
+      "id": "C12BIO-06-031",
+      "q": "एक विशिष्ट भौगोलिक क्षेत्र में विभिन्न जातियों के विकास का प्रक्रम जो एक बिंदु से शुरू होकर अन्य आवासों तक फैलता है, क्या कहलाता है? / The process of evolution of different species in a given geographical area starting from a point and radiating to other habitats is called:",
+      "options": [
+        "सॉल्टेशन / Saltation",
+        "अभिसारी विकास / Convergent evolution",
+        "आनुवंशिक विचलन / Genetic drift",
+        "अनुकूली विकिरण (एडैप्टिव रेडिएशन) / Adaptive radiation"
+      ],
+      "answer": 3,
+      "explanation": "गैलापागोस द्वीपों की डार्विन फिंच और ऑस्ट्रेलियाई मार्सूपियल अनुकूली विकिरण के उत्कृष्ट उदाहरण हैं।\nDarwin's finches and Australian marsupials are classic examples of adaptive radiation."
+    },
+    {
+      "id": "C12BIO-06-032",
+      "q": "डार्विन की फिंच (चिड़ियाएँ) किस द्वीप समूह पर देखी गई थीं? / Where did Darwin observe the famous finches showing adaptive radiation?",
+      "options": [
+        "गैलापागोस द्वीप समूह / Galápagos Islands",
+        "लक्षद्वीप / Lakshadweep",
+        "मलय द्वीप समूह / Malay Archipelago",
+        "अंडमान द्वीप समूह / Andaman Islands"
+      ],
+      "answer": 0,
+      "explanation": "डार्विन ने गैलापागोस द्वीपों पर मूल बीज-भक्षी फिंच से अनेक प्रकार की चोंच वाली फिंच जातियों का विकास देखा।\nDarwin observed adaptive radiation among finches on the Galápagos Islands."
+    },
+    {
+      "id": "C12BIO-06-033",
+      "q": "ऑस्ट्रेलियाई मार्सूपियल्स और अपरा (प्लेसेंटल) स्तनधारियों का एक जैसे आवासों में स्वतंत्र रूप से समान रूप लेना क्या कहलाता है? / Independent evolution of Australian marsupials and placental mammals into similar forms (e.g., Tasmanian wolf and wolf) shows:",
+      "options": [
+        "उत्परिवर्तन / Mutation",
+        "अभिसारी विकास (कन्वर्जेंट इवोल्यूशन) / Convergent evolution",
+        "लैंगिक चयन / Sexual selection",
+        "अपसारी विकास / Divergent evolution"
+      ],
+      "answer": 1,
+      "explanation": "जब एक पृथक भौगोलिक क्षेत्र में एक से अधिक अनुकूली विकिरण हों तो इसे अभिसारी विकास कहा जाता है।\nWhen more than one adaptive radiation occurs in an isolated geographical area, it is called convergent evolution."
+    },
+    {
+      "id": "C12BIO-06-034",
+      "q": "किस फ्रांसीसी प्रकृतिविद् ने कहा था कि जीवों का विकास अंगों के उपयोग और अनुपयोग (use and disuse) द्वारा होता है? / Which French naturalist proposed that evolution occurred via use and disuse of organs?",
+      "options": [
+        "ह्यूगो डी व्रीज / Hugo de Vries",
+        "जीन बैपटिस्ट लैमार्क / Jean Baptiste Lamarck",
+        "चार्ल्स डार्विन / Charles Darwin",
+        "थॉमस माल्थस / Thomas Malthus"
+      ],
+      "answer": 1,
+      "explanation": "लैमार्क ने जिराफ की लंबी गर्दन का उदाहरण देकर उपार्जित लक्षणों की वंशागति (उपयोग व अनुपयोग) का सिद्धांत दिया था।\nLamarck proposed that evolution was driven by use and disuse of organs (e.g., stretching of giraffe necks)."
+    },
+    {
+      "id": "C12BIO-06-035",
+      "q": "चार्ल्स डार्विन का प्राकृतिक वरण का सिद्धांत किस अर्थशास्त्री के जनसंख्या संबंधी लेख से प्रभावित था? / Darwin's theory of natural selection was strongly influenced by whose work on populations?",
+      "options": [
+        "कार्ल मार्क्स / Karl Marx",
+        "एडम स्मिथ / Adam Smith",
+        "थॉमस माल्थस / Thomas Malthus",
+        "मेंडल / Mendel"
+      ],
+      "answer": 2,
+      "explanation": "थॉमस माल्थस के जनसंख्या वृद्धि के सिद्धांत ने डार्विन को संसाधन सीमित होने और संघर्ष की अवधारणा में प्रभावित किया।\nCharles Darwin was influenced by Thomas Malthus's work on population growth."
+    },
+    {
+      "id": "C12BIO-06-036",
+      "q": "ह्यूगो डी व्रीज ने किस पौधे पर कार्य करते हुए उत्परिवर्तन का विचार प्रस्तुत किया था? / Hugo de Vries worked on which plant to propose the idea of mutations?",
+      "options": [
+        "ड्रोसोफिला / Drosophila",
+        "उद्यान मटर / Garden pea",
+        "इवनिंग प्रिमरोज (ओइनोथेरा लैमार्कियाना) / Evening primrose (Oenothera lamarckiana)",
+        "स्नैपड्रैगन / Snapdragon"
+      ],
+      "answer": 2,
+      "explanation": "ह्यूगो डी व्रीज ने इवनिंग प्रिमरोज पर कार्य कर बताया कि अचानक होने वाले बड़े उत्परिवर्तन विकास लाते हैं।\nHugo de Vries worked on evening primrose to propose mutation as the cause of evolution."
+    },
+    {
+      "id": "C12BIO-06-037",
+      "q": "ह्यूगो डी व्रीज के अनुसार वह एकल-चरणीय बड़ा उत्परिवर्तन जो नई जाति की उत्पत्ति (स्पेशिएशन) कराता है, क्या कहलाता है? / What term did Hugo de Vries give to a single-step large mutation causing speciation?",
+      "options": [
+        "सॉल्टेशन (Saltation) / Saltation",
+        "आनुवंशिक विचलन / Genetic drift",
+        "प्राकृतिक वरण / Natural selection",
+        "जीन प्रवाह / Gene flow"
+      ],
+      "answer": 0,
+      "explanation": "डी व्रीज ने एकल-चरण वाले बड़े उत्परिवर्तन को 'सॉल्टेशन' कहा।\nHugo de Vries called single-step large mutations 'saltation'."
+    },
+    {
+      "id": "C12BIO-06-038",
+      "q": "डार्विन की विविधताएँ और डी व्रीज के उत्परिवर्तन में मुख्य अंतर क्या था? / How did Darwin's variations differ from de Vries's mutations?",
+      "options": [
+        "दोनों समान थे / Both were identical",
+        "डार्विन की विविधताएँ छोटी व दिशात्मक थीं; उत्परिवर्तन यादृच्छिक व दिशाहीन थे / Darwinian variations are small and directional; mutations are random and directionless",
+        "डार्विन ने जाति निर्माण नहीं माना / Darwin denied speciation",
+        "उत्परिवर्तन सदैव धीमे होते थे / Mutations were always gradual"
+      ],
+      "answer": 1,
+      "explanation": "डार्विन के अनुसार विकास क्रमिक (छोटी दिशात्मक विविधताएँ) था, जबकि डी व्रीज के अनुसार उत्परिवर्तन यादृच्छिक व दिशाहीन होते हैं।\nDarwinian variations are small and directional (gradual), while mutations are random and directionless."
+    },
+    {
+      "id": "C12BIO-06-039",
+      "q": "हार्डी-वाइनबर्ग सिद्धांत को गणितीय रूप से किस समीकरण द्वारा दर्शाया जाता है? / Which algebraic equation represents the Hardy-Weinberg equilibrium for two alleles?",
+      "options": [
+        "$p + q = 2$ / $p + q = 2$",
+        "$p^2 - q^2 = 1$ / $p^2 - q^2 = 1$",
+        "$p^2 + pq + q^2 = 1$ / $p^2 + pq + q^2 = 1$",
+        "$p^2 + 2pq + q^2 = 1$ / $p^2 + 2pq + q^2 = 1$"
+      ],
+      "answer": 3,
+      "explanation": "हार्डी-वाइनबर्ग सिद्धांत के अनुसार किसी समष्टि में $(p+q)^2 = p^2 + 2pq + q^2 = 1$ स्थिर रहता है।\nHardy-Weinberg equilibrium is expressed as $p^2 + 2pq + q^2 = 1$."
+    },
+    {
+      "id": "C12BIO-06-040",
+      "q": "हार्डी-वाइनबर्ग संतुलन को प्रभावित करने वाले पाँच प्रमुख कारकों में निम्नलिखित में से कौन शामिल नहीं है? / Which of the following does NOT disturb Hardy-Weinberg equilibrium?",
+      "options": [
+        "यादृच्छिक संभोग (रैंडम मेटिंग) / Random mating",
+        "जीन प्रवास / जीन प्रवाह / Gene migration or gene flow",
+        "उत्परिवर्तन / Mutation",
+        "आनुवंशिक विचलन / Genetic drift"
+      ],
+      "answer": 0,
+      "explanation": "हार्डी-वाइनबर्ग संतुलन के 5 बाधक कारक हैं: जीन प्रवाह, आनुवंशिक विचलन, उत्परिवर्तन, आनुवंशिक पुनर्योजन और प्राकृतिक वरण; यादृच्छिक संभोग संतुलन बनाए रखता है।\nGene flow, genetic drift, mutation, recombination, and natural selection disturb Hardy-Weinberg equilibrium; random mating maintains it."
+    },
+    {
+      "id": "C12BIO-06-041",
+      "q": "किसी समष्टि में संयोगवश (by chance) एलील आवृत्ति में होने वाला परिवर्तन क्या कहलाता है? / Change in allele frequency occurring purely by chance in a small population is called:",
+      "options": [
+        "प्राकृतिक वरण / Natural selection",
+        "जीन प्रवाह / Gene flow",
+        "आनुवंशिक विचलन (जेनेटिक ड्रिफ्ट) / Genetic drift",
+        "अभिसारी विकास / Convergent evolution"
+      ],
+      "answer": 2,
+      "explanation": "संयोगवश एलील आवृत्तियों में परिवर्तन आनुवंशिक विचलन कहलाता है।\nGenetic drift refers to changes in allele frequencies occurring purely by chance."
+    },
+    {
+      "id": "C12BIO-06-042",
+      "q": "जब कुछ प्रवासी जीव किसी नए स्थान पर नई समष्टि बनाते हैं और उनकी एलील आवृत्ति मूल समष्टि से भिन्न हो जाती है, तो इसे क्या कहते हैं? / When a few migrated individuals become the founders of a new population with different allele frequencies, it is called:",
+      "options": [
+        "हार्डी-वाइनबर्ग संतुलन / Hardy-Weinberg equilibrium",
+        "द्विनिषेचन / Double fertilisation",
+        "अभिसारी विकास / Convergent evolution",
+        "संस्थापक प्रभाव (फाउंडर इफेक्ट) / Founder effect"
+      ],
+      "answer": 3,
+      "explanation": "आनुवंशिक विचलन के कारण मूल से अलग हुई छोटी समष्टि संस्थापक बन जाती है; इसे संस्थापक प्रभाव कहते हैं।\nThe drifted population forming a new species or distinct colony is called the founder effect."
+    },
+    {
+      "id": "C12BIO-06-043",
+      "q": "जब प्राकृतिक वरण में औसत लक्षण वाले अधिक व्यक्ति चयनित होते हैं तो वह किस प्रकार का वरण है? / When more individuals acquire the mean character value, natural selection is said to be:",
+      "options": [
+        "स्थायित्वकारी (स्टेबिलाइजिंग) चयन / Stabilising selection",
+        "दिशात्मक चयन / Directional selection",
+        "विदारी (डिसरप्टिव) चयन / Disruptive selection",
+        "कृत्रिम चयन / Artificial selection"
+      ],
+      "answer": 0,
+      "explanation": "स्थायित्वकारी चयन में औसत मान को प्राथमिकता मिलती है और वक्र ऊँचा व संकरा हो जाता है।\nStabilising selection favours the mean character value, making the distribution peak higher and narrower."
+    },
+    {
+      "id": "C12BIO-06-044",
+      "q": "जब प्राकृतिक वरण के फलस्वरूप अधिक व्यक्ति औसत से भिन्न किसी एक चरम लक्षण को अपनाते हैं, तो उसे क्या कहते हैं? / When more individuals acquire a value other than the mean character value, it is:",
+      "options": [
+        "स्थायित्वकारी चयन / Stabilising selection",
+        "दिशात्मक (डायरेक्शनल) चयन / Directional selection",
+        "शून्य चयन / Zero selection",
+        "विदारी चयन / Disruptive selection"
+      ],
+      "answer": 1,
+      "explanation": "दिशात्मक चयन में वितरण वक्र एक दिशा में खिसक जाता है।\nDirectional selection shifts the peak towards one extreme of the trait distribution."
+    },
+    {
+      "id": "C12BIO-06-045",
+      "q": "जब प्राकृतिक वरण में वितरण के दोनों छोरों (चरम मानों) को प्राथमिकता मिलती है और दो शिखर बन जाते हैं, तो उसे क्या कहते हैं? / When more individuals acquire peripheral character values at both ends of the distribution curve, it is:",
+      "options": [
+        "स्थायित्वकारी चयन / Stabilising selection",
+        "दिशात्मक चयन / Directional selection",
+        "कोई नहीं / None",
+        "विदारी (डिसरप्टिव) चयन / Disruptive selection"
+      ],
+      "answer": 3,
+      "explanation": "विदारी चयन में दोनों चरम लक्षण चयनित होते हैं जिससे दो शिखर बनते हैं।\nDisruptive selection favours both peripheral extremes, producing two peaks."
+    },
+    {
+      "id": "C12BIO-06-046",
+      "q": "बायोलॉजिकल इवोल्यूशन के डार्विन के दो मुख्य सिद्धांत कौन से हैं? / What are the two key concepts of Darwinian theory of evolution?",
+      "options": [
+        "स्वतः जनन और विशेष सृष्टि / Spontaneous generation and special creation",
+        "शाखन अवरोहण और प्राकृतिक वरण / Branching descent and natural selection",
+        "सॉल्टेशन और पैनस्पर्मिया / Saltation and panspermia",
+        "उपयोग और अनुपयोग / Use and disuse"
+      ],
+      "answer": 1,
+      "explanation": "शाखन अवरोहण (branching descent) और प्राकृतिक वरण (natural selection) डार्विनवाद की दो आधारशिलाएँ हैं।\nBranching descent and natural selection are the two key concepts of Darwinian evolution."
+    },
+    {
+      "id": "C12BIO-06-047",
+      "q": "कथन (A): समजात अंग अपसारी विकास को दर्शाते हैं। कारण (R): समान मूल संरचनाएँ भिन्न पर्यावरणीय आवश्यकताओं के अनुसार अलग-अलग कार्य करने हेतु अनुकूलित होती हैं। सही विकल्प चुनिए। / Assertion (A): Homologous organs indicate divergent evolution. Reason (R): Similar ancestral structures adapt differently to meet varied environmental needs. Choose the correct option.",
+      "options": [
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 2,
+      "explanation": "समान पूर्वज संरचनाओं का विभिन्न दिशाओं में अनुकूलन ही समजातता और अपसारी विकास है।\nSimilar ancestral anatomy diverging for distinct functions explains homology and divergent evolution."
+    },
+    {
+      "id": "C12BIO-06-048",
+      "q": "निम्नलिखित में से किसमें एक 'समजात अंग' जोड़ा है? / Which of the following represents a homologous pair?",
+      "options": [
+        "मनुष्य का हाथ और चमगादड़ का पंख / Forelimb of human and wing of bat",
+        "आलू और शकरकंद / Potato and sweet potato",
+        "ऑक्टोपस और स्तनधारी की आँख / Eye of octopus and mammal",
+        "पक्षी का पंख और तितली का पंख / Wing of bird and wing of butterfly"
+      ],
+      "answer": 0,
+      "explanation": "मनुष्य का हाथ और चमगादड़ का पंख समान अस्थि संरचना रखते हैं किंतु भिन्न कार्य करते हैं।\nHuman forelimbs and bat wings share the same bone blueprint (homology)."
+    },
+    {
+      "id": "C12BIO-06-049",
+      "q": "1938 में दक्षिण अफ्रीका में पकड़ी गई वह लोब-फिन मछली कौन सी थी जिसे विलुप्त माना जाता था और जो उभयचरों के पूर्वजों से जुड़ी है? / Which lobe-finned fish caught in South Africa in 1938 was previously thought to be extinct?",
+      "options": [
+        "सीलाकैंथ (Coelacanth) / Coelacanth",
+        "ड्रोसोफिला / Drosophila",
+        "इक्थियोसॉर / Ichthyosaur",
+        "टायरेनोसॉरस / Tyrannosaurus"
+      ],
+      "answer": 0,
+      "explanation": "1938 में दक्षिण अफ्रीका में जीवित पकड़ी गई सीलाकैंथ मछली लोब-फिन थी जिनसे प्रथम उभयचर विकसित हुए।\nCoelacanth, a lobe-finned fish thought to be extinct, was caught in South Africa in 1938."
+    },
+    {
+      "id": "C12BIO-06-050",
+      "q": "डायनासोर पृथ्वी से अचानक लगभग कितने वर्ष पूर्व विलुप्त हो गए थे? / About how many million years ago did dinosaurs suddenly disappear from Earth?",
+      "options": [
+        "लगभग 65 मिलियन वर्ष पूर्व / About 65 million years ago",
+        "लगभग 2 मिलियन वर्ष पूर्व / About 2 million years ago",
+        "लगभग 200 मिलियन वर्ष पूर्व / About 200 million years ago",
+        "लगभग 350 मिलियन वर्ष पूर्व / About 350 million years ago"
+      ],
+      "answer": 0,
+      "explanation": "लगभग 65 मिलियन वर्ष पूर्व डायनासोर पृथ्वी से अचानक विलुप्त हो गए।\nDinosaurs suddenly disappeared from Earth about 65 million years ago."
+    },
+    {
+      "id": "C12BIO-06-051",
+      "q": "सबसे बड़ा डायनासोर टायरेनोसॉरस रेक्स (T. rex) लगभग कितना ऊँचा था? / Tyrannosaurus rex was approximately how tall?",
+      "options": [
+        "लगभग 100 फीट / About 100 feet",
+        "लगभग 5 फीट / About 5 feet",
+        "लगभग 20 फीट / About 20 feet",
+        "लगभग 2 फीट / About 2 feet"
+      ],
+      "answer": 2,
+      "explanation": "टायरेनोसॉरस रेक्स लगभग 20 फीट ऊँचा और विशाल खंजर जैसे दाँतों वाला मांसाहारी डायनासोर था।\nTyrannosaurus rex was about 20 feet in height with huge fearsome dagger-like teeth."
+    },
+    {
+      "id": "C12BIO-06-052",
+      "q": "लगभग 200 मिलियन वर्ष पूर्व कौन सा सरीसृप वापस पानी में जाकर मछली जैसा बन गया था? / Which land reptile went back into water to evolve into a fish-like reptile around 200 MYA?",
+      "options": [
+        "ब्रैकियोसॉरस / Brachiosaurus",
+        "इक्थियोसॉर (Ichthyosaur) / Ichthyosaur",
+        "स्टेगोसॉरस / Stegosaurus",
+        "आर्कियोप्टेरिक्स / Archaeopteryx"
+      ],
+      "answer": 1,
+      "explanation": "इक्थियोसॉर लगभग 200 मिलियन वर्ष पूर्व पुनः जल में अनुकूलित हुआ मछली जैसा सरीसृप था।\nIchthyosaurs were fish-like reptiles that returned to water around 200 MYA."
+    },
+    {
+      "id": "C12BIO-06-053",
+      "q": "पृथ्वी पर अकशेरुकी जीव (इनवर्टिब्रेट्स) लगभग कब बने और सक्रिय हुए? / Approximately when were invertebrates formed and active?",
+      "options": [
+        "लगभग 65 मिलियन वर्ष पूर्व / About 65 million years ago",
+        "लगभग 500 मिलियन वर्ष पूर्व / About 500 million years ago",
+        "लगभग 15 मिलियन वर्ष पूर्व / About 15 million years ago",
+        "लगभग 2000 मिलियन वर्ष पूर्व / About 2000 million years ago"
+      ],
+      "answer": 1,
+      "explanation": "अकशेरुकी जीव लगभग 500 मिलियन वर्ष पूर्व बने और सक्रिय हुए।\nBy the time of 500 MYA, invertebrates were formed and active."
+    },
+    {
+      "id": "C12BIO-06-054",
+      "q": "पृथ्वी पर जबड़े रहित मछलियाँ (Jawless fish) लगभग कब विकसित हुईं? / Jawless fish probably evolved around:",
+      "options": [
+        "लगभग 350 मिलियन वर्ष पूर्व / About 350 million years ago",
+        "लगभग 2 मिलियन वर्ष पूर्व / About 2 million years ago",
+        "लगभग 65 मिलियन वर्ष पूर्व / About 65 million years ago",
+        "लगभग 15 मिलियन वर्ष पूर्व / About 15 million years ago"
+      ],
+      "answer": 0,
+      "explanation": "जबड़े रहित मछलियाँ लगभग 350 मिलियन वर्ष पूर्व विकसित हुईं।\nJawless fish probably evolved around 350 MYA."
+    },
+    {
+      "id": "C12BIO-06-055",
+      "q": "लगभग 15 मिलियन वर्ष पूर्व पाए गए कौन से नरवानर (प्राइमेट्स) बालों से ढके थे और गोरिल्ला व चिंपैंजी की तरह चलते थे? / Which primates existing about 15 MYA were hairy and walked like gorillas and chimpanzees?",
+      "options": [
+        "ऑस्ट्रेलोपिथेकस केवल / Australopithecus only",
+        "ड्रायोपिथेकस और रामापिथेकस / Dryopithecus and Ramapithecus",
+        "निएंडरथल और आधुनिक मानव / Neanderthal and modern man",
+        "होमो हैबिलिस और होमो इरेक्टस / Homo habilis and Homo erectus"
+      ],
+      "answer": 1,
+      "explanation": "15 MYA ड्रायोपिथेकस (अधिक वानर समान) और रामापिथेकस (अधिक मानव समान) मौजूद थे।\nAbout 15 MYA, primates called Dryopithecus and Ramapithecus existed."
+    },
+    {
+      "id": "C12BIO-06-056",
+      "q": "इनमें से कौन सा प्राइमेट अधिक 'मानव समान' (man-like) था और कौन सा अधिक 'वानर समान' (ape-like)? / Among Dryopithecus and Ramapithecus, which was more man-like?",
+      "options": [
+        "दोनों पूर्णतः आधुनिक मानव थे / Both were modern humans",
+        "दोनों पक्षी थे / Both were birds",
+        "रामापिथेकस अधिक मानव समान और ड्रायोपिथेकस अधिक वानर समान / Ramapithecus was more man-like while Dryopithecus was more ape-like",
+        "ड्रायोपिथेकस अधिक मानव समान / Dryopithecus was more man-like"
+      ],
+      "answer": 2,
+      "explanation": "एनसीईआरटी के अनुसार रामापिथेकस अधिक मानव समान था जबकि ड्रायोपिथेकस अधिक वानर समान था।\nAccording to NCERT, Ramapithecus was more man-like while Dryopithecus was more ape-like."
+    },
+    {
+      "id": "C12BIO-06-057",
+      "q": "लगभग 2 मिलियन वर्ष पूर्व पूर्वी अफ्रीकी घास के मैदानों में रहने वाले कौन से पूर्वज पत्थर के हथियारों से शिकार करते थे पर मुख्यतः फल खाते थे? / Which hominid probably lived in East African grasslands about 2 MYA, hunted with stone weapons, yet essentially ate fruit?",
+      "options": [
+        "निएंडरथल मानव / Neanderthal man",
+        "होमो सेपियंस / Homo sapiens",
+        "ऑस्ट्रेलोपिथिसिंस (Australopithecines) / Australopithecines",
+        "ड्रायोपिथेकस / Dryopithecus"
+      ],
+      "answer": 2,
+      "explanation": "ऑस्ट्रेलोपिथिसिंस 2 मिलियन वर्ष पूर्व पूर्वी अफ्रीकी घास के मैदानों में रहते थे और पत्थर के औजारों से शिकार करते थे।\nAustralopithecines lived in East African grasslands ~2 MYA, hunted with stone weapons, and essentially ate fruit."
+    },
+    {
+      "id": "C12BIO-06-058",
+      "q": "प्रथम मानव सदृश प्राणी (होमिनिड) किसे कहा जाता है जिसकी मस्तिष्क क्षमता 650–800 cc थी? / Which hominid is considered the first human-like being with a brain capacity of 650–800 cc?",
+      "options": [
+        "होमो इरेक्टस / Homo erectus",
+        "निएंडरथल मानव / Neanderthal man",
+        "होमो हैबिलिस (Homo habilis) / Homo habilis",
+        "होमो सेपियंस / Homo sapiens"
+      ],
+      "answer": 2,
+      "explanation": "होमो हैबिलिस प्रथम मानव सदृश होमिनिड था जिसकी कपाल क्षमता 650–800 cc थी और वह संभवतः मांस नहीं खाता था।\nHomo habilis was the first human-like being with a brain capacity of 650–800 cc."
+    },
+    {
+      "id": "C12BIO-06-059",
+      "q": "जावा (Java) में 1891 में खोजे गए जीवाश्म किस मानव पूर्वज के थे जिसकी मस्तिष्क क्षमता लगभग 900 cc थी और वह संभवतः मांस खाता था? / Fossils discovered in Java in 1891 belonged to which hominid with brain capacity ~900 cc?",
+      "options": [
+        "होमो हैबिलिस / Homo habilis",
+        "होमो इरेक्टस (Homo erectus) / Homo erectus",
+        "निएंडरथल मानव / Neanderthal man",
+        "रामापिथेकस / Ramapithecus"
+      ],
+      "answer": 1,
+      "explanation": "1.5 मिलियन वर्ष पूर्व होमो इरेक्टस मौजूद था; इसकी मस्तिष्क क्षमता ~900 cc थी और यह संभवतः मांस खाता था।\nHomo erectus fossils found in Java in 1891 revealed a large brain of about 900 cc and likely meat-eating habit."
+    },
+    {
+      "id": "C12BIO-06-060",
+      "q": "निएंडरथल मानव (Neanderthal man) की मस्तिष्क क्षमता लगभग कितनी थी? / What was the approximate brain size of Neanderthal man?",
+      "options": [
+        "400 cc / 400 cc",
+        "1400 cc / 1400 cc",
+        "650 cc / 650 cc",
+        "900 cc / 900 cc"
+      ],
+      "answer": 1,
+      "explanation": "निएंडरथल मानव (100,000–40,000 वर्ष पूर्व) की मस्तिष्क क्षमता लगभग 1400 cc थी; ये खाल से शरीर ढकते थे और मृतकों को दफनाते थे।\nNeanderthal man had a brain size of 1400 cc, used hides to protect their body, and buried their dead."
+    },
+    {
+      "id": "C12BIO-06-061",
+      "q": "आधुनिक मानव (Homo sapiens) किस महाद्वीप में उत्पन्न हुआ और फिर विभिन्न महाद्वीपों में फैल गया? / Where did modern Homo sapiens arise during the ice age (75,000–10,000 years ago)?",
+      "options": [
+        "अफ्रीका / Africa",
+        "दक्षिण अमेरिका / South America",
+        "यूरोप / Europe",
+        "ऑस्ट्रेलिया / Australia"
+      ],
+      "answer": 0,
+      "explanation": "आधुनिक होमो सेपियंस अफ्रीका में उत्पन्न हुए और वहीं से अन्य महाद्वीपों में फैलकर अलग-अलग प्रजातियों में विकसित हुए।\nHomo sapiens arose in Africa and moved across continents."
+    },
+    {
+      "id": "C12BIO-06-062",
+      "q": "प्रागैतिहासिक गुफा कला (Pre-historic cave art) का विकास लगभग कितने वर्ष पूर्व हुआ था? / Pre-historic cave art developed approximately how many years ago?",
+      "options": [
+        "लगभग 10,000 वर्ष पूर्व / About 10,000 years ago",
+        "लगभग 18,000 वर्ष पूर्व / About 18,000 years ago",
+        "लगभग 1 मिलियन वर्ष पूर्व / About 1 million years ago",
+        "लगभग 1,00,000 वर्ष पूर्व / About 100,000 years ago"
+      ],
+      "answer": 1,
+      "explanation": "गुफा चित्रकला (जैसे भीमबेटका रॉक शेल्टर) लगभग 18,000 वर्ष पूर्व विकसित हुई थी।\nPre-historic cave art developed about 18,000 years ago."
+    },
+    {
+      "id": "C12BIO-06-063",
+      "q": "मानव में कृषि और मानव बस्तियों की शुरुआत लगभग कितने वर्ष पूर्व हुई थी? / Agriculture and human settlements started approximately how many years ago?",
+      "options": [
+        "लगभग 18,000 वर्ष पूर्व / About 18,000 years ago",
+        "लगभग 10,000 वर्ष पूर्व / About 10,000 years ago",
+        "लगभग 40,000 वर्ष पूर्व / About 40,000 years ago",
+        "लगभग 1.5 मिलियन वर्ष पूर्व / About 1.5 million years ago"
+      ],
+      "answer": 1,
+      "explanation": "कृषि लगभग 10,000 वर्ष पूर्व शुरू हुई जिसके बाद मानव बस्तियाँ बसने लगीं।\nAgriculture came around 10,000 years back and human settlements started."
+    },
+    {
+      "id": "C12BIO-06-064",
+      "q": "मानव विकास का सही कालानुक्रमिक क्रम कौन सा है? / What is the correct chronological order of human evolution?",
+      "options": [
+        "रामापिथेकस → ड्रायोपिथेकस → होमो सेपियंस → होमो इरेक्टस / Ramapithecus → Dryopithecus → Homo sapiens → Homo erectus",
+        "होमो इरेक्टस → होमो हैबिलिस → ऑस्ट्रेलोपिथेकस → होमो सेपियंस / Homo erectus → Homo habilis → Australopithecus → Homo sapiens",
+        "निएंडरथल → होमो सेपियंस → होमो हैबिलिस → रामापिथेकस / Neanderthal → Homo sapiens → Homo habilis → Ramapithecus",
+        "ड्रायोपिथेकस → रामापिथेकस → ऑस्ट्रेलोपिथेकस → होमो हैबिलिस → होमो इरेक्टस → निएंडरथल → होमो सेपियंस / Dryopithecus → Ramapithecus → Australopithecus → Homo habilis → Homo erectus → Neanderthal → Homo sapiens"
+      ],
+      "answer": 3,
+      "explanation": "मानव विकास का मान्य क्रम ड्रायोपिथेकस, रामापिथेकस, ऑस्ट्रेलोपिथेकस, होमो हैबिलिस, होमो इरेक्टस, निएंडरथल और आधुनिक होमो सेपियंस है।\nThe correct sequence traces Dryopithecus → Ramapithecus → Australopithecus → Homo habilis → Homo erectus → Neanderthal → Homo sapiens."
+    },
+    {
+      "id": "C12BIO-06-065",
+      "q": "निम्नलिखित में से किस मानव पूर्वज ने संभवतः सबसे पहले अपने मृतकों को दफनाना शुरू किया था? / Which human ancestor buried their dead and used hides to protect their body?",
+      "options": [
+        "निएंडरथल मानव / Neanderthal man",
+        "ऑस्ट्रेलोपिथेकस / Australopithecus",
+        "रामापिथेकस / Ramapithecus",
+        "ड्रायोपिथेकस / Dryopithecus"
+      ],
+      "answer": 0,
+      "explanation": "निएंडरथल मानव शरीर ढकने के लिए खालों का उपयोग करते थे और मृतकों को दफनाते थे।\nNeanderthals used hides to protect their body and buried their dead."
+    },
+    {
+      "id": "C12BIO-06-066",
+      "q": "मध्य प्रदेश के रायसेन जिले में स्थित प्रसिद्ध प्रागैतिहासिक गुफा चित्रकला स्थल कौन सा है? / Which famous pre-historic cave painting site in Madhya Pradesh is mentioned in NCERT?",
+      "options": [
+        "भीमबेटका रॉक शेल्टर / Bhimbetka rock shelter",
+        "एलोरा गुफा / Ellora caves",
+        "अजंता गुफा / Ajanta caves",
+        "एलीफेंटा गुफा / Elephanta caves"
+      ],
+      "answer": 0,
+      "explanation": "मध्य प्रदेश के रायसेन जिले का भीमबेटका रॉक शेल्टर प्रागैतिहासिक गुफा कला का प्रसिद्ध उदाहरण है।\nBhimbetka rock shelter in Raisen district of Madhya Pradesh is a famous pre-historic cave art site."
+    },
+    {
+      "id": "C12BIO-06-067",
+      "q": "विकास के क्रम में स्थल पर सबसे पहले आने वाले जीव कौन से थे? / Which were the first organisms to invade land during evolution?",
+      "options": [
+        "पक्षी / Birds",
+        "सरीसृप / Reptiles",
+        "पादप (पौधे) / Plants",
+        "स्तनधारी / Mammals"
+      ],
+      "answer": 2,
+      "explanation": "जंतुओं के स्थल पर आने से पहले ही पौधों ने स्थल पर आक्रमण कर लिया था।\nPlants were the first organisms to invade land before animals followed."
+    },
+    {
+      "id": "C12BIO-06-068",
+      "q": "समुद्री खरपतवार (Seaweeds) और कुछ पौधे पृथ्वी पर लगभग कब मौजूद थे? / Seaweeds and a few plants probably existed around:",
+      "options": [
+        "लगभग 15 मिलियन वर्ष पूर्व / About 15 million years ago",
+        "लगभग 320 मिलियन वर्ष पूर्व / About 320 million years ago",
+        "लगभग 65 मिलियन वर्ष पूर्व / About 65 million years ago",
+        "लगभग 2 मिलियन वर्ष पूर्व / About 2 million years ago"
+      ],
+      "answer": 1,
+      "explanation": "समुद्री खरपतवार व कुछ प्रारंभिक पौधे लगभग 320 मिलियन वर्ष पूर्व अस्तित्व में थे।\nSeaweeds and few plants existed probably around 320 MYA."
+    },
+    {
+      "id": "C12BIO-06-069",
+      "q": "तंजानिया और इथियोपिया में मिले मानव सदृश अस्थियों से पता चला कि लगभग कितने वर्ष पूर्व मानव सदृश प्राणी पूर्वी अफ्रीका में विचरते थे? / Fossils found in Ethiopia and Tanzania revealed hominid features dating back to about:",
+      "options": [
+        "200 मिलियन वर्ष पूर्व / 200 million years ago",
+        "3–4 मिलियन वर्ष पूर्व / 3–4 million years ago",
+        "65 मिलियन वर्ष पूर्व / 65 million years ago",
+        "10,000 वर्ष पूर्व / 10,000 years ago"
+      ],
+      "answer": 1,
+      "explanation": "इथियोपिया व तंजानिया में प्राप्त जीवाश्मों से 3–4 मिलियन वर्ष पूर्व पूर्वी अफ्रीका में 4 फीट से छोटे सीधे चलने वाले होमिनिड का प्रमाण मिला।\nFossils from Ethiopia and Tanzania show hominids walked in eastern Africa about 3–4 MYA."
+    },
+    {
+      "id": "C12BIO-06-070",
+      "q": "लगभग 3–4 मिलियन वर्ष पूर्व पृथ्वी पर रहने वाले मानव सदृश प्राणी की लंबाई लगभग कितनी थी? / The hominids living in eastern Africa about 3–4 MYA were probably:",
+      "options": [
+        "केवल रेंगते थे / Only crawled",
+        "4 फीट से अधिक लंबे नहीं थे किंतु सीधे चलते थे / Not taller than 4 feet, but walked upright",
+        "10 फीट लंबे थे / 10 feet tall",
+        "8 फीट लंबे थे / 8 feet tall"
+      ],
+      "answer": 1,
+      "explanation": "वे संभवतः 4 फीट से छोटे थे और सीधे खड़े होकर चलते थे।\nThey were probably not taller than 4 feet, yet walked upright."
+    },
+    {
+      "id": "C12BIO-06-071",
+      "q": "निम्नलिखित में से किस प्राचीन मछली को उभयचरों के पूर्वज के रूप में माना जाता है? / Which ancient group of fishes with stout and strong fins evolved into the first amphibians?",
+      "options": [
+        "शार्क / Sharks",
+        "स्टारफिश / Starfish",
+        "केवल स्टिंगरे / Stingrays only",
+        "लोब-फिन्स (पार्श्व-पंख वाली मछलियाँ, जैसे सीलाकैंथ) / Lobefins"
+      ],
+      "answer": 3,
+      "explanation": "मजबूत पंखों वाली लोब-फिन मछलियाँ स्थल पर आ जा सकती थीं और उन्हीं से प्रथम उभयचर विकसित हुए।\nFishes with stout and strong fins (lobefins) evolved into the first amphibians."
+    },
+    {
+      "id": "C12BIO-06-072",
+      "q": "आधुनिक युग के सरीसृपों और पक्षियों के अलावा किस समूह के जीवों का विकास सरीसृपों से हुआ था? / Which two major groups evolved from reptiles according to evolutionary history?",
+      "options": [
+        "कीट और शैवाल / Insects and algae",
+        "मछलियाँ और उभयचर / Fishes and amphibians",
+        "पक्षी और स्तनधारी / Birds and mammals",
+        "जीवाणु और विषाणु / Bacteria and viruses"
+      ],
+      "answer": 2,
+      "explanation": "विकास क्रम में सरीसृपों से पक्षियों और स्तनधारियों की उत्पत्ति हुई।\nBoth birds and mammals evolved from ancient reptilian ancestors."
+    },
+    {
+      "id": "C12BIO-06-073",
+      "q": "पृथ्वी के प्रारंभिक वातावरण में किस घटना के कारण जल का विखंडन हाइड्रोजन और ऑक्सीजन में हुआ? / UV rays from the sun broke up early Earth's water vapour into:",
+      "options": [
+        "मीथेन और अमोनिया / Methane and ammonia",
+        "नाइट्रोजन और कार्बन / Nitrogen and carbon",
+        "हाइड्रोजन और ऑक्सीजन / Hydrogen and oxygen",
+        "क्लोरीन और सोडियम / Chlorine and sodium"
+      ],
+      "answer": 2,
+      "explanation": "सूर्य की UV किरणों ने जल ($H_2O$) को $H_2$ और $O_2$ में तोड़ा; हल्की $H_2$ निकल गई और $O_2$ ने $NH_3$ व $CH_4$ से मिलकर जल, $CO_2$ व ओजोन परत बनाई।\nUV rays split $H_2O$ into $H_2$ and $O_2$; lighter $H_2$ escaped while $O_2$ combined with $NH_3$ and $CH_4$ to form $H_2O$, $CO_2$, and later ozone."
+    },
+    {
+      "id": "C12BIO-06-074",
+      "q": "जब प्रथम स्तनधारी उत्पन्न हुए तो वे आकार में कैसे थे? / What were the first mammals on Earth like?",
+      "options": [
+        "छोटे छछूँदर (श्र्यू) जैसे / Like shrews",
+        "व्हेल जैसे / Like whales",
+        "विशाल हाथी जैसे / Like giant elephants",
+        "जिराफ जैसे / Like giraffes"
+      ],
+      "answer": 0,
+      "explanation": "प्रथम स्तनधारी आकार में छोटे छछूँदर (श्र्यू) जैसे थे और उनके जीवाश्म छोटे आकार के हैं।\nThe first mammals were like shrews; their fossils are small sized."
+    },
+    {
+      "id": "C12BIO-06-075",
+      "q": "निम्नलिखित में से किसका सबसे अच्छा उदाहरण 'साल्टेशन' नहीं है? / Which scientist is NOT associated with natural selection?",
+      "options": [
+        "थॉमस माल्थस (प्रभाव) / Thomas Malthus",
+        "ह्यूगो डी व्रीज / Hugo de Vries",
+        "अल्फ्रेड वालेस / Alfred Wallace",
+        "चार्ल्स डार्विन / Charles Darwin"
+      ],
+      "answer": 1,
+      "explanation": "डी व्रीज उत्परिवर्तन और सॉल्टेशन सिद्धांत से जुड़े हैं, प्राकृतिक वरण के बजाय।\nHugo de Vries proposed mutation/saltation theory rather than gradual natural selection."
+    },
+    {
+      "id": "C12BIO-06-076",
+      "q": "निम्नलिखित में से किसके कारण हार्डी-वाइनबर्ग सिद्धांत के अनुसार किसी बड़ी यादृच्छिक संभोग समष्टि में एलील आवृत्तियाँ स्थिर रहती हैं? / Gene pool (total genes and their alleles in a population) remains constant from generation to generation under:",
+      "options": [
+        "निरंतर आनुवंशिक विचलन / Continuous genetic drift",
+        "तीव्र उत्परिवर्तन / High mutation rate",
+        "लगातार जीन प्रवाह / Constant gene flow",
+        "आनुवंशिक संतुलन (जेनेटिक इक्विलिब्रियम) / Genetic equilibrium"
+      ],
+      "answer": 3,
+      "explanation": "आनुवंशिक संतुलन की स्थिति में किसी समष्टि में जीन पूल व एलील आवृत्तियाँ पीढ़ी दर पीढ़ी स्थिर रहती हैं।\nUnder genetic equilibrium (Hardy-Weinberg), allele frequencies remain constant across generations."
+    },
+    {
+      "id": "C12BIO-06-077",
+      "q": "यदि एक समष्टि में किसी प्रभावी एलील की आवृत्ति $p = 0.6$ है, तो अप्रभावी एलील की आवृत्ति $q$ और विषमयुग्मजी ($2pq$) की आवृत्ति कितनी होगी? / In a population in Hardy-Weinberg equilibrium, if dominant allele frequency p = 0.6, what are q and heterozygote frequency (2pq)?",
+      "options": [
+        "$q = 0.2$ और $2pq = 0.24$ / $q = 0.2$ and $2pq = 0.24$",
+        "$q = 0.4$ और $2pq = 0.16$ / $q = 0.4$ and $2pq = 0.16$",
+        "$q = 0.4$ और $2pq = 0.48$ / $q = 0.4$ and $2pq = 0.48$",
+        "$q = 0.6$ और $2pq = 0.36$ / $q = 0.6$ and $2pq = 0.36$"
+      ],
+      "answer": 2,
+      "explanation": "$p + q = 1$ से $q = 1 - 0.6 = 0.4$। अतः $2pq = 2 × 0.6 × 0.4 = 0.48$।\nSince $p + q = 1$, $q = 0.4$, and $2pq = 2(0.6)(0.4) = 0.48$."
+    },
+    {
+      "id": "C12BIO-06-078",
+      "q": "यदि किसी समष्टि में $q^2 = 0.09$ है (9% अप्रभावी व्यक्ति), तो अप्रभावी एलील की आवृत्ति $q$ कितनी होगी? / If 9% ($q^2 = 0.09$) of a population shows a recessive trait at Hardy-Weinberg equilibrium, what is q?",
+      "options": [
+        "0.81 / 0.81",
+        "0.09 / 0.09",
+        "0.3 / 0.3",
+        "0.7 / 0.7"
+      ],
+      "answer": 2,
+      "explanation": "$q = \\sqrt{0.09} = 0.3$।\n$q = \\sqrt{0.09} = 0.3$."
+    },
+    {
+      "id": "C12BIO-06-079",
+      "q": "डार्विन की फिंचों के विभिन्न समूहों में मुख्य अनुकूलन किस अंग में देखा गया? / What major anatomical variation was observed among Darwin's finches?",
+      "options": [
+        "पंखों का रंग केवल / Wing colour only",
+        "पैरों की संख्या / Number of legs",
+        "आँखों की संख्या / Number of eyes",
+        "चोंच का आकार (आहार के अनुसार) / Beak shape (adapted to feeding habits)"
+      ],
+      "answer": 3,
+      "explanation": "गैलापागोस द्वीपों पर मूल बीज-भक्षी फिंच से अनेक प्रकार की चोंच विकसित हुईं जिससे वे कीटभक्षी व शाकाहारी बन गईं।\nVaried beak shapes adapted finches to different diets like seeds, insects, and vegetation."
+    },
+    {
+      "id": "C12BIO-06-080",
+      "q": "दक्षिण अमेरिका और उत्तरी अमेरिका के महाद्वीपीय जुड़ाव के बाद दक्षिण अमेरिका के अनेक मूल स्तनधारी क्यों विलुप्त हो गए? / When South America joined North America, South American mammals were overridden by North American fauna due to:",
+      "options": [
+        "उल्कापात / Meteorite",
+        "अत्यधिक वर्षा / Heavy rain",
+        "अधिक ऑक्सीजन / Excess oxygen",
+        "प्रतिस्पर्धा / Competition"
+      ],
+      "answer": 3,
+      "explanation": "महाद्वीपीय विस्थापन से जुड़ने पर उत्तरी अमेरिकी जीवों के साथ प्रतिस्पर्धा के कारण कई दक्षिण अमेरिकी स्तनधारी विलुप्त हो गए।\nContinental drift brought competition from North American fauna, overriding many South American mammals."
+    },
+    {
+      "id": "C12BIO-06-081",
+      "q": "ऑस्ट्रेलिया के थैलीदार (पाउच्ड) स्तनधारी महाद्वीपीय विस्थापन के कारण कैसे जीवित बच पाए? / Why did pouched mammals (marsupials) of Australia survive?",
+      "options": [
+        "समुद्र में रहने से / Living in oceans",
+        "बहुत बड़े आकार के कारण / Huge body size",
+        "भौगोलिक पृथक्करण और किसी अन्य स्तनधारी से प्रतिस्पर्धा का अभाव / Lack of competition from any other mammal due to continental drift",
+        "केवल उड़ने से / Flying only"
+      ],
+      "answer": 2,
+      "explanation": "महाद्वीपीय पृथक्करण के कारण अन्य प्लेसेंटल स्तनधारियों की प्रतिस्पर्धा न होने से ऑस्ट्रेलियाई मार्सूपियल बच गए।\nDue to continental drift, Australian marsupials survived in isolation without competition from other mammals."
+    },
+    {
+      "id": "C12BIO-06-082",
+      "q": "निम्नलिखित में से किस जोड़े में अपरा (प्लेसेंटल) स्तनधारी और ऑस्ट्रेलियाई मार्सूपियल अभिसारी विकास दर्शाते हैं? / Which pair represents convergent evolution between a placental mammal and an Australian marsupial?",
+      "options": [
+        "मटर और मक्का / Pea and maize",
+        "मेंढक और मछली / Frog and fish",
+        "भेड़िया और तस्मानियाई भेड़िया / Wolf and Tasmanian wolf",
+        "बंदर और पक्षी / Monkey and bird"
+      ],
+      "answer": 2,
+      "explanation": "भेड़िया (प्लेसेंटल) और तस्मानियाई भेड़िया (मार्सूपियल) अभिसारी विकास के प्रसिद्ध उदाहरण हैं।\nWolf (placental) and Tasmanian wolf (marsupial) exemplify convergent evolution."
+    },
+    {
+      "id": "C12BIO-06-083",
+      "q": "ऑस्ट्रेलोपिथेकस के बाद आने वाले 'आधुनिक मानव' तक सभी होमिनिडों में कौन सा गुण निरंतर बढ़ता गया? / What major anatomical feature steadily increased during human evolution from Australopithecus to Homo sapiens?",
+      "options": [
+        "पूँछ की लंबाई / Tail length",
+        "मस्तिष्क (कपाल) क्षमता / Brain (cranial) capacity",
+        "शरीर के बाल / Body hair",
+        "हाथों की लंबाई / Arm length"
+      ],
+      "answer": 1,
+      "explanation": "कपाल क्षमता ऑस्ट्रेलोपिथेकस से होमो हैबिलिस (650–800 cc), होमो इरेक्टस (900 cc) और निएंडरथल/आधुनिक मानव (~1400 cc) तक लगातार बढ़ी।\nCranial capacity increased progressively from ~650–800 cc (Homo habilis) to 900 cc (Homo erectus) to ~1400 cc (Neanderthal/Homo sapiens)."
+    },
+    {
+      "id": "C12BIO-06-084",
+      "q": "जब किसी समष्टि में बार-बार प्रवास होता है तो उससे क्या उत्पन्न होता है? / When gene migration happens multiple times between populations, it is called:",
+      "options": [
+        "बहुभ्रूणता / Polyembryony",
+        "जीन प्रवाह (जीन फ्लो) / Gene flow",
+        "उत्परिवर्तन / Mutation",
+        "असंगजनन / Apomixis"
+      ],
+      "answer": 1,
+      "explanation": "जीन प्रवास के बार-बार होने पर जीन प्रवाह होता है जो हार्डी-वाइनबर्ग संतुलन को प्रभावित करता है।\nRepeated gene migration results in gene flow, altering allele frequencies."
+    },
+    {
+      "id": "C12BIO-06-085",
+      "q": "निम्नलिखित में से किसका विकास 'कोशिकाओं और ऊतकों में पाए जाने वाले समान प्रोटीनों और जीनों' से सिद्ध होता है? / Similarities in proteins and genes performing a given function among diverse organisms indicate:",
+      "options": [
+        "जैव-रासायनिक प्रमाण (समान पूर्वजता) / Biochemical evidence (common ancestry)",
+        "स्वतः जनन / Spontaneous generation",
+        "अभिसारी केवल / Analogy only",
+        "कृत्रिम चयन / Artificial selection"
+      ],
+      "answer": 0,
+      "explanation": "विविध जीवों में समान जैव-रासायनिक अणु (DNA, प्रोटीन) उनकी साझी पूर्वजता का प्रबल प्रमाण देते हैं।\nBiochemical similarities in genes and proteins across diverse organisms point to shared ancestry."
+    },
+    {
+      "id": "C12BIO-06-086",
+      "q": "सौर मंडल और पृथ्वी की आयु के संबंध में कौन सा कथन सही है? / Which statement correctly reflects the timeline of origin of Earth and life?",
+      "options": [
+        "पृथ्वी ~4.5 BYA बनी और जीवन ~4.0 BYA उत्पन्न हुआ / Earth formed ~4.5 BYA and life appeared ~4.0 BYA",
+        "दोनों 10,000 वर्ष पूर्व बने / Both formed 10,000 years ago",
+        "जीवन पहले बना, पृथ्वी बाद में / Life appeared before Earth",
+        "दोनों 20 BYA बने / Both formed 20 BYA"
+      ],
+      "answer": 0,
+      "explanation": "पृथ्वी लगभग 4.5 बिलियन वर्ष पहले बनी और जीवन लगभग 500 मिलियन वर्ष बाद (~4 BYA) प्रकट हुआ।\nEarth formed ~4.5 BYA and life emerged roughly 500 million years later (~4.0 BYA)."
+    },
+    {
+      "id": "C12BIO-06-087",
+      "q": "निम्नलिखित में से कौन सी संरचना 'अवशेषी' नहीं बल्कि समजात विकास का उदाहरण है? / Vertebrate forelimbs are adapted for different modes of life such as swimming, flying, running, and grasping, showing:",
+      "options": [
+        "अभिसारी विकास / Convergent evolution",
+        "सॉल्टेशन / Saltation",
+        "अंतःप्रजनन / Inbreeding",
+        "अपसारी विकास (Divergent evolution) / Divergent evolution"
+      ],
+      "answer": 3,
+      "explanation": "कशेरुकी अग्रपाद समान मूल संरचना से विभिन्न कार्यों हेतु अपसारी विकास दर्शाते हैं।\nVertebrate forelimbs exemplify divergent evolution from a common ancestral plan."
+    },
+    {
+      "id": "C12BIO-06-088",
+      "q": "कथन (A): होमो हैबिलिस को प्रथम मानव सदृश होमिनिड कहा जाता है। कारण (R): उसकी कपाल क्षमता 650–800 cc थी और वह संभवतः मांस नहीं खाता था। सही विकल्प चुनिए। / Assertion (A): Homo habilis is regarded as the first human-like hominid. Reason (R): Its brain capacity was 650–800 cc and it probably did not eat meat. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A सही है किंतु R गलत है / A is true but R is false"
+      ],
+      "answer": 1,
+      "explanation": "दोनों कथन एनसीईआरटी के अनुसार सत्य हैं।\nBoth statements are factually correct per NCERT."
+    },
+    {
+      "id": "C12BIO-06-089",
+      "q": "जंतु विकास के दौरान 'सरीसृपों के युग' के रूप में लगभग 200 मिलियन वर्ष तक पृथ्वी पर किसका आधिपत्य था? / Which group dominated the Earth for about 200 million years before vanishing ~65 MYA?",
+      "options": [
+        "केवल पक्षी / Birds only",
+        "सरीसृप (विशेषकर डायनासोर) / Reptiles (especially dinosaurs)",
+        "केवल स्तनधारी / Mammals only",
+        "केवल मनुष्य / Humans only"
+      ],
+      "answer": 1,
+      "explanation": "सरीसृपों का विविध आकारों में पृथ्वी पर लगभग 200 मिलियन वर्षों तक प्रभुत्व रहा।\nReptiles of different shapes and sizes dominated Earth for around 200 million years."
+    },
+    {
+      "id": "C12BIO-06-090",
+      "q": "निम्नलिखित में से किसका प्रमाण चार्ल्स डार्विन के मानव-प्रेरित चयन (आर्टिफिशियल सिलेक्शन) से मिलता है? / Breeding selected plants and animals by humans for agriculture, horticulture, or sport is an example of:",
+      "options": [
+        "कृत्रिम चयन (एंथ्रोपोजेनिक विकास) / Artificial selection",
+        "पैनस्पर्मिया / Panspermia",
+        "स्वतः जनन / Spontaneous generation",
+        "आनुवंशिक विचलन / Genetic drift"
+      ],
+      "answer": 0,
+      "explanation": "मनुष्य द्वारा पालतू पशुओं व फसलों की नई नस्लें तैयार करना कृत्रिम चयन कहलाता है।\nSelective breeding of plants and animals by humans illustrates artificial selection."
+    },
+    {
+      "id": "C12BIO-06-091",
+      "q": "पृथ्वी के प्रारंभिक वायुमंडल में तापमान कम होने पर जलवाष्प के संघनन से क्या निर्मित हुआ? / On early Earth, cooling of water vapour led to rainfall that filled depressions to form:",
+      "options": [
+        "ग्लेशियर केवल / Glaciers only",
+        "महासागर / Oceans",
+        "ज्वालामुखी / Volcanoes",
+        "मरुस्थल / Deserts"
+      ],
+      "answer": 1,
+      "explanation": "जलवाष्प के संघनित होकर बरसने से पृथ्वी के गहरे गड्ढे भर गए और महासागरों का निर्माण हुआ।\nAs the Earth cooled, water vapour fell as rain, filling depressions to form oceans."
+    },
+    {
+      "id": "C12BIO-06-092",
+      "q": "ओजोन परत का निर्माण आदिम पृथ्वी पर मुख्यतः किसकी उपस्थिति में प्रारंभ हुआ? / Formation of the protective ozone layer on Earth occurred after the accumulation of:",
+      "options": [
+        "हाइड्रोजन ($H_2$) / Hydrogen ($H_2$)",
+        "ऑक्सीजन ($O_2$) / Oxygen ($O_2$)",
+        "मीथेन ($CH_4$) / Methane ($CH_4$)",
+        "अमोनिया ($NH_3$) / Ammonia ($NH_3$)"
+      ],
+      "answer": 1,
+      "explanation": "प्रकाश-संश्लेषण से मुक्त ऑक्सीजन के वायुमंडल में संचय के बाद ओजोन परत का निर्माण हुआ।\nOzone layer formation followed the build-up of free oxygen in the atmosphere."
+    },
+    {
+      "id": "C12BIO-06-093",
+      "q": "लुई पाश्चर के प्रयोग में पूर्व-रोगाणुहित फ्लास्क (हंस की गर्दन वाला फ्लास्क) में क्या रखा गया था? / What did Louis Pasteur place in pre-sterilised flasks to disprove spontaneous generation?",
+      "options": [
+        "रेत और पत्थर / Sand and stones",
+        "जीवित मछली / Live fish",
+        "मृत यीस्ट / Killed yeast",
+        "ताजे बीज / Fresh seeds"
+      ],
+      "answer": 2,
+      "explanation": "पाश्चर ने बंद पूर्व-रोगाणुहित फ्लास्क में मृत यीस्ट रखा जिससे कोई नया जीवन उत्पन्न नहीं हुआ।\nPasteur showed that in pre-sterilised flasks, life did not come from killed yeast."
+    },
+    {
+      "id": "C12BIO-06-094",
+      "q": "जीवन की उत्पत्ति के 'रासायनिक विकास' में अजीवित अणुओं से सबसे पहले किस प्रकार के विशाल अणु बने? / Which giant molecules (macromolecules) are thought to have formed first non-cellular life forms?",
+      "options": [
+        "केवल लिपिड / Lipids only",
+        "केवल ग्लूकोज / Glucose only",
+        "केवल सेल्यूलोज / Cellulose only",
+        "RNA, प्रोटीन और पॉलीसैकेराइड / RNA, protein and polysaccharides"
+      ],
+      "answer": 3,
+      "explanation": "प्रथम अकोशिकीय जीवन रूप RNA, प्रोटीन और पॉलीसैकेराइड जैसे विशाल अणुओं के कैप्सूल रहे होंगे।\nThe first non-cellular life forms were likely giant molecules such as RNA, protein, and polysaccharides."
+    },
+    {
+      "id": "C12BIO-06-095",
+      "q": "चार्ल्स डार्विन के अनुसार प्रकृति की किस घटना से भिन्न-भिन्न गुणों वाले जीवों में से उपयोगी गुण वाले जीव चुन लिए जाते हैं? / The mechanism proposed by Darwin by which better-adapted individuals leave more progeny is called:",
+      "options": [
+        "पैनस्पर्मिया / Panspermia",
+        "अंतःप्रजनन / Inbreeding",
+        "असंगजनन / Apomixis",
+        "प्राकृतिक वरण (नेचुरल सिलेक्शन) / Natural selection"
+      ],
+      "answer": 3,
+      "explanation": "प्राकृतिक वरण के अनुसार बेहतर अनुकूलित जीव अधिक संतानें छोड़ते हैं और प्रकृति द्वारा चुने जाते हैं।\nNatural selection favours individuals better adapted to their environment, leaving more progeny."
+    },
+    {
+      "id": "C12BIO-06-096",
+      "q": "इंग्लैंड के औद्योगीकरण से पहले (1850 में) कौन से शलभ वृक्ष के तनों पर अधिक संख्या में थे? / In England before industrialisation (1850), which moths were more abundant on tree trunks?",
+      "options": [
+        "लाल शलभ / Red moths",
+        "नीले शलभ / Blue moths",
+        "सफेद पंख वाले शलभ / White-winged moths",
+        "काले पंख वाले शलभ / Dark-winged moths"
+      ],
+      "answer": 2,
+      "explanation": "1850 में पेड़ों पर सफेद लाइकेन उगे थे अतः सफेद पंख वाले शलभ आसानी से छिप जाते थे।\nIn 1850, white-winged moths outnumbered dark-winged moths due to camouflage against lichen-covered bark."
+    },
+    {
+      "id": "C12BIO-06-097",
+      "q": "इंग्लैंड के औद्योगीकरण के समय शलभों की कौन सी स्थिति देखी गई? / What happened to the moth population in England during industrial melanism?",
+      "options": [
+        "गहरे शलभों का अनुपात बढ़ा किंतु कोई जाति पूर्णतः विलुप्त नहीं हुई / Dark moths increased in proportion, yet no variant was completely wiped out",
+        "सफेद शलभ पूर्णतः समाप्त हो गए / White moths went totally extinct",
+        "दोनों मर गए / Both went extinct",
+        "कोई बदलाव नहीं आया / No change occurred"
+      ],
+      "answer": 0,
+      "explanation": "मिश्रित समष्टि में जो बेहतर अनुकूलित थे वे बच गए और संख्या बढ़ाई; कोई भी प्रभेद पूरी तरह नष्ट नहीं हुआ।\nIn a mixed population, better-adapted variants survived and increased, but no variant was completely wiped out."
+    },
+    {
+      "id": "C12BIO-06-098",
+      "q": "ऑस्ट्रेलियाई मार्सूपियल्स में अनुकूली विकिरण का उदाहरण कौन सा नहीं है? / Which organism is NOT an Australian marsupial?",
+      "options": [
+        "प्लेसेंटल भेड़िया / Placental wolf",
+        "कोआला / Koala",
+        "तस्मानियाई भेड़िया / Tasmanian wolf",
+        "कंगारू / Kangaroo"
+      ],
+      "answer": 0,
+      "explanation": "प्लेसेंटल भेड़िया अपरा स्तनधारी है जबकि तस्मानियाई भेड़िया, कंगारू और कोआला ऑस्ट्रेलियाई मार्सूपियल हैं।\nPlacental wolf is not a marsupial; Tasmanian wolf, kangaroo, and koala are Australian marsupials."
+    },
+    {
+      "id": "C12BIO-06-099",
+      "q": "ऑस्ट्रेलिया में अपरा स्तनधारी 'उड़न गिलहरी' (फ्लाइंग स्क्विरेल) के समान दिखने वाला मार्सूपियल कौन सा है? / Which Australian marsupial shows convergent evolution with the placental flying squirrel?",
+      "options": [
+        "वॉम्बैट / Wombat",
+        "कोआला / Koala",
+        "बैंडिकूट / Bandicoot",
+        "फ्लाइंग फैलेंजर (शुगर ग्लाइडर) / Flying phalanger (sugar glider)"
+      ],
+      "answer": 3,
+      "explanation": "फ्लाइंग स्क्विरेल (अपरा) और फ्लाइंग फैलेंजर (मार्सूपियल) दोनों ग्लाइडिंग अनुकूलन में अभिसारी विकास दिखाते हैं।\nFlying phalanger (marsupial) and flying squirrel (placental) exemplify convergent evolution."
+    },
+    {
+      "id": "C12BIO-06-100",
+      "q": "ऑस्ट्रेलिया में अपरा स्तनधारी 'छछूँदर' (मोल) के अनुरूप कौन सा मार्सूपियल विकसित हुआ? / Which Australian marsupial resembles the placental mole?",
+      "options": [
+        "तस्मानियाई टाइगर कैट / Tasmanian tiger cat",
+        "मार्सूपियल मोल / Marsupial mole",
+        "कंगारू / Kangaroo",
+        "नुम्बैट / Numbat"
+      ],
+      "answer": 1,
+      "explanation": "मार्सूपियल मोल और प्लेसेंटल मोल दोनों बिल खोदने के लिए समान अनुकूलन दर्शाते हैं।\nMarsupial mole and placental mole show striking convergent evolution."
+    },
+    {
+      "id": "C12BIO-06-101",
+      "q": "ऑस्ट्रेलिया में अपरा स्तनधारी 'चींटीखोर' (एंटीटर) के अनुरूप कौन सा मार्सूपियल है? / Which Australian marsupial corresponds to the placental anteater?",
+      "options": [
+        "नुम्बैट (मार्सूपियल एंटीटर) / Numbat (banded anteater)",
+        "कोआला / Koala",
+        "वॉम्बैट / Wombat",
+        "स्पॉटेड कस्कस / Spotted cuscus"
+      ],
+      "answer": 0,
+      "explanation": "नुम्बैट ऑस्ट्रेलियाई मार्सूपियल है जो अपरा चींटीखोर के समान दिखाई देता है।\nNumbat is the marsupial counterpart of the placental anteater."
+    },
+    {
+      "id": "C12BIO-06-102",
+      "q": "ऑस्ट्रेलिया में अपरा स्तनधारी 'लीमर' के अनुरूप कौन सा मार्सूपियल विकसित हुआ? / Which Australian marsupial shows convergence with the placental lemur?",
+      "options": [
+        "फ्लाइंग फैलेंजर / Flying phalanger",
+        "स्पॉटेड कस्कस / Spotted cuscus",
+        "तस्मानियाई भेड़िया / Tasmanian wolf",
+        "बैंडिकूट / Bandicoot"
+      ],
+      "answer": 1,
+      "explanation": "स्पॉटेड कस्कस और लीमर दोनों में अभिसारी विकास की समानता दिखती है।\nSpotted cuscus and placental lemur exemplify convergent evolution."
+    },
+    {
+      "id": "C12BIO-06-103",
+      "q": "अपरा स्तनधारी 'बॉबकैट' (Bobcat) के अनुरूप ऑस्ट्रेलियाई मार्सूपियल कौन सा है? / Which Australian marsupial resembles the placental bobcat?",
+      "options": [
+        "मार्सूपियल माउस / Marsupial mouse",
+        "नुम्बैट / Numbat",
+        "तस्मानियाई टाइगर कैट / Tasmanian tiger cat",
+        "कोआला / Koala"
+      ],
+      "answer": 2,
+      "explanation": "तस्मानियाई टाइगर कैट और बॉबकैट अभिसारी विकास के उदाहरण हैं।\nTasmanian tiger cat and bobcat are convergent pairs."
+    },
+    {
+      "id": "C12BIO-06-104",
+      "q": "डार्विन की फिंचों के मूल पूर्वज किस प्रकार के भोजन के लिए अनुकूलित थे? / The original ancestor of Darwin's finches on Galápagos Islands was adapted for:",
+      "options": [
+        "केवल रक्त चूसना / Blood-sucking only",
+        "केवल घास खाना / Grazing only",
+        "बीज खाना (सीड-ईटिंग) / Seed-eating",
+        "केवल मछली खाना / Fish-eating only"
+      ],
+      "answer": 2,
+      "explanation": "डार्विन ने देखा कि मूल बीज-भक्षी फिंच से अनेक कीटभक्षी व शाकाहारी फिंच जातियाँ विकसित हुईं।\nFrom the original seed-eating features, many other altered beaks evolved in Darwin's finches."
+    },
+    {
+      "id": "C12BIO-06-105",
+      "q": "चट्टानों की विभिन्न तलछटी परतों (सेडिमेंटरी लेयर्स) में जीवाश्मों के अध्ययन से क्या निष्कर्ष निकलता है? / Study of fossils in different sedimentary layers indicates:",
+      "options": [
+        "सभी जीव एक ही दिन बने थे / All organisms appeared on the same day",
+        "भिन्न-भिन्न भूवैज्ञानिक कालों में भिन्न-भिन्न जीवन रूप अस्तित्व में थे / Different life-forms existed at different geological periods",
+        "पृथ्वी केवल 100 वर्ष पुरानी है / Earth is only 100 years old",
+        "जीवाश्म केवल पौधों के होते हैं / Fossils come only from plants"
+      ],
+      "answer": 1,
+      "explanation": "गहरी और ऊपरी तलछटी चट्टानों में अलग-अलग युगों के जीवाश्म क्रमबद्ध विकास को सिद्ध करते हैं।\nDifferent-aged rock sediments contain fossils of different life-forms, proving evolution over time."
+    },
+    {
+      "id": "C12BIO-06-106",
+      "q": "जीवाश्म विज्ञान (पैलियंटोलॉजी) किसे कहते हैं? / What is paleontology?",
+      "options": [
+        "कवकों का अध्ययन / Study of fungi",
+        "कोशिकाओं का अध्ययन / Study of cells",
+        "विषाणुओं का अध्ययन / Study of viruses",
+        "जीवाश्मों का अध्ययन / Study of fossils"
+      ],
+      "answer": 3,
+      "explanation": "प्राचीन जीवों के चट्टानों में संरक्षित अवशेषों (जीवाश्मों) का अध्ययन पैलियंटोलॉजी कहलाता है।\nPaleontology is the scientific study of fossils."
+    },
+    {
+      "id": "C12BIO-06-107",
+      "q": "पौधों में विकास के दौरान फर्न, हॉर्सटेल और मॉस किस पूर्वज समूह से संबंधित हैं? / According to plant evolution charts in NCERT, pteridophytes like ferns evolved from:",
+      "options": [
+        "स्तनधारी / Mammals",
+        "मछलियाँ / Fishes",
+        "कशेरुकी / Vertebrates",
+        "प्रारंभिक संवहनी पादप (जैसे साइलोटम/राइनिया प्रकार) / Early vascular plants (Rhynia-type/Psilophyton)"
+      ],
+      "answer": 3,
+      "explanation": "प्राचीन साइलोटम/राइनिया जैसे संवहनी पौधों से फर्न, हॉर्सटेल, अनावृतबीजी और अंत में आवृतबीजी विकसित हुए।\nEarly vascular plants (Rhynia-type/Psilophyton) gave rise to ferns, conifers, and angiosperms."
+    },
+    {
+      "id": "C12BIO-06-108",
+      "q": "पृथ्वी पर विशाल फर्न (Giant ferns / टेरिडोफाइट्स) के दबकर धीरे-धीरे अपघटित होने से क्या निर्मित हुआ? / Giant ferns (pteridophytes) of prehistoric times fell to form:",
+      "options": [
+        "केवल नमक / Salt only",
+        "केवल चूना पत्थर / Limestone only",
+        "कोयले के भंडार (कोल डिपॉजिट) / Coal deposits",
+        "केवल हीरे / Diamonds only"
+      ],
+      "answer": 2,
+      "explanation": "लाखों वर्ष पूर्व विशाल फर्न पृथ्वी में दबकर धीरे-धीरे कोयले के भंडारों में परिवर्तित हो गए।\nGiant ferns fell to form coal deposits slowly over geological time."
+    },
+    {
+      "id": "C12BIO-06-109",
+      "q": "आदिम स्थल कशेरुकी (उभयचर) किस प्रकार के जीवों में विकसित हुए जिनके अंडों में मोटे कवच थे? / Amphibians evolved into which group that lay thick-shelled eggs resistant to drying in the sun?",
+      "options": [
+        "शैवाल / Algae",
+        "सरीसृप (रेप्टाइल्स) / Reptiles",
+        "मछलियाँ / Fishes",
+        "कीट / Insects"
+      ],
+      "answer": 1,
+      "explanation": "सरीसृपों ने मोटे कवच वाले अंडे देना सीखा जो धूप में नहीं सूखते थे, जिससे वे स्थल पर पूर्णतः अनुकूलित हो गए।\nReptiles lay thick-shelled eggs which do not dry up in sun, unlike amphibians."
+    },
+    {
+      "id": "C12BIO-06-110",
+      "q": "चट्टानों पर बने प्रागैतिहासिक गुफा चित्रों (cave art) का विकास लगभग कितने वर्ष पूर्व हुआ था? / Prehistoric cave art developed approximately how many years ago?",
+      "options": [
+        "18,000 वर्ष पूर्व / 18,000 years ago",
+        "75,000 वर्ष पूर्व / 75,000 years ago",
+        "1,00,000 वर्ष पूर्व / 100,000 years ago",
+        "15,00,000 वर्ष पूर्व / 1.5 million years ago"
+      ],
+      "answer": 0,
+      "explanation": "NCERT के अनुसार प्रागैतिहासिक गुफा चित्रकला लगभग 18,000 वर्ष पूर्व विकसित हुई, जबकि कृषि लगभग 10,000 वर्ष पूर्व शुरू हुई।\nAccording to NCERT, prehistoric cave art developed about 18,000 years ago, followed by agriculture roughly 10,000 years ago."
+    },
+    {
+      "id": "C12BIO-06-111",
+      "q": "आधुनिक होमो सेपियंस का उदय मुख्यतः किस हिमयुग अवधि में हुआ? / Modern Homo sapiens arose during the ice age between:",
+      "options": [
+        "200 से 65 मिलियन वर्ष पूर्व / 200 to 65 million years ago",
+        "15 से 10 मिलियन वर्ष पूर्व / 15 to 10 million years ago",
+        "75,000 से 10,000 वर्ष पूर्व / 75,000 to 10,000 years ago",
+        "500 से 300 मिलियन वर्ष पूर्व / 500 to 300 million years ago"
+      ],
+      "answer": 2,
+      "explanation": "हिमयुग के दौरान 75,000–10,000 वर्ष पूर्व आधुनिक होमो सेपियंस का विकास हुआ।\nModern Homo sapiens arose during the ice age between 75,000 and 10,000 years ago."
+    },
+    {
+      "id": "C12BIO-06-112",
+      "q": "निएंडरथल मानव लगभग कब और कहाँ निवास करते थे? / Neanderthal man lived in near east and central Asia between:",
+      "options": [
+        "2 बिलियन वर्ष पूर्व / 2 billion years ago",
+        "5,000 वर्ष पूर्व / 5,000 years ago",
+        "15 मिलियन वर्ष पूर्व / 15 million years ago",
+        "1,00,000 से 40,000 वर्ष पूर्व / 100,000 to 40,000 years ago"
+      ],
+      "answer": 3,
+      "explanation": "निएंडरथल मानव (1400 cc) 1,00,000 से 40,000 वर्ष पूर्व निकट पूर्व और मध्य एशिया में रहते थे।\nNeanderthal man lived in near east and central Asia between 100,000 and 40,000 years back."
+    },
+    {
+      "id": "C12BIO-06-113",
+      "q": "पृथ्वी पर जीवन का इतिहास (Evolution) समझते समय हार्डी-वाइनबर्ग सिद्धांत में 'p' और 'q' क्या दर्शाते हैं? / In the Hardy-Weinberg equation $p^2 + 2pq + q^2 = 1$, what do p and q represent?",
+      "options": [
+        "उत्परिवर्तन की गति / Mutation rate",
+        "प्रभावी (A) और अप्रभावी (a) एलीलों की आवृत्तियाँ / Frequencies of dominant (A) and recessive (a) alleles",
+        "केवल गुणसूत्र संख्या / Chromosome numbers only",
+        "केवल लिंग अनुपात / Sex ratios only"
+      ],
+      "answer": 1,
+      "explanation": "p प्रभावी एलील A की आवृत्ति और q अप्रभावी एलील a की आवृत्ति दर्शाता है तथा $p + q = 1$।\np represents the frequency of allele A and q represents allele a, with $p + q = 1$."
+    },
+    {
+      "id": "C12BIO-06-114",
+      "q": "हार्डी-वाइनबर्ग समीकरण में '2pq' किस जीनप्ररूप की आवृत्ति को दर्शाता है? / In $p^2 + 2pq + q^2 = 1$, what does the term '2pq' represent?",
+      "options": [
+        "मृत जीव / Dead organisms",
+        "समयुग्मजी प्रभावी (AA) / Homozygous dominant (AA)",
+        "समयुग्मजी अप्रभावी (aa) / Homozygous recessive (aa)",
+        "विषमयुग्मजी (Aa) व्यक्तियों की आवृत्ति / Frequency of heterozygous (Aa) individuals"
+      ],
+      "answer": 3,
+      "explanation": "$p^2$ = AA, $2pq$ = Aa (विषमयुग्मजी), और $q^2$ = aa आवृत्ति दर्शाता है।\n$2pq$ represents the frequency of heterozygous individuals (Aa)."
+    },
+    {
+      "id": "C12BIO-06-115",
+      "q": "जब किसी समष्टि में एलील आवृत्तियाँ हार्डी-वाइनबर्ग अपेक्षित मानों से भिन्न होती हैं, तो यह अंतर क्या दर्शाता है? / Difference between observed allele frequencies and expected Hardy-Weinberg values indicates:",
+      "options": [
+        "शून्य विकास / Zero evolution",
+        "कोई नहीं / None",
+        "विकासवादी परिवर्तन की सीमा (इवोल्यूशन) / The extent of evolutionary change",
+        "समष्टि की स्थिरता / Complete stability"
+      ],
+      "answer": 2,
+      "explanation": "अपेक्षित और वास्तविक आवृत्तियों में अंतर यह सिद्ध करता है कि समष्टि में विकासवादी परिवर्तन हो रहा है।\nThe degree of change from expected Hardy-Weinberg values indicates the extent of evolutionary change."
+    },
+    {
+      "id": "C12BIO-06-116",
+      "q": "निम्नलिखित में से किस प्रकार के चयन में वितरण वक्र एक ही दिशा में अधिक ऊँचा व संकरा न होकर दाईं या बाईं ओर खिसक जाता है? / Shifting of the bell curve peak in one direction under natural selection is called:",
+      "options": [
+        "दिशात्मक चयन (Directional selection) / Directional selection",
+        "सॉल्टेशन / Saltation",
+        "विदारी चयन (Disruptive selection) / Disruptive selection",
+        "स्थायित्वकारी चयन (Stabilising selection) / Stabilising selection"
+      ],
+      "answer": 0,
+      "explanation": "दिशात्मक चयन में एक चरम लक्षण को लाभ मिलने से शिखर उस दिशा में खिसक जाता है।\nIn directional selection, the mean shifts toward one extreme."
+    },
+    {
+      "id": "C12BIO-06-117",
+      "q": "डार्विन ने अपने प्रसिद्ध विचार में किन दो जीवित प्राणियों की समरूपता का उल्लेख किया था? / Charles Darwin observed small black birds later called Darwin's finches on:",
+      "options": [
+        "हिमालय / Himalayas",
+        "सहारा मरुस्थल / Sahara desert",
+        "अंटार्कटिका / Antarctica",
+        "गैलापागोस द्वीप / Galápagos Islands"
+      ],
+      "answer": 3,
+      "explanation": "गैलापागोस द्वीप समूह की यात्रा ने डार्विन को अनुकूली विकिरण और प्राकृतिक वरण का सबसे अच्छा उदाहरण दिया।\nDarwin observed these remarkable finches on the Galápagos Islands."
+    },
+    {
+      "id": "C12BIO-06-118",
+      "q": "पौधों में विकास की दिशा को प्रभावित करने वाले कौन से उदाहरण मनुष्य के चयन के कारण बहुत कम समय में देखे गए? / Rapid development of antibiotic-resistant microbes demonstrates that evolution is:",
+      "options": [
+        "केवल पौधों में होता है / Occurs only in plants",
+        "असंभव है / Impossible",
+        "एक नियतिवादी नहीं बल्कि अवसर और उत्परिवर्तन आधारित प्रक्रम / A stochastic process based on chance events and mutations",
+        "सदैव 1 अरब वर्ष लेता है / Always takes 1 billion years"
+      ],
+      "answer": 2,
+      "explanation": "विकास एक निश्चित दिशा वाली प्रक्रिया नहीं बल्कि संयोग घटनाओं, उत्परिवर्तन व प्राकृतिक वरण पर आधारित प्रक्रम है।\nEvolution is a stochastic process based on chance events in nature and chance mutation in organisms."
+    },
+    {
+      "id": "C12BIO-06-119",
+      "q": "आधुनिक जीव विज्ञान में 'अधिकतर जीवों की विविधता को जन्म देने वाले प्रक्रम' के रूप में किसे स्वीकार किया गया है? / Which is widely regarded as the most accepted mechanism of biological evolution?",
+      "options": [
+        "विशेष सृष्टि / Special creation",
+        "उपयोग और अनुपयोग केवल / Use and disuse only",
+        "स्वतः जनन / Spontaneous generation",
+        "उत्परिवर्तन और प्राकृतिक वरण / Mutation and natural selection"
+      ],
+      "answer": 3,
+      "explanation": "उत्परिवर्तन (विविधता का स्रोत) और प्राकृतिक वरण (दिशा देने वाला बल) दोनों विकास के मुख्य तंत्र हैं।\nVariations arising from mutations/recombination acted upon by natural selection drive evolution."
+    },
+    {
+      "id": "C12BIO-06-120",
+      "q": "मनुष्य के पूर्वजों में 'जीवाश्म' के रूप में सबसे पहले सीधे खड़े होकर चलने वाले प्राइमेट किस क्षेत्र में पाए गए? / Early upright-walking hominid fossils were primarily recovered from:",
+      "options": [
+        "जापान / Japan",
+        "ब्राजील / Brazil",
+        "पूर्वी अफ्रीका (इथियोपिया व तंजानिया) / Eastern Africa (Ethiopia and Tanzania)",
+        "उत्तरी ध्रुव / North Pole"
+      ],
+      "answer": 2,
+      "explanation": "इथियोपिया और तंजानिया में प्राप्त जीवाश्मों से पूर्वी अफ्रीका में प्रारंभिक होमिनिडों के होने के प्रमाण मिले।\nFossils from Ethiopia and Tanzania established early hominids in eastern Africa."
+    },
+    {
+      "id": "C12BIO-06-121",
+      "q": "कथन (A): पक्षियों के पंख और तितली के पंख समवृत्ति अंग हैं। कारण (R): दोनों उड़ने के समान कार्य करते हैं पर उनकी संरचना और उत्पत्ति भिन्न होती है। सही विकल्प चुनिए। / Assertion (A): Wings of birds and butterflies are analogous organs. Reason (R): Both perform the same function of flight but differ in structure and origin. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A"
+      ],
+      "answer": 3,
+      "explanation": "समवृत्ति अंगों में समान कार्य किंतु भिन्न संरचनात्मक उत्पत्ति होती है।\nAnalogous organs share function but have different anatomical origins."
+    },
+    {
+      "id": "C12BIO-06-122",
+      "q": "कथन (A): औद्योगिक मेलानिज्म प्राकृतिक वरण का प्रत्यक्ष प्रमाण है। कारण (R): प्रदूषित वातावरण में गहरे रंग के शलभ शिकारियों से बचकर अधिक संख्या में जनन कर पाए। सही विकल्प चुनिए। / Assertion (A): Industrial melanism is direct evidence of natural selection. Reason (R): In polluted environments, dark moths survived predators better and reproduced more. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false"
+      ],
+      "answer": 0,
+      "explanation": "छद्मावरण में लाभ के कारण गहरे रंग के शलभों की जनन सफलता बढ़ी, जो प्राकृतिक वरण दर्शाता है।\nBetter camouflage gave dark moths higher survival and reproductive success under pollution."
+    },
+    {
+      "id": "C12BIO-06-123",
+      "q": "कौन से समुद्री जीव लगभग 500 मिलियन वर्ष पूर्व सक्रिय थे और बाद में स्थल पर नहीं आए? / Which major animal group formed and became active around 500 MYA?",
+      "options": [
+        "अकशेरुकी (इनवर्टिब्रेट्स) / Invertebrates",
+        "मनुष्य / Humans",
+        "स्तनधारी / Mammals",
+        "पक्षी / Birds"
+      ],
+      "answer": 0,
+      "explanation": "अकशेरुकी जीव लगभग 500 मिलियन वर्ष पूर्व सक्रिय हो गए थे।\nInvertebrates formed and became active around 500 MYA."
+    },
+    {
+      "id": "C12BIO-06-124",
+      "q": "निम्नलिखित में से किसका विकास सबसे बाद में हुआ? / Which of the following appeared most recently in evolutionary history?",
+      "options": [
+        "आधुनिक मानव (होमो सेपियंस) / Modern humans (Homo sapiens)",
+        "डायनासोर / Dinosaurs",
+        "समुद्री खरपतवार / Seaweeds",
+        "जबड़े रहित मछलियाँ / Jawless fishes"
+      ],
+      "answer": 0,
+      "explanation": "आधुनिक मानव पृथ्वी पर विकास क्रम में सबसे अंत में (लगभग 75,000–10,000 वर्ष पूर्व) प्रकट हुए।\nModern Homo sapiens evolved most recently among these groups."
+    },
+    {
+      "id": "C12BIO-06-125",
+      "q": "पृथ्वी पर जीवन की उत्पत्ति के संदर्भ में 'थ्योरी ऑफ बायोजेनेसिस' क्या कहती है? / What does the principle of biogenesis state?",
+      "options": [
+        "जीवन मिट्टी से स्वतः बनता है / Life arises spontaneously from mud",
+        "जीवन केवल पूर्व-स्थित जीवित जीवों से ही उत्पन्न होता है / Life comes only from pre-existing life",
+        "जीवन अपरिवर्तनशील है / Life never changes",
+        "जीवन अंतरिक्ष से गिरा / Life fell from outer space"
+      ],
+      "answer": 1,
+      "explanation": "लुई पाश्चर ने सिद्ध किया कि जीवन सदैव पूर्व-स्थित जीवन से उत्पन्न होता है।\nBiogenesis holds that life arises only from pre-existing life."
+    },
+    {
+      "id": "C12BIO-06-126",
+      "q": "डार्विन ने अपने सिद्धांत में 'उत्तराधिकार के साथ अवतरण' (डिसेंट विद मॉडिफिकेशन) से किसे समझाया? / What did Darwin explain by 'branching descent'?",
+      "options": [
+        "एक साझे पूर्वज से अनेक नई जातियों का शाखाओं की तरह विकास / Origin of diverse species branching out from common ancestors",
+        "केवल जीन प्रवाह / Only gene flow",
+        "केवल स्वतः जनन / Only spontaneous generation",
+        "सदैव एक ही जाति का रहना / No speciation ever"
+      ],
+      "answer": 0,
+      "explanation": "शाखन अवरोहण दर्शाता है कि विविध जातियाँ समान पूर्वजों से विकसित होकर भिन्न शाखाएँ बनाती हैं।\nBranching descent explains how diverse species diversify from common ancestors."
+    },
+    {
+      "id": "C12BIO-06-127",
+      "q": "एकलिंगी एवं द्विलिंगी संरचना के अलावा, विकास में 'प्रजनक विलगाव' (रिप्रोडक्टिव आइसोलेशन) से क्या होता है? / Reproductive isolation between two diverging populations prevents:",
+      "options": [
+        "जीन प्रवाह (अंतर-प्रजनन) / Gene flow (interbreeding)",
+        "उत्परिवर्तन / Mutation",
+        "प्रकाश संश्लेषण / Photosynthesis",
+        "श्वसन / Respiration"
+      ],
+      "answer": 0,
+      "explanation": "जनन विलगाव दोनों समष्टियों के बीच जीन प्रवाह रोक देता है जिससे नई जातियों का विकास संभव होता है।\nReproductive isolation stops gene flow between populations, enabling speciation."
+    },
+    {
+      "id": "C12BIO-06-128",
+      "q": "लैमार्क द्वारा दिया गया जिराफ की गर्दन लंबी होने का तर्क किस पर आधारित था? / Lamarck explained the long neck of giraffes as resulting from:",
+      "options": [
+        "जीन विचलन / Genetic drift",
+        "अचानक सॉल्टेशन उत्परिवर्तन / Sudden saltation",
+        "प्राकृतिक वरण / Natural selection",
+        "ऊँची पत्तियाँ खाने के लिए निरंतर खिंचाव (अंग का अधिक उपयोग) / Stretching neck continuously to forage on tall trees (use of organ)"
+      ],
+      "answer": 3,
+      "explanation": "लैमार्क का मानना था कि ऊँची टहनियों तक पहुँचने के प्रयास से गर्दन लंबी हुई और यह उपार्जित लक्षण वंशागत हुआ।\nLamarck attributed giraffe neck elongation to stretching and inheritance of acquired traits."
+    },
+    {
+      "id": "C12BIO-06-129",
+      "q": "निम्नलिखित में से किस वैज्ञानिक ने स्पष्ट रूप से कहा कि 'जीवन का विकास पूर्व-स्थित निर्जीव कार्बनिक अणुओं से हुआ'? / Which pair of scientists proposed chemical evolution of life on Earth?",
+      "options": [
+        "मेसल्सन और स्टाह्ल / Meselson and Stahl",
+        "ओपेरिन और हाल्डेन / Oparin and Haldane",
+        "सटन और बोवेरी / Sutton and Boveri",
+        "जैकोब और मोनोड / Jacob and Monod"
+      ],
+      "answer": 1,
+      "explanation": "रूस के ओपेरिन और इंग्लैंड के हाल्डेन ने रासायनिक विकास की परिकल्पना दी थी।\nOparin and Haldane formulated the chemical evolution hypothesis."
+    },
+    {
+      "id": "C12BIO-06-130",
+      "q": "मिलर के प्रयोग के लिए चिंगारी (इलेक्ट्रिक डिस्चार्ज) का क्या उद्देश्य था? / What did the electric discharge represent in S. L. Miller's 1953 experiment?",
+      "options": [
+        "ज्वालामुखी लावा / Volcanic lava",
+        "समुद्री लहरें / Ocean waves",
+        "आधुनिक सौर पैनल / Solar panels",
+        "आदिम पृथ्वी पर आकाशीय बिजली (लाइटनिंग) / Lightning on primitive Earth"
+      ],
+      "answer": 3,
+      "explanation": "विद्युत विसर्जन आदिम पृथ्वी के तूफानी वातावरण में बिजली चमकने की ऊर्जा का अनुकरण करता था।\nElectric discharge simulated lightning strikes on primitive Earth."
+    },
+    {
+      "id": "C12BIO-06-131",
+      "q": "जीवाश्मों की आयु निर्धारित करने के लिए सामान्यतः किस विधि का उपयोग किया जाता है? / Which method is commonly used to estimate the age of fossils?",
+      "options": [
+        "रेडियोधर्मी डेटिंग / Radioactive dating",
+        "जेल इलेक्ट्रोफोरेसिस / Gel electrophoresis",
+        "क्रोमैटोग्राफी / Chromatography",
+        "पोलिमरेज़ चेन रिएक्शन / Polymerase chain reaction"
+      ],
+      "answer": 0,
+      "explanation": "अवसादी चट्टानों और जीवाश्मों में उपस्थित रेडियोधर्मी समस्थानिकों के क्षय दर के आधार पर उनकी आयु रेडियोधर्मी डेटिंग द्वारा ज्ञात की जाती है।\nThe age of fossils embedded in sedimentary rock strata is commonly determined by radioactive dating."
+    },
+    {
+      "id": "C12BIO-06-132",
+      "q": "निम्नलिखित में से कौन सी संरचना मनुष्य के हाथ के समजात है? / Which structure is homologous to the human arm?",
+      "options": [
+        "व्हेल का फ्लिपर और चमगादड़ का पंख / Flipper of whale and wing of bat",
+        "तितली का पंख / Wing of butterfly",
+        "पक्षी का पंख केवल कार्य से / Only by flight function",
+        "कीट का पंख / Wing of insect"
+      ],
+      "answer": 0,
+      "explanation": "मनुष्य, व्हेल, चीता और चमगादड़ के अग्रपाद समान अस्थि योजना रखते हैं अतः वे समजात हैं।\nHuman arm, whale flipper, cheetah forelimb, and bat wing share the same homologous bone pattern."
+    },
+    {
+      "id": "C12BIO-06-133",
+      "q": "विकासवाद के संदर्भ में 'अपसारी' बनाम 'अभिसारी' का सही जोड़ा कौन सा है? / Choose the correctly matched pair:",
+      "options": [
+        "समजातता – अपसारी विकास / Homology – Divergent evolution",
+        "कोई नहीं / None",
+        "समवृत्तिता – अपसारी विकास / Analogy – Divergent evolution",
+        "समजातता – अभिसारी विकास / Homology – Convergent evolution"
+      ],
+      "answer": 0,
+      "explanation": "समजातता अपसारी विकास का और समवृत्तिता अभिसारी विकास का परिणाम है।\nHomology results from divergent evolution; analogy results from convergent evolution."
+    },
+    {
+      "id": "C12BIO-06-134",
+      "q": "निम्नलिखित में से किसने 1953 में प्रमाणित किया कि आदिम पृथ्वी जैसी परिस्थितियों में अमीनो अम्ल बनाए जा सकते हैं? / Who experimentally produced amino acids under simulated primitive Earth conditions in 1953?",
+      "options": [
+        "लुई पाश्चर / Louis Pasteur",
+        "स्टेनली मिलर / Stanley Miller",
+        "चार्ल्स डार्विन / Charles Darwin",
+        "मेंडल / Mendel"
+      ],
+      "answer": 1,
+      "explanation": "स्टेनली मिलर ने 1953 में प्रयोगशाला में अमीनो अम्लों का संश्लेषण किया था।\nStanley Miller experimentally produced amino acids in 1953."
+    },
+    {
+      "id": "C12BIO-06-135",
+      "q": "हार्डी-वाइनबर्ग समीकरण में यदि $p = 0.8$ है, तो समयुग्मजी प्रभावी ($p^2$) की आवृत्ति क्या होगी? / In a population in Hardy-Weinberg equilibrium, if p = 0.8, what is the frequency of homozygous dominant ($p^2$) individuals?",
+      "options": [
+        "0.80 / 0.80",
+        "0.32 / 0.32",
+        "0.64 / 0.64",
+        "0.16 / 0.16"
+      ],
+      "answer": 2,
+      "explanation": "$p^2 = (0.8)^2 = 0.64$ (64%)।\n$p^2 = (0.8)^2 = 0.64$."
+    },
+    {
+      "id": "C12BIO-06-136",
+      "q": "हार्डी-वाइनबर्ग समीकरण में यदि $q = 0.2$ है, तो समयुग्मजी अप्रभावी ($q^2$) की आवृत्ति क्या होगी? / If recessive allele frequency q = 0.2 in Hardy-Weinberg equilibrium, what is $q^2$?",
+      "options": [
+        "0.04 / 0.04",
+        "0.40 / 0.40",
+        "0.64 / 0.64",
+        "0.16 / 0.16"
+      ],
+      "answer": 0,
+      "explanation": "$q^2 = (0.2)^2 = 0.04$ (4%)।\n$q^2 = (0.2)^2 = 0.04$."
+    },
+    {
+      "id": "C12BIO-06-137",
+      "q": "निम्नलिखित में से कौन सा स्तनधारी के विकास का सबसे सही पूर्वज लक्षण माना जाता है? / Which fossil group is believed to have evolved into the first mammals?",
+      "options": [
+        "छोटे सरीसृप पूर्वज (सिनैप्सिड/थेरोप्सिड) / Reptilian ancestors (early synapsids)",
+        "शैवाल / Algae",
+        "आधुनिक पक्षी / Modern birds",
+        "कवक / Fungi"
+      ],
+      "answer": 0,
+      "explanation": "स्तनधारियों का विकास प्रारंभिक सरीसृप पूर्वजों से हुआ था।\nMammals evolved from early reptilian ancestors."
+    },
+    {
+      "id": "C12BIO-06-138",
+      "q": "निम्नलिखित में से किस कारण से 'आनुवंशिक विचलन' (जेनेटिक ड्रिफ्ट) का प्रभाव सर्वाधिक तीव्र होता है? / Genetic drift has the greatest impact in:",
+      "options": [
+        "विशाल समष्टियों में / Huge populations",
+        "शून्य समष्टि में / Zero population",
+        "अनंत समष्टियों में / Infinite populations",
+        "अत्यंत छोटी समष्टियों में / Very small populations"
+      ],
+      "answer": 3,
+      "explanation": "छोटी आबादी में संयोगवश घटित होने वाली घटनाएँ एलील आवृत्ति को तेजी से बदल देती हैं।\nGenetic drift causes dramatic random shifts in allele frequency in small populations."
+    },
+    {
+      "id": "C12BIO-06-139",
+      "q": "निम्नलिखित में से किसका अर्थ 'उत्परिवर्तन के कारण नई प्रजाति का अचानक बनना' है? / Sudden emergence of a new species by a single-step large mutation is:",
+      "options": [
+        "प्राकृतिक वरण / Natural selection",
+        "सॉल्टेशन / Saltation",
+        "अभिसारी विकास / Convergent evolution",
+        "सहलग्नता / Linkage"
+      ],
+      "answer": 1,
+      "explanation": "ह्यूगो डी व्रीज ने एकल-चरण बड़े उत्परिवर्तन से जाति निर्माण को सॉल्टेशन कहा।\nDe Vries called single-step large mutations causing speciation 'saltation'."
+    },
+    {
+      "id": "C12BIO-06-140",
+      "q": "हार्डी-वाइनबर्ग समीकरण (p + q)² = 1 में विषमयुग्मजी (Aa) व्यष्टियों की आवृत्ति किस पद से दर्शाई जाती है? / In the Hardy–Weinberg equation p² + 2pq + q² = 1, the frequency of heterozygous (Aa) individuals is represented by:",
+      "options": [
+        "p²",
+        "p + q",
+        "q²",
+        "2pq"
+      ],
+      "answer": 3,
+      "explanation": "हार्डी-वाइनबर्ग संतुलन में p² समयुग्मजी प्रभावी (AA), q² समयुग्मजी अप्रभावी (aa) और 2pq विषमयुग्मजी (Aa) व्यक्तियों की आवृत्ति को दर्शाता है।\nIn Hardy–Weinberg equilibrium, p² represents AA, q² represents aa, and 2pq represents the frequency of heterozygous (Aa) individuals."
+    },
+    {
+      "id": "C12BIO-06-141",
+      "q": "मानव में होमो इरेक्टस के बाद सबसे प्रमुख पूर्वज कौन सा माना जाता है जिसकी कपाल क्षमता 1400 cc थी? / Which hominid immediately preceded modern Homo sapiens with a 1400 cc brain capacity?",
+      "options": [
+        "होमो हैबिलिस / Homo habilis",
+        "रामापिथेकस / Ramapithecus",
+        "निएंडरथल मानव / Neanderthal man",
+        "ड्रायोपिथेकस / Dryopithecus"
+      ],
+      "answer": 2,
+      "explanation": "निएंडरथल मानव (1400 cc) 100,000–40,000 वर्ष पूर्व रहते थे।\nNeanderthal man had a brain capacity of 1400 cc."
+    },
+    {
+      "id": "C12BIO-06-142",
+      "q": "मिलर के प्रयोग (1953) में फ्लास्क के भीतर किस गैस मिश्रण का उपयोग किया गया था? / Which gas mixture was used inside the closed flask in S. L. Miller's 1953 experiment?",
+      "options": [
+        "CH₄, O₂, CO₂ और हीलियम / CH₄, O₂, CO₂, and helium",
+        "CH₄, H₂, NH₃ और जलवाष्प (800°C पर) / CH₄, H₂, NH₃, and water vapour at 800°C",
+        "O₂, CO₂, N₂ और जलवाष्प / O₂, CO₂, N₂, and water vapour",
+        "O₃, N₂, CO और जलवाष्प / O₃, N₂, CO, and water vapour"
+      ],
+      "answer": 1,
+      "explanation": "एस. एल. मिलर ने आदि पृथ्वी के अपचायी वायुमंडल की नकल करते हुए मीथेन (CH₄), हाइड्रोजन (H₂), अमोनिया (NH₃) और 800°C पर जलवाष्प लेकर अमीनो अम्ल का निर्माण प्रदर्शित किया।\nS. L. Miller simulated early Earth's reducing atmosphere using CH₄, H₂, NH₃, and water vapour at 800°C with electric discharge, yielding amino acids."
+    },
+    {
+      "id": "C12BIO-06-143",
+      "q": "निम्नलिखित में से किस काल को 'डायनासोर का स्वर्ण युग' माना जाता है जब वे पृथ्वी पर छाए हुए थे? / Reptiles dominated the Earth for roughly how many million years?",
+      "options": [
+        "लगभग 1 बिलियन वर्ष / About 1 billion years",
+        "लगभग 10,000 वर्ष / About 10,000 years",
+        "लगभग 2 मिलियन वर्ष / About 2 million years",
+        "लगभग 200 मिलियन वर्ष / About 200 million years"
+      ],
+      "answer": 3,
+      "explanation": "डायनासोर सहित विभिन्न सरीसृप लगभग 200 मिलियन वर्षों तक पृथ्वी पर प्रमुख रहे।\nReptiles dominated the Earth for approximately 200 million years."
+    },
+    {
+      "id": "C12BIO-06-144",
+      "q": "डार्विन ने विकास के किस मुख्य आधार पर प्राकृतिक वरण (natural selection) की अवधारणा को प्रतिपादित किया? / Charles Darwin based his theory of evolution by natural selection on:",
+      "options": [
+        "अंगों के उपयोग एवं अनुपयोग / Use and disuse of organs",
+        "जीवन की स्वतः उत्पत्ति / Spontaneous generation of life",
+        "प्रजनन योग्यता (शाखीय अवरोहण और प्राकृतिक वरण) / Branching descent and natural selection",
+        "केवल अचानक बड़े उत्परिवर्तन / Only sudden large mutations"
+      ],
+      "answer": 2,
+      "explanation": "शाखीय अवरोहण (branching descent) और प्राकृतिक वरण (natural selection) डार्विन के विकास सिद्धांत की दो मुख्य अवधारणाएँ हैं।\nBranching descent and natural selection are the two key concepts of Darwinian theory of evolution."
+    },
+    {
+      "id": "C12BIO-06-145",
+      "q": "निम्नलिखित में से कौन सा कथन 'अर्न्स्ट हेकेल' के प्रस्ताव के बारे में सही है? / Karl Ernst von Baer disapproved Ernst Haeckel's embryological support by noting that:",
+      "options": [
+        "मानव भ्रूण में पंख होते हैं / Human embryos have wings",
+        "भ्रूण कभी भी अन्य जंतुओं की वयस्क अवस्थाओं से नहीं गुजरते / Embryos never pass through the adult stages of other animals",
+        "मछली में हृदय नहीं होता / Fish lack hearts",
+        "सभी भ्रूण एक जैसे होते हैं वयस्क बनने तक / All embryos stay identical"
+      ],
+      "answer": 1,
+      "explanation": "वॉन बेयर ने स्पष्ट किया कि भ्रूणीय अवस्थाएँ समान पूर्वज लक्षण दिखा सकती हैं, किंतु वयस्क अवस्थाओं को नहीं दोहरातीं।\nVon Baer noted that embryos never pass through the adult stages of other animals."
+    },
+    {
+      "id": "C12BIO-06-146",
+      "q": "लैमार्क ने जैव विकास के संदर्भ में किस सिद्धांत का प्रतिपादन किया था? / Jean-Baptiste Lamarck proposed that evolution occurred due to:",
+      "options": [
+        "आकस्मिक उत्परिवर्तन (साल्टेशन) / Sudden large mutations (saltation)",
+        "अंगों के उपयोग एवं अनुपयोग द्वारा उपार्जित लक्षणों की वंशागति / Inheritance of acquired characters via use and disuse of organs",
+        "प्राकृतिक वरण / Natural selection",
+        "आनुवंशिक विचलन / Genetic drift"
+      ],
+      "answer": 1,
+      "explanation": "फ्रांसीसी प्रकृतिवादी लैमार्क ने सुझाव दिया था कि जीव अंगों के अधिक उपयोग या अनुपयोग से उपार्जित लक्षणों को अगली पीढ़ी में हस्तांतरित करते हैं।\nLamarck proposed that evolution of life forms was driven by the use and disuse of organs, with acquired traits passed to offspring."
+    },
+    {
+      "id": "C12BIO-06-147",
+      "q": "आदिम पृथ्वी पर जीवन उत्पन्न होने से पहले ही कौन सा पदार्थ नहीं था? / On primitive Earth, before origin of life, the atmosphere was reducing because it lacked:",
+      "options": [
+        "मीथेन / Methane",
+        "मुक्त ऑक्सीजन / Free oxygen",
+        "जलवाष्प / Water vapour",
+        "अमोनिया / Ammonia"
+      ],
+      "answer": 1,
+      "explanation": "आदिम वातावरण में मुक्त ऑक्सीजन अनुपस्थित थी।\nPrimitive Earth's atmosphere was reducing due to absence of free oxygen."
+    },
+    {
+      "id": "C12BIO-06-148",
+      "q": "मनुष्य में दिखाई देने वाले सबसे पुराने जीवाश्म मानव-सदृश वानर कौन से थे जो लगभग 15 MYA में विद्यमान थे? / Which primates existing about 15 MYA were more ape-like compared to Ramapithecus?",
+      "options": [
+        "ड्रायोपिथेकस / Dryopithecus",
+        "होमो सेपियंस / Homo sapiens",
+        "होमो हैबिलिस / Homo habilis",
+        "निएंडरथल मानव / Neanderthal man"
+      ],
+      "answer": 0,
+      "explanation": "लगभग 15 मिलियन वर्ष पूर्व (MYA) ड्रायोपिथेकस और रामापिथेकस मौजूद थे; जहाँ रामापिथेकस अधिक मानव-सदृश था, वहीं ड्रायोपिथेकस अधिक वानर-सदृश था।\nAbout 15 million years ago, Dryopithecus and Ramapithecus existed; Ramapithecus was more man-like while Dryopithecus was more ape-like."
+    },
+    {
+      "id": "C12BIO-06-149",
+      "q": "जब डार्विन ने HMS बीगल पर विश्व यात्रा की तो उनकी आयु कम थी और उन्होंने किस निष्कर्ष को चुना? / Natural selection operates only on variations that are:",
+      "options": [
+        "केवल कृत्रिम रसायनों से / Artificial only",
+        "वंशागत (हहेरिटेबल) / Heritable",
+        "केवल दुर्घटना से प्राप्त / Acquired by accidents only",
+        "अवंशागत / Non-heritable"
+      ],
+      "answer": 1,
+      "explanation": "प्राकृतिक वरण केवल वंशागत विविधताओं पर ही कार्य कर सकता है।\nNatural selection acts upon heritable variations passed to offspring."
+    },
+    {
+      "id": "C12BIO-06-150",
+      "q": "निम्नलिखित में से किस प्रकार का विकास 'पेंगुइन और डॉल्फिन के फ्लिपर्स' में देखा जाता है? / Flippers of penguins and dolphins are an example of:",
+      "options": [
+        "अपसारी विकास / Divergent evolution",
+        "अभिसारी विकास / Convergent evolution",
+        "अंतःप्रजनन / Inbreeding",
+        "सॉल्टेशन / Saltation"
+      ],
+      "answer": 1,
+      "explanation": "पेंगुइन पक्षी है और डॉल्फिन स्तनधारी; दोनों के फ्लिपर तैरने के समान कार्य हेतु अभिसारी विकास दर्शाते हैं।\nPenguins (birds) and dolphins (mammals) evolved flippers convergently for swimming."
+    },
+    {
+      "id": "C12BIO-06-151",
+      "q": "सौर मंडल और आकाशगंगा के निर्माण से संबंधित सिद्धांत को क्या कहते हैं? / Which theory explains the origin of the universe as a singular huge explosion?",
+      "options": [
+        "पैनस्पर्मिया / Panspermia",
+        "बिग बैंग सिद्धांत / Big Bang theory",
+        "डार्विनवाद / Darwinism",
+        "स्वतः जनन सिद्धांत / Spontaneous generation"
+      ],
+      "answer": 1,
+      "explanation": "बिग बैंग सिद्धांत ब्रह्मांड की उत्पत्ति को एक विशाल विस्फोट के रूप में समझाता है।\nThe Big Bang theory attempts to explain the origin of the universe."
+    },
+    {
+      "id": "C12BIO-06-152",
+      "q": "निम्नलिखित में से किसने सिद्ध किया कि 'एक एकल जीन के स्थान पर समष्टि में एलीलों की आवृत्ति का अध्ययन' विकास की कुंजी है? / Population genetics studies allele frequency stability using the:",
+      "options": [
+        "लैक ऑपेरॉन / Lac operon",
+        "हार्डी-वाइनबर्ग सिद्धांत / Hardy-Weinberg principle",
+        "पुनेट वर्ग / Punnett square",
+        "केंद्रीय सिद्धांत / Central dogma"
+      ],
+      "answer": 1,
+      "explanation": "हार्डी-वाइनबर्ग सिद्धांत समष्टि में जीन व एलील आवृत्तियों के संतुलन को मापता है।\nThe Hardy-Weinberg principle describes allele frequency equilibrium in a population."
+    },
+    {
+      "id": "C12BIO-06-153",
+      "q": "कथन (A): मानव के विकास में मस्तिष्क की क्षमता धीरे-धीरे बढ़ती गई। कारण (R): औजार बनाने और सामाजिक जीवन ने उच्च संज्ञानात्मक क्षमता को बढ़ावा दिया। सही विकल्प चुनिए। / Assertion (A): Brain capacity steadily increased during human evolution. Reason (R): Tool-making and complex social living favoured greater cognitive ability. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A सही है किंतु R गलत है / A is true but R is false",
+        "A गलत है किंतु R सही है / A is false but R is true",
+        "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation of A"
+      ],
+      "answer": 0,
+      "explanation": "होमिनिड विकास में औजार निर्माण, भाषा और सामाजिक जटिलता के साथ कपाल क्षमता 650 cc से बढ़कर ~1400 cc हो गई।\nCognitive demands of tool-making and social life drove the steady rise in hominid cranial capacity."
+    }
+  ]
+}
