@@ -22,7 +22,8 @@ ORDER = ['maths', 'science', 'history', 'geography', 'civics', 'economics', 'hin
 def chnum(fn): return int(re.search(r'(\d+)\.json$', fn).group(1))
 
 def title(folder): return folder.replace('_', ' ').replace('-', ' ').title()
-def key(s): return re.sub(r'\s+', '', s.lower())
+# Compare options ignoring spaces only. Letter case counts (TT, Tt and tt are different).
+def key(s): return re.sub(r'\s+', '', s)
 
 errors, entries, ids = [], [], collections.Counter()
 files = []
