@@ -1,0 +1,211 @@
+{
+  "chapter": 9,
+  "chapterName": "मानचित्र अध्ययन / Map Study",
+  "subject": "Geography",
+  "questions": [
+    {
+      "id": "C10GEO-09-001",
+      "q": "मानचित्र पर धरातल की ऊँचाई-नीचाई और भू-आकृतियों को दिखाने को क्या कहते हैं? / Showing the height, depth and landforms of the ground on a map is called:",
+      "options": [
+        "मापनी / Scale",
+        "दिग्दर्शन / Direction",
+        "संकेत / Symbol",
+        "उच्चावच निरूपण / Representation of relief"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: धरातल का त्रिविम रूप यानी पहाड़, पठार, मैदान और घाटी को समतल मानचित्र पर दिखाने की विधि उच्चावच निरूपण कहलाती है।\nEnglish: Showing the three-dimensional land surface, such as hills, plateaus, plains and valleys, on a flat map is called representation of relief."
+    },
+    {
+      "id": "C10GEO-09-002",
+      "q": "छोटी, महीन और खंडित रेखाएँ ढाल की दिशा में खींचकर उच्चावच दिखाने की विधि कौन-सी है? / Which method shows relief by drawing short, fine, broken lines along the direction of the slope?",
+      "options": [
+        "तल चिह्न / Bench mark",
+        "त्रिकोणमितीय स्टेशन / Triangulation station",
+        "हैश्यूर विधि / Hachure method",
+        "स्तर रंजन / Layer tinting"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: हैश्यूर विधि में ढाल की दिशा में छोटी रेखाएँ खींची जाती हैं। तीव्र ढाल पर ये मोटी और पास-पास होती हैं।\nEnglish: In the hachure method, short lines are drawn along the slope. On steep slopes they are thicker and closer together."
+    },
+    {
+      "id": "C10GEO-09-003",
+      "q": "पर्वतीय छायाकरण में प्रकाश किस दिशा से आता माना जाता है? / In hill shading, light is assumed to come from which direction?",
+      "options": [
+        "उत्तर-पूर्व / North-east",
+        "दक्षिण-पूर्व / South-east",
+        "दक्षिण-पश्चिम / South-west",
+        "उत्तर-पश्चिम / North-west"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पर्वतीय छायाकरण में राहत और गहराई दिखाने के लिए प्रकाश उत्तर-पश्चिम से आता माना जाता है।\nEnglish: In hill shading, light is assumed to come from the north-west to create highlights and shadows."
+    },
+    {
+      "id": "C10GEO-09-004",
+      "q": "किसी स्थायी वस्तु पर अंकित निश्चित ऊँचाई के चिह्न को क्या कहते हैं? / A fixed height mark made on a permanent object is called:",
+      "options": [
+        "हैश्यूर / Hachure",
+        "तल चिह्न / Bench mark",
+        "समोच्च रेखा / Contour line",
+        "स्तर रंजन / Layer tinting"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: तल चिह्न किसी स्थायी इमारत, पुल या चट्टान पर बना वह चिह्न है जिसकी समुद्र तल से ऊँचाई पहले से ज्ञात होती है।\nEnglish: A bench mark is a mark on a permanent building, bridge or rock whose height above sea level is already known."
+    },
+    {
+      "id": "C10GEO-09-005",
+      "q": "समुद्र तल से समान ऊँचाई वाले स्थानों को जोड़ने वाली रेखा क्या कहलाती है? / A line joining places of equal height above sea level is called:",
+      "options": [
+        "सीमा रेखा / Boundary line",
+        "मार्ग रेखा / Route line",
+        "जलविभाजक / Water divide",
+        "समोच्च रेखा / Contour line"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: समोच्च रेखा पर स्थित सभी बिंदुओं की ऊँचाई समान होती है। इन रेखाओं की बनावट से ढाल और भू-आकृतियों का पता चलता है।\nEnglish: Every point on a contour line has the same height. The pattern of these lines shows slopes and landforms."
+    },
+    {
+      "id": "C10GEO-09-006",
+      "q": "दो क्रमागत समोच्च रेखाओं की ऊँचाई के अंतर को क्या कहते हैं? / The difference in height between two successive contour lines is called:",
+      "options": [
+        "समोच्च घनत्व / Contour density",
+        "क्षैतिज तुल्यांक / Horizontal equivalent",
+        "ढाल / Slope",
+        "समोच्च अंतराल / Contour interval"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: यदि समोच्च रेखाएँ 100 मीटर और 120 मीटर पर हैं, तो समोच्च अंतराल 20 मीटर है। अच्छे मानचित्र में यह अंतराल प्रायः समान रखा जाता है।\nEnglish: If contour lines are at 100 m and 120 m, the contour interval is 20 m. On a good map this interval is usually kept uniform."
+    },
+    {
+      "id": "C10GEO-09-007",
+      "q": "मानचित्र पर समोच्च रेखाएँ दूर-दूर हों तो ढाल कैसा होता है? / If contour lines are far apart on a map, the slope is:",
+      "options": [
+        "तीव्र / Steep",
+        "कल्लीयुक्त / Cliff-like",
+        "सीढ़ीनुमा / Terraced",
+        "मंद / Gentle"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दूर-दूर समोच्च रेखाओं का अर्थ है कि कम क्षैतिज दूरी में ऊँचाई धीरे-धीरे बदलती है, इसलिए ढाल मंद है।\nEnglish: Widely spaced contours mean height changes slowly over the distance, so the slope is gentle."
+    },
+    {
+      "id": "C10GEO-09-008",
+      "q": "समोच्च रेखाएँ बहुत पास-पास हों तो क्या होता है? / What does it mean when contour lines are very close together?",
+      "options": [
+        "ढाल बिल्कुल समतल है / The slope is completely flat",
+        "कोई ऊँचाई नहीं है / There is no height",
+        "भूमि जल से ढकी है / The land is covered with water",
+        "ढाल तीव्र है / The slope is steep"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पास-पास समोच्च रेखाएँ बताती हैं कि थोड़ी दूरी में ऊँचाई बहुत बढ़ या घट रही है, यानी ढाल तीव्र है।\nEnglish: Closely spaced contours show that height changes sharply over a short distance, so the slope is steep."
+    },
+    {
+      "id": "C10GEO-09-009",
+      "q": "बंद समोच्च रेखाओं के मान अंदर की ओर बढ़ रहे हों, तो वह कौन-सी आकृति है? / If closed contour values increase towards the centre, which landform is shown?",
+      "options": [
+        "शंक्वाकार पहाड़ी / Conical hill",
+        "पठार / Plateau",
+        "घाटी / Valley",
+        "मैदान / Plain"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: पहाड़ी की चोटी की ओर ऊँचाई बढ़ती है, इसलिए बंद समोच्च रेखाओं के मान केंद्र की ओर अधिक होते हैं।\nEnglish: Height increases towards a hilltop, so closed contours have higher values towards the centre."
+    },
+    {
+      "id": "C10GEO-09-010",
+      "q": "नदी घाटी में समोच्च रेखाएँ 'V' आकार की होती हैं और 'V' की नोक किस ओर होती है? / In a river valley, V-shaped contours have their point towards which direction?",
+      "options": [
+        "नदी के नीचे की ओर / Downstream",
+        "हमेशा उत्तर की ओर / Always north",
+        "केवल समुद्र की ओर / Only towards the sea",
+        "अधिक ऊँचाई यानी नदी के ऊपर की ओर / Higher ground, that is upstream"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: घाटी में ऊँचाई नदी के नीचे की ओर घटती है, इसलिए V आकार की नोक अधिक ऊँचाई यानी ऊपर की ओर इंगित करती है। नदी इसके उलट बहती है।\nEnglish: In a valley, height falls downstream, so the V points towards higher ground upstream. The river flows the opposite way."
+    },
+    {
+      "id": "C10GEO-09-011",
+      "q": "समोच्च रेखाओं के साथ जुताई करने से क्या लाभ होता है? / What is the benefit of ploughing along contour lines?",
+      "options": [
+        "खेत में जलभराव हमेशा बढ़ जाता है / Waterlogging always increases",
+        "जल का बहाव धीमा होता है और मिट्टी का कटाव घटता है / Water flows slowly and soil erosion decreases",
+        "जल तेजी से ढाल से नीचे बहता है / Water runs quickly down the slope",
+        "मिट्टी की उपजाऊ परत तेजी से बह जाती है / The fertile soil layer is washed away faster"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: समोच्च कृषि में जुताई ऊँचाई की रेखाओं के साथ होती है। इससे पानी रुककर जमीन में रिसता है और मिट्टी नहीं बहती।\nEnglish: In contour farming, ploughing follows lines of equal height. Water is held back, soaks into the soil and does not wash soil away."
+    },
+    {
+      "id": "C10GEO-09-012",
+      "q": "त्रिकोण के चिह्न से मानचित्र पर दिखाए जाने वाले स्थान को क्या कहते हैं? / A place shown by a triangle symbol on a map is called:",
+      "options": [
+        "त्रिकोणमितीय स्टेशन / Triangulation station",
+        "तल चिह्न / Bench mark",
+        "समोच्च रेखा / Contour line",
+        "जलाशय / Reservoir"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: त्रिकोणमितीय स्टेशन का चिह्न त्रिकोण होता है और इसके पास उसकी ऊँचाई लिखी होती है। यह सर्वेक्षण का महत्वपूर्ण नियंत्रण बिंदु है।\nEnglish: A triangulation station is marked by a triangle and its height is written nearby. It is an important survey control point."
+    },
+    {
+      "id": "C10GEO-09-013",
+      "q": "राजगीर बिहार के किस जिले में स्थित है? / Rajgir is located in which district of Bihar?",
+      "options": [
+        "गया / Gaya",
+        "नवादा / Nawada",
+        "भागलपुर / Bhagalpur",
+        "नालंदा / Nalanda"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: राजगीर नालंदा जिले में है। यहाँ जैन और बौद्ध धार्मिक स्थल तथा पहाड़ी और रज्जूमार्ग हैं।\nEnglish: Rajgir is in Nalanda district. It has Jain and Buddhist religious sites, hills and a ropeway."
+    },
+    {
+      "id": "C10GEO-09-014",
+      "q": "बोधगया को मानचित्र पर किस जिले में दिखाया जाता है? / On a map, Bodh Gaya is shown in which district?",
+      "options": [
+        "वैशाली / Vaishali",
+        "बेगूसराय / Begusarai",
+        "गया / Gaya",
+        "नालंदा / Nalanda"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बोधगया गया जिले में स्थित है और महाबोधि मंदिर तथा बौद्ध तीर्थ के लिए विश्व प्रसिद्ध है।\nEnglish: Bodh Gaya is in Gaya district and is world-famous for the Mahabodhi Temple and Buddhist pilgrimage."
+    },
+    {
+      "id": "C10GEO-09-015",
+      "q": "वाल्मीकि टाइगर रिजर्व मानचित्र पर बिहार के किस जिले में दिखाया जाता है? / On a map, Valmiki Tiger Reserve is shown in which district of Bihar?",
+      "options": [
+        "पश्चिम चंपारण / West Champaran",
+        "पूर्वी चंपारण / East Champaran",
+        "कैमूर / Kaimur",
+        "बाँका / Banka"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: वाल्मीकि टाइगर रिजर्व बिहार के उत्तर-पश्चिम कोने में पश्चिम चंपारण जिले में है।\nEnglish: Valmiki Tiger Reserve is in West Champaran district in the north-western corner of Bihar."
+    },
+    {
+      "id": "C10GEO-09-016",
+      "q": "काँवर झील को बिहार के मानचित्र पर किस जिले में दिखाया जाता है? / On a map of Bihar, Kanwar Lake is shown in which district?",
+      "options": [
+        "बाँका / Banka",
+        "रोहतास / Rohtas",
+        "पश्चिम चंपारण / West Champaran",
+        "बेगूसराय / Begusarai"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: काँवर झील बेगूसराय जिले में है और यह मानचित्र पर आर्द्रभूमि के महत्वपूर्ण स्थल के रूप में दिखाई जाती है।\nEnglish: Kanwar Lake is in Begusarai district and is shown on maps as an important wetland site."
+    },
+    {
+      "id": "C10GEO-09-017",
+      "q": "भीमबंध वन्यजीव अभयारण्य बिहार के किस जिले में स्थित है? / Bhimbandh Wildlife Sanctuary is located in which district of Bihar?",
+      "options": [
+        "मुंगेर / Munger",
+        "गया / Gaya",
+        "सहरसा / Saharsa",
+        "पूर्णिया / Purnia"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: भीमबंध वन्यजीव अभयारण्य मुंगेर जिले के दक्षिणी भाग में है और वहाँ घने वन तथा गर्म जल के स्रोत हैं।\nEnglish: Bhimbandh Wildlife Sanctuary is in the southern part of Munger district and has dense forest and hot springs."
+    }
+  ]
+}

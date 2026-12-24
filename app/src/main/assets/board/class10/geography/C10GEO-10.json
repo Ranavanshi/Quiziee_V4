@@ -1,0 +1,367 @@
+{
+  "chapter": 10,
+  "chapterName": "आपदा प्रबंधन / Disaster Management",
+  "subject": "Geography",
+  "questions": [
+    {
+      "id": "C10GEO-10-001",
+      "q": "आपदा (Disaster) किसे कहते हैं? / What is called a disaster?",
+      "options": [
+        "हल्की बारिश या तूफान / Light rain or a small storm",
+        "एक राजनीतिक संकट / A political crisis",
+        "ऐसी घटना जो जान-माल का बड़ा नुकसान करे और सामान्य जीवन बाधित करे / An event that causes large loss of life and property and disrupts normal life",
+        "केवल भूकंप और बाढ़ / Only earthquakes and floods"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: आपदा वह घटना है जिसमें अचानक आए खतरे से जान-माल का बड़ा नुकसान हो और समाज का सामान्य कामकाज बाधित हो जाए।\nEnglish: A disaster is an event in which a sudden hazard causes large loss of life and property and disrupts the normal functioning of society."
+    },
+    {
+      "id": "C10GEO-10-002",
+      "q": "प्राकृतिक आपदा और मानव जनित आपदा में क्या अंतर है? / What is the difference between a natural and a man-made disaster?",
+      "options": [
+        "दोनों एक जैसी होती हैं / Both are the same",
+        "प्राकृतिक आपदा कभी नहीं आती / Natural disasters never occur",
+        "मानव जनित आपदा सिर्फ युद्ध है / Man-made disasters are only wars",
+        "प्राकृतिक आपदा प्रकृति के कारण होती है, मानव जनित मानवीय गतिविधियों से / Natural disasters are caused by nature, man-made ones by human activities"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: भूकंप, बाढ़, चक्रवात प्राकृतिक आपदाएँ हैं। औद्योगिक दुर्घटना, आग, आतंकवाद मानव जनित आपदाएँ हैं।\nEnglish: Earthquakes, floods and cyclones are natural disasters. Industrial accidents, fires and terrorism are man-made disasters."
+    },
+    {
+      "id": "C10GEO-10-003",
+      "q": "आपदा प्रबंधन का मुख्य उद्देश्य क्या है? / What is the main objective of disaster management?",
+      "options": [
+        "केवल राहत बाँटना / Only distributing relief",
+        "आपदा का अध्ययन करना / Only studying disasters",
+        "जान-माल का नुकसान कम करना और जीवन बचाना / Reducing loss of life and property and saving lives",
+        "आपदा को रोकना हमेशा / Stopping disasters always"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: आपदा प्रबंधन का लक्ष्य जोखिम कम करना, तैयारी करना, त्वरित प्रतिक्रिया देना और पुनर्वास करना है।\nEnglish: Disaster management aims to reduce risk, prepare, respond quickly and rehabilitate."
+    },
+    {
+      "id": "C10GEO-10-004",
+      "q": "आपदा जोखिम (Risk) किसका गुणनफल माना जाता है? / Disaster risk is generally considered the product of:",
+      "options": [
+        "खतरा (Hazard) × संवेदनशीलता (Vulnerability) / Hazard × Vulnerability",
+        "केवल जनसंख्या / Only population",
+        "केवल आर्थिक नुकसान / Only economic loss",
+        "केवल भूगोल / Only geography"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जोखिम = खतरा × संवेदनशीलता। जहाँ खतरा और संवेदनशीलता अधिक हो, वहाँ जोखिम अधिक होता है।\nEnglish: Risk = Hazard × Vulnerability. Where hazard and vulnerability are high, risk is high."
+    },
+    {
+      "id": "C10GEO-10-005",
+      "q": "आपदा प्रबंधन चक्र (Disaster Management Cycle) में शामिल है: / The disaster management cycle includes:",
+      "options": [
+        "केवल चेतावनी / Only warning",
+        "केवल निर्माण / Only construction",
+        "रोकथाम, तैयारी, प्रतिक्रिया और पुनर्वास / Prevention, preparedness, response and rehabilitation",
+        "केवल राहत / Only relief"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: आपदा प्रबंधन चक्र में रोकथाम (prevention), तैयारी (preparedness), प्रतिक्रिया (response) और पुनर्वास (rehabilitation) शामिल हैं।\nEnglish: The disaster management cycle includes prevention, preparedness, response and rehabilitation."
+    },
+    {
+      "id": "C10GEO-10-006",
+      "q": "बाढ़ (Flood) का मुख्य कारण क्या होता है? / What is the main cause of a flood?",
+      "options": [
+        "अत्यधिक वर्षा या नदी का उफान / Heavy rainfall or river overflow",
+        "केवल भूकंप / Only earthquake",
+        "सूखा / Drought",
+        "चक्रवात का न होना / Absence of cyclone"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: बाढ़ तब आती है जब जल की मात्रा नदी या जलाशय की क्षमता से अधिक हो जाए, जैसे भारी वर्षा या बाँध टूटने से।\nEnglish: A flood occurs when water exceeds the capacity of a river or reservoir, such as from heavy rain or a dam break."
+    },
+    {
+      "id": "C10GEO-10-007",
+      "q": "बिहार में बाढ़ अधिक कहाँ आती है? / Where do floods occur more in Bihar?",
+      "options": [
+        "उत्तरी बिहार के मैदानी जिले / Northern plains districts of Bihar",
+        "दक्षिणी पहाड़ी जिले / Southern hilly districts",
+        "केवल शहरों में / Only in cities",
+        "पश्चिम चंपारण के जंगलों में / Only in West Champaran forests"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: उत्तरी बिहार के मैदानी जिले जैसे सहरसा, सुपौल, मधुबनी, दरभंगा बाढ़ से अधिक प्रभावित होते हैं।\nEnglish: Northern plain districts of Bihar such as Saharsa, Supaul, Madhubani and Darbhanga are more flood-prone."
+    },
+    {
+      "id": "C10GEO-10-008",
+      "q": "बाढ़ नियंत्रण का एक उपाय क्या है? / One measure for flood control is:",
+      "options": [
+        "बस्तियाँ नदी तल में बसाना / Settling people in river beds",
+        "बाँध और तटबंध बनाना / Building dams and embankments",
+        "जंगल काटना / Cutting forests",
+        "नदियों को भरना / Filling rivers"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: बाढ़ नियंत्रण के लिए बाँध, तटबंध, जलाशय और नदी उथलीकरण जैसे उपाय किए जाते हैं।\nEnglish: Flood control measures include dams, embankments, reservoirs and desilting of rivers."
+    },
+    {
+      "id": "C10GEO-10-009",
+      "q": "सुखाड़ (Drought) किसे कहते हैं? / What is called a drought?",
+      "options": [
+        "चक्रवात / Cyclone",
+        "लंबे समय तक वर्षा न होना / Lack of rainfall for a long period",
+        "अत्यधिक वर्षा / Excessive rainfall",
+        "भूकंप / Earthquake"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सुखाड़ तब होता है जब किसी क्षेत्र में लंबे समय तक सामान्य से कम वर्षा हो और जल की कमी हो।\nEnglish: Drought occurs when an area receives much less rainfall than normal for a long period, causing water shortage."
+    },
+    {
+      "id": "C10GEO-10-010",
+      "q": "सुखाड़ के प्रकारों में शामिल है: / Types of drought include:",
+      "options": [
+        "केवल गर्मी / Only heat",
+        "केवल सर्दी / Only cold",
+        "केवल तूफान / Only storms",
+        "मौसमी, कृषि, जलीय और सामाजिक-आर्थिक / Meteorological, agricultural, hydrological and socio-economic"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मौसमी सुखाड़ वर्षा की कमी से, कृषि सुखाड़ फसलों की कमी से, जलीय सुखाड़ नदियों-जलाशयों के सूखने से होता है।\nEnglish: Meteorological drought is lack of rain; agricultural drought is crop failure; hydrological drought is drying of rivers and reservoirs."
+    },
+    {
+      "id": "C10GEO-10-011",
+      "q": "भूकंप (Earthquake) का मुख्य कारण क्या है? / What is the main cause of an earthquake?",
+      "options": [
+        "जंगल कटाई / Deforestation",
+        "सूर्य की गर्मी / Sun's heat",
+        "पृथ्वी की टेक्टोनिक प्लेटों का हिलना / Movement of tectonic plates of the Earth",
+        "अत्यधिक वर्षा / Heavy rainfall"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भूकंप तब आता है जब पृथ्वी की टेक्टोनिक प्लेटें अचानक हिलती हैं और ऊर्जा भू-पृष्ठ पर तरंगों के रूप में फैलती है।\nEnglish: An earthquake occurs when tectonic plates of the Earth suddenly move and energy spreads as waves on the surface."
+    },
+    {
+      "id": "C10GEO-10-012",
+      "q": "भूकंप का केंद्र बिंदु (Focus) क्या होता है? / What is the focus (hypocentre) of an earthquake?",
+      "options": [
+        "भू-अंदर वह बिंदु जहाँ भूकंप उत्पन्न होता है / The underground point where the earthquake originates",
+        "भू-पृष्ठ पर सबसे अधिक नुकसान वाला स्थान / The surface point with most damage",
+        "भूकंप का मापने वाला यंत्र / The instrument measuring earthquake",
+        "समुद्र का बीच / The middle of the sea"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फोकस (hypocentre) भू-अंदर वह बिंदु है जहाँ भूकंप की ऊर्जा उत्पन्न होती है। इसके ठीक ऊपर भू-पृष्ठ पर एपिसेंटर होता है।\nEnglish: The focus (hypocentre) is the underground point where earthquake energy originates. Directly above it on the surface is the epicentre."
+    },
+    {
+      "id": "C10GEO-10-013",
+      "q": "रिक्टर पैमाना (Richter scale) किसका मापन करता है? / The Richter scale measures:",
+      "options": [
+        "तापमान / Temperature",
+        "भूकंप की तीव्रता (Magnitude) / The magnitude of an earthquake",
+        "बाढ़ का जल स्तर / Flood water level",
+        "हवा की गति / Wind speed"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: रिक्टर पैमाना भूकंप की तीव्रता (magnitude) मापता है। इसमें प्रत्येक पूर्ण अंक तरंगों का आयाम 10 गुना बढ़ाता है।\nEnglish: The Richter scale measures earthquake magnitude. Each whole number increases wave amplitude by 10 times."
+    },
+    {
+      "id": "C10GEO-10-014",
+      "q": "सुनामी (Tsunami) किससे उत्पन्न होती है? / A tsunami is caused by:",
+      "options": [
+        "केवल बारिश / Only rain",
+        "समुद्र के अंदर भूकंप, ज्वालामुखी या भूस्खलन / Undersea earthquake, volcano or landslide",
+        "केवल तूफान / Only a storm",
+        "केवल ज्वार / Only tide"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सुनामी तब बनती है जब समुद्र के अंदर भूकंप, ज्वालामुखी विस्फोट या भूस्खलन से जल स्तंभ हिल जाए।\nEnglish: A tsunami forms when an undersea earthquake, volcanic eruption or landslide disturbs the water column."
+    },
+    {
+      "id": "C10GEO-10-015",
+      "q": "भारत का भूकंपीय मानचित्र (Seismic zonation) कितने मुख्य क्षेत्रों में बाँटा गया है? / India's seismic zonation map is divided into how many main zones?",
+      "options": [
+        "दो / Two",
+        "तीन / Three",
+        "पाँच / Five",
+        "चार (Zone II, III, IV, V) / Four (Zone II, III, IV, V)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: भारत को भूकंपीय जोखिम के आधार पर Zone II (कम), III, IV और V (अधिक) में बाँटा गया है।\nEnglish: India is divided into seismic zones II (low), III, IV and V (high) based on earthquake risk."
+    },
+    {
+      "id": "C10GEO-10-016",
+      "q": "भूकंप के समय सबसे सुरक्षित स्थान कौन-सा है? / The safest place during an earthquake is:",
+      "options": [
+        "सीढ़ियाँ / Staircase",
+        "खिड़की के पास / Near a window",
+        "मजबूत टेबल या बीम के नीचे या खुला मैदान / Under a sturdy table or beam, or an open ground",
+        "लिफ्ट / Lift"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भूकंप के समय टेबल या बीम के नीचे बैठें या खुले मैदान में जाएँ; लिफ्ट, सीढ़ियाँ और खिड़की से दूर रहें।\nEnglish: During an earthquake, take shelter under a sturdy table or beam or move to open ground; avoid lifts, staircases and windows."
+    },
+    {
+      "id": "C10GEO-10-017",
+      "q": "प्राथमिक चिकित्सा (First Aid) में ABC का अर्थ क्या है? / In first aid, ABC stands for:",
+      "options": [
+        "All Body Check / All Body Check",
+        "Airway, Breathing, Circulation / Airway, Breathing, Circulation",
+        "Always Be Careful / Always Be Careful",
+        "Accident Before Care / Accident Before Care"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: प्राथमिक चिकित्सा में पहले वायुमार्ग (Airway), फिर साँस (Breathing), फिर रक्त संचार (Circulation) सुनिश्चित किया जाता है।\nEnglish: In first aid, first ensure the Airway, then Breathing, then Circulation."
+    },
+    {
+      "id": "C10GEO-10-018",
+      "q": "कार्डियोपल्मोनरी रिससिटेशन (CPR) का मुख्य उद्देश्य क्या है? / The main purpose of CPR is:",
+      "options": [
+        "जलन ठीक करना / Treating burns",
+        "साँस और दिल का काम बहाल करना / Restoring breathing and heart function",
+        "खून बढ़ाना / Increasing blood",
+        "हड्डी जोड़ना / Joining bones"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: CPR साँस और दिल बंद हो जाने पर छाती दबाकर और साँस देकर जीवन बचाने की तकनीक है।\nEnglish: CPR is a technique to save life by chest compressions and rescue breaths when breathing or heart has stopped."
+    },
+    {
+      "id": "C10GEO-10-019",
+      "q": "कागज, लकड़ी और कपड़े की आग (Class A) बुझाने के लिए किस तरह का अग्निशामक उपयोग होता है? / Which fire extinguisher is used for Class A fires such as paper, wood and cloth?",
+      "options": [
+        "जल आधारित (Water type) / Water type",
+        "CO2 आधारित / CO2 type",
+        "पाउडर आधारित / Powder type",
+        "फोम आधारित / Foam type"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जल आधारित अग्निशामक कागज, लकड़ी और कपड़े जैसी आग (Class A) बुझाने में उपयोग होता है। तेल या बिजली की आग में जल का उपयोग न करें।\nEnglish: Water-type extinguishers are used for Class A fires like paper, wood and cloth. Do not use water on oil or electrical fires."
+    },
+    {
+      "id": "C10GEO-10-020",
+      "q": "आपातकालीन निकासी (Evacuation) में सबसे पहले क्या करना चाहिए? / In emergency evacuation, what should be done first?",
+      "options": [
+        "शांत रहना और निकास मार्ग का पालन करना / Stay calm and follow exit routes",
+        "भागदौड़ करना / Running chaotically",
+        "लिफ्ट का उपयोग / Using lifts",
+        "सामान बचाना / Saving belongings"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: आपातकाल में शांत रहें, निकास संकेतों का पालन करें, लिफ्ट का उपयोग न करें और नजदीकी सुरक्षित स्थान पर जाएँ।\nEnglish: In an emergency, stay calm, follow exit signs, do not use lifts and move to the nearest safe place."
+    },
+    {
+      "id": "C10GEO-10-021",
+      "q": "खोज और बचाव (Search and Rescue) में सबसे पहले क्या किया जाता है? / What is done first in Search and Rescue?",
+      "options": [
+        "क्षेत्र का आकलन और खतरे की पहचान / Assessing the area and identifying hazards",
+        "तुरंत घायल उठाना / Immediately lifting the injured",
+        "मलबा हटाना बिना योजना / Removing debris without plan",
+        "फोटो लेना / Taking photos"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: खोज और बचाव में पहले क्षेत्र का आकलन कर खतरे पहचाने जाते हैं, फिर बचाव शुरू किया जाता है।\nEnglish: In search and rescue, first assess the area and identify hazards, then begin rescue."
+    },
+    {
+      "id": "C10GEO-10-022",
+      "q": "आपदा के समय वैकल्पिक संचार (Alternative communication) का मुख्य उपकरण कौन-सा है? / Which is a main tool for alternative communication during disaster?",
+      "options": [
+        "केवल मोबाइल फोन / Only mobile phone",
+        "केवल टेलीविजन / Only television",
+        "केवल इंटरनेट / Only internet",
+        "हैम रेडियो (HAM radio) / HAM radio"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: हैम रेडियो आपदा के समय जब मोबाइल नेटवर्क फेल हो जाए, तब संचार का विश्वसनीय विकल्प है।\nEnglish: HAM radio is a reliable alternative communication tool during disasters when mobile networks fail."
+    },
+    {
+      "id": "C10GEO-10-023",
+      "q": "सैटेलाइट फोन (Satellite phone) का उपयोग कब होता है? / When is a satellite phone used?",
+      "options": [
+        "जब भू-आधारित नेटवर्क न हो / When ground-based networks are unavailable",
+        "केवल शहरों में / Only in cities",
+        "केवल घर में / Only at home",
+        "केवल ऑफिस में / Only in offices"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सैटेलाइट फोन उपग्रह के माध्यम से काम करता है, इसलिए जहाँ भू-आधारित नेटवर्क न हो, वहाँ उपयोगी है।\nEnglish: A satellite phone works via satellite, so it is useful where ground-based networks are unavailable."
+    },
+    {
+      "id": "C10GEO-10-024",
+      "q": "आपदा के समय जन-संचार (Mass communication) का मुख्य माध्यम कौन-सा है? / Which is the main mass communication medium during disasters?",
+      "options": [
+        "रेडियो और टेलीविजन / Radio and television",
+        "केवल पत्र / Only letters",
+        "केवल डाक / Only postal mail",
+        "केवल तार / Only telegraph"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: आपदा के समय रेडियो और टेलीविजन सबसे तेज़ और व्यापक जन-संचार माध्यम हैं।\nEnglish: During disasters, radio and television are the fastest and most widespread mass communication media."
+    },
+    {
+      "id": "C10GEO-10-025",
+      "q": "पूर्व चेतावनी प्रणाली (Early warning system) का उद्देश्य क्या है? / What is the purpose of an early warning system?",
+      "options": [
+        "आपदा रोकना / Stopping disasters",
+        "आपदा का अध्ययन / Studying disasters",
+        "आपदा से पहले लोगों को सूचित करना / Informing people before a disaster",
+        "आपदा के बाद राहत देना / Providing relief after disaster"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: पूर्व चेतावनी प्रणाली आपदा आने से पहले लोगों को सूचित कर जान और संपत्ति बचाने में मदद करती है।\nEnglish: An early warning system informs people before a disaster to help save lives and property."
+    },
+    {
+      "id": "C10GEO-10-026",
+      "q": "समुदाय (Community) की आपदा प्रबंधन में भूमिका क्या है? / What is the role of the community in disaster management?",
+      "options": [
+        "केवल शिकायत करना / Only complaining",
+        "केवल देखना / Only watching",
+        "प्रथम प्रतिक्रिया और जागरूकता फैलाना / First response and spreading awareness",
+        "केवल राहत लेना / Only receiving relief"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: समुदाय सबसे पहले प्रतिक्रिया देता है, जागरूकता फैलाता है और स्वयंसेवा करता है।\nEnglish: The community responds first, spreads awareness and volunteers."
+    },
+    {
+      "id": "C10GEO-10-027",
+      "q": "सह-अस्तित्व (Co-existence) का अर्थ आपदा संदर्भ में क्या है? / What does co-existence mean in disaster context?",
+      "options": [
+        "प्रकृति के साथ संतुलित जीवन जीना / Living in balance with nature",
+        "प्रकृति को नष्ट करना / Destroying nature",
+        "आपदाओं से भागना / Running away from disasters",
+        "केवल तकनीक पर निर्भर होना / Depending only on technology"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सह-अस्तित्व का अर्थ है प्रकृति के साथ संतुलित जीवन जीना और उसका सम्मान करना।\nEnglish: Co-existence means living in balance with nature and respecting it."
+    },
+    {
+      "id": "C10GEO-10-028",
+      "q": "पर्यावरण का अवक्रमण (Environmental degradation) आपदाओं से कैसे जुड़ा है? / How is environmental degradation linked to disasters?",
+      "options": [
+        "यह आपदाएँ रोकता है / It prevents disasters",
+        "यह आपदाओं से जुड़ा नहीं / It is not related",
+        "यह केवल तापमान बढ़ाता है / It only increases temperature",
+        "यह आपदाओं की संवेदनशीलता बढ़ाता है / It increases vulnerability to disasters"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: वनों की कटाई, मिट्टी का कटाव और प्रदूषण आपदाओं जैसे बाढ़, भूस्खलन और सुखाड़ की संवेदनशीलता बढ़ाते हैं।\nEnglish: Deforestation, soil erosion and pollution increase vulnerability to disasters like floods, landslides and droughts."
+    },
+    {
+      "id": "C10GEO-10-029",
+      "q": "आपदा जोखिम न्यूनीकरण (Disaster Risk Reduction, DRR) का मुख्य लक्ष्य क्या है? / The main goal of Disaster Risk Reduction (DRR) is:",
+      "options": [
+        "केवल अध्ययन / Only study",
+        "जोखिम कम करना और लचीलापन बढ़ाना / Reducing risk and increasing resilience",
+        "केवल राहत बाँटना / Only distributing relief",
+        "केवल निर्माण / Only construction"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: DRR का लक्ष्य आपदा जोखिम कम करना, तैयारी बढ़ाना और समाज का लचीलापन (resilience) बढ़ाना है।\nEnglish: DRR aims to reduce disaster risk, improve preparedness and increase community resilience."
+    },
+    {
+      "id": "C10GEO-10-030",
+      "q": "भूस्खलन (Landslide) को रोकने का एक उपाय क्या है? / One measure to prevent landslides is:",
+      "options": [
+        "जल निकासी रोकना / Blocking drainage",
+        "पहाड़ियों पर वृक्षारोपण / Planting trees on hills",
+        "जंगल काटना / Cutting forests",
+        "पहाड़ तोड़ना / Breaking hills"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वृक्षारोपण, जल निकासी और ढाल स्थिरीकरण भूस्खलन रोकने के उपाय हैं।\nEnglish: Planting trees, proper drainage and slope stabilisation help prevent landslides."
+    }
+  ]
+}

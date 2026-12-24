@@ -1,0 +1,727 @@
+{
+  "chapter": 1,
+  "chapterName": "भारत: संसाधन एवं उपयोग / India: Resources and Their Utilisation",
+  "subject": "Geography",
+  "questions": [
+    {
+      "id": "C10GEO-01-001",
+      "q": "किसी वस्तु या गुण को संसाधन कब कहा जाता है? / When is a thing or quality called a resource?",
+      "options": [
+        "जब उसका कोई उपयोग नहीं होता है / When it has no use at all",
+        "जब वह केवल सरकार के पास होता है / When it is held only by the government",
+        "जब उसका उपयोग मानव आवश्यकताओं की पूर्ति के लिए संभव और उपयोगी हो / When its use for meeting human needs is possible and useful",
+        "जब वह केवल प्रकृति में पाया जाता है / When it is found only in nature"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कोई वस्तु या गुण तभी संसाधन बनता है जब उसका उपयोग मानव आवश्यकताओं को पूरा करने में संभव, सुलभ और उपयोगी हो।\nEnglish: A thing or quality becomes a resource only when it can be used, is accessible, and is useful for meeting human needs."
+    },
+    {
+      "id": "C10GEO-01-002",
+      "q": "नदी, वन और खनिज संसाधनों की किस श्रेणी में आते हैं? / Rivers, forests and minerals belong to which category of resources?",
+      "options": [
+        "मानव निर्मित संसाधन / Human-made resources",
+        "मानव संसाधन / Human resources",
+        "संस्थागत संसाधन / Institutional resources",
+        "प्राकृतिक संसाधन / Natural resources"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: नदी, वन और खनिज प्रकृति से प्राप्त होते हैं, इसलिए ये प्राकृतिक संसाधन हैं।\nEnglish: Rivers, forests and minerals are obtained from nature, so they are natural resources."
+    },
+    {
+      "id": "C10GEO-01-003",
+      "q": "निम्न में से कौन नवीकरणीय संसाधन है? / Which of the following is a renewable resource?",
+      "options": [
+        "प्राकृतिक गैस / Natural gas",
+        "सौर ऊर्जा / Solar energy",
+        "कोयला / Coal",
+        "पेट्रोलियम / Petroleum"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सौर ऊर्जा सूर्य से लगातार प्राप्त होती रहती है, इसलिए यह नवीकरणीय संसाधन है।\nEnglish: Solar energy is continuously received from the Sun, so it is a renewable resource."
+    },
+    {
+      "id": "C10GEO-01-004",
+      "q": "पेट्रोलियम और प्राकृतिक गैस को अनवीकरणीय क्यों माना जाता है? / Why are petroleum and natural gas treated as non-renewable?",
+      "options": [
+        "ये हर दिन सूर्य से नए बनते रहते हैं / They form anew from the Sun every day",
+        "इनका उपयोग कृषि में नहीं होता / They are not used in agriculture",
+        "ये केवल पेड़ों से मिलते हैं / They are obtained only from trees",
+        "ये सीमित मात्रा में हैं और बहुत धीमी गति से बनते हैं / They are limited and form extremely slowly"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पेट्रोलियम और प्राकृतिक गैस के भंडार सीमित हैं और इनका निर्माण लाखों वर्षों में होता है, इसलिए इन्हें अनवीकरणीय माना जाता है।\nEnglish: Petroleum and natural gas have limited reserves and take millions of years to form, so they are considered non-renewable."
+    },
+    {
+      "id": "C10GEO-01-005",
+      "q": "मछलियाँ, वनस्पति और वन्य जीव किस प्रकार के संसाधन हैं? / Fish, vegetation and wild animals are which type of resources?",
+      "options": [
+        "अजैव संसाधन / Abiotic resources",
+        "खनिज संसाधन / Mineral resources",
+        "ऊर्जा संसाधन / Energy resources",
+        "जैव संसाधन / Biotic resources"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मछलियाँ, वनस्पति और वन्य जीव सजीव हैं, इसलिए ये जैव संसाधन कहलाते हैं।\nEnglish: Fish, vegetation and wild animals are living things, so they are called biotic resources."
+    },
+    {
+      "id": "C10GEO-01-006",
+      "q": "चट्टान, जल और धातुएँ किस प्रकार के संसाधन हैं? / Rocks, water and metals are which type of resources?",
+      "options": [
+        "सामुदायिक संसाधन / Community resources",
+        "अजैव संसाधन / Abiotic resources",
+        "जैव संसाधन / Biotic resources",
+        "मानव संसाधन / Human resources"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: चट्टान, जल और धातुएँ निर्जीव हैं, इसलिए इन्हें अजैव संसाधन कहा जाता है।\nEnglish: Rocks, water and metals are non-living, so they are called abiotic resources."
+    },
+    {
+      "id": "C10GEO-01-007",
+      "q": "जिन संसाधनों की मात्रा तथा गुणवत्ता ज्ञात हो और जिनका उपयोग हो रहा हो, उन्हें क्या कहते हैं? / Resources whose quantity and quality are known and which are being used are called:",
+      "options": [
+        "संचित संसाधन / Stock resources",
+        "अंतरराष्ट्रीय संसाधन / International resources",
+        "वास्तविक संसाधन / Actual resources",
+        "संभावी संसाधन / Potential resources"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: जिनका सर्वेक्षण हो चुका है, मात्रा और गुणवत्ता ज्ञात है तथा जिनका उपयोग चल रहा है, वे वास्तविक संसाधन हैं।\nEnglish: Resources that have been surveyed, whose quantity and quality are known, and which are currently in use are actual resources."
+    },
+    {
+      "id": "C10GEO-01-008",
+      "q": "किसी क्षेत्र में उपलब्ध, परंतु भविष्य में उपयोग किए जा सकने वाले संसाधन कहलाते हैं: / Resources available in an area but usable mainly in the future are called:",
+      "options": [
+        "सामुदायिक संसाधन / Community resources",
+        "संभावी संसाधन / Potential resources",
+        "वास्तविक संसाधन / Actual resources",
+        "व्यक्तिगत संसाधन / Individual resources"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: संभावी संसाधन वे हैं जो किसी क्षेत्र में मौजूद हैं, पर उनका व्यापक उपयोग अभी नहीं हो रहा है।\nEnglish: Potential resources exist in an area, but they are not yet being used widely."
+    },
+    {
+      "id": "C10GEO-01-009",
+      "q": "जिन संसाधनों का उपयोग करने की तकनीक अभी विकसित नहीं हुई है, उन्हें कहा जाता है: / Resources for which the required technology is not yet developed are called:",
+      "options": [
+        "आरक्षित संसाधन / Reserve resources",
+        "वास्तविक संसाधन / Actual resources",
+        "संचित संसाधन / Stock resources",
+        "संभावी संसाधन / Potential resources"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भविष्य की तकनीक से उपयोग हो सकने वाले, परंतु अभी जिनका उपयोग संभव नहीं है, वे संचित संसाधन हैं।\nEnglish: Stock resources may be used with future technology, but cannot be used fully at present."
+    },
+    {
+      "id": "C10GEO-01-010",
+      "q": "एक किसान का अपना खेत किस प्रकार का संसाधन है? / A farmer's own farm is which type of resource?",
+      "options": [
+        "राष्ट्रीय संसाधन / National resource",
+        "अंतरराष्ट्रीय संसाधन / International resource",
+        "व्यक्तिगत संसाधन / Individual resource",
+        "सामुदायिक संसाधन / Community resource"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: निजी स्वामित्व वाला खेत व्यक्तिगत संसाधन है, क्योंकि उसका उपयोग व्यक्ति अपने हित में करता है।\nEnglish: A farm under private ownership is an individual resource, because an individual uses it for personal benefit."
+    },
+    {
+      "id": "C10GEO-01-011",
+      "q": "गाँव का सार्वजनिक तालाब, कुआँ और चारागाह किस श्रेणी में आते हैं? / A village pond, well and grazing ground used by all villagers are:",
+      "options": [
+        "मानव निर्मित संसाधन / Human-made resources",
+        "सामुदायिक संसाधन / Community resources",
+        "व्यक्तिगत संसाधन / Individual resources",
+        "संचित संसाधन / Stock resources"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: गाँव के सभी लोगों द्वारा साझा रूप से उपयोग किए जाने वाले तालाब और चारागाह सामुदायिक संसाधन हैं।\nEnglish: Ponds and grazing grounds shared by all villagers are community resources."
+    },
+    {
+      "id": "C10GEO-01-012",
+      "q": "सतत विकास का अर्थ है ऐसा विकास जो: / Sustainable development means development that:",
+      "options": [
+        "केवल उद्योगों को बढ़ाए / Increases only industries",
+        "प्राकृतिक संसाधनों का पूरा उपयोग कर डाले / Uses up all natural resources",
+        "वर्तमान पीढ़ी को ही लाभ पहुँचाए / Benefits only the present generation",
+        "वर्तमान आवश्यकताएँ पूरी करे और भविष्य की पीढ़ियों की क्षमता से समझौता न करे / Meets present needs without compromising the ability of future generations"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सतत विकास वर्तमान आवश्यकताओं की पूर्ति इस तरह करता है कि भविष्य की पीढ़ियों के लिए संसाधन बचे रहें।\nEnglish: Sustainable development meets present needs in a way that leaves resources for future generations."
+    },
+    {
+      "id": "C10GEO-01-013",
+      "q": "भारत में संसाधन नियोजन मुख्य रूप से क्यों आवश्यक है? / Why is resource planning mainly necessary in India?",
+      "options": [
+        "सभी संसाधनों को विदेश भेजने के लिए / To send all resources abroad",
+        "केवल बड़े उद्योगों को लाभ देने के लिए / To benefit only large industries",
+        "संसाधनों का असमान वितरण और क्षेत्रीय आवश्यकताओं में अंतर / Uneven distribution of resources and differences in regional needs",
+        "संसाधनों का उपयोग पूरी तरह बंद करने के लिए / To stop the use of resources completely"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भारत में संसाधन कुछ क्षेत्रों में अधिक और कुछ में कम हैं। इसलिए राष्ट्रीय आवश्यकताओं के अनुसार उनका नियोजन जरूरी है।\nEnglish: Some regions of India have more resources and others have fewer. Planning is therefore needed to match resources with national needs."
+    },
+    {
+      "id": "C10GEO-01-014",
+      "q": "संसाधन नियोजन का सही क्रम कौन-सा है? / Which is the correct sequence of resource planning?",
+      "options": [
+        "योजना को राष्ट्रीय लक्ष्यों से जोड़ना, सर्वेक्षण करना, संरचना बनाना / Linking with national goals, carrying out surveys, building a structure",
+        "संरचना बनाना, योजना लागू करना, सर्वेक्षण करना / Building a structure, implementing the plan, carrying out surveys",
+        "खनन शुरू करना, संसाधन खत्म करना, योजना बनाना / Starting mining, using up resources, making a plan",
+        "संसाधनों की पहचान और सर्वेक्षण, नियोजन की संरचना बनाना, योजना को राष्ट्रीय लक्ष्यों से जोड़ना / Identification and survey of resources, building a planning structure, linking the plan with national goals"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पहले संसाधनों का सर्वेक्षण और पहचान होती है, फिर कौशल, तकनीक और संस्थाओं का ढाँचा बनता है, और अंत में योजना को राष्ट्रीय लक्ष्यों से जोड़ा जाता है।\nEnglish: Resources are first surveyed and identified, then a structure of skills, technology and institutions is built, and finally the plan is linked with national goals."
+    },
+    {
+      "id": "C10GEO-01-015",
+      "q": "संसाधन संरक्षण का सही अर्थ क्या है? / What is the correct meaning of resource conservation?",
+      "options": [
+        "सभी संसाधनों को केवल निर्यात करना / Exporting all resources only",
+        "संसाधनों का विवेकपूर्ण उपयोग और भविष्य के लिए बचाव / Wise use of resources and saving them for the future",
+        "संसाधनों का उपयोग पूरी तरह बंद कर देना / Stopping the use of resources completely",
+        "संसाधनों को बिना सोचे-समझे नष्ट करना / Destroying resources without thought"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: संरक्षण का अर्थ संसाधनों को बचाना भर नहीं, बल्कि उनका समझदारी से उपयोग करना और बर्बादी रोकना है।\nEnglish: Conservation does not mean merely saving resources. It means using them wisely and preventing waste."
+    },
+    {
+      "id": "C10GEO-01-016",
+      "q": "पृथ्वी सम्मेलन 1992 कहाँ आयोजित हुआ था? / Where was the Earth Summit of 1992 held?",
+      "options": [
+        "स्टॉकहोम, स्वीडन / Stockholm, Sweden",
+        "जोहान्सबर्ग, दक्षिण अफ्रीका / Johannesburg, South Africa",
+        "न्यूयॉर्क, संयुक्त राज्य अमेरिका / New York, United States",
+        "रियो डी जनेरियो, ब्राजील / Rio de Janeiro, Brazil"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पर्यावरण और विकास पर संयुक्त राष्ट्र सम्मेलन 1992 में रियो डी जनेरियो में हुआ था। इसे पृथ्वी सम्मेलन कहा जाता है।\nEnglish: The United Nations Conference on Environment and Development was held at Rio de Janeiro in 1992. It is called the Earth Summit."
+    },
+    {
+      "id": "C10GEO-01-017",
+      "q": "एजेंडा 21 किससे संबंधित है? / What is Agenda 21 related to?",
+      "options": [
+        "भारत की पंचवर्षीय योजना / India's five-year plan",
+        "विश्व व्यापार संगठन का स्थापना दस्तावेज / The founding document of the World Trade Organization",
+        "भारतीय रेलवे का आधुनिकीकरण / Modernisation of Indian Railways",
+        "सतत विकास को विश्व स्तर पर अपनाने की योजना / A plan to adopt sustainable development worldwide"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: एजेंडा 21 रियो पृथ्वी सम्मेलन 1992 में अपनाई गई सतत विकास की वैश्विक कार्ययोजना है।\nEnglish: Agenda 21 is the global action plan for sustainable development adopted at the Rio Earth Summit in 1992."
+    },
+    {
+      "id": "C10GEO-01-018",
+      "q": "'हमारा साझा भविष्य' रिपोर्ट किस आयोग से संबंधित है? / The report 'Our Common Future' is associated with which commission?",
+      "options": [
+        "अंतरराष्ट्रीय मुद्रा कोष / International Monetary Fund",
+        "ब्रुंटलैंड आयोग / Brundtland Commission",
+        "भारतीय योजना आयोग / Indian Planning Commission",
+        "विश्व स्वास्थ्य संगठन / World Health Organization"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 1987 में ब्रुंटलैंड आयोग की रिपोर्ट 'हमारा साझा भविष्य' ने सतत विकास की प्रमुख अवधारणा को लोकप्रिय बनाया।\nEnglish: The 1987 Brundtland Commission report 'Our Common Future' popularised the key concept of sustainable development."
+    },
+    {
+      "id": "C10GEO-01-019",
+      "q": "संसाधन नियोजन से किस प्रकार का लाभ मिलता है? / What benefit does resource planning give?",
+      "options": [
+        "सभी क्षेत्रों में संसाधनों की कमी बढ़ जाती है / It increases resource shortage in all regions",
+        "संसाधनों का उपयोग असंभव हो जाता है / It makes the use of resources impossible",
+        "प्राकृतिक संसाधन समाप्त हो जाते हैं / It uses up natural resources",
+        "क्षेत्रों के बीच विकास का असंतुलन कम होता है / It reduces imbalance in development between regions"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: नियोजन से पिछड़े क्षेत्रों तक संसाधन पहुँचते हैं और क्षेत्रीय असंतुलन कम होता है।\nEnglish: Planning helps resources reach backward regions and reduces regional imbalance."
+    },
+    {
+      "id": "C10GEO-01-020",
+      "q": "प्रौद्योगिकी किस श्रेणी का संसाधन है? / Technology is which category of resource?",
+      "options": [
+        "मानव निर्मित संसाधन / Human-made resource",
+        "प्राकृतिक संसाधन / Natural resource",
+        "अजैव संसाधन / Abiotic resource",
+        "अनवीकरणीय संसाधन / Non-renewable resource"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: प्रौद्योगिकी मनुष्य के ज्ञान और श्रम से विकसित होती है, इसलिए यह मानव निर्मित संसाधन है।\nEnglish: Technology is developed through human knowledge and effort, so it is a human-made resource."
+    },
+    {
+      "id": "C10GEO-01-021",
+      "q": "भारत का कुल भौगोलिक क्षेत्रफल कितना है? / What is the total geographical area of India?",
+      "options": [
+        "लगभग 2.28 मिलियन वर्ग किमी / About 2.28 million square km",
+        "लगभग 4.28 मिलियन वर्ग किमी / About 4.28 million square km",
+        "लगभग 1.28 मिलियन वर्ग किमी / About 1.28 million square km",
+        "लगभग 3.28 मिलियन वर्ग किमी / About 3.28 million square km"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: भारत का कुल भौगोलिक क्षेत्रफल लगभग 3.28 मिलियन वर्ग किलोमीटर है, जो विश्व के कुल क्षेत्रफल का लगभग 2.4 प्रतिशत है।\nEnglish: India's total geographical area is about 3.28 million square km, roughly 2.4 per cent of the world's land area."
+    },
+    {
+      "id": "C10GEO-01-022",
+      "q": "भारत में सर्वाधिक भूमि का उपयोग किस प्रयोजन के लिए होता है? / In India, the largest share of land is used for which purpose?",
+      "options": [
+        "वन और वृक्षारोपण / Forests and tree cover",
+        "उद्योग और कारखाने / Industries and factories",
+        "सड़कें और रेलमार्ग / Roads and railways",
+        "कृषि और निवल बोया गया क्षेत्र / Agriculture and net sown area"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: भारत में सर्वाधिक भूमि कृषि के अंतर्गत आती है और निवल बोया गया क्षेत्र सबसे बड़ी भू-उपयोग श्रेणी है।\nEnglish: In India, the largest area of land is under agriculture, and the net sown area is the largest land-use category."
+    },
+    {
+      "id": "C10GEO-01-023",
+      "q": "निवल बोया गया क्षेत्र क्या है? / What is net sown area?",
+      "options": [
+        "केवल स्थायी फसलों वाली भूमि / Land under permanent crops only",
+        "वर्ष में एक बार भी बोई गई कुल कृषि भूमि, जिसमें एक से अधिक फसल वाले खेत केवल एक बार गिने जाते हैं / Total cultivated land sown at least once a year, with multiple-cropped fields counted once",
+        "वर्ष में सभी फसलों के बोए गए क्षेत्रों का योग / The sum of areas sown under all crops in a year",
+        "केवल सिंचित भूमि / Only irrigated land"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: निवल बोया गया क्षेत्र में उस वर्ष बोई गई भूमि को एक ही बार गिना जाता है, भले ही उसी खेत में दूसरी फसल भी ली गई हो।\nEnglish: Net sown area counts a field once in a year even if more than one crop is grown on it."
+    },
+    {
+      "id": "C10GEO-01-024",
+      "q": "सकल फसली क्षेत्र किसे कहते हैं? / What is gross cropped area?",
+      "options": [
+        "केवल वनों का क्षेत्र / Only forest area",
+        "एक वर्ष में सभी फसलों के बोए गए क्षेत्रों का कुल योग / The total area sown under all crops during a year",
+        "केवल उस भूमि का क्षेत्र जिसमें एक ही फसल उगाई गई / Only land on which one crop was grown",
+        "केवल चारागाहों का क्षेत्र / Only grazing land"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: यदि एक ही खेत में वर्ष में दो फसलें उगाई जाती हैं, तो सकल फसली क्षेत्र में वह खेत दो बार गिना जाता है।\nEnglish: If a field grows two crops in a year, it is counted twice in the gross cropped area."
+    },
+    {
+      "id": "C10GEO-01-025",
+      "q": "भारत में भूमि क्षरण का एक प्रमुख कारण क्या है? / What is a major cause of land degradation in India?",
+      "options": [
+        "वर्षा जल का संचय / Collection of rainwater",
+        "फसल चक्र अपनाना / Practising crop rotation",
+        "समोच्च जुताई / Contour ploughing",
+        "वनोन्मूलन और अत्यधिक चराई / Deforestation and overgrazing"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: वन काटने और पशुओं की अत्यधिक चराई से मिट्टी की ऊपरी उपजाऊ परत नष्ट होती है।\nEnglish: Cutting forests and excessive grazing destroy the fertile top layer of soil."
+    },
+    {
+      "id": "C10GEO-01-026",
+      "q": "पंजाब में अत्यधिक सिंचाई से भूमि क्षरण का मुख्य कारण क्या है? / In Punjab, over-irrigation mainly causes land degradation through:",
+      "options": [
+        "वन वृद्धि / Forest growth",
+        "भूमि का जलभराव और लवणीयता / Waterlogging and salinity",
+        "भूकंप / Earthquakes",
+        "ज्वालामुखी / Volcanoes"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अत्यधिक सिंचाई से जलभराव होता है और मिट्टी में लवण जमा होकर उपजाऊपन घटता है।\nEnglish: Over-irrigation causes waterlogging and salt accumulation, which reduces soil fertility."
+    },
+    {
+      "id": "C10GEO-01-027",
+      "q": "मृदा किसे कहते हैं? / What is soil?",
+      "options": [
+        "वनों के नीचे जमा सूखी पत्तियाँ / Only dry leaves collected under forests",
+        "पृथ्वी की ऊपरी सतह की वह परत जिसमें खनिज और ह्यूमस होते हैं और पौधे उगते हैं / The upper layer of the Earth's surface containing minerals and humus in which plants grow",
+        "केवल चट्टानों का टूटा हुआ भाग / Only broken pieces of rock",
+        "नदी द्वारा बहाया गया केवल बालू / Only sand carried by a river"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मृदा पृथ्वी की ऊपरी परत है, जिसमें खनिज कण, जल, वायु और सड़े जैव पदार्थ से बना ह्यूमस होता है।\nEnglish: Soil is the upper layer of the Earth, made of mineral particles, water, air and humus from decayed organic matter."
+    },
+    {
+      "id": "C10GEO-01-028",
+      "q": "नदियों द्वारा बहाकर जमा की गई उपजाऊ मिट्टी को क्या कहते हैं? / Fertile soil deposited by rivers is called:",
+      "options": [
+        "लैटराइट मिट्टी / Laterite soil",
+        "मरुस्थलीय मिट्टी / Arid soil",
+        "जलोढ़ मिट्टी / Alluvial soil",
+        "काली मिट्टी / Black soil"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: नदियाँ अपने साथ लाई गई उपजाऊ मिट्टी मैदानों में जमा करती हैं, जिसे जलोढ़ मिट्टी कहते हैं।\nEnglish: Rivers deposit fertile material in plains, and this is called alluvial soil."
+    },
+    {
+      "id": "C10GEO-01-029",
+      "q": "काली मिट्टी किस फसल की खेती के लिए सर्वाधिक उपयुक्त है? / Black soil is most suitable for which crop?",
+      "options": [
+        "मखाना / Makhana",
+        "कपास / Cotton",
+        "चाय / Tea",
+        "जूट / Jute"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: काली मिट्टी में नमी धारण करने की क्षमता अधिक होती है और यह कपास के लिए आदर्श मानी जाती है।\nEnglish: Black soil holds moisture well and is considered ideal for cotton."
+    },
+    {
+      "id": "C10GEO-01-030",
+      "q": "लाल मिट्टी का रंग मुख्य रूप से किस कारण लाल होता है? / Red soil is red mainly because of:",
+      "options": [
+        "चूने की अधिकता / Excess lime",
+        "जल की अधिकता / Excess water",
+        "लोहे के ऑक्साइड की उपस्थिति / The presence of iron oxide",
+        "अत्यधिक ह्यूमस / Very high humus"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: लाल मिट्टी में लोहे के ऑक्साइड के कारण लाल रंग आता है। इसमें नाइट्रोजन और ह्यूमस की कमी होती है।\nEnglish: Iron oxide gives red soil its colour. It is usually poor in nitrogen and humus."
+    },
+    {
+      "id": "C10GEO-01-031",
+      "q": "लैटराइट मिट्टी का निर्माण किस प्रक्रिया से होता है? / Laterite soil is formed mainly by:",
+      "options": [
+        "ग्लेशियरों द्वारा अपरदन / Erosion by glaciers",
+        "ज्वालामुखीय राख का जमाव / Deposition of volcanic ash",
+        "अत्यधिक वर्षा से निक्षालन और बारी-बारी से गीले तथा शुष्क मौसम / Leaching by heavy rainfall followed by alternate wet and dry seasons",
+        "शुष्क क्षेत्रों में वाष्पीकरण / Evaporation in dry areas"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भारी वर्षा से मिट्टी के घुलनशील पदार्थ बह जाते हैं और शुष्क मौसम में यह कठोर हो जाती है। यही लैटराइट मिट्टी है।\nEnglish: Heavy rain washes away soluble material, and the soil hardens in the dry season. This forms laterite soil."
+    },
+    {
+      "id": "C10GEO-01-032",
+      "q": "मरुस्थलीय मिट्टी की मुख्य विशेषता क्या है? / What is the main feature of arid soil?",
+      "options": [
+        "बालू प्रधान, लवणीय और ह्यूमस की कमी / Sandy, saline and low in humus",
+        "अत्यधिक ह्यूमस और काला रंग / Very high humus and black colour",
+        "सदैव जल से भरा रहना / Remaining saturated with water",
+        "अत्यधिक अम्लीय और वनस्पति से ढका होना / Being highly acidic and covered with vegetation"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मरुस्थलीय मिट्टी में बालू अधिक, लवण अधिक और ह्यूमस कम होता है। कहीं-कहीं कंकर की परत मिलती है।\nEnglish: Arid soil is sandy and saline and has little humus. Layers of lime nodules occur in some places."
+    },
+    {
+      "id": "C10GEO-01-033",
+      "q": "पर्वतीय और ढालू क्षेत्रों की मिट्टी की पहचान क्या है? / What identifies forest and mountain soil?",
+      "options": [
+        "सदैव जलभराव और लवणता / Constant waterlogging and salinity",
+        "ढालों पर पतली परत, दोमट बनावट और अम्लीय ह्यूमस / A thin layer on slopes, loamy texture and acidic humus",
+        "गहरी काली परत और अत्यधिक चूना / A deep black layer and excess lime",
+        "केवल बालू और नमक / Only sand and salt"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: पर्वतीय ढालों पर मिट्टी की परत पतली होती है और वनस्पति से बना ह्यूमस प्रायः अम्लीय होता है।\nEnglish: The soil layer on mountain slopes is thin, and humus from vegetation is usually acidic."
+    },
+    {
+      "id": "C10GEO-01-034",
+      "q": "नदी की धारा द्वारा गहरी नालियाँ बनाकर भूमि के कटने को क्या कहते हैं? / Deep channels cut into land by running water indicate which type of erosion?",
+      "options": [
+        "परत अपरदन / Sheet erosion",
+        "पवन अपरदन / Wind erosion",
+        "हिम अपरदन / Glacial erosion",
+        "अवनालिका अपरदन / Gully erosion"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बहते जल से गहरी नालियाँ बनती हैं और भूमि खड्डों में बदल जाती है, इसे अवनालिका अपरदन कहते हैं।\nEnglish: Running water cuts deep channels and turns land into ravines. This is gully erosion."
+    },
+    {
+      "id": "C10GEO-01-035",
+      "q": "मिट्टी की पतली ऊपरी परत का बहकर बड़े क्षेत्र से हटना कौन-सा अपरदन है? / The removal of a thin top layer of soil from a large area is called:",
+      "options": [
+        "परत अपरदन / Sheet erosion",
+        "अवनालिका अपरदन / Gully erosion",
+        "चट्टान अपरदन / Rock erosion",
+        "जलभराव / Waterlogging"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जब वर्षा का जल पूरे ढाल से मिट्टी की पतली परत बहा ले जाता है, तो उसे परत अपरदन कहते हैं।\nEnglish: When rain washes a thin layer of soil from a whole slope, it is called sheet erosion."
+    },
+    {
+      "id": "C10GEO-01-036",
+      "q": "पवन अपरदन से बचाव के लिए सबसे उपयुक्त उपाय क्या है? / Which measure is most suitable to control wind erosion?",
+      "options": [
+        "सभी वृक्ष काट देना / Cutting all trees",
+        "अत्यधिक सिंचाई करना / Irrigating heavily",
+        "वायुरोधी वृक्षों की पंक्तियाँ लगाना / Planting shelter belts of trees",
+        "ढाल के ऊपर से नीचे जुताई करना / Ploughing straight down a slope"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: वायुरोधी वृक्ष पवन की गति घटाते हैं और उपजाऊ मिट्टी को उड़ने से रोकते हैं।\nEnglish: Shelter belts slow the wind and stop fertile soil from blowing away."
+    },
+    {
+      "id": "C10GEO-01-037",
+      "q": "समोच्च जुताई से मिट्टी का अपरदन कैसे रुकता है? / How does contour ploughing reduce soil erosion?",
+      "options": [
+        "मिट्टी को ढाल से हटाकर नीचे फेंक दिया जाता है / Soil is removed and thrown down the slope",
+        "जुताई ऊँचाई की समान रेखाओं के साथ होती है, जिससे जल का बहाव धीमा होता है / Ploughing follows lines of equal height, which slows the flow of water",
+        "जुताई ढाल के लंबवत नीचे की ओर होती है, जिससे जल तेज बहता है / Ploughing runs straight down the slope, so water flows faster",
+        "खेत में जल निकास की कोई व्यवस्था नहीं होती / There is no drainage on the field"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: समोच्च रेखाओं के साथ जुताई करने से पानी का बहाव रुकता है, अधिक जल मिट्टी में रिसता है और कटाव घटता है।\nEnglish: Ploughing along contour lines slows runoff, lets more water soak into the soil, and reduces erosion."
+    },
+    {
+      "id": "C10GEO-01-038",
+      "q": "भारत में जल की कमी का एक प्रमुख कारण क्या है? / What is a major cause of water scarcity in India?",
+      "options": [
+        "जल का अत्यधिक दोहन और प्रदूषण / Over-exploitation and pollution of water",
+        "वर्षा जल का संचय / Collection of rainwater",
+        "फसल चक्र में सुधार / Improved crop rotation",
+        "जल की बचत के उपाय / Water-saving measures"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: भूजल का अत्यधिक दोहन, नदियों का प्रदूषण और असमान वितरण जल संकट बढ़ाते हैं।\nEnglish: Over-extraction of groundwater, pollution of rivers and unequal distribution increase water scarcity."
+    },
+    {
+      "id": "C10GEO-01-039",
+      "q": "बहुउद्देशीय परियोजना का मुख्य लाभ क्या है? / What is the main benefit of a multipurpose project?",
+      "options": [
+        "इससे जल का वाष्पीकरण बढ़ता है और कोई लाभ नहीं है / It only increases evaporation and gives no benefit",
+        "एक ही परियोजना से सिंचाई, विद्युत, बाढ़ नियंत्रण और पेयजल जैसे कई उद्देश्य पूरे होते हैं / One project serves several purposes such as irrigation, power, flood control and drinking water",
+        "इससे केवल बाढ़ बढ़ती है / It only increases floods",
+        "इससे केवल मछली पकड़ी जाती है / It is used only for fishing"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: बहुउद्देशीय परियोजनाएँ जलाशय, नहर, बाँध और विद्युत गृहों से कई आवश्यकताएँ एक साथ पूरी करती हैं।\nEnglish: Multipurpose projects use reservoirs, canals, dams and power houses to serve several needs at once."
+    },
+    {
+      "id": "C10GEO-01-040",
+      "q": "भाखड़ा नांगल परियोजना किस नदी पर स्थित है? / The Bhakra Nangal project is located on which river?",
+      "options": [
+        "सतलुज / Sutlej",
+        "गंगा / Ganga",
+        "नर्मदा / Narmada",
+        "कृष्णा / Krishna"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: भाखड़ा नांगल बाँध सतलुज नदी पर बना है और यह सिंचाई तथा विद्युत उत्पादन दोनों करता है।\nEnglish: The Bhakra Nangal dam is built on the Sutlej River and serves both irrigation and power generation."
+    },
+    {
+      "id": "C10GEO-01-041",
+      "q": "तेहरी बाँध किस नदी पर बनाया गया है? / The Tehri dam is built on which river?",
+      "options": [
+        "सोन / Son",
+        "गोदावरी / Godavari",
+        "महानदी / Mahanadi",
+        "भागीरथी / Bhagirathi"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: तेहरी बाँध उत्तराखंड में भागीरथी नदी पर स्थित है। यह भारत के प्रमुख बहुउद्देशीय बाँधों में से है।\nEnglish: The Tehri dam is located on the Bhagirathi River in Uttarakhand. It is one of India's major multipurpose dams."
+    },
+    {
+      "id": "C10GEO-01-042",
+      "q": "सरदार सरोवर परियोजना किस नदी से संबंधित है? / The Sardar Sarovar project is associated with which river?",
+      "options": [
+        "ब्रह्मपुत्र / Brahmaputra",
+        "दामोदर / Damodar",
+        "नर्मदा / Narmada",
+        "कावेरी / Kaveri"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सरदार सरोवर परियोजना नर्मदा नदी पर है और इसका लाभ गुजरात तथा अन्य राज्यों को मिलता है।\nEnglish: The Sardar Sarovar project is on the Narmada River and benefits Gujarat and other states."
+    },
+    {
+      "id": "C10GEO-01-043",
+      "q": "हीराकुंड बाँध किस नदी पर स्थित है? / The Hirakud dam is located on which river?",
+      "options": [
+        "महानदी / Mahanadi",
+        "गोदावरी / Godavari",
+        "सतलुज / Sutlej",
+        "नर्मदा / Narmada"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ओडिशा में महानदी पर बना हीराकुंड बाँध विश्व के प्रमुख बाँधों में गिना जाता है।\nEnglish: The Hirakud dam on the Mahanadi in Odisha is one of the major dams of the world."
+    },
+    {
+      "id": "C10GEO-01-044",
+      "q": "वर्षा जल संचयन का मुख्य उद्देश्य क्या है? / What is the main purpose of rainwater harvesting?",
+      "options": [
+        "भूजल स्तर घटाना / To lower the groundwater table",
+        "वर्षा के जल को एकत्र कर उपयोग और भूजल पुनर्भरण करना / To collect rainwater for use and groundwater recharge",
+        "वर्षा को रोककर वाष्प बनाना / To stop rainfall and create vapour",
+        "नदियों का प्रवाह बढ़ाना / To increase the flow of rivers"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वर्षा जल को टैंक, तालाब या भूमि में रिसाकर संजोया जाता है, जिससे पेयजल और भूजल दोनों को लाभ होता है।\nEnglish: Rainwater is stored in tanks and ponds or allowed to soak into the ground, helping both water supply and groundwater."
+    },
+    {
+      "id": "C10GEO-01-045",
+      "q": "छत पर वर्षा जल संचयन में सबसे पहले क्या किया जाता है? / In rooftop rainwater harvesting, what is done first?",
+      "options": [
+        "वर्षा जल को सीधे नदी में बहा देना / Sending rainwater straight to a river",
+        "छत पर खनिज तेल डालना / Pouring petroleum on the roof",
+        "छत का वर्षा जल नालियों से संग्रह टैंक या पुनर्भरण गड्ढे तक पहुँचाना / Rainwater from the roof is taken through pipes to a storage tank or recharge pit",
+        "छत को कोयले से ढकना / Covering the roof with coal"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: छत का जल पहले नालियों में इकट्ठा होता है और फिर फिल्टर से होकर टैंक या भूमि में पुनर्भरण गड्ढे तक जाता है।\nEnglish: Roof water is first collected in pipes, then passed through a filter to a tank or groundwater recharge pit."
+    },
+    {
+      "id": "C10GEO-01-046",
+      "q": "बड़े बाँध के निर्माण से जुड़ी एक प्रमुख समस्या क्या है? / What is a major problem associated with large dams?",
+      "options": [
+        "नदी के प्रवाह का पूरी तरह बंद होना / Complete stop of river flow",
+        "भूजल का अपने आप बढ़ जाना / Groundwater rising by itself",
+        "लोगों का विस्थापन और जलाशय में गाद का जमाव / Displacement of people and silt deposition in the reservoir",
+        "वनों में वृद्धि / Increase in forests"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बड़े बांधों में जलाशय के लिए बड़ी भूमि डूबती है, लोग विस्थापित होते हैं और गाद जमा होने से क्षमता घटती है।\nEnglish: Large dams submerge land, displace people and lose capacity as sediment collects in the reservoir."
+    },
+    {
+      "id": "C10GEO-01-047",
+      "q": "भारत के सदाबहार उष्णकटिबंधीय वन कहाँ पाए जाते हैं? / Where are India's tropical evergreen forests found?",
+      "options": [
+        "राजस्थान के शुष्क मरुस्थल / The dry desert of Rajasthan",
+        "गंगा-यमुना के शुष्क मैदान / The dry plains of the Ganga and Yamuna",
+        "लद्दाख के ठंडे पठार / The cold plateau of Ladakh",
+        "पश्चिमी घाट के वर्षा वाले ढाल, पूर्वोत्तर और अंडमान-निकोबार द्वीप / Rainy slopes of the Western Ghats, the north-east and the Andaman and Nicobar Islands"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सदाबहार वन अत्यधिक वर्षा वाले क्षेत्रों में उगते हैं और इनके पेड़ पत्तियाँ एक साथ नहीं गिराते।\nEnglish: Evergreen forests grow in areas of very heavy rainfall, and their trees do not shed all leaves together."
+    },
+    {
+      "id": "C10GEO-01-048",
+      "q": "भारत में सर्वाधिक क्षेत्र में फैले वन कौन-से हैं? / Which forests cover the largest area in India?",
+      "options": [
+        "उष्णकटिबंधीय पर्णपाती वन / Tropical deciduous forests",
+        "उष्णकटिबंधीय सदाबहार वन / Tropical evergreen forests",
+        "कंटीले वन / Thorn forests",
+        "पर्वतीय वन / Montane forests"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: उष्णकटिबंधीय पर्णपाती या मानसूनी वन भारत के सबसे विस्तृत वन समूह हैं। ये शुष्क मौसम में पत्तियाँ गिराते हैं।\nEnglish: Tropical deciduous or monsoon forests are India's most widespread forest group. They shed leaves in the dry season."
+    },
+    {
+      "id": "C10GEO-01-049",
+      "q": "बबूल और खेजड़ी जैसे पेड़ किस प्रकार के वन में मिलते हैं? / Trees such as babool and khejri are found in which type of forest?",
+      "options": [
+        "कंटीले वन / Thorn forests",
+        "सदाबहार वन / Evergreen forests",
+        "मैंग्रोव वन / Mangrove forests",
+        "पर्वतीय शंकुधारी वन / Montane coniferous forests"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: कंटीले वन कम वर्षा वाले शुष्क क्षेत्रों में होते हैं, जहाँ बबूल और खेजड़ी जैसी सूखा सहने वाली वनस्पति उगती है।\nEnglish: Thorn forests occur in dry areas with little rainfall, where drought-resistant plants such as babool and khejri grow."
+    },
+    {
+      "id": "C10GEO-01-050",
+      "q": "सुंदरवन का मैंग्रोव वन किस नदी के डेल्टा क्षेत्र में स्थित है? / The Sundarbans mangrove forest lies in the delta of which river?",
+      "options": [
+        "सतलुज / Sutlej",
+        "गंगा-ब्रह्मपुत्र / Ganga-Brahmaputra",
+        "नर्मदा / Narmada",
+        "कृष्णा / Krishna"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सुंदरवन गंगा, ब्रह्मपुत्र और मेघना के विशाल डेल्टा में खारे पानी की छोटी-बड़ी धाराओं के बीच फैला है।\nEnglish: The Sundarbans spreads across the huge delta of the Ganga, Brahmaputra and Meghna, between tidal channels of salt water."
+    },
+    {
+      "id": "C10GEO-01-051",
+      "q": "चिपको आंदोलन का मुख्य उद्देश्य क्या था? / What was the main aim of the Chipko movement?",
+      "options": [
+        "नई सड़कें बनाना / To build new roads",
+        "उद्योगों में कोयले का उपयोग बढ़ाना / To increase coal use in industries",
+        "वृक्षों की रक्षा करना और वनों की कटाई रोकना / To protect trees and stop deforestation",
+        "खनन बढ़ाना / To increase mining"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: चिपको आंदोलन में ग्रामीणों ने पेड़ों से चिपककर उनकी कटाई रोकी और वन संरक्षण का संदेश दिया।\nEnglish: In the Chipko movement, villagers hugged trees to stop them being cut and spread the message of forest conservation."
+    },
+    {
+      "id": "C10GEO-01-052",
+      "q": "प्रोजेक्ट टाइगर की शुरुआत किस वर्ष हुई थी? / In which year did Project Tiger begin?",
+      "options": [
+        "1951 / 1951",
+        "1986 / 1986",
+        "2005 / 2005",
+        "1973 / 1973"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: प्रोजेक्ट टाइगर 1973 में बाघों की घटती संख्या को रोकने और उनके आवास की रक्षा के लिए शुरू किया गया था।\nEnglish: Project Tiger began in 1973 to stop the decline in tigers and protect their habitat."
+    },
+    {
+      "id": "C10GEO-01-053",
+      "q": "पवित्र उपवन या सांस्कृतिक वन किसका उदाहरण हैं? / Sacred groves are an example of:",
+      "options": [
+        "व्यावसायिक वृक्षारोपण / Commercial tree plantation",
+        "वनों की सामूहिक कटाई / Mass clearing of forests",
+        "खनिजों का दोहन / Extraction of minerals",
+        "स्थानीय समुदाय द्वारा वन संरक्षण / Forest conservation by local communities"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पवित्र उपवनों में धार्मिक और सांस्कृतिक कारणों से वृक्षों की रक्षा की जाती है, जिससे जैव विविधता बची रहती है।\nEnglish: Sacred groves protect trees for religious and cultural reasons, which helps conserve biodiversity."
+    },
+    {
+      "id": "C10GEO-01-054",
+      "q": "भारत के प्रमुख लौह अयस्क कौन-से हैं? / Which are the main iron ores of India?",
+      "options": [
+        "हेमाटाइट और मैग्नेटाइट / Haematite and magnetite",
+        "बॉक्साइट और चूना-पत्थर / Bauxite and limestone",
+        "अभ्रक और पाइराइट / Mica and pyrite",
+        "ऐन्थ्रासाइट और पीट / Anthracite and peat"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: लोहा मुख्य रूप से हेमाटाइट और मैग्नेटाइट अयस्कों से निकाला जाता है। इनमें मैग्नेटाइट में लोहे की मात्रा अधिक होती है।\nEnglish: Iron is mainly extracted from haematite and magnetite ores. Magnetite contains a higher share of iron."
+    },
+    {
+      "id": "C10GEO-01-055",
+      "q": "बैलाडीला लौह अयस्क क्षेत्र किस राज्य में स्थित है? / The Bailadila iron ore region is located in which state?",
+      "options": [
+        "पंजाब / Punjab",
+        "राजस्थान / Rajasthan",
+        "पश्चिम बंगाल / West Bengal",
+        "छत्तीसगढ़ / Chhattisgarh"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बैलाडीला छत्तीसगढ़ के बस्तर क्षेत्र में है और उच्च गुणवत्ता वाले लौह अयस्क के लिए प्रसिद्ध है।\nEnglish: Bailadila is in the Bastar region of Chhattisgarh and is famous for high-grade iron ore."
+    },
+    {
+      "id": "C10GEO-01-056",
+      "q": "कोयले की सबसे उच्च गुणवत्ता वाली किस्म कौन-सी है? / Which is the highest quality variety of coal?",
+      "options": [
+        "ऐन्थ्रासाइट / Anthracite",
+        "पीट / Peat",
+        "लिग्नाइट / Lignite",
+        "बिटुमिनस / Bituminous"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐन्थ्रासाइट में कार्बन की मात्रा सबसे अधिक और नमी कम होती है, इसलिए यह सबसे अच्छी किस्म है।\nEnglish: Anthracite has the highest carbon content and little moisture, so it is the best quality of coal."
+    },
+    {
+      "id": "C10GEO-01-057",
+      "q": "पेट्रोलियम मुख्य रूप से किस प्रकार की चट्टानों में पाया जाता है? / Petroleum is mainly found in which type of rocks?",
+      "options": [
+        "अवसादी चट्टानें / Sedimentary rocks",
+        "आग्नेय चट्टानें / Igneous rocks",
+        "कायांतरित चट्टानें / Metamorphic rocks",
+        "केवल ज्वालामुखीय चट्टानें / Volcanic rocks only"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: प्राचीन समुद्री जीवों और पदार्थों के दबने से अवसादी चट्टानों में पेट्रोलियम और प्राकृतिक गैस बनते हैं।\nEnglish: Petroleum and natural gas form in sedimentary rocks from buried remains of ancient marine organisms and organic matter."
+    },
+    {
+      "id": "C10GEO-01-058",
+      "q": "प्राकृतिक गैस का मुख्य घटक कौन-सी गैस है? / Which gas is the main component of natural gas?",
+      "options": [
+        "हाइड्रोजन / Hydrogen",
+        "मीथेन / Methane",
+        "ऑक्सीजन / Oxygen",
+        "नाइट्रोजन / Nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: प्राकृतिक गैस में मुख्य रूप से मीथेन होती है, जिसका उपयोग ईंधन और उद्योगों में कच्चे माल के रूप में होता है।\nEnglish: Natural gas is mainly methane, used as a fuel and as a raw material in industries."
+    },
+    {
+      "id": "C10GEO-01-059",
+      "q": "भारत में परमाणु ऊर्जा का मुख्य ईंधन कौन-सा खनिज है? / Which mineral is the main fuel for nuclear power in India?",
+      "options": [
+        "बॉक्साइट / Bauxite",
+        "अभ्रक / Mica",
+        "यूरेनियम / Uranium",
+        "चूना-पत्थर / Limestone"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: परमाणु विखंडन से ऊर्जा प्राप्त करने के लिए मुख्य रूप से यूरेनियम और प्लूटोनियम जैसे पदार्थ काम आते हैं।\nEnglish: Nuclear fission uses materials such as uranium and plutonium to produce energy."
+    },
+    {
+      "id": "C10GEO-01-060",
+      "q": "ऊर्जा संरक्षण का सबसे व्यावहारिक उदाहरण कौन-सा है? / Which is the most practical example of energy conservation?",
+      "options": [
+        "दिन में भी सभी बत्तियाँ जलाए रखना / Keeping all lights on during the day",
+        "खाली कमरे में पंखा चलाते रहना / Running fans in empty rooms",
+        "ठंडा पानी गर्म करने के लिए अधिक बिजली जलाना / Using more electricity to heat cold water",
+        "बिजली के साधारण बल्बों की जगह कम ऊर्जा वाले LED बल्ब लगाना / Using low-energy LED bulbs instead of ordinary bulbs"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: LED बल्ब कम बिजली में अधिक प्रकाश देते हैं, इसलिए यह ऊर्जा बचाने का सरल और प्रभावी उपाय है।\nEnglish: LED bulbs give more light for less electricity, so this is a simple and effective way to save energy."
+    }
+  ]
+}
