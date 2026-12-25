@@ -1,0 +1,1231 @@
+{
+  "chapter": 9,
+  "chapterName": "ऐमीन / Amines",
+  "subject": "Chemistry",
+  "questions": [
+    {
+      "id": "C12CHE-09-001",
+      "q": "ऐमीन को अमोनिया का व्युत्पन्न माना जाता है जिसमें: / Amines are regarded as derivatives of ammonia in which:",
+      "options": [
+        "N को C से प्रतिस्थापित किया जाता है / N is replaced by C",
+        "एक, दो या तीन H परमाणु ऐल्किल/ऐरिल समूहों द्वारा प्रतिस्थापित होते हैं / One, two or three H atoms are replaced by alkyl/aryl groups",
+        "N को हटाया जाता है / N is removed",
+        "H को O से प्रतिस्थापित किया जाता है / H is replaced by O"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: RNH₂ (1°), R₂NH (2°), R₃N (3°) ।\nEnglish: RNH₂ (1°), R₂NH (2°), R₃N (3°)."
+    },
+    {
+      "id": "C12CHE-09-002",
+      "q": "(CH₃)₃N किस प्रकार का ऐमीन है? / (CH₃)₃N is what type of amine?",
+      "options": [
+        "तृतीयक / Tertiary",
+        "चतुष्क / Quaternary",
+        "प्राथमिक / Primary",
+        "द्वितीयक / Secondary"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: N पर तीन ऐल्किल समूह, कोई H नहीं। (UP Board 2025, 347 KD)\nEnglish: Three alkyl groups on N, no H. (UP Board 2025, 347 KD)"
+    },
+    {
+      "id": "C12CHE-09-003",
+      "q": "R₂NH किस प्रकार का ऐमीन है? / R₂NH is what type of amine?",
+      "options": [
+        "प्राथमिक ऐमीन / Primary amine",
+        "द्वितीयक ऐमीन / Secondary amine",
+        "तृतीयक ऐमीन / Tertiary amine",
+        "चतुष्क अमोनियम लवण / Quaternary ammonium salt"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: N पर दो ऐल्किल समूह तथा एक H । (UP Board 2024, 347 GB)\nEnglish: Two alkyl groups and one H on N. (UP Board 2024, 347 GB)"
+    },
+    {
+      "id": "C12CHE-09-004",
+      "q": "C₄H₁₁N सूत्र वाले प्राथमिक ऐमीनों की संख्या है: / The number of primary amines with formula C₄H₁₁N is:",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ब्यूटेन-1-ऐमीन, ब्यूटेन-2-ऐमीन, 2-मेथिलप्रोपेन-1-ऐमीन, 2-मेथिलप्रोपेन-2-ऐमीन। (UP Board 2025, 347 KC)\nEnglish: Butan-1-amine, butan-2-amine, 2-methylpropan-1-amine, 2-methylpropan-2-amine. (UP Board 2025, 347 KC)"
+    },
+    {
+      "id": "C12CHE-09-005",
+      "q": "CH₂=CH–CH₂–NH–CH₃ का IUPAC नाम है: / The IUPAC name of CH₂=CH–CH₂–NH–CH₃ is:",
+      "options": [
+        "N-मेथिलप्रोप-1-ईन-3-ऐमीन / N-Methylprop-1-en-3-amine",
+        "ब्यूट-3-ईन-1-ऐमीन / But-3-en-1-amine",
+        "N-मेथिलप्रोप-2-ईन-1-ऐमीन / N-Methylprop-2-en-1-amine",
+        "ऐलिलमेथिलऐमीन-2 / 2-Allylmethylamine"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऐमीनो कार्बन C-1, द्विबंध C-2 पर; N पर मेथिल। (UP Board 2025, 347 JZ)\nEnglish: Amino carbon C-1, double bond at C-2; methyl on N. (UP Board 2025, 347 JZ)"
+    },
+    {
+      "id": "C12CHE-09-006",
+      "q": "CH₃NHCH₂CH₃ का IUPAC नाम है: / The IUPAC name of CH₃NHCH₂CH₃ is:",
+      "options": [
+        "N-मेथिलएथेनैमीन / N-Methylethanamine",
+        "एथिलमेथेनैमीन / Ethylmethanamine",
+        "प्रोपेन-1-ऐमीन / Propan-1-amine",
+        "N-एथिलमेथेनैमीन / N-Ethylmethanamine"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: बड़ी शृंखला (एथेन) मुख्य; N पर मेथिल।\nEnglish: The larger chain (ethane) is parent; methyl on N."
+    },
+    {
+      "id": "C12CHE-09-007",
+      "q": "C₆H₅NH₂ का IUPAC नाम है: / The IUPAC name of C₆H₅NH₂ is:",
+      "options": [
+        "फ़ेनिलऐमाइड / Phenylamide",
+        "बेंज़ीनैमीन / Benzenamine",
+        "बेन्ज़िलऐमीन / Benzylamine",
+        "ऐमीनोटॉलूईन / Aminotoluene"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ऐनिलीन का IUPAC नाम बेंज़ीनैमीन है।\nEnglish: Aniline's IUPAC name is benzenamine."
+    },
+    {
+      "id": "C12CHE-09-008",
+      "q": "ऐमीन में N परमाणु का संकरण तथा आकृति है: / The hybridisation and shape of N in amines are:",
+      "options": [
+        "sp, रैखिक / sp, linear",
+        "sp², समतल / sp², planar",
+        "sp³, पिरामिडी / sp³, pyramidal",
+        "sp³d, द्विपिरामिडी / sp³d, bipyramidal"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: तीन बंध युग्म व एक एकाकी युग्म; (CH₃)₃N में C–N–C कोण 108° ।\nEnglish: Three bond pairs and one lone pair; C–N–C angle in (CH₃)₃N is 108°."
+    },
+    {
+      "id": "C12CHE-09-009",
+      "q": "नाइट्रोबेंज़ीन को Sn/HCl या Fe/HCl से अपचयित करने पर बनता है: / Reduction of nitrobenzene with Sn/HCl or Fe/HCl gives:",
+      "options": [
+        "ऐनिलीन / Aniline",
+        "फ़ीनॉल / Phenol",
+        "ऐज़ोबेंज़ीन / Azobenzene",
+        "बेन्ज़िलऐमीन / Benzylamine"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O; Fe/HCl को प्राथमिकता, क्योंकि FeCl₂ जल-अपघटित होकर HCl देता है।\nEnglish: C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O; Fe/HCl preferred since FeCl₂ hydrolyses to regenerate HCl."
+    },
+    {
+      "id": "C12CHE-09-010",
+      "q": "ऐल्किल हैलाइड के अमोनी-अपघटन (ammonolysis) का दोष है: / A drawback of ammonolysis of alkyl halides is:",
+      "options": [
+        "1°, 2°, 3° ऐमीन व चतुष्क लवण का मिश्रण बनना / A mixture of 1°, 2°, 3° amines and quaternary salt forms",
+        "कोई अभिक्रिया न होना / No reaction occurs",
+        "केवल ऐल्कोहॉल बनना / Only alcohol forms",
+        "केवल 3° ऐमीन बनना / Only 3° amine forms"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: NH₃ के आधिक्य से मुख्यतः 1° ऐमीन मिलता है।\nEnglish: Excess NH₃ gives mainly the 1° amine."
+    },
+    {
+      "id": "C12CHE-09-011",
+      "q": "नाइट्राइल के LiAlH₄ या H₂/Ni द्वारा अपचयन से बनता है: / Reduction of nitriles with LiAlH₄ or H₂/Ni gives:",
+      "options": [
+        "द्वितीयक ऐमीन / Secondary amines",
+        "ऐमाइड / Amides",
+        "ऐल्डिहाइड / Aldehydes",
+        "प्राथमिक ऐमीन / Primary amines"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: RCN + 4[H] → RCH₂NH₂ (कार्बन शृंखला एक बढ़ती है)।\nEnglish: RCN + 4[H] → RCH₂NH₂ (chain lengthened by one carbon)."
+    },
+    {
+      "id": "C12CHE-09-012",
+      "q": "ऐमाइड को LiAlH₄ से अपचयित कर जल-अपघटन करने पर बनता है: / Reduction of amides with LiAlH₄ followed by hydrolysis gives:",
+      "options": [
+        "नाइट्राइल / Nitriles",
+        "ऐमीन (समान कार्बन संख्या) / Amines (same number of carbons)",
+        "ऐल्कोहॉल / Alcohols",
+        "कार्बोक्सिलिक अम्ल / Carboxylic acids"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: RCONH₂ → RCH₂NH₂ ।\nEnglish: RCONH₂ → RCH₂NH₂."
+    },
+    {
+      "id": "C12CHE-09-013",
+      "q": "गैब्रिएल थैलिमाइड संश्लेषण द्वारा बनाए जाते हैं: / Gabriel phthalimide synthesis is used to prepare:",
+      "options": [
+        "तृतीयक ऐमीन / Tertiary amines",
+        "ऐरोमैटिक प्राथमिक ऐमीन / Aromatic primary amines",
+        "प्राथमिक ऐलिफ़ैटिक ऐमीन / Primary aliphatic amines",
+        "द्वितीयक ऐमीन / Secondary amines"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: थैलिमाइड → (KOH) पोटैशियम थैलिमाइड → (RX) N-ऐल्किलथैलिमाइड → (जल-अपघटन) RNH₂ । (UP Board 2025, 347 KA)\nEnglish: Phthalimide → (KOH) potassium phthalimide → (RX) N-alkylphthalimide → (hydrolysis) RNH₂. (UP Board 2025, 347 KA)"
+    },
+    {
+      "id": "C12CHE-09-014",
+      "q": "गैब्रिएल संश्लेषण से ऐनिलीन नहीं बनाया जा सकता, क्योंकि: / Aniline cannot be prepared by Gabriel synthesis because:",
+      "options": [
+        "थैलिमाइड अम्लीय नहीं है / Phthalimide is not acidic",
+        "KOH ऐनिलीन से अभिक्रिया करता है / KOH reacts with aniline",
+        "ऐनिलीन अस्थायी है / Aniline is unstable",
+        "ऐरिल हैलाइड, थैलिमाइड ऋणायन से नाभिकस्नेही प्रतिस्थापन नहीं करते / Aryl halides do not undergo nucleophilic substitution with phthalimide anion"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऐरिल हैलाइड में C–X बंध आंशिक द्विबंध गुण रखता है।\nEnglish: In aryl halides the C–X bond has partial double bond character."
+    },
+    {
+      "id": "C12CHE-09-015",
+      "q": "हॉफ़मान ब्रोमेमाइड अभिक्रिया में ऐमाइड को Br₂ तथा NaOH से अभिकृत करने पर बनता है: / In Hoffmann bromamide reaction, amide with Br₂ and NaOH gives:",
+      "options": [
+        "एक कार्बन कम वाला प्राथमिक ऐमीन / A primary amine with one carbon less",
+        "नाइट्राइल / A nitrile",
+        "द्वितीयक ऐमीन / A secondary amine",
+        "समान कार्बन वाला प्राथमिक ऐमीन / A primary amine with the same carbons"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O ।\nEnglish: RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O."
+    },
+    {
+      "id": "C12CHE-09-016",
+      "q": "ऐसीटैमाइड से मेथिलऐमीन बनाने हेतु प्रयुक्त अभिकर्मक है: / The reagent used to convert acetamide into methylamine is:",
+      "options": [
+        "LiAlH₄",
+        "H₂/Ni",
+        "Br₂/KOH / Br₂/KOH",
+        "HNO₂"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: हॉफ़मान ब्रोमेमाइड अवक्रमण: CH₃CONH₂ → CH₃NH₂ । (UP Board 2023, 347 CC)\nEnglish: Hoffmann bromamide degradation: CH₃CONH₂ → CH₃NH₂. (UP Board 2023, 347 CC)"
+    },
+    {
+      "id": "C12CHE-09-017",
+      "q": "निम्न ऐलिफ़ैटिक ऐमीन जल में विलेय हैं, क्योंकि: / Lower aliphatic amines are water-soluble because they:",
+      "options": [
+        "जल अणुओं के साथ हाइड्रोजन बंध बनाते हैं / Form hydrogen bonds with water molecules",
+        "अध्रुवीय हैं / Are non-polar",
+        "आयनिक हैं / Are ionic",
+        "जल से विघटित होते हैं / Decompose in water"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐल्किल भाग बढ़ने पर विलेयता घटती है।\nEnglish: Solubility decreases as the alkyl part grows."
+    },
+    {
+      "id": "C12CHE-09-018",
+      "q": "समावयवी ऐमीनों में क्वथनांक का सही क्रम है: / The correct order of boiling points among isomeric amines is:",
+      "options": [
+        "द्वितीयक > प्राथमिक > तृतीयक / Secondary > primary > tertiary",
+        "प्राथमिक > द्वितीयक > तृतीयक / Primary > secondary > tertiary",
+        "सभी समान / All equal",
+        "तृतीयक > द्वितीयक > प्राथमिक / Tertiary > secondary > primary"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 3° ऐमीन में N–H नहीं होने से H-बंध नहीं बनते।\nEnglish: 3° amines have no N–H and cannot H-bond."
+    },
+    {
+      "id": "C12CHE-09-019",
+      "q": "एथेनॉल का क्वथनांक, एथेनैमीन से अधिक होता है, क्योंकि: / Ethanol boils higher than ethanamine because:",
+      "options": [
+        "एथेनॉल आयनिक है / Ethanol is ionic",
+        "O–H बंध, N–H से अधिक ध्रुवीय है तथा प्रबल H-बंध बनाता है / O–H is more polar than N–H and forms stronger H-bonds",
+        "एथेनैमीन का अणुभार अधिक है / Ethanamine is heavier",
+        "एथेनैमीन में H-बंध अधिक प्रबल हैं / Ethanamine has stronger H-bonds"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: O, N से अधिक विद्युत-ऋणात्मक है।\nEnglish: O is more electronegative than N."
+    },
+    {
+      "id": "C12CHE-09-020",
+      "q": "ऐमीन क्षारीय होते हैं, क्योंकि: / Amines are basic because:",
+      "options": [
+        "उनमें OH⁻ होते हैं / They contain OH⁻",
+        "N का संकरण sp है / N is sp hybridised",
+        "वे H⁺ देते हैं / They donate H⁺",
+        "N पर एकाकी इलेक्ट्रॉन युग्म उपलब्ध है / A lone pair of electrons is available on N"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऐमीन लुईस क्षारक के रूप में H⁺ ग्रहण करते हैं।\nEnglish: Amines accept H⁺ as Lewis bases."
+    },
+    {
+      "id": "C12CHE-09-021",
+      "q": "जलीय विलयन में सर्वाधिक क्षारीय है: / The most basic in aqueous solution is:",
+      "options": [
+        "CH₃NH₂",
+        "(CH₃)₂NH",
+        "(CH₃)₃N",
+        "NH₃"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: +I प्रभाव, विलायकन व त्रिविम बाधा के संयुक्त प्रभाव से जलीय विलयन में मेथिल ऐमीनों में 2° सर्वाधिक क्षारीय है। (UP Board 2024, 347 FZ)\nEnglish: Combined +I effect, solvation and steric factors make the 2° methylamine most basic in water. (UP Board 2024, 347 FZ)"
+    },
+    {
+      "id": "C12CHE-09-022",
+      "q": "जलीय विलयन में मेथिल-प्रतिस्थापित ऐमीनों की क्षारकता का सही क्रम है: / The correct order of basicity of methyl-substituted amines in water is:",
+      "options": [
+        "(CH₃)₃N > (CH₃)₂NH > CH₃NH₂ > NH₃",
+        "(CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃",
+        "NH₃ > CH₃NH₂ > (CH₃)₂NH > (CH₃)₃N",
+        "CH₃NH₂ > NH₃ > (CH₃)₃N > (CH₃)₂NH"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: pKb: (CH₃)₂NH 3.27, CH₃NH₂ 3.38, (CH₃)₃N 4.22, NH₃ 4.75 ।\nEnglish: pKb: (CH₃)₂NH 3.27, CH₃NH₂ 3.38, (CH₃)₃N 4.22, NH₃ 4.75."
+    },
+    {
+      "id": "C12CHE-09-023",
+      "q": "जलीय विलयन में एथिल-प्रतिस्थापित ऐमीनों की क्षारकता का सही क्रम है: / The correct order of basicity of ethyl-substituted amines in water is:",
+      "options": [
+        "(C₂H₅)₃N > (C₂H₅)₂NH > C₂H₅NH₂ > NH₃",
+        "C₂H₅NH₂ > (C₂H₅)₂NH > (C₂H₅)₃N > NH₃",
+        "(C₂H₅)₂NH > (C₂H₅)₃N > C₂H₅NH₂ > NH₃",
+        "NH₃ > C₂H₅NH₂ > (C₂H₅)₃N > (C₂H₅)₂NH"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: एथिल ऐमीनों में त्रिविम व विलायकन प्रभावों का संतुलन भिन्न है।\nEnglish: For ethylamines the balance of steric and solvation effects differs."
+    },
+    {
+      "id": "C12CHE-09-024",
+      "q": "ऐनिलीन, मेथिलऐमीन से दुर्बल क्षारक है, क्योंकि: / Aniline is a weaker base than methylamine because:",
+      "options": [
+        "N का एकाकी युग्म बेंज़ीन वलय से अनुनाद में भाग लेता है / The lone pair on N is delocalised into the benzene ring by resonance",
+        "मेथिलऐमीन ऐरोमैटिक है / Methylamine is aromatic",
+        "ऐनिलीन में N नहीं है / Aniline has no N",
+        "ऐनिलीन आयनिक है / Aniline is ionic"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐनिलीन pKb = 9.38, मेथिलऐमीन pKb = 3.38 ।\nEnglish: Aniline pKb = 9.38; methylamine pKb = 3.38."
+    },
+    {
+      "id": "C12CHE-09-025",
+      "q": "निम्नलिखित में सबसे दुर्बल क्षारक है: / The weakest base among the following is:",
+      "options": [
+        "डाइमेथिलऐमीन / Dimethylamine",
+        "ऐनिलीन / Aniline",
+        "मेथिलऐमीन / Methylamine",
+        "अमोनिया / Ammonia"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अनुनाद के कारण ऐनिलीन का एकाकी युग्म कम उपलब्ध है।\nEnglish: Resonance makes aniline's lone pair less available."
+    },
+    {
+      "id": "C12CHE-09-026",
+      "q": "p-नाइट्रोऐनिलीन की क्षारकता ऐनिलीन की तुलना में: / The basicity of p-nitroaniline compared with aniline is:",
+      "options": [
+        "बराबर है / Equal",
+        "अधिक है / Higher",
+        "अनंत है / Infinite",
+        "कम है / Lower"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: –NO₂ इलेक्ट्रॉन आकर्षी होने से N के एकाकी युग्म की उपलब्धता घटाता है।\nEnglish: Electron-withdrawing –NO₂ reduces availability of the N lone pair."
+    },
+    {
+      "id": "C12CHE-09-027",
+      "q": "p-टॉलूडीन (p-मेथिलऐनिलीन), ऐनिलीन से: / p-Toluidine (p-methylaniline) compared with aniline is:",
+      "options": [
+        "अधिक क्षारीय है / More basic",
+        "उदासीन है / Neutral",
+        "कम क्षारीय है / Less basic",
+        "समान क्षारीय है / Equally basic"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: –CH₃ इलेक्ट्रॉन दाता है, जो क्षारकता बढ़ाता है।\nEnglish: –CH₃ is electron-donating and increases basicity."
+    },
+    {
+      "id": "C12CHE-09-028",
+      "q": "ऐमीन की HCl से अभिक्रिया द्वारा बनता है: / Amines react with HCl to form:",
+      "options": [
+        "ऐमाइड / Amides",
+        "नाइट्राइल / Nitriles",
+        "ऐल्कोहॉल / Alcohols",
+        "ऐल्किलअमोनियम लवण / Alkylammonium salts"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: RNH₂ + HCl → RNH₃⁺Cl⁻; लवण जल में विलेय हैं।\nEnglish: RNH₂ + HCl → RNH₃⁺Cl⁻; the salts are water-soluble."
+    },
+    {
+      "id": "C12CHE-09-029",
+      "q": "ऐमीन का ऐसिलन (ऐसिल क्लोराइड से) देता है: / Acylation of amines (with acyl chloride) gives:",
+      "options": [
+        "ऐमाइड / Amides",
+        "ऐमीन लवण मात्र / Only amine salts",
+        "इमीन / Imines",
+        "नाइट्राइल / Nitriles"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C₂H₅NH₂ + CH₃COCl → C₂H₅NHCOCH₃ + HCl (पिरिडीन उपस्थिति में)।\nEnglish: C₂H₅NH₂ + CH₃COCl → C₂H₅NHCOCH₃ + HCl (in pyridine)."
+    },
+    {
+      "id": "C12CHE-09-030",
+      "q": "ऐसिलन अभिक्रिया किस ऐमीन द्वारा नहीं होती? / Acylation does not occur with which amine?",
+      "options": [
+        "ऐनिलीन / Aniline",
+        "द्वितीयक ऐमीन / Secondary amine",
+        "तृतीयक ऐमीन / Tertiary amine",
+        "प्राथमिक ऐमीन / Primary amine"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऐसिलन हेतु N पर H आवश्यक है, जो 3° ऐमीन में नहीं होता।\nEnglish: Acylation needs H on N, absent in 3° amines."
+    },
+    {
+      "id": "C12CHE-09-031",
+      "q": "ऐनिलीन के बेन्ज़ॉयल क्लोराइड से अभिक्रिया (बेन्ज़ॉयलन) से बनता है: / Benzoylation of aniline (with benzoyl chloride) gives:",
+      "options": [
+        "ऐसीटैनिलाइड / Acetanilide",
+        "बेंज़ोइक अम्ल / Benzoic acid",
+        "बेन्ज़िलऐमीन / Benzylamine",
+        "N-फ़ेनिलबेन्ज़ैमाइड (बेन्ज़ैनिलाइड) / N-Phenylbenzamide (benzanilide)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: C₆H₅NH₂ + C₆H₅COCl → C₆H₅NHCOC₆H₅ + HCl ।\nEnglish: C₆H₅NH₂ + C₆H₅COCl → C₆H₅NHCOC₆H₅ + HCl."
+    },
+    {
+      "id": "C12CHE-09-032",
+      "q": "कार्बिलऐमीन अभिक्रिया देने वाले यौगिक हैं: / The carbylamine reaction is given by:",
+      "options": [
+        "केवल द्वितीयक ऐमीन / Only secondary amines",
+        "सभी ऐमीन / All amines",
+        "केवल प्राथमिक ऐमीन (ऐलिफ़ैटिक व ऐरोमैटिक) / Only primary amines (aliphatic and aromatic)",
+        "केवल तृतीयक ऐमीन / Only tertiary amines"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: RNH₂ + CHCl₃ + 3KOH → RNC (दुर्गंधयुक्त आइसोसायनाइड) + 3KCl + 3H₂O । (UP Board 2023, 347 CE)\nEnglish: RNH₂ + CHCl₃ + 3KOH → RNC (foul-smelling isocyanide) + 3KCl + 3H₂O. (UP Board 2023, 347 CE)"
+    },
+    {
+      "id": "C12CHE-09-033",
+      "q": "निम्नलिखित में से कौन कार्बिलऐमीन अभिक्रिया नहीं देता? / Which of the following does not give the carbylamine reaction?",
+      "options": [
+        "CH₃NH₂",
+        "CH₃NHCH₃",
+        "C₂H₅NH₂",
+        "C₆H₅NH₂"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: द्वितीयक ऐमीन (डाइमेथिलऐमीन) कार्बिलऐमीन परीक्षण नहीं देता। (UP Board 2024, 347 GD)\nEnglish: The secondary amine (dimethylamine) does not give the carbylamine test. (UP Board 2024, 347 GD)"
+    },
+    {
+      "id": "C12CHE-09-034",
+      "q": "ऐनिलीन को क्लोरोफ़ॉर्म तथा ऐल्कोहॉली KOH के साथ गर्म करने पर बनता है: / Heating aniline with chloroform and alcoholic KOH gives:",
+      "options": [
+        "बेन्ज़ैमाइड / Benzamide",
+        "फ़ेनिल सायनाइड / Phenyl cyanide",
+        "फ़ेनिल आइसोसायनाइड / Phenyl isocyanide",
+        "क्लोरोबेंज़ीन / Chlorobenzene"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: C₆H₅NH₂ + CHCl₃ + 3KOH → C₆H₅NC + 3KCl + 3H₂O । (UP Board 2026, 347 ED)\nEnglish: C₆H₅NH₂ + CHCl₃ + 3KOH → C₆H₅NC + 3KCl + 3H₂O. (UP Board 2026, 347 ED)"
+    },
+    {
+      "id": "C12CHE-09-035",
+      "q": "प्राथमिक ऐलिफ़ैटिक ऐमीन की नाइट्रस अम्ल (HNO₂) से अभिक्रिया से बनता है: / A primary aliphatic amine reacts with nitrous acid (HNO₂) to give:",
+      "options": [
+        "स्थायी डाइऐज़ोनियम लवण / A stable diazonium salt",
+        "N-नाइट्रोसोऐमीन / N-Nitrosamine",
+        "नाइट्रोऐल्केन / Nitroalkane",
+        "ऐल्कोहॉल तथा N₂ गैस / Alcohol and N₂ gas"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: RNH₂ + HNO₂ → [RN₂⁺] → ROH + N₂ ; N₂ का मात्रात्मक निकलना ऐमीनो अम्ल आकलन में उपयोगी। (UP Board 2024, 347 GC)\nEnglish: RNH₂ + HNO₂ → [RN₂⁺] → ROH + N₂; quantitative N₂ evolution is used in estimating amino acids. (UP Board 2024, 347 GC)"
+    },
+    {
+      "id": "C12CHE-09-036",
+      "q": "ऐनिलीन की 273–278 K पर NaNO₂ + HCl से अभिक्रिया द्वारा बनता है: / Aniline with NaNO₂ + HCl at 273–278 K gives:",
+      "options": [
+        "नाइट्रोबेंज़ीन / Nitrobenzene",
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "बेंज़ीनडाइऐज़ोनियम क्लोराइड / Benzenediazonium chloride",
+        "फ़ीनॉल / Phenol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: इस प्रक्रिया को डाइऐज़ोटीकरण कहते हैं।\nEnglish: This process is called diazotisation."
+    },
+    {
+      "id": "C12CHE-09-037",
+      "q": "हिन्सबर्ग अभिकर्मक है: / Hinsberg's reagent is:",
+      "options": [
+        "बेन्ज़ॉयल क्लोराइड / Benzoyl chloride",
+        "बेंज़ीनसल्फ़ोनिल क्लोराइड (C₆H₅SO₂Cl) / Benzenesulphonyl chloride (C₆H₅SO₂Cl)",
+        "थायोनिल क्लोराइड / Thionyl chloride",
+        "ऐसीटिल क्लोराइड / Acetyl chloride"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: यह 1°, 2° व 3° ऐमीनों में विभेद करता है। (UP Board 2023, 347 BZ)\nEnglish: It distinguishes 1°, 2° and 3° amines. (UP Board 2023, 347 BZ)"
+    },
+    {
+      "id": "C12CHE-09-038",
+      "q": "प्राथमिक, द्वितीयक व तृतीयक ऐमीनों में विभेद करने हेतु प्रयुक्त परीक्षण है: / The test used to distinguish primary, secondary and tertiary amines is:",
+      "options": [
+        "टॉलेन्स परीक्षण / Tollens' test",
+        "हिन्सबर्ग परीक्षण / Hinsberg's test",
+        "आयोडोफ़ॉर्म परीक्षण / Iodoform test",
+        "ल्यूकास परीक्षण / Lucas test"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 1° ऐमीन का उत्पाद क्षार में विलेय, 2° का अविलेय, 3° अभिक्रिया नहीं करता। (UP Board 2026, 347 DZ)\nEnglish: The 1° amine product is alkali-soluble, the 2° is insoluble, 3° does not react. (UP Board 2026, 347 DZ)"
+    },
+    {
+      "id": "C12CHE-09-039",
+      "q": "हिन्सबर्ग परीक्षण में प्राथमिक ऐमीन से बना N-ऐल्किलबेंज़ीनसल्फ़ोनैमाइड क्षार में विलेय है, क्योंकि: / In Hinsberg's test the product from a primary amine is alkali-soluble because:",
+      "options": [
+        "यह आयनिक लवण है / It is an ionic salt",
+        "इसमें N पर H नहीं है / It has no H on N",
+        "N पर उपस्थित H प्रबल इलेक्ट्रॉन आकर्षी सल्फ़ोनिल समूह के कारण अम्लीय है / The H on N is acidic due to the strongly electron-withdrawing sulphonyl group",
+        "यह क्षारक है / It is a base"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: द्वितीयक ऐमीन के उत्पाद में N पर H नहीं, अतः क्षार में अविलेय।\nEnglish: The secondary amine product has no N–H and is alkali-insoluble."
+    },
+    {
+      "id": "C12CHE-09-040",
+      "q": "ऐनिलीन की ब्रोमीन जल से कमरे के ताप पर अभिक्रिया से बनता है: / Aniline with bromine water at room temperature gives:",
+      "options": [
+        "ब्रोमोबेंज़ीन / Bromobenzene",
+        "m-ब्रोमोऐनिलीन / m-Bromoaniline",
+        "p-ब्रोमोऐनिलीन मात्र / Only p-bromoaniline",
+        "2,4,6-ट्राइब्रोमोऐनिलीन का श्वेत अवक्षेप / White precipitate of 2,4,6-tribromoaniline"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: –NH₂ प्रबल सक्रियक है, अतः तीनों o-/p- स्थितियाँ प्रतिस्थापित होती हैं। (UP Board 2025, 347 KE)\nEnglish: –NH₂ is strongly activating, so all o-/p-positions are substituted. (UP Board 2025, 347 KE)"
+    },
+    {
+      "id": "C12CHE-09-041",
+      "q": "ऐनिलीन से मोनोब्रोमो उत्पाद (p-ब्रोमोऐनिलीन) प्राप्त करने हेतु पहले: / To obtain monobromo product (p-bromoaniline) from aniline, first:",
+      "options": [
+        "ऐनिलीन का नाइट्रीकरण किया जाता है / Aniline is nitrated",
+        "–NH₂ का ऐसीटिलन कर सक्रियता घटाई जाती है / –NH₂ is acetylated to reduce its activating effect",
+        "ऐनिलीन को ऑक्सीकृत किया जाता है / Aniline is oxidised",
+        "ऐनिलीन को डाइऐज़ोटीकृत किया जाता है / Aniline is diazotised"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ऐसीटैनिलाइड में N का एकाकी युग्म कार्बोनिल से भी अनुनाद करता है; ब्रोमीनन के बाद जल-अपघटन।\nEnglish: In acetanilide the N lone pair also conjugates with C=O; brominate, then hydrolyse."
+    },
+    {
+      "id": "C12CHE-09-042",
+      "q": "ऐनिलीन के प्रत्यक्ष नाइट्रीकरण से m-नाइट्रोऐनिलीन भी (~47%) बनता है, क्योंकि: / Direct nitration of aniline also gives m-nitroaniline (~47%) because:",
+      "options": [
+        "ऐनिलीन ऐरोमैटिक नहीं है / Aniline is not aromatic",
+        "नाइट्रीकरण मुक्त-मूलक है / Nitration is free-radical",
+        "प्रबल अम्लीय माध्यम में ऐनिलिनियम आयन (m-निर्देशक) बनता है / In strongly acidic medium the anilinium ion (m-directing) forms",
+        "–NH₂ m-निर्देशक है / –NH₂ is m-directing"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: C₆H₅NH₃⁺ इलेक्ट्रॉन आकर्षी होने से m-निर्देशक है; ऑक्सीकरण उत्पाद भी बनते हैं।\nEnglish: C₆H₅NH₃⁺ is electron-withdrawing and m-directing; oxidation products also form."
+    },
+    {
+      "id": "C12CHE-09-043",
+      "q": "ऐनिलीन के सल्फ़ोनीकरण से अंततः बनता है: / Sulphonation of aniline finally gives:",
+      "options": [
+        "बेंज़ीनसल्फ़ोनिक अम्ल / Benzenesulphonic acid",
+        "ऐनिलिनियम क्लोराइड / Anilinium chloride",
+        "सल्फ़ैनिलिक अम्ल (द्विध्रुवी आयन) / Sulphanilic acid (zwitterion)",
+        "m-ऐमीनोबेंज़ीनसल्फ़ोनिक अम्ल / m-Aminobenzenesulphonic acid"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऐनिलीन हाइड्रोजन सल्फ़ेट को 453–473 K पर गर्म करने पर p-ऐमीनोबेंज़ीनसल्फ़ोनिक अम्ल बनता है।\nEnglish: Heating anilinium hydrogensulphate at 453–473 K gives p-aminobenzenesulphonic acid."
+    },
+    {
+      "id": "C12CHE-09-044",
+      "q": "ऐनिलीन फ्रीडेल-क्राफ्ट्स अभिक्रिया नहीं देता, क्योंकि: / Aniline does not undergo Friedel–Crafts reaction because:",
+      "options": [
+        "यह लुईस अम्ल AlCl₃ से लवण बनाता है, जिससे वलय निष्क्रिय होता है / It forms a salt with Lewis acid AlCl₃, deactivating the ring",
+        "AlCl₃ ऐनिलीन से अभिक्रिया नहीं करता / AlCl₃ does not react with aniline",
+        "ऐनिलीन में वलय नहीं है / Aniline has no ring",
+        "ऐनिलीन अत्यधिक अम्लीय है / Aniline is highly acidic"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: N पर धनावेश आने से वलय इलेक्ट्रॉनस्नेही प्रतिस्थापन हेतु निष्क्रिय हो जाता है।\nEnglish: Positive charge on N deactivates the ring for electrophilic substitution."
+    },
+    {
+      "id": "C12CHE-09-045",
+      "q": "ऐनिलीन को वायु व प्रकाश में रखने पर यह रंगीन हो जाता है, क्योंकि: / Aniline becomes coloured on standing in air and light because:",
+      "options": [
+        "यह विघटित होकर NH₃ देता है / It decomposes to NH₃",
+        "वायुमंडलीय ऑक्सीकरण से रंगीन उत्पाद बनते हैं / Atmospheric oxidation forms coloured products",
+        "यह बहुलकित होकर रंगहीन होता है / It polymerises to colourless solids",
+        "यह जल शोषित करता है / It absorbs water"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: शुद्ध ऐनिलीन रंगहीन होता है परंतु भंडारण पर भूरा हो जाता है।\nEnglish: Pure aniline is colourless but turns brown on storage."
+    },
+    {
+      "id": "C12CHE-09-046",
+      "q": "बेंज़ीनडाइऐज़ोनियम क्लोराइड का सूत्र है: / The formula of benzenediazonium chloride is:",
+      "options": [
+        "C₆H₅NO₂",
+        "C₆H₅N₂⁺Cl⁻",
+        "C₆H₅NH₃⁺Cl⁻",
+        "C₆H₅N=NC₆H₅"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: डाइऐज़ोनियम समूह –N₂⁺ (–N⁺≡N) है।\nEnglish: The diazonium group is –N₂⁺ (–N⁺≡N)."
+    },
+    {
+      "id": "C12CHE-09-047",
+      "q": "ऐरीनडाइऐज़ोनियम लवण, ऐल्किलडाइऐज़ोनियम लवण से अधिक स्थायी होते हैं, क्योंकि: / Arenediazonium salts are more stable than alkyldiazonium salts because of:",
+      "options": [
+        "उनका अणुभार कम है / Their lower molar mass",
+        "बेंज़ीन वलय के साथ अनुनाद द्वारा धनावेश का विस्थानीकरण / Resonance delocalisation of positive charge with the benzene ring",
+        "वे आयनिक नहीं हैं / They are non-ionic",
+        "उनमें N नहीं है / They have no N"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ऐरीनडाइऐज़ोनियम लवण निम्न ताप (273–278 K) पर अल्पकाल तक स्थायी हैं।\nEnglish: Arenediazonium salts are stable for a short time at low temperature (273–278 K)."
+    },
+    {
+      "id": "C12CHE-09-048",
+      "q": "डाइऐज़ोटीकरण को 273–278 K पर किया जाता है, क्योंकि: / Diazotisation is carried out at 273–278 K because:",
+      "options": [
+        "उच्च ताप पर डाइऐज़ोनियम लवण अपघटित होकर फ़ीनॉल देता है / At higher temperature the diazonium salt decomposes to phenol",
+        "ऐनिलीन उच्च ताप पर ठोस है / Aniline is solid at high temperature",
+        "निम्न ताप पर NaNO₂ अधिक विलेय है / NaNO₂ is more soluble at low temperature",
+        "अभिक्रिया ऊष्माशोषी है / The reaction is endothermic"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: डाइऐज़ोनियम लवण सामान्यतः विलयन में ही तुरंत प्रयोग किए जाते हैं।\nEnglish: Diazonium salts are generally used immediately in solution."
+    },
+    {
+      "id": "C12CHE-09-049",
+      "q": "डाइऐज़ोनियम लवण को H₃PO₂ (हाइपोफ़ॉस्फ़ोरस अम्ल) से अपचयित करने पर बनता है: / Reduction of diazonium salt with H₃PO₂ (hypophosphorous acid) gives:",
+      "options": [
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "फ़ीनॉल / Phenol",
+        "ऐनिलीन / Aniline",
+        "बेंज़ीन (ऐरीन) / Benzene (arene)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ArN₂⁺Cl⁻ + H₃PO₂ + H₂O → ArH + N₂ + H₃PO₃ + HCl ।\nEnglish: ArN₂⁺Cl⁻ + H₃PO₂ + H₂O → ArH + N₂ + H₃PO₃ + HCl."
+    },
+    {
+      "id": "C12CHE-09-050",
+      "q": "डाइऐज़ोनियम लवण की CuCN/KCN से अभिक्रिया द्वारा बनता है: / Diazonium salt with CuCN/KCN gives:",
+      "options": [
+        "बेन्ज़ैमाइड / Benzamide",
+        "ऐनिलीन / Aniline",
+        "फ़ेनिल आइसोसायनाइड / Phenyl isocyanide",
+        "बेन्ज़ोनाइट्राइल / Benzonitrile"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: C₆H₅N₂⁺Cl⁻ + CuCN → C₆H₅CN + N₂ (सैण्डमायर)।\nEnglish: C₆H₅N₂⁺Cl⁻ + CuCN → C₆H₅CN + N₂ (Sandmeyer)."
+    },
+    {
+      "id": "C12CHE-09-051",
+      "q": "डाइऐज़ोनियम फ्लुओरोबोरेट को गर्म करने पर बनता है: / Heating diazonium fluoroborate gives:",
+      "options": [
+        "फ़ीनॉल / Phenol",
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "बेंज़ीन / Benzene",
+        "फ्लुओरोबेंज़ीन / Fluorobenzene"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ArN₂⁺Cl⁻ + HBF₄ → ArN₂⁺BF₄⁻ → (Δ) Ar–F + BF₃ + N₂ ।\nEnglish: ArN₂⁺Cl⁻ + HBF₄ → ArN₂⁺BF₄⁻ → (Δ) Ar–F + BF₃ + N₂."
+    },
+    {
+      "id": "C12CHE-09-052",
+      "q": "डाइऐज़ोनियम लवण को HBF₄ फिर NaNO₂/Cu के साथ गर्म करने पर बनता है: / Diazonium salt treated with HBF₄ then heated with NaNO₂/Cu gives:",
+      "options": [
+        "ऐनिलीन / Aniline",
+        "नाइट्रोबेंज़ीन / Nitrobenzene",
+        "फ़ीनॉल / Phenol",
+        "ऐज़ोबेंज़ीन / Azobenzene"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ArN₂⁺BF₄⁻ + NaNO₂ (Cu, Δ) → ArNO₂ + NaBF₄ + N₂ ।\nEnglish: ArN₂⁺BF₄⁻ + NaNO₂ (Cu, Δ) → ArNO₂ + NaBF₄ + N₂."
+    },
+    {
+      "id": "C12CHE-09-053",
+      "q": "बेंज़ीनडाइऐज़ोनियम क्लोराइड की क्षारीय फ़ीनॉल से युग्मन अभिक्रिया से बनता है: / Coupling of benzenediazonium chloride with alkaline phenol gives:",
+      "options": [
+        "p-ऐमीनोऐज़ोबेंज़ीन / p-Aminoazobenzene",
+        "फ़ेनिल ऐसीटेट / Phenyl acetate",
+        "p-हाइड्रॉक्सीऐज़ोबेंज़ीन (नारंगी रंजक) / p-Hydroxyazobenzene (orange dye)",
+        "बाइफ़ेनिल / Biphenyl"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: युग्मन p-स्थान पर होता है; उत्पाद –N=N– ऐज़ो समूह युक्त है। (UP Board 2024, 347 GE)\nEnglish: Coupling occurs at the p-position; product has the –N=N– azo group. (UP Board 2024, 347 GE)"
+    },
+    {
+      "id": "C12CHE-09-054",
+      "q": "बेंज़ीनडाइऐज़ोनियम क्लोराइड की ऐनिलीन से दुर्बल अम्लीय माध्यम में युग्मन से बनता है: / Coupling of benzenediazonium chloride with aniline in mildly acidic medium gives:",
+      "options": [
+        "p-ऐमीनोऐज़ोबेंज़ीन (पीला रंजक) / p-Aminoazobenzene (yellow dye)",
+        "डाइफ़ेनिलऐमीन / Diphenylamine",
+        "p-हाइड्रॉक्सीऐज़ोबेंज़ीन / p-Hydroxyazobenzene",
+        "बेंज़ीन / Benzene"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: डाइऐज़ोनियम आयन दुर्बल इलेक्ट्रॉनस्नेही है जो सक्रिय वलय पर आक्रमण करता है।\nEnglish: The diazonium ion is a weak electrophile attacking activated rings."
+    },
+    {
+      "id": "C12CHE-09-055",
+      "q": "युग्मन अभिक्रिया में डाइऐज़ोनियम आयन कार्य करता है: / In coupling reactions, the diazonium ion acts as:",
+      "options": [
+        "इलेक्ट्रॉनस्नेही / An electrophile",
+        "क्षारक / A base",
+        "नाभिकस्नेही / A nucleophile",
+        "मुक्त मूलक / A free radical"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: यह इलेक्ट्रॉनस्नेही ऐरोमैटिक प्रतिस्थापन है।\nEnglish: This is electrophilic aromatic substitution."
+    },
+    {
+      "id": "C12CHE-09-056",
+      "q": "डाइऐज़ोनियम लवण की KI से अभिक्रिया द्वारा बनता है: / Diazonium salt with KI gives:",
+      "options": [
+        "बेंज़ीन / Benzene",
+        "फ़ीनॉल / Phenol",
+        "आयोडोफ़ॉर्म / Iodoform",
+        "आयोडोबेंज़ीन / Iodobenzene"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सीधे KI से आयोडीन का प्रवेश आसान है।\nEnglish: Iodine is readily introduced directly with KI."
+    },
+    {
+      "id": "C12CHE-09-057",
+      "q": "डाइऐज़ोनियम लवण संश्लेषण में महत्वपूर्ण हैं, क्योंकि: / Diazonium salts are important in synthesis because:",
+      "options": [
+        "इनके द्वारा ऐसे समूह (F, I, CN, OH) प्रविष्ट किए जा सकते हैं जो सीधे प्रतिस्थापन से कठिन हैं / They allow introduction of groups (F, I, CN, OH) difficult to introduce directly",
+        "वे केवल रंजक बनाते हैं / They only make dyes",
+        "वे अत्यधिक स्थायी हैं / They are extremely stable",
+        "वे अधात्विक हैं / They are non-metallic"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: N₂ एक उत्तम निर्गामी समूह है।\nEnglish: N₂ is an excellent leaving group."
+    },
+    {
+      "id": "C12CHE-09-058",
+      "q": "निम्नलिखित में सर्वाधिक क्वथनांक है: / The highest boiling point among the following is of:",
+      "options": [
+        "एथिलमेथिलऐमीन / Ethylmethylamine",
+        "ट्राइमेथिलऐमीन / Trimethylamine",
+        "n-प्रोपिलऐमीन / n-Propylamine",
+        "सभी समान / All are equal"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: समावयवी C₃H₉N में 1° ऐमीन में दो N–H होने से अधिक H-बंध।\nEnglish: Among isomeric C₃H₉N, the 1° amine has two N–H, giving more H-bonding."
+    },
+    {
+      "id": "C12CHE-09-059",
+      "q": "ऐमीनों की गंध होती है: / Lower amines have a:",
+      "options": [
+        "मीठी गंध / Sweet smell",
+        "मछली जैसी गंध / Fishy smell",
+        "फलों जैसी गंध / Fruity smell",
+        "कोई गंध नहीं / No smell"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: निम्न ऐलिफ़ैटिक ऐमीन गैसें/द्रव हैं जिनकी मछली जैसी गंध होती है।\nEnglish: Lower aliphatic amines are gases/liquids with a fishy smell."
+    },
+    {
+      "id": "C12CHE-09-060",
+      "q": "CH₃CN के अपचयन से बनता है: / Reduction of CH₃CN gives:",
+      "options": [
+        "मेथेनैमीन / Methanamine",
+        "प्रोपेनैमीन / Propanamine",
+        "N-मेथिलमेथेनैमीन / N-Methylmethanamine",
+        "एथेनैमीन / Ethanamine"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: CH₃CN + 4[H] → CH₃CH₂NH₂ ।\nEnglish: CH₃CN + 4[H] → CH₃CH₂NH₂."
+    },
+    {
+      "id": "C12CHE-09-061",
+      "q": "प्रोपेनैमाइड के हॉफ़मान ब्रोमेमाइड अवक्रमण से बनता है: / Hoffmann bromamide degradation of propanamide gives:",
+      "options": [
+        "प्रोपेनैमीन / Propanamine",
+        "ब्यूटेनैमीन / Butanamine",
+        "एथेनैमीन / Ethanamine",
+        "मेथेनैमीन / Methanamine"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: CH₃CH₂CONH₂ → CH₃CH₂NH₂ (एक कार्बन कम)।\nEnglish: CH₃CH₂CONH₂ → CH₃CH₂NH₂ (one carbon less)."
+    },
+    {
+      "id": "C12CHE-09-062",
+      "q": "1° ऐमीन से 2° व 3° ऐमीन बनाने की विधि है: / A method of converting 1° amines into 2° and 3° amines is:",
+      "options": [
+        "डाइऐज़ोटीकरण / Diazotisation",
+        "कार्बिलऐमीन अभिक्रिया / Carbylamine reaction",
+        "ऐल्किल हैलाइड से ऐल्किलन / Alkylation with alkyl halides",
+        "ऐसिलन / Acylation"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: RNH₂ + R′X → RNHR′ → RNR′₂ → R₄N⁺X⁻ ।\nEnglish: RNH₂ + R′X → RNHR′ → RNR′₂ → R₄N⁺X⁻."
+    },
+    {
+      "id": "C12CHE-09-063",
+      "q": "चतुष्क अमोनियम लवण का सामान्य सूत्र है: / The general formula of a quaternary ammonium salt is:",
+      "options": [
+        "R₂NH₂⁺X⁻",
+        "R₃NH⁺X⁻",
+        "R₄N⁺X⁻",
+        "RNH₃⁺X⁻"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: N से चार ऐल्किल समूह जुड़े, धनावेशित।\nEnglish: Four alkyl groups bonded to positively charged N."
+    },
+    {
+      "id": "C12CHE-09-064",
+      "q": "ऐमीन की क्षारकता को दर्शाता है: / Basic strength of amines is expressed by:",
+      "options": [
+        "Kb कम या pKb अधिक / Lower Kb or higher pKb",
+        "केवल घनत्व / Only density",
+        "केवल क्वथनांक / Only boiling point",
+        "Kb अधिक या pKb कम / Higher Kb or lower pKb"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: pKb = −log Kb; प्रबल क्षारक का pKb कम होता है।\nEnglish: pKb = −log Kb; a stronger base has a lower pKb."
+    },
+    {
+      "id": "C12CHE-09-065",
+      "q": "गैस प्रावस्था में ऐमीनों की क्षारकता का क्रम है: / The order of basicity of amines in the gas phase is:",
+      "options": [
+        "तृतीयक > द्वितीयक > प्राथमिक > NH₃ / Tertiary > secondary > primary > NH₃",
+        "द्वितीयक > तृतीयक > NH₃ > प्राथमिक / Secondary > tertiary > NH₃ > primary",
+        "NH₃ > प्राथमिक > द्वितीयक > तृतीयक / NH₃ > primary > secondary > tertiary",
+        "प्राथमिक > द्वितीयक > तृतीयक > NH₃ / Primary > secondary > tertiary > NH₃"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: गैस प्रावस्था में विलायकन नहीं होता; केवल +I प्रभाव प्रभावी है।\nEnglish: No solvation in gas phase; only the +I effect operates."
+    },
+    {
+      "id": "C12CHE-09-066",
+      "q": "ऐलिफ़ैटिक ऐमीन, अमोनिया से प्रबल क्षारक हैं, क्योंकि: / Aliphatic amines are stronger bases than ammonia because:",
+      "options": [
+        "अमोनिया में N नहीं है / Ammonia has no N",
+        "ऐल्किल समूह इलेक्ट्रॉन आकर्षी हैं / Alkyl groups are electron-withdrawing",
+        "ऐमीन ऐरोमैटिक हैं / Amines are aromatic",
+        "ऐल्किल समूहों का +I प्रभाव N पर इलेक्ट्रॉन घनत्व बढ़ाता है / +I effect of alkyl groups increases electron density on N"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: अधिक इलेक्ट्रॉन घनत्व से H⁺ ग्रहण करना आसान है।\nEnglish: Greater electron density makes accepting H⁺ easier."
+    },
+    {
+      "id": "C12CHE-09-067",
+      "q": "बेन्ज़िलऐमीन (C₆H₅CH₂NH₂), ऐनिलीन से प्रबल क्षारक है, क्योंकि: / Benzylamine (C₆H₅CH₂NH₂) is a stronger base than aniline because:",
+      "options": [
+        "यह अधिक ऐरोमैटिक है / It is more aromatic",
+        "इसमें N का एकाकी युग्म बेंज़ीन वलय से अनुनाद में नहीं है / Its N lone pair is not in resonance with the benzene ring",
+        "इसका अणुभार कम है / It is lighter",
+        "इसमें N नहीं है / It has no N"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: CH₂ समूह N को वलय से पृथक करता है।\nEnglish: The CH₂ group separates N from the ring."
+    },
+    {
+      "id": "C12CHE-09-068",
+      "q": "ऐनिलीन की ऐसीटिक ऐनहाइड्राइड से अभिक्रिया का उत्पाद है: / The product of aniline with acetic anhydride is:",
+      "options": [
+        "ऐसीटैनिलाइड / Acetanilide",
+        "बेन्ज़ैनिलाइड / Benzanilide",
+        "फ़ेनिल ऐसीटेट / Phenyl acetate",
+        "ऐसीटोफ़ीनोन / Acetophenone"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C₆H₅NH₂ + (CH₃CO)₂O → C₆H₅NHCOCH₃ + CH₃COOH ।\nEnglish: C₆H₅NH₂ + (CH₃CO)₂O → C₆H₅NHCOCH₃ + CH₃COOH."
+    },
+    {
+      "id": "C12CHE-09-069",
+      "q": "निम्नलिखित में से किसका pKb मान न्यूनतम है? / Which of the following has the lowest pKb?",
+      "options": [
+        "(C₂H₅)₂NH",
+        "C₆H₅NHCH₃",
+        "NH₃",
+        "C₆H₅NH₂"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: (C₂H₅)₂NH सबसे प्रबल क्षारक है (pKb ≈ 3.0)।\nEnglish: (C₂H₅)₂NH is the strongest base (pKb ≈ 3.0)."
+    },
+    {
+      "id": "C12CHE-09-070",
+      "q": "ऐरोमैटिक प्राथमिक ऐमीन तथा ऐलिफ़ैटिक प्राथमिक ऐमीन में विभेद किया जा सकता है: / Aromatic and aliphatic primary amines can be distinguished by:",
+      "options": [
+        "हिन्सबर्ग परीक्षण / Hinsberg's test",
+        "नाइट्रस अम्ल (ठंडे) के बाद β-नैफ़्थॉल से युग्मन (रंजक परीक्षण) / Cold nitrous acid followed by coupling with β-naphthol (azo dye test)",
+        "कार्बिलऐमीन परीक्षण / Carbylamine test",
+        "HCl से लवण बनना / Salt formation with HCl"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ऐरोमैटिक 1° ऐमीन का डाइऐज़ोनियम लवण β-नैफ़्थॉल से नारंगी-लाल रंजक देता है; ऐलिफ़ैटिक N₂ मुक्त करता है।\nEnglish: The aromatic diazonium salt gives an orange-red dye with β-naphthol; aliphatic one evolves N₂."
+    },
+    {
+      "id": "C12CHE-09-071",
+      "q": "मेथिलऐमीन तथा डाइमेथिलऐमीन में विभेद करने वाला परीक्षण है: / A test to distinguish methylamine from dimethylamine is:",
+      "options": [
+        "लिटमस परीक्षण / Litmus test",
+        "जल में विलेयता / Solubility in water",
+        "HCl परीक्षण / HCl test",
+        "कार्बिलऐमीन परीक्षण / Carbylamine test"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: केवल मेथिलऐमीन (1°) दुर्गंधयुक्त आइसोसायनाइड देता है।\nEnglish: Only methylamine (1°) gives the foul-smelling isocyanide."
+    },
+    {
+      "id": "C12CHE-09-072",
+      "q": "कथन: ऐनिलीन, मेथिलऐमीन से दुर्बल क्षारक है। कारण: ऐनिलीन में N का एकाकी युग्म बेंज़ीन वलय से संयुग्मित है। / Assertion: Aniline is a weaker base than methylamine. Reason: The N lone pair in aniline is conjugated with the benzene ring.",
+      "options": [
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: एकाकी युग्म की कम उपलब्धता क्षारकता घटाती है।\nEnglish: Reduced availability of the lone pair lowers basicity."
+    },
+    {
+      "id": "C12CHE-09-073",
+      "q": "कथन: तृतीयक ऐमीन ऐसिलन अभिक्रिया नहीं करते। कारण: तृतीयक ऐमीन में N पर कोई H परमाणु नहीं होता। / Assertion: Tertiary amines do not undergo acylation. Reason: Tertiary amines have no H atom on nitrogen.",
+      "options": [
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐसिलन में N–H का H, ऐसिल समूह द्वारा प्रतिस्थापित होता है।\nEnglish: In acylation the N–H hydrogen is replaced by an acyl group."
+    },
+    {
+      "id": "C12CHE-09-074",
+      "q": "नाइट्रोबेंज़ीन से ऐनिलीन बनाने की औद्योगिक विधि में प्रयुक्त है: / Industrially aniline is made from nitrobenzene using:",
+      "options": [
+        "लौह छीलन तथा HCl / Iron scrap and HCl",
+        "Na/C₂H₅OH",
+        "Zn/NaOH",
+        "LiAlH₄"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Fe/HCl सस्ता है और FeCl₂ जल-अपघटित होकर HCl पुनः देता है, अतः कम अम्ल चाहिए।\nEnglish: Fe/HCl is cheap and FeCl₂ hydrolysis regenerates HCl, so little acid is needed."
+    },
+    {
+      "id": "C12CHE-09-075",
+      "q": "ऐनिलीन का pKb मान लगभग है: / The pKb of aniline is about:",
+      "options": [
+        "13.0",
+        "9.38",
+        "4.75",
+        "3.38"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: उच्च pKb दुर्बल क्षारकता दर्शाता है।\nEnglish: A high pKb indicates weak basicity."
+    },
+    {
+      "id": "C12CHE-09-076",
+      "q": "ऐरिल ऐमीन में –NH₂ समूह, बेंज़ीन वलय के लिए है: / In aryl amines, –NH₂ for the benzene ring is:",
+      "options": [
+        "निष्क्रियक तथा m-निर्देशक / Deactivating and m-directing",
+        "प्रभावहीन / Without effect",
+        "निष्क्रियक तथा o-/p- निर्देशक / Deactivating and o-/p-directing",
+        "प्रबल सक्रियक तथा o-/p- निर्देशक / Strongly activating and o-/p-directing"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: N का एकाकी युग्म वलय में o- व p- स्थितियों पर इलेक्ट्रॉन घनत्व बढ़ाता है।\nEnglish: N's lone pair raises electron density at o- and p-positions."
+    },
+    {
+      "id": "C12CHE-09-077",
+      "q": "ऐनिलीन के जलीय विलयन को लाल लिटमस पर डालने पर: / An aqueous solution of aniline on red litmus:",
+      "options": [
+        "बहुत दुर्बल क्षारीय प्रकृति दर्शाता है / Shows very weakly basic nature",
+        "उसे सफ़ेद कर देता है / Bleaches it",
+        "अम्लीय प्रकृति दर्शाता है / Shows acidic nature",
+        "तीव्र नीला करता है जैसे NaOH / Turns it deep blue like NaOH"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐनिलीन दुर्बल क्षारक है और जल में अल्प विलेय है।\nEnglish: Aniline is a weak base and only slightly soluble in water."
+    },
+    {
+      "id": "C12CHE-09-078",
+      "q": "बेंज़ीनडाइऐज़ोनियम क्लोराइड से फ़ीनॉल बनाने हेतु अभिकर्मक है: / The reagent to convert benzenediazonium chloride to phenol is:",
+      "options": [
+        "गर्म जल (H₂O, Δ) / Warm water (H₂O, Δ)",
+        "KI",
+        "H₃PO₂",
+        "CuCl/HCl"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂ + HCl ।\nEnglish: C₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂ + HCl."
+    },
+    {
+      "id": "C12CHE-09-079",
+      "q": "ऐज़ो रंजकों में उपस्थित वर्णमूलक (chromophore) समूह है: / The chromophore in azo dyes is:",
+      "options": [
+        "–OH",
+        "–NH₂",
+        "–N=N–",
+        "–NO₂"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऐज़ो समूह विस्तारित संयुग्मन द्वारा रंग देता है।\nEnglish: The azo group gives colour through extended conjugation."
+    },
+    {
+      "id": "C12CHE-09-080",
+      "q": "एथेनैमीन की नाइट्रस अम्ल से अभिक्रिया में मुख्य कार्बनिक उत्पाद है: / The main organic product of ethanamine with nitrous acid is:",
+      "options": [
+        "नाइट्रोएथेन / Nitroethane",
+        "एथेनैल / Ethanal",
+        "एथेनॉल / Ethanol",
+        "एथिलडाइऐज़ोनियम क्लोराइड (स्थायी) / Ethyldiazonium chloride (stable)"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: C₂H₅NH₂ + HNO₂ → C₂H₅OH + N₂ + H₂O ।\nEnglish: C₂H₅NH₂ + HNO₂ → C₂H₅OH + N₂ + H₂O."
+    },
+    {
+      "id": "C12CHE-09-081",
+      "q": "ट्राइएथिलऐमीन की HCl से अभिक्रिया से बनता है: / Triethylamine with HCl gives:",
+      "options": [
+        "एथिल क्लोराइड / Ethyl chloride",
+        "डाइएथिलऐमीन / Diethylamine",
+        "टेट्राएथिलअमोनियम क्लोराइड / Tetraethylammonium chloride",
+        "ट्राइएथिलअमोनियम क्लोराइड / Triethylammonium chloride"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: (C₂H₅)₃N + HCl → (C₂H₅)₃NH⁺Cl⁻ ।\nEnglish: (C₂H₅)₃N + HCl → (C₂H₅)₃NH⁺Cl⁻."
+    },
+    {
+      "id": "C12CHE-09-082",
+      "q": "ऐनिलीन + HCl से प्राप्त लवण है: / The salt obtained from aniline and HCl is:",
+      "options": [
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "क्लोरोऐनिलीन / Chloroaniline",
+        "ऐनिलिनियम क्लोराइड / Anilinium chloride",
+        "बेंज़ीनडाइऐज़ोनियम क्लोराइड / Benzenediazonium chloride"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: C₆H₅NH₂ + HCl → C₆H₅NH₃⁺Cl⁻ ।\nEnglish: C₆H₅NH₂ + HCl → C₆H₅NH₃⁺Cl⁻."
+    },
+    {
+      "id": "C12CHE-09-083",
+      "q": "नाइट्रोऐल्केन के अपचयन (H₂/Ni या Sn/HCl) से बनता है: / Reduction of nitroalkanes (H₂/Ni or Sn/HCl) gives:",
+      "options": [
+        "ऐल्डिहाइड / Aldehydes",
+        "ऐल्कोहॉल / Alcohols",
+        "नाइट्राइल / Nitriles",
+        "प्राथमिक ऐमीन / Primary amines"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: RNO₂ + 6[H] → RNH₂ + 2H₂O ।\nEnglish: RNO₂ + 6[H] → RNH₂ + 2H₂O."
+    },
+    {
+      "id": "C12CHE-09-084",
+      "q": "सल्फ़ैनिलिक अम्ल का उपयोग होता है: / Sulphanilic acid is used in making:",
+      "options": [
+        "विस्फोटक / Explosives",
+        "उर्वरक / Fertilisers",
+        "ऐज़ो रंजक व सल्फ़ा औषधियाँ / Azo dyes and sulpha drugs",
+        "साबुन / Soaps"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सल्फ़ैनिलिक अम्ल मेथिल ऑरेंज जैसे रंजकों का मध्यवर्ती है।\nEnglish: Sulphanilic acid is an intermediate for dyes like methyl orange."
+    },
+    {
+      "id": "C12CHE-09-085",
+      "q": "ऐमीनों का एक उपयोग है: / One use of amines is in making:",
+      "options": [
+        "रंजक, औषधियाँ व बहुलक (जैसे नायलॉन) / Dyes, drugs and polymers (like nylon)",
+        "केवल विलायक / Only solvents",
+        "केवल उर्वरक / Only fertilisers",
+        "केवल ईंधन / Only fuels"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: हेक्सामेथिलीनडाइऐमीन नायलॉन-6,6 का एकलक है।\nEnglish: Hexamethylenediamine is a monomer of nylon-6,6."
+    },
+    {
+      "id": "C12CHE-09-086",
+      "q": "ब्यूटेन-2-ऐमीन किस प्रकार का ऐमीन है? / Butan-2-amine is a:",
+      "options": [
+        "प्राथमिक ऐमीन / Primary amine",
+        "द्वितीयक ऐमीन / Secondary amine",
+        "तृतीयक ऐमीन / Tertiary amine",
+        "चतुष्क लवण / Quaternary salt"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐमीन का वर्गीकरण N पर जुड़े कार्बन समूहों की संख्या पर निर्भर है, कार्बन के प्रकार पर नहीं।\nEnglish: Amine class depends on the number of carbon groups on N, not on the carbon type."
+    },
+    {
+      "id": "C12CHE-09-087",
+      "q": "(CH₃)₃C–NH₂ किस प्रकार का ऐमीन है? / (CH₃)₃C–NH₂ is a:",
+      "options": [
+        "द्वितीयक ऐमीन / Secondary amine",
+        "चतुष्क अमोनियम लवण / Quaternary ammonium salt",
+        "तृतीयक ऐमीन / Tertiary amine",
+        "प्राथमिक ऐमीन / Primary amine"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: N पर केवल एक ऐल्किल समूह (tert-ब्यूटिल) है।\nEnglish: Only one alkyl group (tert-butyl) is on N."
+    },
+    {
+      "id": "C12CHE-09-088",
+      "q": "N,N-डाइमेथिलमेथेनैमीन है: / N,N-Dimethylmethanamine is:",
+      "options": [
+        "(CH₃)₂NH",
+        "(CH₃)₄N⁺",
+        "CH₃NH₂",
+        "(CH₃)₃N"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ट्राइमेथिलऐमीन का IUPAC नाम।\nEnglish: IUPAC name of trimethylamine."
+    },
+    {
+      "id": "C12CHE-09-089",
+      "q": "ऐनिलीन का ब्रोमीन जल से अभिक्रिया किस प्रकार की अभिक्रिया है? / The reaction of aniline with bromine water is:",
+      "options": [
+        "नाभिकस्नेही योग / Nucleophilic addition",
+        "इलेक्ट्रॉनस्नेही प्रतिस्थापन / Electrophilic substitution",
+        "मुक्त-मूलक योग / Free-radical addition",
+        "विलोपन / Elimination"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Br⁺ इलेक्ट्रॉनस्नेही सक्रिय वलय पर आक्रमण करता है।\nEnglish: The Br⁺ electrophile attacks the activated ring."
+    },
+    {
+      "id": "C12CHE-09-090",
+      "q": "हिन्सबर्ग परीक्षण में द्वितीयक ऐमीन से बनने वाला उत्पाद है: / In Hinsberg's test, a secondary amine gives:",
+      "options": [
+        "N-ऐल्किलबेंज़ीनसल्फ़ोनैमाइड (क्षार में विलेय) / N-Alkylbenzenesulphonamide (alkali-soluble)",
+        "ऐल्कोहॉल / An alcohol",
+        "कोई उत्पाद नहीं / No product",
+        "N,N-डाइऐल्किलबेंज़ीनसल्फ़ोनैमाइड (क्षार में अविलेय) / N,N-Dialkylbenzenesulphonamide (insoluble in alkali)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: N पर अम्लीय H नहीं होने से उत्पाद क्षार में नहीं घुलता।\nEnglish: With no acidic N–H, the product does not dissolve in alkali."
+    },
+    {
+      "id": "C12CHE-09-091",
+      "q": "हिन्सबर्ग अभिकर्मक से अभिक्रिया न करने वाला ऐमीन है: / The amine that does not react with Hinsberg's reagent is:",
+      "options": [
+        "C₂H₅NH₂",
+        "(C₂H₅)₂NH",
+        "C₆H₅NH₂",
+        "(C₂H₅)₃N"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: तृतीयक ऐमीन में N पर H नहीं होता।\nEnglish: Tertiary amines have no H on N."
+    },
+    {
+      "id": "C12CHE-09-092",
+      "q": "बेंज़ीनडाइऐज़ोनियम क्लोराइड को Cu₂Br₂/HBr से अभिकृत करने पर बनता है: / Benzenediazonium chloride with Cu₂Br₂/HBr gives:",
+      "options": [
+        "ब्रोमोबेंज़ीन / Bromobenzene",
+        "फ़ीनॉल / Phenol",
+        "बेंज़ीन / Benzene",
+        "क्लोरोबेंज़ीन / Chlorobenzene"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सैण्डमायर अभिक्रिया: ArN₂⁺ + CuBr → ArBr + N₂ ।\nEnglish: Sandmeyer reaction: ArN₂⁺ + CuBr → ArBr + N₂."
+    },
+    {
+      "id": "C12CHE-09-093",
+      "q": "एथेनॉल से CH₃CH₂NH₂ बनाने का उपयुक्त क्रम है: / A suitable sequence to convert ethanol to CH₃CH₂NH₂ is:",
+      "options": [
+        "SOCl₂ से C₂H₅Cl, फिर गैब्रिएल संश्लेषण / C₂H₅Cl via SOCl₂, then Gabriel synthesis",
+        "ऑक्सीकरण फिर क्लीमेन्सन / Oxidation then Clemmensen",
+        "निर्जलीकरण फिर ओज़ोनी अपघटन / Dehydration then ozonolysis",
+        "Na फिर CO₂ / Na then CO₂"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐल्किल हैलाइड बनाकर थैलिमाइड से 1° ऐमीन प्राप्त होता है।\nEnglish: Make the alkyl halide, then phthalimide gives the 1° amine."
+    },
+    {
+      "id": "C12CHE-09-094",
+      "q": "बेंज़ीन से ऐनिलीन बनाने का सही क्रम है: / The correct sequence to make aniline from benzene is:",
+      "options": [
+        "क्लोरीनीकरण, फिर NH₃ (कमरे का ताप) / Chlorination, then NH₃ at room temperature",
+        "नाइट्रीकरण, फिर Fe/HCl से अपचयन / Nitration, then reduction with Fe/HCl",
+        "सल्फ़ोनीकरण, फिर H₂ / Sulphonation, then H₂",
+        "ऐल्किलन, फिर ऑक्सीकरण / Alkylation, then oxidation"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: C₆H₆ → C₆H₅NO₂ → C₆H₅NH₂ ।\nEnglish: C₆H₆ → C₆H₅NO₂ → C₆H₅NH₂."
+    },
+    {
+      "id": "C12CHE-09-095",
+      "q": "ऐनिलीन से बेंज़ोइक अम्ल प्राप्त करने का क्रम है: / A sequence to obtain benzoic acid from aniline is:",
+      "options": [
+        "ब्रोमीनन → Na / Bromination → Na",
+        "डाइऐज़ोटीकरण → CuCN → जल-अपघटन / Diazotisation → CuCN → hydrolysis",
+        "कार्बिलऐमीन → जल-अपघटन / Carbylamine → hydrolysis",
+        "ऐसिलन → ऑक्सीकरण / Acylation → oxidation"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: C₆H₅NH₂ → C₆H₅N₂⁺ → C₆H₅CN → C₆H₅COOH ।\nEnglish: C₆H₅NH₂ → C₆H₅N₂⁺ → C₆H₅CN → C₆H₅COOH."
+    },
+    {
+      "id": "C12CHE-09-096",
+      "q": "ऐनिलीन को बेंज़ीन में बदलने हेतु डाइऐज़ोटीकरण के बाद प्रयुक्त अभिकर्मक है: / To convert aniline into benzene, after diazotisation one uses:",
+      "options": [
+        "CuCN",
+        "KI",
+        "H₃PO₂ अथवा CH₃CH₂OH / H₃PO₂ or CH₃CH₂OH",
+        "H₂O, Δ"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: दोनों मृदु अपचायक डाइऐज़ो समूह को H से प्रतिस्थापित करते हैं।\nEnglish: Both mild reductants replace the diazo group by H."
+    },
+    {
+      "id": "C12CHE-09-097",
+      "q": "ऐसीटैनिलाइड में –NHCOCH₃ समूह की सक्रियता –NH₂ की तुलना में: / The activating effect of –NHCOCH₃ in acetanilide compared with –NH₂ is:",
+      "options": [
+        "बराबर है / Equal",
+        "अधिक है / Higher",
+        "कम है / Lower",
+        "शून्य है (निष्क्रियक) / Zero (deactivating)"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: N का एकाकी युग्म C=O के साथ अनुनाद में भी भाग लेता है।\nEnglish: The N lone pair also resonates with C=O."
+    },
+    {
+      "id": "C12CHE-09-098",
+      "q": "p-नाइट्रोऐनिलीन बनाने हेतु ऐनिलीन से पहले बनाया जाता है: / To prepare p-nitroaniline, aniline is first converted into:",
+      "options": [
+        "बेंज़ीनडाइऐज़ोनियम क्लोराइड / Benzenediazonium chloride",
+        "फ़ेनिल आइसोसायनाइड / Phenyl isocyanide",
+        "ऐसीटैनिलाइड / Acetanilide",
+        "ऐनिलिनियम क्लोराइड / Anilinium chloride"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऐसिलन से ऑक्सीकरण व m-उत्पाद रुकते हैं; नाइट्रीकरण के बाद जल-अपघटन।\nEnglish: Acetylation prevents oxidation and m-product; hydrolyse after nitration."
+    },
+    {
+      "id": "C12CHE-09-099",
+      "q": "CH₃NH₂ का सामान्य नाम है: / The common name of CH₃NH₂ is:",
+      "options": [
+        "मेथेनैमाइड / Methanamide",
+        "मेथिलऐमीन / Methylamine",
+        "ऐमीनोएथेन / Aminoethane",
+        "डाइमेथिलऐमीन / Dimethylamine"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: IUPAC नाम मेथेनैमीन है।\nEnglish: The IUPAC name is methanamine."
+    },
+    {
+      "id": "C12CHE-09-100",
+      "q": "ऐमीन के जलीय विलयन लाल लिटमस को नीला करते हैं, क्योंकि: / Aqueous solutions of amines turn red litmus blue because:",
+      "options": [
+        "वे ऑक्सीकारक हैं / They are oxidising agents",
+        "वे जल से अभिक्रिया कर OH⁻ आयन उत्पन्न करते हैं / They react with water to produce OH⁻ ions",
+        "वे H⁺ उत्पन्न करते हैं / They produce H⁺",
+        "वे लवण हैं / They are salts"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: RNH₂ + H₂O ⇌ RNH₃⁺ + OH⁻ ।\nEnglish: RNH₂ + H₂O ⇌ RNH₃⁺ + OH⁻."
+    },
+    {
+      "id": "C12CHE-09-101",
+      "q": "बेंज़ीनडाइऐज़ोनियम क्लोराइड का रंग व अवस्था है: / Benzenediazonium chloride is a:",
+      "options": [
+        "नीली गैस / Blue gas",
+        "काला ठोस, जल में अविलेय / Black solid, insoluble in water",
+        "पीला द्रव / Yellow liquid",
+        "रंगहीन क्रिस्टलीय ठोस, जल में विलेय / Colourless crystalline solid, soluble in water"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ठोस अवस्था में यह विस्फोटक हो सकता है, अतः विलयन में प्रयोग होता है।\nEnglish: It can be explosive when dry, so it is used in solution."
+    },
+    {
+      "id": "C12CHE-09-102",
+      "q": "मेथिल ऑरेंज जैसे सूचक डाइऐज़ोनियम लवणों की किस अभिक्रिया द्वारा बनाए जाते हैं? / Methyl orange-type indicators are made by which reaction of diazonium salts?",
+      "options": [
+        "हॉफ़मान अवक्रमण / Hoffmann degradation",
+        "सैण्डमायर अभिक्रिया / Sandmeyer reaction",
+        "युग्मन अभिक्रिया / Coupling reaction",
+        "गाटरमान अभिक्रिया / Gattermann reaction"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: डाइऐज़ोटीकृत सल्फ़ैनिलिक अम्ल का N,N-डाइमेथिलऐनिलीन से युग्मन मेथिल ऑरेंज देता है।\nEnglish: Coupling diazotised sulphanilic acid with N,N-dimethylaniline gives methyl orange."
+    }
+  ]
+}

@@ -1,0 +1,1279 @@
+{
+  "chapter": 7,
+  "chapterName": "ऐल्कोहॉल, फीनॉल एवं ईथर / Alcohols, Phenols and Ethers",
+  "subject": "Chemistry",
+  "questions": [
+    {
+      "id": "C12CHE-07-001",
+      "q": "CH₃CH(OH)CH₂CH₃ का IUPAC नाम है: / The IUPAC name of CH₃CH(OH)CH₂CH₃ is:",
+      "options": [
+        "ब्यूटेन-3-ऑल / Butan-3-ol",
+        "ब्यूटेन-2-ऑल / Butan-2-ol",
+        "2-मेथिलप्रोपेन-1-ऑल / 2-Methylpropan-1-ol",
+        "ब्यूटेन-1-ऑल / Butan-1-ol"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: OH वाले कार्बन को न्यूनतम अंक 2 मिलता है। (UP Board 2026, 347 EC)\nEnglish: The carbon bearing OH gets the lowest locant 2. (UP Board 2026, 347 EC)"
+    },
+    {
+      "id": "C12CHE-07-002",
+      "q": "(CH₃)₂CH–CH(OH)–CH₃ का IUPAC नाम है: / The IUPAC name of (CH₃)₂CH–CH(OH)–CH₃ is:",
+      "options": [
+        "3-मेथिलब्यूटेन-2-ऑल / 3-Methylbutan-2-ol",
+        "पेन्टेन-2-ऑल / Pentan-2-ol",
+        "3-मेथिलब्यूटेन-1-ऑल / 3-Methylbutan-1-ol",
+        "2-मेथिलब्यूटेन-3-ऑल / 2-Methylbutan-3-ol"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: OH को न्यूनतम अंक (2) तथा मेथिल को 3 । (UP Board 2023, 347 BZ)\nEnglish: OH gets lowest locant 2 and methyl 3. (UP Board 2023, 347 BZ)"
+    },
+    {
+      "id": "C12CHE-07-003",
+      "q": "(CH₃)₃C–OH का IUPAC नाम है: / The IUPAC name of (CH₃)₃C–OH is:",
+      "options": [
+        "1,1-डाइमेथिलएथेनॉल / 1,1-Dimethylethanol",
+        "2-मेथिलप्रोपेन-1-ऑल / 2-Methylpropan-1-ol",
+        "2-मेथिलप्रोपेन-2-ऑल / 2-Methylpropan-2-ol",
+        "ब्यूटेन-2-ऑल / Butan-2-ol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: यह तृतीयक ब्यूटिल ऐल्कोहॉल है।\nEnglish: This is tert-butyl alcohol."
+    },
+    {
+      "id": "C12CHE-07-004",
+      "q": "CH₃–O–CH₂CH₃ का IUPAC नाम है: / The IUPAC name of CH₃–O–CH₂CH₃ is:",
+      "options": [
+        "एथॉक्सीमेथेन / Ethoxymethane",
+        "मेथिलएथेनॉल / Methylethanol",
+        "प्रोपेनॉल / Propanol",
+        "मेथॉक्सीएथेन / Methoxyethane"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बड़ा ऐल्किल समूह मुख्य शृंखला; छोटा ऐल्कॉक्सी प्रतिस्थापी।\nEnglish: The larger alkyl is the parent; the smaller is the alkoxy substituent."
+    },
+    {
+      "id": "C12CHE-07-005",
+      "q": "C₆H₅–O–CH₃ (ऐनिसॉल) का IUPAC नाम है: / The IUPAC name of anisole (C₆H₅–O–CH₃) is:",
+      "options": [
+        "बेन्ज़िल ऐल्कोहॉल / Benzyl alcohol",
+        "मेथिलफ़ीनॉल / Methylphenol",
+        "फ़ेनॉक्सीमेथेन / Phenoxymethane",
+        "मेथॉक्सीबेंज़ीन / Methoxybenzene"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऐनिसॉल = मेथॉक्सीबेंज़ीन।\nEnglish: Anisole = methoxybenzene."
+    },
+    {
+      "id": "C12CHE-07-006",
+      "q": "कैटेकॉल है: / Catechol is:",
+      "options": [
+        "बेंज़ीन-1,3,5-ट्राइऑल / Benzene-1,3,5-triol",
+        "बेंज़ीन-1,3-डाइऑल / Benzene-1,3-diol",
+        "बेंज़ीन-1,4-डाइऑल / Benzene-1,4-diol",
+        "बेंज़ीन-1,2-डाइऑल / Benzene-1,2-diol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: रिसॉर्सिनॉल 1,3- तथा क्विनॉल (हाइड्रोक्विनोन) 1,4-डाइऑल है।\nEnglish: Resorcinol is 1,3- and quinol (hydroquinone) is 1,4-diol."
+    },
+    {
+      "id": "C12CHE-07-007",
+      "q": "C₆H₅CH₂OH किस प्रकार का ऐल्कोहॉल है? / C₆H₅CH₂OH is what type of alcohol?",
+      "options": [
+        "वाइनिलिक ऐल्कोहॉल / Vinylic alcohol",
+        "द्वितीयक ऐल्कोहॉल / Secondary alcohol",
+        "प्राथमिक बेन्ज़िलिक ऐल्कोहॉल / Primary benzylic alcohol",
+        "फ़ीनॉल / Phenol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: OH, ऐरोमैटिक वलय से जुड़े sp³ CH₂ पर है।\nEnglish: OH is on the sp³ CH₂ attached to the aromatic ring."
+    },
+    {
+      "id": "C12CHE-07-008",
+      "q": "ग्लिसरॉल है: / Glycerol is a:",
+      "options": [
+        "डाइहाइड्रिक ऐल्कोहॉल / Dihydric alcohol",
+        "फ़ीनॉल / Phenol",
+        "मोनोहाइड्रिक ऐल्कोहॉल / Monohydric alcohol",
+        "ट्राइहाइड्रिक ऐल्कोहॉल / Trihydric alcohol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ग्लिसरॉल = प्रोपेन-1,2,3-ट्राइऑल।\nEnglish: Glycerol = propane-1,2,3-triol."
+    },
+    {
+      "id": "C12CHE-07-009",
+      "q": "ऐल्कोहॉल में C–O–H बंध कोण चतुष्फलकीय कोण (109°28′) से थोड़ा कम होता है, क्योंकि: / The C–O–H bond angle in alcohols is slightly less than tetrahedral because of:",
+      "options": [
+        "ऑक्सीजन के एकाकी युग्मों के बीच प्रतिकर्षण / Repulsion between the lone pairs on oxygen",
+        "हाइड्रोजन बंध / Hydrogen bonding",
+        "अनुनाद / Resonance",
+        "कार्बन के sp² संकरण / sp² hybridisation of carbon"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मेथेनॉल में C–O–H कोण 108.9° है।\nEnglish: In methanol the C–O–H angle is 108.9°."
+    },
+    {
+      "id": "C12CHE-07-010",
+      "q": "फ़ीनॉल में C–O बंध लंबाई, मेथेनॉल से कम होती है, क्योंकि: / The C–O bond in phenol is shorter than in methanol because:",
+      "options": [
+        "फ़ीनॉल में हाइड्रोजन बंध नहीं है / Phenol has no hydrogen bonding",
+        "अनुनाद से आंशिक द्विबंध गुण तथा sp² कार्बन / Partial double bond character by resonance and sp² carbon",
+        "मेथेनॉल में अनुनाद है / Methanol shows resonance",
+        "ऑक्सीजन का आकार घटता है / Oxygen becomes smaller"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: फ़ीनॉल में C–O = 136 pm तथा मेथेनॉल में 142 pm ।\nEnglish: C–O is 136 pm in phenol versus 142 pm in methanol."
+    },
+    {
+      "id": "C12CHE-07-011",
+      "q": "ऐल्कीन का अम्ल-उत्प्रेरित जलयोजन देता है: / Acid-catalysed hydration of alkenes gives:",
+      "options": [
+        "कार्बोक्सिलिक अम्ल / Carboxylic acids",
+        "ऐल्कोहॉल (मार्कोनीकॉफ़ योग) / Alcohols (Markovnikov addition)",
+        "ऐल्डिहाइड / Aldehydes",
+        "ईथर / Ethers"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: प्रोपीन + H₂O (H⁺) → प्रोपेन-2-ऑल ।\nEnglish: Propene + H₂O (H⁺) → propan-2-ol."
+    },
+    {
+      "id": "C12CHE-07-012",
+      "q": "हाइड्रोबोरॉनन-ऑक्सीकरण द्वारा प्रोपीन से बनता है: / Hydroboration–oxidation of propene gives:",
+      "options": [
+        "प्रोपेन-1-ऑल / Propan-1-ol",
+        "प्रोपेनैल / Propanal",
+        "प्रोपेन-2-ऑल / Propan-2-ol",
+        "प्रोपेनोन / Propanone"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: B₂H₆ फिर H₂O₂/OH⁻ से प्रति-मार्कोनीकॉफ़ उत्पाद मिलता है।\nEnglish: B₂H₆ then H₂O₂/OH⁻ gives the anti-Markovnikov product."
+    },
+    {
+      "id": "C12CHE-07-013",
+      "q": "ऐल्डिहाइड के अपचयन से बनता है: / Reduction of aldehydes gives:",
+      "options": [
+        "द्वितीयक ऐल्कोहॉल / Secondary alcohols",
+        "प्राथमिक ऐल्कोहॉल / Primary alcohols",
+        "ईथर / Ethers",
+        "तृतीयक ऐल्कोहॉल / Tertiary alcohols"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: RCHO + H₂ (Pd/NaBH₄/LiAlH₄) → RCH₂OH ।\nEnglish: RCHO + H₂ (Pd/NaBH₄/LiAlH₄) → RCH₂OH."
+    },
+    {
+      "id": "C12CHE-07-014",
+      "q": "कीटोन के अपचयन से बनता है: / Reduction of ketones gives:",
+      "options": [
+        "कार्बोक्सिलिक अम्ल / Carboxylic acids",
+        "तृतीयक ऐल्कोहॉल / Tertiary alcohols",
+        "द्वितीयक ऐल्कोहॉल / Secondary alcohols",
+        "प्राथमिक ऐल्कोहॉल / Primary alcohols"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: R₂C=O + 2[H] → R₂CHOH ।\nEnglish: R₂C=O + 2[H] → R₂CHOH."
+    },
+    {
+      "id": "C12CHE-07-015",
+      "q": "कार्बोक्सिलिक अम्लों का अपचयन करने वाला प्रबल अपचायक जो ऐल्कोहॉल देता है: / A strong reducing agent that reduces carboxylic acids to alcohols is:",
+      "options": [
+        "LiAlH₄",
+        "Zn/HCl मात्र / Only Zn/HCl",
+        "H₂O",
+        "NaBH₄"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: RCOOH + LiAlH₄ → RCH₂OH (प्राथमिक ऐल्कोहॉल)।\nEnglish: RCOOH + LiAlH₄ → RCH₂OH (primary alcohol)."
+    },
+    {
+      "id": "C12CHE-07-016",
+      "q": "फ़ॉर्मेल्डिहाइड + ग्रीन्यार अभिकर्मक, फिर जल-अपघटन से बनता है: / Formaldehyde + Grignard reagent followed by hydrolysis gives:",
+      "options": [
+        "द्वितीयक ऐल्कोहॉल / Secondary alcohol",
+        "प्राथमिक ऐल्कोहॉल / Primary alcohol",
+        "कीटोन / Ketone",
+        "तृतीयक ऐल्कोहॉल / Tertiary alcohol"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: HCHO + RMgX → RCH₂OMgX → RCH₂OH ।\nEnglish: HCHO + RMgX → RCH₂OMgX → RCH₂OH."
+    },
+    {
+      "id": "C12CHE-07-017",
+      "q": "ऐल्डिहाइड (HCHO के अतिरिक्त) + ग्रीन्यार अभिकर्मक, फिर जल-अपघटन से बनता है: / An aldehyde (other than HCHO) + Grignard reagent, then hydrolysis, gives:",
+      "options": [
+        "तृतीयक ऐल्कोहॉल / Tertiary alcohol",
+        "प्राथमिक ऐल्कोहॉल / Primary alcohol",
+        "द्वितीयक ऐल्कोहॉल / Secondary alcohol",
+        "ईथर / Ether"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: CH₃CHO + CH₃MgBr → (CH₃)₂CHOH (प्रोपेन-2-ऑल)।\nEnglish: CH₃CHO + CH₃MgBr → (CH₃)₂CHOH (propan-2-ol)."
+    },
+    {
+      "id": "C12CHE-07-018",
+      "q": "ऐसीटोन + CH₃MgBr, फिर जल-अपघटन से बनता है: / Acetone + CH₃MgBr followed by hydrolysis gives:",
+      "options": [
+        "ब्यूटेन-2-ऑल / Butan-2-ol",
+        "2-मेथिलप्रोपेन-1-ऑल / 2-Methylpropan-1-ol",
+        "2-मेथिलप्रोपेन-2-ऑल / 2-Methylpropan-2-ol",
+        "प्रोपेन-2-ऑल / Propan-2-ol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कीटोन + RMgX → तृतीयक ऐल्कोहॉल: (CH₃)₃COH ।\nEnglish: Ketone + RMgX → tertiary alcohol: (CH₃)₃COH."
+    },
+    {
+      "id": "C12CHE-07-019",
+      "q": "क्यूमीन से फ़ीनॉल बनाने में सह-उत्पाद है: / In preparation of phenol from cumene, the by-product is:",
+      "options": [
+        "बेंज़ीन / Benzene",
+        "मेथेनॉल / Methanol",
+        "ऐसीटैल्डिहाइड / Acetaldehyde",
+        "ऐसीटोन / Acetone"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: क्यूमीन → क्यूमीन हाइड्रोपरॉक्साइड → (H⁺/H₂O) फ़ीनॉल + ऐसीटोन ।\nEnglish: Cumene → cumene hydroperoxide → (H⁺/H₂O) phenol + acetone."
+    },
+    {
+      "id": "C12CHE-07-020",
+      "q": "बेंज़ीनसल्फ़ोनिक अम्ल को NaOH के साथ संगलित कर अम्लीकरण करने पर बनता है: / Fusing benzenesulphonic acid with NaOH and then acidifying gives:",
+      "options": [
+        "फ़ीनॉल / Phenol",
+        "बेन्ज़िल ऐल्कोहॉल / Benzyl alcohol",
+        "बेंज़ोइक अम्ल / Benzoic acid",
+        "बेंज़ीन / Benzene"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C₆H₅SO₃H → C₆H₅ONa (NaOH संगलन) → C₆H₅OH (H⁺)।\nEnglish: C₆H₅SO₃H → C₆H₅ONa (NaOH fusion) → C₆H₅OH (H⁺)."
+    },
+    {
+      "id": "C12CHE-07-021",
+      "q": "बेंज़ीनडाइऐज़ोनियम क्लोराइड को जल के साथ गर्म करने पर बनता है: / Warming benzenediazonium chloride with water gives:",
+      "options": [
+        "बेंज़ीन / Benzene",
+        "फ़ीनॉल / Phenol",
+        "ऐनिलीन / Aniline",
+        "क्लोरोबेंज़ीन / Chlorobenzene"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: C₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂ + HCl ।\nEnglish: C₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂ + HCl."
+    },
+    {
+      "id": "C12CHE-07-022",
+      "q": "ऐल्कोहॉलों के क्वथनांक समान द्रव्यमान वाले ऐल्केन, ईथर व हैलोऐल्केन से अधिक होते हैं, क्योंकि: / Alcohols have higher boiling points than alkanes, ethers and haloalkanes of similar mass because of:",
+      "options": [
+        "अनुनाद / Resonance",
+        "आयनिक बंध / Ionic bonding",
+        "अंतराअणुक हाइड्रोजन बंध / Intermolecular hydrogen bonding",
+        "कम आण्विक द्रव्यमान / Lower molecular mass"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: –OH समूह अणुओं के बीच H-बंध बनाकर संगुणन करता है।\nEnglish: The –OH group associates molecules through H-bonds."
+    },
+    {
+      "id": "C12CHE-07-023",
+      "q": "समावयवी ब्यूटेनॉलों में क्वथनांक का सही घटता क्रम है: / The correct decreasing order of boiling points among isomeric butanols is:",
+      "options": [
+        "ब्यूटेन-1-ऑल > ब्यूटेन-2-ऑल > 2-मेथिलप्रोपेन-2-ऑल / Butan-1-ol > butan-2-ol > 2-methylpropan-2-ol",
+        "2-मेथिलप्रोपेन-2-ऑल > ब्यूटेन-2-ऑल > ब्यूटेन-1-ऑल / 2-Methylpropan-2-ol > butan-2-ol > butan-1-ol",
+        "ब्यूटेन-2-ऑल > ब्यूटेन-1-ऑल > 2-मेथिलप्रोपेन-2-ऑल / Butan-2-ol > butan-1-ol > 2-methylpropan-2-ol",
+        "सभी समान / All equal"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: शाखन बढ़ने से पृष्ठ क्षेत्रफल व वान्डरवाल्स बल घटते हैं।\nEnglish: Branching lowers surface area and van der Waals forces."
+    },
+    {
+      "id": "C12CHE-07-024",
+      "q": "निम्न ऐल्कोहॉल जल में विलेय होते हैं, क्योंकि: / Lower alcohols are soluble in water because they:",
+      "options": [
+        "जल से अभिक्रिया करते हैं / React with water",
+        "अध्रुवीय हैं / Are non-polar",
+        "जल अणुओं के साथ हाइड्रोजन बंध बनाते हैं / Form hydrogen bonds with water molecules",
+        "आयनिक हैं / Are ionic"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऐल्किल समूह का आकार बढ़ने पर (जलविरागी भाग) विलेयता घटती है।\nEnglish: Solubility decreases as the hydrophobic alkyl part grows."
+    },
+    {
+      "id": "C12CHE-07-025",
+      "q": "ऐल्कोहॉल सोडियम धातु से अभिक्रिया कर मुक्त करते हैं: / Alcohols react with sodium metal to liberate:",
+      "options": [
+        "ऑक्सीजन / Oxygen",
+        "जल वाष्प / Water vapour",
+        "CO₂",
+        "हाइड्रोजन / Hydrogen"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 2ROH + 2Na → 2RONa + H₂ ; यह अम्लीय गुण दर्शाता है।\nEnglish: 2ROH + 2Na → 2RONa + H₂; shows acidic nature."
+    },
+    {
+      "id": "C12CHE-07-026",
+      "q": "ऐल्कोहॉलों की अम्लता का सही क्रम है: / The correct order of acidity of alcohols is:",
+      "options": [
+        "1° > 2° > 3°",
+        "3° > 2° > 1°",
+        "1° = 2° = 3°",
+        "2° > 1° > 3°"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: +I प्रभाव वाले ऐल्किल समूह O पर इलेक्ट्रॉन घनत्व बढ़ाकर O–H की ध्रुवता घटाते हैं।\nEnglish: +I alkyl groups raise electron density on O and reduce O–H polarity."
+    },
+    {
+      "id": "C12CHE-07-027",
+      "q": "फ़ीनॉल ऐल्कोहॉल से अधिक अम्लीय है, क्योंकि: / Phenol is more acidic than alcohols because:",
+      "options": [
+        "ऐल्कॉक्साइड आयन अनुनाद द्वारा स्थायी है / The alkoxide ion is resonance stabilised",
+        "फ़ीनॉक्साइड आयन अनुनाद द्वारा स्थायी होता है / The phenoxide ion is resonance stabilised",
+        "फ़ीनॉल का अणुभार कम है / Phenol has lower molar mass",
+        "फ़ीनॉल में हाइड्रोजन बंध नहीं है / Phenol has no hydrogen bonding"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: फ़ीनॉक्साइड में ऋणावेश वलय पर विस्थानीकृत होता है।\nEnglish: In phenoxide the negative charge is delocalised over the ring."
+    },
+    {
+      "id": "C12CHE-07-028",
+      "q": "निम्नलिखित में से कौन अधिक अम्लीय है? / Among the following, which is more acidic?",
+      "options": [
+        "फ़ीनॉल / Phenol",
+        "एथेनॉल / Ethanol",
+        "जल / Water",
+        "डाइमेथिल ईथर (CH₃OCH₃) / Dimethyl ether (CH₃OCH₃)"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फ़ीनॉल (pKa ≈ 10) एथेनॉल (pKa ≈ 15.9) व जल से अधिक अम्लीय है।\nEnglish: Phenol (pKa ≈ 10) is more acidic than ethanol (pKa ≈ 15.9) and water."
+    },
+    {
+      "id": "C12CHE-07-029",
+      "q": "अम्लीय सामर्थ्य का सही बढ़ता क्रम है: / The correct increasing order of acid strength is:",
+      "options": [
+        "ऐसीटिक अम्ल < फ़ीनॉल < एथेनॉल < क्लोरोऐसीटिक अम्ल / Acetic acid < phenol < ethanol < chloroacetic acid",
+        "एथेनॉल < फ़ीनॉल < ऐसीटिक अम्ल < क्लोरोऐसीटिक अम्ल / Ethanol < phenol < acetic acid < chloroacetic acid",
+        "फ़ीनॉल < एथेनॉल < क्लोरोऐसीटिक अम्ल < ऐसीटिक अम्ल / Phenol < ethanol < chloroacetic acid < acetic acid",
+        "क्लोरोऐसीटिक अम्ल < ऐसीटिक अम्ल < फ़ीनॉल < एथेनॉल / Chloroacetic acid < acetic acid < phenol < ethanol"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: कार्बोक्सिलेट आयन फ़ीनॉक्साइड से अधिक स्थायी; Cl का −I प्रभाव अम्लता बढ़ाता है। (UP Board 2025, 347 KA)\nEnglish: Carboxylate is more stable than phenoxide; Cl's −I effect increases acidity. (UP Board 2025, 347 KA)"
+    },
+    {
+      "id": "C12CHE-07-030",
+      "q": "फ़ीनॉल की अम्लता बढ़ती है जब वलय पर उपस्थित हो: / Acidity of phenol increases when the ring carries:",
+      "options": [
+        "p- स्थान पर –CH₃ समूह / A –CH₃ group at p-position",
+        "p- स्थान पर –OCH₃ समूह / A –OCH₃ group at p-position",
+        "p- स्थान पर –NH₂ समूह / A –NH₂ group at p-position",
+        "o- या p- स्थान पर –NO₂ समूह / A –NO₂ group at o- or p-position"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: इलेक्ट्रॉन आकर्षी समूह फ़ीनॉक्साइड आयन को स्थायी करते हैं।\nEnglish: Electron-withdrawing groups stabilise the phenoxide ion."
+    },
+    {
+      "id": "C12CHE-07-031",
+      "q": "निम्नलिखित में सबसे अधिक अम्लीय है: / The most acidic among the following is:",
+      "options": [
+        "4-मेथिलफ़ीनॉल / 4-Methylphenol",
+        "फ़ीनॉल / Phenol",
+        "4-नाइट्रोफ़ीनॉल / 4-Nitrophenol",
+        "2,4,6-ट्राइनाइट्रोफ़ीनॉल / 2,4,6-Trinitrophenol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: तीन –NO₂ समूहों के कारण पिक्रिक अम्ल (pKa ≈ 0.7) प्रबल अम्ल है।\nEnglish: With three –NO₂ groups, picric acid (pKa ≈ 0.7) is strongly acidic."
+    },
+    {
+      "id": "C12CHE-07-032",
+      "q": "o-क्रीसॉल (2-मेथिलफ़ीनॉल) की अम्लता फ़ीनॉल की तुलना में: / The acidity of o-cresol (2-methylphenol) compared with phenol is:",
+      "options": [
+        "अधिक है / Higher",
+        "बराबर है / Equal",
+        "कम है / Lower",
+        "अनंत है / Infinite"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: –CH₃ इलेक्ट्रॉन दाता है, जो फ़ीनॉक्साइड को अस्थायी करता है।\nEnglish: –CH₃ is electron-donating and destabilises phenoxide."
+    },
+    {
+      "id": "C12CHE-07-033",
+      "q": "फ़ीनॉल NaOH से अभिक्रिया करता है परंतु NaHCO₃ से CO₂ मुक्त नहीं करता, क्योंकि: / Phenol reacts with NaOH but does not liberate CO₂ from NaHCO₃ because:",
+      "options": [
+        "फ़ीनॉल क्षारक है / Phenol is a base",
+        "फ़ीनॉल जल में अविलेय है / Phenol is insoluble in water",
+        "फ़ीनॉल, कार्बोनिक अम्ल से प्रबल है / Phenol is stronger than carbonic acid",
+        "फ़ीनॉल, कार्बोनिक अम्ल से दुर्बल अम्ल है / Phenol is a weaker acid than carbonic acid"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कार्बोक्सिलिक अम्ल NaHCO₃ से CO₂ मुक्त करते हैं, फ़ीनॉल नहीं।\nEnglish: Carboxylic acids liberate CO₂ from NaHCO₃; phenol does not."
+    },
+    {
+      "id": "C12CHE-07-034",
+      "q": "ऐल्कोहॉल + कार्बोक्सिलिक अम्ल (सांद्र H₂SO₄) → उत्पाद है: / Alcohol + carboxylic acid (conc. H₂SO₄) gives:",
+      "options": [
+        "ऐमाइड / Amide",
+        "ऐल्डिहाइड / Aldehyde",
+        "ईथर / Ether",
+        "एस्टर / Ester"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: यह एस्टरीकरण है: RCOOH + R′OH ⇌ RCOOR′ + H₂O ।\nEnglish: This is esterification: RCOOH + R′OH ⇌ RCOOR′ + H₂O."
+    },
+    {
+      "id": "C12CHE-07-035",
+      "q": "फ़ीनॉल का ऐसीटिलन (CH₃COCl/पिरिडीन) देता है: / Acetylation of phenol (CH₃COCl/pyridine) gives:",
+      "options": [
+        "फ़ेनिल ऐसीटेट / Phenyl acetate",
+        "बेंज़ोइक अम्ल / Benzoic acid",
+        "सैलिसिलिक अम्ल / Salicylic acid",
+        "ऐसीटोफ़ीनोन / Acetophenone"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: पिरिडीन उत्पन्न HCl को उदासीन करता है।\nEnglish: Pyridine neutralises the HCl formed."
+    },
+    {
+      "id": "C12CHE-07-036",
+      "q": "सैलिसिलिक अम्ल के ऐसीटिलन से बनता है: / Acetylation of salicylic acid gives:",
+      "options": [
+        "फ़ीनॉल / Phenol",
+        "ऐस्पिरिन (ऐसीटिलसैलिसिलिक अम्ल) / Aspirin (acetylsalicylic acid)",
+        "मेथिल सैलिसिलेट / Methyl salicylate",
+        "बेंज़ोइक अम्ल / Benzoic acid"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: (CH₃CO)₂O/H⁺ से सैलिसिलिक अम्ल का OH ऐसीटिलित होता है।\nEnglish: (CH₃CO)₂O/H⁺ acetylates the OH of salicylic acid."
+    },
+    {
+      "id": "C12CHE-07-037",
+      "q": "एथेनॉल को 443 K पर सांद्र H₂SO₄ के साथ गर्म करने पर बनता है: / Heating ethanol with conc. H₂SO₄ at 443 K gives:",
+      "options": [
+        "एथीन / Ethene",
+        "डाइएथिल ईथर / Diethyl ether",
+        "ऐसीटैल्डिहाइड / Acetaldehyde",
+        "एथेन / Ethane"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: 443 K पर निर्जलीकरण से ऐल्कीन; 413 K पर ईथर बनता है।\nEnglish: At 443 K dehydration gives alkene; at 413 K ether forms."
+    },
+    {
+      "id": "C12CHE-07-038",
+      "q": "एथेनॉल के अम्ल-उत्प्रेरित निर्जलीकरण (एथीन निर्माण) की क्रियाविधि में पहला पद है: / The first step in the mechanism of acid-catalysed dehydration of ethanol is:",
+      "options": [
+        "ऐल्कोहॉल का प्रोटॉनीकरण (प्रोटोनित ऐल्कोहॉल का निर्माण) / Protonation of the alcohol (formation of protonated alcohol)",
+        "मुक्त-मूलक का निर्माण / Formation of a free radical",
+        "C=C का निर्माण / Formation of C=C",
+        "कार्बऋणायन का निर्माण / Formation of a carbanion"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: पद 1: प्रोटोनीकरण; पद 2: जल निकलकर कार्बधनायन (धीमा); पद 3: H⁺ निकलकर एथीन।\nEnglish: Step 1: protonation; step 2: loss of water to form carbocation (slow); step 3: loss of H⁺ to give ethene."
+    },
+    {
+      "id": "C12CHE-07-039",
+      "q": "ऐल्कोहॉल के अम्लीय निर्जलीकरण में दर निर्धारक पद है: / The rate-determining step in acidic dehydration of alcohols is:",
+      "options": [
+        "ऐल्कीन का जलयोजन / Hydration of alkene",
+        "प्रोटॉन का निष्कासन / Loss of proton",
+        "प्रोटोनित ऐल्कोहॉल से जल निकलकर कार्बधनायन बनना / Loss of water from protonated alcohol to form carbocation",
+        "ऐल्कोहॉल का प्रोटोनीकरण / Protonation of alcohol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कार्बधनायन निर्माण सबसे धीमा पद है।\nEnglish: Carbocation formation is the slowest step."
+    },
+    {
+      "id": "C12CHE-07-040",
+      "q": "ऐल्कोहॉलों के निर्जलीकरण की सापेक्ष सरलता का क्रम है: / The relative ease of dehydration of alcohols is:",
+      "options": [
+        "2° > 1° > 3°",
+        "3° > 2° > 1°",
+        "1° > 2° > 3°",
+        "1° = 2° = 3°"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: तृतीयक कार्बधनायन सर्वाधिक स्थायी है।\nEnglish: The tertiary carbocation is most stable."
+    },
+    {
+      "id": "C12CHE-07-041",
+      "q": "प्राथमिक ऐल्कोहॉल को PCC (पिरिडिनियम क्लोरोक्रोमेट) से ऑक्सीकृत करने पर बनता है: / Oxidation of a primary alcohol with PCC gives:",
+      "options": [
+        "ईथर / Ether",
+        "कार्बोक्सिलिक अम्ल / Carboxylic acid",
+        "ऐल्डिहाइड / Aldehyde",
+        "कीटोन / Ketone"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: PCC मृदु ऑक्सीकारक है जो ऐल्डिहाइड पर रुक जाता है।\nEnglish: PCC is mild and stops at the aldehyde stage."
+    },
+    {
+      "id": "C12CHE-07-042",
+      "q": "प्राथमिक ऐल्कोहॉल को अम्लीय KMnO₄ से ऑक्सीकृत करने पर बनता है: / Oxidation of a primary alcohol with acidified KMnO₄ gives:",
+      "options": [
+        "कीटोन / Ketone",
+        "ऐल्डिहाइड पर ही रुकता है / Stops at aldehyde",
+        "ऐल्कीन / Alkene",
+        "कार्बोक्सिलिक अम्ल / Carboxylic acid"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: प्रबल ऑक्सीकारक ऐल्डिहाइड को आगे अम्ल तक ऑक्सीकृत करते हैं।\nEnglish: Strong oxidants oxidise the aldehyde further to acid."
+    },
+    {
+      "id": "C12CHE-07-043",
+      "q": "द्वितीयक ऐल्कोहॉल के CrO₃ से ऑक्सीकरण से बनता है: / Oxidation of a secondary alcohol with CrO₃ gives:",
+      "options": [
+        "कार्बोक्सिलिक अम्ल / Carboxylic acid",
+        "तृतीयक ऐल्कोहॉल / Tertiary alcohol",
+        "ऐल्डिहाइड / Aldehyde",
+        "कीटोन / Ketone"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: R₂CHOH → R₂C=O ।\nEnglish: R₂CHOH → R₂C=O."
+    },
+    {
+      "id": "C12CHE-07-044",
+      "q": "573 K पर गर्म Cu पर प्राथमिक ऐल्कोहॉल की वाष्प प्रवाहित करने पर बनता है: / Passing vapours of a primary alcohol over heated Cu at 573 K gives:",
+      "options": [
+        "ऐल्कीन / Alkene",
+        "ऐल्डिहाइड (विहाइड्रोजनीकरण) / Aldehyde (dehydrogenation)",
+        "कीटोन / Ketone",
+        "कार्बोक्सिलिक अम्ल / Carboxylic acid"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: RCH₂OH → RCHO + H₂ (Cu, 573 K)।\nEnglish: RCH₂OH → RCHO + H₂ (Cu, 573 K)."
+    },
+    {
+      "id": "C12CHE-07-045",
+      "q": "573 K पर गर्म Cu पर तृतीयक ऐल्कोहॉल प्रवाहित करने पर बनता है: / Passing a tertiary alcohol over heated Cu at 573 K gives:",
+      "options": [
+        "ऐल्कीन (निर्जलीकरण) / Alkene (dehydration)",
+        "कीटोन / Ketone",
+        "ऐल्डिहाइड / Aldehyde",
+        "कोई अभिक्रिया नहीं / No reaction"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: तृतीयक ऐल्कोहॉल में α-H न होने से विहाइड्रोजनीकरण नहीं, निर्जलीकरण होता है: (CH₃)₃COH → (CH₃)₂C=CH₂ ।\nEnglish: Tertiary alcohols lack α-H, so they dehydrate: (CH₃)₃COH → (CH₃)₂C=CH₂."
+    },
+    {
+      "id": "C12CHE-07-046",
+      "q": "1° ऐल्कोहॉल के ऑक्सीकरण का सामान्य अनुक्रम है: / The usual oxidation sequence of a 1° alcohol is:",
+      "options": [
+        "ऐल्कोहॉल → ऐल्डिहाइड → कार्बोक्सिलिक अम्ल / Alcohol → aldehyde → carboxylic acid",
+        "ऐल्कोहॉल → कीटोन → अम्ल / Alcohol → ketone → acid",
+        "ऐल्कोहॉल → ऐल्कीन → ऐल्केन / Alcohol → alkene → alkane",
+        "ऐल्कोहॉल → ईथर → एस्टर / Alcohol → ether → ester"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: RCH₂OH → RCHO → RCOOH ।\nEnglish: RCH₂OH → RCHO → RCOOH."
+    },
+    {
+      "id": "C12CHE-07-047",
+      "q": "फ़ीनॉल में –OH समूह इलेक्ट्रॉनस्नेही प्रतिस्थापन हेतु है: / The –OH group of phenol for electrophilic substitution is:",
+      "options": [
+        "निष्क्रियक तथा o-/p- निर्देशक / Deactivating and o-/p-directing",
+        "प्रभावहीन / Without effect",
+        "प्रबल सक्रियक तथा o-/p- निर्देशक / Strongly activating and o-/p-directing",
+        "निष्क्रियक तथा m-निर्देशक / Deactivating and m-directing"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: +R प्रभाव से o- व p- स्थितियों पर इलेक्ट्रॉन घनत्व बढ़ता है।\nEnglish: +R effect increases electron density at o- and p-positions."
+    },
+    {
+      "id": "C12CHE-07-048",
+      "q": "फ़ीनॉल को तनु HNO₃ से कम ताप (298 K) पर नाइट्रीकृत करने पर बनता है: / Nitration of phenol with dilute HNO₃ at low temperature (298 K) gives:",
+      "options": [
+        "पिक्रिक अम्ल / Picric acid",
+        "m-नाइट्रोफ़ीनॉल / m-Nitrophenol",
+        "नाइट्रोबेंज़ीन / Nitrobenzene",
+        "o- तथा p-नाइट्रोफ़ीनॉल का मिश्रण / Mixture of o- and p-nitrophenol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: तनु HNO₃ से मोनोनाइट्रो उत्पाद; सांद्र HNO₃ से पिक्रिक अम्ल बनता है।\nEnglish: Dilute HNO₃ gives mononitro products; conc. HNO₃ gives picric acid."
+    },
+    {
+      "id": "C12CHE-07-049",
+      "q": "o- तथा p-नाइट्रोफ़ीनॉल को भाप आसवन द्वारा पृथक किया जाता है, क्योंकि: / o- and p-nitrophenols are separated by steam distillation because:",
+      "options": [
+        "दोनों में अंतराअणुक H-बंध हैं / Both have intermolecular H-bonding",
+        "o-नाइट्रोफ़ीनॉल का अणुभार अधिक है / o-Nitrophenol is heavier",
+        "o-नाइट्रोफ़ीनॉल में अंतःअणुक H-बंध होने से यह भाप-वाष्पशील है / o-Nitrophenol has intramolecular H-bonding and is steam volatile",
+        "p-नाइट्रोफ़ीनॉल भाप-वाष्पशील है / p-Nitrophenol is steam volatile"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: p-नाइट्रोफ़ीनॉल में अंतराअणुक H-बंध होने से यह कम वाष्पशील है।\nEnglish: p-Nitrophenol has intermolecular H-bonds and is less volatile."
+    },
+    {
+      "id": "C12CHE-07-050",
+      "q": "फ़ीनॉल को ब्रोमीन जल से अभिकृत करने पर बनता है: / Phenol treated with bromine water gives:",
+      "options": [
+        "2,4,6-ट्राइब्रोमोफ़ीनॉल का श्वेत अवक्षेप / White precipitate of 2,4,6-tribromophenol",
+        "ब्रोमोबेंज़ीन / Bromobenzene",
+        "p-ब्रोमोफ़ीनॉल मात्र / Only p-bromophenol",
+        "o-ब्रोमोफ़ीनॉल मात्र / Only o-bromophenol"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ध्रुवीय विलायक (जल) में फ़ीनॉक्साइड बनने से वलय अत्यधिक सक्रिय होता है।\nEnglish: In polar water, ionisation activates the ring strongly."
+    },
+    {
+      "id": "C12CHE-07-051",
+      "q": "CS₂ में कम ताप पर फ़ीनॉल का ब्रोमीनन मुख्यतः देता है: / Bromination of phenol in CS₂ at low temperature mainly gives:",
+      "options": [
+        "2,4,6-ट्राइब्रोमोफ़ीनॉल / 2,4,6-Tribromophenol",
+        "मोनोब्रोमोफ़ीनॉल (मुख्यतः p-) / Monobromophenols (mainly p-)",
+        "ब्रोमोबेंज़ीन / Bromobenzene",
+        "कोई अभिक्रिया नहीं / No reaction"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: कम ध्रुवीय विलायक में सक्रियता घटने से मोनोप्रतिस्थापन होता है।\nEnglish: In a less polar solvent activation is lower, giving monosubstitution."
+    },
+    {
+      "id": "C12CHE-07-052",
+      "q": "कोल्बे अभिक्रिया में सोडियम फ़ीनॉक्साइड को CO₂ तथा फिर H⁺ से अभिकृत करने पर बनता है: / In Kolbe's reaction, sodium phenoxide with CO₂ followed by H⁺ gives:",
+      "options": [
+        "फ़ेनिल ऐसीटेट / Phenyl acetate",
+        "सैलिसिलैल्डिहाइड / Salicylaldehyde",
+        "बेंज़ोइक अम्ल / Benzoic acid",
+        "सैलिसिलिक अम्ल (2-हाइड्रॉक्सीबेंज़ोइक अम्ल) / Salicylic acid (2-hydroxybenzoic acid)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: फ़ीनॉक्साइड आयन, CO₂ जैसे दुर्बल इलेक्ट्रॉनस्नेही से o-स्थान पर अभिक्रिया करता है।\nEnglish: Phenoxide ion reacts with the weak electrophile CO₂ at the o-position."
+    },
+    {
+      "id": "C12CHE-07-053",
+      "q": "राइमर-टीमान अभिक्रिया में फ़ीनॉल को CHCl₃ व NaOH से अभिकृत कर अम्लीकरण करने पर बनता है: / In Reimer–Tiemann reaction, phenol with CHCl₃ and NaOH, then acid, gives:",
+      "options": [
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "सैलिसिलैल्डिहाइड (2-हाइड्रॉक्सीबेन्ज़ैल्डिहाइड) / Salicylaldehyde (2-hydroxybenzaldehyde)",
+        "बेन्ज़ैल्डिहाइड / Benzaldehyde",
+        "सैलिसिलिक अम्ल / Salicylic acid"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मध्यवर्ती डाइक्लोरोमेथिल समूह का जल-अपघटन होकर –CHO समूह o-स्थान पर आता है।\nEnglish: The intermediate dichloromethyl group hydrolyses to –CHO at the o-position."
+    },
+    {
+      "id": "C12CHE-07-054",
+      "q": "फ़ीनॉल को ज़िंक चूर्ण के साथ गर्म करने पर बनता है: / Heating phenol with zinc dust gives:",
+      "options": [
+        "बेंज़ीन / Benzene",
+        "बाइफ़ेनिल / Biphenyl",
+        "बेंज़ोक्विनोन / Benzoquinone",
+        "साइक्लोहेक्सेनॉल / Cyclohexanol"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C₆H₅OH + Zn → C₆H₆ + ZnO ।\nEnglish: C₆H₅OH + Zn → C₆H₆ + ZnO."
+    },
+    {
+      "id": "C12CHE-07-055",
+      "q": "फ़ीनॉल का क्रोमिक अम्ल से ऑक्सीकरण देता है: / Oxidation of phenol with chromic acid gives:",
+      "options": [
+        "बेंज़ोक्विनोन / Benzoquinone",
+        "बेंज़ोइक अम्ल / Benzoic acid",
+        "बेंज़ीन / Benzene",
+        "कैटेकॉल / Catechol"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Na₂Cr₂O₇/H₂SO₄ से फ़ीनॉल p-बेंज़ोक्विनोन (संयुग्मित डाइकीटोन) में बदलता है।\nEnglish: Na₂Cr₂O₇/H₂SO₄ converts phenol into p-benzoquinone (a conjugated diketone)."
+    },
+    {
+      "id": "C12CHE-07-056",
+      "q": "फ़ीनॉल का उदासीन FeCl₃ से परीक्षण देता है: / Phenol with neutral FeCl₃ gives:",
+      "options": [
+        "पीला अवक्षेप / Yellow precipitate",
+        "कोई रंग नहीं / No colour",
+        "बैंगनी रंग / Violet colour",
+        "श्वेत अवक्षेप / White precipitate"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: फ़ीनॉल, Fe³⁺ के साथ बैंगनी संकुल बनाता है; यह फ़ीनॉलिक –OH का परीक्षण है।\nEnglish: Phenol forms a violet complex with Fe³⁺, a test for phenolic –OH."
+    },
+    {
+      "id": "C12CHE-07-057",
+      "q": "ऐल्कोहॉल तथा फ़ीनॉल में विभेद किया जा सकता है: / Alcohols and phenols can be distinguished by:",
+      "options": [
+        "उदासीन FeCl₃ विलयन से / Neutral FeCl₃ solution",
+        "जल से / Water",
+        "सोडियम धातु से / Sodium metal",
+        "सांद्र H₂SO₄ से / Conc. H₂SO₄"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फ़ीनॉल FeCl₃ के साथ बैंगनी रंग देता है, ऐल्कोहॉल नहीं।\nEnglish: Phenol gives a violet colour with FeCl₃; alcohols do not."
+    },
+    {
+      "id": "C12CHE-07-058",
+      "q": "1°, 2° तथा 3° ऐल्कोहॉलों में विभेद हेतु प्रयुक्त अभिकर्मक है: / The reagent used to distinguish 1°, 2° and 3° alcohols is:",
+      "options": [
+        "ल्यूकास अभिकर्मक (सांद्र HCl + निर्जल ZnCl₂) / Lucas reagent (conc. HCl + anhydrous ZnCl₂)",
+        "ब्रोमीन जल / Bromine water",
+        "फ़ेहलिंग विलयन / Fehling's solution",
+        "टॉलेन्स अभिकर्मक / Tollens' reagent"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: 3° तुरंत, 2° लगभग 5 मिनट में आविलता देते हैं; 1° कमरे के ताप पर नहीं देते।\nEnglish: 3° turbid at once, 2° in about 5 minutes; 1° not at room temperature."
+    },
+    {
+      "id": "C12CHE-07-059",
+      "q": "मेथेनॉल को काष्ठ स्पिरिट कहते हैं, क्योंकि: / Methanol is called wood spirit because:",
+      "options": [
+        "यह लकड़ी को घोलता है / It dissolves wood",
+        "यह लकड़ी जैसी गंध देता है / It smells like wood",
+        "यह पेड़ों में पाया जाता है / It is found in trees",
+        "यह पहले काष्ठ के भंजक आसवन से प्राप्त होता था / It was earlier obtained by destructive distillation of wood"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: अब मेथेनॉल CO + 2H₂ (ZnO–Cr₂O₃, 573–673 K, 200–300 atm) से बनता है।\nEnglish: Now methanol is made from CO + 2H₂ (ZnO–Cr₂O₃, 573–673 K, 200–300 atm)."
+    },
+    {
+      "id": "C12CHE-07-060",
+      "q": "मेथेनॉल का अल्प मात्रा में सेवन भी: / Even small intake of methanol:",
+      "options": [
+        "केवल नींद लाता है / Only induces sleep",
+        "हानिरहित है / Is harmless",
+        "स्वास्थ्यवर्धक है / Is healthy",
+        "अंधापन तथा अधिक मात्रा में मृत्यु का कारण बनता है / Causes blindness and, in larger amounts, death"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मेथेनॉल अत्यंत विषैला है।\nEnglish: Methanol is highly poisonous."
+    },
+    {
+      "id": "C12CHE-07-061",
+      "q": "एथेनॉल का व्यावसायिक उत्पादन शीरे (molasses) से किस प्रक्रिया द्वारा होता है? / Commercially ethanol is produced from molasses by:",
+      "options": [
+        "कोल्बे अभिक्रिया / Kolbe reaction",
+        "भंजक आसवन / Destructive distillation",
+        "किण्वन (यीस्ट के एन्ज़ाइम इन्वर्टेज़ व ज़ाइमेज़) / Fermentation (yeast enzymes invertase and zymase)",
+        "हाइड्रोबोरॉनन / Hydroboration"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: C₁₂H₂₂O₁₁ → C₆H₁₂O₆ + C₆H₁₂O₆ (इन्वर्टेज़); C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (ज़ाइमेज़)।\nEnglish: C₁₂H₂₂O₁₁ → glucose + fructose (invertase); C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (zymase)."
+    },
+    {
+      "id": "C12CHE-07-062",
+      "q": "विकृत ऐल्कोहॉल (denatured alcohol) बनाने हेतु एथेनॉल में मिलाया जाता है: / To make denatured alcohol, ethanol is mixed with:",
+      "options": [
+        "चीनी / Sugar",
+        "कॉपर सल्फ़ेट (रंग हेतु) तथा पिरिडीन (दुर्गंध हेतु) / Copper sulphate (colour) and pyridine (foul smell)",
+        "सोडियम क्लोराइड / Sodium chloride",
+        "जल मात्र / Only water"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: इससे औद्योगिक ऐल्कोहॉल पीने योग्य नहीं रहता।\nEnglish: This makes industrial alcohol unfit for drinking."
+    },
+    {
+      "id": "C12CHE-07-063",
+      "q": "किण्वन के दौरान वायु प्रवेश करने पर एथेनॉल ऑक्सीकृत होकर बनता है: / If air enters during fermentation, ethanol is oxidised to:",
+      "options": [
+        "मेथेनॉल / Methanol",
+        "एथेनोइक अम्ल (ऐसीटिक अम्ल) / Ethanoic acid (acetic acid)",
+        "एथीन / Ethene",
+        "ग्लूकोस / Glucose"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: इससे ऐल्कोहॉली पेयों का स्वाद खट्टा हो जाता है।\nEnglish: This makes alcoholic drinks sour."
+    },
+    {
+      "id": "C12CHE-07-064",
+      "q": "विलियमसन ईथर संश्लेषण में अभिक्रिया होती है: / In Williamson ether synthesis, the reaction is between:",
+      "options": [
+        "ऐल्किल हैलाइड तथा सोडियम ऐल्कॉक्साइड / An alkyl halide and sodium alkoxide",
+        "दो ऐल्कोहॉल / Two alcohols",
+        "ऐल्कीन तथा जल / Alkene and water",
+        "ऐल्डिहाइड तथा ऐल्कोहॉल / Aldehyde and alcohol"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: R–X + R′–O⁻Na⁺ → R–O–R′ + NaX (SN2)।\nEnglish: R–X + R′–O⁻Na⁺ → R–O–R′ + NaX (SN2)."
+    },
+    {
+      "id": "C12CHE-07-065",
+      "q": "विलियमसन संश्लेषण द्वारा tert-ब्यूटिल मेथिल ईथर बनाने हेतु उचित अभिकारक हैं: / Suitable reactants for tert-butyl methyl ether by Williamson synthesis are:",
+      "options": [
+        "(CH₃)₃CONa तथा CH₃Br / (CH₃)₃CONa and CH₃Br",
+        "(CH₃)₃CBr तथा CH₃OH / (CH₃)₃CBr and CH₃OH",
+        "(CH₃)₃CBr तथा CH₃ONa / (CH₃)₃CBr and CH₃ONa",
+        "(CH₃)₃COH तथा CH₃OH / (CH₃)₃COH and CH₃OH"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: 3° हैलाइड ऐल्कॉक्साइड से विलोपन करता है; अतः ऐल्किल हैलाइड प्राथमिक होना चाहिए।\nEnglish: A 3° halide eliminates with alkoxide; the halide must be primary."
+    },
+    {
+      "id": "C12CHE-07-066",
+      "q": "ऐल्कोहॉल के 413 K पर सांद्र H₂SO₄ के साथ गर्म करने पर बनता है: / Heating an alcohol with conc. H₂SO₄ at 413 K gives:",
+      "options": [
+        "ऐल्डिहाइड / Aldehyde",
+        "ऐल्कीन / Alkene",
+        "ईथर / Ether",
+        "ऐल्केन / Alkane"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 2C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O (413 K)।\nEnglish: 2C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O (413 K)."
+    },
+    {
+      "id": "C12CHE-07-067",
+      "q": "ऐल्कोहॉलों के निर्जलीकरण से ईथर बनाने की विधि उपयुक्त है: / Preparation of ethers by dehydration of alcohols is suitable for:",
+      "options": [
+        "असममित ईथर हेतु / Unsymmetrical ethers",
+        "फ़ीनॉल से / Phenols",
+        "प्राथमिक ऐल्कोहॉल से सममित ईथर / Symmetrical ethers from primary alcohols",
+        "तृतीयक ऐल्कोहॉल से / Tertiary alcohols"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 2° व 3° ऐल्कोहॉल मुख्यतः ऐल्कीन देते हैं।\nEnglish: 2° and 3° alcohols mainly give alkenes."
+    },
+    {
+      "id": "C12CHE-07-068",
+      "q": "ईथर का क्वथनांक समावयवी ऐल्कोहॉल से कम होता है, क्योंकि: / Ethers have lower boiling points than isomeric alcohols because:",
+      "options": [
+        "ईथर का अणुभार अधिक है / Ethers have higher molar mass",
+        "ईथर में अंतराअणुक हाइड्रोजन बंध नहीं होते / Ethers lack intermolecular hydrogen bonding",
+        "ईथर अत्यधिक ध्रुवीय हैं / Ethers are highly polar",
+        "ईथर आयनिक हैं / Ethers are ionic"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ईथर में O–H बंध नहीं होता।\nEnglish: Ethers have no O–H bond."
+    },
+    {
+      "id": "C12CHE-07-069",
+      "q": "डाइएथिल ईथर तथा ब्यूटेन-1-ऑल की जल में विलेयता लगभग समान है, क्योंकि: / Diethyl ether and butan-1-ol have similar water solubility because:",
+      "options": [
+        "दोनों जल से अभिक्रिया करते हैं / Both react with water",
+        "दोनों अध्रुवीय हैं / Both are non-polar",
+        "दोनों आयनिक हैं / Both are ionic",
+        "दोनों जल के साथ हाइड्रोजन बंध बना सकते हैं / Both can form hydrogen bonds with water"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ईथर का O, जल के H से H-बंध बनाता है।\nEnglish: The ether oxygen forms H-bonds with water's H."
+    },
+    {
+      "id": "C12CHE-07-070",
+      "q": "ईथर को आधिक्य HI के साथ गर्म करने पर बनता है: / Heating an ether with excess HI gives:",
+      "options": [
+        "ऐल्किल आयोडाइड / Alkyl iodides",
+        "ऐल्कोहॉल मात्र / Only alcohols",
+        "ऐल्कीन / Alkenes",
+        "ऐल्डिहाइड / Aldehydes"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: R–O–R + 2HI → 2RI + H₂O ।\nEnglish: R–O–R + 2HI → 2RI + H₂O."
+    },
+    {
+      "id": "C12CHE-07-071",
+      "q": "ऐनिसॉल को HI के साथ गर्म करने पर उत्पाद हैं: / Heating anisole with HI gives:",
+      "options": [
+        "आयोडोबेंज़ीन तथा मेथेनॉल / Iodobenzene and methanol",
+        "बेंज़ीन तथा मेथेनॉल / Benzene and methanol",
+        "फ़ीनॉल तथा मेथिल आयोडाइड / Phenol and methyl iodide",
+        "आयोडोबेंज़ीन तथा मेथिल आयोडाइड / Iodobenzene and methyl iodide"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: O–ऐरिल बंध में आंशिक द्विबंध गुण होने से वह नहीं टूटता; I⁻, CH₃ पर आक्रमण करता है।\nEnglish: The O–aryl bond has partial double bond character, so I⁻ attacks CH₃."
+    },
+    {
+      "id": "C12CHE-07-072",
+      "q": "(CH₃)₃C–O–CH₃ को HI के साथ गर्म करने पर बनता है: / Heating (CH₃)₃C–O–CH₃ with HI gives:",
+      "options": [
+        "मेथेन तथा ऐसीटोन / Methane and acetone",
+        "CH₃I तथा (CH₃)₃CI / CH₃I and (CH₃)₃CI",
+        "CH₃I तथा (CH₃)₃COH / CH₃I and (CH₃)₃COH",
+        "मेथेनॉल तथा (CH₃)₃C–I / Methanol and (CH₃)₃C–I"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: तृतीयक ऐल्किल ईथर SN1 पथ से विदलित होते हैं; स्थायी 3° कार्बधनायन बनता है।\nEnglish: Tertiary alkyl ethers cleave by SN1; the stable 3° carbocation forms."
+    },
+    {
+      "id": "C12CHE-07-073",
+      "q": "ईथर में ऐल्कॉक्सी समूह (–OR) बेंज़ीन वलय के लिए है: / The alkoxy group (–OR) in aryl ethers for the benzene ring is:",
+      "options": [
+        "निष्क्रियक तथा m-निर्देशक / Deactivating and m-directing",
+        "प्रभावहीन / Without effect",
+        "सक्रियक तथा o-/p- निर्देशक / Activating and o-/p-directing",
+        "निष्क्रियक तथा o-/p- निर्देशक / Deactivating and o-/p-directing"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: +R प्रभाव से वलय पर इलेक्ट्रॉन घनत्व बढ़ता है।\nEnglish: The +R effect raises electron density on the ring."
+    },
+    {
+      "id": "C12CHE-07-074",
+      "q": "ऐनिसॉल के एथेनोइक अम्ल में ब्रोमीनन से मुख्य उत्पाद है: / Bromination of anisole in ethanoic acid gives mainly:",
+      "options": [
+        "ब्रोमोबेंज़ीन / Bromobenzene",
+        "2,4,6-ट्राइब्रोमोऐनिसॉल / 2,4,6-Tribromoanisole",
+        "m-ब्रोमोऐनिसॉल / m-Bromoanisole",
+        "p-ब्रोमोऐनिसॉल / p-Bromoanisole"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: उत्प्रेरक के बिना भी अभिक्रिया होती है; p-उत्पाद ~90% ।\nEnglish: Reaction occurs even without catalyst; p-product ~90%."
+    },
+    {
+      "id": "C12CHE-07-075",
+      "q": "ऐनिसॉल का फ्रीडेल-क्राफ्ट्स ऐसीटिलन (CH₃COCl/AlCl₃) मुख्यतः देता है: / Friedel–Crafts acetylation of anisole (CH₃COCl/AlCl₃) mainly gives:",
+      "options": [
+        "3-मेथॉक्सीऐसीटोफ़ीनोन / 3-Methoxyacetophenone",
+        "4-मेथॉक्सीऐसीटोफ़ीनोन / 4-Methoxyacetophenone",
+        "ऐसीटोफ़ीनोन / Acetophenone",
+        "फ़ेनिल ऐसीटेट / Phenyl acetate"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: o- तथा p-उत्पाद बनते हैं; p- मुख्य।\nEnglish: o- and p-products form; p- is major."
+    },
+    {
+      "id": "C12CHE-07-076",
+      "q": "ऐनिसॉल के नाइट्रीकरण (सांद्र H₂SO₄ + सांद्र HNO₃) से मुख्य उत्पाद है: / Nitration of anisole (conc. H₂SO₄ + conc. HNO₃) gives mainly:",
+      "options": [
+        "4-नाइट्रोऐनिसॉल / 4-Nitroanisole",
+        "पिक्रिक अम्ल / Picric acid",
+        "नाइट्रोबेंज़ीन / Nitrobenzene",
+        "3-नाइट्रोऐनिसॉल / 3-Nitroanisole"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: –OCH₃ o-/p- निर्देशक; p-समावयव मुख्य।\nEnglish: –OCH₃ is o-/p-directing; p-isomer is major."
+    },
+    {
+      "id": "C12CHE-07-077",
+      "q": "डाइएथिल ईथर का एक उपयोग है: / One use of diethyl ether is:",
+      "options": [
+        "उर्वरक के रूप में / As a fertiliser",
+        "विलायक व पहले निश्चेतक के रूप में / As a solvent and formerly as an anaesthetic",
+        "खाद्य मिठास के रूप में / As a sweetener",
+        "प्रशीतक के रूप में मुख्यतः / Mainly as a refrigerant"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: डाइएथिल ईथर विलायक के रूप में व्यापक रूप से प्रयुक्त है।\nEnglish: Diethyl ether is widely used as a solvent."
+    },
+    {
+      "id": "C12CHE-07-078",
+      "q": "ईथर को अधिक समय तक वायु में रखने पर बनता है जो विस्फोटक होता है: / Ethers on long standing in air form explosive:",
+      "options": [
+        "ऐल्कोहॉल / Alcohols",
+        "ऐल्डिहाइड / Aldehydes",
+        "परॉक्साइड / Peroxides",
+        "एस्टर / Esters"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ईथर का स्वतः ऑक्सीकरण परॉक्साइड देता है; आसवन से पहले परीक्षण आवश्यक है।\nEnglish: Autoxidation of ethers gives peroxides; test before distillation."
+    },
+    {
+      "id": "C12CHE-07-079",
+      "q": "निम्नलिखित में से किसका क्वथनांक सर्वाधिक है? / Which has the highest boiling point?",
+      "options": [
+        "पेन्टेन / Pentane",
+        "डाइएथिल ईथर / Diethyl ether",
+        "ब्यूटेन-1-ऑल / Butan-1-ol",
+        "ब्यूटैनल / Butanal"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: समान अणुभार (~72–74) में ऐल्कोहॉल का H-बंध सर्वाधिक क्वथनांक देता है।\nEnglish: At similar molar mass (~72–74), the alcohol's H-bonding gives the highest b.p."
+    },
+    {
+      "id": "C12CHE-07-080",
+      "q": "एथेनॉल तथा डाइमेथिल ईथर किस प्रकार के समावयव हैं? / Ethanol and dimethyl ether are:",
+      "options": [
+        "प्रकाशिक समावयव / Optical isomers",
+        "शृंखला समावयव / Chain isomers",
+        "क्रियात्मक समूह समावयव / Functional group isomers",
+        "स्थिति समावयव / Position isomers"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: दोनों C₂H₆O हैं परंतु क्रियात्मक समूह (–OH तथा –O–) भिन्न हैं।\nEnglish: Both are C₂H₆O but with different functional groups (–OH and –O–)."
+    },
+    {
+      "id": "C12CHE-07-081",
+      "q": "ऐल्कोहॉल का एक नाभिकस्नेही गुण दर्शाने वाली अभिक्रिया है: / A reaction showing alcohol acting as a nucleophile is:",
+      "options": [
+        "ल्यूकास परीक्षण / Lucas test",
+        "एस्टरीकरण (ऐल्कोहॉल का कार्बोक्सिलिक अम्ल से) / Esterification with a carboxylic acid",
+        "Na से H₂ मुक्त करना / Liberating H₂ with Na",
+        "HBr से R–Br बनना / Forming R–Br with HBr"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: एस्टरीकरण में ऐल्कोहॉल का O, कार्बोनिल कार्बन पर आक्रमण करता है।\nEnglish: In esterification the alcohol oxygen attacks the carbonyl carbon."
+    },
+    {
+      "id": "C12CHE-07-082",
+      "q": "फ़ीनॉल की उपस्थिति ज्ञात करने हेतु ब्रोमीन जल परीक्षण में दिखाई देता है: / In the bromine water test for phenol, one observes:",
+      "options": [
+        "ब्रोमीन जल का रंग उड़ना तथा श्वेत अवक्षेप / Decolourisation of bromine water and a white precipitate",
+        "लाल अवक्षेप / Red precipitate",
+        "बैंगनी रंग / Violet colour",
+        "चाँदी का दर्पण / Silver mirror"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: 2,4,6-ट्राइब्रोमोफ़ीनॉल का श्वेत अवक्षेप बनता है।\nEnglish: A white precipitate of 2,4,6-tribromophenol forms."
+    },
+    {
+      "id": "C12CHE-07-083",
+      "q": "प्राथमिक ऐल्कोहॉल CH₃CH₂OH की HBr से अभिक्रिया किस क्रियाविधि से होती है? / The reaction of the primary alcohol CH₃CH₂OH with HBr proceeds by:",
+      "options": [
+        "SN2 (प्रोटोनित ऐल्कोहॉल पर Br⁻ का आक्रमण) / SN2 (Br⁻ attacks the protonated alcohol)",
+        "इलेक्ट्रॉनस्नेही योग / Electrophilic addition",
+        "SN1 (स्थायी 1° कार्बधनायन) / SN1 (stable 1° carbocation)",
+        "मुक्त-मूलक / Free radical"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: 1° कार्बधनायन अस्थायी है, अतः Br⁻ प्रोटोनित ऐल्कोहॉल पर सीधे आक्रमण करता है।\nEnglish: The 1° carbocation is unstable, so Br⁻ attacks the protonated alcohol directly."
+    },
+    {
+      "id": "C12CHE-07-084",
+      "q": "कथन: फ़ीनॉल, एथेनॉल से अधिक अम्लीय है। कारण: फ़ीनॉक्साइड आयन अनुनाद द्वारा स्थायी होता है जबकि एथॉक्साइड नहीं। / Assertion: Phenol is more acidic than ethanol. Reason: Phenoxide ion is resonance stabilised whereas ethoxide is not.",
+      "options": [
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: एथॉक्साइड में ऋणावेश O पर स्थानीकृत है तथा ऐल्किल के +I से अस्थायी।\nEnglish: In ethoxide the charge is localised on O and destabilised by +I alkyl."
+    },
+    {
+      "id": "C12CHE-07-085",
+      "q": "कथन: o-नाइट्रोफ़ीनॉल, p-नाइट्रोफ़ीनॉल से अधिक वाष्पशील है। कारण: o-नाइट्रोफ़ीनॉल में अंतःअणुक हाइड्रोजन बंध होता है। / Assertion: o-Nitrophenol is more volatile than p-nitrophenol. Reason: o-Nitrophenol has intramolecular hydrogen bonding.",
+      "options": [
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अंतःअणुक H-बंध अणुओं के संगुणन को रोकता है।\nEnglish: Intramolecular H-bonding prevents association of molecules."
+    },
+    {
+      "id": "C12CHE-07-086",
+      "q": "प्रोपेन-2-ऑल को गर्म Cu (573 K) पर प्रवाहित करने पर बनता है: / Passing propan-2-ol over heated Cu (573 K) gives:",
+      "options": [
+        "प्रोपेनोइक अम्ल / Propanoic acid",
+        "प्रोपेनोन / Propanone",
+        "प्रोपेनैल / Propanal",
+        "प्रोपीन / Propene"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: द्वितीयक ऐल्कोहॉल विहाइड्रोजनीकृत होकर कीटोन देता है।\nEnglish: A secondary alcohol is dehydrogenated to a ketone."
+    },
+    {
+      "id": "C12CHE-07-087",
+      "q": "एथिलीन ग्लाइकॉल का IUPAC नाम है: / The IUPAC name of ethylene glycol is:",
+      "options": [
+        "एथेन-1,1-डाइऑल / Ethane-1,1-diol",
+        "एथेनॉल / Ethanol",
+        "प्रोपेन-1,2-डाइऑल / Propane-1,2-diol",
+        "एथेन-1,2-डाइऑल / Ethane-1,2-diol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: HO–CH₂–CH₂–OH एक डाइहाइड्रिक ऐल्कोहॉल है।\nEnglish: HO–CH₂–CH₂–OH is a dihydric alcohol."
+    },
+    {
+      "id": "C12CHE-07-088",
+      "q": "फ़ीनॉल का pKa मान लगभग है: / The pKa of phenol is about:",
+      "options": [
+        "10.0",
+        "15.9",
+        "0.7",
+        "4.8"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फ़ीनॉल pKa ≈ 10, एथेनॉल ≈ 15.9, ऐसीटिक अम्ल ≈ 4.76, पिक्रिक अम्ल ≈ 0.7 ।\nEnglish: Phenol ≈ 10, ethanol ≈ 15.9, acetic acid ≈ 4.76, picric acid ≈ 0.7."
+    },
+    {
+      "id": "C12CHE-07-089",
+      "q": "2-मेथिलप्रोपीन के अम्लीय जलयोजन से बनता है: / Acid-catalysed hydration of 2-methylpropene gives:",
+      "options": [
+        "ब्यूटेन-2-ऑल / Butan-2-ol",
+        "ब्यूटेन-1-ऑल / Butan-1-ol",
+        "2-मेथिलप्रोपेन-1-ऑल / 2-Methylpropan-1-ol",
+        "2-मेथिलप्रोपेन-2-ऑल / 2-Methylpropan-2-ol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मार्कोनीकॉफ़ योग से स्थायी 3° कार्बधनायन होकर tert-ब्यूटिल ऐल्कोहॉल।\nEnglish: Markovnikov addition via stable 3° carbocation gives tert-butyl alcohol."
+    },
+    {
+      "id": "C12CHE-07-090",
+      "q": "फ़ीनॉल का प्रयोग होता है: / Phenol is used in making:",
+      "options": [
+        "साबुन मात्र / Only soap",
+        "ईंधन / Fuels",
+        "उर्वरक / Fertilisers",
+        "बेकेलाइट तथा पूतिरोधी / Bakelite and antiseptics"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: फ़ीनॉल-फ़ॉर्मेल्डिहाइड रेज़िन (बेकेलाइट) व कार्बोलिक अम्ल पूतिरोधी हैं।\nEnglish: Phenol–formaldehyde resin (Bakelite) and carbolic acid antiseptic."
+    },
+    {
+      "id": "C12CHE-07-091",
+      "q": "निम्न में से कौन सोडियम धातु से अभिक्रिया नहीं करता? / Which of the following does not react with sodium metal?",
+      "options": [
+        "फ़ीनॉल / Phenol",
+        "एथेनॉल / Ethanol",
+        "डाइएथिल ईथर / Diethyl ether",
+        "मेथेनॉल / Methanol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ईथर में अम्लीय H (O–H) नहीं है, अतः इसे सोडियम पर शुष्क किया जा सकता है।\nEnglish: Ether has no acidic O–H, so it can be dried over sodium."
+    },
+    {
+      "id": "C12CHE-07-092",
+      "q": "ऐल्कोहॉल में –OH समूह को अच्छा निर्गामी समूह बनाने के लिए: / To make –OH a good leaving group in alcohols, it is:",
+      "options": [
+        "ऑक्सीकृत किया जाता है / Oxidised",
+        "सोडियम से हटाया जाता है / Removed with sodium",
+        "अपचयित किया जाता है / Reduced",
+        "प्रोटोनित किया जाता है (–OH₂⁺) / Protonated (–OH₂⁺)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: OH⁻ दुर्बल निर्गामी समूह है, परंतु H₂O अच्छा निर्गामी समूह है।\nEnglish: OH⁻ is a poor leaving group, but H₂O is a good one."
+    },
+    {
+      "id": "C12CHE-07-093",
+      "q": "ऐल्डिहाइड/कीटोन का NaBH₄ द्वारा अपचयन किस प्रकार की अभिक्रिया है? / Reduction of aldehydes/ketones with NaBH₄ is a:",
+      "options": [
+        "विलोपन / Elimination",
+        "हाइड्राइड का नाभिकस्नेही योग / Nucleophilic addition of hydride",
+        "इलेक्ट्रॉनस्नेही प्रतिस्थापन / Electrophilic substitution",
+        "मुक्त-मूलक प्रतिस्थापन / Free-radical substitution"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: H⁻ कार्बोनिल कार्बन पर आक्रमण करता है, फिर प्रोटोनीकरण से ऐल्कोहॉल।\nEnglish: H⁻ attacks the carbonyl carbon; protonation gives the alcohol."
+    },
+    {
+      "id": "C12CHE-07-094",
+      "q": "कार्बोलिक अम्ल किसका सामान्य नाम है? / Carbolic acid is the common name of:",
+      "options": [
+        "ऐसीटिक अम्ल / Acetic acid",
+        "कार्बोनिक अम्ल / Carbonic acid",
+        "फ़ीनॉल / Phenol",
+        "बेंज़ोइक अम्ल / Benzoic acid"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: फ़ीनॉल को पहले कार्बोलिक अम्ल कहते थे, जो कोलतार से प्राप्त होता था।\nEnglish: Phenol was formerly called carbolic acid, obtained from coal tar."
+    },
+    {
+      "id": "C12CHE-07-095",
+      "q": "प्रोपीन से प्रोपेन-1-ऑल बनाने की सर्वोत्तम विधि है: / The best way to prepare propan-1-ol from propene is:",
+      "options": [
+        "ओज़ोनी अपघटन / Ozonolysis",
+        "HBr योग फिर KOH(aq) बिना परॉक्साइड / HBr addition then aq. KOH (without peroxide)",
+        "हाइड्रोबोरॉनन-ऑक्सीकरण / Hydroboration–oxidation",
+        "अम्लीय जलयोजन / Acid-catalysed hydration"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: हाइड्रोबोरॉनन प्रति-मार्कोनीकॉफ़ उत्पाद (1° ऐल्कोहॉल) देता है।\nEnglish: Hydroboration gives the anti-Markovnikov product (1° alcohol)."
+    },
+    {
+      "id": "C12CHE-07-096",
+      "q": "फ़ीनॉल व ऐल्कोहॉल में कौन NaOH(aq) से अभिक्रिया करता है? / Which of phenol and ethanol reacts with aqueous NaOH?",
+      "options": [
+        "केवल एथेनॉल / Only ethanol",
+        "केवल फ़ीनॉल / Only phenol",
+        "कोई नहीं / Neither",
+        "दोनों / Both"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: फ़ीनॉल पर्याप्त अम्लीय होने से सोडियम फ़ीनॉक्साइड बनाता है; एथेनॉल नहीं।\nEnglish: Phenol is acidic enough to form sodium phenoxide; ethanol is not."
+    },
+    {
+      "id": "C12CHE-07-097",
+      "q": "2-मेथिलब्यूटेन-2-ऑल के अम्लीय निर्जलीकरण से मुख्य उत्पाद है: / Acid dehydration of 2-methylbutan-2-ol gives mainly:",
+      "options": [
+        "3-मेथिलब्यूट-1-ईन / 3-Methylbut-1-ene",
+        "पेन्ट-1-ईन / Pent-1-ene",
+        "2-मेथिलब्यूट-2-ईन / 2-Methylbut-2-ene",
+        "2-मेथिलब्यूट-1-ईन / 2-Methylbut-1-ene"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ज़ैतसेव नियम: अधिक प्रतिस्थापित ऐल्कीन मुख्य उत्पाद है।\nEnglish: Saytzeff rule: the more substituted alkene is major."
+    },
+    {
+      "id": "C12CHE-07-098",
+      "q": "डाइएथिल ईथर में ऑक्सीजन परमाणु का संकरण है: / The hybridisation of oxygen in diethyl ether is:",
+      "options": [
+        "dsp²",
+        "sp",
+        "sp²",
+        "sp³"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ईथर में C–O–C कोण लगभग 111.7° है; दो एकाकी युग्म सहित sp³ ।\nEnglish: C–O–C angle ≈ 111.7°; sp³ with two lone pairs."
+    },
+    {
+      "id": "C12CHE-07-099",
+      "q": "फ़ीनॉल में –OH समूह से जुड़े कार्बन का संकरण है: / In phenol, the carbon bonded to –OH is:",
+      "options": [
+        "sp³d",
+        "sp",
+        "sp²",
+        "sp³"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: फ़ीनॉल में –OH सीधे ऐरोमैटिक वलय के sp² कार्बन से जुड़ा है।\nEnglish: In phenol, –OH is attached directly to an sp² aromatic carbon."
+    },
+    {
+      "id": "C12CHE-07-100",
+      "q": "एथेनॉल में –OH के ऑक्सीजन का संकरण है: / The oxygen of –OH in ethanol is:",
+      "options": [
+        "sp²",
+        "dsp²",
+        "sp",
+        "sp³"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दो बंध युग्म व दो एकाकी युग्म — sp³ संकरण।\nEnglish: Two bond pairs and two lone pairs — sp³."
+    },
+    {
+      "id": "C12CHE-07-101",
+      "q": "ऐल्कोहॉल की अम्लता जल की तुलना में: / The acidity of alcohols compared with water is:",
+      "options": [
+        "थोड़ी कम होती है / Slightly lower",
+        "बहुत अधिक होती है / Much higher",
+        "शून्य है / Zero",
+        "कार्बोक्सिलिक अम्लों के बराबर है / Equal to carboxylic acids"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐल्किल का +I प्रभाव O–H की ध्रुवता घटाता है; ऐल्कॉक्साइड, OH⁻ से प्रबल क्षारक है।\nEnglish: The +I effect of alkyl reduces O–H polarity; alkoxide is a stronger base than OH⁻."
+    },
+    {
+      "id": "C12CHE-07-102",
+      "q": "ऐल्कोहॉल में –OH का बंध ध्रुवीय होने से ऐल्कोहॉल व्यवहार करते हैं: / Due to polar O–H bond, alcohols behave as:",
+      "options": [
+        "केवल ऑक्सीकारक / Only oxidants",
+        "ब्रॉन्स्टेड अम्ल तथा ऑक्सीजन के एकाकी युग्म से ब्रॉन्स्टेड क्षारक दोनों / Both Brønsted acids and, via oxygen lone pairs, Brønsted bases",
+        "न अम्ल न क्षारक / Neither acid nor base",
+        "केवल क्षारक / Only bases"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ऐल्कोहॉल प्रबल अम्लों से प्रोटोनित भी हो जाते हैं।\nEnglish: Alcohols are also protonated by strong acids."
+    },
+    {
+      "id": "C12CHE-07-103",
+      "q": "3-मेथिलफ़ीनॉल का सामान्य नाम है: / The common name of 3-methylphenol is:",
+      "options": [
+        "p-क्रीसॉल / p-Cresol",
+        "o-क्रीसॉल / o-Cresol",
+        "ऐनिसॉल / Anisole",
+        "m-क्रीसॉल / m-Cresol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मेथिलफ़ीनॉल को क्रीसॉल कहते हैं; 3-स्थिति = मेटा।\nEnglish: Methylphenols are cresols; position 3 = meta."
+    },
+    {
+      "id": "C12CHE-07-104",
+      "q": "एथिल मेथिल ईथर किस प्रकार का ईथर है? / Ethyl methyl ether is a:",
+      "options": [
+        "ऐरोमैटिक ईथर / Aromatic ether",
+        "असममित (मिश्रित) ईथर / Unsymmetrical (mixed) ether",
+        "चक्रीय ईथर / Cyclic ether",
+        "सममित (सरल) ईथर / Symmetrical (simple) ether"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: O से जुड़े दोनों ऐल्किल समूह भिन्न हैं।\nEnglish: The two alkyl groups on O are different."
+    },
+    {
+      "id": "C12CHE-07-105",
+      "q": "बेन्ज़ीन का क्यूमीन (आइसोप्रोपिलबेंज़ीन) बनाने हेतु प्रोपीन से अभिक्रिया किस प्रकार की है? / Formation of cumene from benzene and propene is a:",
+      "options": [
+        "नाभिकस्नेही योग / Nucleophilic addition",
+        "फ्रीडेल-क्राफ्ट्स ऐल्किलन / Friedel–Crafts alkylation",
+        "विलोपन / Elimination",
+        "ऑक्सीकरण / Oxidation"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अम्ल उत्प्रेरक की उपस्थिति में बेंज़ीन प्रोपीन से क्यूमीन बनाता है।\nEnglish: In presence of acid catalyst benzene and propene give cumene."
+    },
+    {
+      "id": "C12CHE-07-106",
+      "q": "एथेनॉल को सांद्र H₂SO₄ से 443 K पर गर्म करने पर एथीन बनने की अभिक्रिया है: / Formation of ethene from ethanol and conc. H₂SO₄ at 443 K is:",
+      "options": [
+        "योगात्मक अभिक्रिया / Addition",
+        "β-विलोपन (निर्जलीकरण) / β-Elimination (dehydration)",
+        "नाभिकस्नेही प्रतिस्थापन / Nucleophilic substitution",
+        "ऑक्सीकरण / Oxidation"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: जल का अणु निकलकर C=C द्विबंध बनता है।\nEnglish: A water molecule is lost to form C=C."
+    }
+  ]
+}

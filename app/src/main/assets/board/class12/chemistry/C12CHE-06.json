@@ -1,0 +1,1267 @@
+{
+  "chapter": 6,
+  "chapterName": "हैलोऐल्केन तथा हैलोएरीन / Haloalkanes and Haloarenes",
+  "subject": "Chemistry",
+  "questions": [
+    {
+      "id": "C12CHE-06-001",
+      "q": "CH₃CH₂CH(Cl)CH₃ का IUPAC नाम है: / The IUPAC name of CH₃CH₂CH(Cl)CH₃ is:",
+      "options": [
+        "2-क्लोरोब्यूटेन / 2-Chlorobutane",
+        "3-क्लोरोब्यूटेन / 3-Chlorobutane",
+        "1-क्लोरोब्यूटेन / 1-Chlorobutane",
+        "2-क्लोरोप्रोपेन / 2-Chloropropane"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मुख्य शृंखला 4C; Cl को न्यूनतम अंक 2 मिलता है।\nEnglish: Parent chain 4C; Cl gets the lowest locant 2."
+    },
+    {
+      "id": "C12CHE-06-002",
+      "q": "(CH₃)₃CBr का IUPAC नाम है: / The IUPAC name of (CH₃)₃CBr is:",
+      "options": [
+        "1-ब्रोमो-2-मेथिलप्रोपेन / 1-Bromo-2-methylpropane",
+        "2-ब्रोमोब्यूटेन / 2-Bromobutane",
+        "तृतीयक ब्यूटिल ब्रोमाइड-1 / 1-tert-butyl bromide",
+        "2-ब्रोमो-2-मेथिलप्रोपेन / 2-Bromo-2-methylpropane"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: यह तृतीयक ब्यूटिल ब्रोमाइड है; IUPAC: 2-ब्रोमो-2-मेथिलप्रोपेन।\nEnglish: This is tert-butyl bromide; IUPAC: 2-bromo-2-methylpropane."
+    },
+    {
+      "id": "C12CHE-06-003",
+      "q": "CH₂=CH–CH₂–Cl का IUPAC नाम है: / The IUPAC name of CH₂=CH–CH₂–Cl is:",
+      "options": [
+        "3-क्लोरोप्रोप-1-ईन / 3-Chloroprop-1-ene",
+        "वाइनिल क्लोराइड / Vinyl chloride",
+        "2-क्लोरोप्रोपीन / 2-Chloropropene",
+        "1-क्लोरोप्रोप-2-ईन / 1-Chloroprop-2-ene"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: द्विबंध को न्यूनतम अंक; यह ऐलिल क्लोराइड है।\nEnglish: The double bond gets the lowest locant; it is allyl chloride."
+    },
+    {
+      "id": "C12CHE-06-004",
+      "q": "CH₂=CH–Cl का सामान्य नाम है: / The common name of CH₂=CH–Cl is:",
+      "options": [
+        "बेन्ज़िल क्लोराइड / Benzyl chloride",
+        "एथिलिडीन क्लोराइड / Ethylidene chloride",
+        "ऐलिल क्लोराइड / Allyl chloride",
+        "वाइनिल क्लोराइड / Vinyl chloride"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: हैलोजन sp² कार्बन (C=C) से सीधे जुड़ा है — वाइनिलिक हैलाइड।\nEnglish: Halogen is on the sp² carbon of C=C — a vinylic halide."
+    },
+    {
+      "id": "C12CHE-06-005",
+      "q": "C₆H₅CH₂Cl किस प्रकार का हैलाइड है? / C₆H₅CH₂Cl is what type of halide?",
+      "options": [
+        "ऐरिल हैलाइड / Aryl halide",
+        "वाइनिलिक हैलाइड / Vinylic halide",
+        "बेन्ज़िलिक हैलाइड / Benzylic halide",
+        "तृतीयक ऐल्किल हैलाइड / Tertiary alkyl halide"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: हैलोजन ऐरोमैटिक वलय से जुड़े sp³ कार्बन पर है।\nEnglish: Halogen is on the sp³ carbon attached to the aromatic ring."
+    },
+    {
+      "id": "C12CHE-06-006",
+      "q": "CH₃CHCl₂ को कहते हैं: / CH₃CHCl₂ is called:",
+      "options": [
+        "वाइनिल क्लोराइड / Vinyl chloride",
+        "एथिलिडीन क्लोराइड (जेम-डाइहैलाइड) / Ethylidene chloride (gem-dihalide)",
+        "मेथिलीन क्लोराइड / Methylene chloride",
+        "एथिलीन डाइक्लोराइड (विसिनल) / Ethylene dichloride (vicinal)"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: दोनों Cl एक ही कार्बन पर होने से जेम-डाइहैलाइड।\nEnglish: Both Cl on the same carbon: a geminal dihalide."
+    },
+    {
+      "id": "C12CHE-06-007",
+      "q": "ClCH₂–CH₂Cl किस प्रकार का डाइहैलाइड है? / ClCH₂–CH₂Cl is what type of dihalide?",
+      "options": [
+        "ऐरिल डाइहैलाइड / Aryl dihalide",
+        "जेमिनल डाइहैलाइड / Geminal dihalide",
+        "विसिनल डाइहैलाइड / Vicinal dihalide",
+        "ऐलिलिक हैलाइड / Allylic halide"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Cl परमाणु सन्निकट कार्बनों पर हैं (1,2-डाइक्लोरोएथेन)।\nEnglish: Cl atoms are on adjacent carbons (1,2-dichloroethane)."
+    },
+    {
+      "id": "C12CHE-06-008",
+      "q": "C–X बंध ध्रुवीय होता है, क्योंकि: / The C–X bond is polar because:",
+      "options": [
+        "कार्बन, हैलोजन से अधिक विद्युत-ऋणात्मक है / Carbon is more electronegative than halogen",
+        "दोनों की विद्युत-ऋणात्मकता समान है / Both have equal electronegativity",
+        "बंध आयनिक है / The bond is ionic",
+        "हैलोजन, कार्बन से अधिक विद्युत-ऋणात्मक है / Halogen is more electronegative than carbon"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कार्बन पर आंशिक धनावेश (δ+) तथा हैलोजन पर आंशिक ऋणावेश (δ−) होता है।\nEnglish: Carbon bears δ+ and halogen δ−."
+    },
+    {
+      "id": "C12CHE-06-009",
+      "q": "C–X बंध की लंबाई का सही क्रम है: / The correct order of C–X bond length is:",
+      "options": [
+        "C–Br < C–I < C–Cl < C–F",
+        "C–I < C–Br < C–Cl < C–F",
+        "C–Cl < C–F < C–Br < C–I",
+        "C–F < C–Cl < C–Br < C–I"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: हैलोजन का आकार बढ़ने से बंध लंबाई बढ़ती है।\nEnglish: Bond length increases with halogen size."
+    },
+    {
+      "id": "C12CHE-06-010",
+      "q": "C–X बंध वियोजन एन्थैल्पी का सही क्रम है: / The correct order of C–X bond dissociation enthalpy is:",
+      "options": [
+        "C–F > C–Cl > C–Br > C–I",
+        "C–Cl > C–F > C–I > C–Br",
+        "सभी समान / All equal",
+        "C–I > C–Br > C–Cl > C–F"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: लंबे बंध दुर्बल होते हैं, अतः C–I सबसे आसानी से टूटता है।\nEnglish: Longer bonds are weaker, so C–I breaks most easily."
+    },
+    {
+      "id": "C12CHE-06-011",
+      "q": "ऐल्कोहॉल से ऐल्किल क्लोराइड बनाने की सर्वोत्तम विधि है, अभिकर्मक: / The best reagent to convert an alcohol into an alkyl chloride is:",
+      "options": [
+        "Cl₂/hv",
+        "SOCl₂ (थायोनिल क्लोराइड) / SOCl₂ (thionyl chloride)",
+        "NaCl का जलीय विलयन / Aqueous NaCl solution",
+        "KCl ठोस / Solid KCl"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ROH + SOCl₂ → RCl + SO₂↑ + HCl↑; सह-उत्पाद गैसें हैं, अतः शुद्ध उत्पाद।\nEnglish: ROH + SOCl₂ → RCl + SO₂↑ + HCl↑; by-products are gases, giving pure product."
+    },
+    {
+      "id": "C12CHE-06-012",
+      "q": "ल्यूकास अभिकर्मक (सांद्र HCl + निर्जल ZnCl₂) से सबसे तीव्र अभिक्रिया करता है: / Lucas reagent (conc. HCl + anhydrous ZnCl₂) reacts fastest with:",
+      "options": [
+        "द्वितीयक ऐल्कोहॉल / Secondary alcohol",
+        "प्राथमिक ऐल्कोहॉल / Primary alcohol",
+        "तृतीयक ऐल्कोहॉल / Tertiary alcohol",
+        "मेथेनॉल / Methanol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 3° कार्बधनायन सबसे स्थायी है, अतः तुरंत आविलता आती है।\nEnglish: The 3° carbocation is most stable, so turbidity appears immediately."
+    },
+    {
+      "id": "C12CHE-06-013",
+      "q": "ऐल्कोहॉल व HX की अभिक्रियाशीलता का सही क्रम है: / The correct order of reactivity of HX with alcohols is:",
+      "options": [
+        "HCl > HBr > HI",
+        "HCl > HI > HBr",
+        "HI > HBr > HCl",
+        "HBr > HI > HCl"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: H–X बंध प्रबलता घटने से HI सर्वाधिक क्रियाशील है।\nEnglish: H–X bond strength decreases, so HI is most reactive."
+    },
+    {
+      "id": "C12CHE-06-014",
+      "q": "प्रोपीन में HBr के योग (मार्कोनीकॉफ़ नियम) से मुख्य उत्पाद है: / Addition of HBr to propene (Markovnikov's rule) gives mainly:",
+      "options": [
+        "2-ब्रोमोप्रोपेन / 2-Bromopropane",
+        "1-ब्रोमोप्रोपेन / 1-Bromopropane",
+        "1,2-डाइब्रोमोप्रोपेन / 1,2-Dibromopropane",
+        "प्रोपेन / Propane"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऋणात्मक भाग (Br) कम H वाले कार्बन पर जुड़ता है (अधिक स्थायी 2° कार्बधनायन)।\nEnglish: The negative part (Br) adds to the carbon with fewer H (more stable 2° carbocation)."
+    },
+    {
+      "id": "C12CHE-06-015",
+      "q": "परॉक्साइड की उपस्थिति में ब्यूट-1-ईन पर HBr के योग से प्राप्त उत्पाद है: / The product of addition of HBr to but-1-ene in presence of peroxide is:",
+      "options": [
+        "2-ब्रोमो-2-मेथिलप्रोपेन / 2-Bromo-2-methylpropane",
+        "1,2-डाइब्रोमोब्यूटेन / 1,2-Dibromobutane",
+        "1-ब्रोमोब्यूटेन / 1-Bromobutane",
+        "2-ब्रोमोब्यूटेन / 2-Bromobutane"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: परॉक्साइड प्रभाव (खराश प्रभाव) से प्रति-मार्कोनीकॉफ़ योग होता है। (UP Board 2026, 347 EC)\nEnglish: Peroxide (Kharasch) effect gives anti-Markovnikov addition. (UP Board 2026, 347 EC)"
+    },
+    {
+      "id": "C12CHE-06-016",
+      "q": "परॉक्साइड प्रभाव (प्रति-मार्कोनीकॉफ़ योग) केवल किसके साथ देखा जाता है? / The peroxide effect (anti-Markovnikov addition) is observed only with:",
+      "options": [
+        "HCl",
+        "HBr",
+        "HF",
+        "HI"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: केवल HBr के साथ मुक्त-मूलक योग ऊर्जात्मक रूप से अनुकूल होता है।\nEnglish: Only with HBr is the free-radical addition energetically favourable."
+    },
+    {
+      "id": "C12CHE-06-017",
+      "q": "फ़िंकेल्स्टाइन अभिक्रिया में ऐल्किल क्लोराइड/ब्रोमाइड को ऐसीटोन में अभिकृत किया जाता है: / In the Finkelstein reaction, alkyl chloride/bromide is treated in acetone with:",
+      "options": [
+        "NaF",
+        "NaCl",
+        "AgF",
+        "NaI"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: R–Cl + NaI → R–I + NaCl↓; NaCl ऐसीटोन में अविलेय होने से अभिक्रिया आगे बढ़ती है। (UP Board 2024, 347 GC)\nEnglish: R–Cl + NaI → R–I + NaCl↓; NaCl is insoluble in acetone, driving the reaction. (UP Board 2024, 347 GC)"
+    },
+    {
+      "id": "C12CHE-06-018",
+      "q": "स्वार्ट्स अभिक्रिया द्वारा बनाए जाते हैं: / The Swarts reaction is used to prepare:",
+      "options": [
+        "ऐल्केन / Alkanes",
+        "ऐरिल क्लोराइड / Aryl chlorides",
+        "ऐल्किल आयोडाइड / Alkyl iodides",
+        "ऐल्किल फ्लोराइड / Alkyl fluorides"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: R–Cl/Br को AgF, Hg₂F₂, CoF₂ या SbF₃ के साथ गर्म करने पर R–F बनता है।\nEnglish: Heating R–Cl/Br with AgF, Hg₂F₂, CoF₂ or SbF₃ gives R–F."
+    },
+    {
+      "id": "C12CHE-06-019",
+      "q": "बेंज़ीन का Fe की उपस्थिति में Cl₂ से अभिक्रिया द्वारा क्लोरोबेंज़ीन बनना है: / Formation of chlorobenzene from benzene with Cl₂ in presence of Fe is:",
+      "options": [
+        "विलोपन / Elimination",
+        "नाभिकस्नेही प्रतिस्थापन / Nucleophilic substitution",
+        "मुक्त-मूलक योग / Free-radical addition",
+        "इलेक्ट्रॉनस्नेही प्रतिस्थापन / Electrophilic substitution"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: FeCl₃ लुईस अम्ल Cl⁺ इलेक्ट्रॉनस्नेही उत्पन्न करता है।\nEnglish: FeCl₃ Lewis acid generates the Cl⁺ electrophile."
+    },
+    {
+      "id": "C12CHE-06-020",
+      "q": "सैण्डमायर अभिक्रिया में बेंज़ीनडाइऐज़ोनियम क्लोराइड को Cu₂Cl₂/HCl से अभिकृत करने पर बनता है: / In the Sandmeyer reaction, benzenediazonium chloride with Cu₂Cl₂/HCl gives:",
+      "options": [
+        "फ़ीनॉल / Phenol",
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "बेंज़ीन / Benzene",
+        "ऐनिलीन / Aniline"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: C₆H₅N₂⁺Cl⁻ + Cu₂Cl₂ → C₆H₅Cl + N₂ ।\nEnglish: C₆H₅N₂⁺Cl⁻ + Cu₂Cl₂ → C₆H₅Cl + N₂."
+    },
+    {
+      "id": "C12CHE-06-021",
+      "q": "गाटरमान अभिक्रिया में डाइऐज़ोनियम लवण से हैलोऐरीन बनाने हेतु प्रयुक्त होता है: / In Gattermann reaction, haloarene is prepared from diazonium salt using:",
+      "options": [
+        "KI",
+        "Cu चूर्ण तथा HX / Copper powder and HX",
+        "H₃PO₂",
+        "Cu₂X₂/HX"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: गाटरमान अभिक्रिया में Cu चूर्ण/HX तथा सैण्डमायर में Cu₂X₂/HX प्रयुक्त होता है।\nEnglish: Gattermann uses Cu powder/HX; Sandmeyer uses Cu₂X₂/HX."
+    },
+    {
+      "id": "C12CHE-06-022",
+      "q": "डाइऐज़ोनियम लवण से आयोडोबेंज़ीन बनाने हेतु अभिकर्मक है: / Iodobenzene is prepared from diazonium salt using:",
+      "options": [
+        "I₂/Fe",
+        "Cu₂I₂",
+        "KI",
+        "HI/लाल P / HI/red P"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: C₆H₅N₂⁺Cl⁻ + KI → C₆H₅I + KCl + N₂ ।\nEnglish: C₆H₅N₂⁺Cl⁻ + KI → C₆H₅I + KCl + N₂."
+    },
+    {
+      "id": "C12CHE-06-023",
+      "q": "ऐल्किल हैलाइडों के क्वथनांक का सही क्रम है: / The correct order of boiling points of alkyl halides is:",
+      "options": [
+        "RCl > RF > RI > RBr",
+        "RI > RBr > RCl > RF",
+        "RBr > RI > RCl > RF",
+        "RF > RCl > RBr > RI"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: आकार व द्रव्यमान बढ़ने से वान्डरवाल्स बल बढ़ते हैं।\nEnglish: Larger size and mass increase van der Waals forces."
+    },
+    {
+      "id": "C12CHE-06-024",
+      "q": "समावयवी ब्यूटिल ब्रोमाइडों में न्यूनतम क्वथनांक होता है: / Among isomeric butyl bromides, the lowest boiling point is of:",
+      "options": [
+        "सभी समान / All are equal",
+        "1-ब्रोमोब्यूटेन / 1-Bromobutane",
+        "2-ब्रोमो-2-मेथिलप्रोपेन / 2-Bromo-2-methylpropane",
+        "2-ब्रोमोब्यूटेन / 2-Bromobutane"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: शाखन बढ़ने से पृष्ठ क्षेत्रफल घटता है और क्वथनांक घटता है।\nEnglish: More branching reduces surface area and boiling point."
+    },
+    {
+      "id": "C12CHE-06-025",
+      "q": "p-डाइक्लोरोबेंज़ीन का गलनांक o- तथा m- समावयवों से अधिक होता है, क्योंकि: / p-Dichlorobenzene has a higher melting point than o- and m-isomers because:",
+      "options": [
+        "इसमें हाइड्रोजन बंध हैं / It has hydrogen bonds",
+        "इसका द्विध्रुव आघूर्ण अधिकतम है / Its dipole moment is maximum",
+        "इसका आण्विक द्रव्यमान अधिक है / Its molecular mass is higher",
+        "सममिति के कारण यह क्रिस्टल जालक में बेहतर संकुलित होता है / Its symmetry allows better packing in the crystal lattice"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: समावयवों का आण्विक द्रव्यमान समान है; p-समावयव की सममिति उच्च गलनांक देती है।\nEnglish: Isomers have the same mass; p-isomer's symmetry gives higher m.p."
+    },
+    {
+      "id": "C12CHE-06-026",
+      "q": "हैलोऐल्केन जल में अल्प विलेय होते हैं, क्योंकि: / Haloalkanes are only slightly soluble in water because:",
+      "options": [
+        "वे जल के साथ हाइड्रोजन बंध नहीं बना पाते / They cannot form hydrogen bonds with water",
+        "वे जल से अधिक ध्रुवीय हैं / They are more polar than water",
+        "वे आयनिक हैं / They are ionic",
+        "वे जल से अभिक्रिया कर लेते हैं / They react with water instantly"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जल के H-बंध तोड़ने हेतु आवश्यक ऊर्जा नए आकर्षण से नहीं मिलती।\nEnglish: Energy to break water's H-bonds is not regained by new attractions."
+    },
+    {
+      "id": "C12CHE-06-027",
+      "q": "SN2 अभिक्रिया की दर निर्भर करती है: / The rate of an SN2 reaction depends on:",
+      "options": [
+        "केवल नाभिकस्नेही पर / Only the nucleophile",
+        "केवल ऐल्किल हैलाइड पर / Only the alkyl halide",
+        "ऐल्किल हैलाइड तथा नाभिकस्नेही दोनों की सांद्रता पर / Concentrations of both alkyl halide and nucleophile",
+        "किसी सांद्रता पर नहीं / No concentration"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: दर = k[RX][Nu⁻]; द्वि-अणुक, द्वितीय कोटि।\nEnglish: Rate = k[RX][Nu⁻]; bimolecular, second order."
+    },
+    {
+      "id": "C12CHE-06-028",
+      "q": "SN2 अभिक्रिया में प्रकाशिक रूप से सक्रिय हैलाइड से उत्पाद में होता है: / In an SN2 reaction of an optically active halide, the product shows:",
+      "options": [
+        "विन्यास का प्रतिलोमन (वाल्डेन प्रतिलोमन) / Inversion of configuration (Walden inversion)",
+        "विन्यास का धारण / Retention of configuration",
+        "रेसिमीकरण / Racemisation",
+        "प्रकाशिक सक्रियता का लोप बिना परिवर्तन के / No change at all"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: नाभिकस्नेही पीछे की ओर से आक्रमण करता है, अतः प्रतिलोमन होता है।\nEnglish: The nucleophile attacks from the back side, causing inversion."
+    },
+    {
+      "id": "C12CHE-06-029",
+      "q": "SN2 अभिक्रियाशीलता का सही क्रम है: / The correct order of SN2 reactivity is:",
+      "options": [
+        "2° > 1° > 3° > CH₃X",
+        "1° > 3° > CH₃X > 2°",
+        "3° > 2° > 1° > CH₃X",
+        "CH₃X > 1° > 2° > 3°"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: त्रिविम बाधा बढ़ने से पीछे से आक्रमण कठिन होता है।\nEnglish: Increasing steric hindrance makes backside attack harder."
+    },
+    {
+      "id": "C12CHE-06-030",
+      "q": "SN1 अभिक्रिया का दर निर्धारक पद है: / The rate-determining step of an SN1 reaction is:",
+      "options": [
+        "प्रोटॉन का निष्कासन / Loss of a proton",
+        "कार्बधनायन का निर्माण / Formation of the carbocation",
+        "उत्पाद का पृथक्करण / Separation of product",
+        "नाभिकस्नेही का आक्रमण / Attack of the nucleophile"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: धीमे पद में C–X बंध टूटकर कार्बधनायन बनता है; दर = k[RX]।\nEnglish: In the slow step C–X breaks to form a carbocation; rate = k[RX]."
+    },
+    {
+      "id": "C12CHE-06-031",
+      "q": "SN1 अभिक्रियाशीलता का सही क्रम है: / The correct order of SN1 reactivity is:",
+      "options": [
+        "2° > 3° > 1° > CH₃X",
+        "CH₃X > 1° > 2° > 3°",
+        "3° > 2° > 1° > CH₃X",
+        "1° > 2° > 3° > CH₃X"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कार्बधनायन स्थायित्व 3° > 2° > 1° > CH₃⁺ ।\nEnglish: Carbocation stability 3° > 2° > 1° > CH₃⁺."
+    },
+    {
+      "id": "C12CHE-06-032",
+      "q": "SN1 अभिक्रिया में प्रकाशिक रूप से सक्रिय हैलाइड से प्राप्त होता है: / SN1 reaction of an optically active halide gives:",
+      "options": [
+        "पूर्ण प्रतिलोमन / Complete inversion",
+        "रेसिमिक मिश्रण (मुख्यतः) / A racemic mixture (mainly)",
+        "पूर्ण धारण / Complete retention",
+        "कोई उत्पाद नहीं / No product"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: समतलीय कार्बधनायन पर दोनों ओर से आक्रमण होता है।\nEnglish: The planar carbocation is attacked from both faces."
+    },
+    {
+      "id": "C12CHE-06-033",
+      "q": "SN1 क्रियाविधि के प्रति अभिक्रियाशीलता का सही बढ़ता क्रम है (B = 1-ब्रोमोप्रोपेन, C = 2-ब्रोमोप्रोपेन, D = 2-ब्रोमो-2-मेथिलप्रोपेन): / The correct increasing order of reactivity towards SN1 (B = 1-bromopropane, C = 2-bromopropane, D = 2-bromo-2-methylpropane) is:",
+      "options": [
+        "C < B < D",
+        "B < D < C",
+        "D < C < B",
+        "B < C < D"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कार्बधनायन स्थायित्व: 1° (B) < 2° (C) < 3° (D)। (UP Board 2026, 347 EA)\nEnglish: Carbocation stability: 1° (B) < 2° (C) < 3° (D). (UP Board 2026, 347 EA)"
+    },
+    {
+      "id": "C12CHE-06-034",
+      "q": "बेन्ज़िलिक तथा ऐलिलिक हैलाइड SN1 अभिक्रिया में अधिक क्रियाशील होते हैं, क्योंकि: / Benzylic and allylic halides are highly reactive in SN1 because:",
+      "options": [
+        "वे ध्रुवीय नहीं हैं / They are non-polar",
+        "उनके कार्बधनायन अनुनाद द्वारा स्थायी होते हैं / Their carbocations are resonance stabilised",
+        "उनमें C–X बंध अत्यधिक प्रबल है / Their C–X bond is very strong",
+        "उनमें त्रिविम बाधा अधिक है / They are highly hindered"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: बेन्ज़िल व ऐलिल कार्बधनायन पर धनावेश अनुनाद से विस्थानीकृत होता है।\nEnglish: Benzyl and allyl carbocations delocalise the positive charge by resonance."
+    },
+    {
+      "id": "C12CHE-06-035",
+      "q": "ध्रुवीय प्रोटिक विलायक (जैसे जल, ऐल्कोहॉल) किस क्रियाविधि का पक्ष लेते हैं? / Polar protic solvents (e.g. water, alcohol) favour which mechanism?",
+      "options": [
+        "E2 केवल / Only E2",
+        "SN2",
+        "SN1",
+        "मुक्त-मूलक / Free radical"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ध्रुवीय प्रोटिक विलायक कार्बधनायन व निर्गामी समूह का विलायकन कर SN1 को बढ़ाते हैं।\nEnglish: Polar protic solvents solvate carbocation and leaving group, favouring SN1."
+    },
+    {
+      "id": "C12CHE-06-036",
+      "q": "ऐल्किल हैलाइड को जलीय KOH के साथ गर्म करने पर बनता है: / Heating an alkyl halide with aqueous KOH gives:",
+      "options": [
+        "ऐल्कोहॉल / An alcohol",
+        "ऐल्कीन / An alkene",
+        "ऐल्केन / An alkane",
+        "ईथर / An ether"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: R–X + KOH(aq) → R–OH + KX (नाभिकस्नेही प्रतिस्थापन)।\nEnglish: R–X + KOH(aq) → R–OH + KX (nucleophilic substitution)."
+    },
+    {
+      "id": "C12CHE-06-037",
+      "q": "ऐल्किल हैलाइड को ऐल्कोहॉली KOH के साथ गर्म करने पर मुख्यतः बनता है: / Heating an alkyl halide with alcoholic KOH mainly gives:",
+      "options": [
+        "ऐल्कीन (β-विलोपन) / An alkene (β-elimination)",
+        "ईथर / An ether",
+        "ऐल्डिहाइड / An aldehyde",
+        "ऐल्कोहॉल / An alcohol"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐल्कोहॉली KOH से RO⁻ प्रबल क्षारक के रूप में β-H निकालता है (विहाइड्रोहैलोजनीकरण)।\nEnglish: In alcoholic KOH, RO⁻ acts as a strong base removing β-H (dehydrohalogenation)."
+    },
+    {
+      "id": "C12CHE-06-038",
+      "q": "2-ब्रोमोब्यूटेन के ऐल्कोहॉली KOH से विलोपन पर मुख्य उत्पाद है (ज़ैतसेव नियम): / The major product of elimination of 2-bromobutane with alcoholic KOH (Saytzeff rule) is:",
+      "options": [
+        "ब्यूट-1-ईन / But-1-ene",
+        "ब्यूट-2-ईन / But-2-ene",
+        "ब्यूटेन / Butane",
+        "ब्यूटेन-2-ऑल / Butan-2-ol"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अधिक प्रतिस्थापित ऐल्कीन अधिक स्थायी होने से मुख्य उत्पाद है (लगभग 81%)।\nEnglish: The more substituted alkene is more stable and forms mainly (~81%)."
+    },
+    {
+      "id": "C12CHE-06-039",
+      "q": "ऐल्किल हैलाइड KCN से अभिक्रिया कर मुख्यतः बनाता है: / Alkyl halides react with KCN to give mainly:",
+      "options": [
+        "ऐल्कोहॉल / Alcohol",
+        "ऐल्किल आइसोसायनाइड / Alkyl isocyanide",
+        "ऐल्किल सायनाइड (नाइट्राइल) / Alkyl cyanide (nitrile)",
+        "ऐमीन / Amine"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: KCN आयनिक है; C द्वारा आक्रमण होकर R–CN बनता है (C–C बंध अधिक स्थायी)।\nEnglish: KCN is ionic; attack through C gives R–CN (C–C bond is more stable)."
+    },
+    {
+      "id": "C12CHE-06-040",
+      "q": "ऐल्किल हैलाइड AgCN से अभिक्रिया कर मुख्यतः बनाता है: / Alkyl halides react with AgCN to give mainly:",
+      "options": [
+        "ऐल्किल आइसोसायनाइड / Alkyl isocyanide",
+        "ऐल्किल सायनाइड / Alkyl cyanide",
+        "ऐल्कीन / Alkene",
+        "ऐल्कोहॉल / Alcohol"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: AgCN सहसंयोजी है; केवल N का एकाकी युग्म उपलब्ध होने से R–NC बनता है।\nEnglish: AgCN is covalent; only N's lone pair is free, giving R–NC."
+    },
+    {
+      "id": "C12CHE-06-041",
+      "q": "ऐल्किल हैलाइड AgNO₂ से अभिक्रिया कर मुख्यतः बनाता है: / Alkyl halides react with AgNO₂ to give mainly:",
+      "options": [
+        "ऐमीन / Amine",
+        "ऐल्कोहॉल / Alcohol",
+        "ऐल्किल नाइट्राइट / Alkyl nitrite",
+        "नाइट्रोऐल्केन / Nitroalkane"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: AgNO₂ से N द्वारा आक्रमण होकर R–NO₂ बनता है; KNO₂ से R–O–N=O ।\nEnglish: With AgNO₂ attack via N gives R–NO₂; KNO₂ gives R–O–N=O."
+    },
+    {
+      "id": "C12CHE-06-042",
+      "q": "ऐल्किल हैलाइड सोडियम ऐल्कॉक्साइड से अभिक्रिया कर बनाता है (विलियमसन संश्लेषण): / An alkyl halide with sodium alkoxide gives (Williamson synthesis):",
+      "options": [
+        "ऐल्कोहॉल / An alcohol",
+        "एस्टर / An ester",
+        "ईथर / An ether",
+        "कीटोन / A ketone"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: R–X + R′ONa → R–O–R′ + NaX ।\nEnglish: R–X + R′ONa → R–O–R′ + NaX."
+    },
+    {
+      "id": "C12CHE-06-043",
+      "q": "ग्रीन्यार अभिकर्मक का सामान्य सूत्र है: / The general formula of Grignard reagent is:",
+      "options": [
+        "RMg",
+        "RMgX",
+        "R₂Mg₂X",
+        "MgX₂R"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: शुष्क ईथर में R–X + Mg → RMgX ।\nEnglish: In dry ether R–X + Mg → RMgX."
+    },
+    {
+      "id": "C12CHE-06-044",
+      "q": "ग्रीन्यार अभिकर्मक जल से अभिक्रिया कर बनाता है: / Grignard reagent reacts with water to form:",
+      "options": [
+        "ऐल्डिहाइड / Aldehyde",
+        "ऐल्कीन / Alkene",
+        "ऐल्केन / Alkane",
+        "ऐल्कोहॉल / Alcohol"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: RMgX + H₂O → RH + Mg(OH)X । (UP Board 2024, 347 GB)\nEnglish: RMgX + H₂O → RH + Mg(OH)X. (UP Board 2024, 347 GB)"
+    },
+    {
+      "id": "C12CHE-06-045",
+      "q": "ग्रीन्यार अभिकर्मक बनाते समय शुष्क (निर्जल) ईथर का प्रयोग किया जाता है, क्योंकि: / Dry ether is used in preparing Grignard reagent because:",
+      "options": [
+        "ईथर Mg से अभिक्रिया करता है / Ether reacts with Mg",
+        "जल उत्प्रेरक है / Water is a catalyst",
+        "जल ग्रीन्यार अभिकर्मक को स्थायी करता है / Water stabilises the reagent",
+        "ग्रीन्यार अभिकर्मक जल से तुरंत अभिक्रिया कर ऐल्केन देता है / Grignard reagent reacts with moisture to give alkane"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: नमी की थोड़ी मात्रा भी RMgX को नष्ट कर देती है।\nEnglish: Even traces of moisture destroy RMgX."
+    },
+    {
+      "id": "C12CHE-06-046",
+      "q": "वुर्ट्ज़ अभिक्रिया में ऐल्किल हैलाइड को शुष्क ईथर में सोडियम के साथ गर्म करने पर बनता है: / In Wurtz reaction, heating an alkyl halide with sodium in dry ether gives:",
+      "options": [
+        "ईथर / Ether",
+        "ऐल्कोहॉल / Alcohol",
+        "ऐल्कीन / Alkene",
+        "उच्चतर ऐल्केन (R–R) / Higher alkane (R–R)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 2RX + 2Na → R–R + 2NaX ।\nEnglish: 2RX + 2Na → R–R + 2NaX."
+    },
+    {
+      "id": "C12CHE-06-047",
+      "q": "वुर्ट्ज़-फ़िटिग अभिक्रिया में बनता है: / In Wurtz–Fittig reaction, the product is:",
+      "options": [
+        "ऐल्किलबेंज़ीन / Alkylbenzene",
+        "फ़ीनॉल / Phenol",
+        "ऐल्केन / Alkane",
+        "बाइफ़ेनिल / Biphenyl"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C₆H₅X + RX + 2Na → C₆H₅–R + 2NaX ।\nEnglish: C₆H₅X + RX + 2Na → C₆H₅–R + 2NaX."
+    },
+    {
+      "id": "C12CHE-06-048",
+      "q": "फ़िटिग अभिक्रिया में क्लोरोबेंज़ीन को शुष्क ईथर में Na से अभिकृत करने पर बनता है: / In Fittig reaction, chlorobenzene with Na in dry ether gives:",
+      "options": [
+        "डाइफ़ेनिल ईथर / Diphenyl ether",
+        "बेंज़ीन / Benzene",
+        "टॉलूईन / Toluene",
+        "बाइफ़ेनिल / Biphenyl"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 2C₆H₅Cl + 2Na → C₆H₅–C₆H₅ + 2NaCl ।\nEnglish: 2C₆H₅Cl + 2Na → C₆H₅–C₆H₅ + 2NaCl."
+    },
+    {
+      "id": "C12CHE-06-049",
+      "q": "हैलोऐरीन नाभिकस्नेही प्रतिस्थापन के प्रति कम क्रियाशील होते हैं, क्योंकि: / Haloarenes are less reactive towards nucleophilic substitution because:",
+      "options": [
+        "C–X बंध अत्यधिक दुर्बल है / The C–X bond is very weak",
+        "हैलोजन का आकार बहुत छोटा है / Halogen is very small",
+        "अनुनाद के कारण C–X बंध में आंशिक द्विबंध गुण होता है / Resonance gives the C–X bond partial double bond character",
+        "वे अत्यधिक ध्रुवीय हैं / They are highly polar"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: sp² कार्बन, फ़ेनिल धनायन का अस्थायित्व व इलेक्ट्रॉन-समृद्ध वलय द्वारा प्रतिकर्षण भी कारण हैं।\nEnglish: sp² carbon, instability of phenyl cation and repulsion by electron-rich ring also contribute."
+    },
+    {
+      "id": "C12CHE-06-050",
+      "q": "क्लोरोबेंज़ीन में C–Cl बंध लंबाई, CH₃Cl की तुलना में: / The C–Cl bond length in chlorobenzene compared with CH₃Cl is:",
+      "options": [
+        "कम होती है / Shorter",
+        "अधिक होती है / Longer",
+        "बराबर होती है / Equal",
+        "अपरिभाषित / Undefined"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: sp² कार्बन तथा आंशिक द्विबंध गुण से C–Cl बंध छोटा (169 pm बनाम 177 pm) होता है।\nEnglish: sp² carbon and partial double bond character make it shorter (169 pm vs 177 pm)."
+    },
+    {
+      "id": "C12CHE-06-051",
+      "q": "क्लोरोबेंज़ीन को 623 K व 300 atm पर NaOH से अभिकृत कर अम्लीकरण करने पर बनता है (डाउ प्रक्रम): / Chlorobenzene treated with NaOH at 623 K and 300 atm, then acidified, gives (Dow's process):",
+      "options": [
+        "बेन्ज़िल ऐल्कोहॉल / Benzyl alcohol",
+        "ऐनिलीन / Aniline",
+        "बेंज़ीन / Benzene",
+        "फ़ीनॉल / Phenol"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कठोर परिस्थितियों में ही Cl का OH द्वारा प्रतिस्थापन संभव है।\nEnglish: Only under drastic conditions is Cl replaced by OH."
+    },
+    {
+      "id": "C12CHE-06-052",
+      "q": "o- या p- स्थान पर –NO₂ समूह होने से हैलोऐरीन की नाभिकस्नेही प्रतिस्थापन क्रियाशीलता: / The presence of –NO₂ at o-/p-position makes nucleophilic substitution of haloarenes:",
+      "options": [
+        "बढ़ जाती है / Increased",
+        "घट जाती है / Decreased",
+        "असंभव हो जाती है / Impossible",
+        "अपरिवर्तित रहती है / Unchanged"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: इलेक्ट्रॉन आकर्षी –NO₂ ऋणावेशित मध्यवर्ती को अनुनाद द्वारा स्थायी करता है।\nEnglish: Electron-withdrawing –NO₂ stabilises the carbanion intermediate by resonance."
+    },
+    {
+      "id": "C12CHE-06-053",
+      "q": "2,4,6-ट्राइनाइट्रोक्लोरोबेंज़ीन को गर्म जल से अभिकृत करने पर बनता है: / 2,4,6-Trinitrochlorobenzene on warming with water gives:",
+      "options": [
+        "कोई अभिक्रिया नहीं / No reaction",
+        "ट्राइनाइट्रोबेंज़ीन / Trinitrobenzene",
+        "2,4,6-ट्राइनाइट्रोफ़ीनॉल (पिक्रिक अम्ल) / 2,4,6-Trinitrophenol (picric acid)",
+        "ट्राइनाइट्रोटॉलूईन / Trinitrotoluene"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: तीन –NO₂ समूह क्रियाशीलता इतनी बढ़ाते हैं कि गर्म जल ही पर्याप्त है।\nEnglish: Three –NO₂ groups raise reactivity so warm water suffices."
+    },
+    {
+      "id": "C12CHE-06-054",
+      "q": "हैलोऐरीन में हैलोजन इलेक्ट्रॉनस्नेही प्रतिस्थापन के लिए है: / In haloarenes, halogen towards electrophilic substitution is:",
+      "options": [
+        "निष्क्रियक परंतु o-/p- निर्देशक / Deactivating but o-/p-directing",
+        "सक्रियक तथा m-निर्देशक / Activating and m-directing",
+        "निष्क्रियक तथा m-निर्देशक / Deactivating and m-directing",
+        "सक्रियक तथा o-/p- निर्देशक / Activating and o-/p-directing"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: −I प्रभाव से वलय निष्क्रिय होता है, परंतु +R प्रभाव से o-/p- पर इलेक्ट्रॉन घनत्व बढ़ता है।\nEnglish: −I effect deactivates the ring, but +R increases electron density at o-/p-."
+    },
+    {
+      "id": "C12CHE-06-055",
+      "q": "क्लोरोबेंज़ीन के नाइट्रीकरण (सांद्र HNO₃ + सांद्र H₂SO₄) से मुख्य उत्पाद है: / Nitration of chlorobenzene (conc. HNO₃ + conc. H₂SO₄) gives mainly:",
+      "options": [
+        "नाइट्रोबेंज़ीन / Nitrobenzene",
+        "1-क्लोरो-4-नाइट्रोबेंज़ीन / 1-Chloro-4-nitrobenzene",
+        "1-क्लोरो-3-नाइट्रोबेंज़ीन / 1-Chloro-3-nitrobenzene",
+        "1,3,5-ट्राइनाइट्रोबेंज़ीन / 1,3,5-Trinitrobenzene"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Cl, o-/p- निर्देशक है; त्रिविम कारण से p-उत्पाद मुख्य है।\nEnglish: Cl is o-/p-directing; p-product is major for steric reasons."
+    },
+    {
+      "id": "C12CHE-06-056",
+      "q": "क्लोरोबेंज़ीन के Fe की उपस्थिति में Cl₂ से हैलोजनीकरण पर मुख्य उत्पाद है: / Chlorination of chlorobenzene with Cl₂/FeCl₃ mainly gives:",
+      "options": [
+        "1,3-डाइक्लोरोबेंज़ीन / 1,3-Dichlorobenzene",
+        "हेक्साक्लोरोबेंज़ीन / Hexachlorobenzene",
+        "1,4-डाइक्लोरोबेंज़ीन / 1,4-Dichlorobenzene",
+        "बेन्ज़िल क्लोराइड / Benzyl chloride"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: o- तथा p- उत्पाद बनते हैं; p- मुख्य।\nEnglish: o- and p-products form; p- is major."
+    },
+    {
+      "id": "C12CHE-06-057",
+      "q": "क्लोरोबेंज़ीन का निर्जल AlCl₃ की उपस्थिति में CH₃Cl से अभिक्रिया (फ्रीडेल-क्राफ्ट्स ऐल्किलन) से मुख्य उत्पाद है: / Friedel–Crafts methylation of chlorobenzene (CH₃Cl/anhyd. AlCl₃) gives mainly:",
+      "options": [
+        "1-क्लोरो-3-मेथिलबेंज़ीन / 1-Chloro-3-methylbenzene",
+        "1-क्लोरो-4-मेथिलबेंज़ीन / 1-Chloro-4-methylbenzene",
+        "टॉलूईन / Toluene",
+        "बेंज़ीन / Benzene"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: o-/p- निर्देशन; p-समावयव मुख्य।\nEnglish: o-/p-direction; p-isomer is major."
+    },
+    {
+      "id": "C12CHE-06-058",
+      "q": "क्लोरोबेंज़ीन के सल्फ़ोनीकरण से मुख्य उत्पाद है: / Sulphonation of chlorobenzene gives mainly:",
+      "options": [
+        "4-क्लोरोबेंज़ीनसल्फ़ोनिक अम्ल / 4-Chlorobenzenesulphonic acid",
+        "क्लोरोसल्फ़ोनिक अम्ल / Chlorosulphonic acid",
+        "बेंज़ीनसल्फ़ोनिक अम्ल / Benzenesulphonic acid",
+        "3-क्लोरोबेंज़ीनसल्फ़ोनिक अम्ल / 3-Chlorobenzenesulphonic acid"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सांद्र H₂SO₄ से o- व p- उत्पाद; p- मुख्य।\nEnglish: With conc. H₂SO₄, o- and p-products; p- is major."
+    },
+    {
+      "id": "C12CHE-06-059",
+      "q": "काइरल अणु वह है जो: / A chiral molecule is one which:",
+      "options": [
+        "सममिति तल रखता है / Has a plane of symmetry",
+        "प्रकाशिक रूप से निष्क्रिय होता है / Is optically inactive",
+        "अपने दर्पण प्रतिबिंब पर अध्यारोपित होता है / Is superimposable on its mirror image",
+        "अपने दर्पण प्रतिबिंब पर अध्यारोपित नहीं होता / Is non-superimposable on its mirror image"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: काइरल अणु प्रकाशिक समावयवता दिखाते हैं।\nEnglish: Chiral molecules exhibit optical isomerism."
+    },
+    {
+      "id": "C12CHE-06-060",
+      "q": "निम्नलिखित में काइरल यौगिक है: / The chiral compound among the following is:",
+      "options": [
+        "1-क्लोरोब्यूटेन / 1-Chlorobutane",
+        "2-क्लोरोब्यूटेन / 2-Chlorobutane",
+        "2-क्लोरो-2-मेथिलप्रोपेन / 2-Chloro-2-methylpropane",
+        "2-क्लोरोप्रोपेन / 2-Chloropropane"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: C-2 पर चार भिन्न समूह: H, Cl, CH₃, C₂H₅ ।\nEnglish: C-2 carries four different groups: H, Cl, CH₃, C₂H₅."
+    },
+    {
+      "id": "C12CHE-06-061",
+      "q": "एनैन्टियोमर्स (प्रतिबिंब रूप) के समान मात्रा के मिश्रण को कहते हैं: / An equimolar mixture of enantiomers is called:",
+      "options": [
+        "संरूपण समावयव / Conformer",
+        "रेसिमिक मिश्रण / Racemic mixture",
+        "मेसो यौगिक / Meso compound",
+        "डायस्टीरियोमर / Diastereomer"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: रेसिमिक मिश्रण में घूर्णन एक-दूसरे को निरस्त कर देते हैं; यह प्रकाशिक रूप से निष्क्रिय है।\nEnglish: In a racemic mixture rotations cancel; it is optically inactive."
+    },
+    {
+      "id": "C12CHE-06-062",
+      "q": "दक्षिणावर्त (dextrorotatory) यौगिक समतल ध्रुवित प्रकाश को घुमाता है: / A dextrorotatory compound rotates plane-polarised light:",
+      "options": [
+        "घुमाता ही नहीं / Not at all",
+        "बाईं ओर / To the left",
+        "90° स्थिर रूप से / By a fixed 90°",
+        "दाईं ओर (दक्षिणावर्त) / To the right (clockwise)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दक्षिणावर्त को (+) या d तथा वामावर्त को (−) या l से दर्शाते हैं।\nEnglish: Dextrorotatory is (+)/d; laevorotatory is (−)/l."
+    },
+    {
+      "id": "C12CHE-06-063",
+      "q": "समतल ध्रुवित प्रकाश के घूर्णन को मापने वाला यंत्र है: / The instrument used to measure rotation of plane-polarised light is:",
+      "options": [
+        "pH मीटर / pH meter",
+        "ध्रुवणमापी (पोलेरीमीटर) / Polarimeter",
+        "स्पेक्ट्रोमीटर / Spectrometer",
+        "चालकतामापी / Conductometer"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ध्रुवणमापी द्वारा प्रकाशिक घूर्णन मापा जाता है।\nEnglish: Optical rotation is measured with a polarimeter."
+    },
+    {
+      "id": "C12CHE-06-064",
+      "q": "असममित (काइरल) कार्बन वह है जिससे जुड़े होते हैं: / An asymmetric (chiral) carbon is attached to:",
+      "options": [
+        "तीन समान समूह / Three identical groups",
+        "चार समान समूह / Four identical groups",
+        "चार भिन्न परमाणु/समूह / Four different atoms/groups",
+        "दो समान तथा दो भिन्न समूह / Two identical and two different groups"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: चार भिन्न समूह वाला sp³ कार्बन त्रिविम केंद्र है।\nEnglish: An sp³ carbon with four different groups is a stereocentre."
+    },
+    {
+      "id": "C12CHE-06-065",
+      "q": "डाइक्लोरोमेथेन (CH₂Cl₂) का उपयोग होता है: / Dichloromethane (CH₂Cl₂) is used as:",
+      "options": [
+        "प्रशीतक (रेफ़्रिजरेंट) के रूप में मुख्यतः / Mainly as a refrigerant",
+        "कीटनाशक के रूप में / An insecticide",
+        "पूतिरोधी के रूप में / An antiseptic",
+        "पेंट हटाने वाले विलायक व धातु सफ़ाई में / A paint remover solvent and in metal cleaning"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: CH₂Cl₂ विलायक, पेंट रिमूवर व एरोसॉल प्रणोदक है; अधिक संपर्क से तंत्रिका तंत्र प्रभावित होता है।\nEnglish: CH₂Cl₂ is a solvent, paint remover and aerosol propellant; overexposure affects the nervous system."
+    },
+    {
+      "id": "C12CHE-06-066",
+      "q": "क्लोरोफ़ॉर्म को गहरे रंग की बोतलों में पूरी तरह भरकर रखा जाता है, क्योंकि: / Chloroform is stored in dark, completely filled bottles because:",
+      "options": [
+        "यह विस्फोटक है / It is explosive",
+        "यह वाष्पित नहीं होता / It does not evaporate",
+        "यह जल शोषित करता है / It absorbs water",
+        "वायु व प्रकाश में यह विषैली फ़ॉस्जीन (COCl₂) में ऑक्सीकृत होता है / In air and light it is oxidised to poisonous phosgene (COCl₂)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 2CHCl₃ + O₂ → 2COCl₂ + 2HCl (प्रकाश)।\nEnglish: 2CHCl₃ + O₂ → 2COCl₂ + 2HCl (light)."
+    },
+    {
+      "id": "C12CHE-06-067",
+      "q": "प्रकाश की उपस्थिति में क्लोरोफ़ॉर्म वायु द्वारा ऑक्सीकृत होकर बनाता है: / In presence of light, chloroform is oxidised by air to:",
+      "options": [
+        "फ़ॉस्जीन / Phosgene",
+        "फ़ॉर्मिक अम्ल / Formic acid",
+        "मेथेनॉल / Methanol",
+        "कार्बन टेट्राक्लोराइड / Carbon tetrachloride"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फ़ॉस्जीन (कार्बोनिल क्लोराइड) अत्यंत विषैली गैस है। (UP Board 2026, 347 EB)\nEnglish: Phosgene (carbonyl chloride) is a highly poisonous gas. (UP Board 2026, 347 EB)"
+    },
+    {
+      "id": "C12CHE-06-068",
+      "q": "क्लोरोफ़ॉर्म में फ़ॉस्जीन बनने से रोकने हेतु मिलाया जाता है: / To prevent phosgene formation, chloroform is mixed with:",
+      "options": [
+        "सोडियम / Sodium",
+        "1% एथेनॉल / 1% ethanol",
+        "1% मेथेनॉल व जल / 1% methanol and water",
+        "सांद्र H₂SO₄ / Conc. H₂SO₄"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: एथेनॉल बनी हुई फ़ॉस्जीन को हानिरहित डाइएथिल कार्बोनेट में बदल देता है।\nEnglish: Ethanol converts any phosgene into harmless diethyl carbonate."
+    },
+    {
+      "id": "C12CHE-06-069",
+      "q": "पहले शल्यचिकित्सा में निश्चेतक के रूप में प्रयुक्त होने वाला हैलोजन यौगिक है: / The halogen compound formerly used as an anaesthetic in surgery is:",
+      "options": [
+        "क्लोरोफ़ॉर्म / Chloroform",
+        "फ्रीऑन-12 / Freon-12",
+        "DDT",
+        "आयोडोफ़ॉर्म / Iodoform"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: CHCl₃ पहले निश्चेतक था; अब इसे हानिकारक होने से प्रतिस्थापित कर दिया गया है।\nEnglish: CHCl₃ was once an anaesthetic; now replaced owing to toxicity."
+    },
+    {
+      "id": "C12CHE-06-070",
+      "q": "आयोडोफ़ॉर्म (CHI₃) का उपयोग पहले किया जाता था: / Iodoform (CHI₃) was earlier used as:",
+      "options": [
+        "पूतिरोधी (एंटीसेप्टिक) / An antiseptic",
+        "निश्चेतक / An anaesthetic",
+        "प्रशीतक / A refrigerant",
+        "अग्निशामक / A fire extinguisher"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: पूतिरोधी गुण मुक्त आयोडीन के कारण है; दुर्गंध के कारण अब कम प्रयुक्त।\nEnglish: Its antiseptic action is due to liberated iodine; little used now due to odour."
+    },
+    {
+      "id": "C12CHE-06-071",
+      "q": "आयोडोफ़ॉर्म का रंग है: / The colour of iodoform is:",
+      "options": [
+        "हरा / Green",
+        "पीला / Yellow",
+        "नीला / Blue",
+        "श्वेत / White"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: CHI₃ पीले क्रिस्टलीय ठोस के रूप में विशिष्ट गंध रखता है।\nEnglish: CHI₃ is a yellow crystalline solid with a characteristic odour."
+    },
+    {
+      "id": "C12CHE-06-072",
+      "q": "कार्बन टेट्राक्लोराइड (CCl₄) का पर्यावरणीय दुष्प्रभाव है: / An environmental effect of carbon tetrachloride (CCl₄) is:",
+      "options": [
+        "जल का शुद्धिकरण / Purification of water",
+        "मृदा उर्वरता में वृद्धि / Increase in soil fertility",
+        "वायुमंडल में ओज़ोन परत का क्षय / Depletion of the ozone layer in the atmosphere",
+        "अम्ल वर्षा में कमी / Reduction of acid rain"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: CCl₄ ऊपरी वायुमंडल में पहुँचकर ओज़ोन परत को क्षीण करता है।\nEnglish: CCl₄ reaching the upper atmosphere depletes the ozone layer."
+    },
+    {
+      "id": "C12CHE-06-073",
+      "q": "CCl₄ का एक उपयोग है: / One use of CCl₄ is:",
+      "options": [
+        "पेय जल शोधन में / In purifying drinking water",
+        "रेफ़्रिजरेंट व प्रणोदक बनाने में कच्चे माल के रूप में / As feedstock for refrigerants and propellants",
+        "खाद्य परिरक्षक के रूप में / As a food preservative",
+        "उर्वरक के रूप में / As a fertiliser"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: CCl₄ का उपयोग CFC निर्माण, विलायक तथा पहले अग्निशामक में होता था।\nEnglish: CCl₄ is used to make CFCs, as a solvent and formerly in fire extinguishers."
+    },
+    {
+      "id": "C12CHE-06-074",
+      "q": "फ्रीऑन-12 का सूत्र है: / The formula of Freon-12 is:",
+      "options": [
+        "CCl₂F₂",
+        "CF₄",
+        "CHCl₃",
+        "CCl₃F"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: डाइक्लोरोडाइफ्लोरोमेथेन (CCl₂F₂) सबसे सामान्य फ्रीऑन है।\nEnglish: Dichlorodifluoromethane (CCl₂F₂) is the most common freon."
+    },
+    {
+      "id": "C12CHE-06-075",
+      "q": "फ्रीऑन का मुख्य उपयोग है: / The main use of freons is:",
+      "options": [
+        "प्रशीतन व वातानुकूलन में / In refrigeration and air conditioning",
+        "कीटनाशक के रूप में / As insecticides",
+        "विस्फोटक के रूप में / As explosives",
+        "निश्चेतक के रूप में / As anaesthetics"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फ्रीऑन अक्रिय, अविषैले, अज्वलनशील तथा आसानी से द्रवीकृत होने वाले हैं।\nEnglish: Freons are inert, non-toxic, non-flammable and easily liquefied."
+    },
+    {
+      "id": "C12CHE-06-076",
+      "q": "समतापमंडल में फ्रीऑन से ओज़ोन क्षय का कारण है: / Freons deplete ozone in the stratosphere by generating:",
+      "options": [
+        "कार्बन डाइऑक्साइड / Carbon dioxide",
+        "फ्लोरीन अणु / Fluorine molecules",
+        "हाइड्रोजन आयन / Hydrogen ions",
+        "क्लोरीन मुक्त मूलक / Chlorine free radicals"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: UV विकिरण से C–Cl टूटकर Cl• बनता है जो शृंखला अभिक्रिया द्वारा O₃ नष्ट करता है।\nEnglish: UV breaks C–Cl to give Cl•, which destroys O₃ by a chain reaction."
+    },
+    {
+      "id": "C12CHE-06-077",
+      "q": "DDT का पूरा नाम है: / The full name of DDT is:",
+      "options": [
+        "p,p′-डाइक्लोरोडाइफ़ेनिलट्राइक्लोरोएथेन / p,p′-Dichlorodiphenyltrichloroethane",
+        "डाइक्लोरोडाइएथिलट्राइक्लोरोमेथेन / Dichlorodiethyltrichloromethane",
+        "डाइक्लोरोडाइफ़ेनिलट्राइफ्लोरोएथेन / Dichlorodiphenyltrifluoroethane",
+        "डाइफ़ेनिलडाइक्लोरोटॉलूईन / Diphenyldichlorotoluene"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: DDT पहला क्लोरीनयुक्त कार्बनिक कीटनाशक है।\nEnglish: DDT was the first chlorinated organic insecticide."
+    },
+    {
+      "id": "C12CHE-06-078",
+      "q": "DDT के प्रयोग पर अनेक देशों में प्रतिबंध है, क्योंकि: / DDT has been banned in many countries because:",
+      "options": [
+        "यह बहुत शीघ्र अपघटित होता है / It decomposes very fast",
+        "यह जैव-अपघटनीय नहीं है तथा खाद्य शृंखला में संचित होता है / It is non-biodegradable and accumulates in the food chain",
+        "यह जल में अत्यधिक विलेय है / It is highly soluble in water",
+        "यह कीटों पर प्रभावहीन है / It is ineffective on insects"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: DDT वसा ऊतकों में संचित होकर जीवों (विशेषकर पक्षियों) को हानि पहुँचाता है।\nEnglish: DDT accumulates in fatty tissues and harms organisms, especially birds."
+    },
+    {
+      "id": "C12CHE-06-079",
+      "q": "DDT का उपयोग मुख्यतः किसके नियंत्रण में हुआ? / DDT was mainly used to control:",
+      "options": [
+        "कवक / Fungi",
+        "जीवाणु संक्रमण / Bacterial infections",
+        "मलेरिया फैलाने वाले मच्छरों / Malaria-spreading mosquitoes",
+        "खरपतवार / Weeds"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: द्वितीय विश्वयुद्ध के बाद DDT का प्रयोग मच्छरों व जूँ नियंत्रण हेतु हुआ।\nEnglish: After WWII DDT was used against mosquitoes and lice."
+    },
+    {
+      "id": "C12CHE-06-080",
+      "q": "निम्नलिखित में SN2 अभिक्रिया के प्रति सर्वाधिक क्रियाशील है: / The most reactive towards SN2 among the following is:",
+      "options": [
+        "CH₃CH₂CH(Br)CH₃",
+        "(CH₃)₂CHBr",
+        "CH₃Br",
+        "(CH₃)₃CBr"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: मेथिल हैलाइड में त्रिविम बाधा न्यूनतम है।\nEnglish: Methyl halide has the least steric hindrance."
+    },
+    {
+      "id": "C12CHE-06-081",
+      "q": "निम्नलिखित में SN1 के प्रति सर्वाधिक क्रियाशील है: / The most reactive towards SN1 among the following is:",
+      "options": [
+        "CH₃Br",
+        "C₆H₅CH(CH₃)Br",
+        "C₆H₅Br",
+        "CH₃CH₂Br"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: द्वितीयक बेन्ज़िलिक कार्बधनायन अनुनाद व अतिसंयुग्मन से अत्यधिक स्थायी है।\nEnglish: The secondary benzylic carbocation is highly stabilised by resonance and hyperconjugation."
+    },
+    {
+      "id": "C12CHE-06-082",
+      "q": "ऐल्किल हैलाइडों की नाभिकस्नेही प्रतिस्थापन में निर्गामी समूह के रूप में क्रियाशीलता का क्रम है: / The order of reactivity of alkyl halides (as leaving group) in nucleophilic substitution is:",
+      "options": [
+        "R–I > R–Br > R–Cl > R–F",
+        "R–F > R–Cl > R–Br > R–I",
+        "R–Br > R–Cl > R–F > R–I",
+        "R–Cl > R–Br > R–I > R–F"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: I⁻ सर्वोत्तम निर्गामी समूह है क्योंकि C–I सबसे दुर्बल है।\nEnglish: I⁻ is the best leaving group since C–I is weakest."
+    },
+    {
+      "id": "C12CHE-06-083",
+      "q": "ऐल्किल हैलाइड का β-विलोपन विहाइड्रोहैलोजनीकरण कहलाता है, जिसमें निकलता है: / β-Elimination of an alkyl halide is called dehydrohalogenation, in which is removed:",
+      "options": [
+        "β-कार्बन से H तथा α-कार्बन से X / H from β-carbon and X from α-carbon",
+        "दो हैलोजन परमाणु / Two halogen atoms",
+        "α-कार्बन से H तथा X दोनों / Both H and X from α-carbon",
+        "केवल H₂ / Only H₂"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: HX निकलकर α और β कार्बन के बीच द्विबंध बनता है।\nEnglish: Loss of HX forms a double bond between α and β carbons."
+    },
+    {
+      "id": "C12CHE-06-084",
+      "q": "ऐल्किल हैलाइड में प्रतिस्थापन तथा विलोपन प्रतिस्पर्धी हैं। तृतीयक हैलाइड प्रबल क्षारक के साथ मुख्यतः देता है: / Substitution and elimination compete; a tertiary halide with a strong base mainly gives:",
+      "options": [
+        "कोई उत्पाद नहीं / No product",
+        "ईथर केवल / Only ether",
+        "SN2 उत्पाद / SN2 product",
+        "विलोपन उत्पाद (ऐल्कीन) / Elimination product (alkene)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: त्रिविम बाधा के कारण 3° हैलाइड प्रबल क्षारक से विलोपन करते हैं।\nEnglish: Owing to steric hindrance, 3° halides undergo elimination with strong bases."
+    },
+    {
+      "id": "C12CHE-06-085",
+      "q": "ऐल्किल हैलाइड की अमोनिया से अभिक्रिया द्वारा बनता है: / Alkyl halide reacts with ammonia to give:",
+      "options": [
+        "ऐमाइड / Amides",
+        "ऐमीन / Amines",
+        "ऐल्कोहॉल / Alcohols",
+        "नाइट्राइल / Nitriles"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: R–X + NH₃ → R–NH₂ + HX (आगे 2°, 3° ऐमीन व चतुष्क लवण भी)।\nEnglish: R–X + NH₃ → R–NH₂ + HX (further 2°, 3° amines and quaternary salts)."
+    },
+    {
+      "id": "C12CHE-06-086",
+      "q": "ऐल्किल हैलाइड की LiAlH₄ से अपचयन द्वारा बनता है: / Reduction of an alkyl halide with LiAlH₄ gives:",
+      "options": [
+        "ऐल्कीन / Alkene",
+        "ऐल्कोहॉल / Alcohol",
+        "ऐल्केन / Alkane",
+        "ऐमीन / Amine"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: हाइड्राइड आयन (H⁻) हैलोजन को प्रतिस्थापित करता है।\nEnglish: Hydride ion replaces the halogen."
+    },
+    {
+      "id": "C12CHE-06-087",
+      "q": "ऐल्किल हैलाइड RCOOAg (सिल्वर कार्बोक्सिलेट) से अभिक्रिया कर बनाता है: / Alkyl halide with silver carboxylate (RCOOAg) gives:",
+      "options": [
+        "कीटोन / Ketone",
+        "एस्टर / Ester",
+        "ऐल्डिहाइड / Aldehyde",
+        "ईथर / Ether"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: R′–X + RCOOAg → RCOOR′ + AgX ।\nEnglish: R′–X + RCOOAg → RCOOR′ + AgX."
+    },
+    {
+      "id": "C12CHE-06-088",
+      "q": "सान्द्र H₂SO₄ के साथ ऐल्कोहॉल को KBr के साथ गर्म करने पर बनता है: / Heating an alcohol with KBr and conc. H₂SO₄ gives:",
+      "options": [
+        "ऐल्किल आयोडाइड / Alkyl iodide",
+        "ऐल्कीन मात्र / Only alkene",
+        "ऐल्किल ब्रोमाइड / Alkyl bromide",
+        "ईथर / Ether"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: KBr + H₂SO₄ से उत्पन्न HBr, ऐल्कोहॉल के OH को Br से प्रतिस्थापित करता है।\nEnglish: HBr generated from KBr + H₂SO₄ replaces OH by Br."
+    },
+    {
+      "id": "C12CHE-06-089",
+      "q": "ऐल्कोहॉल को PCl₅ से अभिकृत करने पर उत्पाद हैं: / Treating an alcohol with PCl₅ gives:",
+      "options": [
+        "R–Cl + SO₂ + HCl",
+        "R–Cl + H₃PO₃",
+        "R–O–R + PCl₃",
+        "R–Cl + POCl₃ + HCl"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ROH + PCl₅ → RCl + POCl₃ + HCl ।\nEnglish: ROH + PCl₅ → RCl + POCl₃ + HCl."
+    },
+    {
+      "id": "C12CHE-06-090",
+      "q": "ऐल्कोहॉल को लाल फ़ॉस्फ़ोरस व I₂ (P/I₂) से अभिकृत करने पर बनता है: / Alcohol with red phosphorus and iodine gives:",
+      "options": [
+        "ऐल्किल आयोडाइड / Alkyl iodide",
+        "ऐल्कीन / Alkene",
+        "ऐल्डिहाइड / Aldehyde",
+        "ऐल्किल ब्रोमाइड / Alkyl bromide"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: PI₃ स्वस्थाने (in situ) बनकर 3ROH + PI₃ → 3RI + H₃PO₃ ।\nEnglish: PI₃ formed in situ: 3ROH + PI₃ → 3RI + H₃PO₃."
+    },
+    {
+      "id": "C12CHE-06-091",
+      "q": "ऐल्केन का मुक्त-मूलक क्लोरीनीकरण हैलोऐल्केन बनाने की अच्छी विधि नहीं है, क्योंकि: / Free-radical chlorination of alkanes is not a good method for haloalkanes because:",
+      "options": [
+        "उत्पाद ठोस होता है / The product is solid",
+        "केवल ऐल्कीन बनती है / Only alkene forms",
+        "समावयवी मोनो- व पॉलिहैलो उत्पादों का मिश्रण बनता है / A mixture of isomeric mono- and polyhalo products forms",
+        "अभिक्रिया होती ही नहीं / The reaction does not occur"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: इस मिश्रण का पृथक्करण कठिन होता है, अतः शुद्ध यौगिक की उपज कम होती है।\nEnglish: Separating such a mixture is difficult, so yield of a pure compound is low."
+    },
+    {
+      "id": "C12CHE-06-092",
+      "q": "क्लोरोबेंज़ीन का द्विध्रुव आघूर्ण क्लोरोमेथेन से कम होता है, क्योंकि: / Chlorobenzene has a lower dipole moment than chloromethane because:",
+      "options": [
+        "इसमें Cl नहीं है / It has no Cl",
+        "इसका आकार छोटा है / It is smaller",
+        "C–Cl बंध आयनिक है / The C–Cl bond is ionic",
+        "Cl के +R प्रभाव तथा sp² कार्बन से C–Cl ध्रुवता घटती है / +R effect of Cl and sp² carbon reduce C–Cl polarity"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: वलय में अनुनाद से Cl से इलेक्ट्रॉन घनत्व वलय की ओर जाता है।\nEnglish: Resonance shifts electron density from Cl into the ring."
+    },
+    {
+      "id": "C12CHE-06-093",
+      "q": "कथन: हैलोऐल्केन जल में अविलेय परंतु कार्बनिक विलायकों में विलेय हैं। कारण: हैलोऐल्केन जल अणुओं से हाइड्रोजन बंध नहीं बना पाते। / Assertion: Haloalkanes are insoluble in water but soluble in organic solvents. Reason: Haloalkanes cannot form hydrogen bonds with water.",
+      "options": [
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: कार्बनिक विलायकों में समान प्रकार के आकर्षण बनते हैं, अतः विलेयता अधिक।\nEnglish: Similar attractions form in organic solvents, so solubility is high."
+    },
+    {
+      "id": "C12CHE-06-094",
+      "q": "कथन: ऐरिल हैलाइड नाभिकस्नेही प्रतिस्थापन अभिक्रियाएँ आसानी से नहीं करते। कारण: C–X बंध में अनुनाद के कारण आंशिक द्विबंध गुण होता है। / Assertion: Aryl halides do not readily undergo nucleophilic substitution. Reason: The C–X bond has partial double bond character due to resonance.",
+      "options": [
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: आंशिक द्विबंध गुण C–X बंध विदलन को कठिन बनाता है।\nEnglish: Partial double bond character makes cleavage of C–X difficult."
+    },
+    {
+      "id": "C12CHE-06-095",
+      "q": "हैलोऐल्केन का घनत्व सामान्यतः: / The density of haloalkanes generally:",
+      "options": [
+        "हैलोजन के साथ घटता है / Decreases with halogen",
+        "सदैव जल से कम होता है / Is always less than water",
+        "अपरिवर्तित रहता है / Remains constant",
+        "कार्बन संख्या, हैलोजन परमाणु संख्या व हैलोजन के परमाणु द्रव्यमान के साथ बढ़ता है / Increases with number of carbons, number of halogens and atomic mass of halogen"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ब्रोमो, आयोडो व पॉलीक्लोरो यौगिक जल से भारी होते हैं।\nEnglish: Bromo, iodo and polychloro compounds are denser than water."
+    },
+    {
+      "id": "C12CHE-06-096",
+      "q": "बेंज़ीन को Cl₂ से सूर्य के प्रकाश (UV) में अभिकृत करने पर बनता है: / Benzene treated with Cl₂ in sunlight (UV) gives:",
+      "options": [
+        "बेन्ज़िल क्लोराइड / Benzyl chloride",
+        "बेंज़ीन हेक्साक्लोराइड (C₆H₆Cl₆) / Benzene hexachloride (C₆H₆Cl₆)",
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "हेक्साक्लोरोबेंज़ीन / Hexachlorobenzene"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: UV में मुक्त-मूलक योग होकर गैमेक्सीन (BHC) बनता है।\nEnglish: Under UV free-radical addition gives gammexane (BHC)."
+    },
+    {
+      "id": "C12CHE-06-097",
+      "q": "टॉलूईन को उबलते समय प्रकाश में Cl₂ से अभिकृत करने पर पहले बनता है: / Toluene with Cl₂ in light at boiling temperature first gives:",
+      "options": [
+        "p-क्लोरोटॉलूईन / p-Chlorotoluene",
+        "क्लोरोबेंज़ीन / Chlorobenzene",
+        "बेन्ज़िल क्लोराइड / Benzyl chloride",
+        "o-क्लोरोटॉलूईन / o-Chlorotoluene"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: प्रकाश/ताप में पार्श्व शृंखला (मेथिल) पर मुक्त-मूलक प्रतिस्थापन होता है।\nEnglish: In light/heat, free-radical substitution occurs on the side chain (methyl)."
+    },
+    {
+      "id": "C12CHE-06-098",
+      "q": "हैलोऐल्केन में कार्बन–हैलोजन बंध में कार्बन परमाणु का संकरण होता है: / In haloalkanes, the carbon of the C–X bond is:",
+      "options": [
+        "sp³",
+        "sp²",
+        "sp",
+        "dsp²"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: हैलोऐल्केन में हैलोजन sp³ संकरित कार्बन से जुड़ा होता है; हैलोऐरीन में sp² से।\nEnglish: In haloalkanes halogen is bonded to sp³ carbon; in haloarenes to sp² carbon."
+    },
+    {
+      "id": "C12CHE-06-099",
+      "q": "C₆H₅–Cl किस प्रकार का यौगिक है? / C₆H₅–Cl is what type of compound?",
+      "options": [
+        "बेन्ज़िलिक हैलाइड / Benzylic halide",
+        "ऐरिल हैलाइड (हैलोऐरीन) / Aryl halide (haloarene)",
+        "ऐल्किल हैलाइड / Alkyl halide",
+        "ऐलिलिक हैलाइड / Allylic halide"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: हैलोजन सीधे बेंज़ीन वलय के sp² कार्बन से जुड़ा है।\nEnglish: Halogen is directly attached to the sp² carbon of the benzene ring."
+    },
+    {
+      "id": "C12CHE-06-100",
+      "q": "CH₃CH₂Br से CH₃CH₂CN बनाने के बाद अम्लीय जल-अपघटन करने पर प्राप्त होता है: / Converting CH₃CH₂Br to CH₃CH₂CN followed by acid hydrolysis gives:",
+      "options": [
+        "प्रोपेनोइक अम्ल / Propanoic acid",
+        "प्रोपेनैमीन / Propanamine",
+        "प्रोपेनैल / Propanal",
+        "एथेनोइक अम्ल / Ethanoic acid"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: नाइट्राइल विधि से कार्बन शृंखला एक बढ़ती है: RCN → RCOOH ।\nEnglish: The nitrile route lengthens the chain by one carbon: RCN → RCOOH."
+    },
+    {
+      "id": "C12CHE-06-101",
+      "q": "CH₃MgBr की जल से अभिक्रिया का उत्पाद है: / The product of reaction of CH₃MgBr with water is:",
+      "options": [
+        "मेथेन / Methane",
+        "मेथेनॉल / Methanol",
+        "एथेन / Ethane",
+        "फ़ॉर्मेल्डिहाइड / Formaldehyde"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: CH₃MgBr + H₂O → CH₄ + Mg(OH)Br ।\nEnglish: CH₃MgBr + H₂O → CH₄ + Mg(OH)Br."
+    },
+    {
+      "id": "C12CHE-06-102",
+      "q": "निम्नलिखित में सर्वाधिक क्वथनांक है: / The highest boiling point among the following is of:",
+      "options": [
+        "CH₃Br",
+        "CH₂Br₂",
+        "CHBr₃",
+        "CH₃Cl"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: हैलोजन परमाणुओं की संख्या व द्रव्यमान बढ़ने से वान्डरवाल्स बल बढ़ते हैं।\nEnglish: More and heavier halogen atoms increase van der Waals forces."
+    },
+    {
+      "id": "C12CHE-06-103",
+      "q": "हैलोऐरीन में o-/p- निर्देशन का मुख्य कारण है: / The main cause of o-/p-orientation in haloarenes is:",
+      "options": [
+        "हैलोजन का −I प्रभाव / −I effect of halogen",
+        "हाइड्रोजन बंधन / Hydrogen bonding",
+        "हैलोजन का +R (अनुनाद) प्रभाव / +R (resonance) effect of halogen",
+        "त्रिविम प्रभाव / Steric effect"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अनुनाद से o- तथा p- स्थितियों पर इलेक्ट्रॉन घनत्व अपेक्षाकृत अधिक हो जाता है।\nEnglish: Resonance makes electron density relatively higher at o- and p-positions."
+    },
+    {
+      "id": "C12CHE-06-104",
+      "q": "(CH₃)₃C–Br का जलीय KOH से जल-अपघटन किस क्रियाविधि से होता है? / Hydrolysis of (CH₃)₃C–Br by aqueous KOH follows:",
+      "options": [
+        "SN2",
+        "इलेक्ट्रॉनस्नेही प्रतिस्थापन / Electrophilic substitution",
+        "मुक्त-मूलक प्रतिस्थापन / Free-radical substitution",
+        "SN1"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: तृतीयक कार्बधनायन स्थायी होने से प्रथम कोटि SN1 पथ।\nEnglish: A stable 3° carbocation favours the first-order SN1 path."
+    },
+    {
+      "id": "C12CHE-06-105",
+      "q": "CH₃Cl का जलीय NaOH से जल-अपघटन किस क्रियाविधि से होता है? / Hydrolysis of CH₃Cl by aqueous NaOH follows:",
+      "options": [
+        "मुक्त-मूलक योग / Free-radical addition",
+        "SN2",
+        "E1",
+        "SN1"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मेथिल हैलाइड पर पीछे से आक्रमण सरल है; एक-पदीय SN2 पथ।\nEnglish: Backside attack on methyl halide is easy; one-step SN2 path."
+    }
+  ]
+}

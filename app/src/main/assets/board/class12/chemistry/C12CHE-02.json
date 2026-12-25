@@ -1,0 +1,1387 @@
+{
+  "chapter": 2,
+  "chapterName": "वैद्युत रसायन / Electrochemistry",
+  "subject": "Chemistry",
+  "questions": [
+    {
+      "id": "C12CHE-02-001",
+      "q": "विद्युत चालकता का SI मात्रक क्या है? / What is the SI unit of electrical conductivity?",
+      "options": [
+        "सीमेंस प्रति मीटर / Siemens per metre",
+        "एम्पियर / Ampere",
+        "वोल्ट / Volt",
+        "ओम मीटर / Ohm metre"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: विद्युत चालकता का SI मात्रक सीमेंस प्रति मीटर (S m⁻¹) है।\nEnglish: The SI unit of electrical conductivity is siemens per metre (S m⁻¹)."
+    },
+    {
+      "id": "C12CHE-02-002",
+      "q": "विशिष्ट चालकत्व (विशिष्ट चालकता) का मात्रक है: / The unit of specific conductance is:",
+      "options": [
+        "cm⁻² ohm⁻¹",
+        "cm⁻¹ ohm⁻¹",
+        "cm⁻² ohm",
+        "cm ohm⁻¹ eq⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: κ = (1/R)(l/A), अतः मात्रक ohm⁻¹ cm⁻¹ (या S cm⁻¹) है। (UP Board 2023, 347 CD)\nEnglish: κ = (1/R)(l/A), so its unit is ohm⁻¹ cm⁻¹ (S cm⁻¹). (UP Board 2023, 347 CD)"
+    },
+    {
+      "id": "C12CHE-02-003",
+      "q": "प्रतिरोधकता (ρ) का SI मात्रक है: / The SI unit of resistivity (ρ) is:",
+      "options": [
+        "ओम मीटर (Ω m) / Ohm metre (Ω m)",
+        "मीटर⁻¹ (m⁻¹) / Per metre (m⁻¹)",
+        "सीमेंस (S) / Siemens (S)",
+        "ओम प्रति मीटर (Ω m⁻¹) / Ohm per metre (Ω m⁻¹)"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: R = ρ l/A से ρ = RA/l, अतः मात्रक Ω m है।\nEnglish: From R = ρ l/A, ρ = RA/l, so its unit is Ω m."
+    },
+    {
+      "id": "C12CHE-02-004",
+      "q": "मोलर चालकता (Λm) का SI मात्रक है: / The SI unit of molar conductivity (Λm) is:",
+      "options": [
+        "S m² mol⁻¹",
+        "S m⁻² mol",
+        "S m⁻¹",
+        "S m mol⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Λm = κ/C; κ (S m⁻¹)/C (mol m⁻³) = S m² mol⁻¹ ।\nEnglish: Λm = κ/C; κ (S m⁻¹)/C (mol m⁻³) = S m² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-005",
+      "q": "मोलर चालकता और चालकता (κ) में संबंध है (C mol L⁻¹ में): / The relation between molar conductivity and conductivity κ (C in mol L⁻¹) is:",
+      "options": [
+        "Λm = κ × C / 1000",
+        "Λm = C / κ",
+        "Λm = κ × 1000 / C",
+        "Λm = κ × C"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: κ को S cm⁻¹ तथा C को mol L⁻¹ में लेने पर Λm (S cm² mol⁻¹) = 1000 κ/C ।\nEnglish: With κ in S cm⁻¹ and C in mol L⁻¹, Λm (S cm² mol⁻¹) = 1000 κ/C."
+    },
+    {
+      "id": "C12CHE-02-006",
+      "q": "सेल स्थिरांक (G*) का सूत्र है: / The cell constant (G*) is given by:",
+      "options": [
+        "l × A",
+        "l/A",
+        "A/l",
+        "R/l"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सेल स्थिरांक = इलेक्ट्रोडों के बीच की दूरी / अनुप्रस्थ काट का क्षेत्रफल = l/A ।\nEnglish: Cell constant = distance between electrodes / area of cross-section = l/A."
+    },
+    {
+      "id": "C12CHE-02-007",
+      "q": "सेल स्थिरांक का मात्रक है: / The unit of cell constant is:",
+      "options": [
+        "cm²",
+        "cm⁻¹ (या m⁻¹) / cm⁻¹ (or m⁻¹)",
+        "ohm cm",
+        "S cm⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: l/A का मात्रक लंबाई/क्षेत्रफल = cm⁻¹ होता है।\nEnglish: l/A has unit length/area = cm⁻¹."
+    },
+    {
+      "id": "C12CHE-02-008",
+      "q": "किसी चालकता सेल का प्रतिरोध 100 Ω तथा सेल स्थिरांक 1.29 cm⁻¹ है। विलयन की चालकता है: / A conductivity cell has resistance 100 Ω and cell constant 1.29 cm⁻¹. The conductivity of the solution is:",
+      "options": [
+        "0.129 S cm⁻¹",
+        "1.29 S cm⁻¹",
+        "0.0129 S cm⁻¹",
+        "129 S cm⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: κ = G*/R = 1.29/100 = 0.0129 S cm⁻¹ ।\nEnglish: κ = G*/R = 1.29/100 = 0.0129 S cm⁻¹."
+    },
+    {
+      "id": "C12CHE-02-009",
+      "q": "0.1 M KCl विलयन की चालकता 0.0129 S cm⁻¹ है। उसकी मोलर चालकता है: / The conductivity of 0.1 M KCl is 0.0129 S cm⁻¹. Its molar conductivity is:",
+      "options": [
+        "129 S cm² mol⁻¹",
+        "1.29 S cm² mol⁻¹",
+        "12.9 S cm² mol⁻¹",
+        "1290 S cm² mol⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Λm = 1000 × 0.0129/0.1 = 129 S cm² mol⁻¹ ।\nEnglish: Λm = 1000 × 0.0129/0.1 = 129 S cm² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-010",
+      "q": "तनुता बढ़ाने पर किसी विद्युत-अपघट्य की चालकता (κ): / On dilution, the conductivity (κ) of an electrolyte:",
+      "options": [
+        "बढ़ती है / Increases",
+        "पहले घटती फिर बढ़ती है / First decreases then increases",
+        "घटती है / Decreases",
+        "अपरिवर्तित रहती है / Remains unchanged"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: तनुता पर प्रति इकाई आयतन आयनों की संख्या घटती है, अतः κ घटती है।\nEnglish: On dilution the number of ions per unit volume falls, so κ decreases."
+    },
+    {
+      "id": "C12CHE-02-011",
+      "q": "तनुता बढ़ाने पर मोलर चालकता (Λm): / On dilution, the molar conductivity (Λm):",
+      "options": [
+        "अपरिवर्तित रहती है / Remains constant",
+        "बढ़ती है / Increases",
+        "घटती है / Decreases",
+        "शून्य हो जाती है / Becomes zero"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: तनुता पर विलयन का कुल आयतन बढ़ता है तथा आयनों की गतिशीलता/वियोजन बढ़ता है, अतः Λm बढ़ती है।\nEnglish: On dilution the volume containing one mole increases and ion mobility/dissociation increases, so Λm increases."
+    },
+    {
+      "id": "C12CHE-02-012",
+      "q": "प्रबल विद्युत-अपघट्य के लिए Λm और √C में संबंध (डेबाई-हकल-ऑन्सागर) है: / For a strong electrolyte the relation between Λm and √C is:",
+      "options": [
+        "Λm = Λ°m × √C",
+        "Λm = A√C",
+        "Λm = Λ°m + A√C",
+        "Λm = Λ°m − A√C"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: प्रबल विद्युत-अपघट्य के लिए Λm, √C के साथ रैखिक रूप से घटती है: Λm = Λ°m − A√C ।\nEnglish: For strong electrolytes Λm decreases linearly with √C: Λm = Λ°m − A√C."
+    },
+    {
+      "id": "C12CHE-02-013",
+      "q": "दुर्बल विद्युत-अपघट्य (जैसे CH₃COOH) का Λ°m सीधे आलेख के बहिर्वेशन से ज्ञात नहीं किया जा सकता, क्योंकि: / Λ°m of a weak electrolyte (e.g. CH₃COOH) cannot be found by extrapolation because:",
+      "options": [
+        "उनकी चालकता शून्य होती है / Their conductivity is zero",
+        "तनुता पर Λm तीव्रता से बढ़ती है और आलेख रैखिक नहीं होता / Λm increases steeply on dilution and the plot is not linear",
+        "आलेख पूर्णतः रैखिक होता है / The plot is perfectly linear",
+        "दुर्बल विद्युत-अपघट्य आयनित नहीं होते / Weak electrolytes do not ionise"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: दुर्बल विद्युत-अपघट्य के लिए Λm बनाम √C वक्र अरैखिक है; Λ°m कोलराउश नियम से ज्ञात करते हैं।\nEnglish: The Λm vs √C plot is non-linear for weak electrolytes; Λ°m is found using Kohlrausch's law."
+    },
+    {
+      "id": "C12CHE-02-014",
+      "q": "कोलराउश नियम के अनुसार: / According to Kohlrausch's law:",
+      "options": [
+        "मोलर चालकता सान्द्रता के समानुपाती है / Molar conductivity is proportional to concentration",
+        "अनंत तनुता पर किसी विद्युत-अपघट्य की मोलर चालकता उसके धनायन व ऋणायन की सीमांत मोलर चालकताओं का योग है / At infinite dilution, molar conductivity of an electrolyte is the sum of limiting molar conductivities of its cation and anion",
+        "चालकता ताप पर निर्भर नहीं करती / Conductivity is independent of temperature",
+        "विद्युत अपघटन में जमा पदार्थ का द्रव्यमान आवेश के समानुपाती है / Mass deposited in electrolysis is proportional to charge"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Λ°m = ν₊λ°₊ + ν₋λ°₋ (आयनों का स्वतंत्र अभिगमन नियम)।\nEnglish: Λ°m = ν₊λ°₊ + ν₋λ°₋ (law of independent migration of ions)."
+    },
+    {
+      "id": "C12CHE-02-015",
+      "q": "कोलराउश नियम के अनुसार Λ°m(CH₃COOH) बराबर है: / By Kohlrausch's law, Λ°m(CH₃COOH) equals:",
+      "options": [
+        "Λ°m(CH₃COONa) + Λ°m(HCl) − Λ°m(NaCl)",
+        "Λ°m(HCl) + Λ°m(NaCl) − Λ°m(CH₃COONa)",
+        "Λ°m(CH₃COONa) + Λ°m(NaCl) − Λ°m(HCl)",
+        "Λ°m(CH₃COONa) − Λ°m(HCl) − Λ°m(NaCl)"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: λ°(CH₃COO⁻) + λ°(Na⁺) + λ°(H⁺) + λ°(Cl⁻) − λ°(Na⁺) − λ°(Cl⁻) = λ°(H⁺) + λ°(CH₃COO⁻) ।\nEnglish: λ°(CH₃COO⁻)+λ°(Na⁺)+λ°(H⁺)+λ°(Cl⁻)−λ°(Na⁺)−λ°(Cl⁻) = λ°(H⁺)+λ°(CH₃COO⁻)."
+    },
+    {
+      "id": "C12CHE-02-016",
+      "q": "दुर्बल विद्युत-अपघट्य के वियोजन की मात्रा (α) का सूत्र है: / The degree of dissociation (α) of a weak electrolyte is given by:",
+      "options": [
+        "α = Λm × Λ°m",
+        "α = Λ°m / Λm",
+        "α = Λ°m − Λm",
+        "α = Λm / Λ°m"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: आरहेनियस के अनुसार α = Λm (सान्द्रता C पर)/Λ°m ।\nEnglish: According to Arrhenius, α = Λm (at concentration C)/Λ°m."
+    },
+    {
+      "id": "C12CHE-02-017",
+      "q": "किसी दुर्बल अम्ल के लिए Λm = 48.15 S cm² mol⁻¹ तथा Λ°m = 390.5 S cm² mol⁻¹ है। वियोजन की मात्रा है: / For a weak acid Λm = 48.15 S cm² mol⁻¹ and Λ°m = 390.5 S cm² mol⁻¹. The degree of dissociation is:",
+      "options": [
+        "8.11",
+        "0.123",
+        "0.0123",
+        "1.23"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: α = 48.15/390.5 = 0.123 ।\nEnglish: α = 48.15/390.5 = 0.123."
+    },
+    {
+      "id": "C12CHE-02-018",
+      "q": "λ°(H⁺) = 349.6 तथा λ°(Cl⁻) = 76.3 S cm² mol⁻¹ हैं। HCl का Λ°m है: / λ°(H⁺) = 349.6 and λ°(Cl⁻) = 76.3 S cm² mol⁻¹. Λ°m of HCl is:",
+      "options": [
+        "349.6 S cm² mol⁻¹",
+        "425.9 S cm² mol⁻¹",
+        "26674 S cm² mol⁻¹",
+        "273.3 S cm² mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Λ°m(HCl) = 349.6 + 76.3 = 425.9 S cm² mol⁻¹ ।\nEnglish: Λ°m(HCl) = 349.6 + 76.3 = 425.9 S cm² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-019",
+      "q": "निम्नलिखित में से कौन सा प्रबल विद्युत-अपघट्य है? / Which of the following is a strong electrolyte?",
+      "options": [
+        "NH₄OH",
+        "ग्लूकोस / Glucose",
+        "CH₃COOH",
+        "KCl"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: KCl जलीय विलयन में लगभग पूर्णतः आयनित होता है।\nEnglish: KCl is almost completely ionised in aqueous solution."
+    },
+    {
+      "id": "C12CHE-02-020",
+      "q": "निम्नलिखित में से अविद्युत-अपघट्य है: / Which of the following is a non-electrolyte?",
+      "options": [
+        "NaCl",
+        "यूरिया / Urea",
+        "CH₃COOH",
+        "HCl"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: यूरिया जल में आयन नहीं देता, अतः यह अविद्युत-अपघट्य है।\nEnglish: Urea does not produce ions in water, so it is a non-electrolyte."
+    },
+    {
+      "id": "C12CHE-02-021",
+      "q": "धात्विक (इलेक्ट्रॉनिक) चालकता पर ताप बढ़ाने का प्रभाव है: / The effect of increasing temperature on metallic (electronic) conductance is:",
+      "options": [
+        "चालकता घटती है / Conductance decreases",
+        "कोई प्रभाव नहीं / No effect",
+        "चालकता बढ़ती है / Conductance increases",
+        "पहले बढ़ती फिर घटती है / First increases then decreases"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ताप बढ़ने पर धातु आयनों का कंपन बढ़ता है, जिससे इलेक्ट्रॉन प्रवाह बाधित होता है।\nEnglish: Higher temperature increases vibration of metal ions, hindering electron flow."
+    },
+    {
+      "id": "C12CHE-02-022",
+      "q": "विद्युत-अपघटनी (आयनिक) चालकता ताप बढ़ाने पर: / Electrolytic (ionic) conductance on increasing temperature:",
+      "options": [
+        "घटती है / Decreases",
+        "शून्य हो जाती है / Becomes zero",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "बढ़ती है / Increases"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ताप बढ़ने पर विलयन की श्यानता घटती है और आयनों की गतिशीलता बढ़ती है।\nEnglish: With rise in temperature viscosity falls and ion mobility increases."
+    },
+    {
+      "id": "C12CHE-02-023",
+      "q": "गैल्वेनी सेल में ऊर्जा का रूपांतरण होता है: / In a galvanic cell energy is converted from:",
+      "options": [
+        "रासायनिक ऊर्जा से विद्युत ऊर्जा में / Chemical energy into electrical energy",
+        "ऊष्मीय ऊर्जा से विद्युत ऊर्जा में / Thermal energy into electrical energy",
+        "विद्युत ऊर्जा से रासायनिक ऊर्जा में / Electrical energy into chemical energy",
+        "प्रकाश ऊर्जा से रासायनिक ऊर्जा में / Light energy into chemical energy"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: गैल्वेनी सेल स्वतः होने वाली रेडॉक्स अभिक्रिया की रासायनिक ऊर्जा को विद्युत ऊर्जा में बदलता है।\nEnglish: A galvanic cell converts the chemical energy of a spontaneous redox reaction into electrical energy."
+    },
+    {
+      "id": "C12CHE-02-024",
+      "q": "विद्युत-अपघटनी सेल में: / In an electrolytic cell:",
+      "options": [
+        "रासायनिक ऊर्जा विद्युत ऊर्जा में बदलती है / Chemical energy is converted into electricity",
+        "विद्युत ऊर्जा से अस्वतः रासायनिक अभिक्रिया कराई जाती है / Electrical energy drives a non-spontaneous chemical reaction",
+        "कोई रेडॉक्स अभिक्रिया नहीं होती / No redox reaction occurs",
+        "ऐनोड पर अपचयन होता है / Reduction occurs at the anode"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: विद्युत-अपघटनी सेल में बाह्य विद्युत स्रोत से अस्वतः अभिक्रिया संपन्न होती है।\nEnglish: In an electrolytic cell an external source drives a non-spontaneous reaction."
+    },
+    {
+      "id": "C12CHE-02-025",
+      "q": "डेनियल सेल में ऐनोड है: / In a Daniell cell, the anode is:",
+      "options": [
+        "लवण सेतु / Salt bridge",
+        "जिंक इलेक्ट्रोड / Zinc electrode",
+        "कॉपर इलेक्ट्रोड / Copper electrode",
+        "प्लैटिनम इलेक्ट्रोड / Platinum electrode"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: डेनियल सेल में Zn का ऑक्सीकरण (Zn → Zn²⁺ + 2e⁻) होता है, अतः Zn ऐनोड है।\nEnglish: In a Daniell cell Zn is oxidised (Zn → Zn²⁺ + 2e⁻), so Zn is the anode."
+    },
+    {
+      "id": "C12CHE-02-026",
+      "q": "गैल्वेनी सेल में ऐनोड पर होता है: / At the anode of a galvanic cell:",
+      "options": [
+        "अवक्षेपण / Precipitation",
+        "ऑक्सीकरण / Oxidation",
+        "अपचयन / Reduction",
+        "उदासीनीकरण / Neutralisation"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ऐनोड पर सदैव ऑक्सीकरण तथा कैथोड पर अपचयन होता है।\nEnglish: Oxidation always occurs at the anode and reduction at the cathode."
+    },
+    {
+      "id": "C12CHE-02-027",
+      "q": "गैल्वेनी सेल में ऐनोड की ध्रुवता होती है: / In a galvanic cell the polarity of the anode is:",
+      "options": [
+        "उदासीन / Neutral",
+        "धनात्मक / Positive",
+        "ऋणात्मक / Negative",
+        "बदलती रहती है / Keeps changing"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: गैल्वेनी सेल में ऐनोड पर इलेक्ट्रॉन मुक्त होते हैं, अतः यह ऋण ध्रुव है।\nEnglish: Electrons are released at the anode of a galvanic cell, so it is the negative pole."
+    },
+    {
+      "id": "C12CHE-02-028",
+      "q": "डेनियल सेल का मानक विद्युत वाहक बल (EMF) है: / The standard EMF of the Daniell cell is:",
+      "options": [
+        "1.10 V",
+        "0.34 V",
+        "0.76 V",
+        "2.00 V"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: E°सेल = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = 0.34 − (−0.76) = 1.10 V ।\nEnglish: E°cell = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = 0.34 − (−0.76) = 1.10 V."
+    },
+    {
+      "id": "C12CHE-02-029",
+      "q": "लवण सेतु का कार्य है: / The function of a salt bridge is to:",
+      "options": [
+        "इलेक्ट्रॉनों का प्रवाह कराना / Carry electrons",
+        "विद्युत परिपथ पूर्ण करना तथा विलयनों की वैद्युत उदासीनता बनाए रखना / Complete the circuit and maintain electrical neutrality of the solutions",
+        "सेल का EMF बढ़ाना / Increase the EMF of the cell",
+        "विलयनों को मिलाना / Mix the two solutions"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: लवण सेतु आयनों के प्रवाह द्वारा आंतरिक परिपथ पूरा करता है तथा आवेश संचय रोकता है।\nEnglish: The salt bridge completes the internal circuit by ion flow and prevents charge build-up."
+    },
+    {
+      "id": "C12CHE-02-030",
+      "q": "किसी गैल्वेनी सेल से लवण सेतु हटा देने पर सेल का वोल्टेज: / After removing the salt bridge of a galvanic cell, the voltage of the cell:",
+      "options": [
+        "दोगुना हो जाता है / Doubles",
+        "अपरिवर्तित रहता है / Remains unchanged",
+        "शून्य हो जाता है / Drops to zero",
+        "बढ़ जाता है / Increases"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: लवण सेतु हटाने पर परिपथ अपूर्ण हो जाता है और धारा बंद होकर वोल्टेज शून्य हो जाता है। (UP Board 2024, 347 GA)\nEnglish: Removing the salt bridge breaks the circuit; current stops and voltage drops to zero. (UP Board 2024, 347 GA)"
+    },
+    {
+      "id": "C12CHE-02-031",
+      "q": "लवण सेतु में प्रयुक्त विद्युत-अपघट्य होना चाहिए: / The electrolyte used in a salt bridge should be:",
+      "options": [
+        "KCl या KNO₃ जिसके धनायन व ऋणायन की गतिशीलता लगभग समान हो / KCl or KNO₃, whose cation and anion have nearly equal mobility",
+        "ग्लूकोस / Glucose",
+        "HCl",
+        "CuSO₄"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: KCl/KNO₃ के आयनों की गतिशीलता लगभग समान होती है और ये इलेक्ट्रोड अभिक्रियाओं में भाग नहीं लेते।\nEnglish: Ions of KCl/KNO₃ have nearly equal mobilities and do not take part in electrode reactions."
+    },
+    {
+      "id": "C12CHE-02-032",
+      "q": "मानक हाइड्रोजन इलेक्ट्रोड (SHE) का इलेक्ट्रोड विभव है: / The electrode potential of the standard hydrogen electrode is:",
+      "options": [
+        "−0.76 V",
+        "0.34 V",
+        "0.2 V",
+        "0.0 V"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: परिपाटी के अनुसार सभी ताप पर SHE का मानक इलेक्ट्रोड विभव शून्य माना जाता है। (UP Board 2024, 347 GA)\nEnglish: By convention the standard electrode potential of SHE is taken as zero at all temperatures. (UP Board 2024, 347 GA)"
+    },
+    {
+      "id": "C12CHE-02-033",
+      "q": "मानक हाइड्रोजन इलेक्ट्रोड में H⁺ आयनों की सान्द्रता तथा H₂ गैस का दाब होता है: / In the standard hydrogen electrode, H⁺ concentration and H₂ pressure are:",
+      "options": [
+        "0.1 M तथा 1 bar / 0.1 M and 1 bar",
+        "2 M तथा 2 bar / 2 M and 2 bar",
+        "1 M तथा 1 bar / 1 M and 1 bar",
+        "1 M तथा 10 bar / 1 M and 10 bar"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: SHE: Pt(s) | H₂(g, 1 bar) | H⁺(aq, 1 M) ।\nEnglish: SHE: Pt(s) | H₂(g, 1 bar) | H⁺(aq, 1 M)."
+    },
+    {
+      "id": "C12CHE-02-034",
+      "q": "मानक हाइड्रोजन इलेक्ट्रोड में प्रयुक्त धातु है: / The metal used in the standard hydrogen electrode is:",
+      "options": [
+        "ताँबा / Copper",
+        "जिंक / Zinc",
+        "चाँदी / Silver",
+        "प्लैटिनीकृत प्लैटिनम / Platinised platinum"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: प्लैटिनम ब्लैक से लेपित प्लैटिनम पन्नी पर H₂ अधिशोषित होकर इलेक्ट्रोड बनाती है।\nEnglish: Platinum foil coated with platinum black adsorbs H₂ to form the electrode."
+    },
+    {
+      "id": "C12CHE-02-035",
+      "q": "मानक सेल विभव का सही सूत्र है: / The correct expression for standard cell potential is:",
+      "options": [
+        "E°सेल = E°कैथोड × E°ऐनोड / E°cell = E°cathode × E°anode",
+        "E°सेल = E°कैथोड − E°ऐनोड / E°cell = E°cathode − E°anode",
+        "E°सेल = E°ऐनोड − E°कैथोड / E°cell = E°anode − E°cathode",
+        "E°सेल = E°कैथोड + E°ऐनोड / E°cell = E°cathode + E°anode"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मानक अपचयन विभवों से E°सेल = E°दायाँ (कैथोड) − E°बायाँ (ऐनोड)।\nEnglish: Using standard reduction potentials, E°cell = E°right (cathode) − E°left (anode)."
+    },
+    {
+      "id": "C12CHE-02-036",
+      "q": "Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s) सेल का मानक EMF है (E°Zn²⁺/Zn = −0.76 V, E°Ag⁺/Ag = +0.80 V): / The standard EMF of the cell Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s) is (E°Zn²⁺/Zn = −0.76 V, E°Ag⁺/Ag = +0.80 V):",
+      "options": [
+        "1.56 V",
+        "0.04 V",
+        "0.84 V",
+        "2.36 V"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: E° = 0.80 − (−0.76) = 1.56 V; Ag⁺ के गुणांक 2 से E° नहीं बदलता।\nEnglish: E° = 0.80 − (−0.76) = 1.56 V; the coefficient 2 does not change E°."
+    },
+    {
+      "id": "C12CHE-02-037",
+      "q": "मानक अपचयन विभव जितना अधिक ऋणात्मक हो, धातु उतनी ही: / The more negative the standard reduction potential, the metal is:",
+      "options": [
+        "कम क्रियाशील / Less reactive",
+        "प्रबल अपचायक / A stronger reducing agent",
+        "उत्कृष्ट धातु / A more noble metal",
+        "प्रबल ऑक्सीकारक / A stronger oxidising agent"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अधिक ऋणात्मक E° वाली धातु आसानी से इलेक्ट्रॉन त्यागती है, अतः प्रबल अपचायक है।\nEnglish: A metal with more negative E° loses electrons easily, so it is a stronger reducing agent."
+    },
+    {
+      "id": "C12CHE-02-038",
+      "q": "तीन धातु धनायनों X, Y, Z के मानक अपचयन विभव क्रमशः +0.52 V, −3.03 V तथा −1.18 V हैं। धातुओं की अपचायक क्षमता का बढ़ता क्रम है: / The standard reduction potentials of three metal cations X, Y and Z are +0.52 V, −3.03 V and −1.18 V. The increasing order of reducing power of the metals is:",
+      "options": [
+        "Y < Z < X",
+        "Z < X < Y",
+        "X < Z < Y",
+        "X < Y < Z"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: E° जितना ऋणात्मक, अपचायक क्षमता उतनी अधिक: X (+0.52) < Z (−1.18) < Y (−3.03)। (UP Board 2024, 347 GC)\nEnglish: More negative E° means stronger reducer: X (+0.52) < Z (−1.18) < Y (−3.03). (UP Board 2024, 347 GC)"
+    },
+    {
+      "id": "C12CHE-02-039",
+      "q": "निम्नलिखित में से प्रबलतम ऑक्सीकारक है: / The strongest oxidising agent among the following is:",
+      "options": [
+        "F₂ (E° = +2.87 V)",
+        "Li⁺ (E° = −3.05 V)",
+        "Zn²⁺ (E° = −0.76 V)",
+        "Cu²⁺ (E° = +0.34 V)"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: F₂ का मानक अपचयन विभव सर्वाधिक धनात्मक है, अतः यह सबसे आसानी से अपचयित होकर प्रबलतम ऑक्सीकारक है।\nEnglish: F₂ has the most positive reduction potential, so it is reduced most easily – the strongest oxidiser."
+    },
+    {
+      "id": "C12CHE-02-040",
+      "q": "विद्युत-रासायनिक श्रेणी में प्रबलतम अपचायक है: / In the electrochemical series, the strongest reducing agent is:",
+      "options": [
+        "लीथियम / Lithium",
+        "सोना / Gold",
+        "हाइड्रोजन / Hydrogen",
+        "फ्लुओरीन / Fluorine"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Li का E°(Li⁺/Li) = −3.05 V सबसे कम है, अतः Li प्रबलतम अपचायक है।\nEnglish: Li has the lowest E°(Li⁺/Li) = −3.05 V, so it is the strongest reducing agent."
+    },
+    {
+      "id": "C12CHE-02-041",
+      "q": "CuSO₄ विलयन को जिंक के पात्र में नहीं रखा जा सकता, क्योंकि: / CuSO₄ solution cannot be stored in a zinc vessel because:",
+      "options": [
+        "Zn जल से अभिक्रिया करता है / Zn reacts with water",
+        "CuSO₄ अवक्षेपित होता है / CuSO₄ precipitates",
+        "Cu, Zn²⁺ को अपचयित कर देता है / Cu reduces Zn²⁺ ions",
+        "Zn, Cu²⁺ को अपचयित कर देता है / Zn reduces Cu²⁺ ions"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: E°(Zn²⁺/Zn) < E°(Cu²⁺/Cu), अतः Zn + Cu²⁺ → Zn²⁺ + Cu स्वतः होती है।\nEnglish: Since E°(Zn²⁺/Zn) < E°(Cu²⁺/Cu), Zn + Cu²⁺ → Zn²⁺ + Cu is spontaneous."
+    },
+    {
+      "id": "C12CHE-02-042",
+      "q": "इलेक्ट्रोड अभिक्रिया Mⁿ⁺ + ne⁻ → M के लिए नर्न्स्ट समीकरण (298 K) है: / The Nernst equation at 298 K for Mⁿ⁺ + ne⁻ → M is:",
+      "options": [
+        "E = E° − (0.059 n) log[Mⁿ⁺]",
+        "E = E° − 0.059 log(n[Mⁿ⁺])",
+        "E = E° − (0.059/n) log(1/[Mⁿ⁺])",
+        "E = E° + (0.059/n) log(1/[Mⁿ⁺])"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: E = E° − (2.303RT/nF) log(1/[Mⁿ⁺]), जहाँ 298 K पर 2.303RT/F = 0.059 V ।\nEnglish: E = E° − (2.303RT/nF) log(1/[Mⁿ⁺]); at 298 K 2.303RT/F = 0.059 V."
+    },
+    {
+      "id": "C12CHE-02-043",
+      "q": "अभिक्रिया 2Cr(s) + 3Cd²⁺(aq) → 2Cr³⁺(aq) + 3Cd(s) के सेल का नर्न्स्ट समीकरण है: / The Nernst equation for the cell reaction 2Cr(s) + 3Cd²⁺(aq) → 2Cr³⁺(aq) + 3Cd(s) is:",
+      "options": [
+        "E = E° − (RT/3F) ln([Cr³⁺]²/[Cd²⁺]³)",
+        "E = E° + (RT/6F) ln([Cr³⁺]²/[Cd²⁺]³)",
+        "E = E° − (RT/6F) ln([Cr³⁺]²/[Cd²⁺]³)",
+        "E = E° − (RT/6F) ln([Cd²⁺]³/[Cr³⁺]²)"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: यहाँ n = 6 तथा Q = [Cr³⁺]²/[Cd²⁺]³; E = E° − (RT/nF) ln Q । (UP Board 2026, 347 EA)\nEnglish: Here n = 6 and Q = [Cr³⁺]²/[Cd²⁺]³; E = E° − (RT/nF) ln Q. (UP Board 2026, 347 EA)"
+    },
+    {
+      "id": "C12CHE-02-044",
+      "q": "298 K पर 2.303 RT/F का मान लगभग है: / The value of 2.303 RT/F at 298 K is approximately:",
+      "options": [
+        "0.0257 V",
+        "8.314 V",
+        "0.059 V",
+        "0.59 V"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 2.303 × 8.314 × 298/96487 ≈ 0.0591 V ।\nEnglish: 2.303 × 8.314 × 298/96487 ≈ 0.0591 V."
+    },
+    {
+      "id": "C12CHE-02-045",
+      "q": "हाइड्रोजन इलेक्ट्रोड H⁺ + e⁻ → ½H₂ (1 bar) का pH = 10 वाले विलयन में विभव है (298 K): / The potential of a hydrogen electrode (H₂ at 1 bar) in a solution of pH 10 at 298 K is:",
+      "options": [
+        "−0.59 V",
+        "+0.59 V",
+        "0.00 V",
+        "−0.059 V"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: E = −0.059 pH = −0.059 × 10 = −0.59 V ।\nEnglish: E = −0.059 × pH = −0.059 × 10 = −0.59 V."
+    },
+    {
+      "id": "C12CHE-02-046",
+      "q": "गिब्स ऊर्जा परिवर्तन और सेल EMF में संबंध है: / The relation between Gibbs energy change and cell EMF is:",
+      "options": [
+        "ΔG = −nF/E",
+        "ΔG = nFE",
+        "ΔG = −nFE",
+        "ΔG = −E/nF"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ΔrG = −nFE सेल तथा मानक अवस्था में ΔrG° = −nFE°सेल ।\nEnglish: ΔrG = −nFE(cell), and under standard conditions ΔrG° = −nFE°(cell)."
+    },
+    {
+      "id": "C12CHE-02-047",
+      "q": "किसी सेल अभिक्रिया के स्वतः होने के लिए: / For a cell reaction to be spontaneous:",
+      "options": [
+        "E सेल तथा ΔG दोनों धनात्मक हों / Both E(cell) and ΔG are positive",
+        "E सेल धनात्मक तथा ΔG ऋणात्मक हो / E(cell) is positive and ΔG is negative",
+        "E सेल ऋणात्मक तथा ΔG धनात्मक हो / E(cell) is negative and ΔG is positive",
+        "E सेल शून्य हो / E(cell) is zero"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ΔG = −nFE से E > 0 होने पर ΔG < 0, अभिक्रिया स्वतः होती है।\nEnglish: From ΔG = −nFE, E > 0 gives ΔG < 0, so the reaction is spontaneous."
+    },
+    {
+      "id": "C12CHE-02-048",
+      "q": "डेनियल सेल (E° = 1.1 V, n = 2) के लिए ΔrG° का मान है (F = 96487 C mol⁻¹): / For the Daniell cell (E° = 1.1 V, n = 2), ΔrG° is (F = 96487 C mol⁻¹):",
+      "options": [
+        "+212.27 kJ mol⁻¹",
+        "−424.5 kJ mol⁻¹",
+        "−212.27 kJ mol⁻¹",
+        "−106.1 kJ mol⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ΔrG° = −2 × 96487 × 1.1 = −212271 J mol⁻¹ ≈ −212.27 kJ mol⁻¹ ।\nEnglish: ΔrG° = −2 × 96487 × 1.1 = −212271 J mol⁻¹ ≈ −212.27 kJ mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-049",
+      "q": "मानक सेल विभव E° और साम्य स्थिरांक K_c में संबंध (298 K) है: / The relation between E°cell and equilibrium constant K_c at 298 K is:",
+      "options": [
+        "E° = −(0.059/n) log K_c",
+        "E° = (n/0.059) log K_c",
+        "E° = 0.059 n log K_c",
+        "E° = (0.059/n) log K_c"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: साम्य पर E = 0, अतः E° = (2.303RT/nF) log K_c = (0.059/n) log K_c ।\nEnglish: At equilibrium E = 0, so E° = (2.303RT/nF) log K_c = (0.059/n) log K_c."
+    },
+    {
+      "id": "C12CHE-02-050",
+      "q": "यदि किसी सेल अभिक्रिया के लिए E°सेल = 0.059 V तथा n = 1 है, तो K_c का मान है: / If E°cell = 0.059 V and n = 1 for a cell reaction, the value of K_c is:",
+      "options": [
+        "0.1",
+        "100",
+        "10",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: log K_c = nE°/0.059 = 1, अतः K_c = 10 ।\nEnglish: log K_c = nE°/0.059 = 1, so K_c = 10."
+    },
+    {
+      "id": "C12CHE-02-051",
+      "q": "साम्यावस्था पर किसी सेल का EMF होता है: / At equilibrium, the EMF of a cell is:",
+      "options": [
+        "अनंत / Infinite",
+        "E° के बराबर / Equal to E°",
+        "शून्य / Zero",
+        "अधिकतम / Maximum"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: साम्य पर ΔG = 0, अतः E सेल = 0 ।\nEnglish: At equilibrium ΔG = 0, so E(cell) = 0."
+    },
+    {
+      "id": "C12CHE-02-052",
+      "q": "फैराडे का प्रथम नियम है: / Faraday's first law of electrolysis states:",
+      "options": [
+        "EMF ताप पर निर्भर नहीं करता / EMF is independent of temperature",
+        "जमा पदार्थ का द्रव्यमान उसके परमाणु क्रमांक के समानुपाती होता है / The mass deposited is proportional to atomic number",
+        "इलेक्ट्रोड पर जमा पदार्थ का द्रव्यमान प्रवाहित आवेश की मात्रा के समानुपाती होता है / The mass deposited at an electrode is proportional to the quantity of electricity passed",
+        "विलयन की चालकता सान्द्रता के समानुपाती होती है / Conductivity is proportional to concentration"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: m = Z Q = Z I t, जहाँ Z विद्युत-रासायनिक तुल्यांक है।\nEnglish: m = Z Q = Z I t, where Z is the electrochemical equivalent."
+    },
+    {
+      "id": "C12CHE-02-053",
+      "q": "फैराडे के द्वितीय नियम के अनुसार, समान आवेश प्रवाहित करने पर विभिन्न पदार्थों के जमा द्रव्यमान समानुपाती होते हैं: / By Faraday's second law, for the same charge, masses of different substances deposited are proportional to their:",
+      "options": [
+        "घनत्वों के / Densities",
+        "रासायनिक तुल्यांकी द्रव्यमानों के / Chemical equivalent masses",
+        "आयतन के / Volumes",
+        "परमाणु क्रमांकों के / Atomic numbers"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: w₁/w₂ = E₁/E₂, जहाँ E तुल्यांकी द्रव्यमान (परमाणु द्रव्यमान/संयोजकता) है।\nEnglish: w₁/w₂ = E₁/E₂, where E is equivalent mass (atomic mass/valency)."
+    },
+    {
+      "id": "C12CHE-02-054",
+      "q": "1 फैराडे आवेश बराबर है: / One faraday of charge equals:",
+      "options": [
+        "1 मोल इलेक्ट्रॉनों का आवेश (≈ 96487 C) / Charge on 1 mol of electrons (≈ 96487 C)",
+        "1 इलेक्ट्रॉन का आवेश / Charge on one electron",
+        "6.022 × 10²³ कूलॉम / 6.022 × 10²³ coulomb",
+        "1 कूलॉम / 1 coulomb"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: 1 F = N_A × e = 6.022 × 10²³ × 1.602 × 10⁻¹⁹ ≈ 96487 C mol⁻¹ ।\nEnglish: 1 F = N_A × e = 6.022 × 10²³ × 1.602 × 10⁻¹⁹ ≈ 96487 C mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-055",
+      "q": "1 मोल Al³⁺ को Al में अपचयित करने के लिए आवश्यक आवेश है: / The charge required to reduce 1 mol of Al³⁺ to Al is:",
+      "options": [
+        "1F",
+        "2F",
+        "3F",
+        "6F"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Al³⁺ + 3e⁻ → Al, अतः 3 मोल इलेक्ट्रॉन = 3F आवश्यक हैं।\nEnglish: Al³⁺ + 3e⁻ → Al, so 3 mol electrons = 3F are needed."
+    },
+    {
+      "id": "C12CHE-02-056",
+      "q": "1 मोल MnO₄⁻ को Mn²⁺ में अपचयित करने हेतु आवश्यक आवेश है: / The charge needed to reduce 1 mol MnO₄⁻ to Mn²⁺ is:",
+      "options": [
+        "5F (4.825 × 10⁵ C)",
+        "2F (1.93 × 10⁵ C)",
+        "3F (2.89 × 10⁵ C)",
+        "7F (6.75 × 10⁵ C)"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Mn की ऑक्सीकरण अवस्था +7 से +2 होती है, अतः 5 इलेक्ट्रॉन = 5 × 96500 = 4.825 × 10⁵ C ।\nEnglish: Mn changes from +7 to +2, so 5 electrons = 5 × 96500 = 4.825 × 10⁵ C."
+    },
+    {
+      "id": "C12CHE-02-057",
+      "q": "CuSO₄ विलयन में 1.5 A धारा 10 मिनट तक प्रवाहित करने पर कैथोड पर जमा Cu का द्रव्यमान लगभग है (Cu = 63.5): / A current of 1.5 A is passed through CuSO₄ solution for 10 minutes. The mass of Cu deposited at the cathode is about (Cu = 63.5):",
+      "options": [
+        "2.96 g",
+        "0.148 g",
+        "0.592 g",
+        "0.296 g"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Q = 1.5 × 600 = 900 C; m = (63.5/2) × 900/96500 = 0.296 g ।\nEnglish: Q = 1.5 × 600 = 900 C; m = (63.5/2) × 900/96500 = 0.296 g."
+    },
+    {
+      "id": "C12CHE-02-058",
+      "q": "गलित NaCl के विद्युत अपघटन में कैथोड पर प्राप्त होता है: / In electrolysis of molten NaCl, the product at the cathode is:",
+      "options": [
+        "ऑक्सीजन गैस / Oxygen gas",
+        "क्लोरीन गैस / Chlorine gas",
+        "हाइड्रोजन गैस / Hydrogen gas",
+        "सोडियम धातु / Sodium metal"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: गलित NaCl में कैथोड पर Na⁺ + e⁻ → Na तथा ऐनोड पर Cl₂ मुक्त होती है।\nEnglish: In molten NaCl, Na⁺ + e⁻ → Na at the cathode and Cl₂ at the anode."
+    },
+    {
+      "id": "C12CHE-02-059",
+      "q": "जलीय NaCl के विद्युत अपघटन में कैथोड पर मुक्त होता है: / In electrolysis of aqueous NaCl, the product at the cathode is:",
+      "options": [
+        "Cl₂ गैस / Cl₂ gas",
+        "O₂ गैस / O₂ gas",
+        "Na धातु / Na metal",
+        "H₂ गैस / H₂ gas"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जल का अपचयन (E° = −0.83 V) Na⁺ के अपचयन (−2.71 V) से अधिक सरल है, अतः H₂ मुक्त होती है।\nEnglish: Reduction of water (E° = −0.83 V) is easier than of Na⁺ (−2.71 V), so H₂ is evolved."
+    },
+    {
+      "id": "C12CHE-02-060",
+      "q": "जलीय NaCl के विद्युत अपघटन में ऐनोड पर O₂ के स्थान पर Cl₂ मुक्त होती है, कारण है: / In electrolysis of aqueous NaCl, Cl₂ rather than O₂ is evolved at the anode due to:",
+      "options": [
+        "Cl⁻ का E° अधिक ऋणात्मक होना / More negative E° of Cl⁻",
+        "ऑक्सीजन का अतिविभव (ओवरवोल्टेज) / Overpotential of oxygen",
+        "O₂ का अधिक विलेय होना / Higher solubility of O₂",
+        "Na⁺ का ऑक्सीकरण / Oxidation of Na⁺"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: जल के ऑक्सीकरण हेतु अतिविभव अधिक होने से Cl⁻ का ऑक्सीकरण वरीय होता है।\nEnglish: Water oxidation needs a large overpotential, so Cl⁻ oxidation is preferred."
+    },
+    {
+      "id": "C12CHE-02-061",
+      "q": "तनु H₂SO₄ के विद्युत अपघटन में ऐनोड पर मुक्त होती है: / In electrolysis of dilute H₂SO₄, the gas evolved at the anode is:",
+      "options": [
+        "H₂",
+        "O₂",
+        "SO₂",
+        "H₂S"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: तनु H₂SO₄ में ऐनोड पर जल का ऑक्सीकरण: 2H₂O → O₂ + 4H⁺ + 4e⁻ ।\nEnglish: In dilute H₂SO₄ water is oxidised at the anode: 2H₂O → O₂ + 4H⁺ + 4e⁻."
+    },
+    {
+      "id": "C12CHE-02-062",
+      "q": "शुष्क सेल (लेक्लांशे सेल) में ऐनोड है: / In a dry cell (Leclanché cell), the anode is:",
+      "options": [
+        "जिंक का पात्र / Zinc container",
+        "MnO₂",
+        "ग्रेफाइट की छड़ / Graphite rod",
+        "NH₄Cl"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: शुष्क सेल में जिंक पात्र ऐनोड तथा MnO₂ व कार्बन से घिरी ग्रेफाइट छड़ कैथोड है।\nEnglish: In a dry cell the zinc container is the anode and the graphite rod surrounded by MnO₂ and carbon is the cathode."
+    },
+    {
+      "id": "C12CHE-02-063",
+      "q": "शुष्क सेल का वोल्टेज लगभग होता है: / The voltage of a dry cell is about:",
+      "options": [
+        "1.5 V",
+        "0.5 V",
+        "1.1 V",
+        "2.0 V"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: लेक्लांशे शुष्क सेल लगभग 1.25–1.5 V देता है।\nEnglish: A Leclanché dry cell gives about 1.25–1.5 V."
+    },
+    {
+      "id": "C12CHE-02-064",
+      "q": "शुष्क सेल में कैथोड पर अपचयित होने वाला पदार्थ है: / In a dry cell, the substance reduced at the cathode is:",
+      "options": [
+        "ZnCl₂",
+        "Zn",
+        "NH₃",
+        "MnO₂"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कैथोड अभिक्रिया: MnO₂ + NH₄⁺ + e⁻ → MnO(OH) + NH₃; Mn +4 से +3 में अपचयित होता है।\nEnglish: Cathode: MnO₂ + NH₄⁺ + e⁻ → MnO(OH) + NH₃; Mn is reduced from +4 to +3."
+    },
+    {
+      "id": "C12CHE-02-065",
+      "q": "मरकरी सेल का वोल्टेज जीवनकाल भर लगभग स्थिर (1.35 V) रहता है, क्योंकि: / The mercury cell gives a nearly constant voltage (1.35 V) throughout its life because:",
+      "options": [
+        "इसमें लवण सेतु होता है / It has a salt bridge",
+        "इसमें तरल विद्युत-अपघट्य बदलता रहता है / Its liquid electrolyte keeps changing",
+        "सम्पूर्ण सेल अभिक्रिया में कोई आयन विलयन में नहीं आता / The overall cell reaction involves no ions in solution",
+        "यह पुनः आवेशित होता है / It is rechargeable"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सम्पूर्ण अभिक्रिया Zn(Hg) + HgO → ZnO + Hg(l) में विलयन में आयन सान्द्रता नहीं बदलती।\nEnglish: The overall reaction Zn(Hg) + HgO → ZnO + Hg(l) involves no change in ionic concentration."
+    },
+    {
+      "id": "C12CHE-02-066",
+      "q": "निम्नलिखित में से द्वितीयक सेल है: / Which of the following is a secondary cell?",
+      "options": [
+        "सीसा संचायक सेल / Lead storage battery",
+        "मरकरी सेल / Mercury cell",
+        "डेनियल सेल / Daniell cell",
+        "शुष्क सेल / Dry cell"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: द्वितीयक सेल को पुनः आवेशित किया जा सकता है, जैसे सीसा संचायक व निकैल-कैडमियम सेल।\nEnglish: Secondary cells can be recharged, e.g. lead storage and nickel-cadmium cells."
+    },
+    {
+      "id": "C12CHE-02-067",
+      "q": "सीसा संचायक सेल में प्रयुक्त विद्युत-अपघट्य है: / The electrolyte used in a lead storage battery is:",
+      "options": [
+        "लगभग 38% H₂SO₄ विलयन / About 38% H₂SO₄ solution",
+        "NH₄Cl का पेस्ट / Paste of NH₄Cl",
+        "KOH विलयन / KOH solution",
+        "HgO"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सीसा संचायक सेल में लगभग 38% सल्फ्यूरिक अम्ल विलयन विद्युत-अपघट्य होता है।\nEnglish: The lead storage battery uses about 38% sulphuric acid as electrolyte."
+    },
+    {
+      "id": "C12CHE-02-068",
+      "q": "सीसा संचायक सेल के निरावेशन (डिस्चार्ज) के समय कैथोड पर होने वाली अभिक्रिया है: / During discharge of a lead storage battery, the cathode reaction is:",
+      "options": [
+        "Pb²⁺ + 2e⁻ → Pb",
+        "Pb + SO₄²⁻ → PbSO₄ + 2e⁻",
+        "PbSO₄ + 2e⁻ → Pb + SO₄²⁻",
+        "PbO₂ + SO₄²⁻ + 4H⁺ + 2e⁻ → PbSO₄ + 2H₂O"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: निरावेशन पर कैथोड (PbO₂ से भरी लेड ग्रिड) पर PbO₂ अपचयित होकर PbSO₄ बनता है।\nEnglish: On discharge PbO₂ at the cathode (lead grid packed with PbO₂) is reduced to PbSO₄."
+    },
+    {
+      "id": "C12CHE-02-069",
+      "q": "सीसा संचायक सेल के निरावेशन पर सल्फ्यूरिक अम्ल का घनत्व: / On discharging a lead storage battery, the density of sulphuric acid:",
+      "options": [
+        "बढ़ता है / Increases",
+        "घटता है / Decreases",
+        "पहले बढ़ता फिर घटता है / First increases then decreases",
+        "अपरिवर्तित रहता है / Remains unchanged"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: निरावेशन में H₂SO₄ खर्च होकर PbSO₄ व जल बनता है, अतः अम्ल का घनत्व घटता है।\nEnglish: On discharge H₂SO₄ is consumed forming PbSO₄ and water, so acid density falls."
+    },
+    {
+      "id": "C12CHE-02-070",
+      "q": "सीसा संचायक सेल की सम्पूर्ण निरावेशन अभिक्रिया है: / The overall discharge reaction of a lead storage battery is:",
+      "options": [
+        "2PbSO₄ + 2H₂O → Pb + PbO₂ + 2H₂SO₄",
+        "PbO₂ + H₂ → Pb + H₂O₂",
+        "Pb + H₂SO₄ → PbSO₄ + H₂",
+        "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: निरावेशन पर ऐनोड Pb तथा कैथोड PbO₂ दोनों PbSO₄ में बदलते हैं।\nEnglish: On discharge both Pb (anode) and PbO₂ (cathode) are converted to PbSO₄."
+    },
+    {
+      "id": "C12CHE-02-071",
+      "q": "निकैल-कैडमियम सेल का लाभ है: / An advantage of the nickel-cadmium cell is:",
+      "options": [
+        "इसमें द्रव पारा होता है / It contains liquid mercury",
+        "यह बहुत सस्ता है / It is very cheap",
+        "यह प्राथमिक सेल है / It is a primary cell",
+        "लंबा जीवनकाल और पुनः आवेशनीय / Longer life and rechargeable"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Ni-Cd सेल पुनः आवेशनीय है तथा सीसा संचायक सेल से अधिक जीवनकाल वाला है, यद्यपि महँगा है।\nEnglish: The Ni-Cd cell is rechargeable with longer life than a lead storage cell, though costly."
+    },
+    {
+      "id": "C12CHE-02-072",
+      "q": "किस सेल में यह अभिक्रिया होती है: 2H₂(g) + O₂(g) → 2H₂O(l)? / In which cell does the reaction 2H₂(g) + O₂(g) → 2H₂O(l) take place?",
+      "options": [
+        "सीसा संचायक सेल / Lead accumulator battery",
+        "ईंधन सेल / Fuel cell",
+        "शुष्क सेल / Dry cell",
+        "मरकरी सेल / Mercury cell"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: H₂–O₂ ईंधन सेल में हाइड्रोजन के दहन की ऊर्जा सीधे विद्युत ऊर्जा में बदलती है। (UP Board 2026, 347 EF)\nEnglish: In the H₂–O₂ fuel cell the energy of hydrogen combustion is converted directly into electricity. (UP Board 2026, 347 EF)"
+    },
+    {
+      "id": "C12CHE-02-073",
+      "q": "H₂–O₂ ईंधन सेल का प्रयोग किस अंतरिक्ष कार्यक्रम में विद्युत शक्ति हेतु किया गया? / The H₂–O₂ fuel cell was used for electric power in which space programme?",
+      "options": [
+        "चंद्रयान / Chandrayaan",
+        "वॉयेजर / Voyager",
+        "मंगलयान / Mangalyaan",
+        "अपोलो अंतरिक्ष कार्यक्रम / Apollo space programme"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: अपोलो कार्यक्रम में ईंधन सेल से विद्युत तथा उत्पन्न जल का पेयजल के रूप में उपयोग हुआ।\nEnglish: In the Apollo programme fuel cells supplied electricity and the water produced was used for drinking."
+    },
+    {
+      "id": "C12CHE-02-074",
+      "q": "H₂–O₂ ईंधन सेल में कैथोड पर होने वाली अभिक्रिया है: / In the H₂–O₂ fuel cell, the cathode reaction is:",
+      "options": [
+        "H₂ → 2H⁺ + 2e⁻",
+        "O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+        "4OH⁻ → O₂ + 2H₂O + 4e⁻",
+        "2H₂ + 4OH⁻ → 4H₂O + 4e⁻"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सान्द्र जलीय NaOH में कैथोड पर O₂ का अपचयन होकर OH⁻ बनते हैं।\nEnglish: In concentrated aqueous NaOH, O₂ is reduced at the cathode to OH⁻."
+    },
+    {
+      "id": "C12CHE-02-075",
+      "q": "ईंधन सेल की दक्षता सामान्य ताप-विद्युत संयंत्रों की तुलना में: / Compared to thermal power plants, the efficiency of a fuel cell is:",
+      "options": [
+        "कम (लगभग 10%) होती है / Lower (about 10%)",
+        "समान होती है / The same",
+        "अधिक (लगभग 70%) होती है / Higher (about 70%)",
+        "शून्य होती है / Zero"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ईंधन सेल रासायनिक ऊर्जा को सीधे विद्युत में बदलते हैं, अतः दक्षता ~70% होती है जबकि ताप संयंत्रों की ~40%।\nEnglish: Fuel cells convert chemical energy directly to electricity (~70% efficiency) vs ~40% for thermal plants."
+    },
+    {
+      "id": "C12CHE-02-076",
+      "q": "ईंधन सेल का एक प्रमुख लाभ है: / A major advantage of fuel cells is:",
+      "options": [
+        "ये केवल प्रत्यावर्ती धारा देते हैं / They give only alternating current",
+        "इनमें पारा प्रयुक्त होता है / They use mercury",
+        "इन्हें ईंधन की आवश्यकता नहीं होती / They need no fuel",
+        "प्रदूषण-मुक्त होना / They are pollution-free"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: H₂–O₂ ईंधन सेल का उत्पाद केवल जल है, अतः यह पर्यावरण-अनुकूल है।\nEnglish: The only product of the H₂–O₂ fuel cell is water, so it is eco-friendly."
+    },
+    {
+      "id": "C12CHE-02-077",
+      "q": "संक्षारण मूलतः है: / Corrosion is essentially:",
+      "options": [
+        "एक भौतिक प्रक्रम / A purely physical process",
+        "एक विद्युत-रासायनिक प्रक्रम / An electrochemical process",
+        "एक प्रकाश-रासायनिक प्रक्रम / A photochemical process",
+        "एक नाभिकीय प्रक्रम / A nuclear process"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: संक्षारण में धातु की सतह पर सूक्ष्म विद्युत-रासायनिक सेल बनते हैं।\nEnglish: In corrosion tiny electrochemical cells form on the metal surface."
+    },
+    {
+      "id": "C12CHE-02-078",
+      "q": "लोहे पर जंग का रासायनिक सूत्र है: / The chemical formula of rust on iron is:",
+      "options": [
+        "Fe₃O₄",
+        "FeCO₃",
+        "FeO",
+        "Fe₂O₃·xH₂O"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जंग जलयोजित फ़ेरिक ऑक्साइड Fe₂O₃·xH₂O है।\nEnglish: Rust is hydrated ferric oxide Fe₂O₃·xH₂O."
+    },
+    {
+      "id": "C12CHE-02-079",
+      "q": "लोहे के संक्षारण में ऐनोडी क्षेत्र पर होने वाली अभिक्रिया है: / In rusting of iron, the reaction at the anodic spot is:",
+      "options": [
+        "Fe³⁺ + 3e⁻ → Fe",
+        "2H⁺ + 2e⁻ → H₂",
+        "2Fe(s) → 2Fe²⁺ + 4e⁻",
+        "O₂ + 4H⁺ + 4e⁻ → 2H₂O"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऐनोड पर Fe का ऑक्सीकरण होता है; कैथोड पर O₂ का H⁺ की उपस्थिति में अपचयन होता है।\nEnglish: Iron is oxidised at the anode; O₂ is reduced at the cathode in presence of H⁺."
+    },
+    {
+      "id": "C12CHE-02-080",
+      "q": "लोहे पर जिंक की परत चढ़ाना (गैल्वनीकरण) संक्षारण रोकता है, क्योंकि: / Galvanisation (coating iron with zinc) prevents corrosion because:",
+      "options": [
+        "Zn जल को अवशोषित करता है / Zn absorbs water",
+        "Zn लोहे से कम सक्रिय है / Zn is less active than iron",
+        "Zn अधिक सक्रिय होने से स्वयं ऑक्सीकृत होकर लोहे की रक्षा करता है / Zn, being more active, gets oxidised itself and protects iron",
+        "Zn लोहे को अपचयित करता है / Zn reduces iron"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Zn का E° (−0.76 V), Fe (−0.44 V) से कम है, अतः Zn बलिदानी ऐनोड की तरह कार्य करता है।\nEnglish: Zn has lower E° (−0.76 V) than Fe (−0.44 V), so it acts as a sacrificial anode."
+    },
+    {
+      "id": "C12CHE-02-081",
+      "q": "संक्षारण से बचाव के लिए लोहे के पाइप को मैग्नीशियम ब्लॉक से जोड़ना कहलाता है: / Connecting an iron pipe to a block of magnesium to prevent corrosion is called:",
+      "options": [
+        "वल्कनीकरण / Vulcanisation",
+        "विद्युत लेपन / Electroplating",
+        "ऐनोडीकरण / Anodising",
+        "कैथोडिक (बलिदानी) संरक्षण / Cathodic (sacrificial) protection"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Mg अधिक सक्रिय होने से ऑक्सीकृत होता है और लोहा कैथोड बनकर सुरक्षित रहता है।\nEnglish: Mg, being more active, is oxidised while iron becomes the cathode and is protected."
+    },
+    {
+      "id": "C12CHE-02-082",
+      "q": "निम्नलिखित में से कौन संक्षारण को बढ़ाता है? / Which of the following accelerates corrosion?",
+      "options": [
+        "शुष्क वायु / Dry air",
+        "पेंट की परत / Coat of paint",
+        "तेल की परत / Coat of oil",
+        "नमी और विद्युत-अपघट्य (जैसे लवण) की उपस्थिति / Presence of moisture and electrolytes (e.g. salt)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: नमी व लवण विद्युत-अपघट्य का कार्य कर सूक्ष्म सेलों को सक्रिय बनाते हैं।\nEnglish: Moisture and salts act as electrolyte and activate the tiny cells."
+    },
+    {
+      "id": "C12CHE-02-083",
+      "q": "Zn | Zn²⁺(1 M) ‖ Cu²⁺(1 M) | Cu में '‖' दर्शाता है: / In Zn | Zn²⁺(1 M) ‖ Cu²⁺(1 M) | Cu, the symbol '‖' represents:",
+      "options": [
+        "लवण सेतु / Salt bridge",
+        "बाह्य परिपथ / External circuit",
+        "इलेक्ट्रोड / Electrode",
+        "प्रावस्था सीमा / Phase boundary"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सेल आरेख में एकल रेखा प्रावस्था सीमा तथा दोहरी रेखा लवण सेतु दर्शाती है।\nEnglish: In a cell diagram, a single line shows a phase boundary and a double line the salt bridge."
+    },
+    {
+      "id": "C12CHE-02-084",
+      "q": "सेल के आरेख में ऐनोड को लिखा जाता है: / In a cell notation, the anode is written on the:",
+      "options": [
+        "दाईं ओर / Right side",
+        "बाईं ओर / Left side",
+        "बीच में / Middle",
+        "कहीं भी / Anywhere"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: परिपाटी के अनुसार ऐनोड बाईं ओर तथा कैथोड दाईं ओर लिखा जाता है।\nEnglish: By convention the anode is written on the left and the cathode on the right."
+    },
+    {
+      "id": "C12CHE-02-085",
+      "q": "यदि बाह्य विरोधी विभव 1.1 V से अधिक हो, तो डेनियल सेल में: / In a Daniell cell, if the external opposing potential exceeds 1.1 V:",
+      "options": [
+        "धारा विपरीत दिशा में प्रवाहित होती है और सेल विद्युत-अपघटनी सेल की भाँति कार्य करता है / Current flows in the reverse direction and it works as an electrolytic cell",
+        "धारा बढ़ जाती है / Current increases",
+        "सेल फट जाता है / The cell explodes",
+        "कोई परिवर्तन नहीं होता / Nothing changes"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: E_ext > 1.1 V होने पर Cu का ऑक्सीकरण व Zn²⁺ का अपचयन होता है – विद्युत-अपघटनी सेल।\nEnglish: With E_ext > 1.1 V, Cu dissolves and Zn²⁺ is reduced – the cell becomes electrolytic."
+    },
+    {
+      "id": "C12CHE-02-086",
+      "q": "बाह्य विरोधी विभव ठीक 1.1 V होने पर डेनियल सेल में: / When the external opposing potential is exactly 1.1 V in a Daniell cell:",
+      "options": [
+        "Cu ऐनोड बन जाता है / Cu becomes the anode",
+        "धारा Zn से Cu की ओर बहती है / Current flows from Zn to Cu",
+        "धारा अधिकतम होती है / Current is maximum",
+        "कोई धारा प्रवाहित नहीं होती / No current flows"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बाह्य विभव सेल विभव के बराबर होने पर अभिक्रिया रुक जाती है और धारा शून्य होती है।\nEnglish: When external potential equals cell potential the reaction stops and current is zero."
+    },
+    {
+      "id": "C12CHE-02-087",
+      "q": "मानक अवस्थाओं में किसी इलेक्ट्रोड के विभव को कहते हैं: / The potential of an electrode under standard conditions is called:",
+      "options": [
+        "सेल स्थिरांक / Cell constant",
+        "संधि विभव / Junction potential",
+        "अतिविभव / Overpotential",
+        "मानक इलेक्ट्रोड विभव / Standard electrode potential"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 1 M सान्द्रता, 1 bar दाब तथा 298 K पर इलेक्ट्रोड विभव मानक इलेक्ट्रोड विभव (E°) है।\nEnglish: Electrode potential at 1 M, 1 bar and 298 K is the standard electrode potential (E°)."
+    },
+    {
+      "id": "C12CHE-02-088",
+      "q": "ऑक्सीकरण की आधुनिक परिभाषा है: / The modern definition of oxidation is:",
+      "options": [
+        "न्यूट्रॉनों का त्याग / Loss of neutrons",
+        "प्रोटॉनों का ग्रहण / Gain of protons",
+        "इलेक्ट्रॉनों का ग्रहण / Gain of electrons",
+        "इलेक्ट्रॉनों का त्याग / Loss of electrons"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऑक्सीकरण में इलेक्ट्रॉन त्यागे जाते हैं तथा ऑक्सीकरण संख्या बढ़ती है।\nEnglish: In oxidation electrons are lost and oxidation number increases."
+    },
+    {
+      "id": "C12CHE-02-089",
+      "q": "अभिक्रिया Zn + Cu²⁺ → Zn²⁺ + Cu में अपचायक है: / In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, the reducing agent is:",
+      "options": [
+        "Cu²⁺",
+        "Zn",
+        "Cu",
+        "Zn²⁺"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Zn इलेक्ट्रॉन देकर स्वयं ऑक्सीकृत होता है और Cu²⁺ को अपचयित करता है।\nEnglish: Zn donates electrons, is itself oxidised and reduces Cu²⁺."
+    },
+    {
+      "id": "C12CHE-02-090",
+      "q": "K₂Cr₂O₇ में Cr की ऑक्सीकरण संख्या है: / The oxidation number of Cr in K₂Cr₂O₇ is:",
+      "options": [
+        "+7",
+        "+12",
+        "+3",
+        "+6"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 2(+1) + 2x + 7(−2) = 0 ⇒ x = +6 ।\nEnglish: 2(+1) + 2x + 7(−2) = 0 ⇒ x = +6."
+    },
+    {
+      "id": "C12CHE-02-091",
+      "q": "0.1 M तथा 0.01 M KCl विलयनों में से किसकी मोलर चालकता अधिक है? / Which has higher molar conductivity: 0.1 M or 0.01 M KCl solution?",
+      "options": [
+        "0.1 M KCl",
+        "दोनों की समान / Both equal",
+        "0.01 M KCl",
+        "निर्धारित नहीं किया जा सकता / Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: तनु विलयन में अंतरा-आयनिक आकर्षण कम होने से Λm अधिक होती है।\nEnglish: In a more dilute solution interionic attraction is lower, so Λm is higher."
+    },
+    {
+      "id": "C12CHE-02-092",
+      "q": "सीमांत मोलर चालकता (Λ°m) का अर्थ है: / Limiting molar conductivity (Λ°m) refers to molar conductivity:",
+      "options": [
+        "1 M सान्द्रता पर / At 1 M concentration",
+        "संतृप्त विलयन में / In a saturated solution",
+        "अनंत तनुता (सान्द्रता → शून्य) पर / At infinite dilution (concentration → zero)",
+        "गलित अवस्था में / In the molten state"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सान्द्रता शून्य की ओर जाने पर मोलर चालकता का सीमांत मान Λ°m कहलाता है।\nEnglish: The limiting value of molar conductivity as concentration approaches zero is Λ°m."
+    },
+    {
+      "id": "C12CHE-02-093",
+      "q": "चालकता मापन में दिष्ट धारा (DC) के स्थान पर प्रत्यावर्ती धारा (AC) का प्रयोग होता है, क्योंकि: / In conductivity measurement AC is used instead of DC because:",
+      "options": [
+        "AC से विलयन गर्म होता है / AC heats the solution",
+        "AC अधिक सस्ती है / AC is cheaper",
+        "DC से चालकता बढ़ जाती है / DC increases conductivity",
+        "DC से विद्युत अपघटन होकर विलयन का संघटन बदल जाता है / DC causes electrolysis and changes the composition of the solution"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दिष्ट धारा से इलेक्ट्रोडों पर उत्पाद बनते हैं (ध्रुवण), अतः AC का प्रयोग होता है।\nEnglish: DC causes electrolysis/polarisation at electrodes, so AC is used."
+    },
+    {
+      "id": "C12CHE-02-094",
+      "q": "सान्द्रता 0.001028 mol L⁻¹ ऐसीटिक अम्ल की चालकता 4.95 × 10⁻⁵ S cm⁻¹ है। मोलर चालकता लगभग है: / The conductivity of 0.001028 mol L⁻¹ acetic acid is 4.95 × 10⁻⁵ S cm⁻¹. Its molar conductivity is about:",
+      "options": [
+        "481.5 S cm² mol⁻¹",
+        "48.15 S cm² mol⁻¹",
+        "0.4815 S cm² mol⁻¹",
+        "4.815 S cm² mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Λm = 4.95 × 10⁻⁵ × 1000/0.001028 = 48.15 S cm² mol⁻¹ ।\nEnglish: Λm = 4.95 × 10⁻⁵ × 1000/0.001028 = 48.15 S cm² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-095",
+      "q": "0.001 M KCl विलयन की चालकता 1.5 × 10⁻⁴ S cm⁻¹ है। मोलर चालकता है: / The conductivity of 0.001 M KCl is 1.5 × 10⁻⁴ S cm⁻¹. Its molar conductivity is:",
+      "options": [
+        "15 S cm² mol⁻¹",
+        "1.5 S cm² mol⁻¹",
+        "150 S cm² mol⁻¹",
+        "1500 S cm² mol⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Λm = 1.5 × 10⁻⁴ × 1000/0.001 = 150 S cm² mol⁻¹ ।\nEnglish: Λm = 1.5 × 10⁻⁴ × 1000/0.001 = 150 S cm² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-096",
+      "q": "विद्युत-अपघटनी विलयन में आवेश का वहन किसके द्वारा होता है? / In an electrolytic solution, charge is carried by:",
+      "options": [
+        "आयनों की गति / Movement of ions",
+        "मुक्त इलेक्ट्रॉनों / Free electrons",
+        "प्रोटॉनों के उत्सर्जन / Emission of protons",
+        "न्यूट्रॉनों / Neutrons"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: विद्युत-अपघटनी (आयनिक) चालकता आयनों के प्रवास द्वारा होती है।\nEnglish: Electrolytic (ionic) conduction occurs by migration of ions."
+    },
+    {
+      "id": "C12CHE-02-097",
+      "q": "विद्युत-अपघटनी चालकता को प्रभावित नहीं करने वाला कारक है: / Which factor does NOT affect electrolytic conductivity?",
+      "options": [
+        "विलयन को रखने वाले पात्र का रंग / Colour of the container holding the solution",
+        "विलायक की प्रकृति व श्यानता / Nature and viscosity of solvent",
+        "विद्युत-अपघट्य की प्रकृति / Nature of the electrolyte",
+        "ताप / Temperature"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: चालकता विद्युत-अपघट्य की प्रकृति, आयनों के आकार/विलायकन, विलायक, सान्द्रता और ताप पर निर्भर करती है।\nEnglish: Conductivity depends on electrolyte nature, ion size/solvation, solvent, concentration and temperature."
+    },
+    {
+      "id": "C12CHE-02-098",
+      "q": "298 K पर अभिक्रिया Ni(s) + 2Ag⁺(0.002 M) → Ni²⁺(0.160 M) + 2Ag(s) के लिए E° = 1.05 V है। सेल का EMF लगभग है: / For Ni(s) + 2Ag⁺(0.002 M) → Ni²⁺(0.160 M) + 2Ag(s), E° = 1.05 V at 298 K. The cell EMF is about:",
+      "options": [
+        "0.525 V",
+        "1.186 V",
+        "0.914 V",
+        "1.05 V"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: E = 1.05 − (0.059/2) log(0.160/(0.002)²) = 1.05 − 0.0295 × log(4 × 10⁴) = 1.05 − 0.136 = 0.914 V ।\nEnglish: E = 1.05 − (0.059/2) log(0.160/(0.002)²) = 1.05 − 0.0295 × 4.602 = 0.914 V."
+    },
+    {
+      "id": "C12CHE-02-099",
+      "q": "सान्द्रता बढ़ाने पर नर्न्स्ट समीकरण के अनुसार Cu²⁺/Cu इलेक्ट्रोड का अपचयन विभव: / According to the Nernst equation, on increasing [Cu²⁺], the reduction potential of the Cu²⁺/Cu electrode:",
+      "options": [
+        "बढ़ता है / Increases",
+        "अपरिवर्तित रहता है / Remains unchanged",
+        "शून्य हो जाता है / Becomes zero",
+        "घटता है / Decreases"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: E = E° − (0.059/2) log(1/[Cu²⁺]); [Cu²⁺] बढ़ने पर log पद घटता है और E बढ़ता है।\nEnglish: E = E° − (0.059/2) log(1/[Cu²⁺]); higher [Cu²⁺] makes E larger."
+    },
+    {
+      "id": "C12CHE-02-100",
+      "q": "विद्युत-रासायनिक तुल्यांक (Z) का मात्रक है: / The unit of electrochemical equivalent (Z) is:",
+      "options": [
+        "g C⁻¹ (ग्राम प्रति कूलॉम) / g C⁻¹ (gram per coulomb)",
+        "g A⁻¹",
+        "A s⁻¹",
+        "C g⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: m = Z Q से Z = m/Q, अतः मात्रक g C⁻¹ (या kg C⁻¹) है।\nEnglish: From m = ZQ, Z = m/Q, so its unit is g C⁻¹ (or kg C⁻¹)."
+    },
+    {
+      "id": "C12CHE-02-101",
+      "q": "समान आवेश प्रवाहित करने पर Ag (108) और Cu (63.5) के जमा द्रव्यमानों का अनुपात है: / For the same charge passed, the ratio of masses of Ag (108) and Cu (63.5) deposited is:",
+      "options": [
+        "108 : 31.75",
+        "1 : 1",
+        "31.75 : 108",
+        "108 : 63.5"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: तुल्यांकी द्रव्यमान Ag = 108/1, Cu = 63.5/2 = 31.75; अतः अनुपात 108 : 31.75 ।\nEnglish: Equivalent masses: Ag = 108/1, Cu = 63.5/2 = 31.75; ratio 108 : 31.75."
+    },
+    {
+      "id": "C12CHE-02-102",
+      "q": "गलित CaCl₂ से 20 g कैल्सियम प्राप्त करने हेतु आवश्यक फैराडे की संख्या है (Ca = 40): / The number of faradays needed to obtain 20 g calcium from molten CaCl₂ (Ca = 40) is:",
+      "options": [
+        "2 F",
+        "0.5 F",
+        "1 F",
+        "4 F"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 20 g = 0.5 mol Ca; Ca²⁺ + 2e⁻ → Ca, अतः 0.5 × 2 = 1 F ।\nEnglish: 20 g = 0.5 mol Ca; Ca²⁺ + 2e⁻ → Ca, so 0.5 × 2 = 1 F."
+    },
+    {
+      "id": "C12CHE-02-103",
+      "q": "निम्नलिखित में से किस धातु को उसके जलीय लवण के विद्युत अपघटन से प्राप्त नहीं किया जा सकता? / Which metal cannot be obtained by electrolysis of its aqueous salt solution?",
+      "options": [
+        "जिंक / Zinc",
+        "ताँबा / Copper",
+        "चाँदी / Silver",
+        "सोडियम / Sodium"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Na⁺ का E° बहुत ऋणात्मक है, अतः जलीय विलयन में जल का अपचयन (H₂) पहले होता है।\nEnglish: Na⁺ has a very negative E°, so water is reduced (H₂) first in aqueous solution."
+    },
+    {
+      "id": "C12CHE-02-104",
+      "q": "ऐसीटिक अम्ल के विलयन में अनंत तनुता की ओर चालकता वक्र: / For acetic acid, the plot of Λm vs √C near infinite dilution:",
+      "options": [
+        "सीधी रेखा होता है / Is a straight line",
+        "नीचे की ओर झुकता है / Slopes downward sharply",
+        "क्षैतिज होता है / Is horizontal",
+        "तीव्रता से ऊपर उठता है / Rises steeply"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दुर्बल विद्युत-अपघट्य का वियोजन तनुता पर तीव्रता से बढ़ता है, अतः Λm भी तीव्रता से बढ़ती है।\nEnglish: Dissociation of a weak electrolyte increases sharply on dilution, so Λm rises steeply."
+    },
+    {
+      "id": "C12CHE-02-105",
+      "q": "CH₃COOH के लिए Λ°m = 390.5 S cm² mol⁻¹ है। यदि किसी सान्द्रता पर α = 0.1 हो, तो Λm है: / For CH₃COOH, Λ°m = 390.5 S cm² mol⁻¹. If α = 0.1 at some concentration, Λm is:",
+      "options": [
+        "3.905 S cm² mol⁻¹",
+        "390.5 S cm² mol⁻¹",
+        "39.05 S cm² mol⁻¹",
+        "3905 S cm² mol⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Λm = α Λ°m = 0.1 × 390.5 = 39.05 S cm² mol⁻¹ ।\nEnglish: Λm = α Λ°m = 0.1 × 390.5 = 39.05 S cm² mol⁻¹."
+    },
+    {
+      "id": "C12CHE-02-106",
+      "q": "कथन: तनुता बढ़ाने पर विलयन की चालकता घटती है। कारण: तनुता पर प्रति इकाई आयतन आयनों की संख्या घटती है। / Assertion: Conductivity of a solution decreases on dilution. Reason: The number of ions per unit volume decreases on dilution.",
+      "options": [
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: κ प्रति इकाई आयतन आयनों पर निर्भर है, जो तनुता पर घटते हैं; अतः कारण सही व्याख्या है।\nEnglish: κ depends on ions per unit volume, which fall on dilution; so the reason explains the assertion."
+    },
+    {
+      "id": "C12CHE-02-107",
+      "q": "कथन: Cu, तनु H₂SO₄ से H₂ गैस मुक्त नहीं करता। कारण: Cu का मानक अपचयन विभव हाइड्रोजन से अधिक है। / Assertion: Cu does not liberate H₂ from dilute H₂SO₄. Reason: Cu has a higher standard reduction potential than hydrogen.",
+      "options": [
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation",
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: E°(Cu²⁺/Cu) = +0.34 V > 0, अतः Cu, H⁺ को H₂ में अपचयित नहीं कर सकता।\nEnglish: E°(Cu²⁺/Cu) = +0.34 V > 0, so Cu cannot reduce H⁺ to H₂."
+    },
+    {
+      "id": "C12CHE-02-108",
+      "q": "2 A की धारा 965 सेकंड तक प्रवाहित करने पर प्रवाहित इलेक्ट्रॉनों के मोल हैं: / When a current of 2 A is passed for 965 s, the moles of electrons passed are:",
+      "options": [
+        "0.01 mol",
+        "0.02 mol",
+        "2 mol",
+        "0.2 mol"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Q = 2 × 965 = 1930 C; मोल e⁻ = 1930/96500 = 0.02 mol ।\nEnglish: Q = 2 × 965 = 1930 C; mol e⁻ = 1930/96500 = 0.02 mol."
+    },
+    {
+      "id": "C12CHE-02-109",
+      "q": "मानक अवस्था में Mg²⁺/Mg (E° = −2.36 V) तथा Ag⁺/Ag (E° = +0.80 V) से बने सेल का E°सेल है: / The E°cell of a cell made from Mg²⁺/Mg (E° = −2.36 V) and Ag⁺/Ag (E° = +0.80 V) is:",
+      "options": [
+        "1.58 V",
+        "3.16 V",
+        "1.56 V",
+        "−3.16 V"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: E° = 0.80 − (−2.36) = 3.16 V; Mg ऐनोड तथा Ag कैथोड है।\nEnglish: E° = 0.80 − (−2.36) = 3.16 V; Mg is the anode and Ag the cathode."
+    },
+    {
+      "id": "C12CHE-02-110",
+      "q": "निम्नलिखित में से कौन सा धातु तनु HCl से H₂ मुक्त करता है? / Which of the following metals liberates H₂ from dilute HCl?",
+      "options": [
+        "Zn",
+        "Au",
+        "Ag",
+        "Cu"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जिन धातुओं का E° ऋणात्मक है (जैसे Zn, −0.76 V), वे अम्ल से H₂ विस्थापित करती हैं।\nEnglish: Metals with negative E° (e.g. Zn, −0.76 V) displace H₂ from acids."
+    },
+    {
+      "id": "C12CHE-02-111",
+      "q": "सीसा संचायक सेल के आवेशन (चार्जिंग) के समय: / During charging of a lead storage battery:",
+      "options": [
+        "H₂SO₄ का घनत्व घटता है / Density of H₂SO₄ decreases",
+        "Pb, PbSO₄ में बदलता है / Pb is converted to PbSO₄",
+        "सेल विद्युत ऊर्जा देता है / The cell supplies electrical energy",
+        "PbSO₄, ऐनोड पर PbO₂ तथा कैथोड पर Pb में परिवर्तित होता है / PbSO₄ is converted to PbO₂ at the anode and Pb at the cathode"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: आवेशन पर निरावेशन अभिक्रिया उलट जाती है: 2PbSO₄ + 2H₂O → Pb + PbO₂ + 2H₂SO₄ ।\nEnglish: On charging the discharge reaction reverses: 2PbSO₄ + 2H₂O → Pb + PbO₂ + 2H₂SO₄."
+    },
+    {
+      "id": "C12CHE-02-112",
+      "q": "मरकरी सेल का प्रयोग प्रायः होता है: / The mercury cell is commonly used in:",
+      "options": [
+        "अंतरिक्ष यान के मुख्य इंजन में / Main engines of spacecraft",
+        "श्रवण यंत्र व घड़ियों जैसे छोटे उपकरणों में / Small devices like hearing aids and watches",
+        "मोटर वाहनों की बैटरी में / Automobile batteries",
+        "विद्युत संयंत्रों में / Power stations"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मरकरी सेल कम धारा वाले छोटे उपकरणों हेतु उपयुक्त है।\nEnglish: The mercury cell suits small low-current devices."
+    },
+    {
+      "id": "C12CHE-02-113",
+      "q": "गैल्वेनी सेल में इलेक्ट्रॉन बाह्य परिपथ में प्रवाहित होते हैं: / In a galvanic cell, electrons flow in the external circuit from:",
+      "options": [
+        "दोनों दिशाओं में समान रूप से / Equally in both directions",
+        "लवण सेतु से ऐनोड की ओर / Salt bridge to anode",
+        "ऐनोड से कैथोड की ओर / Anode to cathode",
+        "कैथोड से ऐनोड की ओर / Cathode to anode"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: इलेक्ट्रॉन ऐनोड (ऋण ध्रुव) से कैथोड (धन ध्रुव) की ओर तथा धारा विपरीत दिशा में बहती है।\nEnglish: Electrons flow from anode (−) to cathode (+); conventional current flows opposite."
+    },
+    {
+      "id": "C12CHE-02-114",
+      "q": "मानक हाइड्रोजन इलेक्ट्रोड के सापेक्ष Cu²⁺/Cu का मानक अपचयन विभव है: / The standard reduction potential of Cu²⁺/Cu relative to SHE is:",
+      "options": [
+        "+0.34 V",
+        "−0.34 V",
+        "−0.76 V",
+        "+0.80 V"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Pt | H₂ | H⁺ ‖ Cu²⁺ | Cu सेल का मापित EMF 0.34 V है, अतः E°(Cu²⁺/Cu) = +0.34 V ।\nEnglish: The cell Pt | H₂ | H⁺ ‖ Cu²⁺ | Cu gives 0.34 V, so E°(Cu²⁺/Cu) = +0.34 V."
+    },
+    {
+      "id": "C12CHE-02-115",
+      "q": "मानक हाइड्रोजन इलेक्ट्रोड के सापेक्ष Zn²⁺/Zn का मानक अपचयन विभव −0.76 V है। इसका अर्थ है: / E°(Zn²⁺/Zn) = −0.76 V means that:",
+      "options": [
+        "Zn²⁺, H₂ को ऑक्सीकृत करता है / Zn²⁺ oxidises H₂",
+        "Zn कभी ऑक्सीकृत नहीं होता / Zn never gets oxidised",
+        "Zn, H⁺ आयनों को हाइड्रोजन में अपचयित कर सकता है / Zn can reduce H⁺ ions to hydrogen",
+        "Zn उत्कृष्ट धातु है / Zn is a noble metal"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऋणात्मक E° दर्शाता है कि Zn, हाइड्रोजन से अधिक आसानी से ऑक्सीकृत होता है।\nEnglish: Negative E° shows Zn is oxidised more easily than hydrogen."
+    }
+  ]
+}

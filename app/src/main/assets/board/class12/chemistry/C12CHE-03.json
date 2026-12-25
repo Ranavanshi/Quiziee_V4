@@ -1,0 +1,1231 @@
+{
+  "chapter": 3,
+  "chapterName": "रासायनिक बलगतिकी / Chemical Kinetics",
+  "subject": "Chemistry",
+  "questions": [
+    {
+      "id": "C12CHE-03-001",
+      "q": "रासायनिक बलगतिकी में किसका अध्ययन किया जाता है? / Chemical kinetics deals with the study of:",
+      "options": [
+        "केवल अभिक्रिया की संभाव्यता / Only feasibility of a reaction",
+        "अभिक्रिया की दर तथा उसकी क्रियाविधि / Rate of reaction and its mechanism",
+        "केवल ऊष्मा परिवर्तन / Only heat changes",
+        "केवल साम्य स्थिरांक / Only equilibrium constant"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: रासायनिक बलगतिकी अभिक्रिया वेग, उसे प्रभावित करने वाले कारकों और क्रियाविधि का अध्ययन है।\nEnglish: Chemical kinetics studies reaction rates, the factors affecting them, and mechanisms."
+    },
+    {
+      "id": "C12CHE-03-002",
+      "q": "अभिक्रिया वेग का मात्रक है: / The unit of rate of reaction is:",
+      "options": [
+        "s⁻¹",
+        "mol⁻¹ L s",
+        "mol L⁻¹ s⁻¹",
+        "L mol⁻¹ s⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: वेग = सान्द्रता में परिवर्तन / समय, अतः मात्रक mol L⁻¹ s⁻¹ है।\nEnglish: Rate = change in concentration / time, so unit is mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-003",
+      "q": "गैसीय अभिक्रिया के लिए वेग का मात्रक हो सकता है: / For a gaseous reaction, the unit of rate can be:",
+      "options": [
+        "s atm",
+        "atm⁻¹ s",
+        "atm² s⁻¹",
+        "atm s⁻¹"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: गैसों की सान्द्रता आंशिक दाब में व्यक्त करने पर वेग का मात्रक atm s⁻¹ होता है।\nEnglish: When concentration is expressed as partial pressure, the rate unit is atm s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-004",
+      "q": "अभिक्रिया R → P के लिए औसत वेग है: / For R → P, the average rate is:",
+      "options": [
+        "+Δ[R]/Δt = −Δ[P]/Δt",
+        "Δ[P] × Δt",
+        "−Δ[R]/Δt = +Δ[P]/Δt",
+        "Δ[R] × Δt"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अभिकारक की सान्द्रता घटती है, अतः ऋण चिह्न लगाते हैं; उत्पाद की सान्द्रता बढ़ती है।\nEnglish: Reactant concentration decreases (hence minus sign); product concentration increases."
+    },
+    {
+      "id": "C12CHE-03-005",
+      "q": "तात्क्षणिक वेग ज्ञात किया जाता है: / Instantaneous rate is obtained from:",
+      "options": [
+        "सान्द्रता–समय वक्र के किसी बिंदु पर स्पर्शरेखा की प्रवणता से / Slope of the tangent at a point on the concentration–time curve",
+        "साम्य स्थिरांक से / The equilibrium constant",
+        "पूरे समय अंतराल के औसत से / The average over the whole interval",
+        "केवल प्रारंभिक सान्द्रता से / Only from initial concentration"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: तात्क्षणिक वेग = −d[R]/dt, जो वक्र पर स्पर्शरेखा की प्रवणता है।\nEnglish: Instantaneous rate = −d[R]/dt, the slope of the tangent on the curve."
+    },
+    {
+      "id": "C12CHE-03-006",
+      "q": "अभिक्रिया ½A → 2B के लिए A के वियोजन की दर तथा B के बनने की दर में संबंध है: / For the reaction ½A → 2B, the rate of disappearance of A and rate of formation of B are related as:",
+      "options": [
+        "−d[A]/dt = ¼ d[B]/dt",
+        "−d[A]/dt = 2 d[B]/dt",
+        "−d[A]/dt = ½ d[B]/dt",
+        "−d[A]/dt = 4 d[B]/dt"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: वेग = −2 d[A]/dt = ½ d[B]/dt, अतः −d[A]/dt = ¼ d[B]/dt । (UP Board 2024, 347 GA)\nEnglish: Rate = −2 d[A]/dt = ½ d[B]/dt, so −d[A]/dt = ¼ d[B]/dt. (UP Board 2024, 347 GA)"
+    },
+    {
+      "id": "C12CHE-03-007",
+      "q": "अभिक्रिया 2HI → H₂ + I₂ के लिए वेग है: / For 2HI → H₂ + I₂, the rate is:",
+      "options": [
+        "d[HI]/dt = d[H₂]/dt",
+        "−½ d[HI]/dt = d[H₂]/dt = d[I₂]/dt",
+        "−2 d[HI]/dt = d[H₂]/dt",
+        "−d[HI]/dt = 2 d[I₂]/dt"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वेग = −(1/2) d[HI]/dt = d[H₂]/dt = d[I₂]/dt (स्टॉइकियोमीट्री गुणांक से विभाजित)।\nEnglish: Rate = −(1/2) d[HI]/dt = d[H₂]/dt = d[I₂]/dt (divided by stoichiometric coefficients)."
+    },
+    {
+      "id": "C12CHE-03-008",
+      "q": "5Br⁻ + BrO₃⁻ + 6H⁺ → 3Br₂ + 3H₂O में Br₂ के बनने की दर तथा Br⁻ के लुप्त होने की दर में संबंध है: / In 5Br⁻ + BrO₃⁻ + 6H⁺ → 3Br₂ + 3H₂O, the relation between rate of formation of Br₂ and disappearance of Br⁻ is:",
+      "options": [
+        "d[Br₂]/dt = −(5/3) d[Br⁻]/dt",
+        "d[Br₂]/dt = −d[Br⁻]/dt",
+        "d[Br₂]/dt = −5 d[Br⁻]/dt",
+        "d[Br₂]/dt = −(3/5) d[Br⁻]/dt"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: −(1/5) d[Br⁻]/dt = (1/3) d[Br₂]/dt ⇒ d[Br₂]/dt = −(3/5) d[Br⁻]/dt ।\nEnglish: −(1/5) d[Br⁻]/dt = (1/3) d[Br₂]/dt ⇒ d[Br₂]/dt = −(3/5) d[Br⁻]/dt."
+    },
+    {
+      "id": "C12CHE-03-009",
+      "q": "N₂ + 3H₂ → 2NH₃ में यदि H₂ के लुप्त होने की दर 0.3 mol L⁻¹ s⁻¹ है, तो NH₃ के बनने की दर है: / In N₂ + 3H₂ → 2NH₃, if H₂ disappears at 0.3 mol L⁻¹ s⁻¹, NH₃ forms at:",
+      "options": [
+        "0.3 mol L⁻¹ s⁻¹",
+        "0.2 mol L⁻¹ s⁻¹",
+        "0.1 mol L⁻¹ s⁻¹",
+        "0.45 mol L⁻¹ s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: (1/2) d[NH₃]/dt = −(1/3) d[H₂]/dt ⇒ d[NH₃]/dt = (2/3) × 0.3 = 0.2 mol L⁻¹ s⁻¹ ।\nEnglish: (1/2) d[NH₃]/dt = −(1/3) d[H₂]/dt ⇒ d[NH₃]/dt = (2/3) × 0.3 = 0.2 mol L⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-010",
+      "q": "वेग नियम (rate law) है: / A rate law is:",
+      "options": [
+        "ऊष्मागतिकी का नियम / A law of thermodynamics",
+        "साम्य स्थिरांक का व्यंजक / The expression of equilibrium constant",
+        "संतुलित समीकरण से सदैव लिखा गया व्यंजक / An expression always written from the balanced equation",
+        "अभिक्रिया वेग का अभिकारकों की सान्द्रता के पदों में व्यंजक, जो प्रयोग द्वारा निर्धारित होता है / The expression of rate in terms of reactant concentrations, determined experimentally"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: वेग नियम प्रायोगिक रूप से ज्ञात होता है; घातांक स्टॉइकियोमीट्री गुणांकों के बराबर हों, यह आवश्यक नहीं।\nEnglish: The rate law is experimental; exponents need not equal stoichiometric coefficients."
+    },
+    {
+      "id": "C12CHE-03-011",
+      "q": "यदि वेग नियम वेग = k[A]²[B]⁰ है, तो अभिक्रिया की कोटि है: / If the rate law is rate = k[A]²[B]⁰, the order of reaction is:",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: कोटि = घातांकों का योग = 2 + 0 = 2 । (UP Board 2026, 347 EA)\nEnglish: Order = sum of exponents = 2 + 0 = 2. (UP Board 2026, 347 EA)"
+    },
+    {
+      "id": "C12CHE-03-012",
+      "q": "वेग = k[A]^(1/2)[B]^(3/2) वाली अभिक्रिया की समग्र कोटि है: / The overall order of a reaction with rate = k[A]^(1/2)[B]^(3/2) is:",
+      "options": [
+        "0.5",
+        "3",
+        "1.5",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कोटि = 1/2 + 3/2 = 2 (द्वितीय कोटि)।\nEnglish: Order = 1/2 + 3/2 = 2 (second order)."
+    },
+    {
+      "id": "C12CHE-03-013",
+      "q": "वेग = k[A]^(3/2)[B]^(−1) वाली अभिक्रिया की कोटि है: / The order of a reaction with rate = k[A]^(3/2)[B]^(−1) is:",
+      "options": [
+        "1/2",
+        "3/2",
+        "−1",
+        "5/2"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: कोटि = 3/2 + (−1) = 1/2 ।\nEnglish: Order = 3/2 + (−1) = 1/2."
+    },
+    {
+      "id": "C12CHE-03-014",
+      "q": "अभिक्रिया की कोटि के बारे में सही कथन है: / The correct statement about order of reaction is:",
+      "options": [
+        "यह कभी शून्य नहीं होती / It can never be zero",
+        "यह सदैव आण्विकता के बराबर होती है / It is always equal to molecularity",
+        "यह शून्य, भिन्नात्मक या पूर्णांक हो सकती है / It can be zero, fractional or a whole number",
+        "यह सदैव पूर्णांक होती है / It is always a whole number"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कोटि प्रायोगिक राशि है, जो 0, भिन्न या पूर्णांक (कभी-कभी ऋणात्मक भी) हो सकती है।\nEnglish: Order is experimental and may be zero, fractional or integral (even negative)."
+    },
+    {
+      "id": "C12CHE-03-015",
+      "q": "अभिक्रिया की आण्विकता के बारे में सही कथन है: / The correct statement about molecularity is:",
+      "options": [
+        "यह भिन्नात्मक हो सकती है / It can be fractional",
+        "यह शून्य हो सकती है / It can be zero",
+        "यह सदैव पूर्णांक होती है तथा शून्य नहीं हो सकती / It is always a whole number and cannot be zero",
+        "यह प्रयोग से ज्ञात होती है / It is determined experimentally"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: आण्विकता प्राथमिक पद में एक साथ टकराने वाले कणों की संख्या है, अतः 1, 2 या 3 पूर्णांक होती है।\nEnglish: Molecularity is the number of species colliding in an elementary step, so it is 1, 2 or 3."
+    },
+    {
+      "id": "C12CHE-03-016",
+      "q": "आण्विकता की अवधारणा लागू होती है: / The concept of molecularity is applicable to:",
+      "options": [
+        "सभी अभिक्रियाओं की समग्र अभिक्रिया पर / The overall reaction of all reactions",
+        "केवल जटिल अभिक्रियाओं पर / Only complex reactions",
+        "केवल शून्य कोटि अभिक्रियाओं पर / Only zero order reactions",
+        "केवल प्राथमिक (एकल पद) अभिक्रियाओं पर / Only elementary (single-step) reactions"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जटिल अभिक्रिया के लिए आण्विकता का अर्थ नहीं; उसकी प्रत्येक प्राथमिक अवस्था की आण्विकता होती है।\nEnglish: Molecularity has no meaning for a complex reaction as a whole; only its elementary steps have molecularity."
+    },
+    {
+      "id": "C12CHE-03-017",
+      "q": "अभिक्रिया A + 2B → उत्पाद (प्राथमिक) के लिए वेग R = k[A][B]² है। अभिक्रिया की आण्विकता है: / For the elementary reaction A + 2B → products with rate R = k[A][B]², the molecularity is:",
+      "options": [
+        "6",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: प्राथमिक अभिक्रिया में 1 A + 2 B = 3 कण टकराते हैं, अतः आण्विकता 3 । (UP Board 2023, 347 CE)\nEnglish: In this elementary step 1 A + 2 B = 3 species collide, so molecularity is 3. (UP Board 2023, 347 CE)"
+    },
+    {
+      "id": "C12CHE-03-018",
+      "q": "जटिल अभिक्रिया का सबसे धीमा पद कहलाता है: / The slowest step of a complex reaction is called:",
+      "options": [
+        "वेग निर्धारक पद / Rate determining step",
+        "साम्य पद / Equilibrium step",
+        "अंतिम पद / Final step",
+        "प्राथमिक पद / Elementary step"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: समग्र वेग सबसे धीमे पद द्वारा नियंत्रित होता है, जिसे वेग निर्धारक पद कहते हैं।\nEnglish: The overall rate is controlled by the slowest step, the rate-determining step."
+    },
+    {
+      "id": "C12CHE-03-019",
+      "q": "किस कोटि की अभिक्रिया के लिए वेग और वेग स्थिरांक के मात्रक समान होते हैं? / For which order of reaction are the units of rate and rate constant the same?",
+      "options": [
+        "द्वितीय कोटि / Second order",
+        "तृतीय कोटि / Third order",
+        "प्रथम कोटि / First order",
+        "शून्य कोटि / Zero order"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: शून्य कोटि में वेग = k, अतः दोनों का मात्रक mol L⁻¹ s⁻¹ है। (UP Board 2026, 347 EB)\nEnglish: For zero order, rate = k, so both have unit mol L⁻¹ s⁻¹. (UP Board 2026, 347 EB)"
+    },
+    {
+      "id": "C12CHE-03-020",
+      "q": "प्रथम कोटि अभिक्रिया के वेग स्थिरांक का मात्रक है: / The unit of rate constant of a first order reaction is:",
+      "options": [
+        "s⁻¹",
+        "mol⁻¹ L s⁻¹",
+        "mol² L⁻² s⁻¹",
+        "mol L⁻¹ s⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: n कोटि हेतु k का मात्रक (mol L⁻¹)^(1−n) s⁻¹; n = 1 पर s⁻¹ । (UP Board 2026, 347 EC)\nEnglish: For order n, unit of k is (mol L⁻¹)^(1−n) s⁻¹; for n = 1 it is s⁻¹. (UP Board 2026, 347 EC)"
+    },
+    {
+      "id": "C12CHE-03-021",
+      "q": "शून्य कोटि अभिक्रिया के वेग स्थिरांक का मात्रक है: / The unit of rate constant of a zero order reaction is:",
+      "options": [
+        "L² mol⁻² min⁻¹",
+        "L mol⁻¹ min⁻¹",
+        "min⁻¹",
+        "mol L⁻¹ min⁻¹"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: शून्य कोटि में k = वेग, अतः मात्रक mol L⁻¹ समय⁻¹ है। (UP Board 2026, 347 EC)\nEnglish: For zero order k = rate, so unit is mol L⁻¹ time⁻¹. (UP Board 2026, 347 EC)"
+    },
+    {
+      "id": "C12CHE-03-022",
+      "q": "द्वितीय कोटि अभिक्रिया के वेग स्थिरांक का मात्रक है: / The unit of rate constant of a second order reaction is:",
+      "options": [
+        "mol second⁻¹",
+        "litre mol⁻¹ second⁻¹",
+        "litre second⁻¹",
+        "litre mol second⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: n = 2 पर (mol L⁻¹)⁻¹ s⁻¹ = L mol⁻¹ s⁻¹ । (UP Board 2024, 347 GB)\nEnglish: For n = 2, (mol L⁻¹)⁻¹ s⁻¹ = L mol⁻¹ s⁻¹. (UP Board 2024, 347 GB)"
+    },
+    {
+      "id": "C12CHE-03-023",
+      "q": "किसी अभिक्रिया का वेग स्थिरांक 2.3 × 10⁻⁵ L mol⁻¹ s⁻¹ है। अभिक्रिया की कोटि है: / The rate constant of a reaction is 2.3 × 10⁻⁵ L mol⁻¹ s⁻¹. The order of reaction is:",
+      "options": [
+        "शून्य / Zero",
+        "द्वितीय / Second",
+        "प्रथम / First",
+        "तृतीय / Third"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: L mol⁻¹ s⁻¹ मात्रक द्वितीय कोटि अभिक्रिया का होता है। (UP Board 2023, 347 CA)\nEnglish: The unit L mol⁻¹ s⁻¹ corresponds to a second order reaction. (UP Board 2023, 347 CA)"
+    },
+    {
+      "id": "C12CHE-03-024",
+      "q": "वेग स्थिरांक का मात्रक mol L⁻¹ s⁻¹ होने पर अभिक्रिया की कोटि है: / If the unit of rate constant is mol L⁻¹ s⁻¹, the order of reaction is:",
+      "options": [
+        "प्रथम / First",
+        "तृतीय / Third",
+        "द्वितीय / Second",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: mol L⁻¹ s⁻¹ = (mol L⁻¹)^(1−n) s⁻¹ ⇒ n = 0 । (UP Board 2026, 347 EF)\nEnglish: mol L⁻¹ s⁻¹ = (mol L⁻¹)^(1−n) s⁻¹ ⇒ n = 0. (UP Board 2026, 347 EF)"
+    },
+    {
+      "id": "C12CHE-03-025",
+      "q": "तृतीय कोटि अभिक्रिया के वेग स्थिरांक का मात्रक है: / The unit of rate constant for a third order reaction is:",
+      "options": [
+        "mol⁻¹ L s⁻¹",
+        "mol⁻² L² s⁻¹",
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: n = 3 पर (mol L⁻¹)⁻² s⁻¹ = mol⁻² L² s⁻¹ ।\nEnglish: For n = 3, (mol L⁻¹)⁻² s⁻¹ = mol⁻² L² s⁻¹."
+    },
+    {
+      "id": "C12CHE-03-026",
+      "q": "शून्य कोटि अभिक्रिया का समाकलित वेग समीकरण है: / The integrated rate equation for a zero order reaction is:",
+      "options": [
+        "ln[R] = ln[R]₀ − kt",
+        "[R] = [R]₀ e^(kt)",
+        "[R] = [R]₀ − kt",
+        "1/[R] = 1/[R]₀ + kt"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: शून्य कोटि के लिए [R] = [R]₀ − kt, अर्थात् k = ([R]₀ − [R])/t ।\nEnglish: For zero order [R] = [R]₀ − kt, i.e. k = ([R]₀ − [R])/t."
+    },
+    {
+      "id": "C12CHE-03-027",
+      "q": "शून्य कोटि अभिक्रिया में [R] बनाम t आलेख होता है: / For a zero order reaction the plot of [R] vs t is:",
+      "options": [
+        "धनात्मक प्रवणता वाली सीधी रेखा / A straight line with positive slope",
+        "चरघातांकी वक्र / An exponential curve",
+        "परवलय / A parabola",
+        "ऋणात्मक प्रवणता (−k) वाली सीधी रेखा / A straight line with slope −k"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: [R] = −kt + [R]₀ सीधी रेखा का समीकरण है, प्रवणता −k तथा अंतःखंड [R]₀ ।\nEnglish: [R] = −kt + [R]₀ is a straight line with slope −k and intercept [R]₀."
+    },
+    {
+      "id": "C12CHE-03-028",
+      "q": "शून्य कोटि अभिक्रिया की अर्धायु है: / The half-life of a zero order reaction is:",
+      "options": [
+        "t½ = 1 / k[R]₀",
+        "t½ = [R]₀ / 2k",
+        "t½ = 0.693 / k",
+        "t½ = 2k / [R]₀"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: [R] = [R]₀/2 रखने पर t½ = [R]₀/2k; अर्धायु प्रारंभिक सान्द्रता के समानुपाती है।\nEnglish: Putting [R] = [R]₀/2 gives t½ = [R]₀/2k; half-life is proportional to initial concentration."
+    },
+    {
+      "id": "C12CHE-03-029",
+      "q": "शून्य कोटि अभिक्रिया का उदाहरण है: / An example of a zero order reaction is:",
+      "options": [
+        "गर्म प्लैटिनम सतह पर उच्च दाब पर NH₃ का अपघटन / Decomposition of NH₃ on hot platinum surface at high pressure",
+        "एथिल ऐसीटेट का अम्लीय जल-अपघटन / Acid hydrolysis of ethyl acetate",
+        "N₂O₅ का अपघटन / Decomposition of N₂O₅",
+        "सुक्रोस का प्रतिलोमन / Inversion of sucrose"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: उच्च दाब पर Pt सतह संतृप्त हो जाती है, अतः वेग NH₃ की सान्द्रता से स्वतंत्र होता है।\nEnglish: At high pressure the Pt surface is saturated, so rate is independent of [NH₃]."
+    },
+    {
+      "id": "C12CHE-03-030",
+      "q": "निम्नलिखित में शून्य कोटि अभिक्रिया है: / Among the following, the zero order reaction is:",
+      "options": [
+        "H₂ + Cl₂ → 2HCl (प्रकाश-रासायनिक) / H₂ + Cl₂ → 2HCl (photochemical)",
+        "CH₃COOCH₃ + H₂O → CH₃COOH + CH₃OH",
+        "2FeCl₃ + SnCl₂ → 2FeCl₂ + SnCl₄",
+        "CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जल की सतह पर H₂ व Cl₂ की प्रकाश-रासायनिक अभिक्रिया शून्य कोटि की होती है। (UP Board 2023, 347 CC)\nEnglish: The photochemical reaction of H₂ and Cl₂ over water is zero order. (UP Board 2023, 347 CC)"
+    },
+    {
+      "id": "C12CHE-03-031",
+      "q": "प्रथम कोटि अभिक्रिया का समाकलित वेग समीकरण है: / The integrated rate equation for a first order reaction is:",
+      "options": [
+        "k = (2.303/t) log([R]₀/[R])",
+        "k = (1/t)(1/[R] − 1/[R]₀)",
+        "k = (2.303/t) log([R]/[R]₀)",
+        "k = (1/t)([R]₀ − [R])"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: प्रथम कोटि हेतु ln([R]₀/[R]) = kt, अर्थात् k = (2.303/t) log([R]₀/[R]) ।\nEnglish: For first order ln([R]₀/[R]) = kt, i.e. k = (2.303/t) log([R]₀/[R])."
+    },
+    {
+      "id": "C12CHE-03-032",
+      "q": "प्रथम कोटि अभिक्रिया के लिए ln[R] बनाम t आलेख होता है: / For a first order reaction, the plot of ln[R] vs t is:",
+      "options": [
+        "एक वक्र / A curve",
+        "प्रवणता +k वाली सीधी रेखा / A straight line with slope +k",
+        "प्रवणता −k/2.303 वाली सीधी रेखा / A straight line with slope −k/2.303",
+        "प्रवणता −k वाली सीधी रेखा / A straight line with slope −k"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ln[R] = −kt + ln[R]₀, अतः प्रवणता −k है।\nEnglish: ln[R] = −kt + ln[R]₀, so slope = −k."
+    },
+    {
+      "id": "C12CHE-03-033",
+      "q": "प्रथम कोटि अभिक्रिया के लिए log([R]₀/[R]) बनाम t आलेख की प्रवणता है: / For a first order reaction, the slope of log([R]₀/[R]) vs t is:",
+      "options": [
+        "k/2.303",
+        "−k/2.303",
+        "k",
+        "−k"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: log([R]₀/[R]) = kt/2.303, अतः प्रवणता k/2.303 ।\nEnglish: log([R]₀/[R]) = kt/2.303, so slope = k/2.303."
+    },
+    {
+      "id": "C12CHE-03-034",
+      "q": "प्रथम कोटि अभिक्रिया की अर्धायु है: / The half-life of a first order reaction is:",
+      "options": [
+        "t½ = 1/k[R]₀",
+        "t½ = 2.303/k",
+        "t½ = [R]₀/2k",
+        "t½ = 0.693/k"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: t½ = ln2/k = 0.693/k, जो प्रारंभिक सान्द्रता से स्वतंत्र है।\nEnglish: t½ = ln2/k = 0.693/k, independent of initial concentration."
+    },
+    {
+      "id": "C12CHE-03-035",
+      "q": "प्रथम कोटि अभिक्रिया का वेग स्थिरांक 2.0 × 10⁻³ s⁻¹ है। अर्धायु है: / The rate constant for a first order reaction is 2.0 × 10⁻³ s⁻¹. The half-life is:",
+      "options": [
+        "3.465 × 10³ s",
+        "3.465 × 10⁻² s",
+        "3.465 × 10² s",
+        "3.465 × 10⁻¹ s"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: t½ = 0.693/(2.0 × 10⁻³) = 346.5 s = 3.465 × 10² s । (UP Board 2023, 347 BZ)\nEnglish: t½ = 0.693/(2.0 × 10⁻³) = 346.5 s = 3.465 × 10² s. (UP Board 2023, 347 BZ)"
+    },
+    {
+      "id": "C12CHE-03-036",
+      "q": "किसी प्रथम कोटि अभिक्रिया की अर्धायु 69.3 मिनट है। वेग स्थिरांक है: / The half-life of a first order reaction is 69.3 min. Its rate constant is:",
+      "options": [
+        "0.01 min⁻¹",
+        "0.1 min⁻¹",
+        "1.0 min⁻¹",
+        "0.001 min⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: k = 0.693/69.3 = 0.01 min⁻¹ ।\nEnglish: k = 0.693/69.3 = 0.01 min⁻¹."
+    },
+    {
+      "id": "C12CHE-03-037",
+      "q": "प्रथम कोटि अभिक्रिया में 99.9% पूर्णता का समय अर्धायु का लगभग कितना गुना होता है? / For a first order reaction, the time for 99.9% completion is about how many times its half-life?",
+      "options": [
+        "100 गुना / 100 times",
+        "10 गुना / 10 times",
+        "2 गुना / 2 times",
+        "5 गुना / 5 times"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: t(99.9%) = (2.303/k) log 1000 = 6.909/k; t½ = 0.693/k; अनुपात ≈ 10 ।\nEnglish: t(99.9%) = (2.303/k) log 1000 = 6.909/k; t½ = 0.693/k; ratio ≈ 10."
+    },
+    {
+      "id": "C12CHE-03-038",
+      "q": "प्रथम कोटि अभिक्रिया में 75% पूर्णता का समय होता है: / For a first order reaction, the time for 75% completion is:",
+      "options": [
+        "4 अर्धायु / 4 half-lives",
+        "3 अर्धायु / 3 half-lives",
+        "1.5 अर्धायु / 1.5 half-lives",
+        "2 अर्धायु / 2 half-lives"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 100 → 50 (1 t½) → 25 (2 t½); अतः 75% पूर्ण होने में 2 अर्धायु लगती हैं।\nEnglish: 100 → 50 (1 t½) → 25 (2 t½); so 75% completion takes 2 half-lives."
+    },
+    {
+      "id": "C12CHE-03-039",
+      "q": "प्रथम कोटि अभिक्रिया की तीन अर्धायु के बाद शेष अभिकारक का अंश है: / After three half-lives of a first order reaction, the fraction of reactant left is:",
+      "options": [
+        "1/3",
+        "1/6",
+        "1/4",
+        "1/8"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: शेष अंश = (1/2)³ = 1/8 ।\nEnglish: Fraction left = (1/2)³ = 1/8."
+    },
+    {
+      "id": "C12CHE-03-040",
+      "q": "प्रथम कोटि अभिक्रिया का k = 1.15 × 10⁻³ s⁻¹ है। 5 g अभिकारक को 3 g तक घटने में लगने वाला समय लगभग है: / For a first order reaction k = 1.15 × 10⁻³ s⁻¹. The time for 5 g of reactant to reduce to 3 g is about:",
+      "options": [
+        "222 s",
+        "444 s",
+        "888 s",
+        "44.4 s"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: t = (2.303/1.15 × 10⁻³) log(5/3) = 2003 × 0.2218 ≈ 444 s ।\nEnglish: t = (2.303/1.15 × 10⁻³) log(5/3) = 2003 × 0.2218 ≈ 444 s."
+    },
+    {
+      "id": "C12CHE-03-041",
+      "q": "एक प्रथम कोटि अभिक्रिया 40 मिनट में 30% पूर्ण होती है। वेग स्थिरांक लगभग है: / A first order reaction is 30% complete in 40 min. Its rate constant is about:",
+      "options": [
+        "8.92 × 10⁻² min⁻¹",
+        "8.92 × 10⁻³ min⁻¹",
+        "1.73 × 10⁻² min⁻¹",
+        "7.5 × 10⁻³ min⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: k = (2.303/40) log(100/70) = 0.05758 × 0.1549 = 8.92 × 10⁻³ min⁻¹ ।\nEnglish: k = (2.303/40) log(100/70) = 0.05758 × 0.1549 = 8.92 × 10⁻³ min⁻¹."
+    },
+    {
+      "id": "C12CHE-03-042",
+      "q": "प्रथम कोटि अभिक्रिया की अर्धायु पर प्रारंभिक सान्द्रता दोगुनी करने का प्रभाव है: / Doubling the initial concentration in a first order reaction changes its half-life:",
+      "options": [
+        "अर्धायु आधी हो जाती है / Half-life is halved",
+        "अर्धायु अपरिवर्तित रहती है / Half-life remains unchanged",
+        "अर्धायु दोगुनी हो जाती है / Half-life doubles",
+        "अर्धायु चार गुनी हो जाती है / Half-life becomes four times"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: प्रथम कोटि में t½ = 0.693/k, जो सान्द्रता से स्वतंत्र है।\nEnglish: For first order t½ = 0.693/k, independent of concentration."
+    },
+    {
+      "id": "C12CHE-03-043",
+      "q": "सभी प्राकृतिक व कृत्रिम रेडियोसक्रिय क्षय अनुसरण करते हैं: / All natural and artificial radioactive decays follow:",
+      "options": [
+        "तृतीय कोटि बलगतिकी / Third order kinetics",
+        "शून्य कोटि बलगतिकी / Zero order kinetics",
+        "द्वितीय कोटि बलगतिकी / Second order kinetics",
+        "प्रथम कोटि बलगतिकी / First order kinetics"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: रेडियोसक्रिय क्षय की दर उपस्थित नाभिकों की संख्या के समानुपाती है – प्रथम कोटि।\nEnglish: Radioactive decay rate is proportional to the number of nuclei present – first order."
+    },
+    {
+      "id": "C12CHE-03-044",
+      "q": "N₂O₅ का अपघटन 2N₂O₅ → 4NO₂ + O₂ अनुसरण करता है: / The decomposition 2N₂O₅ → 4NO₂ + O₂ follows:",
+      "options": [
+        "प्रथम कोटि बलगतिकी / First order kinetics",
+        "शून्य कोटि बलगतिकी / Zero order kinetics",
+        "द्वितीय कोटि बलगतिकी / Second order kinetics",
+        "तृतीय कोटि बलगतिकी / Third order kinetics"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: प्रयोग से वेग = k[N₂O₅] प्राप्त होता है, अतः यह प्रथम कोटि है (स्टॉइकियोमीट्री 2 होते हुए भी)।\nEnglish: Experimentally rate = k[N₂O₅], so it is first order despite the coefficient 2."
+    },
+    {
+      "id": "C12CHE-03-045",
+      "q": "छद्म प्रथम कोटि (pseudo first order) अभिक्रिया का उदाहरण है: / An example of a pseudo first order reaction is:",
+      "options": [
+        "तनु अम्ल की उपस्थिति में एथिल ऐसीटेट का जल-अपघटन / Acid hydrolysis of ethyl acetate in dilute acid",
+        "H₂ और I₂ की अभिक्रिया / Reaction of H₂ and I₂",
+        "रेडियोसक्रिय क्षय / Radioactive decay",
+        "NH₃ का Pt पर अपघटन / Decomposition of NH₃ on Pt"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जल अधिक मात्रा में होने से उसकी सान्द्रता लगभग स्थिर रहती है, अतः वेग = k'[एस्टर]।\nEnglish: Water is in large excess so its concentration is nearly constant; rate = k'[ester]."
+    },
+    {
+      "id": "C12CHE-03-046",
+      "q": "सुक्रोस का अम्लीय माध्यम में प्रतिलोमन C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆ है: / Inversion of cane sugar in acid medium C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆ is:",
+      "options": [
+        "तृतीय कोटि अभिक्रिया / A third order reaction",
+        "शून्य कोटि अभिक्रिया / A zero order reaction",
+        "छद्म प्रथम कोटि अभिक्रिया / A pseudo first order reaction",
+        "द्वितीय कोटि अभिक्रिया जिसका वेग जल पर अत्यधिक निर्भर है / A second order reaction strongly dependent on water"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: आण्विकता 2 होते हुए भी जल की अधिकता से वेग = k[सुक्रोस], अतः छद्म प्रथम कोटि।\nEnglish: Though bimolecular, excess water makes rate = k[sucrose] – pseudo first order."
+    },
+    {
+      "id": "C12CHE-03-047",
+      "q": "छद्म प्रथम कोटि अभिक्रिया वह है जिसकी: / A pseudo first order reaction is one that:",
+      "options": [
+        "आण्विकता 2 है परंतु कोटि 1 है / Has molecularity 2 but order 1",
+        "कोटि और आण्विकता दोनों शून्य हैं / Has both order and molecularity zero",
+        "कोटि ऋणात्मक है / Has negative order",
+        "आण्विकता 1 है परंतु कोटि 2 है / Has molecularity 1 but order 2"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: एक अभिकारक के अधिक्य में होने से अभिक्रिया केवल दूसरे अभिकारक पर निर्भर (प्रथम कोटि) प्रतीत होती है।\nEnglish: With one reactant in excess, the rate appears to depend only on the other (first order)."
+    },
+    {
+      "id": "C12CHE-03-048",
+      "q": "ताप में प्रत्येक 10 °C वृद्धि पर अधिकांश अभिक्रियाओं का वेग स्थिरांक लगभग: / For most reactions, a 10 °C rise in temperature makes the rate constant nearly:",
+      "options": [
+        "दोगुना हो जाता है / Double",
+        "आधा हो जाता है / Half",
+        "अपरिवर्तित रहता है / Unchanged",
+        "दस गुना हो जाता है / Ten times"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सामान्यतः 10° ताप वृद्धि पर k लगभग दोगुना (ताप गुणांक ≈ 2–3) हो जाता है।\nEnglish: Typically a 10° rise roughly doubles k (temperature coefficient ≈ 2–3)."
+    },
+    {
+      "id": "C12CHE-03-049",
+      "q": "आरेनियस समीकरण है: / The Arrhenius equation is:",
+      "options": [
+        "k = A RT/Ea",
+        "k = A e^(−Ea/RT)",
+        "k = Ea e^(−A/RT)",
+        "k = A e^(Ea/RT)"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: आरेनियस समीकरण k = A e^(−Ea/RT), जहाँ A आवृत्ति गुणक व Ea सक्रियण ऊर्जा है।\nEnglish: Arrhenius equation k = A e^(−Ea/RT), where A is the frequency factor and Ea the activation energy."
+    },
+    {
+      "id": "C12CHE-03-050",
+      "q": "सूत्र k = A e^(−Ea/RT) के लिए सत्य कथन है: / The true statement about k = A e^(−Ea/RT) is:",
+      "options": [
+        "Ea बढ़ने पर k बढ़ता है / k increases as Ea increases",
+        "Ea जितनी कम होगी, k उतना अधिक होगा / The lower the Ea, the greater the value of k",
+        "A का मात्रक सदैव mol L⁻¹ होता है / A always has unit mol L⁻¹",
+        "ताप बढ़ने पर k घटता है / k decreases with rise in temperature"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: e^(−Ea/RT) पद के कारण Ea घटने या T बढ़ने पर k बढ़ता है।\nEnglish: Because of the e^(−Ea/RT) term, k increases when Ea decreases or T increases."
+    },
+    {
+      "id": "C12CHE-03-051",
+      "q": "आरेनियस समीकरण के लघुगणकीय रूप में ln k बनाम 1/T आलेख की प्रवणता है: / In the logarithmic form of the Arrhenius equation, the slope of ln k vs 1/T is:",
+      "options": [
+        "+Ea/R",
+        "−Ea/2.303R",
+        "−Ea/R",
+        "ln A"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ln k = −Ea/RT + ln A, अतः प्रवणता −Ea/R तथा अंतःखंड ln A ।\nEnglish: ln k = −Ea/RT + ln A, so slope = −Ea/R and intercept = ln A."
+    },
+    {
+      "id": "C12CHE-03-052",
+      "q": "log k बनाम 1/T आलेख की प्रवणता है: / The slope of log k vs 1/T is:",
+      "options": [
+        "2.303R/Ea",
+        "−Ea/2.303R",
+        "−Ea/R",
+        "Ea/2.303R"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: log k = log A − Ea/(2.303RT), अतः प्रवणता −Ea/2.303R ।\nEnglish: log k = log A − Ea/(2.303RT), so slope = −Ea/2.303R."
+    },
+    {
+      "id": "C12CHE-03-053",
+      "q": "दो तापों पर वेग स्थिरांकों का संबंध है: / The relation between rate constants at two temperatures is:",
+      "options": [
+        "log(k₂/k₁) = Ea(T₂ − T₁)",
+        "log(k₂/k₁) = (Ea/2.303R)[(T₂ − T₁)/(T₁T₂)]",
+        "log(k₂/k₁) = (2.303R/Ea)(T₂ − T₁)",
+        "log(k₂/k₁) = (Ea/2.303R)[(T₁ − T₂)/(T₁T₂)]"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: आरेनियस समीकरण को दो तापों पर लिखकर घटाने से यह संबंध प्राप्त होता है।\nEnglish: Writing the Arrhenius equation at two temperatures and subtracting gives this relation."
+    },
+    {
+      "id": "C12CHE-03-054",
+      "q": "सक्रियण ऊर्जा की परिभाषा है: / Activation energy is:",
+      "options": [
+        "अभिकारकों को सक्रियित संकुल बनाने हेतु आवश्यक न्यूनतम अतिरिक्त ऊर्जा / The minimum extra energy required by reactants to form the activated complex",
+        "उत्पादों की कुल ऊर्जा / Total energy of products",
+        "अभिक्रिया की एन्थैल्पी / Enthalpy of reaction",
+        "अणुओं की औसत गतिज ऊर्जा / Average kinetic energy of molecules"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: अभिकारकों की ऊर्जा और सक्रियित संकुल (संक्रमण अवस्था) की ऊर्जा का अंतर सक्रियण ऊर्जा है।\nEnglish: The energy difference between reactants and the activated complex (transition state) is the activation energy."
+    },
+    {
+      "id": "C12CHE-03-055",
+      "q": "देहली ऊर्जा (threshold energy) बराबर होती है: / Threshold energy is equal to:",
+      "options": [
+        "सक्रियण ऊर्जा − अभिकारकों की ऊर्जा / Activation energy − energy of reactants",
+        "उत्पादों की ऊर्जा − सक्रियण ऊर्जा / Energy of products − activation energy",
+        "अभिक्रिया एन्थैल्पी / Enthalpy of reaction",
+        "अभिकारकों की सामान्य ऊर्जा + सक्रियण ऊर्जा / Normal energy of reactants + activation energy"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: देहली ऊर्जा = अभिकारकों की औसत ऊर्जा + Ea; इससे अधिक ऊर्जा वाले संघट्ट ही प्रभावी होते हैं।\nEnglish: Threshold energy = average energy of reactants + Ea; only collisions above it are effective."
+    },
+    {
+      "id": "C12CHE-03-056",
+      "q": "सक्रियित संकुल (activated complex) होता है: / The activated complex is:",
+      "options": [
+        "उत्प्रेरक / A catalyst",
+        "स्थायी उत्पाद / A stable product",
+        "निम्नतम ऊर्जा अवस्था / The lowest energy state",
+        "अभिकारक व उत्पाद के बीच अस्थायी, उच्च ऊर्जा वाली अवस्था / A transient high-energy state between reactants and products"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सक्रियित संकुल अत्यंत अस्थायी होता है और टूटकर उत्पाद या अभिकारक बनाता है।\nEnglish: The activated complex is highly unstable and breaks into products or back to reactants."
+    },
+    {
+      "id": "C12CHE-03-057",
+      "q": "उत्प्रेरक अभिक्रिया का वेग बढ़ाता है, क्योंकि यह: / A catalyst increases the rate of reaction because it:",
+      "options": [
+        "साम्य स्थिरांक बढ़ाता है / Increases the equilibrium constant",
+        "ΔG को अधिक ऋणात्मक बनाता है / Makes ΔG more negative",
+        "अभिक्रिया एन्थैल्पी घटाता है / Decreases the enthalpy of reaction",
+        "वैकल्पिक मार्ग प्रदान कर सक्रियण ऊर्जा घटाता है / Provides an alternative path with lower activation energy"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: उत्प्रेरक कम Ea वाला मार्ग देता है; ΔG, ΔH तथा K अपरिवर्तित रहते हैं।\nEnglish: A catalyst provides a lower-Ea pathway; ΔG, ΔH and K remain unchanged."
+    },
+    {
+      "id": "C12CHE-03-058",
+      "q": "उत्प्रेरक के बारे में असत्य कथन है: / The incorrect statement about a catalyst is:",
+      "options": [
+        "यह अभिक्रिया के अंत में रासायनिक रूप से अपरिवर्तित रहता है / It remains chemically unchanged at the end",
+        "यह साम्य स्थिरांक को बदल देता है / It changes the equilibrium constant",
+        "यह साम्य शीघ्र स्थापित करता है / It helps attain equilibrium faster",
+        "यह अग्र व पश्च दोनों अभिक्रियाओं का वेग समान रूप से बढ़ाता है / It speeds up forward and backward reactions equally"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: उत्प्रेरक साम्य स्थिरांक नहीं बदलता, केवल साम्य जल्दी स्थापित करता है।\nEnglish: A catalyst does not change K; it only helps attain equilibrium faster."
+    },
+    {
+      "id": "C12CHE-03-059",
+      "q": "उत्प्रेरक ऊष्मागतिकीय दृष्टि से असंभव (ΔG > 0) अभिक्रिया को: / A catalyst can make a thermodynamically non-feasible reaction (ΔG > 0):",
+      "options": [
+        "ऊष्माक्षेपी बना देता है / Exothermic",
+        "संभव नहीं बना सकता / Not feasible at all",
+        "संभव बना देता है / Feasible",
+        "तीव्र बना देता है / Fast"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: उत्प्रेरक ΔG नहीं बदलता, अतः यह केवल स्वतः होने वाली अभिक्रियाओं को उत्प्रेरित करता है।\nEnglish: A catalyst does not alter ΔG, so it only catalyses spontaneous reactions."
+    },
+    {
+      "id": "C12CHE-03-060",
+      "q": "संघट्ट सिद्धांत के अनुसार अभिक्रिया का वेग निर्भर करता है: / According to collision theory, rate of reaction depends on:",
+      "options": [
+        "केवल पात्र के आकार पर / Only the size of the vessel",
+        "केवल उत्पादों की सान्द्रता पर / Only product concentration",
+        "संघट्ट आवृत्ति तथा प्रभावी संघट्टों के अंश पर / Collision frequency and the fraction of effective collisions",
+        "केवल अणुओं के द्रव्यमान पर / Only the mass of molecules"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: वेग = P Z_AB e^(−Ea/RT); उचित ऊर्जा व अभिविन्यास वाले संघट्ट ही प्रभावी होते हैं।\nEnglish: Rate = P Z_AB e^(−Ea/RT); only collisions with enough energy and proper orientation are effective."
+    },
+    {
+      "id": "C12CHE-03-061",
+      "q": "संघट्ट सिद्धांत में प्रभावी संघट्ट के लिए आवश्यक है: / For an effective collision in collision theory, molecules must have:",
+      "options": [
+        "देहली ऊर्जा तथा उचित अभिविन्यास / Threshold energy and proper orientation",
+        "केवल उचित अभिविन्यास / Only proper orientation",
+        "केवल उच्च द्रव्यमान / Only high mass",
+        "केवल समान आवेश / Only equal charges"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऊर्जा व अभिविन्यास – दोनों अवरोध पार होने पर ही संघट्ट से उत्पाद बनते हैं।\nEnglish: Products form only when both energy and orientation barriers are overcome."
+    },
+    {
+      "id": "C12CHE-03-062",
+      "q": "संघट्ट सिद्धांत में अभिविन्यास के प्रभाव को दर्शाने वाला कारक है: / The factor accounting for orientation in collision theory is:",
+      "options": [
+        "प्रायिकता या त्रिविम कारक (P) / Probability or steric factor (P)",
+        "गैस स्थिरांक R / Gas constant R",
+        "आवृत्ति कारक A / Frequency factor A",
+        "सक्रियण ऊर्जा / Activation energy"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: त्रिविम कारक P प्रभावी अभिविन्यास वाले संघट्टों की प्रायिकता दर्शाता है।\nEnglish: The steric factor P represents the probability of correctly oriented collisions."
+    },
+    {
+      "id": "C12CHE-03-063",
+      "q": "बोल्ट्ज़मान–मैक्सवेल वितरण वक्र में ताप बढ़ाने पर: / In the Maxwell–Boltzmann distribution curve, on raising temperature:",
+      "options": [
+        "वक्र निम्न ऊर्जा की ओर खिसकता है / The curve shifts to lower energy",
+        "वक्र चपटा होकर उच्च ऊर्जा की ओर खिसकता है तथा उच्च ऊर्जा वाले अणुओं का अंश बढ़ता है / The curve broadens and shifts to higher energy; the fraction of high-energy molecules increases",
+        "वक्र के नीचे का कुल क्षेत्रफल बढ़ता है / Total area under the curve increases",
+        "सभी अणुओं की ऊर्जा समान हो जाती है / All molecules acquire equal energy"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: कुल क्षेत्रफल (कुल अणु) स्थिर रहता है, पर Ea से अधिक ऊर्जा वाले अणुओं का अंश लगभग दोगुना हो जाता है।\nEnglish: Total area (total molecules) stays constant, but the fraction above Ea nearly doubles."
+    },
+    {
+      "id": "C12CHE-03-064",
+      "q": "एक अभिक्रिया में A का सान्द्रण दोगुना करने पर वेग चार गुना हो जाता है। A के सापेक्ष कोटि है: / Doubling [A] increases the rate four times. The order with respect to A is:",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: वेग ∝ [A]ⁿ ⇒ 2ⁿ = 4 ⇒ n = 2 ।\nEnglish: Rate ∝ [A]ⁿ ⇒ 2ⁿ = 4 ⇒ n = 2."
+    },
+    {
+      "id": "C12CHE-03-065",
+      "q": "यदि अभिकारक की सान्द्रता तीन गुनी करने पर वेग नौ गुना हो जाए, तो अभिक्रिया की कोटि है: / If tripling the reactant concentration increases the rate nine times, the order is:",
+      "options": [
+        "9",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 3ⁿ = 9 ⇒ n = 2 ।\nEnglish: 3ⁿ = 9 ⇒ n = 2."
+    },
+    {
+      "id": "C12CHE-03-066",
+      "q": "वेग = k[A][B]² वाली अभिक्रिया में B की सान्द्रता दोगुनी करने पर वेग: / For rate = k[A][B]², doubling [B] makes the rate:",
+      "options": [
+        "चार गुना / Four times",
+        "अपरिवर्तित / Unchanged",
+        "दोगुना / Two times",
+        "आठ गुना / Eight times"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: वेग ∝ [B]², अतः 2² = 4 गुना।\nEnglish: Rate ∝ [B]², so it becomes 2² = 4 times."
+    },
+    {
+      "id": "C12CHE-03-067",
+      "q": "वेग = k[A][B]² वाली अभिक्रिया में A व B दोनों की सान्द्रता दोगुनी करने पर वेग: / For rate = k[A][B]², doubling both [A] and [B] makes the rate:",
+      "options": [
+        "आठ गुना / Eight times",
+        "दोगुना / Two times",
+        "चार गुना / Four times",
+        "छह गुना / Six times"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: 2 × 2² = 8 गुना।\nEnglish: 2 × 2² = 8 times."
+    },
+    {
+      "id": "C12CHE-03-068",
+      "q": "शून्य कोटि अभिक्रिया में अभिकारक की सान्द्रता दोगुनी करने पर वेग: / In a zero order reaction, doubling the reactant concentration makes the rate:",
+      "options": [
+        "अपरिवर्तित रहता है / Unchanged",
+        "चार गुना / Four times",
+        "आधा / Half",
+        "दोगुना / Double"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: शून्य कोटि में वेग = k, जो सान्द्रता से स्वतंत्र है।\nEnglish: For zero order rate = k, independent of concentration."
+    },
+    {
+      "id": "C12CHE-03-069",
+      "q": "द्वितीय कोटि अभिक्रिया A → उत्पाद में यदि [A] को आधा कर दिया जाए, तो वेग हो जाता है: / In a second order reaction A → products, if [A] is halved, the rate becomes:",
+      "options": [
+        "आधा / Half",
+        "एक-चौथाई / One-fourth",
+        "दोगुना / Double",
+        "अपरिवर्तित / Unchanged"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वेग ∝ [A]², अतः (1/2)² = 1/4 ।\nEnglish: Rate ∝ [A]², so (1/2)² = 1/4."
+    },
+    {
+      "id": "C12CHE-03-070",
+      "q": "प्रथम कोटि अभिक्रिया का k = 60 s⁻¹ है। अभिकारक को उसकी प्रारंभिक सान्द्रता के 1/16 तक घटने में लगने वाला समय है: / A first order reaction has k = 60 s⁻¹. The time for the reactant to fall to 1/16 of its initial value is:",
+      "options": [
+        "4.62 × 10⁻² s",
+        "1.16 × 10⁻² s",
+        "4.62 s",
+        "0.693 s"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: t = (2.303/60) log16 = 0.03838 × 1.204 = 4.62 × 10⁻² s ।\nEnglish: t = (2.303/60) log 16 = 0.03838 × 1.204 = 4.62 × 10⁻² s."
+    },
+    {
+      "id": "C12CHE-03-071",
+      "q": "200 g शून्य कोटि अभिकारक का k = 10 g min⁻¹ हो, तो अभिकारक की अर्धायु होगी (द्रव्यमान आधारित): / For a zero order reaction with 200 g initial reactant and k = 10 g min⁻¹, the half-life is:",
+      "options": [
+        "20 मिनट / 20 min",
+        "5 मिनट / 5 min",
+        "6.93 मिनट / 6.93 min",
+        "10 मिनट / 10 min"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: t½ = [R]₀/2k = 200/(2 × 10) = 10 मिनट।\nEnglish: t½ = [R]₀/2k = 200/(2 × 10) = 10 min."
+    },
+    {
+      "id": "C12CHE-03-072",
+      "q": "शून्य कोटि अभिक्रिया के पूर्ण होने में लगने वाला समय है: / The time for completion of a zero order reaction is:",
+      "options": [
+        "[R]₀/k",
+        "अनंत / Infinite",
+        "0.693/k",
+        "2.303/k"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: [R] = 0 रखने पर t = [R]₀/k; शून्य कोटि अभिक्रिया सीमित समय में पूर्ण होती है।\nEnglish: Setting [R] = 0 gives t = [R]₀/k; a zero order reaction completes in finite time."
+    },
+    {
+      "id": "C12CHE-03-073",
+      "q": "प्रथम कोटि अभिक्रिया को पूर्ण होने में सैद्धांतिक रूप से लगने वाला समय है: / Theoretically, the time for completion of a first order reaction is:",
+      "options": [
+        "2t½",
+        "[R]₀/k",
+        "अनंत / Infinite",
+        "0.693/k"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: [R] → 0 पर log([R]₀/[R]) → ∞, अतः पूर्णता हेतु अनंत समय।\nEnglish: As [R] → 0, log([R]₀/[R]) → ∞, so completion takes infinite time."
+    },
+    {
+      "id": "C12CHE-03-074",
+      "q": "किसी अभिक्रिया के लिए Ea = 0 हो, तो वेग स्थिरांक पर ताप का प्रभाव: / If Ea = 0 for a reaction, the effect of temperature on rate constant is:",
+      "options": [
+        "k ताप के साथ चरघातांकी रूप से बढ़ेगा / k increases exponentially with temperature",
+        "k शून्य होगा / k becomes zero",
+        "k ताप के साथ घटेगा / k decreases with temperature",
+        "k ताप से स्वतंत्र होगा (k = A) / k becomes independent of temperature (k = A)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Ea = 0 पर e⁰ = 1, अतः k = A, जो ताप से स्वतंत्र है।\nEnglish: With Ea = 0, e⁰ = 1, so k = A, independent of temperature."
+    },
+    {
+      "id": "C12CHE-03-075",
+      "q": "आरेनियस समीकरण में A (आवृत्ति कारक) का मात्रक प्रथम कोटि अभिक्रिया हेतु है: / In the Arrhenius equation, the unit of A for a first order reaction is:",
+      "options": [
+        "J mol⁻¹",
+        "इकाईहीन / Unitless",
+        "s⁻¹",
+        "mol L⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: e^(−Ea/RT) इकाईहीन है, अतः A का मात्रक k के मात्रक के समान होता है।\nEnglish: e^(−Ea/RT) is unitless, so A has the same unit as k."
+    },
+    {
+      "id": "C12CHE-03-076",
+      "q": "सक्रियण ऊर्जा का मात्रक है: / The unit of activation energy is:",
+      "options": [
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹",
+        "kJ mol⁻¹",
+        "K⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सक्रियण ऊर्जा प्रति मोल ऊर्जा है, अतः J mol⁻¹ या kJ mol⁻¹ में व्यक्त की जाती है।\nEnglish: Activation energy is energy per mole, expressed in J mol⁻¹ or kJ mol⁻¹."
+    },
+    {
+      "id": "C12CHE-03-077",
+      "q": "ताप 298 K से 308 K करने पर वेग स्थिरांक दोगुना हो जाता है। सक्रियण ऊर्जा लगभग है: / The rate constant doubles when temperature rises from 298 K to 308 K. The activation energy is about:",
+      "options": [
+        "5.29 kJ mol⁻¹",
+        "529 kJ mol⁻¹",
+        "52.9 kJ mol⁻¹",
+        "26.4 kJ mol⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: log2 = (Ea/2.303 × 8.314)(10/(298 × 308)) ⇒ Ea ≈ 52.9 kJ mol⁻¹ ।\nEnglish: log 2 = (Ea/2.303 × 8.314)(10/(298 × 308)) ⇒ Ea ≈ 52.9 kJ mol⁻¹."
+    },
+    {
+      "id": "C12CHE-03-078",
+      "q": "वेग स्थिरांक पर ताप का प्रभाव सबसे अधिक होता है उन अभिक्रियाओं में जिनकी: / The effect of temperature on rate constant is greatest for reactions having:",
+      "options": [
+        "कोटि शून्य होती है / Zero order",
+        "सक्रियण ऊर्जा कम होती है / Low activation energy",
+        "सक्रियण ऊर्जा शून्य होती है / Zero activation energy",
+        "सक्रियण ऊर्जा अधिक होती है / High activation energy"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: d ln k/dT = Ea/RT²; Ea अधिक होने पर ताप-संवेदनशीलता अधिक होती है।\nEnglish: d ln k/dT = Ea/RT²; larger Ea means greater temperature sensitivity."
+    },
+    {
+      "id": "C12CHE-03-079",
+      "q": "अभिक्रिया वेग को प्रभावित करने वाला कारक नहीं है: / Which of the following does NOT affect the rate of a reaction?",
+      "options": [
+        "अभिक्रिया की कुल एन्थैल्पी परिवर्तन (ΔH) का चिह्न मात्र / Merely the sign of the overall enthalpy change ΔH",
+        "उत्प्रेरक / Catalyst",
+        "ताप / Temperature",
+        "अभिकारकों की सान्द्रता / Concentration of reactants"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: वेग सान्द्रता, ताप, उत्प्रेरक, पृष्ठ क्षेत्रफल आदि पर निर्भर है; ΔH का चिह्न वेग नहीं बताता।\nEnglish: Rate depends on concentration, temperature, catalyst, surface area etc.; the sign of ΔH does not decide rate."
+    },
+    {
+      "id": "C12CHE-03-080",
+      "q": "अभिकारकों का पृष्ठ क्षेत्रफल बढ़ाने पर (जैसे चूर्ण बनाने पर) अभिक्रिया वेग: / Increasing surface area of reactants (e.g. powdering) makes the rate:",
+      "options": [
+        "अपरिवर्तित रहता है / Remain unchanged",
+        "घटता है / Decrease",
+        "बढ़ता है / Increase",
+        "शून्य होता है / Become zero"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अधिक पृष्ठ क्षेत्रफल से संघट्टों की संख्या बढ़ती है, अतः वेग बढ़ता है।\nEnglish: More surface area increases collisions, hence rate increases."
+    },
+    {
+      "id": "C12CHE-03-081",
+      "q": "अभिक्रिया के समय के साथ वेग सामान्यतः: / Generally, the rate of a reaction with time:",
+      "options": [
+        "घटता है / Decreases",
+        "स्थिर रहता है / Remains constant",
+        "बढ़ता है / Increases",
+        "शून्य से प्रारंभ होता है / Starts from zero"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: समय के साथ अभिकारकों की सान्द्रता घटती है, अतः वेग घटता है (शून्य कोटि को छोड़कर)।\nEnglish: Reactant concentration falls with time, so rate decreases (except zero order)."
+    },
+    {
+      "id": "C12CHE-03-082",
+      "q": "वेग स्थिरांक (k) निर्भर करता है: / The rate constant (k) depends on:",
+      "options": [
+        "अभिक्रिया के समय पर / Time of reaction",
+        "ताप पर / Temperature",
+        "अभिकारकों की प्रारंभिक सान्द्रता पर / Initial concentration of reactants",
+        "पात्र के आयतन पर / Volume of vessel"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: k किसी अभिक्रिया का विशिष्ट गुण है, जो ताप (व उत्प्रेरक) पर निर्भर है, सान्द्रता पर नहीं।\nEnglish: k is characteristic of a reaction; it depends on temperature (and catalyst), not on concentration."
+    },
+    {
+      "id": "C12CHE-03-083",
+      "q": "विशिष्ट वेग स्थिरांक का अर्थ है वह वेग जब: / Specific rate constant is the rate of reaction when:",
+      "options": [
+        "ताप शून्य हो / Temperature is zero",
+        "अभिक्रिया साम्य पर हो / The reaction is at equilibrium",
+        "सभी अभिकारकों की सान्द्रता इकाई (1 mol L⁻¹) हो / All reactant concentrations are unity (1 mol L⁻¹)",
+        "उत्पाद की सान्द्रता अधिकतम हो / Product concentration is maximum"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: वेग = k[A]ˣ[B]ʸ; [A] = [B] = 1 पर वेग = k, अतः k को विशिष्ट वेग स्थिरांक कहते हैं।\nEnglish: Rate = k[A]ˣ[B]ʸ; with [A] = [B] = 1, rate = k, hence k is the specific rate constant."
+    },
+    {
+      "id": "C12CHE-03-084",
+      "q": "अभिक्रिया 2NO + O₂ → 2NO₂ के लिए वेग = k[NO]²[O₂] है। इसकी कोटि है: / For 2NO + O₂ → 2NO₂, rate = k[NO]²[O₂]. Its order is:",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: कोटि = 2 + 1 = 3 ।\nEnglish: Order = 2 + 1 = 3."
+    },
+    {
+      "id": "C12CHE-03-085",
+      "q": "CHCl₃ + Cl₂ → CCl₄ + HCl के लिए वेग = k[CHCl₃][Cl₂]^(1/2) है। इसकी कोटि है: / For CHCl₃ + Cl₂ → CCl₄ + HCl, rate = k[CHCl₃][Cl₂]^(1/2). Its order is:",
+      "options": [
+        "1",
+        "0.5",
+        "1.5",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कोटि = 1 + 1/2 = 3/2 (भिन्नात्मक कोटि)।\nEnglish: Order = 1 + 1/2 = 3/2 (fractional order)."
+    },
+    {
+      "id": "C12CHE-03-086",
+      "q": "CH₃CHO(g) → CH₄(g) + CO(g) के लिए वेग = k[CH₃CHO]^(3/2) है। कोटि है: / For CH₃CHO(g) → CH₄(g) + CO(g), rate = k[CH₃CHO]^(3/2). The order is:",
+      "options": [
+        "1/2",
+        "2",
+        "3/2",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: घातांक 3/2 है, अतः कोटि 3/2 ।\nEnglish: The exponent is 3/2, so order is 3/2."
+    },
+    {
+      "id": "C12CHE-03-087",
+      "q": "H₂O₂ का I⁻ की उपस्थिति में अपघटन (2H₂O₂ → 2H₂O + O₂) वेग = k[H₂O₂][I⁻] है। यह अभिक्रिया: / The decomposition 2H₂O₂ → 2H₂O + O₂ in presence of I⁻ has rate = k[H₂O₂][I⁻]. This reaction:",
+      "options": [
+        "I⁻ पर निर्भर नहीं है / Does not depend on I⁻",
+        "द्विपदीय है जिसका धीमा पद H₂O₂ + I⁻ → H₂O + IO⁻ है / Is two-step with the slow step H₂O₂ + I⁻ → H₂O + IO⁻",
+        "शून्य कोटि है / Is zero order",
+        "एकल प्राथमिक पद है / Is a single elementary step"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वेग नियम धीमे (वेग निर्धारक) पद से प्राप्त होता है, जिसमें H₂O₂ व I⁻ भाग लेते हैं।\nEnglish: The rate law comes from the slow step in which H₂O₂ and I⁻ participate."
+    },
+    {
+      "id": "C12CHE-03-088",
+      "q": "प्रथम कोटि अभिक्रिया के लिए गैसीय अवस्था में दाब के पदों में वेग स्थिरांक है (pᵢ = प्रारंभिक दाब, p_t = कुल दाब, A(g) → B(g) + C(g)): / For first order A(g) → B(g) + C(g), in terms of pressure (pᵢ = initial, p_t = total pressure), k equals:",
+      "options": [
+        "(1/t)(p_t − pᵢ)",
+        "(2.303/t) log[(2pᵢ − p_t)/pᵢ]",
+        "(2.303/t) log[pᵢ/(2pᵢ − p_t)]",
+        "(2.303/t) log[pᵢ/(p_t − pᵢ)]"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: p_A = pᵢ − x तथा p_t = pᵢ + x ⇒ p_A = 2pᵢ − p_t; k = (2.303/t) log(pᵢ/p_A)।\nEnglish: p_A = pᵢ − x and p_t = pᵢ + x ⇒ p_A = 2pᵢ − p_t; k = (2.303/t) log(pᵢ/p_A)."
+    },
+    {
+      "id": "C12CHE-03-089",
+      "q": "किसी अभिक्रिया की कोटि ज्ञात करने की विधि है: / A method to determine the order of a reaction is:",
+      "options": [
+        "आसवन विधि / Distillation method",
+        "प्रारंभिक वेग विधि / Initial rate method",
+        "वर्णलेखन विधि / Chromatography method",
+        "क्रिस्टलन विधि / Crystallisation method"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: प्रारंभिक वेग विधि में विभिन्न प्रारंभिक सान्द्रताओं पर प्रारंभिक वेग मापकर कोटि ज्ञात करते हैं।\nEnglish: In the initial rate method, initial rates at various initial concentrations give the order."
+    },
+    {
+      "id": "C12CHE-03-090",
+      "q": "कथन: उत्प्रेरक अभिक्रिया के साम्य स्थिरांक को नहीं बदलता। कारण: उत्प्रेरक अग्र व पश्च अभिक्रियाओं की सक्रियण ऊर्जा समान मात्रा में घटाता है। / Assertion: A catalyst does not change the equilibrium constant. Reason: A catalyst lowers activation energies of forward and backward reactions equally.",
+      "options": [
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दोनों दिशाओं के वेग समान अनुपात में बढ़ने से K = k_f/k_b अपरिवर्तित रहता है।\nEnglish: Both rates increase in the same ratio, so K = k_f/k_b is unchanged."
+    },
+    {
+      "id": "C12CHE-03-091",
+      "q": "कथन: अभिक्रिया की कोटि शून्य हो सकती है। कारण: कोटि संतुलित समीकरण के स्टॉइकियोमीट्री गुणांकों से निर्धारित होती है। / Assertion: Order of a reaction can be zero. Reason: Order is determined from the stoichiometric coefficients of the balanced equation.",
+      "options": [
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false",
+        "कथन और कारण दोनों सही हैं तथा कारण सही व्याख्या है / Both are true and the reason is the correct explanation"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कोटि शून्य हो सकती है, परंतु यह प्रयोग द्वारा ज्ञात होती है, स्टॉइकियोमीट्री से नहीं।\nEnglish: Order can be zero, but it is found experimentally, not from stoichiometry."
+    },
+    {
+      "id": "C12CHE-03-092",
+      "q": "प्रथम कोटि अभिक्रिया के लिए t½ और t(3/4) का अनुपात है: / For a first order reaction, the ratio t½ : t(3/4) is:",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 4",
+        "1 : 3"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: t(3/4) = 2 t½ (75% पूर्णता = 2 अर्धायु), अतः अनुपात 1 : 2 ।\nEnglish: t(3/4) = 2 t½ (75% completion = 2 half-lives), so ratio 1 : 2."
+    },
+    {
+      "id": "C12CHE-03-093",
+      "q": "किसी प्रथम कोटि अभिक्रिया के लिए 10 मिनट में अभिकारक की सान्द्रता 0.8 M से 0.4 M हो जाती है। 0.1 M होने में कुल समय होगा: / In a first order reaction, the concentration falls from 0.8 M to 0.4 M in 10 min. The total time to reach 0.1 M is:",
+      "options": [
+        "20 मिनट / 20 min",
+        "30 मिनट / 30 min",
+        "15 मिनट / 15 min",
+        "40 मिनट / 40 min"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: t½ = 10 मिनट; 0.8 → 0.4 → 0.2 → 0.1 = 3 अर्धायु = 30 मिनट।\nEnglish: t½ = 10 min; 0.8 → 0.4 → 0.2 → 0.1 = 3 half-lives = 30 min."
+    },
+    {
+      "id": "C12CHE-03-094",
+      "q": "कार्बन-14 डेटिंग (t½ = 5730 वर्ष) में किसी नमूने में ¹⁴C की सक्रियता प्रारंभिक की 1/4 रह गई हो, तो नमूने की आयु है: / In carbon-14 dating (t½ = 5730 years), if the ¹⁴C activity of a sample is 1/4 of the original, its age is:",
+      "options": [
+        "5730 वर्ष / 5730 years",
+        "22920 वर्ष / 22920 years",
+        "2865 वर्ष / 2865 years",
+        "11460 वर्ष / 11460 years"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 1/4 = (1/2)², अतः 2 अर्धायु = 2 × 5730 = 11460 वर्ष।\nEnglish: 1/4 = (1/2)², so 2 half-lives = 2 × 5730 = 11460 years."
+    },
+    {
+      "id": "C12CHE-03-095",
+      "q": "अधिकांश अभिक्रियाओं के लिए ताप गुणांक का मान होता है: / For most reactions, the temperature coefficient is:",
+      "options": [
+        "ठीक 1 / Exactly 1",
+        "10 से 20 के बीच / Between 10 and 20",
+        "2 से 3 के बीच / Between 2 and 3",
+        "0 से 1 के बीच / Between 0 and 1"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ताप गुणांक = k(T+10)/k(T) ≈ 2–3 होता है।\nEnglish: Temperature coefficient = k(T+10)/k(T) ≈ 2–3."
+    },
+    {
+      "id": "C12CHE-03-096",
+      "q": "स्थितिज ऊर्जा आरेख में ऊष्माक्षेपी अभिक्रिया के लिए: / In a potential energy diagram of an exothermic reaction:",
+      "options": [
+        "उत्पादों की ऊर्जा अभिकारकों से कम होती है / Products have lower energy than reactants",
+        "उत्पादों की ऊर्जा अभिकारकों से अधिक होती है / Products have higher energy than reactants",
+        "सक्रियित संकुल की ऊर्जा सबसे कम होती है / The activated complex has the lowest energy",
+        "सक्रियण ऊर्जा शून्य होती है / Activation energy is zero"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऊष्माक्षेपी अभिक्रिया में ΔH = E(उत्पाद) − E(अभिकारक) < 0 ।\nEnglish: In an exothermic reaction ΔH = E(products) − E(reactants) < 0."
+    },
+    {
+      "id": "C12CHE-03-097",
+      "q": "ऊष्माशोषी अभिक्रिया के लिए अग्र अभिक्रिया की सक्रियण ऊर्जा (Ea,f) और पश्च अभिक्रिया की सक्रियण ऊर्जा (Ea,b) में संबंध है: / For an endothermic reaction, forward (Ea,f) and backward (Ea,b) activation energies are related as:",
+      "options": [
+        "Ea,f = 0",
+        "Ea,f < Ea,b",
+        "Ea,f > Ea,b",
+        "Ea,f = Ea,b"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ΔH = Ea,f − Ea,b > 0 (ऊष्माशोषी), अतः Ea,f > Ea,b ।\nEnglish: ΔH = Ea,f − Ea,b > 0 (endothermic), so Ea,f > Ea,b."
+    },
+    {
+      "id": "C12CHE-03-098",
+      "q": "वेग स्थिरांक k और ताप T के संबंध में निम्नलिखित में से सही है: / Which is correct about rate constant k and temperature T?",
+      "options": [
+        "k, T के व्युत्क्रमानुपाती है / k is inversely proportional to T",
+        "T बढ़ने पर k घटता है / k decreases as T increases",
+        "T बढ़ने पर k बढ़ता है / k increases as T increases",
+        "k ताप से स्वतंत्र है / k is independent of T"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: आरेनियस समीकरण के अनुसार T बढ़ने पर e^(−Ea/RT) बढ़ता है, अतः k बढ़ता है।\nEnglish: By Arrhenius, e^(−Ea/RT) increases with T, so k increases."
+    },
+    {
+      "id": "C12CHE-03-099",
+      "q": "एक प्रथम कोटि अभिक्रिया के लिए k = 5.5 × 10⁻¹⁴ s⁻¹ है। अर्धायु है: / For a first order reaction k = 5.5 × 10⁻¹⁴ s⁻¹. The half-life is:",
+      "options": [
+        "1.26 × 10¹⁴ s",
+        "1.26 × 10⁻¹³ s",
+        "3.81 × 10¹³ s",
+        "1.26 × 10¹³ s"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: t½ = 0.693/(5.5 × 10⁻¹⁴) = 1.26 × 10¹³ s ।\nEnglish: t½ = 0.693/(5.5 × 10⁻¹⁴) = 1.26 × 10¹³ s."
+    },
+    {
+      "id": "C12CHE-03-100",
+      "q": "किस अभिक्रिया में आण्विकता और कोटि सदैव समान होती हैं? / In which type of reaction are molecularity and order always the same?",
+      "options": [
+        "प्रकाश-रासायनिक अभिक्रिया / A photochemical reaction",
+        "जटिल अभिक्रिया / A complex reaction",
+        "प्राथमिक अभिक्रिया / An elementary reaction",
+        "छद्म प्रथम कोटि अभिक्रिया / A pseudo first order reaction"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: प्राथमिक अभिक्रिया में वेग नियम सीधे स्टॉइकियोमीट्री से लिखा जा सकता है, अतः कोटि = आण्विकता।\nEnglish: For an elementary reaction the rate law follows its stoichiometry, so order = molecularity."
+    },
+    {
+      "id": "C12CHE-03-101",
+      "q": "NH₄NO₂ → N₂ + 2H₂O प्राथमिक अभिक्रिया है। इसकी आण्विकता है: / NH₄NO₂ → N₂ + 2H₂O is an elementary reaction. Its molecularity is:",
+      "options": [
+        "2 (द्विअणुक) / 2 (bimolecular)",
+        "0",
+        "1 (एकाण्विक) / 1 (unimolecular)",
+        "3 (त्रिअणुक) / 3 (termolecular)"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: इसमें केवल एक अभिकारक अणु भाग लेता है, अतः एकाण्विक।\nEnglish: Only one reactant species takes part, so it is unimolecular."
+    },
+    {
+      "id": "C12CHE-03-102",
+      "q": "त्रिअणुक या उच्च आण्विकता वाली अभिक्रियाएँ दुर्लभ होती हैं, क्योंकि: / Reactions of molecularity three or more are rare because:",
+      "options": [
+        "इनमें उत्प्रेरक नहीं होता / They have no catalyst",
+        "ऐसे अणुओं का द्रव्यमान अधिक होता है / Such molecules are heavier",
+        "ये सदैव ऊष्माशोषी होती हैं / They are always endothermic",
+        "तीन या अधिक अणुओं का एक साथ प्रभावी संघट्ट होने की प्रायिकता बहुत कम है / The probability of three or more molecules colliding simultaneously and effectively is very low"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: एक साथ तीन कणों का सही ऊर्जा व अभिविन्यास से टकराना अत्यंत असंभाव्य है।\nEnglish: Simultaneous collision of three particles with proper energy and orientation is highly improbable."
+    }
+  ]
+}

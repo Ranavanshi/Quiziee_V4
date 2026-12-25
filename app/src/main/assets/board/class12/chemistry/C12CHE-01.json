@@ -1,0 +1,1567 @@
+{
+  "chapter": 1,
+  "chapterName": "विलयन / Solutions",
+  "subject": "Chemistry",
+  "questions": [
+    {
+      "id": "C12CHE-01-001",
+      "q": "विलयन क्या है? / What is a solution?",
+      "options": [
+        "दो या अधिक पदार्थों का समांगी मिश्रण / A homogeneous mixture of two or more substances",
+        "एक रासायनिक यौगिक / A chemical compound",
+        "एक विषमांगी मिश्रण / A heterogeneous mixture",
+        "एक शुद्ध तत्व / A pure element"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: विलयन दो या दो से अधिक पदार्थों का समांगी मिश्रण होता है।\nEnglish: A solution is a homogeneous mixture of two or more substances."
+    },
+    {
+      "id": "C12CHE-01-002",
+      "q": "द्विअंगी विलयन में कितने घटक होते हैं? / How many components are present in a binary solution?",
+      "options": [
+        "एक / One",
+        "दो / Two",
+        "चार / Four",
+        "तीन / Three"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: द्विअंगी (बाइनरी) विलयन में दो घटक होते हैं – विलेय और विलायक।\nEnglish: A binary solution has two components – solute and solvent."
+    },
+    {
+      "id": "C12CHE-01-003",
+      "q": "विलयन में जो घटक अधिक मात्रा में उपस्थित होता है, उसे क्या कहते हैं? / The component present in the larger amount in a solution is called:",
+      "options": [
+        "उत्प्रेरक / Catalyst",
+        "विलेय / Solute",
+        "विलायक / Solvent",
+        "अवक्षेप / Precipitate"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अधिक मात्रा वाला घटक विलायक कहलाता है, जो विलयन की भौतिक अवस्था निर्धारित करता है।\nEnglish: The component in larger amount is the solvent; it determines the physical state of the solution."
+    },
+    {
+      "id": "C12CHE-01-004",
+      "q": "गैसीय विलयन का उदाहरण है: / Example of a gaseous solution is:",
+      "options": [
+        "पैलेडियम में हाइड्रोजन का विलयन / Solution of hydrogen in palladium",
+        "सोडियम के साथ पारे का अमलगम / Amalgam of mercury with sodium",
+        "नाइट्रोजन में कपूर का विलयन / Solution of camphor in nitrogen",
+        "जल में शर्करा का विलयन / Solution of sugar in water"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: नाइट्रोजन गैस (विलायक) में कपूर (ठोस विलेय) का विलयन गैसीय विलयन है। (UP Board 2025, 347 KA)\nEnglish: Camphor (solid solute) in nitrogen gas (solvent) is a gaseous solution. (UP Board 2025, 347 KA)"
+    },
+    {
+      "id": "C12CHE-01-005",
+      "q": "ऐसे ठोस विलयन का उदाहरण जिसमें विलेय गैस हो: / Example of a solid solution in which the solute is a gas:",
+      "options": [
+        "नाइट्रोजन में कपूर का विलयन / Solution of camphor in nitrogen",
+        "जल में घुला ग्लूकोस / Glucose dissolved in water",
+        "जल में घुली ऑक्सीजन / Oxygen dissolved in water",
+        "पैलेडियम में हाइड्रोजन का विलयन / Solution of hydrogen in palladium"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पैलेडियम (ठोस विलायक) में हाइड्रोजन (गैस विलेय) एक ठोस विलयन है। (UP Board 2025, 347 JZ)\nEnglish: Hydrogen (gaseous solute) in palladium (solid solvent) is a solid solution. (UP Board 2025, 347 JZ)"
+    },
+    {
+      "id": "C12CHE-01-006",
+      "q": "सोडियम के साथ पारे का अमलगम किस प्रकार का विलयन है? / Amalgam of mercury with sodium is which type of solution?",
+      "options": [
+        "द्रव में द्रव / Liquid in liquid",
+        "द्रव में गैस / Gas in liquid",
+        "ठोस में द्रव / Liquid in solid",
+        "गैस में ठोस / Solid in gas"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अमलगम में द्रव पारा ठोस सोडियम में घुला रहता है, अतः यह ठोस विलयन (ठोस में द्रव) है।\nEnglish: In the amalgam liquid mercury is dissolved in solid sodium, so it is a liquid-in-solid (solid) solution."
+    },
+    {
+      "id": "C12CHE-01-007",
+      "q": "पीतल (ब्रास) किस प्रकार के विलयन का उदाहरण है? / Brass is an example of which type of solution?",
+      "options": [
+        "गैस में ठोस / Solid in gas",
+        "द्रव में ठोस / Solid in liquid",
+        "ठोस में ठोस / Solid in solid",
+        "ठोस में गैस / Gas in solid"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: पीतल ताँबे और जिंक की मिश्रधातु है, जो ठोस में ठोस विलयन है।\nEnglish: Brass, an alloy of copper and zinc, is a solid-in-solid solution."
+    },
+    {
+      "id": "C12CHE-01-008",
+      "q": "सोडा जल (कार्बोनेटेड जल) किसका उदाहरण है? / Soda water is an example of:",
+      "options": [
+        "गैस में द्रव विलयन / Liquid in gas solution",
+        "द्रव में ठोस विलयन / Solid in liquid solution",
+        "द्रव में गैस विलयन / Gas in liquid solution",
+        "ठोस में गैस विलयन / Gas in solid solution"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सोडा जल में CO₂ गैस जल में घुली रहती है।\nEnglish: In soda water, CO₂ gas is dissolved in water."
+    },
+    {
+      "id": "C12CHE-01-009",
+      "q": "द्रव्यमान प्रतिशत (w/w) का सूत्र है: / The formula for mass percentage (w/w) is:",
+      "options": [
+        "(विलायक का द्रव्यमान / विलेय का द्रव्यमान) × 100 / (mass of solvent / mass of solute) × 100",
+        "(विलेय का द्रव्यमान / विलयन का कुल द्रव्यमान) × 100 / (mass of solute / total mass of solution) × 100",
+        "(विलेय के मोल / विलयन का आयतन) × 100 / (moles of solute / volume of solution) × 100",
+        "(विलेय का द्रव्यमान / विलायक का द्रव्यमान) × 100 / (mass of solute / mass of solvent) × 100"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: द्रव्यमान प्रतिशत = विलेय का द्रव्यमान ÷ विलयन का कुल द्रव्यमान × 100 ।\nEnglish: Mass % = mass of solute ÷ total mass of solution × 100."
+    },
+    {
+      "id": "C12CHE-01-010",
+      "q": "10% द्रव्यमान प्रतिशत वाले 200 g ग्लूकोस विलयन में ग्लूकोस की मात्रा होगी: / In a 200 g solution of glucose with 10% mass per cent, the amount of glucose will be:",
+      "options": [
+        "40.0 g",
+        "5.0 g",
+        "10.0 g",
+        "20.0 g"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ग्लूकोस = 200 × 10/100 = 20 g । (UP Board 2023, 347 CA)\nEnglish: Glucose = 200 × 10/100 = 20 g. (UP Board 2023, 347 CA)"
+    },
+    {
+      "id": "C12CHE-01-011",
+      "q": "किसी विलयन में विलेय की सान्द्रता 3.5 ppm है। इसे किसके द्वारा व्यक्त कर सकते हैं? / The concentration of solute in a solution is 3.5 ppm. By which of the following may it be expressed?",
+      "options": [
+        "3.5 मोल/कि.ग्रा. / 3.5 mol/kg",
+        "3.5 मि.ग्रा./लीटर / 3.5 mg/L",
+        "3.5 मोल/लीटर / 3.5 mol/L",
+        "3.5 ग्राम/लीटर / 3.5 g/L"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: तनु जलीय विलयन में 1 ppm ≈ 1 mg/L, अतः 3.5 ppm = 3.5 mg/L । (UP Board 2025, 347 KB)\nEnglish: For dilute aqueous solutions 1 ppm ≈ 1 mg/L, so 3.5 ppm = 3.5 mg/L. (UP Board 2025, 347 KB)"
+    },
+    {
+      "id": "C12CHE-01-012",
+      "q": "पार्ट्स पर मिलियन (ppm) सान्द्रता का प्रयोग प्रायः कब किया जाता है? / Parts per million (ppm) concentration is generally used when:",
+      "options": [
+        "विलायक वाष्पशील हो / The solvent is volatile",
+        "विलेय की मात्रा बहुत अधिक हो / The solute is present in very large amounts",
+        "विलेय की मात्रा अत्यंत कम (ट्रेस) हो / The solute is present in trace quantities",
+        "विलयन गैसीय हो / The solution is gaseous only"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: जब विलेय अत्यंत अल्प मात्रा में हो (जैसे जल में प्रदूषक), तब ppm का प्रयोग होता है।\nEnglish: ppm is used when the solute is present in trace amounts, e.g. pollutants in water."
+    },
+    {
+      "id": "C12CHE-01-013",
+      "q": "मोलरता (M) की परिभाषा है: / Molarity (M) is defined as:",
+      "options": [
+        "विलेय के मोल प्रभाज × 100 / Mole fraction of solute × 100",
+        "प्रति किलोग्राम विलायक में विलेय के मोल / Moles of solute per kilogram of solvent",
+        "प्रति लीटर विलायक में विलेय के ग्राम / Grams of solute per litre of solvent",
+        "प्रति लीटर विलयन में विलेय के मोलों की संख्या / Number of moles of solute per litre of solution"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मोलरता = विलेय के मोल / विलयन का आयतन (लीटर में)।\nEnglish: Molarity = moles of solute / volume of solution in litres."
+    },
+    {
+      "id": "C12CHE-01-014",
+      "q": "मोललता (m) की परिभाषा है: / Molality (m) is defined as:",
+      "options": [
+        "प्रति लीटर विलायक में विलेय के मोल / Moles of solute per litre of solvent",
+        "प्रति किलोग्राम विलयन में विलेय के ग्राम / Grams of solute per kilogram of solution",
+        "प्रति लीटर विलयन में विलेय के मोल / Moles of solute per litre of solution",
+        "प्रति किलोग्राम विलायक में विलेय के मोलों की संख्या / Number of moles of solute per kilogram of solvent"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मोललता = विलेय के मोल / विलायक का द्रव्यमान (kg में)।\nEnglish: Molality = moles of solute / mass of solvent in kg."
+    },
+    {
+      "id": "C12CHE-01-015",
+      "q": "निम्नलिखित में से कौन सा सान्द्रता पद ताप पर निर्भर नहीं करता? / Which of the following concentration terms is independent of temperature?",
+      "options": [
+        "नॉर्मलता / Normality",
+        "मोलरता / Molarity",
+        "फॉर्मलता / Formality",
+        "मोललता / Molality"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मोललता द्रव्यमान पर आधारित है, आयतन पर नहीं; अतः ताप बदलने पर नहीं बदलती। (UP Board 2026, 347 EA)\nEnglish: Molality depends on mass, not volume, so it does not change with temperature. (UP Board 2026, 347 EA)"
+    },
+    {
+      "id": "C12CHE-01-016",
+      "q": "ताप बढ़ाने पर किसी विलयन की मोलरता: / On increasing temperature, the molarity of a solution:",
+      "options": [
+        "पहले बढ़ती फिर घटती है / First increases then decreases",
+        "घटती है / Decreases",
+        "बढ़ती है / Increases",
+        "अपरिवर्तित रहती है / Remains unchanged"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ताप बढ़ने पर विलयन का आयतन बढ़ता है, अतः मोलरता घटती है।\nEnglish: Volume increases with temperature, so molarity decreases."
+    },
+    {
+      "id": "C12CHE-01-017",
+      "q": "5 g NaOH को 450 mL विलयन में घोला गया। विलयन की मोलरता है: / 5 g NaOH is dissolved in 450 mL solution. The molarity of the solution is:",
+      "options": [
+        "0.278 mol L⁻¹",
+        "0.125 mol L⁻¹",
+        "0.139 mol L⁻¹",
+        "0.250 mol L⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मोल = 5/40 = 0.125; M = 0.125/0.450 = 0.278 mol L⁻¹ । (UP Board 2024, 347 FZ)\nEnglish: Moles = 5/40 = 0.125; M = 0.125/0.450 = 0.278 mol L⁻¹. (UP Board 2024, 347 FZ)"
+    },
+    {
+      "id": "C12CHE-01-018",
+      "q": "500 mL 0.2 M विलयन बनाने के लिए Na₂CO₃ की आवश्यक मात्रा है: / The amount of Na₂CO₃ required to prepare 500 mL of 0.2 M solution is:",
+      "options": [
+        "5.3 g",
+        "1.53 g",
+        "3.06 g",
+        "10.6 g"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मोल = 0.2 × 0.5 = 0.1; द्रव्यमान = 0.1 × 106 = 10.6 g । (UP Board 2025, 347 KD)\nEnglish: Moles = 0.2 × 0.5 = 0.1; mass = 0.1 × 106 = 10.6 g. (UP Board 2025, 347 KD)"
+    },
+    {
+      "id": "C12CHE-01-019",
+      "q": "0.2 M H₂SO₄ विलयन की सान्द्रता g/L में होगी: / The concentration of 0.2 M H₂SO₄ solution in g/L will be:",
+      "options": [
+        "39.2",
+        "9.8",
+        "19.6",
+        "21.4"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: g/L = मोलरता × मोलर द्रव्यमान = 0.2 × 98 = 19.6 g/L । (UP Board 2025, 347 KE)\nEnglish: g/L = molarity × molar mass = 0.2 × 98 = 19.6 g/L. (UP Board 2025, 347 KE)"
+    },
+    {
+      "id": "C12CHE-01-020",
+      "q": "180 ग्राम जल में मोलों की संख्या है: / The number of moles in 180 g of water is:",
+      "options": [
+        "18",
+        "1",
+        "100",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मोल = 180/18 = 10 । (UP Board 2023, 347 CC)\nEnglish: Moles = 180/18 = 10. (UP Board 2023, 347 CC)"
+    },
+    {
+      "id": "C12CHE-01-021",
+      "q": "शुद्ध जल की मोलरता है: / The molarity of pure water is:",
+      "options": [
+        "81.00 mol L⁻¹",
+        "55.56 mol L⁻¹",
+        "5.556 mol L⁻¹",
+        "0.18 mol L⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 1 L जल ≈ 1000 g; मोल = 1000/18 = 55.56, अतः मोलरता 55.56 mol L⁻¹ । (UP Board 2023, 347 CD)\nEnglish: 1 L water ≈ 1000 g; moles = 1000/18 = 55.56, so molarity = 55.56 mol L⁻¹. (UP Board 2023, 347 CD)"
+    },
+    {
+      "id": "C12CHE-01-022",
+      "q": "80 g बेंजीन में 3.0 g ऐसीटिक अम्ल घोला गया। विलयन की मोललता है: / 3.0 g of acetic acid is dissolved in 80 g of benzene. The molality of the solution is:",
+      "options": [
+        "0.00625 mol kg⁻¹",
+        "0.625 mol kg⁻¹",
+        "6.25 mol kg⁻¹",
+        "0.0625 mol kg⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मोल = 3.0/60 = 0.05; m = 0.05/0.080 = 0.625 mol kg⁻¹ । (UP Board 2023, 347 BZ)\nEnglish: Moles = 3.0/60 = 0.05; m = 0.05/0.080 = 0.625 mol kg⁻¹. (UP Board 2023, 347 BZ)"
+    },
+    {
+      "id": "C12CHE-01-023",
+      "q": "250 g जल में 18 g ग्लूकोस (M = 180 g mol⁻¹) घुला है। मोललता है: / 18 g glucose (M = 180 g mol⁻¹) is dissolved in 250 g water. The molality is:",
+      "options": [
+        "0.04 m",
+        "4.0 m",
+        "0.4 m",
+        "0.1 m"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: मोल = 18/180 = 0.1; m = 0.1/0.25 = 0.4 mol kg⁻¹ ।\nEnglish: Moles = 18/180 = 0.1; m = 0.1/0.25 = 0.4 mol kg⁻¹."
+    },
+    {
+      "id": "C12CHE-01-024",
+      "q": "मोल प्रभाज की इकाई है: / The unit of mole fraction is:",
+      "options": [
+        "इसकी कोई इकाई नहीं होती / It has no unit",
+        "mol L⁻¹",
+        "mol kg⁻¹",
+        "g mol⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मोल प्रभाज दो मोल संख्याओं का अनुपात है, अतः यह इकाईहीन है।\nEnglish: Mole fraction is a ratio of moles, so it is dimensionless."
+    },
+    {
+      "id": "C12CHE-01-025",
+      "q": "द्विअंगी विलयन में दोनों घटकों के मोल प्रभाजों का योग होता है: / In a binary solution, the sum of mole fractions of both components is:",
+      "options": [
+        "0",
+        "1",
+        "0.5",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: x_A + x_B = 1 सदैव होता है।\nEnglish: x_A + x_B = 1 always."
+    },
+    {
+      "id": "C12CHE-01-026",
+      "q": "यदि किसी द्विअंगी विलयन में विलेय का मोल प्रभाज 0.2 है, तो विलायक का मोल प्रभाज होगा: / If the mole fraction of solute in a binary solution is 0.2, the mole fraction of solvent is:",
+      "options": [
+        "0.2",
+        "1.2",
+        "0.4",
+        "0.8"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: x_विलायक = 1 − 0.2 = 0.8 ।\nEnglish: x_solvent = 1 − 0.2 = 0.8."
+    },
+    {
+      "id": "C12CHE-01-027",
+      "q": "1 मोल एथेनॉल और 4 मोल जल के मिश्रण में एथेनॉल का मोल प्रभाज है: / In a mixture of 1 mol ethanol and 4 mol water, the mole fraction of ethanol is:",
+      "options": [
+        "0.8",
+        "4.0",
+        "0.2",
+        "0.25"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: x = 1/(1+4) = 0.2 ।\nEnglish: x = 1/(1+4) = 0.2."
+    },
+    {
+      "id": "C12CHE-01-028",
+      "q": "1 मोलल जलीय विलयन में विलेय का मोल प्रभाज लगभग है: / The mole fraction of solute in a 1 molal aqueous solution is approximately:",
+      "options": [
+        "0.0180",
+        "0.1770",
+        "0.0177",
+        "0.0550"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 1000 g जल = 55.55 mol; x = 1/(1+55.55) = 0.0177 ।\nEnglish: 1000 g water = 55.55 mol; x = 1/(1 + 55.55) = 0.0177."
+    },
+    {
+      "id": "C12CHE-01-029",
+      "q": "कार्बन टेट्राक्लोराइड में 30 द्रव्यमान प्रतिशत बेंजीन है। बेंजीन का मोल प्रभाज लगभग है: / A solution contains 30% by mass benzene in carbon tetrachloride. The mole fraction of benzene is approximately:",
+      "options": [
+        "0.541",
+        "0.700",
+        "0.300",
+        "0.459"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बेंजीन = 30/78 = 0.385 mol, CCl₄ = 70/154 = 0.455 mol; x = 0.385/0.840 = 0.459 ।\nEnglish: Benzene = 30/78 = 0.385 mol, CCl₄ = 70/154 = 0.455 mol; x = 0.385/0.840 = 0.459."
+    },
+    {
+      "id": "C12CHE-01-030",
+      "q": "किसी गैस की द्रव में विलेयता पर ताप बढ़ाने का प्रभाव है: / The effect of increasing temperature on the solubility of a gas in a liquid is:",
+      "options": [
+        "कोई प्रभाव नहीं / No effect",
+        "विलेयता बढ़ती है / Solubility increases",
+        "पहले घटती फिर बढ़ती है / First decreases then increases",
+        "विलेयता घटती है / Solubility decreases"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: गैस का घुलना ऊष्माक्षेपी है; ला-शातेलिए सिद्धांत के अनुसार ताप बढ़ाने पर विलेयता घटती है।\nEnglish: Dissolution of gas is exothermic; by Le Chatelier's principle solubility decreases with rise in temperature."
+    },
+    {
+      "id": "C12CHE-01-031",
+      "q": "हेनरी के नियम का गणितीय रूप है: / The mathematical form of Henry's law is:",
+      "options": [
+        "p = K_H · x",
+        "p = x / K_H",
+        "p = K_H / x",
+        "p = K_H + x"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: हेनरी नियम: गैस का आंशिक दाब विलयन में उसके मोल प्रभाज के समानुपाती होता है, p = K_H x ।\nEnglish: Henry's law: partial pressure of a gas is proportional to its mole fraction in solution, p = K_H x."
+    },
+    {
+      "id": "C12CHE-01-032",
+      "q": "हेनरी स्थिरांक (K_H) का मान अधिक होने का अर्थ है: / A higher value of Henry's constant (K_H) means:",
+      "options": [
+        "द्रव में गैस की विलेयता कम है / Lower solubility of the gas in the liquid",
+        "गैस का क्वथनांक अधिक है / Higher boiling point of the gas",
+        "द्रव में गैस की विलेयता अधिक है / Higher solubility of the gas in the liquid",
+        "विलेयता ताप से स्वतंत्र है / Solubility is independent of temperature"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: निश्चित दाब पर K_H जितना अधिक, गैस का मोल प्रभाज (विलेयता) उतना कम होता है।\nEnglish: At a given pressure, the higher the K_H, the lower the mole fraction (solubility) of the gas."
+    },
+    {
+      "id": "C12CHE-01-033",
+      "q": "हेनरी स्थिरांक K_H का SI मात्रक (p = K_H x रूप में) है: / The SI unit of Henry's constant K_H (in the form p = K_H x) is:",
+      "options": [
+        "इकाईहीन / Unitless",
+        "पास्कल (Pa) / Pascal (Pa)",
+        "Pa mol⁻¹",
+        "mol L⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: x इकाईहीन है, अतः K_H का मात्रक दाब का मात्रक (Pa या bar) होता है।\nEnglish: Since x is unitless, K_H has the unit of pressure (Pa or bar)."
+    },
+    {
+      "id": "C12CHE-01-034",
+      "q": "सोडा जल की बोतलों को उच्च दाब पर सील करना किस नियम पर आधारित है? / Sealing soda-water bottles under high pressure is based on:",
+      "options": [
+        "राउल्ट का नियम / Raoult's law",
+        "कोलराउश का नियम / Kohlrausch's law",
+        "हेनरी का नियम / Henry's law",
+        "फैराडे का नियम / Faraday's law"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: उच्च दाब पर CO₂ की विलेयता बढ़ती है – यह हेनरी नियम का अनुप्रयोग है।\nEnglish: CO₂ solubility increases at high pressure – an application of Henry's law."
+    },
+    {
+      "id": "C12CHE-01-035",
+      "q": "गहरे समुद्री गोताखोरों में 'बेंड्स' रोग का कारण है: / The 'bends' in deep-sea divers is caused by:",
+      "options": [
+        "रक्त में घुली नाइट्रोजन के बुलबुले बनना / Formation of bubbles of nitrogen dissolved in blood",
+        "रक्त में CO₂ की कमी / Deficiency of CO₂ in blood",
+        "रक्त में ऑक्सीजन की अधिकता / Excess oxygen in blood",
+        "हीमोग्लोबिन का विघटन / Decomposition of haemoglobin"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: उच्च दाब पर अधिक N₂ रक्त में घुलती है; ऊपर आने पर दाब घटने से बुलबुले बनते हैं।\nEnglish: At high pressure more N₂ dissolves in blood; on ascending, pressure drops and bubbles form."
+    },
+    {
+      "id": "C12CHE-01-036",
+      "q": "गोताखोरों के ऑक्सीजन सिलिंडर में बेंड्स से बचने के लिए ऑक्सीजन के साथ कौन सी गैस मिलाई जाती है? / To avoid bends, the gas mixed with oxygen in divers' tanks is:",
+      "options": [
+        "हीलियम / Helium",
+        "कार्बन डाइऑक्साइड / Carbon dioxide",
+        "नाइट्रोजन / Nitrogen",
+        "हाइड्रोजन / Hydrogen"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: हीलियम की रक्त में विलेयता बहुत कम है, इसलिए वायु को He से तनु कर (11.7% He, 56.2% N₂, 32.1% O₂) प्रयोग करते हैं।\nEnglish: Helium has very low solubility in blood, so air diluted with He (11.7% He, 56.2% N₂, 32.1% O₂) is used."
+    },
+    {
+      "id": "C12CHE-01-037",
+      "q": "ऊँचे स्थानों पर रहने वाले लोगों में 'ऐनॉक्सिया' का कारण है: / 'Anoxia' in people living at high altitudes is caused by:",
+      "options": [
+        "रक्त में नाइट्रोजन की अधिक सान्द्रता / High concentration of nitrogen in blood",
+        "अधिक वायुमंडलीय दाब / High atmospheric pressure",
+        "रक्त में ग्लूकोस की कमी / Low glucose in blood",
+        "रक्त में ऑक्सीजन की कम सान्द्रता / Low concentration of oxygen in blood"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऊँचाई पर O₂ का आंशिक दाब कम होने से रक्त में O₂ कम घुलती है (हेनरी नियम)।\nEnglish: At high altitude the partial pressure of O₂ is low, so less O₂ dissolves in blood (Henry's law)."
+    },
+    {
+      "id": "C12CHE-01-038",
+      "q": "ठोस की द्रव में विलेयता पर दाब का प्रभाव: / The effect of pressure on solubility of a solid in a liquid is:",
+      "options": [
+        "विलेयता शून्य हो जाती है / Solubility becomes zero",
+        "नगण्य होता है / Negligible",
+        "विलेयता बहुत बढ़ जाती है / Solubility increases greatly",
+        "विलेयता बहुत घट जाती है / Solubility decreases greatly"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ठोस और द्रव अत्यंत कम संपीड्य होते हैं, अतः दाब का प्रभाव नगण्य है।\nEnglish: Solids and liquids are highly incompressible, so pressure has negligible effect."
+    },
+    {
+      "id": "C12CHE-01-039",
+      "q": "'समान समान को घोलता है' का अर्थ है: / 'Like dissolves like' means:",
+      "options": [
+        "सभी विलेय जल में घुलते हैं / All solutes dissolve in water",
+        "आयनिक यौगिक बेंजीन में घुलते हैं / Ionic compounds dissolve in benzene",
+        "ध्रुवीय विलेय ध्रुवीय विलायक में तथा अध्रुवीय विलेय अध्रुवीय विलायक में घुलते हैं / Polar solutes dissolve in polar solvents and non-polar in non-polar solvents",
+        "समान द्रव्यमान के पदार्थ एक-दूसरे में घुलते हैं / Substances of equal mass dissolve in each other"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: समान अंतराअणुक बल वाले पदार्थ एक-दूसरे में घुलते हैं, जैसे NaCl जल में, नैफ्थलीन बेंजीन में।\nEnglish: Substances with similar intermolecular forces dissolve in each other, e.g. NaCl in water, naphthalene in benzene."
+    },
+    {
+      "id": "C12CHE-01-040",
+      "q": "राउल्ट के नियम के अनुसार वाष्पशील घटक का आंशिक वाष्प दाब: / According to Raoult's law, the partial vapour pressure of a volatile component is:",
+      "options": [
+        "उसके मोल प्रभाज के व्युत्क्रमानुपाती होता है / Inversely proportional to its mole fraction",
+        "उसके मोलर द्रव्यमान के समानुपाती होता है / Proportional to its molar mass",
+        "विलयन में उसके मोल प्रभाज के समानुपाती होता है / Directly proportional to its mole fraction in solution",
+        "ताप से स्वतंत्र होता है / Independent of temperature"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: p_A = p°_A x_A, अर्थात् आंशिक वाष्प दाब मोल प्रभाज के समानुपाती है।\nEnglish: p_A = p°_A x_A, i.e. partial vapour pressure is proportional to mole fraction."
+    },
+    {
+      "id": "C12CHE-01-041",
+      "q": "राउल्ट के नियम का गणितीय रूप (वाष्पशील घटक A के लिए) है: / The mathematical form of Raoult's law (for volatile component A) is:",
+      "options": [
+        "p_A = K_H / x_A",
+        "p_A = p°_A / x_A",
+        "p_A = p°_A + x_A",
+        "p_A = p°_A · x_A"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: किसी घटक का आंशिक वाष्प दाब = शुद्ध घटक का वाष्प दाब × उसका मोल प्रभाज।\nEnglish: Partial vapour pressure = vapour pressure of pure component × its mole fraction."
+    },
+    {
+      "id": "C12CHE-01-042",
+      "q": "आदर्श विलयन के लिए सही कथन है: / The correct statement for an ideal solution is:",
+      "options": [
+        "ΔH_mix = 0 तथा ΔV_mix = 0 / ΔH_mix = 0 and ΔV_mix = 0",
+        "ΔH_mix > 0 तथा ΔV_mix > 0 / ΔH_mix > 0 and ΔV_mix > 0",
+        "ΔH_mix > 0 तथा ΔV_mix < 0 / ΔH_mix > 0 and ΔV_mix < 0",
+        "ΔH_mix < 0 तथा ΔV_mix < 0 / ΔH_mix < 0 and ΔV_mix < 0"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: आदर्श विलयन सभी सान्द्रताओं पर राउल्ट नियम का पालन करता है और मिश्रण पर ऊष्मा या आयतन परिवर्तन नहीं होता।\nEnglish: An ideal solution obeys Raoult's law at all concentrations, with no enthalpy or volume change on mixing."
+    },
+    {
+      "id": "C12CHE-01-043",
+      "q": "निम्नलिखित में से कौन सा युग्म लगभग आदर्श विलयन बनाता है? / Which of the following pairs forms a nearly ideal solution?",
+      "options": [
+        "n-हेक्सेन और n-हेप्टेन / n-Hexane and n-heptane",
+        "जल और नाइट्रिक अम्ल / Water and nitric acid",
+        "क्लोरोफॉर्म और ऐसीटोन / Chloroform and acetone",
+        "एथेनॉल और ऐसीटोन / Ethanol and acetone"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: n-हेक्सेन व n-हेप्टेन में A–A, B–B और A–B अन्योन्यक्रियाएँ लगभग समान हैं।\nEnglish: In n-hexane and n-heptane, A–A, B–B and A–B interactions are nearly equal."
+    },
+    {
+      "id": "C12CHE-01-044",
+      "q": "राउल्ट नियम से धनात्मक विचलन दर्शाने वाले विलयन के लिए: / For a solution showing positive deviation from Raoult's law:",
+      "options": [
+        "ΔH_mix < 0 तथा ΔV_mix > 0 / ΔH_mix < 0 and ΔV_mix > 0",
+        "ΔH_mix > 0 तथा ΔV_mix > 0 / ΔH_mix > 0 and ΔV_mix > 0",
+        "ΔH_mix = 0 तथा ΔV_mix = 0 / ΔH_mix = 0 and ΔV_mix = 0",
+        "ΔH_mix < 0 तथा ΔV_mix < 0 / ΔH_mix < 0 and ΔV_mix < 0"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: धनात्मक विचलन में A–B आकर्षण कमज़ोर होते हैं, मिश्रण ऊष्माशोषी होता है और आयतन बढ़ता है।\nEnglish: In positive deviation A–B attractions are weaker; mixing is endothermic and volume increases."
+    },
+    {
+      "id": "C12CHE-01-045",
+      "q": "एथेनॉल और ऐसीटोन का मिश्रण दर्शाता है: / A mixture of ethanol and acetone shows:",
+      "options": [
+        "राउल्ट नियम से धनात्मक विचलन / Positive deviation from Raoult's law",
+        "कोई वाष्प दाब नहीं / No vapour pressure",
+        "राउल्ट नियम से ऋणात्मक विचलन / Negative deviation from Raoult's law",
+        "आदर्श व्यवहार / Ideal behaviour"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ऐसीटोन एथेनॉल के हाइड्रोजन बंधों को तोड़ता है, अतः वाष्प दाब बढ़ता है – धनात्मक विचलन।\nEnglish: Acetone breaks hydrogen bonds of ethanol, raising vapour pressure – positive deviation."
+    },
+    {
+      "id": "C12CHE-01-046",
+      "q": "क्लोरोफॉर्म और ऐसीटोन का मिश्रण राउल्ट नियम से ऋणात्मक विचलन दर्शाता है, क्योंकि: / A mixture of chloroform and acetone shows negative deviation from Raoult's law because:",
+      "options": [
+        "दोनों के वाष्प दाब समान हैं / Both have equal vapour pressures",
+        "दोनों अध्रुवीय हैं / Both are non-polar",
+        "उनके बीच हाइड्रोजन बंध टूटते हैं / Hydrogen bonds between them break",
+        "उनके बीच हाइड्रोजन बंध बनता है / Hydrogen bonding forms between them"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: CHCl₃ का H और ऐसीटोन का O हाइड्रोजन बंध बनाते हैं, जिससे A–B आकर्षण बढ़ता है।\nEnglish: The H of CHCl₃ hydrogen-bonds with the O of acetone, strengthening A–B attraction."
+    },
+    {
+      "id": "C12CHE-01-047",
+      "q": "ऋणात्मक विचलन दर्शाने वाले विलयन में वाष्प दाब: / In a solution showing negative deviation, the vapour pressure is:",
+      "options": [
+        "राउल्ट नियम के ठीक बराबर / Exactly equal to Raoult's law value",
+        "राउल्ट नियम से अपेक्षित मान से कम / Lower than expected from Raoult's law",
+        "शून्य / Zero",
+        "राउल्ट नियम से अपेक्षित मान से अधिक / Higher than expected from Raoult's law"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: प्रबल A–B आकर्षण से अणुओं का पलायन घटता है, अतः वाष्प दाब कम होता है।\nEnglish: Stronger A–B attractions reduce escaping tendency, lowering vapour pressure."
+    },
+    {
+      "id": "C12CHE-01-048",
+      "q": "स्थिरक्वाथी (ऐज़ियोट्रोप) मिश्रण क्या है? / What is an azeotrope?",
+      "options": [
+        "दो ठोसों का मिश्रण / A mixture of two solids",
+        "वह विलयन जो राउल्ट नियम का पालन करता है / A solution that obeys Raoult's law",
+        "वह द्विअंगी मिश्रण जिसकी द्रव और वाष्प प्रावस्था में संघटन समान रहता है / A binary mixture having the same composition in liquid and vapour phases",
+        "वह मिश्रण जो आसवन द्वारा आसानी से पृथक होता है / A mixture easily separated by distillation"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: स्थिरक्वाथी नियत ताप पर उबलते हैं और प्रभाजी आसवन द्वारा पृथक नहीं किए जा सकते।\nEnglish: Azeotropes boil at constant temperature and cannot be separated by fractional distillation."
+    },
+    {
+      "id": "C12CHE-01-049",
+      "q": "लगभग 95% एथेनॉल और जल का मिश्रण बनाता है: / A mixture of about 95% ethanol and water forms:",
+      "options": [
+        "ठोस विलयन / A solid solution",
+        "आदर्श विलयन / An ideal solution",
+        "न्यूनतम क्वथनांक स्थिरक्वाथी / Minimum boiling azeotrope",
+        "अधिकतम क्वथनांक स्थिरक्वाथी / Maximum boiling azeotrope"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: एथेनॉल–जल धनात्मक विचलन दर्शाता है और ~95% (आयतन से) पर न्यूनतम क्वथनांक स्थिरक्वाथी बनाता है।\nEnglish: Ethanol–water shows positive deviation and forms a minimum-boiling azeotrope at about 95% ethanol by volume."
+    },
+    {
+      "id": "C12CHE-01-050",
+      "q": "68% नाइट्रिक अम्ल और 32% जल (द्रव्यमान से) का मिश्रण है: / A mixture of 68% nitric acid and 32% water by mass is:",
+      "options": [
+        "आदर्श विलयन / An ideal solution",
+        "अधिकतम क्वथनांक स्थिरक्वाथी / A maximum boiling azeotrope",
+        "न्यूनतम क्वथनांक स्थिरक्वाथी / A minimum boiling azeotrope",
+        "गैसीय विलयन / A gaseous solution"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: यह ऋणात्मक विचलन दर्शाता है और लगभग 393.5 K पर उबलने वाला अधिकतम क्वथनांक स्थिरक्वाथी है।\nEnglish: It shows negative deviation and is a maximum-boiling azeotrope boiling at about 393.5 K."
+    },
+    {
+      "id": "C12CHE-01-051",
+      "q": "अणुसंख्य (कोलिगेटिव) गुणधर्म निर्भर करते हैं: / Colligative properties of a solution depend upon:",
+      "options": [
+        "विलायक कणों की प्रकृति पर / The nature of particles of solvent",
+        "विलेय और विलायक दोनों कणों की प्रकृति पर / The nature of particles of both solute and solvent",
+        "विलेय कणों की संख्या पर / The number of particles of solute",
+        "विलेय कणों की प्रकृति पर / The nature of particles of solute"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अणुसंख्य गुणधर्म केवल विलेय कणों की संख्या पर निर्भर करते हैं, उनकी प्रकृति पर नहीं। (UP Board 2024, 347 GE)\nEnglish: Colligative properties depend only on the number of solute particles, not their nature. (UP Board 2024, 347 GE)"
+    },
+    {
+      "id": "C12CHE-01-052",
+      "q": "निम्नलिखित में से कौन सा अणुसंख्य गुणधर्म है? / Which of the following is a colligative property?",
+      "options": [
+        "परासरण दाब / Osmotic pressure",
+        "श्यानता / Viscosity",
+        "घनत्व / Density",
+        "पृष्ठ तनाव / Surface tension"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: परासरण दाब विलेय कणों की संख्या पर निर्भर करता है, अतः अणुसंख्य गुणधर्म है।\nEnglish: Osmotic pressure depends on the number of solute particles, so it is colligative."
+    },
+    {
+      "id": "C12CHE-01-053",
+      "q": "निम्नलिखित में से कौन अणुसंख्य गुणधर्म नहीं है? / Which of the following is NOT a colligative property?",
+      "options": [
+        "क्वथनांक का उन्नयन / Elevation of boiling point",
+        "वाष्प दाब का आपेक्षिक अवनमन / Relative lowering of vapour pressure",
+        "प्रकाशिक घूर्णन / Optical rotation",
+        "हिमांक का अवनमन / Depression of freezing point"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: प्रकाशिक घूर्णन अणु की संरचना (प्रकृति) पर निर्भर करता है, कणों की संख्या पर नहीं।\nEnglish: Optical rotation depends on molecular structure, not on number of particles."
+    },
+    {
+      "id": "C12CHE-01-054",
+      "q": "वाष्प दाब का आपेक्षिक अवनमन बराबर होता है: / Relative lowering of vapour pressure is equal to:",
+      "options": [
+        "विलयन की मोललता के / The molality of solution",
+        "विलायक के मोल प्रभाज के / The mole fraction of solvent",
+        "विलयन की मोलरता के / The molarity of solution",
+        "विलेय के मोल प्रभाज के / The mole fraction of solute"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: (p° − p)/p° = x₂ (विलेय का मोल प्रभाज)।\nEnglish: (p° − p)/p° = x₂, the mole fraction of solute."
+    },
+    {
+      "id": "C12CHE-01-055",
+      "q": "किसी अवाष्पशील विलेय को मिलाने पर विलायक का वाष्प दाब घटता है, क्योंकि: / Vapour pressure of a solvent decreases on adding a non-volatile solute because:",
+      "options": [
+        "पृष्ठ का कुछ भाग विलेय कणों द्वारा घेर लिया जाता है / Part of the surface is occupied by solute particles",
+        "विलायक का क्वथनांक घट जाता है / The boiling point of solvent decreases",
+        "विलेय वाष्पित हो जाता है / The solute evaporates",
+        "विलायक का घनत्व घट जाता है / The density of solvent decreases"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सतह पर विलायक अणुओं की संख्या घटने से वाष्पन की दर घटती है।\nEnglish: Fewer solvent molecules at the surface reduce the rate of evaporation."
+    },
+    {
+      "id": "C12CHE-01-056",
+      "q": "शुद्ध जल का वाष्प दाब 3.17 kPa है। किसी अवाष्पशील विलेय के विलयन का वाष्प दाब 3.15 kPa है। आपेक्षिक अवनमन है: / Vapour pressure of pure water is 3.17 kPa and that of a solution of a non-volatile solute is 3.15 kPa. The relative lowering is:",
+      "options": [
+        "0.0315",
+        "0.9937",
+        "0.0200",
+        "0.0063"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: (3.17 − 3.15)/3.17 = 0.02/3.17 = 0.0063 ।\nEnglish: (3.17 − 3.15)/3.17 = 0.02/3.17 = 0.0063."
+    },
+    {
+      "id": "C12CHE-01-057",
+      "q": "39 g बेंजीन (M = 78) में 0.5 g अवाष्पशील विलेय घोलने पर वाष्प दाब 0.850 bar से 0.845 bar हो जाता है। विलेय का मोलर द्रव्यमान लगभग है: / 0.5 g of a non-volatile solute in 39 g benzene (M = 78) lowers vapour pressure from 0.850 bar to 0.845 bar. The molar mass of the solute is about:",
+      "options": [
+        "170 g mol⁻¹",
+        "340 g mol⁻¹",
+        "17 g mol⁻¹",
+        "85 g mol⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: (p°−p)/p° = (w₂M₁)/(M₂w₁) ⇒ 0.005/0.850 = (0.5×78)/(M₂×39) ⇒ M₂ = 170 g mol⁻¹ ।\nEnglish: (p°−p)/p° = w₂M₁/(M₂w₁) ⇒ 0.005/0.850 = (0.5×78)/(M₂×39) ⇒ M₂ = 170 g mol⁻¹."
+    },
+    {
+      "id": "C12CHE-01-058",
+      "q": "क्वथनांक उन्नयन (ΔT_b) और मोललता (m) में संबंध है: / The relation between elevation of boiling point (ΔT_b) and molality (m) is:",
+      "options": [
+        "ΔT_b = K_b + m",
+        "ΔT_b = K_b / m",
+        "ΔT_b = K_b · m",
+        "ΔT_b = m / K_b"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: तनु विलयनों के लिए ΔT_b मोललता के समानुपाती है: ΔT_b = K_b m ।\nEnglish: For dilute solutions ΔT_b is proportional to molality: ΔT_b = K_b m."
+    },
+    {
+      "id": "C12CHE-01-059",
+      "q": "मोलल उन्नयन स्थिरांक (K_b) का मात्रक है: / The unit of molal elevation constant (K_b) is:",
+      "options": [
+        "K mol kg⁻¹",
+        "mol kg K⁻¹",
+        "K⁻¹ kg mol⁻¹",
+        "K kg mol⁻¹"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: K_b = ΔT_b/m, अतः मात्रक K/(mol kg⁻¹) = K kg mol⁻¹ ।\nEnglish: K_b = ΔT_b/m, so its unit is K/(mol kg⁻¹) = K kg mol⁻¹."
+    },
+    {
+      "id": "C12CHE-01-060",
+      "q": "200 g जल में 6 g यूरिया घोला गया (K_b = 0.52 K kg mol⁻¹)। क्वथनांक में उन्नयन है: / 6 g urea is dissolved in 200 g water (K_b = 0.52 K kg mol⁻¹). The elevation in boiling point is:",
+      "options": [
+        "0.13 K",
+        "0.52 K",
+        "1.04 K",
+        "0.26 K"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: m = (6/60)/0.2 = 0.5 mol kg⁻¹; ΔT_b = 0.52 × 0.5 = 0.26 K ।\nEnglish: m = (6/60)/0.2 = 0.5 mol kg⁻¹; ΔT_b = 0.52 × 0.5 = 0.26 K."
+    },
+    {
+      "id": "C12CHE-01-061",
+      "q": "500 g जल में 18 g ग्लूकोस घोला गया (K_b = 0.52 K kg mol⁻¹)। विलयन का क्वथनांक होगा: / 18 g glucose is dissolved in 500 g water (K_b = 0.52 K kg mol⁻¹). The boiling point of the solution is:",
+      "options": [
+        "373.104 K",
+        "372.896 K",
+        "373.254 K",
+        "373.520 K"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: m = 0.1/0.5 = 0.2; ΔT_b = 0.104 K; क्वथनांक = 373.15 + 0.104 = 373.254 K ।\nEnglish: m = 0.1/0.5 = 0.2; ΔT_b = 0.104 K; b.p. = 373.15 + 0.104 = 373.254 K."
+    },
+    {
+      "id": "C12CHE-01-062",
+      "q": "किसी विलायक के क्वथनांक को कहते हैं: / The boiling point of a liquid is the temperature at which:",
+      "options": [
+        "उसका घनत्व अधिकतम होता है / Its density is maximum",
+        "द्रव ठोस में बदल जाता है / The liquid changes into solid",
+        "उसका वाष्प दाब शून्य हो जाता है / Its vapour pressure becomes zero",
+        "उसका वाष्प दाब वायुमंडलीय दाब के बराबर हो जाता है / Its vapour pressure becomes equal to atmospheric pressure"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जिस ताप पर वाष्प दाब बाह्य (वायुमंडलीय) दाब के बराबर हो जाए, वह क्वथनांक है।\nEnglish: Boiling point is the temperature at which vapour pressure equals external (atmospheric) pressure."
+    },
+    {
+      "id": "C12CHE-01-063",
+      "q": "किसी अवाष्पशील विलेय को मिलाने से विलायक का क्वथनांक बढ़ता है, क्योंकि: / Adding a non-volatile solute raises the boiling point of a solvent because:",
+      "options": [
+        "विलयन का वाष्प दाब घट जाता है / The vapour pressure of the solution decreases",
+        "विलयन का वाष्प दाब बढ़ जाता है / The vapour pressure of the solution increases",
+        "विलेय वाष्पशील हो जाता है / The solute becomes volatile",
+        "विलायक का द्रव्यमान बढ़ जाता है / The mass of solvent increases"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: वाष्प दाब घटने से उसे वायुमंडलीय दाब तक लाने के लिए अधिक ताप चाहिए।\nEnglish: With lower vapour pressure, a higher temperature is needed to reach atmospheric pressure."
+    },
+    {
+      "id": "C12CHE-01-064",
+      "q": "हिमांक अवनमन (ΔT_f) का सूत्र है: / The formula for depression of freezing point (ΔT_f) is:",
+      "options": [
+        "ΔT_f = K_f / m",
+        "ΔT_f = K_f · m",
+        "ΔT_f = K_f · M",
+        "ΔT_f = m / K_f"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ΔT_f = K_f × मोललता; K_f मोलल अवनमन स्थिरांक (क्रायोस्कोपिक स्थिरांक) है।\nEnglish: ΔT_f = K_f × molality; K_f is the molal depression (cryoscopic) constant."
+    },
+    {
+      "id": "C12CHE-01-065",
+      "q": "हिमांक अवनमन द्वारा विलेय का मोलर द्रव्यमान (M₂) ज्ञात करने का सूत्र है: / The formula to find molar mass of solute (M₂) from depression of freezing point is:",
+      "options": [
+        "M₂ = (K_f × w₂ × 1000) / (ΔT_f × w₁)",
+        "M₂ = (K_f × ΔT_f) / (w₁ × w₂)",
+        "M₂ = (ΔT_f × w₂ × 1000) / (K_f × w₁)",
+        "M₂ = (K_f × w₁ × 1000) / (ΔT_f × w₂)"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ΔT_f = K_f (w₂/M₂)(1000/w₁) से M₂ = K_f w₂ 1000 /(ΔT_f w₁), जहाँ w₁ ग्राम में विलायक है।\nEnglish: From ΔT_f = K_f (w₂/M₂)(1000/w₁), M₂ = K_f w₂ 1000 /(ΔT_f w₁), with w₁ = mass of solvent in g."
+    },
+    {
+      "id": "C12CHE-01-066",
+      "q": "1.00 g अवाष्पशील विलेय को 50 g बेंजीन में घोलने पर हिमांक 0.40 K घटता है (K_f = 5.12 K kg mol⁻¹)। विलेय का मोलर द्रव्यमान है: / 1.00 g of a non-volatile solute in 50 g benzene lowers its freezing point by 0.40 K (K_f = 5.12 K kg mol⁻¹). The molar mass of the solute is:",
+      "options": [
+        "512 g mol⁻¹",
+        "256 g mol⁻¹",
+        "64 g mol⁻¹",
+        "128 g mol⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: M₂ = (5.12 × 1.00 × 1000)/(0.40 × 50) = 256 g mol⁻¹ ।\nEnglish: M₂ = (5.12 × 1.00 × 1000)/(0.40 × 50) = 256 g mol⁻¹."
+    },
+    {
+      "id": "C12CHE-01-067",
+      "q": "जल के लिए मोलल अवनमन स्थिरांक K_f का मान है: / The molal depression constant K_f for water is:",
+      "options": [
+        "0.52 K kg mol⁻¹",
+        "5.12 K kg mol⁻¹",
+        "2.53 K kg mol⁻¹",
+        "1.86 K kg mol⁻¹"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जल के लिए K_f = 1.86 K kg mol⁻¹ तथा K_b = 0.52 K kg mol⁻¹ ।\nEnglish: For water, K_f = 1.86 K kg mol⁻¹ and K_b = 0.52 K kg mol⁻¹."
+    },
+    {
+      "id": "C12CHE-01-068",
+      "q": "0.1 मोलल ग्लूकोस जलीय विलयन का हिमांक होगा (K_f = 1.86 K kg mol⁻¹): / The freezing point of 0.1 molal aqueous glucose solution is (K_f = 1.86 K kg mol⁻¹):",
+      "options": [
+        "+0.186 °C",
+        "−1.86 °C",
+        "−0.0186 °C",
+        "−0.186 °C"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ΔT_f = 1.86 × 0.1 = 0.186 K; हिमांक = 0 − 0.186 = −0.186 °C ।\nEnglish: ΔT_f = 1.86 × 0.1 = 0.186 K; f.p. = 0 − 0.186 = −0.186 °C."
+    },
+    {
+      "id": "C12CHE-01-069",
+      "q": "ठंडे देशों में कार के रेडिएटर में एथिलीन ग्लाइकॉल मिलाने का कारण है: / Ethylene glycol is added to car radiators in cold countries because it:",
+      "options": [
+        "जल का हिमांक घटाता है / Lowers the freezing point of water",
+        "जल का हिमांक बढ़ाता है / Raises the freezing point of water",
+        "जल का घनत्व घटाता है / Decreases the density of water",
+        "जल का वाष्प दाब बढ़ाता है / Increases the vapour pressure of water"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: एथिलीन ग्लाइकॉल हिमांक अवनमन द्वारा जल को जमने से रोकता है (एंटीफ्रीज़)।\nEnglish: Ethylene glycol prevents freezing by depression of freezing point (antifreeze)."
+    },
+    {
+      "id": "C12CHE-01-070",
+      "q": "सर्दियों में बर्फ़ीली सड़कों पर नमक (NaCl/CaCl₂) छिड़का जाता है, क्योंकि: / Salt (NaCl/CaCl₂) is spread on icy roads in winter because it:",
+      "options": [
+        "बर्फ से अभिक्रिया कर ऊष्मा देता है / Reacts with ice releasing heat",
+        "सड़क का घर्षण घटाता है / Reduces road friction",
+        "बर्फ का गलनांक बढ़ा देता है / Raises the melting point of ice",
+        "बर्फ का गलनांक घटा देता है / Lowers the melting point of ice"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: लवण हिमांक का अवनमन करता है, जिससे कम ताप पर भी बर्फ पिघल जाती है।\nEnglish: Salt depresses the freezing point, so ice melts even at lower temperatures."
+    },
+    {
+      "id": "C12CHE-01-071",
+      "q": "परासरण में विलायक अणु प्रवाहित होते हैं: / In osmosis, solvent molecules flow from:",
+      "options": [
+        "अर्धपारगम्य झिल्ली द्वारा तनु विलयन से सान्द्र विलयन की ओर / Dilute solution to concentrated solution through a semipermeable membrane",
+        "सान्द्र विलयन से तनु विलयन की ओर / Concentrated solution to dilute solution",
+        "विलेय कण विलायक की ओर / Solute particles towards solvent",
+        "किसी भी झिल्ली के बिना दोनों दिशाओं में समान / Equally in both directions without any membrane"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: परासरण में विलायक अर्धपारगम्य झिल्ली से कम सान्द्रता से अधिक सान्द्रता की ओर जाता है।\nEnglish: In osmosis solvent passes through a semipermeable membrane from lower to higher solute concentration."
+    },
+    {
+      "id": "C12CHE-01-072",
+      "q": "परासरण दाब ज्ञात करने का सूत्र है: / The formula used to calculate osmotic pressure is:",
+      "options": [
+        "π = nR/T",
+        "π = C/RT",
+        "π = CRT",
+        "π = RT/C"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: वान्ट हॉफ समीकरण π = CRT = (n/V)RT, जहाँ C मोलर सान्द्रता है। (UP Board 2026, 347 DZ)\nEnglish: Van't Hoff equation π = CRT = (n/V)RT, where C is molar concentration. (UP Board 2026, 347 DZ)"
+    },
+    {
+      "id": "C12CHE-01-073",
+      "q": "कथन: परासरण दाब एक अणुसंख्य गुणधर्म है। कारण: निश्चित ताप पर परासरण दाब मोलरता के समानुपाती होता है। सही विकल्प चुनिए: / Assertion: Osmotic pressure is a colligative property. Reason: Osmotic pressure is directly proportional to molarity at a given temperature. Choose the correct option:",
+      "options": [
+        "कथन गलत है परंतु कारण सही है / Assertion is wrong but reason is correct",
+        "कथन सही है परंतु कारण गलत है / Assertion is correct but reason is wrong",
+        "कथन और कारण दोनों सही हैं परंतु कारण, कथन की सही व्याख्या नहीं है / Both assertion and reason are true but the reason is not the correct explanation",
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation of the assertion"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: π = CRT; π केवल विलेय कणों की सान्द्रता (संख्या) पर निर्भर करता है, इसीलिए यह अणुसंख्य है। (UP Board 2026, 347 ED)\nEnglish: π = CRT; π depends only on the concentration (number) of solute particles, which is why it is colligative. (UP Board 2026, 347 ED)"
+    },
+    {
+      "id": "C12CHE-01-074",
+      "q": "27 °C पर M/10 यूरिया विलयन का परासरण दाब है (R = 0.0821 L atm K⁻¹ mol⁻¹): / The osmotic pressure of M/10 urea solution at 27 °C is (R = 0.0821 L atm K⁻¹ mol⁻¹):",
+      "options": [
+        "24.63 atm",
+        "0.2463 atm",
+        "0.0821 atm",
+        "2.463 atm"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: π = CRT = 0.1 × 0.0821 × 300 = 2.463 atm ।\nEnglish: π = CRT = 0.1 × 0.0821 × 300 = 2.463 atm."
+    },
+    {
+      "id": "C12CHE-01-075",
+      "q": "उच्च आणविक द्रव्यमान वाले बहुलकों और प्रोटीनों का मोलर द्रव्यमान ज्ञात करने हेतु सर्वाधिक उपयुक्त अणुसंख्य गुणधर्म है: / The colligative property best suited to determine molar masses of polymers and proteins is:",
+      "options": [
+        "क्वथनांक उन्नयन / Elevation of boiling point",
+        "वाष्प दाब का आपेक्षिक अवनमन / Relative lowering of vapour pressure",
+        "परासरण दाब / Osmotic pressure",
+        "हिमांक अवनमन / Depression of freezing point"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: परासरण दाब कमरे के ताप पर मापा जाता है और तनु विलयनों में भी इसका मान बड़ा होता है।\nEnglish: Osmotic pressure is measured at room temperature and is large even for very dilute solutions."
+    },
+    {
+      "id": "C12CHE-01-076",
+      "q": "समपरासारी (आइसोटोनिक) विलयनों के लिए सत्य है: / Isotonic solutions have:",
+      "options": [
+        "समान क्वथनांक परंतु भिन्न परासरण दाब / Same boiling point but different osmotic pressure",
+        "समान द्रव्यमान / The same mass",
+        "समान विलेय / The same solute",
+        "निश्चित ताप पर समान परासरण दाब / The same osmotic pressure at a given temperature"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जिन विलयनों का एक ही ताप पर परासरण दाब समान हो, वे समपरासारी कहलाते हैं।\nEnglish: Solutions having equal osmotic pressure at the same temperature are isotonic."
+    },
+    {
+      "id": "C12CHE-01-077",
+      "q": "0.9% (w/v) NaCl विलयन को कहते हैं: / A 0.9% (w/v) NaCl solution is called:",
+      "options": [
+        "अतिपरासारी विलयन / A hypertonic solution",
+        "सामान्य लवणीय विलयन, जो रक्त के समपरासारी है / Normal saline, isotonic with blood",
+        "स्थिरक्वाथी मिश्रण / An azeotropic mixture",
+        "अल्पपरासारी विलयन / A hypotonic solution"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 0.9% NaCl रक्त कोशिकाओं के द्रव के समपरासारी है, अतः इसे नसों में दिया जा सकता है।\nEnglish: 0.9% NaCl is isotonic with blood cell fluid, so it can be injected intravenously."
+    },
+    {
+      "id": "C12CHE-01-078",
+      "q": "रक्त कोशिकाओं को 0.9% से अधिक सान्द्र NaCl विलयन में रखने पर: / When blood cells are placed in NaCl solution more concentrated than 0.9%:",
+      "options": [
+        "वे फूलकर फट जाती हैं / They swell and burst",
+        "वे विभाजित होती हैं / They divide",
+        "वे सिकुड़ जाती हैं / They shrink",
+        "कोई परिवर्तन नहीं होता / No change occurs"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अतिपरासारी विलयन में जल कोशिका से बाहर निकलता है, अतः कोशिका सिकुड़ती है।\nEnglish: In a hypertonic solution water flows out of the cell, so the cell shrinks."
+    },
+    {
+      "id": "C12CHE-01-079",
+      "q": "उत्क्रम परासरण (रिवर्स ऑस्मोसिस) का उपयोग किया जाता है: / Reverse osmosis is used for:",
+      "options": [
+        "ऐल्कोहॉल के किण्वन में / Fermentation of alcohol",
+        "अयस्कों के सान्द्रण में / Concentration of ores",
+        "समुद्री जल के विलवणीकरण में / Desalination of sea water",
+        "धातुओं के निष्कर्षण में / Extraction of metals"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: विलयन पर परासरण दाब से अधिक दाब लगाने पर शुद्ध जल झिल्ली से बाहर निकलता है – विलवणीकरण।\nEnglish: Applying pressure greater than osmotic pressure forces pure water out through the membrane – desalination."
+    },
+    {
+      "id": "C12CHE-01-080",
+      "q": "उत्क्रम परासरण तब होता है जब विलयन पर लगाया गया बाह्य दाब: / Reverse osmosis occurs when the external pressure applied on the solution is:",
+      "options": [
+        "शून्य हो / Zero",
+        "परासरण दाब के बराबर हो / Equal to the osmotic pressure",
+        "परासरण दाब से अधिक हो / Greater than the osmotic pressure",
+        "परासरण दाब से कम हो / Less than the osmotic pressure"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: परासरण दाब से अधिक दाब लगाने पर विलायक विपरीत दिशा (सान्द्र से तनु) में बहता है।\nEnglish: With pressure above osmotic pressure, solvent flows in reverse (concentrated to dilute)."
+    },
+    {
+      "id": "C12CHE-01-081",
+      "q": "उत्क्रम परासरण संयंत्रों में प्रायः प्रयुक्त झिल्ली है: / The membrane commonly used in reverse osmosis plants is:",
+      "options": [
+        "सेलुलोस ऐसीटेट की फ़िल्म / Film of cellulose acetate",
+        "फ़िल्टर पत्र / Filter paper",
+        "काँच की प्लेट / Glass plate",
+        "ऐलुमिनियम पन्नी / Aluminium foil"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सेलुलोस ऐसीटेट झिल्ली जल के लिए पारगम्य तथा विलेय आयनों के लिए अपारगम्य होती है।\nEnglish: Cellulose acetate membrane is permeable to water but impermeable to dissolved ions."
+    },
+    {
+      "id": "C12CHE-01-082",
+      "q": "कच्चे आम को लवणीय जल में रखने पर वह सिकुड़ जाता है, कारण है: / A raw mango shrivels when placed in brine solution due to:",
+      "options": [
+        "किण्वन / Fermentation",
+        "अपचयन / Reduction",
+        "विसरण द्वारा लवण का बाहर निकलना / Loss of salt by diffusion",
+        "परासरण द्वारा जल का बाहर निकलना / Loss of water through osmosis"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: लवणीय जल अतिपरासारी है, अतः आम से जल परासरण द्वारा बाहर निकल जाता है।\nEnglish: Brine is hypertonic, so water leaves the mango by osmosis."
+    },
+    {
+      "id": "C12CHE-01-083",
+      "q": "वान्ट हॉफ गुणांक (i) की परिभाषा है: / Van't Hoff factor (i) is defined as:",
+      "options": [
+        "प्रेक्षित मोलर द्रव्यमान / सामान्य मोलर द्रव्यमान / Observed molar mass / normal molar mass",
+        "विलेय के मोल / विलायक के मोल / Moles of solute / moles of solvent",
+        "मोलरता / मोललता / Molarity / molality",
+        "सामान्य मोलर द्रव्यमान / असामान्य (प्रेक्षित) मोलर द्रव्यमान / Normal molar mass / abnormal (observed) molar mass"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: i = सामान्य मोलर द्रव्यमान/असामान्य मोलर द्रव्यमान = प्रेक्षित अणुसंख्य गुण/परिकलित अणुसंख्य गुण।\nEnglish: i = normal molar mass/abnormal molar mass = observed colligative property/calculated colligative property."
+    },
+    {
+      "id": "C12CHE-01-084",
+      "q": "पूर्ण वियोजन मानते हुए K₂SO₄ के लिए वान्ट हॉफ गुणांक है: / Assuming complete dissociation, the van't Hoff factor for K₂SO₄ is:",
+      "options": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: K₂SO₄ → 2K⁺ + SO₄²⁻, कुल 3 आयन, अतः i = 3 ।\nEnglish: K₂SO₄ → 2K⁺ + SO₄²⁻, giving 3 ions, so i = 3."
+    },
+    {
+      "id": "C12CHE-01-085",
+      "q": "बेंजीन में ऐसीटिक अम्ल के लिए वान्ट हॉफ गुणांक लगभग 0.5 आता है, कारण है: / The van't Hoff factor of acetic acid in benzene is about 0.5 because of:",
+      "options": [
+        "पूर्ण वियोजन / Complete dissociation",
+        "जल अपघटन / Hydrolysis",
+        "द्वितयन (डाइमर बनना) / Dimerisation",
+        "आयनन / Ionisation"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बेंजीन में ऐसीटिक अम्ल हाइड्रोजन बंध द्वारा द्वितय बनाता है, जिससे कणों की संख्या आधी हो जाती है।\nEnglish: In benzene acetic acid dimerises through hydrogen bonding, halving the number of particles."
+    },
+    {
+      "id": "C12CHE-01-086",
+      "q": "विलेय के संगुणन (एसोसिएशन) होने पर वान्ट हॉफ गुणांक: / When a solute undergoes association, the van't Hoff factor is:",
+      "options": [
+        "1 से कम / Less than 1",
+        "ठीक 1 / Exactly 1",
+        "शून्य / Zero",
+        "1 से अधिक / Greater than 1"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: संगुणन से कणों की संख्या घटती है, अतः i < 1 तथा प्रेक्षित मोलर द्रव्यमान अधिक आता है।\nEnglish: Association decreases the number of particles, so i < 1 and observed molar mass is higher."
+    },
+    {
+      "id": "C12CHE-01-087",
+      "q": "विलेय के वियोजन होने पर प्रेक्षित (असामान्य) मोलर द्रव्यमान: / When a solute dissociates, the observed (abnormal) molar mass is:",
+      "options": [
+        "शून्य / Zero",
+        "सामान्य मोलर द्रव्यमान से कम / Less than the normal molar mass",
+        "सामान्य मोलर द्रव्यमान से अधिक / Greater than the normal molar mass",
+        "सामान्य मोलर द्रव्यमान के बराबर / Equal to the normal molar mass"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वियोजन से कणों की संख्या बढ़ती है, अणुसंख्य गुण बढ़ता है और परिकलित मोलर द्रव्यमान कम आता है।\nEnglish: Dissociation increases particles and the colligative effect, so calculated molar mass is lower."
+    },
+    {
+      "id": "C12CHE-01-088",
+      "q": "वान्ट हॉफ गुणांक सम्मिलित करने पर हिमांक अवनमन का संशोधित सूत्र है: / The modified equation for depression in freezing point including van't Hoff factor is:",
+      "options": [
+        "ΔT_f = K_f m − i",
+        "ΔT_f = i K_f m",
+        "ΔT_f = i / (K_f m)",
+        "ΔT_f = K_f m / i"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: असामान्य व्यवहार के लिए सभी अणुसंख्य सूत्रों को i से गुणा किया जाता है।\nEnglish: For abnormal behaviour all colligative equations are multiplied by i."
+    },
+    {
+      "id": "C12CHE-01-089",
+      "q": "समान मोलल सान्द्रता के निम्नलिखित जलीय विलयनों में से किसका हिमांक सबसे कम होगा? / Among the following aqueous solutions of equal molality, which has the lowest freezing point?",
+      "options": [
+        "Al₂(SO₄)₃",
+        "K₂SO₄",
+        "NaCl",
+        "ग्लूकोस / Glucose"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Al₂(SO₄)₃ के लिए i = 5 (सर्वाधिक), अतः ΔT_f अधिकतम और हिमांक न्यूनतम।\nEnglish: Al₂(SO₄)₃ has i = 5 (highest), so maximum ΔT_f and lowest freezing point."
+    },
+    {
+      "id": "C12CHE-01-090",
+      "q": "निम्नलिखित में से किस जलीय विलयन का क्वथनांक अधिकतम होगा? / Which of the following aqueous solutions will have the maximum boiling point?",
+      "options": [
+        "1% NaCl",
+        "1% CaCl₂",
+        "1% सुक्रोस / 1% Sucrose",
+        "1% ग्लूकोस / 1% Glucose"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: कणों की प्रभावी मोल संख्या (i × w/M): NaCl = 2/58.5 = 0.034, CaCl₂ = 3/111 = 0.027, ग्लूकोस = 0.0056, सुक्रोस = 0.0029; अतः 1% NaCl का क्वथनांक अधिकतम। (UP Board 2025, 347 KF)\nEnglish: Effective particle moles (i × w/M): NaCl = 2/58.5 = 0.034, CaCl₂ = 3/111 = 0.027, glucose = 0.0056, sucrose = 0.0029; so 1% NaCl boils highest. (UP Board 2025, 347 KF)"
+    },
+    {
+      "id": "C12CHE-01-091",
+      "q": "0.1 M यूरिया और 0.1 M NaCl विलयनों में से किसका परासरण दाब अधिक होगा? / Between 0.1 M urea and 0.1 M NaCl solutions, which has greater osmotic pressure?",
+      "options": [
+        "0.1 M NaCl",
+        "अनुमान संभव नहीं / Cannot be predicted",
+        "0.1 M यूरिया / 0.1 M urea",
+        "दोनों का समान / Both equal"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: NaCl वियोजित होकर दो आयन देता है (i ≈ 2), जबकि यूरिया के लिए i = 1 ।\nEnglish: NaCl dissociates into two ions (i ≈ 2) whereas urea has i = 1."
+    },
+    {
+      "id": "C12CHE-01-092",
+      "q": "निम्नलिखित 0.1 M जलीय विलयनों में किसका परासरण दाब न्यूनतम होगा? / Which of the following 0.1 M aqueous solutions has the lowest osmotic pressure?",
+      "options": [
+        "बेरियम क्लोराइड / Barium chloride",
+        "ग्लूकोस / Glucose",
+        "पोटैशियम क्लोराइड / Potassium chloride",
+        "सोडियम सल्फेट / Sodium sulphate"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ग्लूकोस अविद्युत-अपघट्य है (i = 1), अतः समान मोलरता पर परासरण दाब न्यूनतम।\nEnglish: Glucose is a non-electrolyte (i = 1), so its osmotic pressure is lowest at the same molarity."
+    },
+    {
+      "id": "C12CHE-01-093",
+      "q": "एक दुर्बल विद्युत-अपघट्य AB जल में 20% वियोजित होता है। उसका वान्ट हॉफ गुणांक है: / A weak electrolyte AB is 20% dissociated in water. Its van't Hoff factor is:",
+      "options": [
+        "0.8",
+        "1.2",
+        "1.4",
+        "2.0"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: i = 1 + α(n − 1) = 1 + 0.2(2 − 1) = 1.2 ।\nEnglish: i = 1 + α(n − 1) = 1 + 0.2(2 − 1) = 1.2."
+    },
+    {
+      "id": "C12CHE-01-094",
+      "q": "वान्ट हॉफ गुणांक और वियोजन की मात्रा (α) में संबंध है (n = कुल आयन): / The relation between van't Hoff factor and degree of dissociation (α) is (n = number of ions):",
+      "options": [
+        "α = (i − 1)/(n − 1)",
+        "α = (1 − i)/(n − 1)",
+        "α = (n − 1)/(i − 1)",
+        "α = i/n"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: i = 1 + α(n − 1), अतः α = (i − 1)/(n − 1) ।\nEnglish: i = 1 + α(n − 1), so α = (i − 1)/(n − 1)."
+    },
+    {
+      "id": "C12CHE-01-095",
+      "q": "'असामान्य मोलर द्रव्यमान' का कारण है: / 'Abnormal molar mass' arises due to:",
+      "options": [
+        "विलयन में विलेय का वियोजन या संगुणन / Dissociation or association of solute in solution",
+        "ताप का स्थिर रहना / Constant temperature",
+        "विलायक का वाष्पन / Evaporation of solvent",
+        "अत्यधिक तनु विलयन / Extremely dilute solution"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: वियोजन/संगुणन से कणों की संख्या बदलती है, जिससे अणुसंख्य गुणधर्मों से प्राप्त मोलर द्रव्यमान असामान्य आता है।\nEnglish: Dissociation/association changes the number of particles, giving abnormal molar mass from colligative data."
+    },
+    {
+      "id": "C12CHE-01-096",
+      "q": "निम्नलिखित में से कौन सा विलेय जल में घोलने पर i = 1 देता है? / Which solute gives i = 1 when dissolved in water?",
+      "options": [
+        "यूरिया / Urea",
+        "MgCl₂",
+        "KNO₃",
+        "NaCl"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: यूरिया अविद्युत-अपघट्य है, यह न वियोजित होता है न संगुणित, अतः i = 1 ।\nEnglish: Urea is a non-electrolyte; it neither dissociates nor associates, so i = 1."
+    },
+    {
+      "id": "C12CHE-01-097",
+      "q": "हिमांक पर ठोस और द्रव प्रावस्थाओं का: / At the freezing point, the solid and liquid phases have:",
+      "options": [
+        "आयतन समान होता है / Equal volume",
+        "घनत्व समान होता है / Equal density",
+        "वाष्प दाब समान होता है / Equal vapour pressure",
+        "द्रव्यमान समान होता है / Equal mass"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: हिमांक वह ताप है जिस पर ठोस और द्रव प्रावस्था का वाष्प दाब बराबर होता है और दोनों साम्य में रहते हैं।\nEnglish: The freezing point is the temperature at which solid and liquid have equal vapour pressure and coexist in equilibrium."
+    },
+    {
+      "id": "C12CHE-01-098",
+      "q": "मोलल अवनमन स्थिरांक K_f किस पर निर्भर करता है? / The molal depression constant K_f depends on:",
+      "options": [
+        "विलेय के द्रव्यमान पर / The mass of the solute",
+        "विलायक की प्रकृति पर / The nature of the solvent",
+        "विलेय की प्रकृति पर / The nature of the solute",
+        "विलयन की मोललता पर / The molality of the solution"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: K_f केवल विलायक का गुण है: K_f = R M₁ T_f²/(1000 Δ_fusH)।\nEnglish: K_f is a property of the solvent only: K_f = R M₁ T_f²/(1000 Δ_fusH)."
+    },
+    {
+      "id": "C12CHE-01-099",
+      "q": "गैस की द्रव में विलेयता बढ़ाने के लिए आवश्यक है: / To increase the solubility of a gas in a liquid one should:",
+      "options": [
+        "दाब और ताप दोनों बढ़ाना / Increase both pressure and temperature",
+        "दाब बढ़ाना और ताप घटाना / Increase pressure and decrease temperature",
+        "दाब और ताप दोनों घटाना / Decrease both pressure and temperature",
+        "दाब घटाना और ताप बढ़ाना / Decrease pressure and increase temperature"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: हेनरी नियम से दाब बढ़ाने पर तथा ऊष्माक्षेपी घुलन के कारण ताप घटाने पर गैस की विलेयता बढ़ती है।\nEnglish: By Henry's law raising pressure, and since dissolution is exothermic lowering temperature, increase gas solubility."
+    },
+    {
+      "id": "C12CHE-01-100",
+      "q": "गर्म करने पर जल में घुली गैसों की विलेयता सदैव घटती है, इसका कारण है: / The solubility of gases in liquids always decreases with rise in temperature because:",
+      "options": [
+        "गैस का विलयन ऊष्माक्षेपी प्रक्रम है / Dissolution of a gas is an exothermic process",
+        "गैस अणुओं का द्रव्यमान घटता है / Mass of gas molecules decreases",
+        "ताप बढ़ाने पर दाब घटता है / Pressure decreases with temperature",
+        "गैस का विलयन ऊष्माशोषी प्रक्रम है / Dissolution of a gas is an endothermic process"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: घुलन ऊष्माक्षेपी होने के कारण ताप बढ़ाने पर साम्य विपरीत दिशा में जाता है, अतः विलेयता घटती है।\nEnglish: Since dissolution is exothermic, raising temperature shifts the equilibrium backward and solubility decreases."
+    },
+    {
+      "id": "C12CHE-01-101",
+      "q": "दो वाष्पशील द्रवों A और B के आदर्श विलयन का कुल वाष्प दाब है: / The total vapour pressure of an ideal solution of two volatile liquids A and B is:",
+      "options": [
+        "p = p°_A x_B + p°_B x_A",
+        "p = p°_A x_A + p°_B x_B",
+        "p = p°_A + p°_B",
+        "p = p°_A × p°_B"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: डॉल्टन तथा राउल्ट नियम से p_कुल = p_A + p_B = p°_A x_A + p°_B x_B ।\nEnglish: By Dalton's and Raoult's laws p_total = p_A + p_B = p°_A x_A + p°_B x_B."
+    },
+    {
+      "id": "C12CHE-01-102",
+      "q": "298 K पर CHCl₃ और CH₂Cl₂ के वाष्प दाब क्रमशः 200 mm Hg और 415 mm Hg हैं। x(CHCl₃) = 0.5 वाले आदर्श विलयन का कुल वाष्प दाब है: / At 298 K the vapour pressures of CHCl₃ and CH₂Cl₂ are 200 mm Hg and 415 mm Hg. The total vapour pressure of an ideal solution with x(CHCl₃) = 0.5 is:",
+      "options": [
+        "100 mm Hg",
+        "307.5 mm Hg",
+        "215 mm Hg",
+        "615 mm Hg"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: p = 200 × 0.5 + 415 × 0.5 = 100 + 207.5 = 307.5 mm Hg ।\nEnglish: p = 200 × 0.5 + 415 × 0.5 = 100 + 207.5 = 307.5 mm Hg."
+    },
+    {
+      "id": "C12CHE-01-103",
+      "q": "आदर्श विलयन के ऊपर वाष्प प्रावस्था में अधिक वाष्पशील घटक का मोल प्रभाज: / In the vapour phase above an ideal solution, the mole fraction of the more volatile component is:",
+      "options": [
+        "सदैव शून्य होता है / Always zero",
+        "द्रव प्रावस्था के बराबर होता है / Equal to that in the liquid phase",
+        "द्रव प्रावस्था की तुलना में कम होता है / Less than in the liquid phase",
+        "द्रव प्रावस्था की तुलना में अधिक होता है / Greater than in the liquid phase"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: y_A = p_A/p_कुल; अधिक वाष्पशील घटक वाष्प में समृद्ध होता है – यही प्रभाजी आसवन का आधार है।\nEnglish: y_A = p_A/p_total; vapour is enriched in the more volatile component – the basis of fractional distillation."
+    },
+    {
+      "id": "C12CHE-01-104",
+      "q": "हेनरी नियम को राउल्ट नियम का विशेष रूप कब माना जा सकता है? / Raoult's law becomes a special case of Henry's law when:",
+      "options": [
+        "विलयन अनंत सान्द्र हो / The solution is infinitely concentrated",
+        "विलेय अवाष्पशील हो / The solute is non-volatile",
+        "K_H शून्य हो / K_H is zero",
+        "K_H, शुद्ध घटक के वाष्प दाब p° के बराबर हो / K_H becomes equal to p° of the pure component"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दोनों नियम p = (स्थिरांक) × x रूप के हैं; K_H = p°_A होने पर दोनों समान हो जाते हैं।\nEnglish: Both laws have the form p = constant × x; they coincide when K_H = p°_A."
+    },
+    {
+      "id": "C12CHE-01-105",
+      "q": "2 L विलयन में 0.5 मोल विलेय घुला है। मोलरता है: / 0.5 mol of solute is dissolved in 2 L of solution. The molarity is:",
+      "options": [
+        "1.0 M",
+        "0.5 M",
+        "4.0 M",
+        "0.25 M"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: M = 0.5/2 = 0.25 mol L⁻¹ ।\nEnglish: M = 0.5/2 = 0.25 mol L⁻¹."
+    },
+    {
+      "id": "C12CHE-01-106",
+      "q": "500 mL विलयन में 28 g KOH (M = 56) घुला है। मोलरता है: / 28 g KOH (molar mass 56) is dissolved in 500 mL solution. The molarity is:",
+      "options": [
+        "0.25 M",
+        "1.0 M",
+        "2.0 M",
+        "0.5 M"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मोल = 28/56 = 0.5; M = 0.5/0.5 = 1.0 mol L⁻¹ ।\nEnglish: Moles = 28/56 = 0.5; M = 0.5/0.5 = 1.0 mol L⁻¹."
+    },
+    {
+      "id": "C12CHE-01-107",
+      "q": "200 mL जल में 5.85 g NaCl घोलकर कुल आयतन 200 mL माना जाए, तो मोलरता है: / 5.85 g NaCl is dissolved to make 200 mL of solution. The molarity is:",
+      "options": [
+        "1.0 M",
+        "0.5 M",
+        "0.05 M",
+        "0.1 M"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मोल = 5.85/58.5 = 0.1; M = 0.1/0.2 = 0.5 mol L⁻¹ ।\nEnglish: Moles = 5.85/58.5 = 0.1; M = 0.1/0.2 = 0.5 mol L⁻¹."
+    },
+    {
+      "id": "C12CHE-01-108",
+      "q": "150 g बेंजीन में 5.0 g एथेनॉइक अम्ल (CH₃COOH) घोला गया। मोललता लगभग है: / 5.0 g ethanoic acid (CH₃COOH) is dissolved in 150 g benzene. The molality is approximately:",
+      "options": [
+        "0.333 mol kg⁻¹",
+        "5.56 mol kg⁻¹",
+        "0.556 mol kg⁻¹",
+        "0.0556 mol kg⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: मोल = 5/60 = 0.0833; m = 0.0833/0.150 = 0.556 mol kg⁻¹ ।\nEnglish: Moles = 5/60 = 0.0833; m = 0.0833/0.150 = 0.556 mol kg⁻¹."
+    },
+    {
+      "id": "C12CHE-01-109",
+      "q": "6% (द्रव्यमान से) यूरिया विलयन में यूरिया का मोल प्रभाज लगभग है (यूरिया M = 60): / In a 6% by mass urea solution (M of urea = 60), the mole fraction of urea is approximately:",
+      "options": [
+        "0.981",
+        "0.100",
+        "0.060",
+        "0.019"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: 100 g में यूरिया 0.1 mol, जल 94/18 = 5.22 mol; x = 0.1/5.32 = 0.019 ।\nEnglish: In 100 g, urea = 0.1 mol, water = 94/18 = 5.22 mol; x = 0.1/5.32 = 0.019."
+    },
+    {
+      "id": "C12CHE-01-110",
+      "q": "27 °C पर 5% (w/v) ग्लूकोस विलयन का परासरण दाब लगभग है (R = 0.0821 L atm K⁻¹ mol⁻¹): / The osmotic pressure of a 5% (w/v) glucose solution at 27 °C is approximately (R = 0.0821 L atm K⁻¹ mol⁻¹):",
+      "options": [
+        "6.84 atm",
+        "0.68 atm",
+        "68.4 atm",
+        "2.46 atm"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: C = (50 g/L)/180 = 0.278 M; π = 0.278 × 0.0821 × 300 = 6.84 atm ।\nEnglish: C = (50 g/L)/180 = 0.278 M; π = 0.278 × 0.0821 × 300 = 6.84 atm."
+    },
+    {
+      "id": "C12CHE-01-111",
+      "q": "'ठोस विलयन' का उदाहरण है: / An example of a 'solid solution' is:",
+      "options": [
+        "जल में घुली ऑक्सीजन / Oxygen dissolved in water",
+        "ताँबे में घुला सोना / Copper dissolved in gold",
+        "वायु / Air",
+        "नमक का जलीय विलयन / Aqueous salt solution"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सोने में ताँबे का विलयन ठोस में ठोस विलयन (मिश्रधातु) है।\nEnglish: Copper dissolved in gold is a solid-in-solid solution (alloy)."
+    },
+    {
+      "id": "C12CHE-01-112",
+      "q": "वायु किस प्रकार का विलयन है? / Air is which type of solution?",
+      "options": [
+        "गैस में द्रव / Liquid in gas",
+        "ठोस में गैस / Gas in solid",
+        "गैस में गैस / Gas in gas",
+        "द्रव में गैस / Gas in liquid"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: वायु मुख्यतः N₂ और O₂ आदि गैसों का समांगी मिश्रण है।\nEnglish: Air is a homogeneous mixture mainly of N₂, O₂ and other gases."
+    },
+    {
+      "id": "C12CHE-01-113",
+      "q": "नाइट्रोजन गैस में क्लोरोफॉर्म की वाष्प किस प्रकार का विलयन है? / Chloroform vapour mixed with nitrogen gas is which type of solution?",
+      "options": [
+        "द्रव में गैस / Gas in liquid",
+        "गैस में द्रव / Liquid in gas",
+        "ठोस में द्रव / Liquid in solid",
+        "द्रव में ठोस / Solid in liquid"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: यहाँ विलायक गैस (N₂) तथा विलेय द्रव (क्लोरोफॉर्म) है।\nEnglish: Here the solvent is a gas (N₂) and the solute is a liquid (chloroform)."
+    },
+    {
+      "id": "C12CHE-01-114",
+      "q": "निम्नलिखित में से कौन सा युग्म राउल्ट नियम से ऋणात्मक विचलन दर्शाता है? / Which of the following pairs shows negative deviation from Raoult's law?",
+      "options": [
+        "फ़ीनॉल और ऐनिलीन / Phenol and aniline",
+        "एथेनॉल और ऐसीटोन / Ethanol and acetone",
+        "बेंजीन और टॉलूईन / Benzene and toluene",
+        "कार्बन डाइसल्फ़ाइड और ऐसीटोन / Carbon disulphide and acetone"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फ़ीनॉल का OH और ऐनिलीन का NH₂ प्रबल अंतराअणुक हाइड्रोजन बंध बनाते हैं – ऋणात्मक विचलन।\nEnglish: Phenol's OH and aniline's NH₂ form strong intermolecular H-bonds – negative deviation."
+    },
+    {
+      "id": "C12CHE-01-115",
+      "q": "बेंजीन और टॉलूईन का मिश्रण है: / A mixture of benzene and toluene is:",
+      "options": [
+        "धनात्मक विचलन वाला विलयन / A solution with positive deviation",
+        "अधिकतम क्वथनांक स्थिरक्वाथी / A maximum boiling azeotrope",
+        "ऋणात्मक विचलन वाला विलयन / A solution with negative deviation",
+        "लगभग आदर्श विलयन / A nearly ideal solution"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बेंजीन और टॉलूईन की संरचना व अंतराअणुक बल समान हैं, अतः यह लगभग आदर्श है।\nEnglish: Benzene and toluene have similar structures and forces, so the solution is nearly ideal."
+    },
+    {
+      "id": "C12CHE-01-116",
+      "q": "न्यूनतम क्वथनांक स्थिरक्वाथी बनाने वाले विलयन दर्शाते हैं: / Solutions forming minimum boiling azeotropes show:",
+      "options": [
+        "आदर्श व्यवहार / Ideal behaviour",
+        "राउल्ट नियम से अधिक धनात्मक विचलन / Large positive deviation from Raoult's law",
+        "शून्य वाष्प दाब / Zero vapour pressure",
+        "राउल्ट नियम से अधिक ऋणात्मक विचलन / Large negative deviation from Raoult's law"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: धनात्मक विचलन में वाष्प दाब अधिकतम होने के कारण क्वथनांक न्यूनतम होता है।\nEnglish: In positive deviation vapour pressure passes through a maximum, so boiling point is minimum."
+    },
+    {
+      "id": "C12CHE-01-117",
+      "q": "जल का वाष्प दाब 12.3 kPa है (300 K)। 1 मोलल अवाष्पशील विलेय के विलयन का वाष्प दाब लगभग है: / Vapour pressure of water is 12.3 kPa at 300 K. The vapour pressure of a 1 molal solution of a non-volatile solute is approximately:",
+      "options": [
+        "12.08 kPa",
+        "0.22 kPa",
+        "12.30 kPa",
+        "11.00 kPa"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: x₂ = 1/(1 + 55.5) = 0.0177; p = 12.3 × (1 − 0.0177) = 12.08 kPa ।\nEnglish: x₂ = 1/(1 + 55.5) = 0.0177; p = 12.3 × (1 − 0.0177) = 12.08 kPa."
+    },
+    {
+      "id": "C12CHE-01-118",
+      "q": "0.1 M NaCl तथा 0.1 M ग्लूकोस विलयनों के हिमांक अवनमन का अनुपात (आदर्श स्थिति) है: / The ratio of depression of freezing point of 0.1 m NaCl to 0.1 m glucose (ideal case) is:",
+      "options": [
+        "3 : 1",
+        "2 : 1",
+        "1 : 1",
+        "1 : 2"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: NaCl के लिए i = 2, ग्लूकोस के लिए i = 1, अतः अनुपात 2 : 1 ।\nEnglish: i(NaCl) = 2 and i(glucose) = 1, so the ratio is 2 : 1."
+    },
+    {
+      "id": "C12CHE-01-119",
+      "q": "हिमांक अवनमन द्वारा मोलर द्रव्यमान ज्ञात करने की विधि को कहते हैं: / Determination of molar mass from depression of freezing point is called:",
+      "options": [
+        "हिमांकमिति (क्रायोस्कोपी) / Cryoscopy",
+        "क्वथनांकमिति (एबुलियोस्कोपी) / Ebullioscopy",
+        "वर्णलेखन / Chromatography",
+        "स्पेक्ट्रोस्कोपी / Spectroscopy"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: हिमांक अवनमन से संबंधित विधि क्रायोस्कोपी तथा K_f क्रायोस्कोपिक स्थिरांक कहलाता है।\nEnglish: The freezing-point method is cryoscopy and K_f is the cryoscopic constant."
+    },
+    {
+      "id": "C12CHE-01-120",
+      "q": "K_b को अन्य नाम से जाना जाता है: / K_b is also known as:",
+      "options": [
+        "हेनरी स्थिरांक / Henry's constant",
+        "सेल स्थिरांक / Cell constant",
+        "एबुलियोस्कोपिक स्थिरांक / Ebullioscopic constant",
+        "क्रायोस्कोपिक स्थिरांक / Cryoscopic constant"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: मोलल उन्नयन स्थिरांक K_b को एबुलियोस्कोपिक स्थिरांक कहते हैं।\nEnglish: The molal elevation constant K_b is called the ebullioscopic constant."
+    },
+    {
+      "id": "C12CHE-01-121",
+      "q": "अर्धपारगम्य झिल्ली से तात्पर्य है वह झिल्ली जो: / A semipermeable membrane is one that allows:",
+      "options": [
+        "किसी को नहीं गुजरने देती / Nothing to pass",
+        "दोनों को गुजरने देती है / Both solute and solvent to pass",
+        "केवल विलायक अणुओं को गुजरने देती है, विलेय अणुओं को नहीं / Only solvent molecules to pass, not solute molecules",
+        "केवल विलेय अणुओं को गुजरने देती है / Only solute molecules to pass"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अर्धपारगम्य झिल्ली (जैसे सेलुलोस ऐसीटेट, पशु-मूत्राशय) केवल विलायक अणुओं के लिए पारगम्य होती है।\nEnglish: A semipermeable membrane (e.g. cellulose acetate, animal bladder) is permeable only to solvent molecules."
+    },
+    {
+      "id": "C12CHE-01-122",
+      "q": "शरीर में जल के अत्यधिक संचय (एडिमा) का संबंध किससे है? / Excess salt intake leading to puffiness/swelling (edema) is related to:",
+      "options": [
+        "परासरण द्वारा ऊतकों में जल का रुकना / Water retention in tissues by osmosis",
+        "हेनरी नियम / Henry's law",
+        "रक्त का थक्का बनना / Clotting of blood",
+        "वाष्प दाब का बढ़ना / Increase of vapour pressure"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: अधिक लवण से ऊतकों का परासरण दाब बढ़ता है और जल कोशिकाओं में रुक जाता है, जिससे सूजन होती है।\nEnglish: Excess salt raises osmotic pressure in tissues, causing water retention and swelling."
+    },
+    {
+      "id": "C12CHE-01-123",
+      "q": "एक विलयन में 1 kg जल में 1 मोल NaCl घुला है (K_f = 1.86)। पूर्ण वियोजन मानकर ΔT_f है: / 1 mol NaCl is dissolved in 1 kg water (K_f = 1.86). Assuming complete dissociation, ΔT_f is:",
+      "options": [
+        "0.93 K",
+        "3.72 K",
+        "5.58 K",
+        "1.86 K"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ΔT_f = i K_f m = 2 × 1.86 × 1 = 3.72 K ।\nEnglish: ΔT_f = i K_f m = 2 × 1.86 × 1 = 3.72 K."
+    },
+    {
+      "id": "C12CHE-01-124",
+      "q": "27 °C पर एक प्रोटीन (मोलर द्रव्यमान बहुत अधिक) के तनु विलयन के लिए कौन सा अणुसंख्य गुणधर्म सर्वाधिक मापनीय होगा? / For a dilute solution of a protein of very high molar mass at 27 °C, the most measurable colligative property is:",
+      "options": [
+        "हिमांक अवनमन / Freezing point depression",
+        "परासरण दाब / Osmotic pressure",
+        "क्वथनांक उन्नयन / Boiling point elevation",
+        "वाष्प दाब अवनमन / Vapour pressure lowering"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अत्यंत तनु विलयनों में ΔT_b, ΔT_f नगण्य होते हैं, जबकि परासरण दाब पर्याप्त मापनीय होता है; जैव अणु उच्च ताप पर अस्थिर भी होते हैं।\nEnglish: In very dilute solutions ΔT_b and ΔT_f are tiny, but π is measurable; biomolecules are also unstable at higher temperatures."
+    },
+    {
+      "id": "C12CHE-01-125",
+      "q": "मोलरता (M) और मोललता (m) में से कौन सा कथन सत्य है? / Which statement about molarity (M) and molality (m) is correct?",
+      "options": [
+        "मोलरता ताप से स्वतंत्र है / Molarity is independent of temperature",
+        "मोलरता आयतन पर तथा मोललता द्रव्यमान पर आधारित है / Molarity is volume-based and molality is mass-based",
+        "दोनों द्रव्यमान पर आधारित हैं / Both are mass-based",
+        "दोनों आयतन पर आधारित हैं / Both are volume-based"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: M = मोल/लीटर विलयन, m = मोल/kg विलायक; अतः मोलरता ताप पर निर्भर तथा मोललता स्वतंत्र है।\nEnglish: M = mol per litre of solution, m = mol per kg solvent; hence molarity depends on temperature, molality does not."
+    },
+    {
+      "id": "C12CHE-01-126",
+      "q": "विलयन बनाते समय यदि ऊष्मा अवशोषित हो (ΔH_sol > 0), तो ताप बढ़ाने पर ठोस की विलेयता: / If heat is absorbed when a solid dissolves (ΔH_sol > 0), on raising temperature its solubility:",
+      "options": [
+        "शून्य हो जाती है / Becomes zero",
+        "घटती है / Decreases",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "बढ़ती है / Increases"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऊष्माशोषी घुलन के लिए ला-शातेलिए सिद्धांत से ताप बढ़ाने पर विलेयता बढ़ती है।\nEnglish: For endothermic dissolution, Le Chatelier's principle predicts higher solubility at higher temperature."
+    },
+    {
+      "id": "C12CHE-01-127",
+      "q": "यदि p°_A = 0.5 bar तथा द्विअंगी विलयन में x_A = 0.4 है, तो A का आंशिक वाष्प दाब है: / If p°_A = 0.5 bar and x_A = 0.4 in a binary solution, the partial vapour pressure of A is:",
+      "options": [
+        "0.125 bar",
+        "0.90 bar",
+        "0.20 bar",
+        "0.10 bar"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: p_A = p°_A x_A = 0.5 × 0.4 = 0.20 bar ।\nEnglish: p_A = p°_A x_A = 0.5 × 0.4 = 0.20 bar."
+    },
+    {
+      "id": "C12CHE-01-128",
+      "q": "0.01 M ग्लूकोस विलयन का परासरण दाब 300 K पर है (R = 0.0821 L atm K⁻¹ mol⁻¹): / The osmotic pressure of 0.01 M glucose solution at 300 K is (R = 0.0821 L atm K⁻¹ mol⁻¹):",
+      "options": [
+        "0.246 atm",
+        "2.46 atm",
+        "24.6 atm",
+        "0.0246 atm"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: π = 0.01 × 0.0821 × 300 = 0.246 atm ।\nEnglish: π = 0.01 × 0.0821 × 300 = 0.246 atm."
+    },
+    {
+      "id": "C12CHE-01-129",
+      "q": "राउल्ट नियम के अनुसार अवाष्पशील विलेय युक्त विलयन का वाष्प दाब समानुपाती होता है: / According to Raoult's law, vapour pressure of a solution containing a non-volatile solute is proportional to:",
+      "options": [
+        "विलायक के मोल प्रभाज के / The mole fraction of solvent",
+        "विलेय के द्रव्यमान के / The mass of solute",
+        "विलेय के मोल प्रभाज के / The mole fraction of solute",
+        "विलयन के आयतन के / The volume of solution"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: p = p°₁ x₁, अर्थात् विलयन का वाष्प दाब विलायक के मोल प्रभाज के समानुपाती है।\nEnglish: p = p°₁ x₁, i.e. vapour pressure is proportional to the mole fraction of the solvent."
+    },
+    {
+      "id": "C12CHE-01-130",
+      "q": "54% (w/w) जल वाले एथिल ऐल्कोहॉल–जल मिश्रण में एथेनॉल का मोल प्रभाज लगभग है: / In an ethyl alcohol–water mixture containing 54% water (w/w), the mole fraction of ethanol is approximately:",
+      "options": [
+        "0.54",
+        "0.25",
+        "0.75",
+        "0.46"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 100 g में एथेनॉल 46/46 = 1 mol, जल 54/18 = 3 mol; x = 1/4 = 0.25 ।\nEnglish: In 100 g, ethanol = 46/46 = 1 mol, water = 54/18 = 3 mol; x = 1/4 = 0.25."
+    }
+  ]
+}

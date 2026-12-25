@@ -1,0 +1,1303 @@
+{
+  "chapter": 5,
+  "chapterName": "उपसहसंयोजन यौगिक / Coordination Compounds",
+  "subject": "Chemistry",
+  "questions": [
+    {
+      "id": "C12CHE-05-001",
+      "q": "वर्नर के सिद्धांत के अनुसार धातु की प्राथमिक संयोजकता: / According to Werner's theory, the primary valency of a metal:",
+      "options": [
+        "अनायननीय होती है तथा उपसहसंयोजन संख्या के तुल्य है / Is non-ionisable and equals the coordination number",
+        "सदैव शून्य होती है / Is always zero",
+        "आयननीय होती है तथा ऑक्सीकरण अवस्था के तुल्य है / Is ionisable and corresponds to the oxidation state",
+        "केवल उदासीन अणुओं से संतुष्ट होती है / Is satisfied only by neutral molecules"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: प्राथमिक संयोजकता आयननीय है और ऋणायनों द्वारा संतुष्ट होती है।\nEnglish: Primary valency is ionisable and satisfied by anions."
+    },
+    {
+      "id": "C12CHE-05-002",
+      "q": "वर्नर के सिद्धांत में द्वितीयक संयोजकता: / In Werner's theory, the secondary valency:",
+      "options": [
+        "केवल धनायनों द्वारा संतुष्ट होती है / Is satisfied only by cations",
+        "आयननीय है तथा ऑक्सीकरण अवस्था के बराबर है / Is ionisable and equals oxidation state",
+        "अनायननीय है तथा उपसहसंयोजन संख्या के बराबर है / Is non-ionisable and equals the coordination number",
+        "अदिशात्मक (non-directional) होती है / Is non-directional"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: द्वितीयक संयोजकता उदासीन अणुओं या ऋणायनों द्वारा संतुष्ट, दिशात्मक होती है और ज्यामिति निर्धारित करती है।\nEnglish: Secondary valency is satisfied by neutral molecules or anions, is directional and determines geometry."
+    },
+    {
+      "id": "C12CHE-05-003",
+      "q": "CoCl₃·6NH₃ के एक मोल को AgNO₃ के आधिक्य से अभिकृत करने पर AgCl के कितने मोल अवक्षेपित होते हैं? / How many moles of AgCl are precipitated when one mole of CoCl₃·6NH₃ is treated with excess AgNO₃?",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: यह [Co(NH₃)₆]Cl₃ है; तीनों Cl⁻ आयननीय हैं।\nEnglish: It is [Co(NH₃)₆]Cl₃; all three Cl⁻ are ionisable."
+    },
+    {
+      "id": "C12CHE-05-004",
+      "q": "CoCl₃·4NH₃ (बैंगनी) से AgNO₃ आधिक्य द्वारा AgCl के मोल बनते हैं: / CoCl₃·4NH₃ (violet) with excess AgNO₃ gives moles of AgCl:",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सूत्र [Co(NH₃)₄Cl₂]Cl है; केवल एक Cl⁻ आयननीय है।\nEnglish: The formula is [Co(NH₃)₄Cl₂]Cl; only one Cl⁻ is ionisable."
+    },
+    {
+      "id": "C12CHE-05-005",
+      "q": "[Co(NH₃)₅Cl]Cl₂ जलीय विलयन में कितने आयन देता है? / How many ions does [Co(NH₃)₅Cl]Cl₂ give in aqueous solution?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: [Co(NH₃)₅Cl]Cl₂ → [Co(NH₃)₅Cl]²⁺ + 2Cl⁻; कुल 3 आयन। (UP Board 2025, 347 KC)\nEnglish: [Co(NH₃)₅Cl]Cl₂ → [Co(NH₃)₅Cl]²⁺ + 2Cl⁻; total 3 ions. (UP Board 2025, 347 KC)"
+    },
+    {
+      "id": "C12CHE-05-006",
+      "q": "[Co(NH₃)₆]Cl₂ जलीय विलयन में आयनित होकर कितने आयन देता है? / How many ions does [Co(NH₃)₆]Cl₂ produce on ionisation in water?",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: [Co(NH₃)₆]Cl₂ → [Co(NH₃)₆]²⁺ + 2Cl⁻ । (UP Board 2025, 347 JZ)\nEnglish: [Co(NH₃)₆]Cl₂ → [Co(NH₃)₆]²⁺ + 2Cl⁻. (UP Board 2025, 347 JZ)"
+    },
+    {
+      "id": "C12CHE-05-007",
+      "q": "K₄[Fe(CN)₆] जलीय विलयन में कितने आयन देता है? / K₄[Fe(CN)₆] gives how many ions in aqueous solution?",
+      "options": [
+        "4",
+        "10",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: K₄[Fe(CN)₆] → 4K⁺ + [Fe(CN)₆]⁴⁻; कुल 5 आयन।\nEnglish: K₄[Fe(CN)₆] → 4K⁺ + [Fe(CN)₆]⁴⁻; total 5 ions."
+    },
+    {
+      "id": "C12CHE-05-008",
+      "q": "उपसहसंयोजन संख्या का अर्थ है: / Coordination number means:",
+      "options": [
+        "केंद्रीय परमाणु की ऑक्सीकरण अवस्था / Oxidation state of the central atom",
+        "संकुल में कुल परमाणुओं की संख्या / Total atoms in the complex",
+        "केंद्रीय परमाणु से सीधे बंधित लिगैंड दाता परमाणुओं की संख्या / Number of ligand donor atoms directly bonded to the central atom",
+        "प्रति-आयनों की संख्या / Number of counter ions"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: उपसहसंयोजन संख्या = केंद्रीय धातु से सीधे जुड़े दाता परमाणुओं की संख्या।\nEnglish: Coordination number = number of donor atoms directly attached to the central metal."
+    },
+    {
+      "id": "C12CHE-05-009",
+      "q": "[Cu(CN)₄]³⁻ आयन में Cu की उपसहसंयोजन संख्या है: / The coordination number of Cu in the [Cu(CN)₄]³⁻ ion is:",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: चार CN⁻ एकदंतुर लिगैंड Cu⁺ से सीधे जुड़े हैं।\nEnglish: Four monodentate CN⁻ ligands are directly bonded to Cu⁺."
+    },
+    {
+      "id": "C12CHE-05-010",
+      "q": "K₃[Co(C₂O₄)₃] में Co की उपसहसंयोजन संख्या है: / The coordination number of Co in K₃[Co(C₂O₄)₃] is:",
+      "options": [
+        "4",
+        "6",
+        "9",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: C₂O₄²⁻ द्विदंतुर है; 3 × 2 = 6 । (UP Board 2026, 347 DZ)\nEnglish: C₂O₄²⁻ is bidentate; 3 × 2 = 6. (UP Board 2026, 347 DZ)"
+    },
+    {
+      "id": "C12CHE-05-011",
+      "q": "[Co(NH₃)₄Cl₂]Cl में Co की उपसहसंयोजन संख्या है: / The coordination number of Co in [Co(NH₃)₄Cl₂]Cl is:",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: चार NH₃ व दो Cl⁻ लिगैंड Co से सीधे जुड़े हैं; बाहरी Cl⁻ गणना में नहीं आता।\nEnglish: Four NH₃ and two Cl⁻ ligands are directly bonded to Co; the outer Cl⁻ is not counted."
+    },
+    {
+      "id": "C12CHE-05-012",
+      "q": "[PtCl₂(en)₂]²⁺ में Pt की उपसहसंयोजन संख्या तथा ऑक्सीकरण अवस्था हैं: / The coordination number and oxidation state of Pt in [PtCl₂(en)₂]²⁺ are:",
+      "options": [
+        "6 तथा +4 / 6 and +4",
+        "4 तथा +2 / 4 and +2",
+        "6 तथा +2 / 6 and +2",
+        "4 तथा +4 / 4 and +4"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: उपसहसंयोजन संख्या 2 + 2×2 = 6; x + 2(−1) + 0 = +2 ⇒ x = +4 ।\nEnglish: CN = 2 + 2×2 = 6; x + 2(−1) + 0 = +2 ⇒ x = +4."
+    },
+    {
+      "id": "C12CHE-05-013",
+      "q": "K[Co(CO)₄] में Co की ऑक्सीकरण अवस्था है: / The oxidation state of Co in K[Co(CO)₄] is:",
+      "options": [
+        "0",
+        "−1",
+        "+1",
+        "+4"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: +1 + x + 4(0) = 0 ⇒ x = −1 । (UP Board 2025, 347 KA)\nEnglish: +1 + x + 4(0) = 0 ⇒ x = −1. (UP Board 2025, 347 KA)"
+    },
+    {
+      "id": "C12CHE-05-014",
+      "q": "K₃[Co(C₂O₄)₃] में Co की ऑक्सीकरण अवस्था है: / The oxidation state of Co in K₃[Co(C₂O₄)₃] is:",
+      "options": [
+        "0",
+        "+6",
+        "+3",
+        "+2"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 3(+1) + x + 3(−2) = 0 ⇒ x = +3 । (UP Board 2024, 347 FZ)\nEnglish: 3(+1) + x + 3(−2) = 0 ⇒ x = +3. (UP Board 2024, 347 FZ)"
+    },
+    {
+      "id": "C12CHE-05-015",
+      "q": "[Cu(CN)₄]³⁻ में Cu की ऑक्सीकरण अवस्था है: / The oxidation state of Cu in [Cu(CN)₄]³⁻ is:",
+      "options": [
+        "+3",
+        "+1",
+        "+2",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: x + 4(−1) = −3 ⇒ x = +1 । (UP Board 2025, 347 KF)\nEnglish: x + 4(−1) = −3 ⇒ x = +1. (UP Board 2025, 347 KF)"
+    },
+    {
+      "id": "C12CHE-05-016",
+      "q": "[Ni(CO)₄] में Ni की ऑक्सीकरण अवस्था है: / The oxidation state of Ni in [Ni(CO)₄] is:",
+      "options": [
+        "−2",
+        "+4",
+        "+2",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: CO उदासीन लिगैंड है, अतः Ni की ऑक्सीकरण अवस्था शून्य है।\nEnglish: CO is a neutral ligand, so Ni is in the zero oxidation state."
+    },
+    {
+      "id": "C12CHE-05-017",
+      "q": "संकुल आयन [Ni(CN)₄]ˣ में x का मान है (Ni की ऑक्सीकरण अवस्था +2): / The value of x in the complex ion [Ni(CN)₄]ˣ is (Ni in +2 state):",
+      "options": [
+        "0",
+        "4",
+        "+2",
+        "−2"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: +2 + 4(−1) = −2 ।\nEnglish: +2 + 4(−1) = −2."
+    },
+    {
+      "id": "C12CHE-05-018",
+      "q": "K₂[Ni(CN)₄] में संकुल आयन पर आवेश है: / The charge on the complex ion in K₂[Ni(CN)₄] is:",
+      "options": [
+        "−2",
+        "−4",
+        "+2",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: दो K⁺ के संतुलन हेतु संकुल आयन [Ni(CN)₄]²⁻ है।\nEnglish: To balance two K⁺, the complex ion is [Ni(CN)₄]²⁻."
+    },
+    {
+      "id": "C12CHE-05-019",
+      "q": "निम्नलिखित में से कौन-सा आयन सामान्यतः उपसहसंयोजन यौगिक नहीं बनाता? / Which of the following ions does not (generally) form coordination compounds?",
+      "options": [
+        "Na⁺",
+        "Co²⁺",
+        "Cr³⁺",
+        "Cr²⁺"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Na⁺ बड़ा, कम आवेश वाला है और रिक्त d-कक्षक नहीं रखता; संक्रमण धातु आयन सरलता से संकुल बनाते हैं।\nEnglish: Na⁺ is large, low-charged and lacks vacant d-orbitals; transition-metal ions readily form complexes."
+    },
+    {
+      "id": "C12CHE-05-020",
+      "q": "लिगैंड वह स्पीशीज़ है जो: / A ligand is a species that:",
+      "options": [
+        "केवल अधात्विक परमाणु होती है जिसमें एकाकी युग्म न हो / Has no lone pair",
+        "सदैव धनावेशित होती है / Is always positively charged",
+        "केंद्रीय धातु परमाणु/आयन को इलेक्ट्रॉन युग्म दान करती है / Donates an electron pair to the central metal atom/ion",
+        "धातु से इलेक्ट्रॉन युग्म ग्रहण करती है / Accepts an electron pair from the metal"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: लिगैंड लुईस क्षारक है जो धातु को इलेक्ट्रॉन युग्म देकर उपसहसंयोजी बंध बनाता है।\nEnglish: A ligand is a Lewis base donating an electron pair to the metal."
+    },
+    {
+      "id": "C12CHE-05-021",
+      "q": "एथिलीनडाइऐमीन (en) लिगैंड है: / Ethylenediamine (en) is a:",
+      "options": [
+        "एकदंतुर लिगैंड / Monodentate ligand",
+        "षट्दंतुर लिगैंड / Hexadentate ligand",
+        "द्विदंतुर लिगैंड / Bidentate ligand",
+        "उभयदंतुर लिगैंड / Ambidentate ligand"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: H₂N–CH₂–CH₂–NH₂ के दोनों N परमाणु दाता हैं।\nEnglish: Both N atoms of H₂N–CH₂–CH₂–NH₂ are donors."
+    },
+    {
+      "id": "C12CHE-05-022",
+      "q": "EDTA⁴⁻ लिगैंड है: / EDTA⁴⁻ is a:",
+      "options": [
+        "चतुर्दंतुर लिगैंड / Tetradentate ligand",
+        "एकदंतुर लिगैंड / Monodentate ligand",
+        "द्विदंतुर लिगैंड / Bidentate ligand",
+        "षट्दंतुर लिगैंड / Hexadentate ligand"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: EDTA⁴⁻ दो N तथा चार O परमाणुओं से धातु से जुड़ता है।\nEnglish: EDTA⁴⁻ binds through two N and four O atoms."
+    },
+    {
+      "id": "C12CHE-05-023",
+      "q": "उभयदंतुर (ambidentate) लिगैंड है: / An ambidentate ligand is:",
+      "options": [
+        "NO₂⁻",
+        "H₂O",
+        "NH₃",
+        "en"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: NO₂⁻, N (नाइट्रिटो-N) या O (नाइट्रिटो-O) द्वारा जुड़ सकता है। (UP Board 2024, 347 GF)\nEnglish: NO₂⁻ can bind through N (nitrito-N) or O (nitrito-O). (UP Board 2024, 347 GF)"
+    },
+    {
+      "id": "C12CHE-05-024",
+      "q": "निम्नलिखित में से कौन उभयदंतुर लिगैंड है? / Which of the following is an ambidentate ligand?",
+      "options": [
+        "C₂O₄²⁻",
+        "SCN⁻",
+        "Cl⁻",
+        "NH₃"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: SCN⁻, S (थायोसायनेटो) या N (आइसोथायोसायनेटो) द्वारा जुड़ता है।\nEnglish: SCN⁻ binds through S (thiocyanato) or N (isothiocyanato)."
+    },
+    {
+      "id": "C12CHE-05-025",
+      "q": "कीलेट लिगैंड वह है जो: / A chelating ligand is one which:",
+      "options": [
+        "दो या अधिक दाता परमाणुओं से एक ही धातु आयन से जुड़कर वलय बनाता है / Binds the same metal ion through two or more donor atoms forming a ring",
+        "केवल एक दाता परमाणु रखता है / Has only one donor atom",
+        "दो भिन्न धातुओं को जोड़ता है / Links two different metals only",
+        "धनावेशित होता है / Is positively charged"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: कीलेट संकुल अधिक स्थायी होते हैं (कीलेट प्रभाव)।\nEnglish: Chelate complexes are more stable (chelate effect)."
+    },
+    {
+      "id": "C12CHE-05-026",
+      "q": "ऑक्सैलेट आयन (C₂O₄²⁻) की दंतुरता है: / The denticity of oxalate ion (C₂O₄²⁻) is:",
+      "options": [
+        "4",
+        "6",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऑक्सैलेट के दो O परमाणु धातु से जुड़ते हैं।\nEnglish: Two O atoms of oxalate bind to the metal."
+    },
+    {
+      "id": "C12CHE-05-027",
+      "q": "निम्नलिखित में उदासीन लिगैंड है: / A neutral ligand among the following is:",
+      "options": [
+        "H₂O",
+        "CN⁻",
+        "C₂O₄²⁻",
+        "Cl⁻"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: H₂O, NH₃, CO उदासीन लिगैंड हैं।\nEnglish: H₂O, NH₃, CO are neutral ligands."
+    },
+    {
+      "id": "C12CHE-05-028",
+      "q": "उपसहसंयोजन मंडल (coordination sphere) में होते हैं: / The coordination sphere contains:",
+      "options": [
+        "केवल धातु परमाणु / Only the metal atom",
+        "केवल विलायक अणु / Only solvent molecules",
+        "केवल प्रति-आयन / Only counter ions",
+        "केंद्रीय धातु तथा उससे जुड़े लिगैंड (वर्ग कोष्ठक में) / Central metal and attached ligands (in square brackets)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: वर्ग कोष्ठक के भीतर का भाग उपसहसंयोजन मंडल है; बाहर प्रति-आयन होते हैं।\nEnglish: The part in square brackets is the coordination sphere; counter ions lie outside."
+    },
+    {
+      "id": "C12CHE-05-029",
+      "q": "होमोलेप्टिक संकुल का उदाहरण है: / An example of a homoleptic complex is:",
+      "options": [
+        "[Co(NH₃)₆]³⁺",
+        "[Co(NH₃)₅Cl]²⁺",
+        "[Pt(NH₃)₂Cl₂]",
+        "[Co(NH₃)₄Cl₂]⁺"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: होमोलेप्टिक संकुल में केवल एक प्रकार का लिगैंड होता है।\nEnglish: A homoleptic complex has only one kind of ligand."
+    },
+    {
+      "id": "C12CHE-05-030",
+      "q": "हेटेरोलेप्टिक संकुल का उदाहरण है: / An example of a heteroleptic complex is:",
+      "options": [
+        "[Co(NH₃)₄Cl₂]⁺",
+        "[Ni(CO)₄]",
+        "[Fe(CN)₆]⁴⁻",
+        "[Cu(NH₃)₄]²⁺"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: इसमें NH₃ तथा Cl⁻ दो प्रकार के लिगैंड हैं।\nEnglish: It contains two kinds of ligands, NH₃ and Cl⁻."
+    },
+    {
+      "id": "C12CHE-05-031",
+      "q": "[Co(NH₃)₅Cl]Cl₂ का IUPAC नाम है: / The IUPAC name of [Co(NH₃)₅Cl]Cl₂ is:",
+      "options": [
+        "पेन्टाऐम्मीनकोबाल्ट(III) ट्राइक्लोराइड / Pentaamminecobalt(III) trichloride",
+        "क्लोरिडोपेन्टाऐम्मीनकोबाल्ट(II) क्लोराइड / Chloridopentaamminecobalt(II) chloride",
+        "पेन्टाऐम्मीनक्लोरिडोकोबाल्टेट(III) क्लोराइड / Pentaamminechloridocobaltate(III) chloride",
+        "पेन्टाऐम्मीनक्लोरिडोकोबाल्ट(III) क्लोराइड / Pentaamminechloridocobalt(III) chloride"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: लिगैंड वर्णानुक्रम में (ammine, chlorido); Co: x + 0 − 1 = +2 ⇒ +3 ।\nEnglish: Ligands alphabetically (ammine, chlorido); Co: x − 1 = +2 ⇒ +3."
+    },
+    {
+      "id": "C12CHE-05-032",
+      "q": "K₄[Fe(CN)₆] का IUPAC नाम है: / The IUPAC name of K₄[Fe(CN)₆] is:",
+      "options": [
+        "पोटैशियम हेक्सासायनिडोफेरेट(III) / Potassium hexacyanidoferrate(III)",
+        "टेट्रापोटैशियम आयरन सायनाइड / Tetrapotassium iron cyanide",
+        "पोटैशियम हेक्सासायनिडोफेरेट(II) / Potassium hexacyanidoferrate(II)",
+        "पोटैशियम हेक्सासायनिडोआयरन(II) / Potassium hexacyanidoiron(II)"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ऋणायनिक संकुल में धातु का नाम '-ate' (Fe → ferrate) होता है; Fe = +2 ।\nEnglish: In anionic complexes the metal ends in '-ate' (Fe → ferrate); Fe = +2."
+    },
+    {
+      "id": "C12CHE-05-033",
+      "q": "K₃[Fe(CN)₆] का IUPAC नाम है: / The IUPAC name of K₃[Fe(CN)₆] is:",
+      "options": [
+        "पोटैशियम हेक्सासायनिडोआयरन(III) / Potassium hexacyanidoiron(III)",
+        "पोटैशियम फेरीसायनाइड(II) / Potassium ferricyanide(II)",
+        "पोटैशियम हेक्सासायनिडोफेरेट(III) / Potassium hexacyanidoferrate(III)",
+        "पोटैशियम हेक्सासायनिडोफेरेट(II) / Potassium hexacyanidoferrate(II)"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: 3(+1) + x + 6(−1) = 0 ⇒ x = +3 ।\nEnglish: 3(+1) + x + 6(−1) = 0 ⇒ x = +3."
+    },
+    {
+      "id": "C12CHE-05-034",
+      "q": "[Ni(CO)₄] का IUPAC नाम है: / The IUPAC name of [Ni(CO)₄] is:",
+      "options": [
+        "टेट्राकार्बोनिलनिकैल(II) / Tetracarbonylnickel(II)",
+        "टेट्राकार्बोनिलनिकैलेट(0) / Tetracarbonylnickelate(0)",
+        "टेट्राकार्बोनिलनिकैल(0) / Tetracarbonylnickel(0)",
+        "निकैल टेट्राकार्बोनेट / Nickel tetracarbonate"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: उदासीन संकुल में धातु का सामान्य नाम; Ni की ऑक्सीकरण अवस्था 0 ।\nEnglish: In a neutral complex the metal keeps its normal name; Ni is 0."
+    },
+    {
+      "id": "C12CHE-05-035",
+      "q": "[Pt(NH₃)₂Cl₂] का IUPAC नाम है: / The IUPAC name of [Pt(NH₃)₂Cl₂] is:",
+      "options": [
+        "डाइऐम्मीनडाइक्लोरिडोप्लैटिनम(II) / Diamminedichloridoplatinum(II)",
+        "डाइक्लोरिडोडाइऐम्मीनप्लैटिनेट(II) / Dichloridodiammineplatinate(II)",
+        "प्लैटिनम डाइऐमीन क्लोराइड / Platinum diamine chloride",
+        "डाइऐम्मीनडाइक्लोरिडोप्लैटिनम(IV) / Diamminedichloridoplatinum(IV)"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: उदासीन संकुल; x + 0 − 2 = 0 ⇒ Pt = +2 ।\nEnglish: Neutral complex; x − 2 = 0 ⇒ Pt = +2."
+    },
+    {
+      "id": "C12CHE-05-036",
+      "q": "[Cr(H₂O)₆]Cl₃ का IUPAC नाम है: / The IUPAC name of [Cr(H₂O)₆]Cl₃ is:",
+      "options": [
+        "हेक्साहाइड्रेटक्रोमियम(III) क्लोराइड / Hexahydratechromium(III) chloride",
+        "हेक्साऐक्वाक्रोमियम(III) क्लोराइड / Hexaaquachromium(III) chloride",
+        "क्रोमियम(III) हेक्साऐक्वा ट्राइक्लोराइड / Chromium(III) hexaaqua trichloride",
+        "हेक्साऐक्वाक्रोमेट(III) क्लोराइड / Hexaaquachromate(III) chloride"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: H₂O लिगैंड का नाम 'aqua' है; Cr = +3 ।\nEnglish: H₂O as ligand is 'aqua'; Cr = +3."
+    },
+    {
+      "id": "C12CHE-05-037",
+      "q": "टेट्राऐम्मीनऐक्वाक्लोरिडोकोबाल्ट(III) क्लोराइड का सूत्र है: / The formula of tetraammineaquachloridocobalt(III) chloride is:",
+      "options": [
+        "[Co(NH₃)₄(H₂O)Cl]Cl₂",
+        "[Co(NH₃)₄(H₂O)Cl₂]Cl",
+        "[Co(NH₃)₄(H₂O)]Cl₃",
+        "[Co(NH₃)₄Cl]Cl₂·H₂O"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Co³⁺ + 4(0) + 0 + (−1) = +2, अतः दो Cl⁻ प्रति-आयन।\nEnglish: Co³⁺ + 0 + 0 − 1 = +2, so two Cl⁻ counter ions."
+    },
+    {
+      "id": "C12CHE-05-038",
+      "q": "पोटैशियम ट्राइऑक्सैलेटोऐलुमिनेट(III) का सूत्र है: / The formula of potassium trioxalatoaluminate(III) is:",
+      "options": [
+        "K[Al(C₂O₄)₃]",
+        "K₃[Al(C₂O₄)₃]",
+        "K₃[Al(C₂O₄)₂]",
+        "K₂[Al(C₂O₄)₂]"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Al³⁺ + 3(−2) = −3, अतः 3K⁺ ।\nEnglish: Al³⁺ + 3(−2) = −3, hence 3K⁺."
+    },
+    {
+      "id": "C12CHE-05-039",
+      "q": "IUPAC नामकरण में Cl⁻ लिगैंड का नाम है: / In IUPAC nomenclature, Cl⁻ as a ligand is named:",
+      "options": [
+        "क्लोरो-ऐट / Chlorate",
+        "क्लोरीन / Chlorine",
+        "क्लोरिल / Chloryl",
+        "क्लोरिडो / Chlorido"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ऋणायनी लिगैंड '-ido' से समाप्त होते हैं: chlorido, cyanido, hydroxido ।\nEnglish: Anionic ligands end in '-ido': chlorido, cyanido, hydroxido."
+    },
+    {
+      "id": "C12CHE-05-040",
+      "q": "CO लिगैंड का IUPAC नाम है: / The IUPAC name of CO as a ligand is:",
+      "options": [
+        "कार्बोनेटो / Carbonato",
+        "कार्बोनिल / Carbonyl",
+        "कार्बोक्सी / Carboxy",
+        "ऑक्सो / Oxo"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: CO को लिगैंड रूप में 'carbonyl' कहते हैं।\nEnglish: CO as a ligand is called 'carbonyl'."
+    },
+    {
+      "id": "C12CHE-05-041",
+      "q": "संकुल [Co(NH₃)₅(NO₂)]Cl₂ तथा [Co(NH₃)₅(ONO)]Cl₂ प्रदर्शित करते हैं: / [Co(NH₃)₅(NO₂)]Cl₂ and [Co(NH₃)₅(ONO)]Cl₂ show:",
+      "options": [
+        "आयनन समावयवता / Ionisation isomerism",
+        "उपसहसंयोजन समावयवता / Coordination isomerism",
+        "विलायकयोजन समावयवता / Solvate isomerism",
+        "बंधनी (linkage) समावयवता / Linkage isomerism"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: उभयदंतुर NO₂⁻ के N या O द्वारा जुड़ने से बंधनी समावयवता। (UP Board 2026, 347 EE)\nEnglish: Ambidentate NO₂⁻ binding via N or O gives linkage isomerism. (UP Board 2026, 347 EE)"
+    },
+    {
+      "id": "C12CHE-05-042",
+      "q": "[Co(NH₃)₅SO₄]Br तथा [Co(NH₃)₅Br]SO₄ प्रदर्शित करते हैं: / [Co(NH₃)₅SO₄]Br and [Co(NH₃)₅Br]SO₄ show:",
+      "options": [
+        "प्रकाशिक समावयवता / Optical isomerism",
+        "बंधनी समावयवता / Linkage isomerism",
+        "ज्यामितीय समावयवता / Geometrical isomerism",
+        "आयनन समावयवता / Ionisation isomerism"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: प्रति-आयन और लिगैंड का आदान-प्रदान होने से विलयन में भिन्न आयन मिलते हैं। (UP Board 2026, 347 ED)\nEnglish: Exchange of counter ion and ligand gives different ions in solution. (UP Board 2026, 347 ED)"
+    },
+    {
+      "id": "C12CHE-05-043",
+      "q": "[Co(NH₃)₆][Cr(CN)₆] तथा [Cr(NH₃)₆][Co(CN)₆] प्रदर्शित करते हैं: / [Co(NH₃)₆][Cr(CN)₆] and [Cr(NH₃)₆][Co(CN)₆] show:",
+      "options": [
+        "विलायकयोजन समावयवता / Solvate isomerism",
+        "उपसहसंयोजन समावयवता / Coordination isomerism",
+        "बंधनी समावयवता / Linkage isomerism",
+        "आयनन समावयवता / Ionisation isomerism"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: धनायनी व ऋणायनी दोनों संकुलों में लिगैंडों का आदान-प्रदान उपसहसंयोजन समावयवता है।\nEnglish: Interchange of ligands between cationic and anionic complexes is coordination isomerism."
+    },
+    {
+      "id": "C12CHE-05-044",
+      "q": "[Cr(H₂O)₆]Cl₃ तथा [Cr(H₂O)₅Cl]Cl₂·H₂O प्रदर्शित करते हैं: / [Cr(H₂O)₆]Cl₃ and [Cr(H₂O)₅Cl]Cl₂·H₂O show:",
+      "options": [
+        "बंधनी समावयवता / Linkage isomerism",
+        "उपसहसंयोजन समावयवता / Coordination isomerism",
+        "विलायकयोजन (जलयोजन) समावयवता / Solvate (hydrate) isomerism",
+        "प्रकाशिक समावयवता / Optical isomerism"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: जल अणु उपसहसंयोजन मंडल के भीतर या बाहर होने से जलयोजन समावयवता।\nEnglish: Water inside or outside the coordination sphere gives hydrate isomerism."
+    },
+    {
+      "id": "C12CHE-05-045",
+      "q": "[Pt(NH₃)₂Cl₂] (वर्ग समतली) प्रदर्शित करता है: / Square planar [Pt(NH₃)₂Cl₂] shows:",
+      "options": [
+        "प्रकाशिक समावयवता / Optical isomerism",
+        "समपक्ष-विपक्ष (cis-trans) ज्यामितीय समावयवता / cis–trans geometrical isomerism",
+        "कोई समावयवता नहीं / No isomerism",
+        "आयनन समावयवता / Ionisation isomerism"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: MA₂B₂ प्रकार के वर्ग समतली संकुल cis तथा trans रूप में मिलते हैं।\nEnglish: Square planar MA₂B₂ complexes exist as cis and trans forms."
+    },
+    {
+      "id": "C12CHE-05-046",
+      "q": "चतुष्फलकीय संकुल ज्यामितीय समावयवता प्रदर्शित नहीं करते, क्योंकि: / Tetrahedral complexes do not show geometrical isomerism because:",
+      "options": [
+        "सभी चारों स्थितियाँ एक-दूसरे के सापेक्ष समतुल्य (सन्निकट) होती हैं / All four positions are equivalent (adjacent) to each other",
+        "वे सदैव काइरल होते हैं / They are always chiral",
+        "उनमें केवल एक लिगैंड होता है / They have only one ligand",
+        "वे आयनिक होते हैं / They are ionic"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: चतुष्फलक में प्रत्येक शीर्ष अन्य सभी से समदूर है, अतः cis/trans संभव नहीं।\nEnglish: In a tetrahedron every vertex is adjacent to all others, so cis/trans is not possible."
+    },
+    {
+      "id": "C12CHE-05-047",
+      "q": "[Co(NH₃)₃(NO₂)₃] प्रकार (MA₃B₃) के अष्टफलकीय संकुल के ज्यामितीय समावयव हैं: / An octahedral complex of type MA₃B₃, e.g. [Co(NH₃)₃(NO₂)₃], has geometrical isomers:",
+      "options": [
+        "कोई नहीं / None",
+        "d तथा l / d and l",
+        "fac तथा mer / fac and mer",
+        "केवल cis / Only cis"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: तीन समान लिगैंड एक फलक पर (fac) या याम्योत्तर पर (mer) हो सकते हैं।\nEnglish: Three identical ligands can lie on a face (fac) or a meridian (mer)."
+    },
+    {
+      "id": "C12CHE-05-048",
+      "q": "[Co(en)₃]³⁺ प्रदर्शित करता है: / [Co(en)₃]³⁺ shows:",
+      "options": [
+        "प्रकाशिक समावयवता / Optical isomerism",
+        "बंधनी समावयवता / Linkage isomerism",
+        "आयनन समावयवता / Ionisation isomerism",
+        "ज्यामितीय समावयवता / Geometrical isomerism"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: [M(AA)₃] संकुल अध्यारोपणीय नहीं होने वाले दर्पण प्रतिबिंब (d तथा l) बनाते हैं।\nEnglish: [M(AA)₃] complexes form non-superimposable mirror images (d and l)."
+    },
+    {
+      "id": "C12CHE-05-049",
+      "q": "cis-[PtCl₂(en)₂]²⁺ के बारे में सही कथन है: / The correct statement about cis-[PtCl₂(en)₂]²⁺ is:",
+      "options": [
+        "यह प्रकाशिक रूप से निष्क्रिय है / It is optically inactive",
+        "यह वर्ग समतली है / It is square planar",
+        "यह चतुष्फलकीय है / It is tetrahedral",
+        "यह प्रकाशिक रूप से सक्रिय है / It is optically active"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: cis समावयव में सममिति तल नहीं होता, अतः यह काइरल है; trans समावयव अकाइरल है।\nEnglish: The cis isomer lacks a plane of symmetry and is chiral; the trans is achiral."
+    },
+    {
+      "id": "C12CHE-05-050",
+      "q": "त्रिविम समावयवता (stereoisomerism) के प्रकार हैं: / The types of stereoisomerism are:",
+      "options": [
+        "आयनन तथा बंधनी / Ionisation and linkage",
+        "उपसहसंयोजन तथा जलयोजन / Coordination and hydrate",
+        "बंधनी तथा उपसहसंयोजन / Linkage and coordination",
+        "ज्यामितीय तथा प्रकाशिक / Geometrical and optical"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: आयनन, बंधनी, उपसहसंयोजन व विलायकयोजन संरचनात्मक समावयवता के प्रकार हैं।\nEnglish: Ionisation, linkage, coordination and solvate are structural isomerism types."
+    },
+    {
+      "id": "C12CHE-05-051",
+      "q": "संयोजकता आबंध सिद्धांत (VBT) के अनुसार [Ni(CO)₄] का संकरण तथा आकृति है: / According to VBT, the hybridisation and shape of [Ni(CO)₄] are:",
+      "options": [
+        "d²sp³, अष्टफलकीय / d²sp³, octahedral",
+        "sp³d², अष्टफलकीय / sp³d², octahedral",
+        "dsp², वर्ग समतली / dsp², square planar",
+        "sp³, चतुष्फलकीय / sp³, tetrahedral"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Ni(0): 3d⁸4s² → CO के प्रभाव में 3d¹⁰; 4s व 4p कक्षक sp³ संकरण करते हैं; प्रतिचुंबकीय।\nEnglish: Ni(0): 3d⁸4s² rearranges to 3d¹⁰ with CO; 4s and 4p give sp³; diamagnetic."
+    },
+    {
+      "id": "C12CHE-05-052",
+      "q": "[Ni(CN)₄]²⁻ का संकरण तथा आकृति है: / The hybridisation and shape of [Ni(CN)₄]²⁻ are:",
+      "options": [
+        "sp, रैखिक / sp, linear",
+        "sp³d², अष्टफलकीय / sp³d², octahedral",
+        "dsp², वर्ग समतली / dsp², square planar",
+        "sp³, चतुष्फलकीय / sp³, tetrahedral"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: प्रबल लिगैंड CN⁻ से Ni²⁺ (3d⁸) के इलेक्ट्रॉन युग्मित होते हैं; एक 3d रिक्त होकर dsp² बनता है।\nEnglish: Strong CN⁻ pairs Ni²⁺ (3d⁸) electrons; one vacant 3d gives dsp²."
+    },
+    {
+      "id": "C12CHE-05-053",
+      "q": "[NiCl₄]²⁻ का संकरण तथा चुंबकीय प्रकृति है: / The hybridisation and magnetic nature of [NiCl₄]²⁻ are:",
+      "options": [
+        "sp³, प्रतिचुंबकीय / sp³, diamagnetic",
+        "dsp², अनुचुंबकीय / dsp², paramagnetic",
+        "sp³, अनुचुंबकीय / sp³, paramagnetic",
+        "dsp², प्रतिचुंबकीय / dsp², diamagnetic"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: दुर्बल लिगैंड Cl⁻ से युग्मन नहीं; दो अयुग्मित इलेक्ट्रॉन रहते हैं।\nEnglish: Weak Cl⁻ causes no pairing; two unpaired electrons remain."
+    },
+    {
+      "id": "C12CHE-05-054",
+      "q": "[Co(NH₃)₆]³⁺ का संकरण है: / The hybridisation of [Co(NH₃)₆]³⁺ is:",
+      "options": [
+        "sp³d²",
+        "dsp²",
+        "sp³",
+        "d²sp³"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Co³⁺ (3d⁶) के इलेक्ट्रॉन NH₃ से युग्मित; दो आंतरिक 3d कक्षक प्रयुक्त — आंतरिक कक्षक, प्रतिचुंबकीय संकुल।\nEnglish: Co³⁺ (3d⁶) electrons pair with NH₃; two inner 3d orbitals used — inner orbital, diamagnetic."
+    },
+    {
+      "id": "C12CHE-05-055",
+      "q": "[CoF₆]³⁻ का संकरण तथा चुंबकीय प्रकृति है: / The hybridisation and magnetic nature of [CoF₆]³⁻ are:",
+      "options": [
+        "dsp², प्रतिचुंबकीय / dsp², diamagnetic",
+        "d²sp³, प्रतिचुंबकीय / d²sp³, diamagnetic",
+        "sp³, अनुचुंबकीय / sp³, paramagnetic",
+        "sp³d², अनुचुंबकीय (4 अयुग्मित इलेक्ट्रॉन) / sp³d², paramagnetic (4 unpaired electrons)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दुर्बल F⁻ से युग्मन नहीं; बाह्य 4d कक्षक प्रयुक्त — बाह्य कक्षक, उच्च चक्रण संकुल।\nEnglish: Weak F⁻ causes no pairing; outer 4d orbitals used — outer orbital, high-spin complex."
+    },
+    {
+      "id": "C12CHE-05-056",
+      "q": "[Fe(CN)₆]³⁻ में अयुग्मित इलेक्ट्रॉनों की संख्या है: / The number of unpaired electrons in [Fe(CN)₆]³⁻ is:",
+      "options": [
+        "3",
+        "5",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Fe³⁺ (3d⁵) प्रबल CN⁻ में t₂g⁵ (निम्न चक्रण) — एक अयुग्मित इलेक्ट्रॉन।\nEnglish: Fe³⁺ (3d⁵) with strong CN⁻ is t₂g⁵ (low spin) — one unpaired electron."
+    },
+    {
+      "id": "C12CHE-05-057",
+      "q": "[Fe(CN)₆]⁴⁻ की चुंबकीय प्रकृति है: / The magnetic nature of [Fe(CN)₆]⁴⁻ is:",
+      "options": [
+        "प्रतिचुंबकीय / Diamagnetic",
+        "4 अयुग्मित इलेक्ट्रॉन सहित अनुचुंबकीय / Paramagnetic with 4 unpaired electrons",
+        "2 अयुग्मित इलेक्ट्रॉन सहित अनुचुंबकीय / Paramagnetic with 2 unpaired electrons",
+        "लौहचुंबकीय / Ferromagnetic"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Fe²⁺ (3d⁶) प्रबल CN⁻ में t₂g⁶ — सभी युग्मित।\nEnglish: Fe²⁺ (3d⁶) with strong CN⁻ is t₂g⁶ — all paired."
+    },
+    {
+      "id": "C12CHE-05-058",
+      "q": "[MnCl₄]²⁻ का संकरण है: / The hybridisation of [MnCl₄]²⁻ is:",
+      "options": [
+        "sp³d²",
+        "dsp²",
+        "d²sp³",
+        "sp³"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: Mn²⁺ (3d⁵) दुर्बल Cl⁻ से, 4s व 4p कक्षक प्रयुक्त — sp³ चतुष्फलकीय, 5 अयुग्मित इलेक्ट्रॉन।\nEnglish: Mn²⁺ (3d⁵) with weak Cl⁻ uses 4s and 4p — sp³ tetrahedral, 5 unpaired electrons."
+    },
+    {
+      "id": "C12CHE-05-059",
+      "q": "VBT की एक सीमा है: / A limitation of VBT is that it:",
+      "options": [
+        "चुंबकीय व्यवहार बताता है / Predicts magnetic behaviour",
+        "संकुलों के रंग की व्याख्या नहीं करता / Does not explain the colour of complexes",
+        "आकृति बताता है / Predicts shape",
+        "संकरण की व्याख्या करता है / Explains hybridisation"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: VBT रंग, चुंबकीय आघूर्ण के ताप-निर्भरता व प्रबल/दुर्बल लिगैंड भेद की व्याख्या नहीं करता।\nEnglish: VBT fails to explain colour, temperature-dependence of magnetic moment and strong/weak ligand distinction."
+    },
+    {
+      "id": "C12CHE-05-060",
+      "q": "क्रिस्टल क्षेत्र सिद्धांत (CFT) में धातु–लिगैंड बंध को माना जाता है: / In crystal field theory (CFT), the metal–ligand bond is considered:",
+      "options": [
+        "हाइड्रोजन बंध / A hydrogen bond",
+        "पूर्णतः सहसंयोजी / Purely covalent",
+        "पूर्णतः आयनिक (बिंदु आवेश/द्विध्रुव का स्थिरवैद्युत आकर्षण) / Purely ionic (electrostatic interaction with point charges/dipoles)",
+        "धात्विक / Metallic"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: CFT लिगैंडों को बिंदु आवेश मानकर d कक्षकों का विपाटन समझाता है।\nEnglish: CFT treats ligands as point charges and explains d-orbital splitting."
+    },
+    {
+      "id": "C12CHE-05-061",
+      "q": "अष्टफलकीय क्रिस्टल क्षेत्र में d कक्षक विपाटित होते हैं: / In an octahedral crystal field, d orbitals split into:",
+      "options": [
+        "निम्न ऊर्जा t₂g (3) तथा उच्च ऊर्जा e_g (2) / Lower-energy t₂g (3) and higher-energy e_g (2)",
+        "निम्न ऊर्जा e_g (2) तथा उच्च ऊर्जा t₂g (3) / Lower-energy e_g (2) and higher-energy t₂g (3)",
+        "पाँच समान ऊर्जा स्तर / Five equal levels",
+        "चार तथा एक / Four and one"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: d_x²−y² व d_z² (e_g) अक्षों पर लिगैंडों की ओर होने से अधिक प्रतिकर्षित होते हैं।\nEnglish: d_x²−y² and d_z² (e_g) point at the ligands along axes and are more repelled."
+    },
+    {
+      "id": "C12CHE-05-062",
+      "q": "चतुष्फलकीय क्षेत्र में विपाटन ऊर्जा Δt तथा अष्टफलकीय Δo का संबंध है: / The relation between tetrahedral splitting Δt and octahedral Δo is:",
+      "options": [
+        "Δt = (9/4) Δo",
+        "Δt = 2Δo",
+        "Δt = Δo",
+        "Δt = (4/9) Δo"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: चतुष्फलक में केवल चार लिगैंड होते हैं और वे सीधे कक्षकों की ओर नहीं होते, अतः Δt ≈ (4/9)Δo ।\nEnglish: Only four ligands not pointing directly at orbitals, so Δt ≈ (4/9)Δo."
+    },
+    {
+      "id": "C12CHE-05-063",
+      "q": "चतुष्फलकीय क्षेत्र में d कक्षकों का क्रम है: / In a tetrahedral field, the d orbital ordering is:",
+      "options": [
+        "e_g निम्न तथा t₂g उच्च, केंद्र सममिति सहित / e_g lower, t₂g higher with centre of symmetry",
+        "e निम्न ऊर्जा तथा t₂ उच्च ऊर्जा / e lower and t₂ higher in energy",
+        "सभी समान ऊर्जा / All degenerate",
+        "t₂g निम्न तथा e_g उच्च / t₂g lower and e_g higher"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: चतुष्फलकीय विपाटन अष्टफलकीय का उल्टा है।\nEnglish: Tetrahedral splitting is inverted relative to octahedral."
+    },
+    {
+      "id": "C12CHE-05-064",
+      "q": "स्पेक्ट्रमी रासायनिक श्रेणी में प्रबलतम लिगैंड है: / In the spectrochemical series, the strongest field ligand among these is:",
+      "options": [
+        "I⁻",
+        "CO",
+        "H₂O",
+        "NH₃"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: I⁻ < Br⁻ < … < H₂O < NH₃ < en < CN⁻ < CO ।\nEnglish: I⁻ < Br⁻ < … < H₂O < NH₃ < en < CN⁻ < CO."
+    },
+    {
+      "id": "C12CHE-05-065",
+      "q": "स्पेक्ट्रमी रासायनिक श्रेणी में दुर्बलतम लिगैंड है: / The weakest field ligand in the spectrochemical series among these is:",
+      "options": [
+        "I⁻",
+        "CN⁻",
+        "H₂O",
+        "F⁻"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: I⁻ सबसे दुर्बल क्षेत्र लिगैंड है।\nEnglish: I⁻ is the weakest field ligand."
+    },
+    {
+      "id": "C12CHE-05-066",
+      "q": "लिगैंडों का सही बढ़ता क्षेत्र प्रबलता क्रम है: / The correct increasing order of field strength is:",
+      "options": [
+        "Cl⁻ < H₂O < NH₃ < CN⁻",
+        "NH₃ < CN⁻ < Cl⁻ < H₂O",
+        "H₂O < Cl⁻ < CN⁻ < NH₃",
+        "CN⁻ < NH₃ < H₂O < Cl⁻"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: स्पेक्ट्रमी रासायनिक श्रेणी के अनुसार।\nEnglish: As per the spectrochemical series."
+    },
+    {
+      "id": "C12CHE-05-067",
+      "q": "d⁴ आयन के लिए यदि Δo > P (युग्मन ऊर्जा), तो विन्यास होगा: / For a d⁴ ion, if Δo > P (pairing energy), the configuration will be:",
+      "options": [
+        "t₂g⁴ e_g⁰",
+        "t₂g¹ e_g³",
+        "t₂g³ e_g¹",
+        "t₂g² e_g²"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: प्रबल क्षेत्र में चौथा इलेक्ट्रॉन t₂g में युग्मित होता है (निम्न चक्रण)।\nEnglish: In a strong field the fourth electron pairs in t₂g (low spin)."
+    },
+    {
+      "id": "C12CHE-05-068",
+      "q": "d⁴ आयन के लिए यदि Δo < P, तो विन्यास होगा: / For a d⁴ ion, if Δo < P, the configuration is:",
+      "options": [
+        "t₂g⁰ e_g⁴",
+        "t₂g³ e_g¹",
+        "t₂g² e_g²",
+        "t₂g⁴ e_g⁰"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: दुर्बल क्षेत्र में चौथा इलेक्ट्रॉन e_g में जाता है (उच्च चक्रण)।\nEnglish: In a weak field the fourth electron enters e_g (high spin)."
+    },
+    {
+      "id": "C12CHE-05-069",
+      "q": "[Ti(H₂O)₆]³⁺ बैंगनी रंग का होता है, क्योंकि: / [Ti(H₂O)₆]³⁺ is violet because:",
+      "options": [
+        "t₂g से e_g में एकल d इलेक्ट्रॉन का संक्रमण (d–d) होता है / The single d electron undergoes a t₂g → e_g (d–d) transition",
+        "यह प्रतिचुंबकीय है / It is diamagnetic",
+        "आवेश स्थानांतरण Ti से O होता है / Ti → O charge transfer occurs",
+        "इसमें कोई d इलेक्ट्रॉन नहीं है / It has no d electrons"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Ti³⁺ (3d¹) हरा-पीला प्रकाश (~498 nm) अवशोषित करता है; पूरक बैंगनी रंग दिखता है।\nEnglish: Ti³⁺ (3d¹) absorbs ~498 nm (blue-green) light; the complementary violet is seen."
+    },
+    {
+      "id": "C12CHE-05-070",
+      "q": "निर्जल CuSO₄ श्वेत होता है परंतु CuSO₄·5H₂O नीला, क्योंकि: / Anhydrous CuSO₄ is white but CuSO₄·5H₂O is blue because:",
+      "options": [
+        "जल लिगैंडों की अनुपस्थिति में क्रिस्टल क्षेत्र विपाटन नहीं होता / Without water ligands, crystal field splitting does not occur",
+        "निर्जल CuSO₄ में Cu⁺ होता है / Anhydrous CuSO₄ contains Cu⁺",
+        "SO₄²⁻ रंग देता है / SO₄²⁻ provides colour",
+        "जलयोजित लवण में Cu²⁺ नहीं होता / The hydrate lacks Cu²⁺"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: लिगैंड के बिना d–d संक्रमण नहीं होता; जल लिगैंड से विपाटन होकर रंग आता है।\nEnglish: Without ligands no d–d transition; water ligands cause splitting and colour."
+    },
+    {
+      "id": "C12CHE-05-071",
+      "q": "[Ni(H₂O)₆]²⁺ हरा है; इसमें en मिलाने पर रंग नीला/बैंगनी हो जाता है, क्योंकि: / [Ni(H₂O)₆]²⁺ is green; adding en changes colour to blue/violet because:",
+      "options": [
+        "en एकदंतुर है / en is monodentate",
+        "प्रबल लिगैंड en से Δo बढ़ता है तथा अवशोषित तरंगदैर्ध्य घटता है / Stronger en increases Δo and lowers the absorbed wavelength",
+        "en से Δo घटता है / en decreases Δo",
+        "en से Ni का ऑक्सीकरण होता है / en oxidises Ni"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: लिगैंड प्रबलता बढ़ने पर उच्च ऊर्जा (कम तरंगदैर्ध्य) प्रकाश अवशोषित होता है।\nEnglish: Stronger ligands absorb higher-energy (shorter-wavelength) light."
+    },
+    {
+      "id": "C12CHE-05-072",
+      "q": "CFT के अनुसार निम्न चक्रण संकुल बनते हैं जब: / According to CFT, low-spin complexes form when:",
+      "options": [
+        "Δo = 0",
+        "Δo < P (दुर्बल क्षेत्र लिगैंड) / Δo < P (weak field ligands)",
+        "लिगैंड अनुपस्थित हों / Ligands are absent",
+        "Δo > P (प्रबल क्षेत्र लिगैंड) / Δo > P (strong field ligands)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: विपाटन ऊर्जा युग्मन ऊर्जा से अधिक होने पर इलेक्ट्रॉन t₂g में युग्मित होते हैं।\nEnglish: When splitting exceeds pairing energy, electrons pair in t₂g."
+    },
+    {
+      "id": "C12CHE-05-073",
+      "q": "चतुष्फलकीय संकुल प्रायः उच्च चक्रण होते हैं, क्योंकि: / Tetrahedral complexes are generally high spin because:",
+      "options": [
+        "Δt छोटा होता है, जो युग्मन ऊर्जा से कम रहता है / Δt is small and usually less than pairing energy",
+        "उनमें लिगैंड नहीं होते / They have no ligands",
+        "वे सदैव d¹⁰ होते हैं / They are always d¹⁰",
+        "Δt बहुत बड़ा होता है / Δt is very large"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Δt = (4/9)Δo होने से इलेक्ट्रॉन युग्मन अनुकूल नहीं होता।\nEnglish: Since Δt = (4/9)Δo, pairing is not favoured."
+    },
+    {
+      "id": "C12CHE-05-074",
+      "q": "धातु कार्बोनिलों में धातु–कार्बन बंध में होता है: / In metal carbonyls, the metal–carbon bond has:",
+      "options": [
+        "केवल हाइड्रोजन बंध / Only hydrogen bonding",
+        "σ तथा π (पश्च बंधन) दोनों गुण / Both σ and π (back-bonding) character",
+        "केवल आयनिक गुण / Only ionic character",
+        "केवल σ गुण / Only σ character"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: CO, C से σ दान करता है तथा धातु के भरे d कक्षक से CO के रिक्त π* में पश्च दान होता है (सहक्रियात्मक बंधन)।\nEnglish: CO donates σ from C and the metal back-donates from filled d into empty π* of CO (synergic bonding)."
+    },
+    {
+      "id": "C12CHE-05-075",
+      "q": "[Fe(CO)₅] की आकृति है: / The shape of [Fe(CO)₅] is:",
+      "options": [
+        "चतुष्फलकीय / Tetrahedral",
+        "वर्ग समतली / Square planar",
+        "त्रिकोणीय द्विपिरामिडी / Trigonal bipyramidal",
+        "अष्टफलकीय / Octahedral"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: पेन्टाकार्बोनिलआयरन(0) त्रिकोणीय द्विपिरामिडी है।\nEnglish: Pentacarbonyliron(0) is trigonal bipyramidal."
+    },
+    {
+      "id": "C12CHE-05-076",
+      "q": "[Cr(CO)₆] की आकृति है: / The shape of [Cr(CO)₆] is:",
+      "options": [
+        "चतुष्फलकीय / Tetrahedral",
+        "अष्टफलकीय / Octahedral",
+        "वर्ग समतली / Square planar",
+        "त्रिकोणीय द्विपिरामिडी / Trigonal bipyramidal"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: हेक्साकार्बोनिलक्रोमियम(0) अष्टफलकीय है।\nEnglish: Hexacarbonylchromium(0) is octahedral."
+    },
+    {
+      "id": "C12CHE-05-077",
+      "q": "संकुल का स्थायित्व स्थिरांक (β) अधिक होने का अर्थ है: / A higher stability constant (β) of a complex means:",
+      "options": [
+        "संकुल अधिक स्थायी है / The complex is more stable",
+        "संकुल कम स्थायी है / The complex is less stable",
+        "संकुल तुरंत वियोजित होता है / The complex dissociates immediately",
+        "संकुल अस्तित्व में नहीं है / The complex does not exist"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: β जितना अधिक, विलयन में संकुल उतना अधिक स्थायी।\nEnglish: The larger β, the more stable the complex in solution."
+    },
+    {
+      "id": "C12CHE-05-078",
+      "q": "कीलेट प्रभाव के कारण: / Due to the chelate effect:",
+      "options": [
+        "धातु का ऑक्सीकरण होता है / The metal is oxidised",
+        "कीलेट संकुल कम स्थायी होते हैं / Chelate complexes are less stable",
+        "सभी संकुल रंगहीन हो जाते हैं / All complexes become colourless",
+        "कीलेट संकुल समान एकदंतुर लिगैंड संकुल से अधिक स्थायी होते हैं / Chelate complexes are more stable than analogous monodentate complexes"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बहुदंतुर लिगैंडों द्वारा वलय निर्माण से स्थायित्व बढ़ता है।\nEnglish: Ring formation by polydentate ligands increases stability."
+    },
+    {
+      "id": "C12CHE-05-079",
+      "q": "जल की कठोरता के आकलन में Ca²⁺ व Mg²⁺ का अनुमापन किया जाता है: / In estimating hardness of water, Ca²⁺ and Mg²⁺ are titrated with:",
+      "options": [
+        "KMnO₄",
+        "AgNO₃",
+        "NaOH",
+        "Na₂EDTA"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: EDTA, Ca²⁺ व Mg²⁺ के साथ स्थायी संकुल बनाता है।\nEnglish: EDTA forms stable complexes with Ca²⁺ and Mg²⁺."
+    },
+    {
+      "id": "C12CHE-05-080",
+      "q": "हीमोग्लोबिन में केंद्रीय धातु आयन है: / The central metal ion in haemoglobin is:",
+      "options": [
+        "Cu²⁺",
+        "Co³⁺",
+        "Mg²⁺",
+        "Fe²⁺"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: हीमोग्लोबिन Fe का उपसहसंयोजन यौगिक है जो O₂ का परिवहन करता है।\nEnglish: Haemoglobin is an iron coordination compound that carries O₂."
+    },
+    {
+      "id": "C12CHE-05-081",
+      "q": "क्लोरोफ़िल में उपस्थित धातु है: / The metal present in chlorophyll is:",
+      "options": [
+        "Cu",
+        "Mg",
+        "Co",
+        "Fe"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: क्लोरोफ़िल मैग्नीशियम का उपसहसंयोजन यौगिक है।\nEnglish: Chlorophyll is a magnesium coordination compound."
+    },
+    {
+      "id": "C12CHE-05-082",
+      "q": "विटामिन B₁₂ (सायनोकोबालामिन) में उपस्थित धातु है: / The metal present in vitamin B₁₂ (cyanocobalamin) is:",
+      "options": [
+        "Zn",
+        "Fe",
+        "Mg",
+        "Co"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: विटामिन B₁₂ कोबाल्ट का संकुल है।\nEnglish: Vitamin B₁₂ is a cobalt complex."
+    },
+    {
+      "id": "C12CHE-05-083",
+      "q": "कैंसर के उपचार में प्रयुक्त सिस-प्लैटिन है: / Cisplatin used in cancer treatment is:",
+      "options": [
+        "K₂[PtCl₄]",
+        "cis-[Pt(NH₃)₂Cl₂]",
+        "[Pt(NH₃)₄]Cl₂",
+        "trans-[Pt(NH₃)₂Cl₂]"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: cis-डाइऐम्मीनडाइक्लोरिडोप्लैटिनम(II) अर्बुदरोधी औषधि है।\nEnglish: cis-Diamminedichloridoplatinum(II) is an anticancer drug."
+    },
+    {
+      "id": "C12CHE-05-084",
+      "q": "चाँदी तथा सोने के निष्कर्षण में (सायनाइड प्रक्रम) बनने वाला संकुल है: / In extraction of silver and gold (cyanide process), the complex formed is:",
+      "options": [
+        "[M(CN)₄]²⁻",
+        "[M(CN)₂]⁻",
+        "[M(CO)₄]",
+        "[M(NH₃)₂]⁺"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: 4Au + 8CN⁻ + 2H₂O + O₂ → 4[Au(CN)₂]⁻ + 4OH⁻; फिर Zn से धातु अवक्षेपित होती है।\nEnglish: 4Au + 8CN⁻ + 2H₂O + O₂ → 4[Au(CN)₂]⁻ + 4OH⁻; metal then displaced by Zn."
+    },
+    {
+      "id": "C12CHE-05-085",
+      "q": "मॉन्ड प्रक्रम में निकैल का शोधन किस संकुल के निर्माण द्वारा होता है? / In Mond's process, nickel is purified via formation of:",
+      "options": [
+        "[NiCl₄]²⁻",
+        "[Ni(NH₃)₆]²⁺",
+        "[Ni(CO)₄]",
+        "[Ni(CN)₄]²⁻"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अशुद्ध Ni, CO से वाष्पशील [Ni(CO)₄] बनाता है, जो उच्च ताप पर विघटित होकर शुद्ध Ni देता है।\nEnglish: Impure Ni forms volatile [Ni(CO)₄], which decomposes on heating to pure Ni."
+    },
+    {
+      "id": "C12CHE-05-086",
+      "q": "गुणात्मक विश्लेषण में Ni²⁺ की पहचान डाइमेथिलग्लाइऑक्सिम (DMG) से होती है, जिससे बनता है: / In qualitative analysis Ni²⁺ is detected with dimethylglyoxime (DMG), forming a:",
+      "options": [
+        "श्वेत अवक्षेप / White precipitate",
+        "नीला विलयन / Blue solution",
+        "चटक लाल अवक्षेप / Bright red precipitate",
+        "पीला अवक्षेप / Yellow precipitate"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Ni²⁺ अमोनियामय माध्यम में DMG के साथ लाल कीलेट [Ni(dmg)₂] बनाता है।\nEnglish: Ni²⁺ forms red chelate [Ni(dmg)₂] with DMG in ammoniacal medium."
+    },
+    {
+      "id": "C12CHE-05-087",
+      "q": "Cu²⁺ विलयन में आधिक्य NH₃ मिलाने पर बनने वाला गहरा नीला संकुल है: / Adding excess NH₃ to Cu²⁺ solution gives the deep blue complex:",
+      "options": [
+        "Cu(OH)₂",
+        "[Cu(NH₃)₄]²⁺",
+        "[Cu(NH₃)₂]⁺",
+        "[Cu(H₂O)₆]²⁺"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Cu²⁺ + 4NH₃ → [Cu(NH₃)₄]²⁺ (गहरा नीला)।\nEnglish: Cu²⁺ + 4NH₃ → [Cu(NH₃)₄]²⁺ (deep blue)."
+    },
+    {
+      "id": "C12CHE-05-088",
+      "q": "फ़ोटोग्राफ़ी में अनउद्भासित AgBr को हटाने हेतु हाइपो के साथ बनने वाला संकुल है: / In photography, unexposed AgBr is removed by hypo, forming:",
+      "options": [
+        "[Ag(CN)₂]⁻",
+        "[Ag(NH₃)₂]⁺",
+        "[Ag(S₂O₃)₂]³⁻",
+        "Ag₂S"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: AgBr + 2Na₂S₂O₃ → Na₃[Ag(S₂O₃)₂] + NaBr ।\nEnglish: AgBr + 2Na₂S₂O₃ → Na₃[Ag(S₂O₃)₂] + NaBr."
+    },
+    {
+      "id": "C12CHE-05-089",
+      "q": "शरीर में सीसा विषाक्तता के उपचार में प्रयुक्त कीलेटिंग एजेंट है: / A chelating agent used to treat lead poisoning is:",
+      "options": [
+        "NH₃",
+        "DMG",
+        "EDTA",
+        "CO"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: EDTA, Pb²⁺ के साथ स्थायी कीलेट बनाकर उसे बाहर निकालता है।\nEnglish: EDTA forms a stable chelate with Pb²⁺ and removes it."
+    },
+    {
+      "id": "C12CHE-05-090",
+      "q": "दुहरा लवण (double salt) तथा संकुल यौगिक में मुख्य अंतर है: / The main difference between a double salt and a complex compound is:",
+      "options": [
+        "संकुल पूर्णतः सरल आयनों में वियोजित होता है / A complex dissociates fully into simple ions",
+        "दोनों में कोई अंतर नहीं / There is no difference",
+        "दुहरे लवण में उपसहसंयोजी बंध होते हैं / A double salt has coordinate bonds holding a complex ion",
+        "दुहरा लवण जल में पूर्णतः अपने सरल आयनों में वियोजित होता है, संकुल नहीं / A double salt dissociates completely into simple ions in water; a complex does not"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मोर लवण Fe²⁺ परीक्षण देता है, परंतु K₄[Fe(CN)₆] नहीं देता।\nEnglish: Mohr's salt gives the Fe²⁺ test, but K₄[Fe(CN)₆] does not."
+    },
+    {
+      "id": "C12CHE-05-091",
+      "q": "निम्नलिखित में से दुहरा लवण है: / Which of the following is a double salt?",
+      "options": [
+        "[Co(NH₃)₆]Cl₃",
+        "मोर लवण FeSO₄·(NH₄)₂SO₄·6H₂O / Mohr's salt FeSO₄·(NH₄)₂SO₄·6H₂O",
+        "[Cu(NH₃)₄]SO₄",
+        "K₄[Fe(CN)₆]"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मोर लवण विलयन में Fe²⁺, NH₄⁺ तथा SO₄²⁻ सरल आयन देता है।\nEnglish: Mohr's salt gives simple Fe²⁺, NH₄⁺ and SO₄²⁻ ions in solution."
+    },
+    {
+      "id": "C12CHE-05-092",
+      "q": "[Co(NH₃)₆]³⁺ में चुंबकीय आघूर्ण (चक्रण-मात्र) है: / The spin-only magnetic moment of [Co(NH₃)₆]³⁺ is:",
+      "options": [
+        "0 BM",
+        "2.83 BM",
+        "1.73 BM",
+        "4.90 BM"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: निम्न चक्रण t₂g⁶ — कोई अयुग्मित इलेक्ट्रॉन नहीं।\nEnglish: Low-spin t₂g⁶ — no unpaired electrons."
+    },
+    {
+      "id": "C12CHE-05-093",
+      "q": "[MnCl₄]²⁻ का चक्रण-मात्र चुंबकीय आघूर्ण है: / The spin-only magnetic moment of [MnCl₄]²⁻ is:",
+      "options": [
+        "1.73 BM",
+        "3.87 BM",
+        "5.92 BM",
+        "0 BM"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Mn²⁺ (d⁵) में 5 अयुग्मित इलेक्ट्रॉन: √35 = 5.92 BM ।\nEnglish: Mn²⁺ (d⁵) with 5 unpaired electrons: √35 = 5.92 BM."
+    },
+    {
+      "id": "C12CHE-05-094",
+      "q": "आंतरिक कक्षक संकुल (inner orbital complex) में धातु प्रयुक्त करती है: / In an inner orbital complex, the metal uses:",
+      "options": [
+        "nd कक्षक (sp³d²) / nd orbitals (sp³d²)",
+        "केवल p कक्षक / Only p orbitals",
+        "केवल s कक्षक / Only s orbitals",
+        "(n−1)d कक्षक (d²sp³) / (n−1)d orbitals (d²sp³)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: आंतरिक कक्षक (निम्न चक्रण) संकुल में भीतरी 3d कक्षक संकरण में भाग लेते हैं।\nEnglish: In inner orbital (low-spin) complexes inner 3d orbitals take part in hybridisation."
+    },
+    {
+      "id": "C12CHE-05-095",
+      "q": "d²sp³ संकरण वाले संकुल की ज्यामिति है: / The geometry of a complex with d²sp³ hybridisation is:",
+      "options": [
+        "वर्ग समतली / Square planar",
+        "चतुष्फलकीय / Tetrahedral",
+        "अष्टफलकीय / Octahedral",
+        "रैखिक / Linear"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: छह संकरित कक्षक अष्टफलक के शीर्षों की ओर होते हैं।\nEnglish: Six hybrid orbitals point to the corners of an octahedron."
+    },
+    {
+      "id": "C12CHE-05-096",
+      "q": "उपसहसंयोजन संख्या 2 वाला संकुल [Ag(NH₃)₂]⁺ की ज्यामिति है: / The geometry of [Ag(NH₃)₂]⁺ (coordination number 2) is:",
+      "options": [
+        "रैखिक / Linear",
+        "कोणीय / Bent",
+        "चतुष्फलकीय / Tetrahedral",
+        "वर्ग समतली / Square planar"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: Ag⁺ का sp संकरण, रैखिक ज्यामिति।\nEnglish: Ag⁺ is sp hybridised, linear."
+    },
+    {
+      "id": "C12CHE-05-097",
+      "q": "[Co(NH₃)₄Cl₂]⁺ के ज्यामितीय समावयवों की संख्या है: / The number of geometrical isomers of [Co(NH₃)₄Cl₂]⁺ is:",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: MA₄B₂ अष्टफलकीय संकुल के cis तथा trans दो रूप।\nEnglish: An octahedral MA₄B₂ complex has cis and trans forms."
+    },
+    {
+      "id": "C12CHE-05-098",
+      "q": "कथन: [Ni(CN)₄]²⁻ प्रतिचुंबकीय है। कारण: CN⁻ प्रबल क्षेत्र लिगैंड है जो 3d इलेक्ट्रॉनों को युग्मित कर देता है। / Assertion: [Ni(CN)₄]²⁻ is diamagnetic. Reason: CN⁻ is a strong field ligand that pairs the 3d electrons.",
+      "options": [
+        "कथन और कारण दोनों सही हैं परंतु कारण सही व्याख्या नहीं है / Both are true but the reason is not the correct explanation",
+        "कथन और कारण दोनों सही हैं तथा कारण, कथन की सही व्याख्या है / Both assertion and reason are true and the reason is the correct explanation",
+        "कथन गलत है परंतु कारण सही है / Assertion is false but reason is true",
+        "कथन सही है परंतु कारण गलत है / Assertion is true but reason is false"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: Ni²⁺ (d⁸) के इलेक्ट्रॉन युग्मित होकर dsp² वर्ग समतली प्रतिचुंबकीय संकुल बनता है।\nEnglish: Ni²⁺ (d⁸) electrons pair, giving a dsp² square planar diamagnetic complex."
+    },
+    {
+      "id": "C12CHE-05-099",
+      "q": "[Pt(NH₃)₄][PtCl₄] (मैग्नस हरा लवण) तथा [Pt(NH₃)₃Cl][Pt(NH₃)Cl₃] किस समावयवता के उदाहरण हैं? / [Pt(NH₃)₄][PtCl₄] (Magnus's green salt) and [Pt(NH₃)₃Cl][Pt(NH₃)Cl₃] illustrate which isomerism?",
+      "options": [
+        "प्रकाशिक समावयवता / Optical isomerism",
+        "बंधनी समावयवता / Linkage isomerism",
+        "जलयोजन समावयवता / Hydrate isomerism",
+        "उपसहसंयोजन समावयवता / Coordination isomerism"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: धनायनी और ऋणायनी संकुल मंडलों के बीच लिगैंडों का वितरण भिन्न है।\nEnglish: Ligands are distributed differently between cationic and anionic spheres."
+    },
+    {
+      "id": "C12CHE-05-100",
+      "q": "[Fe(H₂O)₆]³⁺ के बारे में सही कथन है: / The correct statement about [Fe(H₂O)₆]³⁺ is:",
+      "options": [
+        "यह निम्न चक्रण है जिसमें 1 अयुग्मित इलेक्ट्रॉन है / It is low spin with 1 unpaired electron",
+        "यह प्रतिचुंबकीय है / It is diamagnetic",
+        "यह उच्च चक्रण संकुल है जिसमें 5 अयुग्मित इलेक्ट्रॉन हैं / It is a high-spin complex with 5 unpaired electrons",
+        "यह चतुष्फलकीय है / It is tetrahedral"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: H₂O दुर्बल क्षेत्र लिगैंड है; Fe³⁺ (d⁵) = t₂g³e_g² ।\nEnglish: H₂O is a weak field ligand; Fe³⁺ (d⁵) = t₂g³e_g²."
+    },
+    {
+      "id": "C12CHE-05-101",
+      "q": "[CoCl₂(en)₂]⁺ के कितने त्रिविम समावयव संभव हैं? / How many stereoisomers are possible for [CoCl₂(en)₂]⁺?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: trans (अकाइरल) + cis के दो प्रकाशिक समावयव (d, l) = 3 ।\nEnglish: trans (achiral) + two optical forms of cis (d, l) = 3."
+    },
+    {
+      "id": "C12CHE-05-102",
+      "q": "[Pt(NH₃)(Br)(Cl)(py)] (वर्ग समतली, MABCD) के ज्यामितीय समावयवों की संख्या है: / The number of geometrical isomers of square planar [Pt(NH₃)(Br)(Cl)(py)] (MABCD) is:",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: MABCD वर्ग समतली संकुल के तीन ज्यामितीय समावयव होते हैं।\nEnglish: A square planar MABCD complex has three geometrical isomers."
+    },
+    {
+      "id": "C12CHE-05-103",
+      "q": "हेक्साऐम्मीनकोबाल्ट(III) क्लोराइड की चालकता किसके समान होगी? / The molar conductivity of hexaamminecobalt(III) chloride will be similar to that of an electrolyte of type:",
+      "options": [
+        "1:2 विद्युत-अपघट्य / A 1:2 electrolyte",
+        "अविद्युत-अपघट्य / A non-electrolyte",
+        "1:3 विद्युत-अपघट्य / A 1:3 electrolyte",
+        "1:1 विद्युत-अपघट्य / A 1:1 electrolyte"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: [Co(NH₃)₆]Cl₃ → [Co(NH₃)₆]³⁺ + 3Cl⁻ ।\nEnglish: [Co(NH₃)₆]Cl₃ → [Co(NH₃)₆]³⁺ + 3Cl⁻."
+    },
+    {
+      "id": "C12CHE-05-104",
+      "q": "[Co(NH₃)₃Cl₃] की जलीय विलयन में चालकता लगभग: / The conductivity of [Co(NH₃)₃Cl₃] in aqueous solution is nearly:",
+      "options": [
+        "शून्य (अविद्युत-अपघट्य) / Zero (non-electrolyte)",
+        "1:1 विद्युत-अपघट्य के समान / Like a 1:1 electrolyte",
+        "1:3 विद्युत-अपघट्य के समान / Like a 1:3 electrolyte",
+        "1:2 विद्युत-अपघट्य के समान / Like a 1:2 electrolyte"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सभी Cl⁻ उपसहसंयोजन मंडल में हैं; उदासीन संकुल आयनित नहीं होता।\nEnglish: All Cl⁻ are inside the sphere; the neutral complex does not ionise."
+    },
+    {
+      "id": "C12CHE-05-105",
+      "q": "संकुल यौगिकों में 'ऑक्सीकरण संख्या' रोमन अंकों में लिखी जाती है: / In names of complexes the oxidation number is written in Roman numerals:",
+      "options": [
+        "लिगैंड से पहले / Before the ligands",
+        "नहीं लिखी जाती / It is not written",
+        "प्रति-आयन के बाद / After the counter ion",
+        "धातु के नाम के तुरंत बाद कोष्ठक में / In parentheses immediately after the metal name"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जैसे hexaamminecobalt(III) chloride ।\nEnglish: e.g. hexaamminecobalt(III) chloride."
+    },
+    {
+      "id": "C12CHE-05-106",
+      "q": "[CoF₆]³⁻ तथा [Co(NH₃)₆]³⁺ में अंतर का मुख्य कारण है: / The main reason for difference between [CoF₆]³⁻ and [Co(NH₃)₆]³⁺ is:",
+      "options": [
+        "दोनों का आवेश समान है / Both have the same charge",
+        "F⁻ दुर्बल तथा NH₃ प्रबल क्षेत्र लिगैंड है / F⁻ is a weak and NH₃ a strong field ligand",
+        "Co की ऑक्सीकरण अवस्था भिन्न है / The oxidation state of Co differs",
+        "उपसहसंयोजन संख्या भिन्न है / The coordination number differs"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: F⁻ के साथ उच्च चक्रण (अनुचुंबकीय), NH₃ के साथ निम्न चक्रण (प्रतिचुंबकीय)।\nEnglish: With F⁻ high spin (paramagnetic); with NH₃ low spin (diamagnetic)."
+    },
+    {
+      "id": "C12CHE-05-107",
+      "q": "यदि संकुल हरे प्रकाश को अवशोषित करता है, तो इसका दिखाई देने वाला रंग होगा: / If a complex absorbs green light, its observed colour will be:",
+      "options": [
+        "पीला / Yellow",
+        "लाल/बैंगनी (पूरक रंग) / Red/purple (the complementary colour)",
+        "श्वेत / White",
+        "हरा / Green"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: दिखाई देने वाला रंग अवशोषित प्रकाश का पूरक होता है।\nEnglish: The observed colour is complementary to the absorbed light."
+    },
+    {
+      "id": "C12CHE-05-108",
+      "q": "पोटैशियम ऐमीनपेन्टासायनिडोफेरेट(II) का सूत्र है: / The formula of potassium amminepentacyanidoferrate(II) is:",
+      "options": [
+        "K₄[Fe(CN)₅(NH₃)]",
+        "K₂[Fe(CN)₅(NH₃)]",
+        "K₃[Fe(CN)₅(NH₃)]",
+        "K₃[Fe(CN)₆]"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: Fe²⁺ + 5(−1) + 0 = −3, अतः 3K⁺ ।\nEnglish: Fe²⁺ + 5(−1) + 0 = −3, hence 3K⁺."
+    }
+  ]
+}
