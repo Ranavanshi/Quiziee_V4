@@ -1,0 +1,1867 @@
+{
+  "chapter": 7,
+  "chapterName": "प्रत्यावर्ती धारा / Alternating Current",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-07-001",
+      "q": "प्रत्यावर्ती धारा (AC) के शिखर मान (I₀) और वर्ग माध्य मूल मान (I_rms) में संबंध है: / The relation between peak value (I₀) and RMS value (I_rms) of sinusoidal AC is:",
+      "options": [
+        "I_rms = I₀ / 2",
+        "I_rms = 2 I₀ / π",
+        "I_rms = √2 I₀",
+        "I_rms = I₀ / √2"
+      ],
+      "answer": 3,
+      "explanation": "I_rms ≈ 0.707 I₀। / I_rms = I₀/√2 ≈ 0.707 I₀."
+    },
+    {
+      "id": "C12PHY-07-002",
+      "q": "भारत में घरेलू AC विद्युत आपूर्ति की आवृत्ति कितनी होती है? / What is the frequency of domestic AC supply in India?",
+      "options": [
+        "100 Hz",
+        "60 Hz",
+        "220 Hz",
+        "50 Hz"
+      ],
+      "answer": 3,
+      "explanation": "भारत में 220 V (RMS), 50 Hz AC प्रयुक्त होती है। / Domestic AC in India is 220 V, 50 Hz."
+    },
+    {
+      "id": "C12PHY-07-003",
+      "q": "220 V AC आपूर्ति का शिखर वोल्टेज (V₀) लगभग कितना होता है? / What is the approximate peak voltage (V₀) of a 220 V AC supply?",
+      "options": [
+        "155 V",
+        "440 V",
+        "220 V",
+        "311 V"
+      ],
+      "answer": 3,
+      "explanation": "V₀ = √2 V_rms = 1.414 × 220 ≈ 311 V। / V₀ ≈ 311 V."
+    },
+    {
+      "id": "C12PHY-07-004",
+      "q": "एक पूर्ण चक्र में ज्यावक्रीय AC का औसत मान कितना होता है? / What is the average value of sinusoidal AC over one complete cycle?",
+      "options": [
+        "I₀",
+        "शून्य / Zero",
+        "2I₀ / π",
+        "I₀ / √2"
+      ],
+      "answer": 1,
+      "explanation": "धनात्मक और ऋणात्मक अर्ध-चक्र एक-दूसरे को निरस्त कर देते हैं। / Positive and negative half-cycles cancel out."
+    },
+    {
+      "id": "C12PHY-07-005",
+      "q": "अर्ध-चक्र के लिए प्रत्यावर्ती धारा का औसत मान होता है: / Average value of sinusoidal AC over a half-cycle is:",
+      "options": [
+        "0",
+        "I₀ / 2",
+        "2 I₀ / π (≈ 0.637 I₀)",
+        "I₀ / √2"
+      ],
+      "answer": 2,
+      "explanation": "I_avg = 2I₀/π ≈ 0.637 I₀। / I_avg = 2I₀/π."
+    },
+    {
+      "id": "C12PHY-07-006",
+      "q": "दिष्ट धारा (DC) की आवृत्ति कितनी होती है? / What is the frequency of direct current (DC)?",
+      "options": [
+        "50 Hz",
+        "60 Hz",
+        "अनंत / Infinite",
+        "शून्य (0 Hz) / Zero (0 Hz)"
+      ],
+      "answer": 3,
+      "explanation": "DC की दिशा और परिमाण समय के साथ नहीं बदलते। / DC is constant, so f = 0 Hz."
+    },
+    {
+      "id": "C12PHY-07-007",
+      "q": "प्रत्यावर्ती धारा परिपथ में केवल शुद्ध प्रतिरोध (R) होने पर वोल्टेज और धारा के बीच कलांतर होता है: / Phase difference between voltage and current in a purely resistive AC circuit is:",
+      "options": [
+        "180°",
+        "90°",
+        "45°",
+        "0° (समान कला में) / 0° (In phase)"
+      ],
+      "answer": 3,
+      "explanation": "V और I एक साथ अधिकतम व शून्य होते हैं। / V and I are in phase."
+    },
+    {
+      "id": "C12PHY-07-008",
+      "q": "शुद्ध प्रेरकत्व (L) वाले AC परिपथ में वोल्टेज और धारा के बीच कलांतर होता है: / In a purely inductive AC circuit, the phase relationship between voltage and current is:",
+      "options": [
+        "वोल्टेज धारा से 90° अग्रगामी है / Voltage leads current by 90°",
+        "धारा वोल्टेज से 90° अग्रगामी है / Current leads voltage by 90°",
+        "दोनों समान कला में हैं / In phase",
+        "180°"
+      ],
+      "answer": 0,
+      "explanation": "शुद्ध L में V धारा से π/2 (90°) आगे होता है। / In pure L, V leads I by π/2."
+    },
+    {
+      "id": "C12PHY-07-009",
+      "q": "शुद्ध संधारित्र (C) वाले AC परिपथ में धारा और वोल्टेज के बीच कलांतर होता है: / In a purely capacitive AC circuit:",
+      "options": [
+        "समान कला में / In phase",
+        "धारा वोल्टेज से 90° अग्रगामी है / Current leads voltage by 90°",
+        "180°",
+        "वोल्टेज धारा से 90° अग्रगामी है / Voltage leads current by 90°"
+      ],
+      "answer": 1,
+      "explanation": "शुद्ध C में I वोल्टेज से π/2 (90°) आगे होती है। / In pure C, I leads V by π/2."
+    },
+    {
+      "id": "C12PHY-07-010",
+      "q": "प्रेरकीय प्रतिघात (inductive reactance X_L) का सूत्र है: / The formula for inductive reactance (X_L) is:",
+      "options": [
+        "X_L = ω / L",
+        "X_L = ωL = 2πfL",
+        "X_L = L / ω",
+        "X_L = 1 / (ωL)"
+      ],
+      "answer": 1,
+      "explanation": "X_L आवृत्ति के अनुक्रमानुपाती है; मात्रक ओम (Ω)। / X_L = 2πfL (in Ω)."
+    },
+    {
+      "id": "C12PHY-07-011",
+      "q": "धारितीय प्रतिघात (capacitive reactance X_C) का सूत्र है: / The formula for capacitive reactance (X_C) is:",
+      "options": [
+        "X_C = 2πfC",
+        "X_C = C / ω",
+        "X_C = 1 / (ωC) = 1 / (2πfC)",
+        "X_C = ωC"
+      ],
+      "answer": 2,
+      "explanation": "X_C आवृत्ति के व्युत्क्रमानुपाती है; मात्रक ओम (Ω)। / X_C = 1/(2πfC) (in Ω)."
+    },
+    {
+      "id": "C12PHY-07-012",
+      "q": "दिष्ट धारा (DC) के लिए प्रेरकीय प्रतिघात (X_L) और धारितीय प्रतिघात (X_C) क्रमशः होते हैं: / For DC (f = 0), inductive reactance X_L and capacitive reactance X_C are respectively:",
+      "options": [
+        "अनंत, शून्य / Infinity, Zero",
+        "शून्य, अनंत / Zero, Infinity",
+        "अनंत, अनंत / Infinity, Infinity",
+        "शून्य, शून्य / Zero, Zero"
+      ],
+      "answer": 1,
+      "explanation": "f = 0 पर X_L = 0 (लघु पथ) और X_C = ∞ (खुला परिपथ)। / Inductor passes DC; capacitor blocks DC."
+    },
+    {
+      "id": "C12PHY-07-013",
+      "q": "X_L, X_C और प्रतिबाधा Z का SI मात्रक क्या होता है? / What is the SI unit of X_L, X_C and impedance Z?",
+      "options": [
+        "हेनरी (H)",
+        "वेबर (Wb)",
+        "ओम (Ω) / Ohm (Ω)",
+        "फैरड (F)"
+      ],
+      "answer": 2,
+      "explanation": "ये सभी धारा के प्रवाह में अवरोध दर्शाती हैं। / All represent opposition to AC, measured in ohm (Ω)."
+    },
+    {
+      "id": "C12PHY-07-014",
+      "q": "श्रेणी LCR परिपथ की प्रतिबाधा (impedance Z) का सूत्र है: / Impedance (Z) of a series LCR AC circuit is:",
+      "options": [
+        "Z = R / (X_L - X_C)",
+        "Z = √(R² + X_L² + X_C²)",
+        "Z = √[R² + (X_L - X_C)²]",
+        "Z = R + X_L + X_C"
+      ],
+      "answer": 2,
+      "explanation": "फेजर आरेख से Z = √[R² + (X_L - X_C)²]। / From phasor diagram."
+    },
+    {
+      "id": "C12PHY-07-015",
+      "q": "श्रेणी LCR परिपथ में वोल्टेज और धारा के बीच कलांतर φ का सूत्र है: / Phase angle φ between voltage and current in a series LCR circuit is given by:",
+      "options": [
+        "tan φ = (X_L - X_C) / R",
+        "sin φ = R / Z",
+        "cos φ = (X_L - X_C) / R",
+        "tan φ = R / (X_L - X_C)"
+      ],
+      "answer": 0,
+      "explanation": "X_L > X_C होने पर परिपथ प्रेरकीय और X_C > X_L पर धारितीय होता है। / tan φ = (X_L - X_C)/R."
+    },
+    {
+      "id": "C12PHY-07-016",
+      "q": "श्रेणी LCR परिपथ में अनुनाद (resonance) की शर्त है: / The condition for resonance in a series LCR circuit is:",
+      "options": [
+        "R = X_L",
+        "X_L = X_C",
+        "R = X_C",
+        "Z = 0"
+      ],
+      "answer": 1,
+      "explanation": "अनुनाद पर X_L = X_C होने से प्रतिबाधा न्यूनतम (Z = R) हो जाती है। / At resonance, X_L = X_C and Z = R (minimum)."
+    },
+    {
+      "id": "C12PHY-07-017",
+      "q": "श्रेणी LCR परिपथ की अनुनादी कोणीय आवृत्ति (ω₀) का सूत्र है: / Resonant angular frequency (ω₀) of a series LCR circuit is:",
+      "options": [
+        "ω₀ = 2π √(LC)",
+        "ω₀ = 1 / (2π√LC)",
+        "ω₀ = 1 / √(LC)",
+        "ω₀ = √(LC)"
+      ],
+      "answer": 2,
+      "explanation": "ω₀L = 1/(ω₀C) ⇒ ω₀ = 1/√(LC)। / ω₀ = 1/√(LC)."
+    },
+    {
+      "id": "C12PHY-07-018",
+      "q": "अनुनादी आवृत्ति f₀ (हर्ट्ज में) का सूत्र है: / Resonant frequency f₀ (in Hz) of a series LCR circuit is:",
+      "options": [
+        "f₀ = 2π √(LC)",
+        "f₀ = √(LC) / (2π)",
+        "f₀ = 1 / (2π √(LC))",
+        "f₀ = 1 / √(LC)"
+      ],
+      "answer": 2,
+      "explanation": "f₀ = ω₀/(2π) = 1/(2π√LC)। / f₀ = 1/(2π√LC)."
+    },
+    {
+      "id": "C12PHY-07-019",
+      "q": "अनुनाद की अवस्था में श्रेणी LCR परिपथ की प्रतिबाधा (Z) और धारा (I) क्रमशः होती हैं: / At resonance in a series LCR circuit, impedance Z and current I are:",
+      "options": [
+        "न्यूनतम (Z = R), अधिकतम (I = V/R) / Minimum (Z = R), Maximum (I = V/R)",
+        "अधिकतम, न्यूनतम / Maximum, Minimum",
+        "समान / Equal",
+        "शून्य, अनंत / Zero, Infinite"
+      ],
+      "answer": 0,
+      "explanation": "प्रतिघात आपस में निरस्त हो जाते हैं जिससे धारा अधिकतम होती है। / Reactances cancel, maximising current."
+    },
+    {
+      "id": "C12PHY-07-020",
+      "q": "अनुनाद पर श्रेणी LCR परिपथ में कलांतर φ और शक्ति गुणांक cosφ होते हैं: / At resonance, phase angle φ and power factor cosφ are respectively:",
+      "options": [
+        "45°, 0.707",
+        "90°, 0",
+        "180°, -1",
+        "0°, 1"
+      ],
+      "answer": 3,
+      "explanation": "अनुनाद पर परिपथ शुद्ध प्रतिरोध की तरह कार्य करता है। / Purely resistive at resonance."
+    },
+    {
+      "id": "C12PHY-07-021",
+      "q": "LC का विमीय सूत्र किसके समान है? / Dimensions of √(LC) are identical to:",
+      "options": [
+        "समय (T) / Time (T)",
+        "प्रतिरोध / Resistance",
+        "ऊर्जा / Energy",
+        "आवृत्ति / Frequency"
+      ],
+      "answer": 0,
+      "explanation": "ω₀ = 1/√(LC) से √(LC) समय (सेकंड) की विमा रखता है। / √(LC) has dimensions of time."
+    },
+    {
+      "id": "C12PHY-07-022",
+      "q": "AC परिपथ में औसत शक्ति (P_avg) का सूत्र है: / Average power consumed in an AC circuit is:",
+      "options": [
+        "P_avg = V_rms I_rms sin φ",
+        "P_avg = V₀ I₀",
+        "P_avg = V_rms I_rms tan φ",
+        "P_avg = V_rms I_rms cos φ"
+      ],
+      "answer": 3,
+      "explanation": "cosφ = R/Z को शक्ति गुणांक (power factor) कहते हैं। / cosφ is the power factor."
+    },
+    {
+      "id": "C12PHY-07-023",
+      "q": "शक्ति गुणांक (power factor cosφ) का सूत्र श्रेणी LCR परिपथ के लिए है: / Power factor of a series LCR circuit is:",
+      "options": [
+        "cos φ = Z / R",
+        "cos φ = X_L / Z",
+        "cos φ = X_C / R",
+        "cos φ = R / Z"
+      ],
+      "answer": 3,
+      "explanation": "शक्ति गुणांक का मान 0 से 1 के बीच होता है। / Power factor ranges from 0 to 1."
+    },
+    {
+      "id": "C12PHY-07-024",
+      "q": "शुद्ध प्रेरक या शुद्ध संधारित्र परिपथ में औसत शक्ति व्यय कितनी होती है? / Average power dissipated in a pure inductor or pure capacitor AC circuit is:",
+      "options": [
+        "½ V₀ I₀",
+        "शून्य / Zero",
+        "I² X_L",
+        "V_rms I_rms"
+      ],
+      "answer": 1,
+      "explanation": "दोनों में φ = 90° होने से cos90° = 0 होता है। / Wattless current gives zero average power."
+    },
+    {
+      "id": "C12PHY-07-025",
+      "q": "वाटहीन धारा (wattless current) का मान क्या होता है? / The wattless component of AC current is:",
+      "options": [
+        "I_rms tan φ",
+        "I_rms sin φ",
+        "I_rms",
+        "I_rms cos φ"
+      ],
+      "answer": 1,
+      "explanation": "वह धारा घटक जो परिपथ में कोई औसत शक्ति व्यय नहीं करता। / Out-of-phase component contributing zero power."
+    },
+    {
+      "id": "C12PHY-07-026",
+      "q": "गुणवत्ता कारक (Quality factor Q) श्रेणी LCR परिपथ में अनुनाद की तीक्ष्णता दर्शाता है; इसका सूत्र है: / Quality factor (Q-factor) of a series LCR circuit is:",
+      "options": [
+        "Q = (1 / R) √(L / C) = ω₀ L / R",
+        "Q = ω₀ R / L",
+        "Q = R √(C / L)",
+        "Q = √(L C) / R"
+      ],
+      "answer": 0,
+      "explanation": "उच्च Q का अर्थ है अधिक तीक्ष्ण (sharp) अनुनाद। / Higher Q means sharper resonance."
+    },
+    {
+      "id": "C12PHY-07-027",
+      "q": "ट्रांसफार्मर (Transformer) किस सिद्धांत पर कार्य करता है? / On which principle does a transformer operate?",
+      "options": [
+        "स्वप्रेरण केवल / Self-induction only",
+        "अन्योन्य प्रेरण (Mutual induction)",
+        "जूल तापन / Joule heating",
+        "ओम का नियम / Ohm's law"
+      ],
+      "answer": 1,
+      "explanation": "प्राथमिक कुंडली में बदलती AC धारा द्वितीयक में EMF प्रेरित करती है। / Works on mutual induction."
+    },
+    {
+      "id": "C12PHY-07-028",
+      "q": "ट्रांसफार्मर किस प्रकार की विद्युत धारा पर कार्य करता है? / A transformer works on:",
+      "options": [
+        "केवल प्रत्यावर्ती धारा (AC) / Only AC",
+        "केवल दिष्ट धारा (DC) / Only DC",
+        "AC और DC दोनों / Both AC and DC",
+        "स्थिर आवेश / Static charge"
+      ],
+      "answer": 0,
+      "explanation": "DC में फ्लक्स नहीं बदलता, अतः EMF प्रेरित नहीं होता। / DC gives zero flux change."
+    },
+    {
+      "id": "C12PHY-07-029",
+      "q": "आदर्श ट्रांसफार्मर में वोल्टेज और फेरों की संख्या में संबंध है: / In an ideal transformer, voltages and turns are related by:",
+      "options": [
+        "V_s / V_p = N_p / N_s",
+        "V_s N_s = V_p N_p",
+        "V_s / V_p = N_s / N_p",
+        "V_s = V_p"
+      ],
+      "answer": 2,
+      "explanation": "उच्चायी (step-up) में N_s > N_p और अपचायी (step-down) में N_s < N_p। / Transformer turns ratio."
+    },
+    {
+      "id": "C12PHY-07-030",
+      "q": "आदर्श ट्रांसफार्मर में धारा (I) और फेरों की संख्या (N) में संबंध है: / In an ideal transformer, currents and turns are related by:",
+      "options": [
+        "I_s / I_p = N_p / N_s",
+        "I_s / I_p = (N_s/N_p)²",
+        "I_s / I_p = N_s / N_p",
+        "I_s = I_p"
+      ],
+      "answer": 0,
+      "explanation": "ऊर्जा संरक्षण से V_p I_p = V_s I_s ⇒ I_s/I_p = N_p/N_s। / Power input equals power output."
+    },
+    {
+      "id": "C12PHY-07-031",
+      "q": "उच्चायी (step-up) ट्रांसफार्मर क्या बढ़ाता है? / A step-up transformer increases:",
+      "options": [
+        "वोल्टेज (और धारा घटाता है) / Voltage (and decreases current)",
+        "शक्ति / Power",
+        "आवृत्ति / Frequency",
+        "धारा (और वोल्टेज घटाता है) / Current"
+      ],
+      "answer": 0,
+      "explanation": "ट्रांसफार्मर शक्ति और आवृत्ति नहीं बढ़ा सकता। / Cannot step up power or frequency."
+    },
+    {
+      "id": "C12PHY-07-032",
+      "q": "उच्चायी ट्रांसफार्मर में कौन-सी राशि अपरिवर्तित रहती है? / Which quantity remains unchanged in a transformer?",
+      "options": [
+        "धारा (Current)",
+        "वोल्टेज (Voltage)",
+        "चुम्बकीय फ्लक्स परिवर्तन केवल",
+        "आवृत्ति (Frequency)"
+      ],
+      "answer": 3,
+      "explanation": "AC की आवृत्ति ट्रांसफार्मर में नहीं बदलती। / Frequency stays unchanged."
+    },
+    {
+      "id": "C12PHY-07-033",
+      "q": "लम्बी दूरी तक विद्युत शक्ति के संचरण में उच्च वोल्टेज क्यों प्रयुक्त किया जाता है? / Why is electric power transmitted at high voltage over long distances?",
+      "options": [
+        "आवृत्ति बढ़ाने के लिए / To increase frequency",
+        "तारों में I²R ऊष्मा हानि कम करने के लिए / To minimize I²R heat loss in transmission lines",
+        "प्रतिरोध बढ़ाने के लिए / To increase resistance",
+        "तार पतले न पड़ें / To keep wires thick"
+      ],
+      "answer": 1,
+      "explanation": "समान शक्ति P = VI के लिए उच्च V से धारा I कम होती है और I²R हानि बहुत घटती है। / Higher voltage means lower current and drastically reduced I²R loss."
+    },
+    {
+      "id": "C12PHY-07-034",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] चोक कुंडली (choke coil) AC धारा को नियंत्रित करने में प्रतिरोधक से बेहतर क्यों है? / Why is a choke coil preferred over a resistor to control AC current?",
+      "options": [
+        "इसमें शक्ति क्षय लगभग शून्य होता है / Almost zero average power dissipation",
+        "यह DC रोकती है / Blocks DC",
+        "यह सस्ती होती है / Cheaper",
+        "इसमें L = 0 होता है / L = 0"
+      ],
+      "answer": 0,
+      "explanation": "उच्च प्रेरकत्व व नगण्य प्रतिरोध से cosφ ≈ 0 होता है। / High L, very low R gives negligible power loss. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-07-035",
+      "q": "एक AC धारा का समीकरण I = 10 sin(100πt) A है। इसकी आवृत्ति और शिखर मान क्रमशः होंगे: / For AC I = 10 sin(100πt) A, its frequency and peak value are:",
+      "options": [
+        "50 Hz, 7.07 A",
+        "50 Hz, 10 A",
+        "100π Hz, 10 A",
+        "100 Hz, 10 A"
+      ],
+      "answer": 1,
+      "explanation": "ω = 2πf = 100π ⇒ f = 50 Hz; I₀ = 10 A। / f = 50 Hz, I₀ = 10 A."
+    },
+    {
+      "id": "C12PHY-07-036",
+      "q": "I = 14.14 sin(100πt) A के लिए वर्ग माध्य मूल मान (I_rms) लगभग होगा: / RMS value of I = 14.14 sin(100πt) A is approximately:",
+      "options": [
+        "7.07 A",
+        "14.14 A",
+        "20 A",
+        "10 A"
+      ],
+      "answer": 3,
+      "explanation": "I_rms = 14.14 / 1.414 = 10 A। / I_rms = 10 A."
+    },
+    {
+      "id": "C12PHY-07-037",
+      "q": "एक श्रेणी LCR परिपथ में R = 30 Ω, X_L = 80 Ω और X_C = 40 Ω हैं। परिपथ की प्रतिबाधा Z होगी: / In a series LCR circuit, R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω. Impedance Z is:",
+      "options": [
+        "40 Ω",
+        "150 Ω",
+        "50 Ω",
+        "70 Ω"
+      ],
+      "answer": 2,
+      "explanation": "Z = √[30² + (80-40)²] = √(900 + 1600) = 50 Ω। / Z = 50 Ω."
+    },
+    {
+      "id": "C12PHY-07-038",
+      "q": "उपर्युक्त परिपथ (R = 30 Ω, Z = 50 Ω) का शक्ति गुणांक (cosφ) होगा: / Power factor of the above circuit (R = 30 Ω, Z = 50 Ω) is:",
+      "options": [
+        "0.5",
+        "1.0",
+        "0.8",
+        "0.6"
+      ],
+      "answer": 3,
+      "explanation": "cosφ = R/Z = 30/50 = 0.6। / cosφ = 0.6."
+    },
+    {
+      "id": "C12PHY-07-039",
+      "q": "यदि एक शुद्ध संधारित्र पर AC आवृत्ति दोगुनी कर दी जाए, तो धारितीय प्रतिघात X_C: / If frequency of AC across a capacitor is doubled, X_C becomes:",
+      "options": [
+        "अपरिवर्तित / Unchanged",
+        "दोगुना / Double",
+        "आधा / Half",
+        "चार गुना / Four times"
+      ],
+      "answer": 2,
+      "explanation": "X_C ∝ 1/f। / Inversely proportional to f."
+    },
+    {
+      "id": "C12PHY-07-040",
+      "q": "यदि एक शुद्ध प्रेरक पर AC आवृत्ति दोगुनी कर दी जाए, तो प्रेरकीय प्रतिघात X_L: / If frequency of AC across an inductor is doubled, X_L becomes:",
+      "options": [
+        "अपरिवर्तित / Unchanged",
+        "दोगुना / Double",
+        "आधा / Half",
+        "चार गुना / Four times"
+      ],
+      "answer": 1,
+      "explanation": "X_L ∝ f। / Directly proportional to f."
+    },
+    {
+      "id": "C12PHY-07-041",
+      "q": "एक ट्रांसफार्मर में प्राथमिक व द्वितीयक फेरों की संख्या क्रमशः 100 और 500 है। 200 V AC लगाने पर द्वितीयक वोल्टेज होगा: / A transformer has N_p = 100, N_s = 500. For 200 V AC input, output voltage is:",
+      "options": [
+        "1000 V",
+        "500 V",
+        "200 V",
+        "40 V"
+      ],
+      "answer": 0,
+      "explanation": "V_s = V_p (N_s/N_p) = 200 × (500/100) = 1000 V। / V_s = 1000 V."
+    },
+    {
+      "id": "C12PHY-07-042",
+      "q": "एक आदर्श ट्रांसफार्मर की प्राथमिक में 5 A और वोल्टता 220 V है। यदि द्वितीयक वोल्टता 1100 V हो, तो द्वितीयक धारा होगी: / An ideal transformer has V_p = 220 V, I_p = 5 A, V_s = 1100 V. Secondary current I_s is:",
+      "options": [
+        "5 A",
+        "25 A",
+        "1 A",
+        "0.2 A"
+      ],
+      "answer": 2,
+      "explanation": "V_p I_p = V_s I_s ⇒ I_s = (220×5)/1100 = 1 A। / I_s = 1 A."
+    },
+    {
+      "id": "C12PHY-07-043",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक LC परिपथ में L = 1 H और C = 1 μF है। अनुनादी कोणीय आवृत्ति ω₀ होगी: / For L = 1 H and C = 1 μF, resonant angular frequency ω₀ is:",
+      "options": [
+        "1000 rad/s",
+        "100 rad/s",
+        "1 rad/s",
+        "10⁶ rad/s"
+      ],
+      "answer": 0,
+      "explanation": "ω₀ = 1/√(1×10⁻⁶) = 10³ = 1000 rad/s। / ω₀ = 1000 rad/s. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-07-044",
+      "q": "अमीटर और वोल्टमीटर (AC परिपथ में प्रयुक्त) किस मान को मापते हैं? / Ordinary AC ammeters and voltmeters measure:",
+      "options": [
+        "तात्क्षणिक मान / Instantaneous value",
+        "शिखर मान / Peak value",
+        "औसत मान / Average value",
+        "RMS मान / RMS value"
+      ],
+      "answer": 3,
+      "explanation": "ऊष्मीय प्रभाव (I²R) के कारण ये वर्ग माध्य मूल मान मापते हैं। / Measure RMS values."
+    },
+    {
+      "id": "C12PHY-07-045",
+      "q": "कथन (A): संधारित्र दिष्ट धारा (DC) को रोकता है। कारण (R): DC की आवृत्ति शून्य होती है जिससे X_C = 1/(2πfC) अनंत होता है। / Assertion (A): A capacitor blocks DC. Reason (R): DC has zero frequency, making X_C infinite.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "f = 0 ⇒ X_C = ∞। / Infinite capacitive reactance blocks DC."
+    },
+    {
+      "id": "C12PHY-07-046",
+      "q": "कथन (A): ट्रांसफार्मर में ऊर्जा की कोई हानि नहीं होती? नहीं, व्यावहारिक ट्रांसफार्मर में ताम्र हानि, लौह हानि (शैथिल्य व भँवर धारा) और फ्लक्स क्षरण होता है। / Which is NOT a source of energy loss in a real transformer?",
+      "options": [
+        "गुरुत्वाकर्षण हानि / Gravitational loss",
+        "शैथिल्य हानि / Hysteresis loss",
+        "भँवर धारा हानि / Eddy current loss",
+        "ताम्र हानि (I²R) / Copper loss"
+      ],
+      "answer": 0,
+      "explanation": "ताम्र, लौह (शैथिल्य+भँवर धारा) और फ्लक्स क्षरण मुख्य हानियाँ हैं। / Gravity causes no loss."
+    },
+    {
+      "id": "C12PHY-07-047",
+      "q": "ट्रांसफार्मर की दक्षता (efficiency η) का सूत्र है: / Efficiency of a transformer is defined as:",
+      "options": [
+        "η = V_s / V_p",
+        "η = I_s / I_p",
+        "η = N_s / N_p",
+        "η = (आउटपुट शक्ति / इनपुट शक्ति) × 100%"
+      ],
+      "answer": 3,
+      "explanation": "η = P_out / P_in। / Ratio of output to input power."
+    },
+    {
+      "id": "C12PHY-07-048",
+      "q": "श्रेणी RL परिपथ में प्रतिबाधा का सूत्र है: / Impedance of a series RL circuit is:",
+      "options": [
+        "Z = √(R² - ω²L²)",
+        "Z = R + ωL",
+        "Z = √(R² + ω²L²)",
+        "Z = R / (ωL)"
+      ],
+      "answer": 2,
+      "explanation": "X_C = 0 रखने पर Z = √(R² + X_L²)। / Z = √(R² + ω²L²)."
+    },
+    {
+      "id": "C12PHY-07-049",
+      "q": "श्रेणी RC परिपथ में प्रतिबाधा का सूत्र है: / Impedance of a series RC circuit is:",
+      "options": [
+        "Z = R + 1/(ωC)",
+        "Z = R ωC",
+        "Z = √[R² + 1/(ωC)²]",
+        "Z = √(R² + ω²C²)"
+      ],
+      "answer": 2,
+      "explanation": "X_L = 0 रखने पर Z = √(R² + X_C²)। / Z = √[R² + 1/(ωC)²]."
+    },
+    {
+      "id": "C12PHY-07-050",
+      "q": "शुद्ध प्रेरकीय परिपथ (R=0, C=0) में शक्ति गुणांक cosφ कितना होता है? / Power factor of a purely inductive circuit is:",
+      "options": [
+        "0.707",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "φ = 90° ⇒ cos90° = 0। / Power factor is zero."
+    },
+    {
+      "id": "C12PHY-07-051",
+      "q": "एक शुद्ध प्रतिरोधक परिपथ में AC शक्ति गुणांक (cosφ) का मान होता है: / Power factor of a purely resistive AC circuit is:",
+      "options": [
+        "0",
+        "1",
+        "0.5",
+        "0.707"
+      ],
+      "answer": 1,
+      "explanation": "φ = 0° ⇒ cos0° = 1। / Maximum power factor is 1."
+    },
+    {
+      "id": "C12PHY-07-052",
+      "q": "एक ट्रांसफार्मर में यदि V_s < V_p हो, तो वह किस प्रकार का ट्रांसफार्मर है? / If secondary voltage is less than primary voltage (V_s < V_p), the transformer is:",
+      "options": [
+        "उच्चायी (Step-up)",
+        "दिस्टकारी / Rectifier",
+        "आदर्श जनित्र / Ideal generator",
+        "अपचायी (Step-down)"
+      ],
+      "answer": 3,
+      "explanation": "N_s < N_p होने पर V_s < V_p होता है। / Step-down reduces voltage."
+    },
+    {
+      "id": "C12PHY-07-053",
+      "q": "AC की आवृत्ति 50 Hz होने पर एक सेकंड में धारा कितनी बार शून्य होती है? / For a 50 Hz AC supply, how many times does the current become zero in 1 second?",
+      "options": [
+        "100 बार / 100 times",
+        "25 बार / 25 times",
+        "50 बार / 50 times",
+        "200 बार / 200 times"
+      ],
+      "answer": 0,
+      "explanation": "प्रत्येक चक्र में धारा 2 बार शून्य होती है, अतः 2×50 = 100 बार। / Twice per cycle = 100 times/s."
+    },
+    {
+      "id": "C12PHY-07-054",
+      "q": "एक श्रेणी LCR परिपथ में यदि R = 10 Ω, L = 1 H, C = 100 μF हों, तो अनुनाद पर प्रतिबाधा होगी: / In a series LCR circuit with R = 10 Ω, L = 1 H, C = 100 μF, impedance at resonance is:",
+      "options": [
+        "110 Ω",
+        "10 Ω",
+        "0 Ω",
+        "100 Ω"
+      ],
+      "answer": 1,
+      "explanation": "अनुनाद पर Z = R = 10 Ω। / Z = R at resonance."
+    },
+    {
+      "id": "C12PHY-07-055",
+      "q": "एक AC स्रोत V = 200 sin(314t) वोल्ट के लिए आवर्तकाल लगभग होगा: / Time period of AC voltage V = 200 sin(314t) V is approximately:",
+      "options": [
+        "0.5 s",
+        "0.01 s",
+        "0.02 s",
+        "0.04 s"
+      ],
+      "answer": 2,
+      "explanation": "ω = 314 ≈ 100π ⇒ T = 2π/ω = 0.02 s। / T = 0.02 s."
+    },
+    {
+      "id": "C12PHY-07-056",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] LC दोलित्र में ऊर्जा का दोलन किन दो रूपों के बीच होता है? / In LC oscillations, energy oscillates between:",
+      "options": [
+        "विद्युत ऊर्जा (संधारित्र) और चुम्बकीय ऊर्जा (प्रेरक) / Electric energy in C and magnetic energy in L",
+        "स्थितिज और गतिज केवल / Gravitational PE and KE",
+        "ऊष्मा और प्रकाश / Heat and light",
+        "रासायनिक और विद्युत / Chemical and electrical"
+      ],
+      "answer": 0,
+      "explanation": "½q²/C और ½LI² के बीच आवर्ती रूप से बदलती है। / Between capacitor electric field and inductor magnetic field. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-07-057",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] LC परिपथ में यदि L को दोगुना और C को आधा कर दें, तो अनुनादी आवृत्ति f₀: / If L is doubled and C is halved in an LC circuit, resonant frequency f₀:",
+      "options": [
+        "आधी होगी / Halves",
+        "अपरिवर्तित रहेगी / Remains unchanged",
+        "चार गुना होगी / Quadruples",
+        "दोगुनी होगी / Doubles"
+      ],
+      "answer": 1,
+      "explanation": "L×C वही रहता है, अतः f₀ = 1/(2π√LC) अपरिवर्तित रहता है। / Product LC unchanged. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-07-058",
+      "q": "अनुनाद की स्थिति में X_L = 50 Ω हो तो X_C का मान होगा: / At resonance, if X_L = 50 Ω, then X_C is:",
+      "options": [
+        "50 Ω",
+        "100 Ω",
+        "25 Ω",
+        "0 Ω"
+      ],
+      "answer": 0,
+      "explanation": "X_L = X_C = 50 Ω। / Equal at resonance."
+    },
+    {
+      "id": "C12PHY-07-059",
+      "q": "घरेलू मीटर और फ्यूज का संयोजन 220 V RMS मान पर काम करता है; अधिकतम तात्कालिक वोल्टेज +311 V से -311 V के बीच बदलता है। 220 V का सही अर्थ है: / Domestic 220 V AC supply actually represents:",
+      "options": [
+        "V_rms = 220 V",
+        "V_avg = 220 V",
+        "V_max = 220 V",
+        "V_pp = 220 V"
+      ],
+      "answer": 0,
+      "explanation": "सभी AC रेटिंग RMS मान में दी जाती हैं। / Rated as RMS value."
+    },
+    {
+      "id": "C12PHY-07-060",
+      "q": "श्रेणी LCR परिपथ में यदि ω < ω₀ हो, तो परिपथ कैसा व्यवहार करता है? / Below resonance (ω < ω₀), a series LCR circuit is predominantly:",
+      "options": [
+        "शुद्ध प्रतिरोधी / Purely resistive",
+        "धारितीय (X_C > X_L) / Capacitive (X_C > X_L)",
+        "लघु पथित / Short-circuited",
+        "प्रेरकीय (X_L > X_C) / Inductive (X_L > X_C)"
+      ],
+      "answer": 1,
+      "explanation": "कम आवृत्ति पर X_C बड़ा और X_L छोटा होता है। / X_C dominates below resonance."
+    },
+    {
+      "id": "C12PHY-07-061",
+      "q": "श्रेणी LCR परिपथ में यदि ω > ω₀ हो, तो परिपथ कैसा व्यवहार करता है? / Above resonance (ω > ω₀), a series LCR circuit is predominantly:",
+      "options": [
+        "प्रेरकीय (X_L > X_C) / Inductive (X_L > X_C)",
+        "धारितीय (X_C > X_L) / Capacitive (X_C > X_L)",
+        "खुला परिपथ / Open circuit",
+        "शुद्ध प्रतिरोधी / Purely resistive"
+      ],
+      "answer": 0,
+      "explanation": "उच्च आवृत्ति पर X_L बड़ा और X_C छोटा होता है। / X_L dominates above resonance."
+    },
+    {
+      "id": "C12PHY-07-062",
+      "q": "रेडियो रिसीवर की ट्यूनिंग (tuning) किस सिद्धांत का उपयोग करती है? / Tuning of a radio receiver to a station uses:",
+      "options": [
+        "जूल तापन / Joule heating",
+        "फैराडे अपघटन / Electrolysis",
+        "विद्युत अनुनाद (LCR अनुनाद) / Electrical resonance in an LCR circuit",
+        "किरचॉफ का पहला नियम / KCL"
+      ],
+      "answer": 2,
+      "explanation": "चर संधारित्र C बदलकर अनुनादी आवृत्ति मिलाई जाती है। / Variable C matches station frequency."
+    },
+    {
+      "id": "C12PHY-07-063",
+      "q": "फेजर (phasor) क्या होते हैं? / What are phasors in AC circuit analysis?",
+      "options": [
+        "केवल चुम्बकीय ध्रुव / Magnetic poles",
+        "कोणीय वेग ω से घूमने वाले सदिश / Rotating vectors spinning at angular speed ω",
+        "स्थिर अदिश राशियाँ / Static scalars",
+        "विद्युत बल रेखाएँ / Electric field lines"
+      ],
+      "answer": 1,
+      "explanation": "फेजर V और I के परिमाण व कलांतर को दर्शाते हैं। / Rotating vectors showing amplitude and phase."
+    },
+    {
+      "id": "C12PHY-07-064",
+      "q": "श्रेणी LCR परिपथ में अनुनाद पर वोल्टेज आवर्धन (voltage magnification) किस कारक से व्यक्त होता है? / Voltage across L or C at resonance equals Q times the applied voltage. Here Q is:",
+      "options": [
+        "गुणवत्ता कारक (Quality factor)",
+        "धारा / Current",
+        "प्रतिबाधा / Impedance",
+        "शक्ति / Power"
+      ],
+      "answer": 0,
+      "explanation": "V_L = V_C = Q × V_applied। / Quality factor Q."
+    },
+    {
+      "id": "C12PHY-07-065",
+      "q": "एक AC परिपथ में V_rms = 100 V, I_rms = 2 A और φ = 60° हैं। औसत शक्ति व्यय होगी: / In an AC circuit, V_rms = 100 V, I_rms = 2 A and φ = 60°. Average power is:",
+      "options": [
+        "100 W",
+        "173 W",
+        "200 W",
+        "0 W"
+      ],
+      "answer": 0,
+      "explanation": "P = 100 × 2 × cos60° = 200 × 0.5 = 100 W। / P = 100 W."
+    },
+    {
+      "id": "C12PHY-07-066",
+      "q": "ट्रांसफार्मर में क्रोड के लिए नर्म लोहे का प्रयोग मुख्यतः किस हानि को कम करने के लिए किया जाता है? / Soft iron is used in transformer cores mainly to reduce:",
+      "options": [
+        "शैथिल्य हानि (Hysteresis loss)",
+        "वायु प्रतिरोध / Air drag",
+        "ताम्र हानि (Copper loss)",
+        "घर्षण हानि / Friction loss"
+      ],
+      "answer": 0,
+      "explanation": "नर्म लोहे का शैथिल्य वक्र संकरा होता है। / Low hysteresis loss."
+    },
+    {
+      "id": "C12PHY-07-067",
+      "q": "ताम्र हानि (I²R) को ट्रांसफार्मर में कैसे कम किया जाता है? / How is copper loss reduced in a transformer?",
+      "options": [
+        "मोटी ताँबे की तार उपयोग करके / Using thick copper wire for windings",
+        "नर्म लोहा छोड़कर / Removing core",
+        "क्रोड को पटलित करके / Laminating the core",
+        "आवृत्ति बढ़ाकर / Increasing frequency"
+      ],
+      "answer": 0,
+      "explanation": "मोटी तार का प्रतिरोध R कम होता है। / Thicker wire lowers resistance."
+    },
+    {
+      "id": "C12PHY-07-068",
+      "q": "एक 20 Ω प्रतिरोधक को 220 V, 50 Hz AC स्रोत से जोड़ा गया है। परिपथ में RMS धारा होगी: / A 20 Ω resistor is connected to a 220 V, 50 Hz AC source. RMS current is:",
+      "options": [
+        "11 A",
+        "15.5 A",
+        "22 A",
+        "5.5 A"
+      ],
+      "answer": 0,
+      "explanation": "I_rms = 220/20 = 11 A। / I_rms = 11 A."
+    },
+    {
+      "id": "C12PHY-07-069",
+      "q": "1/ωC का मात्रक निम्न में से क्या है? / What is the unit of 1/(ωC)?",
+      "options": [
+        "ओम (Ω)",
+        "हेनरी (H)",
+        "फैरड (F)",
+        "हर्ट्ज (Hz)"
+      ],
+      "answer": 0,
+      "explanation": "यह धारितीय प्रतिघात X_C है। / X_C has unit ohm."
+    },
+    {
+      "id": "C12PHY-07-070",
+      "q": "श्रेणी LCR परिपथ में I_rms बनाम आवृत्ति f ग्राफ में अनुनाद पर धारा: / On the I_rms vs frequency graph for a series LCR circuit, resonance corresponds to:",
+      "options": [
+        "अधिकतम शिखर (peak) / Maximum peak",
+        "सीधी रेखा / Straight line",
+        "न्यूनतम गर्त / Minimum trough",
+        "शून्य / Zero"
+      ],
+      "answer": 0,
+      "explanation": "Z न्यूनतम होने से धारा I = V/R अधिकतम होती है। / Maximum current at resonant frequency."
+    },
+    {
+      "id": "C12PHY-07-071",
+      "q": "यदि LCR परिपथ का प्रतिरोध R कम किया जाए, तो अनुनाद वक्र (I vs f): / Decreasing resistance R in a series LCR circuit makes the resonance curve:",
+      "options": [
+        "अधिक तीक्ष्ण और ऊँचा (Q बढ़ता है) / Sharper and taller (Q increases)",
+        "शून्य / Zero",
+        "अधिक चपटा / Flatter",
+        "अपरिवर्तित / Unchanged"
+      ],
+      "answer": 0,
+      "explanation": "Q = (1/R)√(L/C) ⇒ R घटने से Q बढ़ता है। / Sharper resonance."
+    },
+    {
+      "id": "C12PHY-07-072",
+      "q": "एक उच्चायी ट्रांसफार्मर में N_s / N_p = 10 है। यदि प्राथमिक वोल्टेज 12 V AC हो, तो द्वितीयक वोल्टेज होगा: / A step-up transformer has turns ratio 10. For 12 V AC input, output is:",
+      "options": [
+        "22 V",
+        "120 V",
+        "12 V",
+        "1.2 V"
+      ],
+      "answer": 1,
+      "explanation": "V_s = 10 × 12 = 120 V। / V_s = 120 V."
+    },
+    {
+      "id": "C12PHY-07-073",
+      "q": "किसी प्रत्यावर्ती धारा का शिखर मान 2√2 A है। उसका RMS मान होगा: / If peak AC current is 2√2 A, its RMS value is:",
+      "options": [
+        "2.83 A",
+        "2 A",
+        "1.41 A",
+        "4 A"
+      ],
+      "answer": 1,
+      "explanation": "I_rms = (2√2)/√2 = 2 A। / I_rms = 2 A."
+    },
+    {
+      "id": "C12PHY-07-074",
+      "q": "अग्रगामी और पश्चगामी धाराओं के लिए सही कथन है: / Which statement correctly contrasts pure L and pure C in AC?",
+      "options": [
+        "L में V आगे, C में I आगे (90° से) / V leads in L, I leads in C by 90°",
+        "दोनों में V आगे / V leads in both",
+        "दोनों में I आगे / I leads in both",
+        "कोई कलांतर नहीं / No phase difference"
+      ],
+      "answer": 0,
+      "explanation": "CIVIL स्मरणीय सूत्र: C में I आगे, L में V आगे। / Remember CIVIL."
+    },
+    {
+      "id": "C12PHY-07-075",
+      "q": "एक आदर्श प्रेरक की प्रतिबाधा ω = 100 rad/s और L = 0.5 H पर होगी: / Inductive reactance of a 0.5 H inductor at ω = 100 rad/s is:",
+      "options": [
+        "25 Ω",
+        "100 Ω",
+        "50 Ω",
+        "200 Ω"
+      ],
+      "answer": 2,
+      "explanation": "X_L = ωL = 100 × 0.5 = 50 Ω। / X_L = 50 Ω."
+    },
+    {
+      "id": "C12PHY-07-076",
+      "q": "कोणीय आवृत्ति ω = 100 rad/s पर 0.2 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.2 H inductor at ω = 100 rad/s is:",
+      "options": [
+        "20.0 Ω",
+        "40.0 Ω",
+        "30.0 Ω",
+        "10.0 Ω"
+      ],
+      "answer": 0,
+      "explanation": "X_L = ωL = 100×0.2 = 20.0 Ω। / X_L = 20.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-077",
+      "q": "कोणीय आवृत्ति ω = 200 rad/s पर 0.5 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.5 H inductor at ω = 200 rad/s is:",
+      "options": [
+        "50.0 Ω",
+        "110.0 Ω",
+        "100.0 Ω",
+        "200.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "X_L = ωL = 200×0.5 = 100.0 Ω। / X_L = 100.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-078",
+      "q": "कोणीय आवृत्ति ω = 50 rad/s पर 0.4 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.4 H inductor at ω = 50 rad/s is:",
+      "options": [
+        "40.0 Ω",
+        "30.0 Ω",
+        "10.0 Ω",
+        "20.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "X_L = ωL = 50×0.4 = 20.0 Ω। / X_L = 20.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-079",
+      "q": "कोणीय आवृत्ति ω = 100 rad/s पर 0.8 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.8 H inductor at ω = 100 rad/s is:",
+      "options": [
+        "160.0 Ω",
+        "90.0 Ω",
+        "80.0 Ω",
+        "40.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "X_L = ωL = 100×0.8 = 80.0 Ω। / X_L = 80.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-080",
+      "q": "कोणीय आवृत्ति ω = 300 rad/s पर 0.1 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.1 H inductor at ω = 300 rad/s is:",
+      "options": [
+        "30.0 Ω",
+        "15.0 Ω",
+        "40.0 Ω",
+        "60.0 Ω"
+      ],
+      "answer": 0,
+      "explanation": "X_L = ωL = 300×0.1 = 30.0 Ω। / X_L = 30.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-081",
+      "q": "कोणीय आवृत्ति ω = 400 rad/s पर 0.25 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.25 H inductor at ω = 400 rad/s is:",
+      "options": [
+        "110.0 Ω",
+        "100.0 Ω",
+        "50.0 Ω",
+        "200.0 Ω"
+      ],
+      "answer": 1,
+      "explanation": "X_L = ωL = 400×0.25 = 100.0 Ω। / X_L = 100.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-082",
+      "q": "कोणीय आवृत्ति ω = 500 rad/s पर 0.2 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.2 H inductor at ω = 500 rad/s is:",
+      "options": [
+        "50.0 Ω",
+        "200.0 Ω",
+        "110.0 Ω",
+        "100.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "X_L = ωL = 500×0.2 = 100.0 Ω। / X_L = 100.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-083",
+      "q": "कोणीय आवृत्ति ω = 100 rad/s पर 1.0 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 1.0 H inductor at ω = 100 rad/s is:",
+      "options": [
+        "100.0 Ω",
+        "200.0 Ω",
+        "110.0 Ω",
+        "50.0 Ω"
+      ],
+      "answer": 0,
+      "explanation": "X_L = ωL = 100×1.0 = 100.0 Ω। / X_L = 100.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-084",
+      "q": "कोणीय आवृत्ति ω = 200 rad/s पर 0.3 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.3 H inductor at ω = 200 rad/s is:",
+      "options": [
+        "120.0 Ω",
+        "70.0 Ω",
+        "60.0 Ω",
+        "30.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "X_L = ωL = 200×0.3 = 60.0 Ω। / X_L = 60.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-085",
+      "q": "कोणीय आवृत्ति ω = 150 rad/s पर 0.4 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.4 H inductor at ω = 150 rad/s is:",
+      "options": [
+        "30.0 Ω",
+        "120.0 Ω",
+        "70.0 Ω",
+        "60.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "X_L = ωL = 150×0.4 = 60.0 Ω। / X_L = 60.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-086",
+      "q": "कोणीय आवृत्ति ω = 250 rad/s पर 0.2 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.2 H inductor at ω = 250 rad/s is:",
+      "options": [
+        "50.0 Ω",
+        "60.0 Ω",
+        "100.0 Ω",
+        "25.0 Ω"
+      ],
+      "answer": 0,
+      "explanation": "X_L = ωL = 250×0.2 = 50.0 Ω। / X_L = 50.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-087",
+      "q": "कोणीय आवृत्ति ω = 1000 rad/s पर 0.05 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.05 H inductor at ω = 1000 rad/s is:",
+      "options": [
+        "50.0 Ω",
+        "60.0 Ω",
+        "25.0 Ω",
+        "100.0 Ω"
+      ],
+      "answer": 0,
+      "explanation": "X_L = ωL = 1000×0.05 = 50.0 Ω। / X_L = 50.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-088",
+      "q": "कोणीय आवृत्ति ω = 50 rad/s पर 1.2 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 1.2 H inductor at ω = 50 rad/s is:",
+      "options": [
+        "30.0 Ω",
+        "120.0 Ω",
+        "60.0 Ω",
+        "70.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "X_L = ωL = 50×1.2 = 60.0 Ω। / X_L = 60.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-089",
+      "q": "कोणीय आवृत्ति ω = 300 rad/s पर 0.2 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.2 H inductor at ω = 300 rad/s is:",
+      "options": [
+        "60.0 Ω",
+        "120.0 Ω",
+        "70.0 Ω",
+        "30.0 Ω"
+      ],
+      "answer": 0,
+      "explanation": "X_L = ωL = 300×0.2 = 60.0 Ω। / X_L = 60.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-090",
+      "q": "कोणीय आवृत्ति ω = 400 rad/s पर 0.1 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.1 H inductor at ω = 400 rad/s is:",
+      "options": [
+        "20.0 Ω",
+        "40.0 Ω",
+        "50.0 Ω",
+        "80.0 Ω"
+      ],
+      "answer": 1,
+      "explanation": "X_L = ωL = 400×0.1 = 40.0 Ω। / X_L = 40.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-091",
+      "q": "कोणीय आवृत्ति ω = 100 rad/s पर 0.35 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.35 H inductor at ω = 100 rad/s is:",
+      "options": [
+        "45.0 Ω",
+        "70.0 Ω",
+        "17.5 Ω",
+        "35.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "X_L = ωL = 100×0.35 = 35.0 Ω। / X_L = 35.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-092",
+      "q": "कोणीय आवृत्ति ω = 200 rad/s पर 0.15 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.15 H inductor at ω = 200 rad/s is:",
+      "options": [
+        "40.0 Ω",
+        "15.0 Ω",
+        "30.0 Ω",
+        "60.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "X_L = ωL = 200×0.15 = 30.0 Ω। / X_L = 30.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-093",
+      "q": "कोणीय आवृत्ति ω = 600 rad/s पर 0.1 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.1 H inductor at ω = 600 rad/s is:",
+      "options": [
+        "120.0 Ω",
+        "30.0 Ω",
+        "60.0 Ω",
+        "70.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "X_L = ωL = 600×0.1 = 60.0 Ω। / X_L = 60.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-094",
+      "q": "कोणीय आवृत्ति ω = 500 rad/s पर 0.08 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.08 H inductor at ω = 500 rad/s is:",
+      "options": [
+        "80.0 Ω",
+        "40.0 Ω",
+        "50.0 Ω",
+        "20.0 Ω"
+      ],
+      "answer": 1,
+      "explanation": "X_L = ωL = 500×0.08 = 40.0 Ω। / X_L = 40.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-095",
+      "q": "कोणीय आवृत्ति ω = 120 rad/s पर 0.5 H प्रेरक का प्रेरकीय प्रतिघात (X_L) होगा: / Inductive reactance X_L of a 0.5 H inductor at ω = 120 rad/s is:",
+      "options": [
+        "70.0 Ω",
+        "30.0 Ω",
+        "120.0 Ω",
+        "60.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "X_L = ωL = 120×0.5 = 60.0 Ω। / X_L = 60.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-096",
+      "q": "श्रेणी LCR परिपथ में R = 6 Ω, X_L = 12 Ω, X_C = 4 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=6 Ω, X_L=12 Ω, X_C=4 Ω is:",
+      "options": [
+        "10.0 Ω",
+        "22 Ω",
+        "15.0 Ω",
+        "8 Ω"
+      ],
+      "answer": 0,
+      "explanation": "Z = √(6² + (12-4)²) = 10.0 Ω। / Z = 10.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-097",
+      "q": "श्रेणी LCR परिपथ में R = 3 Ω, X_L = 10 Ω, X_C = 6 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=3 Ω, X_L=10 Ω, X_C=6 Ω is:",
+      "options": [
+        "19 Ω",
+        "5.0 Ω",
+        "10.0 Ω",
+        "4 Ω"
+      ],
+      "answer": 1,
+      "explanation": "Z = √(3² + (10-6)²) = 5.0 Ω। / Z = 5.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-098",
+      "q": "श्रेणी LCR परिपथ में R = 8 Ω, X_L = 12 Ω, X_C = 6 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=8 Ω, X_L=12 Ω, X_C=6 Ω is:",
+      "options": [
+        "6 Ω",
+        "10.0 Ω",
+        "15.0 Ω",
+        "26 Ω"
+      ],
+      "answer": 1,
+      "explanation": "Z = √(8² + (12-6)²) = 10.0 Ω। / Z = 10.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-099",
+      "q": "श्रेणी LCR परिपथ में R = 12 Ω, X_L = 20 Ω, X_C = 15 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=12 Ω, X_L=20 Ω, X_C=15 Ω is:",
+      "options": [
+        "5 Ω",
+        "47 Ω",
+        "13.0 Ω",
+        "18.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "Z = √(12² + (20-15)²) = 13.0 Ω। / Z = 13.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-100",
+      "q": "श्रेणी LCR परिपथ में R = 5 Ω, X_L = 16 Ω, X_C = 4 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=5 Ω, X_L=16 Ω, X_C=4 Ω is:",
+      "options": [
+        "12 Ω",
+        "18.0 Ω",
+        "25 Ω",
+        "13.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "Z = √(5² + (16-4)²) = 13.0 Ω। / Z = 13.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-101",
+      "q": "श्रेणी LCR परिपथ में R = 9 Ω, X_L = 15 Ω, X_C = 3 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=9 Ω, X_L=15 Ω, X_C=3 Ω is:",
+      "options": [
+        "15.0 Ω",
+        "20.0 Ω",
+        "27 Ω",
+        "12 Ω"
+      ],
+      "answer": 0,
+      "explanation": "Z = √(9² + (15-3)²) = 15.0 Ω। / Z = 15.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-102",
+      "q": "श्रेणी LCR परिपथ में R = 15 Ω, X_L = 25 Ω, X_C = 5 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=15 Ω, X_L=25 Ω, X_C=5 Ω is:",
+      "options": [
+        "45 Ω",
+        "20 Ω",
+        "25.0 Ω",
+        "30.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "Z = √(15² + (25-5)²) = 25.0 Ω। / Z = 25.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-103",
+      "q": "श्रेणी LCR परिपथ में R = 20 Ω, X_L = 35 Ω, X_C = 20 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=20 Ω, X_L=35 Ω, X_C=20 Ω is:",
+      "options": [
+        "30.0 Ω",
+        "15 Ω",
+        "25.0 Ω",
+        "75 Ω"
+      ],
+      "answer": 2,
+      "explanation": "Z = √(20² + (35-20)²) = 25.0 Ω। / Z = 25.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-104",
+      "q": "श्रेणी LCR परिपथ में R = 4 Ω, X_L = 8 Ω, X_C = 5 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=4 Ω, X_L=8 Ω, X_C=5 Ω is:",
+      "options": [
+        "3 Ω",
+        "5.0 Ω",
+        "10.0 Ω",
+        "17 Ω"
+      ],
+      "answer": 1,
+      "explanation": "Z = √(4² + (8-5)²) = 5.0 Ω। / Z = 5.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-105",
+      "q": "श्रेणी LCR परिपथ में R = 10 Ω, X_L = 34 Ω, X_C = 10 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=10 Ω, X_L=34 Ω, X_C=10 Ω is:",
+      "options": [
+        "54 Ω",
+        "31.0 Ω",
+        "24 Ω",
+        "26.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "Z = √(10² + (34-10)²) = 26.0 Ω। / Z = 26.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-106",
+      "q": "श्रेणी LCR परिपथ में R = 6 Ω, X_L = 15 Ω, X_C = 7 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=6 Ω, X_L=15 Ω, X_C=7 Ω is:",
+      "options": [
+        "28 Ω",
+        "10.0 Ω",
+        "15.0 Ω",
+        "8 Ω"
+      ],
+      "answer": 1,
+      "explanation": "Z = √(6² + (15-7)²) = 10.0 Ω। / Z = 10.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-107",
+      "q": "श्रेणी LCR परिपथ में R = 12 Ω, X_L = 24 Ω, X_C = 19 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=12 Ω, X_L=24 Ω, X_C=19 Ω is:",
+      "options": [
+        "18.0 Ω",
+        "13.0 Ω",
+        "5 Ω",
+        "55 Ω"
+      ],
+      "answer": 1,
+      "explanation": "Z = √(12² + (24-19)²) = 13.0 Ω। / Z = 13.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-108",
+      "q": "श्रेणी LCR परिपथ में R = 8 Ω, X_L = 21 Ω, X_C = 15 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=8 Ω, X_L=21 Ω, X_C=15 Ω is:",
+      "options": [
+        "44 Ω",
+        "15.0 Ω",
+        "10.0 Ω",
+        "6 Ω"
+      ],
+      "answer": 2,
+      "explanation": "Z = √(8² + (21-15)²) = 10.0 Ω। / Z = 10.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-109",
+      "q": "श्रेणी LCR परिपथ में R = 16 Ω, X_L = 20 Ω, X_C = 8 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=16 Ω, X_L=20 Ω, X_C=8 Ω is:",
+      "options": [
+        "44 Ω",
+        "12 Ω",
+        "25.0 Ω",
+        "20.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "Z = √(16² + (20-8)²) = 20.0 Ω। / Z = 20.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-110",
+      "q": "श्रेणी LCR परिपथ में R = 24 Ω, X_L = 30 Ω, X_C = 23 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=24 Ω, X_L=30 Ω, X_C=23 Ω is:",
+      "options": [
+        "7 Ω",
+        "77 Ω",
+        "30.0 Ω",
+        "25.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "Z = √(24² + (30-23)²) = 25.0 Ω। / Z = 25.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-111",
+      "q": "श्रेणी LCR परिपथ में R = 30 Ω, X_L = 70 Ω, X_C = 30 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=30 Ω, X_L=70 Ω, X_C=30 Ω is:",
+      "options": [
+        "40 Ω",
+        "50.0 Ω",
+        "130 Ω",
+        "55.0 Ω"
+      ],
+      "answer": 1,
+      "explanation": "Z = √(30² + (70-30)²) = 50.0 Ω। / Z = 50.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-112",
+      "q": "श्रेणी LCR परिपथ में R = 40 Ω, X_L = 60 Ω, X_C = 30 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=40 Ω, X_L=60 Ω, X_C=30 Ω is:",
+      "options": [
+        "30 Ω",
+        "130 Ω",
+        "55.0 Ω",
+        "50.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "Z = √(40² + (60-30)²) = 50.0 Ω। / Z = 50.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-113",
+      "q": "श्रेणी LCR परिपथ में R = 15 Ω, X_L = 30 Ω, X_C = 22 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=15 Ω, X_L=30 Ω, X_C=22 Ω is:",
+      "options": [
+        "67 Ω",
+        "22.0 Ω",
+        "17.0 Ω",
+        "8 Ω"
+      ],
+      "answer": 2,
+      "explanation": "Z = √(15² + (30-22)²) = 17.0 Ω। / Z = 17.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-114",
+      "q": "श्रेणी LCR परिपथ में R = 20 Ω, X_L = 41 Ω, X_C = 20 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=20 Ω, X_L=41 Ω, X_C=20 Ω is:",
+      "options": [
+        "34.0 Ω",
+        "21 Ω",
+        "81 Ω",
+        "29.0 Ω"
+      ],
+      "answer": 3,
+      "explanation": "Z = √(20² + (41-20)²) = 29.0 Ω। / Z = 29.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-115",
+      "q": "श्रेणी LCR परिपथ में R = 7 Ω, X_L = 30 Ω, X_C = 6 Ω हैं। प्रतिबाधा Z होगी: / Impedance Z of a series LCR circuit with R=7 Ω, X_L=30 Ω, X_C=6 Ω is:",
+      "options": [
+        "43 Ω",
+        "24 Ω",
+        "25.0 Ω",
+        "30.0 Ω"
+      ],
+      "answer": 2,
+      "explanation": "Z = √(7² + (30-6)²) = 25.0 Ω। / Z = 25.0 Ω."
+    },
+    {
+      "id": "C12PHY-07-116",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 100, N_s = 200 और V_p = 110 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=100, N_s=200, V_p=110 V gives V_s:",
+      "options": [
+        "110.0 V",
+        "440.0 V",
+        "220.0 V",
+        "55.0 V"
+      ],
+      "answer": 2,
+      "explanation": "V_s = 110 × (200/100) = 220.0 V। / V_s = 220.0 V."
+    },
+    {
+      "id": "C12PHY-07-117",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 100, N_s = 300 और V_p = 100 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=100, N_s=300, V_p=100 V gives V_s:",
+      "options": [
+        "100 V",
+        "600.0 V",
+        "150.0 V",
+        "300.0 V"
+      ],
+      "answer": 3,
+      "explanation": "V_s = 100 × (300/100) = 300.0 V। / V_s = 300.0 V."
+    },
+    {
+      "id": "C12PHY-07-118",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 200, N_s = 50 और V_p = 220 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=200, N_s=50, V_p=220 V gives V_s:",
+      "options": [
+        "110.0 V",
+        "27.5 V",
+        "55.0 V",
+        "220 V"
+      ],
+      "answer": 2,
+      "explanation": "V_s = 220 × (50/200) = 55.0 V। / V_s = 55.0 V."
+    },
+    {
+      "id": "C12PHY-07-119",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 500, N_s = 100 और V_p = 200 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=500, N_s=100, V_p=200 V gives V_s:",
+      "options": [
+        "80.0 V",
+        "20.0 V",
+        "40.0 V",
+        "200 V"
+      ],
+      "answer": 2,
+      "explanation": "V_s = 200 × (100/500) = 40.0 V। / V_s = 40.0 V."
+    },
+    {
+      "id": "C12PHY-07-120",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 100, N_s = 400 और V_p = 50 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=100, N_s=400, V_p=50 V gives V_s:",
+      "options": [
+        "400.0 V",
+        "200.0 V",
+        "50 V",
+        "100.0 V"
+      ],
+      "answer": 1,
+      "explanation": "V_s = 50 × (400/100) = 200.0 V। / V_s = 200.0 V."
+    },
+    {
+      "id": "C12PHY-07-121",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 400, N_s = 100 और V_p = 440 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=400, N_s=100, V_p=440 V gives V_s:",
+      "options": [
+        "220.0 V",
+        "440 V",
+        "55.0 V",
+        "110.0 V"
+      ],
+      "answer": 3,
+      "explanation": "V_s = 440 × (100/400) = 110.0 V। / V_s = 110.0 V."
+    },
+    {
+      "id": "C12PHY-07-122",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 50, N_s = 250 और V_p = 20 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=50, N_s=250, V_p=20 V gives V_s:",
+      "options": [
+        "50.0 V",
+        "20 V",
+        "200.0 V",
+        "100.0 V"
+      ],
+      "answer": 3,
+      "explanation": "V_s = 20 × (250/50) = 100.0 V। / V_s = 100.0 V."
+    },
+    {
+      "id": "C12PHY-07-123",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 200, N_s = 600 और V_p = 120 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=200, N_s=600, V_p=120 V gives V_s:",
+      "options": [
+        "720.0 V",
+        "120 V",
+        "360.0 V",
+        "180.0 V"
+      ],
+      "answer": 2,
+      "explanation": "V_s = 120 × (600/200) = 360.0 V। / V_s = 360.0 V."
+    },
+    {
+      "id": "C12PHY-07-124",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 300, N_s = 150 और V_p = 220 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=300, N_s=150, V_p=220 V gives V_s:",
+      "options": [
+        "110.0 V",
+        "440.0 V",
+        "220.0 V",
+        "55.0 V"
+      ],
+      "answer": 0,
+      "explanation": "V_s = 220 × (150/300) = 110.0 V। / V_s = 110.0 V."
+    },
+    {
+      "id": "C12PHY-07-125",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 1000, N_s = 200 और V_p = 250 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=1000, N_s=200, V_p=250 V gives V_s:",
+      "options": [
+        "100.0 V",
+        "50.0 V",
+        "25.0 V",
+        "250 V"
+      ],
+      "answer": 1,
+      "explanation": "V_s = 250 × (200/1000) = 50.0 V। / V_s = 50.0 V."
+    },
+    {
+      "id": "C12PHY-07-126",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 200, N_s = 1000 और V_p = 12 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=200, N_s=1000, V_p=12 V gives V_s:",
+      "options": [
+        "12 V",
+        "30.0 V",
+        "60.0 V",
+        "120.0 V"
+      ],
+      "answer": 2,
+      "explanation": "V_s = 12 × (1000/200) = 60.0 V। / V_s = 60.0 V."
+    },
+    {
+      "id": "C12PHY-07-127",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 400, N_s = 800 और V_p = 110 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=400, N_s=800, V_p=110 V gives V_s:",
+      "options": [
+        "440.0 V",
+        "220.0 V",
+        "110.0 V",
+        "55.0 V"
+      ],
+      "answer": 1,
+      "explanation": "V_s = 110 × (800/400) = 220.0 V। / V_s = 220.0 V."
+    },
+    {
+      "id": "C12PHY-07-128",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 150, N_s = 450 और V_p = 60 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=150, N_s=450, V_p=60 V gives V_s:",
+      "options": [
+        "90.0 V",
+        "360.0 V",
+        "60 V",
+        "180.0 V"
+      ],
+      "answer": 3,
+      "explanation": "V_s = 60 × (450/150) = 180.0 V। / V_s = 180.0 V."
+    },
+    {
+      "id": "C12PHY-07-129",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 600, N_s = 200 और V_p = 300 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=600, N_s=200, V_p=300 V gives V_s:",
+      "options": [
+        "50.0 V",
+        "200.0 V",
+        "300 V",
+        "100.0 V"
+      ],
+      "answer": 3,
+      "explanation": "V_s = 300 × (200/600) = 100.0 V। / V_s = 100.0 V."
+    },
+    {
+      "id": "C12PHY-07-130",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 100, N_s = 1000 और V_p = 24 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=100, N_s=1000, V_p=24 V gives V_s:",
+      "options": [
+        "24 V",
+        "480.0 V",
+        "240.0 V",
+        "120.0 V"
+      ],
+      "answer": 2,
+      "explanation": "V_s = 24 × (1000/100) = 240.0 V। / V_s = 240.0 V."
+    },
+    {
+      "id": "C12PHY-07-131",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 800, N_s = 200 और V_p = 400 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=800, N_s=200, V_p=400 V gives V_s:",
+      "options": [
+        "400 V",
+        "100.0 V",
+        "200.0 V",
+        "50.0 V"
+      ],
+      "answer": 1,
+      "explanation": "V_s = 400 × (200/800) = 100.0 V। / V_s = 100.0 V."
+    },
+    {
+      "id": "C12PHY-07-132",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 250, N_s = 500 और V_p = 100 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=250, N_s=500, V_p=100 V gives V_s:",
+      "options": [
+        "100.0 V",
+        "200.0 V",
+        "50.0 V",
+        "400.0 V"
+      ],
+      "answer": 1,
+      "explanation": "V_s = 100 × (500/250) = 200.0 V। / V_s = 200.0 V."
+    },
+    {
+      "id": "C12PHY-07-133",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 500, N_s = 250 और V_p = 220 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=500, N_s=250, V_p=220 V gives V_s:",
+      "options": [
+        "55.0 V",
+        "440.0 V",
+        "110.0 V",
+        "220.0 V"
+      ],
+      "answer": 2,
+      "explanation": "V_s = 220 × (250/500) = 110.0 V। / V_s = 110.0 V."
+    },
+    {
+      "id": "C12PHY-07-134",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 120, N_s = 360 और V_p = 50 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=120, N_s=360, V_p=50 V gives V_s:",
+      "options": [
+        "300.0 V",
+        "50 V",
+        "75.0 V",
+        "150.0 V"
+      ],
+      "answer": 3,
+      "explanation": "V_s = 50 × (360/120) = 150.0 V। / V_s = 150.0 V."
+    },
+    {
+      "id": "C12PHY-07-135",
+      "q": "आदर्श ट्रांसफार्मर में N_p = 300, N_s = 600 और V_p = 110 V AC है। द्वितीयक वोल्टेज V_s होगा: / Ideal transformer with N_p=300, N_s=600, V_p=110 V gives V_s:",
+      "options": [
+        "110.0 V",
+        "55.0 V",
+        "440.0 V",
+        "220.0 V"
+      ],
+      "answer": 3,
+      "explanation": "V_s = 110 × (600/300) = 220.0 V। / V_s = 220.0 V."
+    },
+    {
+      "id": "C12PHY-07-136",
+      "q": "100 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 100 V RMS AC source is approximately:",
+      "options": [
+        "141.4 V",
+        "70.7 V",
+        "200 V",
+        "100 V"
+      ],
+      "answer": 0,
+      "explanation": "V₀ = √2 × 100 ≈ 141.4 V। / V₀ ≈ 141.4 V."
+    },
+    {
+      "id": "C12PHY-07-137",
+      "q": "110 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 110 V RMS AC source is approximately:",
+      "options": [
+        "77.8 V",
+        "155.6 V",
+        "110 V",
+        "220 V"
+      ],
+      "answer": 1,
+      "explanation": "V₀ = √2 × 110 ≈ 155.6 V। / V₀ ≈ 155.6 V."
+    },
+    {
+      "id": "C12PHY-07-138",
+      "q": "120 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 120 V RMS AC source is approximately:",
+      "options": [
+        "84.9 V",
+        "169.7 V",
+        "120 V",
+        "240 V"
+      ],
+      "answer": 1,
+      "explanation": "V₀ = √2 × 120 ≈ 169.7 V। / V₀ ≈ 169.7 V."
+    },
+    {
+      "id": "C12PHY-07-139",
+      "q": "150 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 150 V RMS AC source is approximately:",
+      "options": [
+        "150 V",
+        "212.1 V",
+        "300 V",
+        "106.1 V"
+      ],
+      "answer": 1,
+      "explanation": "V₀ = √2 × 150 ≈ 212.1 V। / V₀ ≈ 212.1 V."
+    },
+    {
+      "id": "C12PHY-07-140",
+      "q": "200 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 200 V RMS AC source is approximately:",
+      "options": [
+        "282.8 V",
+        "400 V",
+        "141.4 V",
+        "200 V"
+      ],
+      "answer": 0,
+      "explanation": "V₀ = √2 × 200 ≈ 282.8 V। / V₀ ≈ 282.8 V."
+    },
+    {
+      "id": "C12PHY-07-141",
+      "q": "230 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 230 V RMS AC source is approximately:",
+      "options": [
+        "325.3 V",
+        "230 V",
+        "162.7 V",
+        "460 V"
+      ],
+      "answer": 0,
+      "explanation": "V₀ = √2 × 230 ≈ 325.3 V। / V₀ ≈ 325.3 V."
+    },
+    {
+      "id": "C12PHY-07-142",
+      "q": "240 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 240 V RMS AC source is approximately:",
+      "options": [
+        "169.7 V",
+        "480 V",
+        "240 V",
+        "339.4 V"
+      ],
+      "answer": 3,
+      "explanation": "V₀ = √2 × 240 ≈ 339.4 V। / V₀ ≈ 339.4 V."
+    },
+    {
+      "id": "C12PHY-07-143",
+      "q": "50 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 50 V RMS AC source is approximately:",
+      "options": [
+        "35.4 V",
+        "70.7 V",
+        "50 V",
+        "100 V"
+      ],
+      "answer": 1,
+      "explanation": "V₀ = √2 × 50 ≈ 70.7 V। / V₀ ≈ 70.7 V."
+    },
+    {
+      "id": "C12PHY-07-144",
+      "q": "60 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 60 V RMS AC source is approximately:",
+      "options": [
+        "60 V",
+        "42.4 V",
+        "120 V",
+        "84.9 V"
+      ],
+      "answer": 3,
+      "explanation": "V₀ = √2 × 60 ≈ 84.9 V। / V₀ ≈ 84.9 V."
+    },
+    {
+      "id": "C12PHY-07-145",
+      "q": "80 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 80 V RMS AC source is approximately:",
+      "options": [
+        "56.6 V",
+        "160 V",
+        "80 V",
+        "113.1 V"
+      ],
+      "answer": 3,
+      "explanation": "V₀ = √2 × 80 ≈ 113.1 V। / V₀ ≈ 113.1 V."
+    },
+    {
+      "id": "C12PHY-07-146",
+      "q": "90 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 90 V RMS AC source is approximately:",
+      "options": [
+        "127.3 V",
+        "180 V",
+        "63.6 V",
+        "90 V"
+      ],
+      "answer": 0,
+      "explanation": "V₀ = √2 × 90 ≈ 127.3 V। / V₀ ≈ 127.3 V."
+    },
+    {
+      "id": "C12PHY-07-147",
+      "q": "140 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 140 V RMS AC source is approximately:",
+      "options": [
+        "140 V",
+        "99.0 V",
+        "198.0 V",
+        "280 V"
+      ],
+      "answer": 2,
+      "explanation": "V₀ = √2 × 140 ≈ 198.0 V। / V₀ ≈ 198.0 V."
+    },
+    {
+      "id": "C12PHY-07-148",
+      "q": "180 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 180 V RMS AC source is approximately:",
+      "options": [
+        "360 V",
+        "180 V",
+        "127.3 V",
+        "254.6 V"
+      ],
+      "answer": 3,
+      "explanation": "V₀ = √2 × 180 ≈ 254.6 V। / V₀ ≈ 254.6 V."
+    },
+    {
+      "id": "C12PHY-07-149",
+      "q": "250 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 250 V RMS AC source is approximately:",
+      "options": [
+        "250 V",
+        "353.6 V",
+        "500 V",
+        "176.8 V"
+      ],
+      "answer": 1,
+      "explanation": "V₀ = √2 × 250 ≈ 353.6 V। / V₀ ≈ 353.6 V."
+    },
+    {
+      "id": "C12PHY-07-150",
+      "q": "300 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 300 V RMS AC source is approximately:",
+      "options": [
+        "212.2 V",
+        "424.3 V",
+        "600 V",
+        "300 V"
+      ],
+      "answer": 1,
+      "explanation": "V₀ = √2 × 300 ≈ 424.3 V। / V₀ ≈ 424.3 V."
+    },
+    {
+      "id": "C12PHY-07-151",
+      "q": "40 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 40 V RMS AC source is approximately:",
+      "options": [
+        "40 V",
+        "28.3 V",
+        "56.6 V",
+        "80 V"
+      ],
+      "answer": 2,
+      "explanation": "V₀ = √2 × 40 ≈ 56.6 V। / V₀ ≈ 56.6 V."
+    },
+    {
+      "id": "C12PHY-07-152",
+      "q": "30 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 30 V RMS AC source is approximately:",
+      "options": [
+        "30 V",
+        "21.2 V",
+        "60 V",
+        "42.4 V"
+      ],
+      "answer": 3,
+      "explanation": "V₀ = √2 × 30 ≈ 42.4 V। / V₀ ≈ 42.4 V."
+    },
+    {
+      "id": "C12PHY-07-153",
+      "q": "10 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 10 V RMS AC source is approximately:",
+      "options": [
+        "20 V",
+        "10 V",
+        "14.1 V",
+        "7.1 V"
+      ],
+      "answer": 2,
+      "explanation": "V₀ = √2 × 10 ≈ 14.1 V। / V₀ ≈ 14.1 V."
+    },
+    {
+      "id": "C12PHY-07-154",
+      "q": "20 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 20 V RMS AC source is approximately:",
+      "options": [
+        "14.1 V",
+        "40 V",
+        "20 V",
+        "28.3 V"
+      ],
+      "answer": 3,
+      "explanation": "V₀ = √2 × 20 ≈ 28.3 V। / V₀ ≈ 28.3 V."
+    },
+    {
+      "id": "C12PHY-07-155",
+      "q": "70 V RMS AC वोल्टता का शिखर मान (V₀) लगभग होगा: / Peak voltage of a 70 V RMS AC source is approximately:",
+      "options": [
+        "140 V",
+        "49.5 V",
+        "99.0 V",
+        "70 V"
+      ],
+      "answer": 2,
+      "explanation": "V₀ = √2 × 70 ≈ 99.0 V। / V₀ ≈ 99.0 V."
+    }
+  ]
+}

@@ -1,0 +1,1903 @@
+{
+  "chapter": 5,
+  "chapterName": "चुम्बकत्व एवं द्रव्य / Magnetism and Matter",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-05-001",
+      "q": "चुम्बकीय द्विध्रुव आघूर्ण (M) का SI मात्रक क्या है? / What is the SI unit of magnetic dipole moment (M)?",
+      "options": [
+        "Wb/m²",
+        "T·m",
+        "A m² या J/T / A m² or J/T",
+        "A/m"
+      ],
+      "answer": 2,
+      "explanation": "M = m × 2l से A·m² और τ = MB sinθ से J/T दोनों SI मात्रक हैं। / Both A m² and J/T are SI units of magnetic moment."
+    },
+    {
+      "id": "C12PHY-05-002",
+      "q": "चुम्बकीय ध्रुव सामर्थ्य (pole strength m) का SI मात्रक क्या है? / What is the SI unit of magnetic pole strength?",
+      "options": [
+        "A/m",
+        "Wb",
+        "T/m",
+        "A m (एम्पियर-मीटर)"
+      ],
+      "answer": 3,
+      "explanation": "M = m × 2l से m = M/(2l) का मात्रक A·m है। / Unit of pole strength is A m."
+    },
+    {
+      "id": "C12PHY-05-003",
+      "q": "चुम्बकत्व के लिए गॉस का नियम (Gauss's law in magnetism) क्या है? / What is Gauss's law for magnetism?",
+      "options": [
+        "∮ B⃗ · dA⃗ = μ₀ m",
+        "∮ B⃗ · dA⃗ = q / ε₀",
+        "∮ B⃗ · dA⃗ = μ₀ I",
+        "∮ B⃗ · dA⃗ = 0"
+      ],
+      "answer": 3,
+      "explanation": "विलगित चुम्बकीय एकध्रुव का अस्तित्व नहीं होता, अतः किसी बंद पृष्ठ से कुल चुम्बकीय फ्लक्स शून्य होता है। / No magnetic monopoles exist, so net magnetic flux through any closed surface is zero."
+    },
+    {
+      "id": "C12PHY-05-004",
+      "q": "एक छड़ चुम्बक (द्विध्रुव आघूर्ण M) के कारण अक्षीय स्थिति में दूरी r पर चुम्बकीय क्षेत्र होता है: / Magnetic field on the axial line at distance r from a short bar magnet of moment M is:",
+      "options": [
+        "B = (μ₀ / 4π) (2M / r²)",
+        "B = (μ₀ / 4π) (M / r²)",
+        "B = (μ₀ / 4π) (2M / r³)",
+        "B = (μ₀ / 4π) (M / r³)"
+      ],
+      "answer": 2,
+      "explanation": "अक्षीय स्थिति में B_axial = (μ₀/4π)(2M/r³)। / Axial field of a short magnetic dipole is 2μ₀M/(4πr³)."
+    },
+    {
+      "id": "C12PHY-05-005",
+      "q": "एक छोटे छड़ चुम्बक की निरक्षीय रेखा पर दूरी r पर चुम्बकीय क्षेत्र होता है: / Magnetic field on the equatorial line at distance r from a short bar magnet is:",
+      "options": [
+        "B = (μ₀ / 4π) (2M / r³)",
+        "B = (μ₀ / 4π) (M / r³)",
+        "शून्य / Zero",
+        "B = (μ₀ / 4π) (M / r²)"
+      ],
+      "answer": 1,
+      "explanation": "निरक्षीय स्थिति में B_eq = (μ₀/4π)(M/r³)। / Equatorial field is half the axial field."
+    },
+    {
+      "id": "C12PHY-05-006",
+      "q": "समान दूरी r पर छोटे छड़ चुम्बक के अक्षीय व निरक्षीय चुम्बकीय क्षेत्रों का अनुपात है: / Ratio of axial to equatorial magnetic field of a short bar magnet at the same distance is:",
+      "options": [
+        "1 : 2",
+        "1 : 1",
+        "2 : 1",
+        "4 : 1"
+      ],
+      "answer": 2,
+      "explanation": "B_axial = 2 B_eq। / Ratio is 2 : 1."
+    },
+    {
+      "id": "C12PHY-05-007",
+      "q": "एकसमान चुम्बकीय क्षेत्र B⃗ में रखे छड़ चुम्बक (M⃗) पर लगने वाला बल-आघूर्ण है: / Torque on a bar magnet of moment M⃗ in a uniform magnetic field B⃗ is:",
+      "options": [
+        "τ = M⃗ · B⃗",
+        "τ⃗ = M⃗ × B⃗",
+        "τ⃗ = B⃗ × M⃗",
+        "τ = MB cosθ"
+      ],
+      "answer": 1,
+      "explanation": "परिमाण τ = MB sinθ होता है। / Magnitude is τ = MB sinθ."
+    },
+    {
+      "id": "C12PHY-05-008",
+      "q": "चुम्बकीय क्षेत्र B में रखे चुम्बक की स्थितिज ऊर्जा का सूत्र है: / Potential energy of a magnetic dipole M in a uniform magnetic field B is:",
+      "options": [
+        "U = MB cosθ",
+        "U = -M⃗ · B⃗ = -MB cosθ",
+        "U = -MB sinθ",
+        "U = MB sinθ"
+      ],
+      "answer": 1,
+      "explanation": "स्थायी संतुलन θ = 0° पर U = -MB (न्यूनतम)। / Minimum U = -MB at θ = 0°."
+    },
+    {
+      "id": "C12PHY-05-009",
+      "q": "एक छड़ चुम्बक को चुम्बकीय क्षेत्र में θ = 0° से θ = 180° तक घुमाने में किया गया कार्य होगा: / Work done to rotate a bar magnet from θ = 0° to θ = 180° in uniform field B is:",
+      "options": [
+        "-2MB",
+        "0",
+        "2MB",
+        "MB"
+      ],
+      "answer": 2,
+      "explanation": "W = MB(cos0° - cos180°) = 2MB। / W = 2MB."
+    },
+    {
+      "id": "C12PHY-05-010",
+      "q": "एक छड़ चुम्बक को उसकी लंबाई के लंबवत् दो बराबर भागों में काटने पर प्रत्येक भाग का चुम्बकीय आघूर्ण: / Cutting a bar magnet of moment M into two equal halves perpendicular to its length makes each half's moment:",
+      "options": [
+        "M",
+        "M / 4",
+        "2M",
+        "M / 2"
+      ],
+      "answer": 3,
+      "explanation": "ध्रुव सामर्थ्य m वही रहता है, लंबाई l/2 हो जाती है, अतः M' = m(l/2) = M/2। / M' = M/2."
+    },
+    {
+      "id": "C12PHY-05-011",
+      "q": "एक छड़ चुम्बक को उसकी लंबाई के अनुदिश दो बराबर भागों में काटने पर प्रत्येक भाग का चुम्बकीय आघूर्ण: / Cutting a bar magnet of moment M longitudinally into two equal halves makes each half's moment:",
+      "options": [
+        "M / 2",
+        "M / 4",
+        "2M",
+        "M"
+      ],
+      "answer": 0,
+      "explanation": "लंबाई वही रहती है, ध्रुव सामर्थ्य m/2 हो जाता है, अतः M' = M/2। / Pole strength halves, so M' = M/2."
+    },
+    {
+      "id": "C12PHY-05-012",
+      "q": "चुम्बक के अंदर चुम्बकीय क्षेत्र रेखाओं की दिशा होती है: / Direction of magnetic field lines inside a bar magnet is:",
+      "options": [
+        "लंबवत् / Perpendicular",
+        "उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर (N से S) / From North to South pole",
+        "अनियमित / Random",
+        "दक्षिणी ध्रुव से उत्तरी ध्रुव की ओर (S से N) / From South to North pole"
+      ],
+      "answer": 3,
+      "explanation": "बाहर N से S और अंदर S से N की ओर चलकर ये बंद लूप बनाती हैं। / Outside: N to S; inside: S to N."
+    },
+    {
+      "id": "C12PHY-05-013",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] चुम्बकीय याम्योत्तर (magnetic meridian) और भौगोलिक याम्योत्तर के बीच के कोण को क्या कहते हैं? / The angle between the magnetic meridian and geographic meridian at a place is called:",
+      "options": [
+        "क्रांतिक कोण / Critical angle",
+        "ध्रुवण कोण / Polarising angle",
+        "नति कोण / नमन कोण (Dip / Inclination)",
+        "दिक्पात कोण (Declination)"
+      ],
+      "answer": 3,
+      "explanation": "इसे चुम्बकीय दिक्पात (magnetic declination) कहते हैं। / Called magnetic declination. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-014",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के चुम्बकीय क्षेत्र के परिणामी सदिश और क्षैतिज तल के बीच के कोण को कहते हैं: / The angle between Earth's total magnetic field vector and the horizontal plane is called:",
+      "options": [
+        "ब्रूस्टर कोण (Brewster angle)",
+        "दिक्पात कोण (Declination)",
+        "नमन कोण / नति कोण (Angle of dip)",
+        "अपवर्तन कोण"
+      ],
+      "answer": 2,
+      "explanation": "tanδ = B_V / B_H। / Angle of dip δ satisfies tanδ = B_V / B_H. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-015",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के चुम्बकीय ध्रुवों (magnetic poles) पर नमन कोण (dip) का मान कितना होता है? / What is the angle of dip at the Earth's magnetic poles?",
+      "options": [
+        "0°",
+        "45°",
+        "180°",
+        "90°"
+      ],
+      "answer": 3,
+      "explanation": "ध्रुवों पर पृथ्वी का चुम्बकीय क्षेत्र ऊर्ध्वाधर होता है, अतः δ = 90°। / Field is vertical at poles, so δ = 90°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-016",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के चुम्बकीय विषुवत् रेखा (magnetic equator) पर नमन कोण कितना होता है? / What is the angle of dip at the magnetic equator?",
+      "options": [
+        "60°",
+        "45°",
+        "0°",
+        "90°"
+      ],
+      "answer": 2,
+      "explanation": "विषुवत् रेखा पर क्षेत्र पूर्णतः क्षैतिज होता है, अतः δ = 0°। / Field is horizontal at equator, so δ = 0°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-017",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H और B_V बराबर हों, तो नमन कोण δ का मान होगा: / If horizontal and vertical components of Earth's magnetic field are equal at a place, the angle of dip is:",
+      "options": [
+        "30°",
+        "90°",
+        "45°",
+        "0°"
+      ],
+      "answer": 2,
+      "explanation": "tanδ = B_V/B_H = 1 ⇒ δ = 45°। / tanδ = 1 ⇒ δ = 45°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-018",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के कुल चुम्बकीय क्षेत्र B और उसके क्षैतिज व ऊर्ध्वाधर घटकों में सही संबंध है: / Correct relation between Earth's total field B and components B_H, B_V is:",
+      "options": [
+        "B = B_H / B_V",
+        "B = √(B_H² + B_V²)",
+        "B = B_H + B_V",
+        "B² = B_H - B_V"
+      ],
+      "answer": 1,
+      "explanation": "B_H = B cosδ और B_V = B sinδ से B = √(B_H² + B_V²)। / B = √(B_H² + B_V²). [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-019",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक स्थान पर नमन कोण 60° है और क्षैतिज घटक B_H = 0.2 G है। कुल चुम्बकीय क्षेत्र B होगा: / At a place dip angle is 60° and B_H = 0.2 G. Total field B is:",
+      "options": [
+        "0.4 G",
+        "0.346 G",
+        "0.2 G",
+        "0.1 G"
+      ],
+      "answer": 0,
+      "explanation": "B_H = B cos60° = B/2 ⇒ B = 2B_H = 0.4 G। / B = 0.2 / 0.5 = 0.4 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-020",
+      "q": "चुम्बकन तीव्रता (Magnetisation I या M_z) का SI मात्रक क्या है? / What is the SI unit of intensity of magnetisation?",
+      "options": [
+        "A / m",
+        "A · m²",
+        "T",
+        "Wb"
+      ],
+      "answer": 0,
+      "explanation": "प्रति एकांक आयतन चुम्बकीय आघूर्ण: (A·m²)/m³ = A/m। / Magnetic moment per unit volume has unit A/m."
+    },
+    {
+      "id": "C12PHY-05-021",
+      "q": "चुम्बकीय तीव्रता (H) का SI मात्रक है: / The SI unit of magnetic intensity (H) is:",
+      "options": [
+        "A · m",
+        "Wb/m²",
+        "T",
+        "A / m"
+      ],
+      "answer": 3,
+      "explanation": "H = B/μ₀ - M, मात्रक A/m। / SI unit of H is A/m."
+    },
+    {
+      "id": "C12PHY-05-022",
+      "q": "चुम्बकीय प्रवृत्ति (magnetic susceptibility χ) का मात्रक क्या होता है? / What is the SI unit of magnetic susceptibility (χ)?",
+      "options": [
+        "Wb",
+        "T",
+        "विमाहीन / Dimensionless (No unit)",
+        "A/m"
+      ],
+      "answer": 2,
+      "explanation": "χ = M/H; दोनों का मात्रक A/m होने से χ मात्रकहीन और विमाहीन है। / χ is dimensionless."
+    },
+    {
+      "id": "C12PHY-05-023",
+      "q": "आपेक्षिक चुम्बकशीलता (μᵣ) और चुम्बकीय प्रवृत्ति (χ) में सही संबंध है: / Correct relation between relative permeability μᵣ and susceptibility χ is:",
+      "options": [
+        "μᵣ = χ",
+        "χ = 1 + μᵣ",
+        "μᵣ = 1 + χ",
+        "μᵣ = 1 - χ"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀(H + M) = μ₀(1 + χ)H = μ₀μᵣH ⇒ μᵣ = 1 + χ। / μᵣ = 1 + χ."
+    },
+    {
+      "id": "C12PHY-05-024",
+      "q": "B, H और M के बीच सही संबंध है: / Correct relation between B, H and magnetisation M is:",
+      "options": [
+        "B = H / μ₀ + M",
+        "B = μ₀ (H + M)",
+        "H = μ₀ (B + M)",
+        "B = μ₀ (H - M)"
+      ],
+      "answer": 1,
+      "explanation": "निर्वात् और पदार्थ के कुल क्षेत्र का योग B = μ₀(H + M)। / B = μ₀(H + M)."
+    },
+    {
+      "id": "C12PHY-05-025",
+      "q": "प्रतिचुम्बकीय (diamagnetic) पदार्थ के लिए चुम्बकीय प्रवृत्ति χ होती है: / Magnetic susceptibility χ of a diamagnetic material is:",
+      "options": [
+        "अल्प और धनात्मक / Small and positive",
+        "अल्प और ऋणात्मक / Small and negative",
+        "बहुत अधिक और धनात्मक / Very large and positive",
+        "शून्य / Zero"
+      ],
+      "answer": 1,
+      "explanation": "प्रतिचुम्बकीय पदार्थ बाह्य क्षेत्र से दुर्बल रूप से प्रतिकर्षित होते हैं; -1 ≤ χ < 0। / Weakly repelled; small negative χ."
+    },
+    {
+      "id": "C12PHY-05-026",
+      "q": "अनुचुम्बकीय (paramagnetic) पदार्थ के लिए चुम्बकीय प्रवृत्ति χ होती है: / Magnetic susceptibility χ of a paramagnetic material is:",
+      "options": [
+        "अल्प और ऋणात्मक / Small and negative",
+        "बहुत अधिक धनात्मक / Very large positive",
+        "शून्य / Zero",
+        "अल्प और धनात्मक / Small and positive"
+      ],
+      "answer": 3,
+      "explanation": "अनुचुम्बकीय पदार्थ बाह्य क्षेत्र की दिशा में दुर्बल रूप से आकर्षित होते हैं। / Weakly attracted; small positive χ."
+    },
+    {
+      "id": "C12PHY-05-027",
+      "q": "लौहचुम्बकीय (ferromagnetic) पदार्थ के लिए χ और μᵣ कैसे होते हैं? / For a ferromagnetic material, χ and μᵣ are:",
+      "options": [
+        "बहुत अधिक और धनात्मक / Very large and positive",
+        "शून्य / Zero",
+        "अल्प और धनात्मक / Small and positive",
+        "अल्प और ऋणात्मक / Small and negative"
+      ],
+      "answer": 0,
+      "explanation": "लौहचुम्बकीय पदार्थों (लोहा, कोबाल्ट, निकेल) के लिए χ >> 1 और μᵣ >> 1। / Very large positive χ and μᵣ."
+    },
+    {
+      "id": "C12PHY-05-028",
+      "q": "निम्नलिखित में से कौन-सा प्रतिचुम्बकीय (diamagnetic) पदार्थ है? / Which of the following is a diamagnetic material?",
+      "options": [
+        "लोहा (Fe)",
+        "निकेल (Ni)",
+        "बिस्मथ (Bi) / ताँबा (Cu) / Bismuth (Bi)",
+        "एल्युमीनियम (Al)"
+      ],
+      "answer": 2,
+      "explanation": "बिस्मथ, ताँबा, सोना, जल, हीरा आदि प्रतिचुम्बकीय हैं। / Bi, Cu, Au, water are diamagnetic."
+    },
+    {
+      "id": "C12PHY-05-029",
+      "q": "निम्नलिखित में से कौन-सा अनुचुम्बकीय (paramagnetic) पदार्थ है? / Which of the following is a paramagnetic material?",
+      "options": [
+        "ताँबा (Cu)",
+        "एल्युमीनियम (Al) / ऑक्सीजन (O₂)",
+        "कोबाल्ट (Co)",
+        "सोना (Au)"
+      ],
+      "answer": 1,
+      "explanation": "एल्युमीनियम, सोडियम, प्लैटिनम, ऑक्सीजन आदि अनुचुम्बकीय हैं। / Al, Na, Pt, O₂ are paramagnetic."
+    },
+    {
+      "id": "C12PHY-05-030",
+      "q": "निम्नलिखित में से कौन-सा लौहचुम्बकीय (ferromagnetic) पदार्थ है? / Which of the following is a ferromagnetic material?",
+      "options": [
+        "सोना (Au)",
+        "एल्युमीनियम (Al)",
+        "निकेल (Ni) / कोबाल्ट (Co) / लोहा (Fe)",
+        "बिस्मथ (Bi)"
+      ],
+      "answer": 2,
+      "explanation": "Fe, Co, Ni तथा इनके मिश्रधातु लौहचुम्बकीय होते हैं। / Fe, Co, Ni are ferromagnetic."
+    },
+    {
+      "id": "C12PHY-05-031",
+      "q": "अतिचालक (superconductor) किस प्रकार का चुम्बकीय पदार्थ है? / A superconductor behaves as a:",
+      "options": [
+        "लौहचुम्बकीय / Ferromagnet",
+        "अनुचुम्बकीय / Paramagnet",
+        "पूर्ण प्रतिचुम्बकीय (χ = -1, μᵣ = 0) / Perfect diamagnet (χ = -1, μᵣ = 0)",
+        "अचुम्बकीय / Non-magnetic"
+      ],
+      "answer": 2,
+      "explanation": "माइसनर प्रभाव के कारण अतिचालक के भीतर B = 0 होता है। / Meissner effect expels magnetic flux completely."
+    },
+    {
+      "id": "C12PHY-05-032",
+      "q": "क्यूरी नियम (Curie's law) किस प्रकार के पदार्थों पर लागू होता है? / Curie's law applies to:",
+      "options": [
+        "अनुचुम्बकीय पदार्थों पर / Paramagnetic materials",
+        "प्रतिचुम्बकीय पदार्थों पर / Diamagnetic materials",
+        "केवल अतिचालकों पर / Superconductors only",
+        "सभी ठोसों पर / All solids"
+      ],
+      "answer": 0,
+      "explanation": "अनुचुम्बकीय पदार्थों के लिए χ = C/T, जहाँ T परम ताप है। / For paramagnets, χ ∝ 1/T."
+    },
+    {
+      "id": "C12PHY-05-033",
+      "q": "क्यूरी नियम के अनुसार अनुचुम्बकीय पदार्थ की चुम्बकीय प्रवृत्ति χ और परम ताप T में संबंध है: / According to Curie's law, susceptibility χ of a paramagnetic substance varies with absolute temperature T as:",
+      "options": [
+        "χ ∝ T²",
+        "χ ∝ T",
+        "χ ∝ 1 / T",
+        "स्वतंत्र / Independent of T"
+      ],
+      "answer": 2,
+      "explanation": "ताप बढ़ने पर ऊष्मीय विक्षोभ से संरेखण घटता है, अतः χ = C/T। / Thermal agitation reduces alignment as T increases."
+    },
+    {
+      "id": "C12PHY-05-034",
+      "q": "प्रतिचुम्बकीय पदार्थ की चुम्बकीय प्रवृत्ति χ ताप पर कैसे निर्भर करती है? / How does susceptibility χ of a diamagnetic material depend on temperature?",
+      "options": [
+        "χ ∝ 1/T",
+        "χ ∝ T²",
+        "χ ∝ T",
+        "ताप से स्वतंत्र होती है / Independent of temperature"
+      ],
+      "answer": 3,
+      "explanation": "प्रतिचुम्बकत्व इलेक्ट्रॉनों की कक्षीय गति का गुण है, अतः यह ताप पर निर्भर नहीं करता। / Diamagnetism is independent of temperature."
+    },
+    {
+      "id": "C12PHY-05-035",
+      "q": "वह ताप जिसके ऊपर लौहचुम्बकीय पदार्थ अनुचुम्बकीय बन जाता है, क्या कहलाता है? / The temperature above which a ferromagnetic material becomes paramagnetic is called:",
+      "options": [
+        "परम शून्य / Absolute zero",
+        "क्रांतिक ताप / Critical temperature",
+        "क्यूरी ताप (Curie temperature)",
+        "निरपेक्ष ताप / Normal temperature"
+      ],
+      "answer": 2,
+      "explanation": "लोहे का क्यूरी ताप लगभग 1043 K (770°C) होता है। / At Curie temperature, domain order breaks down."
+    },
+    {
+      "id": "C12PHY-05-036",
+      "q": "असमान चुम्बकीय क्षेत्र में रखे जाने पर प्रतिचुम्बकीय पदार्थ किस ओर गति करता है? / In a non-uniform magnetic field, a diamagnetic substance tends to move from:",
+      "options": [
+        "लंबवत् / Perpendicular",
+        "कोई गति नहीं / No motion",
+        "दुर्बल से प्रबल क्षेत्र की ओर / Weaker to stronger field region",
+        "प्रबल से दुर्बल क्षेत्र की ओर / Stronger to weaker field region"
+      ],
+      "answer": 3,
+      "explanation": "प्रतिकर्षित होने के कारण यह दुर्बल क्षेत्र की ओर जाता है। / Repelled toward weaker magnetic field."
+    },
+    {
+      "id": "C12PHY-05-037",
+      "q": "असमान चुम्बकीय क्षेत्र में अनुचुम्बकीय व लौहचुम्बकीय पदार्थ किस ओर गति करते हैं? / In a non-uniform magnetic field, paramagnetic and ferromagnetic materials move from:",
+      "options": [
+        "दुर्बल से प्रबल क्षेत्र की ओर / Weaker to stronger field region",
+        "ऊर्ध्वाधर ऊपर / Vertically upward",
+        "कोई बल नहीं लगता / No force acts",
+        "प्रबल से दुर्बल क्षेत्र की ओर / Stronger to weaker field region"
+      ],
+      "answer": 0,
+      "explanation": "आकर्षित होने के कारण वे प्रबल क्षेत्र की ओर खींचे जाते हैं। / Attracted toward stronger field regions."
+    },
+    {
+      "id": "C12PHY-05-038",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी विद्युत चुम्बक (electromagnet) की क्रोड बनाने के लिए नर्म लोहे (soft iron) को क्यों चुना जाता है? / Why is soft iron preferred for making the core of an electromagnet?",
+      "options": [
+        "उच्च निग्राहिता / High coercivity",
+        "कम चुम्बकशीलता और उच्च धारणशीलता / Low permeability and high retentivity",
+        "उच्च चुम्बकशीलता और कम धारणशीलता / High permeability and low retentivity",
+        "उच्च प्रतिरोध / High resistance"
+      ],
+      "answer": 2,
+      "explanation": "नर्म लोहा शीघ्र चुम्बकित और धारा बंद करते ही शीघ्र विचुम्बकित हो जाता है। / Easily magnetised and demagnetised with low hysteresis loss. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-039",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] स्थायी चुम्बक (permanent magnet) बनाने के लिए किस प्रकार का पदार्थ सबसे उपयुक्त होता है? / Materials used for making permanent magnets should have:",
+      "options": [
+        "ऋणात्मक χ / Negative χ",
+        "कम धारणशीलता और कम निग्राहिता / Low retentivity and low coercivity",
+        "उच्च चालकता / High conductivity",
+        "उच्च धारणशीलता और उच्च निग्राहिता / High retentivity and high coercivity"
+      ],
+      "answer": 3,
+      "explanation": "जैसे अल्निको (Alnico) या इस्पात। / e.g., Alnico or steel retain magnetism strongly. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-040",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] शैथिल्य वक्र (B-H hysteresis loop) का क्षेत्रफल क्या निरूपित करता है? / What does the area enclosed by the B-H hysteresis loop represent?",
+      "options": [
+        "प्रति चक्र प्रति एकांक आयतन ऊर्जा हानि / Energy loss per unit volume per cycle",
+        "चुम्बकीय फ्लक्स / Magnetic flux",
+        "कुल धारिता / Total capacitance",
+        "चुम्बकीय आघूर्ण / Magnetic moment"
+      ],
+      "answer": 0,
+      "explanation": "B-H लूप का क्षेत्रफल जितना बड़ा होगा, ऊष्मा के रूप में ऊर्जा हानि उतनी ही अधिक होगी। / Area gives hysteresis energy loss per cycle per unit volume. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-041",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] नर्म लोहे में शैथिल्य हानि स्टील की तुलना में कैसी होती है? / Hysteresis loss in soft iron compared to steel is:",
+      "options": [
+        "कम होती है / Smaller",
+        "अधिक होती है / Larger",
+        "अनंत होती है / Infinite",
+        "बराबर होती है / Equal"
+      ],
+      "answer": 0,
+      "explanation": "नर्म लोहे का B-H लूप संकरा होता है। / Soft iron has a narrower hysteresis loop. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-042",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी पदार्थ को पूर्णतः विचुम्बकित करने के लिए आवश्यक विपरीत चुम्बकीय तीव्रता H को क्या कहते हैं? / The reverse magnetising field required to reduce residual magnetism to zero is called:",
+      "options": [
+        "निग्राहिता (Coercivity)",
+        "चुम्बकशीलता (Permeability)",
+        "चुम्बकीय प्रवृत्ति (Susceptibility)",
+        "धारणशीलता (Retentivity)"
+      ],
+      "answer": 0,
+      "explanation": "निग्राहिता चुम्बक को विचुम्बकित होने से बचाने की क्षमता दर्शाती है। / Coercivity measures resistance to demagnetisation. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-043",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] H = 0 करने पर पदार्थ में बचे अवशिष्ट चुम्बकत्व (residual B) को क्या कहते हैं? / The residual magnetism retained when the external magnetising field H is reduced to zero is called:",
+      "options": [
+        "निग्राहिता (Coercivity)",
+        "धारणशीलता (Retentivity)",
+        "शैथिल्य / Hysteresis",
+        "संतृप्ति / Saturation"
+      ],
+      "answer": 1,
+      "explanation": "स्थायी चुम्बक में उच्च धारणशीलता होनी चाहिए। / High retentivity means strong residual magnetism. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-044",
+      "q": "लौहचुम्बकीय पदार्थों में चुम्बकीय आघूर्ण किस संरचना के कारण संरेखित होते हैं? / Ferromagnetism arises from tiny aligned regions called:",
+      "options": [
+        "न्यूक्लियॉन / Nucleons",
+        "क्वार्क (Quarks)",
+        "डोमेन (Domains)",
+        "इलेक्ट्रॉन शेल / Shells"
+      ],
+      "answer": 2,
+      "explanation": "लौहचुम्बकीय पदार्थ में लगभग 10¹¹ परमाणुओं के समूह (डोमेन) बनते हैं। / Spontaneous alignment within domains produces strong magnetism."
+    },
+    {
+      "id": "C12PHY-05-045",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] क्यूरी-वीस नियम (Curie-Weiss law) T > T_c के लिए है: / Curie-Weiss law for ferromagnets above Curie temperature T_c is:",
+      "options": [
+        "χ = C (T - T_c)",
+        "χ = C / T",
+        "χ = C / (T - T_c)",
+        "χ = C / (T + T_c)"
+      ],
+      "answer": 2,
+      "explanation": "जहाँ T_c क्यूरी ताप है। / Valid in the paramagnetic phase above T_c. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-046",
+      "q": "यदि एक चुम्बकीय सुई 0.5 T क्षेत्र में 30° कोण पर 0.25 N·m बल-आघूर्ण अनुभव करती है, तो उसका चुम्बकीय आघूर्ण होगा: / A magnetic needle experiences 0.25 N m torque at 30° to a 0.5 T field. Its magnetic moment is:",
+      "options": [
+        "0.5 A m²",
+        "0.25 A m²",
+        "2.0 A m²",
+        "1.0 A m²"
+      ],
+      "answer": 3,
+      "explanation": "M = τ/(B sin30°) = 0.25/(0.5×0.5) = 1.0 A·m²। / M = 1.0 A m²."
+    },
+    {
+      "id": "C12PHY-05-047",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] चुम्बकीय फ्लक्स घनत्व और चुम्बकीय क्षेत्र की तीव्रता (B/H) का अनुपात कहलाता है: / The ratio B/H of a medium is called its:",
+      "options": [
+        "चुम्बकीय प्रवृत्ति (χ)",
+        "निग्राहिता / Coercivity",
+        "धारणशीलता / Retentivity",
+        "चुम्बकशीलता (Permeability μ)"
+      ],
+      "answer": 3,
+      "explanation": "μ = B/H, SI मात्रक H/m या T·m/A। / μ = B/H. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-048",
+      "q": "निर्वात् की आपेक्षिक चुम्बकशीलता (μᵣ) कितनी होती है? / What is the relative permeability (μᵣ) of vacuum?",
+      "options": [
+        "4π × 10⁻⁷",
+        "1",
+        "0",
+        "∞"
+      ],
+      "answer": 1,
+      "explanation": "निर्वात् में χ = 0, अतः μᵣ = 1 + 0 = 1। / μᵣ = 1 for vacuum."
+    },
+    {
+      "id": "C12PHY-05-049",
+      "q": "एक अनुचुम्बकीय पदार्थ का चुम्बकत्व बढ़ाने के लिए हमें: / To increase magnetisation of a paramagnetic sample, we should:",
+      "options": [
+        "ताप घटाना और बाह्य क्षेत्र बढ़ाना चाहिए / Decrease temperature and increase external field",
+        "ताप बढ़ाना और क्षेत्र घटाना चाहिए / Increase T, decrease B",
+        "दोनों बढ़ाना चाहिए / Increase both",
+        "दोनों घटाना चाहिए / Decrease both"
+      ],
+      "answer": 0,
+      "explanation": "M ∝ B/T (क्यूरी नियम)। / Magnetisation increases with B/T."
+    },
+    {
+      "id": "C12PHY-05-050",
+      "q": "दोनों में से कौन चुम्बकीय एकध्रुव से संबंधित है? / Which statement about magnetic poles is TRUE?",
+      "options": [
+        "वे सदैव जोड़े (N और S) में पाए जाते हैं / They always occur in N-S pairs",
+        "ये आवेश होते हैं / They are electric charges",
+        "S ध्रुव अधिक प्रबल होता है / S pole is stronger",
+        "N ध्रुव को अकेला किया जा सकता है / N pole can be isolated"
+      ],
+      "answer": 0,
+      "explanation": "चुम्बक को कितनी भी बार काटें, दोनों ध्रुव साथ रहते हैं। / Magnetic poles cannot be isolated."
+    },
+    {
+      "id": "C12PHY-05-051",
+      "q": "एक परिनालिका की भाँति व्यवहार करने वाला छड़ चुम्बक किसके समतुल्य होता है? / A bar magnet is equivalent to a:",
+      "options": [
+        "डायोड / Diode",
+        "धारावाही परिनालिका / Current-carrying solenoid",
+        "प्रतिरोधक / Resistor",
+        "आवेशित संधारित्र / Charged capacitor"
+      ],
+      "answer": 1,
+      "explanation": "दोनों का चुम्बकीय क्षेत्र पैटर्न समान होता है। / Identical magnetic field pattern."
+    },
+    {
+      "id": "C12PHY-05-052",
+      "q": "एकसमान चुम्बकीय क्षेत्र में रखे दण्ड चुम्बक पर नेट बल कितना होता है? / Net force on a bar magnet in a uniform magnetic field is:",
+      "options": [
+        "शून्य / Zero",
+        "MB",
+        "mB",
+        "2mB"
+      ],
+      "answer": 0,
+      "explanation": "N पर +mB और S पर -mB निरस्त हो जाते हैं। / Equal and opposite forces cancel."
+    },
+    {
+      "id": "C12PHY-05-053",
+      "q": "असमान चुम्बकीय क्षेत्र में रखे दण्ड चुम्बक पर क्या लगता है? / A bar magnet in a non-uniform magnetic field experiences:",
+      "options": [
+        "नेट बल और बल-आघूर्ण दोनों / Both net force and torque",
+        "केवल नेट बल / Only force",
+        "केवल बल-आघूर्ण / Only torque",
+        "कुछ नहीं / Nothing"
+      ],
+      "answer": 0,
+      "explanation": "दोनों ध्रुवों पर भिन्न परिमाण के बल लगते हैं। / Unequal forces at the two poles."
+    },
+    {
+      "id": "C12PHY-05-054",
+      "q": "चुम्बकीय द्विध्रुव आघूर्ण की दिशा चुम्बक के अंदर होती है: / Direction of magnetic dipole moment vector M⃗ inside a bar magnet is:",
+      "options": [
+        "अनिश्चित / Undefined",
+        "S ध्रुव से N ध्रुव की ओर / From South to North pole",
+        "N ध्रुव से S ध्रुव की ओर / From North to South pole",
+        "अक्ष के लंबवत् / Perpendicular to axis"
+      ],
+      "answer": 1,
+      "explanation": "S से N ध्रुव की ओर। / Points from S to N."
+    },
+    {
+      "id": "C12PHY-05-055",
+      "q": "यदि एक चुम्बकीय द्विध्रुव की लंबाई दोगुनी और ध्रुव सामर्थ्य आधा कर दिया जाए, तो चुम्बकीय आघूर्ण: / Doubling magnetic length and halving pole strength makes M:",
+      "options": [
+        "अपरिवर्तित / Unchanged",
+        "चौथाई / Quartered",
+        "दोगुना / Doubled",
+        "आधा / Halved"
+      ],
+      "answer": 0,
+      "explanation": "M' = (m/2)(2l) = ml = M। / M' = M."
+    },
+    {
+      "id": "C12PHY-05-056",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक चुम्बक को स्वतंत्र रूप से लटकाने पर वह किस दिशा में ठहरता है? / A freely suspended bar magnet aligns along the:",
+      "options": [
+        "भौगोलिक उत्तर-दक्षिण दिशा के लगभग / Approximate North-South direction",
+        "किसी भी दिशा में / Any direction",
+        "ऊर्ध्वाधर / Vertical",
+        "पूर्व-पश्चिम दिशा / East-West"
+      ],
+      "answer": 0,
+      "explanation": "पृथ्वी के चुम्बकीय क्षेत्र के कारण। / Aligns with Earth's magnetic field. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-057",
+      "q": "एक छोटे चुम्बकीय द्विध्रुव के लिए log B बनाम log r ग्राफ की प्रवणता क्या होगी? / Slope of log B vs log r graph for a short bar magnet is:",
+      "options": [
+        "-3",
+        "-2",
+        "-1",
+        "+3"
+      ],
+      "answer": 0,
+      "explanation": "B ∝ r⁻³ ⇒ ढाल = -3। / Slope is -3."
+    },
+    {
+      "id": "C12PHY-05-058",
+      "q": "दण्ड चुम्बक की ज्यामितीय लंबाई (L_g) और चुम्बकीय लंबाई (L_m) का अनुपात लगभग होता है: / Approximate ratio of magnetic length (L_m) to geometric length (L_g) of a bar magnet is:",
+      "options": [
+        "0.5",
+        "1.2",
+        "1.0",
+        "0.84 (लगभग 5/6) / About 5/6 (0.84)"
+      ],
+      "answer": 3,
+      "explanation": "ध्रुव सिरों से थोड़ा भीतर होते हैं, अतः L_m ≈ 0.84 L_g। / Poles lie slightly inside the ends."
+    },
+    {
+      "id": "C12PHY-05-059",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के चुम्बकीय क्षेत्र की उत्पत्ति का मुख्य कारण क्या माना जाता है? / What is the widely accepted cause of Earth's magnetic field?",
+      "options": [
+        "स्थिर लोहे की छड़ / Static iron bar inside",
+        "पिघले बाह्य क्रोड में संवहनी धाराएँ (डायनेमो प्रभाव) / Convective currents of molten metals in outer core (dynamo effect)",
+        "चंद्रमा का आकर्षण / Moon's gravity",
+        "वायुमंडलीय पवनें / Winds"
+      ],
+      "answer": 1,
+      "explanation": "बाह्य क्रोड में द्रव लोहा-निकेल की गति से डायनेमो प्रभाव उत्पन्न होता है। / Geodynamo in the liquid outer core. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-060",
+      "q": "पृथ्वी के भौगोलिक उत्तरी ध्रुव के समीप कौन-सा चुम्बकीय ध्रुव स्थित है? / Which magnetic pole of the imaginary Earth magnet is near the geographic North pole?",
+      "options": [
+        "कोई ध्रुव नहीं / No pole",
+        "चुम्बकीय उत्तरी ध्रुव (Magnetic North)",
+        "विषुवत् रेखा / Equator",
+        "चुम्बकीय दक्षिणी ध्रुव (Magnetic South)"
+      ],
+      "answer": 3,
+      "explanation": "इसीलिए कंपास का उत्तरी ध्रुव भौगोलिक उत्तर की ओर आकर्षित होता है। / Compass north is attracted toward geographic north."
+    },
+    {
+      "id": "C12PHY-05-061",
+      "q": "माइसनर प्रभाव (Meissner effect) किससे संबंधित है? / Meissner effect is associated with:",
+      "options": [
+        "अनुचुम्बकत्व / Paramagnetism",
+        "ट्रांसफार्मर / Transformer",
+        "लौहचुम्बकत्व / Ferromagnetism",
+        "अतिचालकों द्वारा चुम्बकीय क्षेत्र का पूर्ण निष्कासन / Complete expulsion of magnetic field by a superconductor"
+      ],
+      "answer": 3,
+      "explanation": "अतिचालक के अंदर B = 0 होता है। / Zero magnetic field inside a superconductor."
+    },
+    {
+      "id": "C12PHY-05-062",
+      "q": "निम्न में से किस पदार्थ की चुम्बकीय प्रवृत्ति χ ऋणात्मक होती है? / Which substance has negative susceptibility χ?",
+      "options": [
+        "लोहा (Fe)",
+        "ऑक्सीजन (O₂)",
+        "सोना (Au) और जल (H₂O) / Gold and Water",
+        "सोडियम (Na)"
+      ],
+      "answer": 2,
+      "explanation": "प्रतिचुम्बकीय पदार्थों के लिए χ < 0। / Diamagnetic substances have negative χ."
+    },
+    {
+      "id": "C12PHY-05-063",
+      "q": "किसी लौहचुम्बकीय पदार्थ की आपेक्षिक चुम्बकशीलता μᵣ = 1000 है। उसकी चुम्बकीय प्रवृत्ति χ होगी: / If μᵣ = 1000 for a ferromagnetic material, its susceptibility χ is:",
+      "options": [
+        "1001",
+        "999",
+        "500",
+        "1000"
+      ],
+      "answer": 1,
+      "explanation": "χ = μᵣ - 1 = 1000 - 1 = 999। / χ = 999."
+    },
+    {
+      "id": "C12PHY-05-064",
+      "q": "यदि किसी पदार्थ की χ = 0.0002 है, तो यह कैसा पदार्थ है? / A material with χ = +0.0002 is:",
+      "options": [
+        "अनुचुम्बकीय / Paramagnetic",
+        "प्रतिचुम्बकीय / Diamagnetic",
+        "लौहचुम्बकीय / Ferromagnetic",
+        "अतिचालक / Superconductor"
+      ],
+      "answer": 0,
+      "explanation": "अल्प और धनात्मक χ अनुचुम्बकीय पदार्थ दर्शाता है। / Small positive χ indicates paramagnetism."
+    },
+    {
+      "id": "C12PHY-05-065",
+      "q": "यदि किसी पदार्थ की χ = -0.00001 है, तो यह पदार्थ है: / A material with χ = -0.00001 is:",
+      "options": [
+        "अर्धचालक / Semiconductor",
+        "लौहचुम्बकीय / Ferromagnetic",
+        "प्रतिचुम्बकीय / Diamagnetic",
+        "अनुचुम्बकीय / Paramagnetic"
+      ],
+      "answer": 2,
+      "explanation": "अल्प ऋणात्मक χ प्रतिचुम्बकीय पदार्थ की पहचान है। / Small negative χ indicates diamagnetism."
+    },
+    {
+      "id": "C12PHY-05-066",
+      "q": "एक छड़ चुम्बक के ध्रुवों को चुम्बकीय क्षेत्र में 60° कोण पर रखने पर स्थितिज ऊर्जा U = -MB cos60° होगी: / Potential energy of a magnet (M, B) at 60° to field B is:",
+      "options": [
+        "-√3 MB / 2",
+        "+MB / 2",
+        "-MB / 2",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "cos60° = 0.5 ⇒ U = -MB/2। / U = -MB/2."
+    },
+    {
+      "id": "C12PHY-05-067",
+      "q": "एक चुम्बक को उसके अक्ष के लंबवत् 0° से 90° घुमाने में किया गया कार्य है: / Work done in rotating a magnetic dipole M from θ = 0° to 90° in field B is:",
+      "options": [
+        "MB",
+        "0",
+        "2MB",
+        "MB/2"
+      ],
+      "answer": 0,
+      "explanation": "W = MB(1 - 0) = MB। / W = MB."
+    },
+    {
+      "id": "C12PHY-05-068",
+      "q": "एकसमान चुम्बकीय क्षेत्र B में स्वतंत्र रूप से दोलन करती चुम्बकीय सुई का आवर्तकाल (T) का सूत्र है: / Time period of oscillation of a small magnetic needle (moment of inertia I, moment M) in field B is:",
+      "options": [
+        "T = 2π √(I M / B)",
+        "T = 2π √(I / MB)",
+        "T = 2π √(MB / I)",
+        "T = 2π √(B / IM)"
+      ],
+      "answer": 1,
+      "explanation": "कोणीय SHM से T = 2π√(I/MB)। / T = 2π√(I/MB)."
+    },
+    {
+      "id": "C12PHY-05-069",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक चुम्बकीय सुई को पृथ्वी के चुम्बकीय क्षेत्र के क्षैतिज घटक B_H में दोलन कराने पर आवर्तकाल निर्भर करता है: / Period of oscillation of a compass needle in horizontal plane depends on:",
+      "options": [
+        "दिक्पात पर",
+        "B_H पर (T ∝ 1/√B_H)",
+        "आवेश पर",
+        "B_V पर केवल"
+      ],
+      "answer": 1,
+      "explanation": "T = 2π√(I/MB_H)। / Inversely proportional to √B_H. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-070",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] स्थायी चुम्बक बनाने के लिए प्रयुक्त मिश्रधातु है: / An alloy widely used to make permanent magnets is:",
+      "options": [
+        "अल्निको (Alnico)",
+        "नाइक्रोम (Nichrome)",
+        "सोल्डर (Solder)",
+        "मैंगनिन (Manganin)"
+      ],
+      "answer": 0,
+      "explanation": "अल्निको (Al + Ni + Co + Fe)। / Alnico has high retentivity and coercivity. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-071",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] ट्रांसफार्मर की क्रोड के लिए कौन-सा पदार्थ सबसे उपयुक्त है? / Which material is best suited for transformer cores?",
+      "options": [
+        "बिस्मथ (Bismuth)",
+        "इस्पात (Steel)",
+        "नर्म लोहा (Soft iron)",
+        "ताँबा (Copper)"
+      ],
+      "answer": 2,
+      "explanation": "नर्म लोहे में कम शैथिल्य हानि होती है। / Low hysteresis loss reduces heating. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-072",
+      "q": "कथन (A): लोहे का एक टुकड़ा गर्म करने पर अपना चुम्बकत्व खो सकता है। कारण (R): क्यूरी ताप के ऊपर तापीय ऊर्जा डोमेनों को अव्यवस्थित कर देती है। / Assertion (A): Heating iron strongly can demagnetise it. Reason (R): Above Curie temperature, thermal agitation destroys domain alignment.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "क्यूरी ताप से ऊपर लौहचुम्बकीय पदार्थ अनुचुम्बकीय बन जाता है। / Thermal energy disrupts magnetic domains."
+    },
+    {
+      "id": "C12PHY-05-073",
+      "q": "कथन (A): चुम्बकीय क्षेत्र रेखाएँ कभी एक-दूसरे को नहीं काटतीं। कारण (R): कटान बिंदु पर परिणामी चुम्बकीय क्षेत्र की दो दिशाएँ संभव नहीं। / Assertion (A): Magnetic field lines never intersect. Reason (R): Two directions of magnetic field at one point are impossible.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "प्रत्येक बिंदु पर क्षेत्र की दिशा अद्वितीय होती है। / Unique field direction at every point."
+    },
+    {
+      "id": "C12PHY-05-074",
+      "q": "कथन (A): किसी बंद पृष्ठ से गुजरने वाला कुल चुम्बकीय फ्लक्स सदैव शून्य होता है। कारण (R): चुम्बकीय एकध्रुव स्वतंत्र रूप से पाए जाते हैं। / Assertion (A): Net magnetic flux through any closed surface is always zero. Reason (R): Magnetic monopoles exist freely.",
+      "options": [
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं / Both A and R are true",
+        "A और R दोनों असत्य हैं / Both A and R are false"
+      ],
+      "answer": 0,
+      "explanation": "चुम्बकीय एकध्रुव नहीं पाए जाते, इसीलिए फ्लक्स शून्य होता है। / Monopoles do not exist."
+    },
+    {
+      "id": "C12PHY-05-075",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर पृथ्वी के चुम्बकीय क्षेत्र का ऊर्ध्वाधर घटक क्षैतिज घटक का √3 गुना है। वहाँ नमन कोण होगा: / If vertical component of Earth's magnetic field is √3 times the horizontal component, the dip angle is:",
+      "options": [
+        "90°",
+        "45°",
+        "60°",
+        "30°"
+      ],
+      "answer": 2,
+      "explanation": "tanδ = √3 ⇒ δ = 60°। / tanδ = √3 ⇒ δ = 60°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-076",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = √3 B_V है। नमन कोण δ का मान होगा: / If B_H = √3 B_V at a place, the angle of dip is:",
+      "options": [
+        "30°",
+        "0°",
+        "45°",
+        "60°"
+      ],
+      "answer": 0,
+      "explanation": "tanδ = B_V/B_H = 1/√3 ⇒ δ = 30°। / tanδ = 1/√3 ⇒ δ = 30°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-077",
+      "q": "चुम्बकीय प्रवृत्ति χ = -1 किसके लिए होती है? / Susceptibility χ = -1 corresponds to:",
+      "options": [
+        "अनुचुम्बकीय / Paramagnet",
+        "लौहचुम्बकीय / Ferromagnet",
+        "पूर्ण प्रतिचुम्बकीय (अतिचालक) / Perfect diamagnet (superconductor)",
+        "निर्वात् / Vacuum"
+      ],
+      "answer": 2,
+      "explanation": "μᵣ = 1 + χ = 0 ⇒ पूर्ण निष्कासन। / μᵣ = 0 gives complete expulsion of field."
+    },
+    {
+      "id": "C12PHY-05-078",
+      "q": "निर्वात् में चुम्बकीय क्षेत्र B और चुम्बकीय तीव्रता H में संबंध है: / In vacuum, B and H are related by:",
+      "options": [
+        "B = H",
+        "B = μ₀ H",
+        "B = ε₀ H",
+        "B = H / μ₀"
+      ],
+      "answer": 1,
+      "explanation": "निर्वात् में M = 0 होता है। / In vacuum, M = 0."
+    },
+    {
+      "id": "C12PHY-05-079",
+      "q": "चुम्बकत्व में μ₀H का SI मात्रक क्या होता है? / What is the SI unit of μ₀H?",
+      "options": [
+        "A/m",
+        "वेबर (Wb)",
+        "टेस्ला (T)",
+        "हेनरी (H)"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀H का मात्रक टेस्ला (T) होता है। / Unit of B = μ₀H is tesla (T)."
+    },
+    {
+      "id": "C12PHY-05-080",
+      "q": "किसी छड़ चुम्बक के कारण उसकी निरक्षीय रेखा पर B⃗ की दिशा M⃗ के सापेक्ष कैसी होती है? / Direction of B⃗ on the equatorial line of a bar magnet relative to M⃗ is:",
+      "options": [
+        "45°",
+        "लंबवत् (90°) / Perpendicular (90°)",
+        "समान (0°) / Parallel (0°)",
+        "विपरीत (180°) / Antiparallel (180°)"
+      ],
+      "answer": 3,
+      "explanation": "निरक्षीय बिंदु पर B⃗ उत्तर से दक्षिण (M⃗ के विपरीत) होता है। / Opposite to M⃗."
+    },
+    {
+      "id": "C12PHY-05-081",
+      "q": "छड़ चुम्बक की अक्षीय रेखा पर B⃗ और M⃗ के बीच का कोण कितना होता है? / Angle between B⃗ and M⃗ on the axial line of a bar magnet is:",
+      "options": [
+        "60°",
+        "0°",
+        "180°",
+        "90°"
+      ],
+      "answer": 1,
+      "explanation": "दोनों एक ही दिशा (S से N की ओर) होते हैं। / Parallel (0°)."
+    },
+    {
+      "id": "C12PHY-05-082",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक लौहचुम्बकीय पदार्थ को बाह्य क्षेत्र से हटाने पर उसमें कुछ चुम्बकत्व शेष रह जाता है, यह गुण कहलाता है: / Retention of magnetism after removal of external field is called:",
+      "options": [
+        "ध्रुवण / Polarisation",
+        "प्रतिरोधकता / Resistivity",
+        "धारणशीलता (Retentivity)",
+        "श्यानता / Viscosity"
+      ],
+      "answer": 2,
+      "explanation": "इसे अवशिष्ट चुम्बकत्व या धारणशीलता कहते हैं। / Residual magnetism. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-083",
+      "q": "एक प्रतिचुम्बकीय पदार्थ की छड़ को चुम्बकीय क्षेत्र में स्वतंत्र लटकाने पर वह: / A diamagnetic rod suspended freely in a uniform magnetic field aligns:",
+      "options": [
+        "लगातार घूमती रहती है / Rotates continuously",
+        "क्षेत्र के लंबवत् / Perpendicular to the field",
+        "क्षेत्र के समानांतर / Parallel to the field",
+        "किसी भी दिशा में / Randomly"
+      ],
+      "answer": 1,
+      "explanation": "प्रतिकर्षण के कारण यह क्षेत्र के लंबवत् हो जाती है। / Aligns perpendicular to B."
+    },
+    {
+      "id": "C12PHY-05-084",
+      "q": "एक अनुचुम्बकीय पदार्थ की छड़ को चुम्बकीय क्षेत्र में स्वतंत्र लटकाने पर वह: / A paramagnetic rod suspended freely in a uniform magnetic field aligns:",
+      "options": [
+        "45° पर / At 45°",
+        "गिर जाती है / Drops down",
+        "क्षेत्र के लंबवत् / Perpendicular to the field",
+        "क्षेत्र के समानांतर / Parallel to the field"
+      ],
+      "answer": 3,
+      "explanation": "आकर्षण के कारण यह क्षेत्र के समानांतर हो जाती है। / Aligns parallel to B."
+    },
+    {
+      "id": "C12PHY-05-085",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] प्रतिचुम्बकीय पदार्थ में प्रत्येक परमाणु का स्थायी चुम्बकीय द्विध्रुव आघूर्ण कितना होता है? / What is the net permanent magnetic dipole moment of each atom in a diamagnetic material?",
+      "options": [
+        "बहुत अधिक / Very large",
+        "1 μ_B",
+        "शून्य / Zero",
+        "अनंत / Infinite"
+      ],
+      "answer": 2,
+      "explanation": "युग्मित इलेक्ट्रॉनों के आघूर्ण एक-दूसरे को निरस्त कर देते हैं। / Paired electrons cancel magnetic moments. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-086",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अनुचुम्बकीय पदार्थ के परमाणुओं में स्थायी चुम्बकीय आघूर्ण क्यों होता है? / Atoms of paramagnetic materials possess permanent magnetic moment due to:",
+      "options": [
+        "अयुग्मित (unpaired) इलेक्ट्रॉनों के कारण / Unpaired electrons",
+        "न्यूट्रॉनों के कारण / Neutrons",
+        "प्रोटॉनों के कारण / Protons",
+        "धनात्मक आवेश के कारण / Positive charge"
+      ],
+      "answer": 0,
+      "explanation": "अयुग्मित इलेक्ट्रॉन स्पिन के कारण नेट आघूर्ण देते हैं। / Unpaired spins give net magnetic moment. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-087",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी का चुम्बकीय क्षेत्र किस परिमाण के क्रम (order) का होता है? / What is the approximate order of magnitude of Earth's magnetic field at its surface?",
+      "options": [
+        "1 T",
+        "10⁻⁵ T (लगभग 0.3–0.5 G) / ~10⁻⁵ T",
+        "10⁻² T",
+        "10⁻⁹ T"
+      ],
+      "answer": 1,
+      "explanation": "लगभग 3.6 × 10⁻⁵ T या 0.36 G। / Roughly 0.3 to 0.5 gauss (~10⁻⁵ T). [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-088",
+      "q": "एक चुम्बक को तोड़कर 2 टुकड़े करने पर क्या हमें एक अकेला N-ध्रुव या S-ध्रुव मिल सकता है? / Can breaking a magnet into two pieces isolate a single north or south pole?",
+      "options": [
+        "केवल नर्म लोहे में / Only in soft iron",
+        "नहीं, प्रत्येक टुकड़ा पुनः पूर्ण चुम्बक होगा / No, each piece becomes a complete magnet",
+        "हाँ / Yes",
+        "केवल उच्च ताप पर / Only at high temperature"
+      ],
+      "answer": 1,
+      "explanation": "चुम्बकीय एकध्रुव अस्तित्व में नहीं होते। / Magnetic monopoles do not exist."
+    },
+    {
+      "id": "C12PHY-05-089",
+      "q": "एक ही पदार्थ के बने दो छोटे चुम्बक जिनका M = 2 A m² और 3 A m² है, केंद्र से समान दूरी पर हैं। उनके अक्षीय क्षेत्रों का अनुपात होगा: / Two short magnets of moments 2 A m² and 3 A m² are at equal distance. Ratio of their axial fields is:",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "4 : 9",
+        "1 : 1"
+      ],
+      "answer": 0,
+      "explanation": "B ∝ M ⇒ 2 : 3। / B is proportional to M."
+    },
+    {
+      "id": "C12PHY-05-090",
+      "q": "चुम्बकीय बल रेखाओं और स्थिरवैद्युत क्षेत्र रेखाओं में एक मूल अंतर यह है कि: / A fundamental difference between magnetic and electrostatic field lines is:",
+      "options": [
+        "चुम्बकीय रेखाएँ बंद लूप बनाती हैं, वैद्युत रेखाएँ नहीं / Magnetic lines form closed loops, electric lines do not",
+        "वैद्युत रेखाएँ बंद लूप बनाती हैं / Electric lines form closed loops",
+        "चुम्बकीय रेखाएँ काटती हैं / Magnetic lines intersect",
+        "दोनों अदिश हैं / Both are scalar"
+      ],
+      "answer": 0,
+      "explanation": "चुम्बकीय रेखाएँ सतत बंद लूप होती हैं। / Magnetic lines are continuous closed loops."
+    },
+    {
+      "id": "C12PHY-05-091",
+      "q": "निम्न में से कौन-सी राशि चुम्बकत्व में 'धारिता' या 'वैद्युतशीलता' की एनालॉग (समतुल्य) है? / In the analogy between electrostatics and magnetism, 1/(4πε₀) corresponds to:",
+      "options": [
+        "4π / μ₀",
+        "μ₀ / (4π)",
+        "1 / μ₀",
+        "μ₀"
+      ],
+      "answer": 1,
+      "explanation": "E ↔ B, p ↔ M, और 1/(4πε₀) ↔ μ₀/(4π)। / Direct mathematical analogy."
+    },
+    {
+      "id": "C12PHY-05-092",
+      "q": "किसी परिनालिका के भीतर चुम्बकीय आघूर्ण (N फेरे, क्षेत्रफल A, धारा I) का सूत्र है: / Magnetic dipole moment of a solenoid (N turns, area A, current I) is:",
+      "options": [
+        "M = N I / A",
+        "M = μ₀ N I",
+        "M = N I A",
+        "M = I A / N"
+      ],
+      "answer": 2,
+      "explanation": "परिनालिका N वृत्ताकार लूपों का संयोजन है। / Equivalent to N current loops."
+    },
+    {
+      "id": "C12PHY-05-093",
+      "q": "यदि एक धारावाही परिनालिका को क्षैतिज रूप से स्वतंत्र लटकाया जाए, तो वह किस दिशा में संरेखित होगी? / A freely suspended current-carrying solenoid aligns along:",
+      "options": [
+        "पूर्व-पश्चिम दिशा / East-West direction",
+        "उत्तर-दक्षिण दिशा / North-South direction",
+        "कोई विशेष दिशा नहीं / No fixed direction",
+        "ऊर्ध्वाधर / Vertical"
+      ],
+      "answer": 1,
+      "explanation": "धारावाही परिनालिका दण्ड चुम्बक की तरह व्यवहार करती है। / Acts exactly like a bar magnet."
+    },
+    {
+      "id": "C12PHY-05-094",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] लोहा, निकेल और कोबाल्ट की चुम्बकीय प्रवृत्ति χ ताप बढ़ने पर: / Above the Curie point, the susceptibility of a ferromagnet:",
+      "options": [
+        "स्थिर रहती है / Remains constant",
+        "ऋणात्मक हो जाती है / Becomes negative",
+        "घटती जाती है (क्यूरी-वीस नियम से) / Decreases with rising temperature",
+        "बढ़ती है / Increases"
+      ],
+      "answer": 2,
+      "explanation": "χ = C/(T - T_c)। / Follows Curie-Weiss law. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-095",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर क्षैतिज और ऊर्ध्वाधर घटक क्रमशः 3 G और 4 G हैं। पृथ्वी का परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 3 G and B_V = 4 G at a place, Earth's total magnetic field is:",
+      "options": [
+        "12 G",
+        "5 G",
+        "7 G",
+        "1 G"
+      ],
+      "answer": 1,
+      "explanation": "B = √(3² + 4²) = 5 G। / B = 5 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-096",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] उदासीन बिंदु (neutral point) वह बिंदु है जहाँ: / A neutral point in a magnetic field is a point where:",
+      "options": [
+        "नमन कोण 90° होता है / Dip is 90°",
+        "चुम्बकीय आघूर्ण शून्य होता है / Magnetic moment is zero",
+        "पृथ्वी का क्षेत्र अधिकतम होता है / Earth's field is maximum",
+        "परिणामी चुम्बकीय क्षेत्र शून्य होता है / Net magnetic field is zero"
+      ],
+      "answer": 3,
+      "explanation": "चुम्बक का क्षेत्र पृथ्वी के क्षैतिज घटक को निरस्त कर देता है। / Magnet's field cancels Earth's horizontal field. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-097",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] चुम्बकीय सुई के कारण बने उदासीन बिंदु पर कंपास सुई किस दिशा में ठहरती है? / At a neutral point, a freely pivoted compass needle:",
+      "options": [
+        "केवल उत्तर की ओर / Only North",
+        "केवल पूर्व की ओर / Only East",
+        "लगातार घूमती है / Spins continuously",
+        "किसी भी दिशा में रुक सकती है / Can point in any direction"
+      ],
+      "answer": 3,
+      "explanation": "नेट बल-आघूर्ण शून्य होने के कारण। / Zero net field means zero torque. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-098",
+      "q": "निम्न में से कौन अनुचुम्बकीय पदार्थ नहीं है? / Which of the following is NOT paramagnetic?",
+      "options": [
+        "बिस्मथ / Bismuth",
+        "एल्युमीनियम / Aluminium",
+        "प्लैटिनम / Platinum",
+        "सोडियम / Sodium"
+      ],
+      "answer": 0,
+      "explanation": "बिस्मथ प्रबल प्रतिचुम्बकीय पदार्थ है। / Bismuth is diamagnetic."
+    },
+    {
+      "id": "C12PHY-05-099",
+      "q": "चुम्बकीय फ्लक्स और क्षेत्रफल के बीच सही संबंध है: / Relationship between magnetic flux Φ and uniform field B is:",
+      "options": [
+        "Φ = B⃗ × A⃗",
+        "Φ = A / B",
+        "Φ = B⃗ · A⃗",
+        "Φ = B / A"
+      ],
+      "answer": 2,
+      "explanation": "Φ = BA cosθ। / Scalar dot product."
+    },
+    {
+      "id": "C12PHY-05-100",
+      "q": "किसी परमाणु में इलेक्ट्रॉन की कक्षीय गति से उत्पन्न चुम्बकत्व का मूल स्रोत कौन-सा है? / The primary source of magnetic moment in an atom is:",
+      "options": [
+        "नाभिक का आकार / Size of nucleus",
+        "प्रोटॉन का द्रव्यमान / Mass of proton",
+        "स्थिर आवेश / Static charge",
+        "इलेक्ट्रॉन का चक्रण (spin) और कक्षीय गति / Electron spin and orbital motion"
+      ],
+      "answer": 3,
+      "explanation": "मुख्य योगदान इलेक्ट्रॉन चक्रण (spin) से आता है। / Dominantly electron spin and orbital motion."
+    },
+    {
+      "id": "C12PHY-05-101",
+      "q": "चुम्बकीय अक्ष के लंबवत् तल जो केंद्र से गुजरता है, क्या कहलाता है? / The plane passing through the centre of a magnet and perpendicular to its magnetic axis is called:",
+      "options": [
+        "चुम्बकीय याम्योत्तर / Magnetic meridian",
+        "निरक्षीय तल / Equatorial plane",
+        "भौगोलिक याम्योत्तर / Geographic meridian",
+        "अक्षीय तल / Axial plane"
+      ],
+      "answer": 1,
+      "explanation": "इसे चुम्बकीय निरक्ष (equatorial plane) कहते हैं। / Called equatorial plane."
+    },
+    {
+      "id": "C12PHY-05-102",
+      "q": "किसी पदार्थ की आपेक्षिक चुम्बकशीलता μᵣ = 0.9999 है। यह पदार्थ कैसा है? / A material with relative permeability μᵣ = 0.9999 is:",
+      "options": [
+        "अतिचालक / Superconductor",
+        "अनुचुम्बकीय / Paramagnetic",
+        "लौहचुम्बकीय / Ferromagnetic",
+        "प्रतिचुम्बकीय / Diamagnetic"
+      ],
+      "answer": 3,
+      "explanation": "μᵣ < 1 ⇒ χ < 0 (प्रतिचुम्बकीय)। / Slightly less than 1 indicates diamagnetism."
+    },
+    {
+      "id": "C12PHY-05-103",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक लौहचुम्बकीय पदार्थ का उदाहरण जिसका उपयोग स्थायी चुम्बक नहीं बल्कि अस्थायी चुम्बक बनाने में होता है: / A ferromagnetic material preferred for temporary electromagnets rather than permanent magnets is:",
+      "options": [
+        "स्टील (Steel)",
+        "अल्निको (Alnico)",
+        "कोबाल्ट स्टील / Cobalt steel",
+        "नर्म लोहा (Soft iron)"
+      ],
+      "answer": 3,
+      "explanation": "नर्म लोहा कम धारणशीलता और कम निग्राहिता रखता है। / Soft iron loses magnetism readily when current stops. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-104",
+      "q": "चुम्बकीय ध्रुवों के बीच आकर्षण या प्रतिकर्षण बल F = (μ₀/4π)(m₁m₂/r²) किसके नियम जैसा है? / Force between magnetic poles resembles:",
+      "options": [
+        "ओम का नियम / Ohm's law",
+        "कूलॉम का नियम / Coulomb's law",
+        "फैराडे का नियम / Faraday's law",
+        "बायो-सावर्ट नियम / Biot-Savart law"
+      ],
+      "answer": 1,
+      "explanation": "यह व्युत्क्रम वर्ग नियम (1/r²) का पालन करता है। / Obeys the inverse-square law."
+    },
+    {
+      "id": "C12PHY-05-105",
+      "q": "दण्ड चुम्बक के अंदर कौन-सी स्थिति होती है जब उसे किसी बाह्य क्षेत्र में उलटा (θ = 180°) रखा जाता है? / What is the equilibrium state of a bar magnet oriented at θ = 180° to a uniform magnetic field?",
+      "options": [
+        "स्थायी संतुलन / Stable equilibrium",
+        "अस्थायी संतुलन / Unstable equilibrium",
+        "उदासीन संतुलन / Neutral equilibrium",
+        "असंतुलन / Non-equilibrium"
+      ],
+      "answer": 1,
+      "explanation": "θ = 180° पर स्थितिज ऊर्जा अधिकतम (+MB) होती है। / Maximum potential energy makes it unstable."
+    },
+    {
+      "id": "C12PHY-05-106",
+      "q": "किसी छड़ चुम्बक के ध्रुवों पर बल-आघूर्ण τ = 0 कब होता है? / Torque on a bar magnet in a uniform field is zero at:",
+      "options": [
+        "θ = 0° या 180°",
+        "θ = 45°",
+        "θ = 270°",
+        "θ = 90°"
+      ],
+      "answer": 0,
+      "explanation": "sin0° = sin180° = 0। / Zero torque when aligned parallel or antiparallel."
+    },
+    {
+      "id": "C12PHY-05-107",
+      "q": "एक समान चुम्बकीय क्षेत्र में M⃗ और B⃗ के बीच किस कोण पर चुम्बकीय स्थितिज ऊर्जा शून्य होती है? / At what angle between M⃗ and B⃗ is potential energy taken as zero?",
+      "options": [
+        "0°",
+        "180°",
+        "60°",
+        "90°"
+      ],
+      "answer": 3,
+      "explanation": "U = -MB cos90° = 0। / Zero potential energy at 90°."
+    },
+    {
+      "id": "C12PHY-05-108",
+      "q": "लौहचुम्बकीय पदार्थों में डोमेन का आकार लगभग कितना होता है? / Typical size of a magnetic domain in a ferromagnetic material is:",
+      "options": [
+        "1 m",
+        "लगभग 1 mm (10⁻³ m या ~10¹¹ परमाणु) / ~1 mm (~10¹¹ atoms)",
+        "10 cm",
+        "10⁻¹⁵ m"
+      ],
+      "answer": 1,
+      "explanation": "एनसीईआरटी के अनुसार डोमेन में लगभग 10¹¹ परमाणु होते हैं। / NCERT states ~10¹¹ atoms per domain."
+    },
+    {
+      "id": "C12PHY-05-109",
+      "q": "एक दण्ड चुम्बक का चुम्बकीय आघूर्ण 2 A m² है। इसे 0.1 T के क्षेत्र में 90° रखने पर बल-आघूर्ण होगा: / Torque on a 2 A m² magnet placed perpendicular to a 0.1 T field is:",
+      "options": [
+        "2.0 N m",
+        "0.2 N m",
+        "0.02 N m",
+        "20 N m"
+      ],
+      "answer": 1,
+      "explanation": "τ = MB sin90° = 2 × 0.1 = 0.2 N·m। / τ = 0.2 N m."
+    },
+    {
+      "id": "C12PHY-05-110",
+      "q": "चुम्बकीय तीव्रता H की विमा (dimensions) क्या है? / What is the dimensional formula of magnetic intensity H?",
+      "options": [
+        "[M T⁻² A⁻¹]",
+        "[L A]",
+        "[L² A]",
+        "[L⁻¹ A]"
+      ],
+      "answer": 3,
+      "explanation": "H का मात्रक A/m है, अतः विमा [L⁻¹A]। / Unit A/m gives [L⁻¹A]."
+    },
+    {
+      "id": "C12PHY-05-111",
+      "q": "एकल छड़ चुम्बक के दोनों सिरों के पास क्षेत्र रेखाएँ कैसी होती हैं? / Near the poles of a bar magnet, magnetic field lines are:",
+      "options": [
+        "अधिक विरल / Very sparse",
+        "अधिक सघन / Very dense (crowded)",
+        "शून्य / Zero",
+        "समानांतर / Parallel"
+      ],
+      "answer": 1,
+      "explanation": "ध्रुवों के निकट चुम्बकीय क्षेत्र सर्वाधिक प्रबल होता है। / Poles have the strongest field."
+    },
+    {
+      "id": "C12PHY-05-112",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के चुम्बकीय ध्रुवों पर क्षैतिज घटक B_H का मान कितना होता है? / Value of horizontal component B_H of Earth's magnetic field at the magnetic poles is:",
+      "options": [
+        "अधिकतम / Maximum",
+        "अनंत / Infinite",
+        "B_V के बराबर / Equal to B_V",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "δ = 90° ⇒ B_H = B cos90° = 0। / Zero at magnetic poles. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-113",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के चुम्बकीय विषुवत् रेखा पर ऊर्ध्वाधर घटक B_V का मान होता है: / Value of vertical component B_V of Earth's magnetic field at the magnetic equator is:",
+      "options": [
+        "शून्य / Zero",
+        "B_H के बराबर / Equal to B_H",
+        "अधिकतम / Maximum",
+        "अनंत / Infinite"
+      ],
+      "answer": 0,
+      "explanation": "δ = 0° ⇒ B_V = B sin0° = 0। / Zero at magnetic equator. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-114",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक स्थान पर नमन कोण 30° है। यदि B_V = 0.15 G हो, तो B का मान होगा: / If dip angle is 30° and vertical component B_V = 0.15 G, total field B is:",
+      "options": [
+        "0.60 G",
+        "0.26 G",
+        "0.15 G",
+        "0.30 G"
+      ],
+      "answer": 3,
+      "explanation": "B_V = B sin30° = B/2 ⇒ B = 0.30 G। / B = 0.30 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-115",
+      "q": "चुम्बकीय प्रवृत्ति χ = C/T में क्यूरी नियतांक C किस पर निर्भर करता है? / In Curie's law χ = C/T, Curie constant C depends on:",
+      "options": [
+        "केवल बाह्य क्षेत्र पर",
+        "केवल आकार पर",
+        "पदार्थ की प्रकृति पर / Nature of material",
+        "केवल ताप पर"
+      ],
+      "answer": 2,
+      "explanation": "C प्रत्येक अनुचुम्बकीय पदार्थ का अभिलाक्षणिक नियतांक है। / Material constant."
+    },
+    {
+      "id": "C12PHY-05-116",
+      "q": "एक छड़ चुम्बक के ध्रुवों को विपरीत दिशा में रखने (θ = 180°) पर बल-आघूर्ण और स्थितिज ऊर्जा क्रमशः हैं: / At θ = 180° in uniform field B, torque and potential energy of a magnet M are:",
+      "options": [
+        "0, +MB",
+        "0, -MB",
+        "-MB, 0",
+        "MB, 0"
+      ],
+      "answer": 0,
+      "explanation": "sin180° = 0 और cos180° = -1। / Unstable equilibrium."
+    },
+    {
+      "id": "C12PHY-05-117",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर पृथ्वी का कुल चुम्बकीय क्षेत्र B और क्षैतिज घटक B_H बराबर हैं। नमन कोण होगा: / If total field B equals horizontal component B_H at a place, dip angle is:",
+      "options": [
+        "90°",
+        "0°",
+        "60°",
+        "45°"
+      ],
+      "answer": 1,
+      "explanation": "cosδ = B_H/B = 1 ⇒ δ = 0°। / Magnetic equator. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-118",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर पृथ्वी का कुल क्षेत्र B और ऊर्ध्वाधर घटक B_V बराबर हैं। नमन कोण होगा: / If B equals vertical component B_V, angle of dip is:",
+      "options": [
+        "0°",
+        "45°",
+        "90°",
+        "30°"
+      ],
+      "answer": 2,
+      "explanation": "sinδ = 1 ⇒ δ = 90°। / Magnetic pole. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-119",
+      "q": "निम्न में से कौन-सा पदार्थ सबसे प्रबल लौहचुम्बकीय है? / Which material shows strong ferromagnetism?",
+      "options": [
+        "जल (H₂O)",
+        "कोबाल्ट (Co)",
+        "ताँबा (Cu)",
+        "एल्युमीनियम (Al)"
+      ],
+      "answer": 1,
+      "explanation": "Fe, Co, Ni प्रबल लौहचुम्बकीय हैं। / Cobalt is ferromagnetic."
+    },
+    {
+      "id": "C12PHY-05-120",
+      "q": "निम्न में से किसकी आपेक्षिक चुम्बकशीलता μᵣ > 1 (लगभग 1.00002) होती है? / A material with μᵣ slightly greater than 1 is:",
+      "options": [
+        "प्रतिचुम्बकीय / Diamagnetic",
+        "निर्वात्",
+        "अतिचालक",
+        "अनुचुम्बकीय / Paramagnetic"
+      ],
+      "answer": 3,
+      "explanation": "अल्प धनात्मक χ ⇒ अनुचुम्बकीय। / Paramagnetic."
+    },
+    {
+      "id": "C12PHY-05-121",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक लौहचुम्बकीय पदार्थ को स्थायी चुम्बक बनाने हेतु किसकी आवश्यकता होती है? / For permanent magnets, the hysteresis loop should be:",
+      "options": [
+        "अति संकरा",
+        "शून्य क्षेत्रफल",
+        "चौड़ा और ऊँचा (उच्च धारणशीलता व निग्राहिता) / Wide and tall",
+        "रैखिक"
+      ],
+      "answer": 2,
+      "explanation": "ताकि चुम्बकत्व आसानी से नष्ट न हो। / Wide loop gives high coercivity. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-122",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] विद्युत चुम्बक के क्रोड हेतु B-H लूप कैसा होना चाहिए? / For an electromagnet core, the B-H hysteresis loop should be:",
+      "options": [
+        "संकरा (कम शैथिल्य हानि) / Narrow (low hysteresis loss)",
+        "अत्यधिक चौड़ा",
+        "अपरिभाषित",
+        "आयताकार ऊँचा"
+      ],
+      "answer": 0,
+      "explanation": "नर्म लोहा आदर्श है। / Soft iron has narrow loop. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-123",
+      "q": "चुम्बकीय द्विध्रुव आघूर्ण का विमीय सूत्र है: / Dimensional formula of magnetic dipole moment M is:",
+      "options": [
+        "[M L² A]",
+        "[L² A]",
+        "[L A]",
+        "[L⁻² A]"
+      ],
+      "answer": 1,
+      "explanation": "M = IA ⇒ [A][L²] = [L²A]। / [M] = [L²A]."
+    },
+    {
+      "id": "C12PHY-05-124",
+      "q": "चुम्बकशीलता (μ) का मात्रक निम्न में से कौन-सा है? / Which is a valid SI unit of magnetic permeability μ?",
+      "options": [
+        "A / m",
+        "H / m (हेनरी/मीटर)",
+        "Wb / m",
+        "T / m"
+      ],
+      "answer": 1,
+      "explanation": "μ₀ = 4π×10⁻⁷ H/m। / Henry per metre."
+    },
+    {
+      "id": "C12PHY-05-125",
+      "q": "प्रतिचुम्बकीय पदार्थ के परमाणुओं में इलेक्ट्रॉनों की संख्या कैसी होती है? / Atoms of diamagnetic substances typically have:",
+      "options": [
+        "केवल एक इलेक्ट्रॉन",
+        "कई अयुग्मित इलेक्ट्रॉन",
+        "मुक्त प्रोटॉन",
+        "युग्मित इलेक्ट्रॉन (परिणामी आघूर्ण शून्य) / Paired electrons with zero net moment"
+      ],
+      "answer": 3,
+      "explanation": "युग्मित स्पिन एक-दूसरे को निरस्त कर देते हैं। / Zero permanent dipole moment."
+    },
+    {
+      "id": "C12PHY-05-126",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] पृथ्वी के चुम्बकीय क्षेत्र में किसी स्थान पर दिक्पात कोण 15° पूर्व का अर्थ है: / Declination of 15° East means:",
+      "options": [
+        "चुम्बकीय उत्तर भौगोलिक उत्तर से 15° पूर्व की ओर है / Magnetic north is 15° east of true north",
+        "B_H शून्य है",
+        "चुम्बक ऊर्ध्वाधर है",
+        "नमन कोण 15° है"
+      ],
+      "answer": 0,
+      "explanation": "सही दिशा जानने के लिए दिक्पात आवश्यक है। / Difference between magnetic and true north. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-127",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 0.3 G तथा B_V = 0.4 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 0.3 G and B_V = 0.4 G, total Earth field B is:",
+      "options": [
+        "0.1 G",
+        "0.5 G",
+        "1.0 G",
+        "0.7 G"
+      ],
+      "answer": 1,
+      "explanation": "B = √(0.3² + 0.4²) = 0.5 G। / B = 0.5 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-128",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 0.6 G तथा B_V = 0.8 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 0.6 G and B_V = 0.8 G, total Earth field B is:",
+      "options": [
+        "2.0 G",
+        "0.2 G",
+        "1.0 G",
+        "1.4 G"
+      ],
+      "answer": 2,
+      "explanation": "B = √(0.6² + 0.8²) = 1.0 G। / B = 1.0 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-129",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 0.5 G तथा B_V = 1.2 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 0.5 G and B_V = 1.2 G, total Earth field B is:",
+      "options": [
+        "0.7 G",
+        "1.7 G",
+        "1.3 G",
+        "2.6 G"
+      ],
+      "answer": 2,
+      "explanation": "B = √(0.5² + 1.2²) = 1.3 G। / B = 1.3 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-130",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 0.8 G तथा B_V = 1.5 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 0.8 G and B_V = 1.5 G, total Earth field B is:",
+      "options": [
+        "0.7 G",
+        "1.7 G",
+        "3.4 G",
+        "2.3 G"
+      ],
+      "answer": 1,
+      "explanation": "B = √(0.8² + 1.5²) = 1.7 G। / B = 1.7 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-131",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 0.9 G तथा B_V = 1.2 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 0.9 G and B_V = 1.2 G, total Earth field B is:",
+      "options": [
+        "3.0 G",
+        "2.1 G",
+        "0.3 G",
+        "1.5 G"
+      ],
+      "answer": 3,
+      "explanation": "B = √(0.9² + 1.2²) = 1.5 G। / B = 1.5 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-132",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 1.2 G तथा B_V = 1.6 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 1.2 G and B_V = 1.6 G, total Earth field B is:",
+      "options": [
+        "2.0 G",
+        "2.8 G",
+        "4.0 G",
+        "0.4 G"
+      ],
+      "answer": 0,
+      "explanation": "B = √(1.2² + 1.6²) = 2.0 G। / B = 2.0 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-133",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 0.4 G तथा B_V = 0.3 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 0.4 G and B_V = 0.3 G, total Earth field B is:",
+      "options": [
+        "0.5 G",
+        "0.7 G",
+        "0.1 G",
+        "1.0 G"
+      ],
+      "answer": 0,
+      "explanation": "B = √(0.4² + 0.3²) = 0.5 G। / B = 0.5 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-134",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 1.0 G तथा B_V = 2.4 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 1.0 G and B_V = 2.4 G, total Earth field B is:",
+      "options": [
+        "1.4 G",
+        "5.2 G",
+        "3.4 G",
+        "2.6 G"
+      ],
+      "answer": 3,
+      "explanation": "B = √(1.0² + 2.4²) = 2.6 G। / B = 2.6 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-135",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 1.5 G तथा B_V = 2.0 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 1.5 G and B_V = 2.0 G, total Earth field B is:",
+      "options": [
+        "2.5 G",
+        "0.5 G",
+        "5.0 G",
+        "3.5 G"
+      ],
+      "answer": 0,
+      "explanation": "B = √(1.5² + 2.0²) = 2.5 G। / B = 2.5 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-136",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] किसी स्थान पर B_H = 0.7 G तथा B_V = 2.4 G है। परिणामी चुम्बकीय क्षेत्र होगा: / If B_H = 0.7 G and B_V = 2.4 G, total Earth field B is:",
+      "options": [
+        "1.7 G",
+        "5.0 G",
+        "2.5 G",
+        "3.1 G"
+      ],
+      "answer": 2,
+      "explanation": "B = √(0.7² + 2.4²) = 2.5 G। / B = 2.5 G. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-137",
+      "q": "चुम्बकीय आघूर्ण 0.5 A m² वाले छड़ चुम्बक पर 0.4 T के क्षेत्र में अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 0.5 A m² bar magnet in a 0.4 T field is:",
+      "options": [
+        "0.2 N m",
+        "0.4 N m",
+        "0.1 N m",
+        "1.2 N m"
+      ],
+      "answer": 0,
+      "explanation": "τ_max = MB = 0.5×0.4 = 0.2 N·m। / τ_max = 0.2 N m."
+    },
+    {
+      "id": "C12PHY-05-138",
+      "q": "चुम्बकीय आघूर्ण 1.5 A m² वाले छड़ चुम्बक पर 0.2 T के क्षेत्र में अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 1.5 A m² bar magnet in a 0.2 T field is:",
+      "options": [
+        "0.3 N m",
+        "0.15 N m",
+        "0.6 N m",
+        "1.3 N m"
+      ],
+      "answer": 0,
+      "explanation": "τ_max = MB = 1.5×0.2 = 0.3 N·m। / τ_max = 0.3 N m."
+    },
+    {
+      "id": "C12PHY-05-139",
+      "q": "चुम्बकीय आघूर्ण 3.0 A m² वाले छड़ चुम्बक पर 0.5 T के क्षेत्र में अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 3.0 A m² bar magnet in a 0.5 T field is:",
+      "options": [
+        "0.75 N m",
+        "2.5 N m",
+        "3.0 N m",
+        "1.5 N m"
+      ],
+      "answer": 3,
+      "explanation": "τ_max = MB = 3.0×0.5 = 1.5 N·m। / τ_max = 1.5 N m."
+    },
+    {
+      "id": "C12PHY-05-140",
+      "q": "चुम्बकीय आघूर्ण 1.0 A m² वाले छड़ चुम्बक पर 0.8 T के क्षेत्र में अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 1.0 A m² bar magnet in a 0.8 T field is:",
+      "options": [
+        "0.4 N m",
+        "0.8 N m",
+        "1.8 N m",
+        "1.6 N m"
+      ],
+      "answer": 1,
+      "explanation": "τ_max = MB = 1.0×0.8 = 0.8 N·m। / τ_max = 0.8 N m."
+    },
+    {
+      "id": "C12PHY-05-141",
+      "q": "चुम्बकीय आघूर्ण 2.0 A m² वाले छड़ चुम्बक पर 0.6 T के क्षेत्र में अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 2.0 A m² bar magnet in a 0.6 T field is:",
+      "options": [
+        "2.2 N m",
+        "0.6 N m",
+        "2.4 N m",
+        "1.2 N m"
+      ],
+      "answer": 3,
+      "explanation": "τ_max = MB = 2.0×0.6 = 1.2 N·m। / τ_max = 1.2 N m."
+    },
+    {
+      "id": "C12PHY-05-142",
+      "q": "चुम्बकीय आघूर्ण 3.5 A m² वाले छड़ चुम्बक पर 0.4 T के क्षेत्र में अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 3.5 A m² bar magnet in a 0.4 T field is:",
+      "options": [
+        "0.7 N m",
+        "1.4 N m",
+        "2.8 N m",
+        "2.4 N m"
+      ],
+      "answer": 1,
+      "explanation": "τ_max = MB = 3.5×0.4 = 1.4 N·m। / τ_max = 1.4 N m."
+    },
+    {
+      "id": "C12PHY-05-143",
+      "q": "चुम्बकीय आघूर्ण 6.0 A m² वाले छड़ चुम्बक पर 0.5 T के क्षेत्र में अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 6.0 A m² bar magnet in a 0.5 T field is:",
+      "options": [
+        "6.0 N m",
+        "4.0 N m",
+        "1.5 N m",
+        "3.0 N m"
+      ],
+      "answer": 3,
+      "explanation": "τ_max = MB = 6.0×0.5 = 3.0 N·m। / τ_max = 3.0 N m."
+    },
+    {
+      "id": "C12PHY-05-144",
+      "q": "2 A m² आघूर्ण वाले चुम्बक को 0.3 T क्षेत्र में 0° से 180° घुमाने में कार्य होगा: / Work done rotating a 2 A m² magnet from 0° to 180° in a 0.3 T field is:",
+      "options": [
+        "1.2 J",
+        "2.4 J",
+        "0.6 J",
+        "0 J"
+      ],
+      "answer": 0,
+      "explanation": "W = 2MB = 2×2×0.3 = 1.2 J। / W = 1.2 J."
+    },
+    {
+      "id": "C12PHY-05-145",
+      "q": "4 A m² आघूर्ण वाले चुम्बक को 0.5 T क्षेत्र में 0° से 180° घुमाने में कार्य होगा: / Work done rotating a 4 A m² magnet from 0° to 180° in a 0.5 T field is:",
+      "options": [
+        "0 J",
+        "8.0 J",
+        "2.0 J",
+        "4.0 J"
+      ],
+      "answer": 3,
+      "explanation": "W = 2MB = 2×4×0.5 = 4.0 J। / W = 4.0 J."
+    },
+    {
+      "id": "C12PHY-05-146",
+      "q": "1 A m² आघूर्ण वाले चुम्बक को 0.6 T क्षेत्र में 0° से 180° घुमाने में कार्य होगा: / Work done rotating a 1 A m² magnet from 0° to 180° in a 0.6 T field is:",
+      "options": [
+        "1.2 J",
+        "2.4 J",
+        "0.6 J",
+        "0 J"
+      ],
+      "answer": 0,
+      "explanation": "W = 2MB = 2×1×0.6 = 1.2 J। / W = 1.2 J."
+    },
+    {
+      "id": "C12PHY-05-147",
+      "q": "3 A m² आघूर्ण वाले चुम्बक को 0.4 T क्षेत्र में 0° से 180° घुमाने में कार्य होगा: / Work done rotating a 3 A m² magnet from 0° to 180° in a 0.4 T field is:",
+      "options": [
+        "1.2 J",
+        "4.8 J",
+        "0 J",
+        "2.4 J"
+      ],
+      "answer": 3,
+      "explanation": "W = 2MB = 2×3×0.4 = 2.4 J। / W = 2.4 J."
+    },
+    {
+      "id": "C12PHY-05-148",
+      "q": "5 A m² आघूर्ण वाले चुम्बक को 0.1 T क्षेत्र में 0° से 180° घुमाने में कार्य होगा: / Work done rotating a 5 A m² magnet from 0° to 180° in a 0.1 T field is:",
+      "options": [
+        "2.0 J",
+        "0.5 J",
+        "1.0 J",
+        "0 J"
+      ],
+      "answer": 2,
+      "explanation": "W = 2MB = 2×5×0.1 = 1.0 J। / W = 1.0 J."
+    },
+    {
+      "id": "C12PHY-05-149",
+      "q": "6 A m² आघूर्ण वाले चुम्बक को 0.2 T क्षेत्र में 0° से 180° घुमाने में कार्य होगा: / Work done rotating a 6 A m² magnet from 0° to 180° in a 0.2 T field is:",
+      "options": [
+        "2.4 J",
+        "0 J",
+        "1.2 J",
+        "4.8 J"
+      ],
+      "answer": 0,
+      "explanation": "W = 2MB = 2×6×0.2 = 2.4 J। / W = 2.4 J."
+    },
+    {
+      "id": "C12PHY-05-150",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] यदि किसी स्थान पर नमन कोण δ = 15° है, तो B_V / B_H का मान लगभग होगा: / If angle of dip at a place is 15°, ratio B_V/B_H is approximately:",
+      "options": [
+        "1.00",
+        "0.00",
+        "3.7",
+        "0.27"
+      ],
+      "answer": 3,
+      "explanation": "tan(15°) ≈ 0.27। / tan(15°) ≈ 0.27. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-151",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] यदि किसी स्थान पर नमन कोण δ = 37° है, तो B_V / B_H का मान लगभग होगा: / If angle of dip at a place is 37°, ratio B_V/B_H is approximately:",
+      "options": [
+        "1.33",
+        "1.00",
+        "0.00",
+        "0.75"
+      ],
+      "answer": 3,
+      "explanation": "tan(37°) ≈ 0.75। / tan(37°) ≈ 0.75. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-152",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] यदि किसी स्थान पर नमन कोण δ = 53° है, तो B_V / B_H का मान लगभग होगा: / If angle of dip at a place is 53°, ratio B_V/B_H is approximately:",
+      "options": [
+        "0.00",
+        "0.75",
+        "1.33",
+        "1.00"
+      ],
+      "answer": 2,
+      "explanation": "tan(53°) ≈ 1.33। / tan(53°) ≈ 1.33. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-153",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] यदि किसी स्थान पर नमन कोण δ = 75° है, तो B_V / B_H का मान लगभग होगा: / If angle of dip at a place is 75°, ratio B_V/B_H is approximately:",
+      "options": [
+        "0.00",
+        "1.00",
+        "3.73",
+        "0.27"
+      ],
+      "answer": 2,
+      "explanation": "tan(75°) ≈ 3.73। / tan(75°) ≈ 3.73. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-05-154",
+      "q": "चुम्बकीय आघूर्ण 1 A m² वाले छोटे छड़ चुम्बक से 1 m अक्षीय दूरी पर चुम्बकीय क्षेत्र होगा: / Axial magnetic field at 1 m from a short bar magnet of moment 1 A m² is:",
+      "options": [
+        "2.0 × 10⁻⁷ T",
+        "1.0 × 10⁻⁷ T",
+        "4.0 × 10⁻⁷ T",
+        "8.0 × 10⁻⁷ T"
+      ],
+      "answer": 0,
+      "explanation": "B = (μ₀/4π)(2M/r³) = 2.0 × 10⁻⁷ T। / B = 2.0 × 10⁻⁷ T."
+    },
+    {
+      "id": "C12PHY-05-155",
+      "q": "चुम्बकीय आघूर्ण 2 A m² वाले छोटे छड़ चुम्बक से 1 m अक्षीय दूरी पर चुम्बकीय क्षेत्र होगा: / Axial magnetic field at 1 m from a short bar magnet of moment 2 A m² is:",
+      "options": [
+        "2.0 × 10⁻⁷ T",
+        "16.0 × 10⁻⁷ T",
+        "4.0 × 10⁻⁷ T",
+        "8.0 × 10⁻⁷ T"
+      ],
+      "answer": 2,
+      "explanation": "B = (μ₀/4π)(2M/r³) = 4.0 × 10⁻⁷ T। / B = 4.0 × 10⁻⁷ T."
+    },
+    {
+      "id": "C12PHY-05-156",
+      "q": "चुम्बकीय आघूर्ण 4 A m² वाले छोटे छड़ चुम्बक से 1 m अक्षीय दूरी पर चुम्बकीय क्षेत्र होगा: / Axial magnetic field at 1 m from a short bar magnet of moment 4 A m² is:",
+      "options": [
+        "16.0 × 10⁻⁷ T",
+        "8.0 × 10⁻⁷ T",
+        "4.0 × 10⁻⁷ T",
+        "32.0 × 10⁻⁷ T"
+      ],
+      "answer": 1,
+      "explanation": "B = (μ₀/4π)(2M/r³) = 8.0 × 10⁻⁷ T। / B = 8.0 × 10⁻⁷ T."
+    },
+    {
+      "id": "C12PHY-05-157",
+      "q": "चुम्बकीय आघूर्ण 5 A m² वाले छोटे छड़ चुम्बक से 1 m अक्षीय दूरी पर चुम्बकीय क्षेत्र होगा: / Axial magnetic field at 1 m from a short bar magnet of moment 5 A m² is:",
+      "options": [
+        "40.0 × 10⁻⁷ T",
+        "20.0 × 10⁻⁷ T",
+        "5.0 × 10⁻⁷ T",
+        "10.0 × 10⁻⁷ T"
+      ],
+      "answer": 3,
+      "explanation": "B = (μ₀/4π)(2M/r³) = 10.0 × 10⁻⁷ T। / B = 10.0 × 10⁻⁷ T."
+    },
+    {
+      "id": "C12PHY-05-158",
+      "q": "चुम्बकीय आघूर्ण 8 A m² वाले छोटे छड़ चुम्बक से 1 m अक्षीय दूरी पर चुम्बकीय क्षेत्र होगा: / Axial magnetic field at 1 m from a short bar magnet of moment 8 A m² is:",
+      "options": [
+        "16.0 × 10⁻⁷ T",
+        "64.0 × 10⁻⁷ T",
+        "32.0 × 10⁻⁷ T",
+        "8.0 × 10⁻⁷ T"
+      ],
+      "answer": 0,
+      "explanation": "B = (μ₀/4π)(2M/r³) = 16.0 × 10⁻⁷ T। / B = 16.0 × 10⁻⁷ T."
+    }
+  ]
+}

@@ -1,0 +1,1915 @@
+{
+  "chapter": 11,
+  "chapterName": "विकिरण तथा द्रव्य की द्वैत प्रकृति / Dual Nature of Radiation and Matter",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-11-001",
+      "q": "प्रकाश विद्युत प्रभाव (Photoelectric effect) की खोज किस वैज्ञानिक ने की थी? / Who discovered the photoelectric effect?",
+      "options": [
+        "आइंस्टीन / Einstein",
+        "बोर / Bohr",
+        "हेनरिक हर्ट्ज / Heinrich Hertz",
+        "रदरफोर्ड / Rutherford"
+      ],
+      "answer": 2,
+      "explanation": "1887 में हर्ट्ज ने इसकी खोज की और 1905 में आइंस्टीन ने इसकी व्याख्या की। / Discovered by Hertz; explained by Einstein."
+    },
+    {
+      "id": "C12PHY-11-002",
+      "q": "प्रकाश विद्युत प्रभाव की सफल व्याख्या किस सिद्धांत से की गई? / Photoelectric effect was successfully explained using:",
+      "options": [
+        "हाइगेन्स तरंग सिद्धांत",
+        "मैक्सवेल तरंग सिद्धांत",
+        "आइंस्टीन का क्वांटम (फोटॉन) सिद्धांत / Einstein's quantum (photon) theory",
+        "न्यूटन का कणिका सिद्धांत"
+      ],
+      "answer": 2,
+      "explanation": "प्रकाश ऊर्जा के क्वांटा (फोटॉन, E = hν) के रूप में आता है। / Energy arrives in discrete photons."
+    },
+    {
+      "id": "C12PHY-11-003",
+      "q": "फोटॉन का विराम द्रव्यमान (rest mass) कितना होता है? / What is the rest mass of a photon?",
+      "options": [
+        "1.6 × 10⁻²⁷ kg",
+        "h / c",
+        "9.1 × 10⁻³¹ kg",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "फोटॉन सदैव प्रकाश की चाल c से चलता है और इसका विराम द्रव्यमान शून्य है। / Rest mass is zero."
+    },
+    {
+      "id": "C12PHY-11-004",
+      "q": "फोटॉन पर विद्युत आवेश कितना होता है? / What is the electric charge on a photon?",
+      "options": [
+        "शून्य (उदासीन) / Zero (neutral)",
+        "+e",
+        "-e",
+        "±e"
+      ],
+      "answer": 0,
+      "explanation": "अतः यह विद्युत व चुम्बकीय क्षेत्रों से विक्षेपित नहीं होता। / Photons are neutral."
+    },
+    {
+      "id": "C12PHY-11-005",
+      "q": "प्लैंक नियतांक (h) का SI मात्रक और विमीय सूत्र है: / SI unit and dimensional formula of Planck's constant (h) are:",
+      "options": [
+        "J·s, [M L² T⁻¹]",
+        "J·s⁻¹, [M L T⁻¹]",
+        "N·m, [M L² T⁻²]",
+        "J/s, [M L² T⁻³]"
+      ],
+      "answer": 0,
+      "explanation": "E = hν ⇒ h = E/ν का मात्रक J·s (कोणीय संवेग के समान)। / Same dimensions as angular momentum."
+    },
+    {
+      "id": "C12PHY-11-006",
+      "q": "प्लैंक नियतांक h का संख्यात्मक मान है: / Approximate value of Planck's constant h is:",
+      "options": [
+        "9.1 × 10⁻³¹ J·s",
+        "6.63 × 10⁻²⁷ J·s",
+        "1.6 × 10⁻¹⁹ J·s",
+        "6.63 × 10⁻³⁴ J·s"
+      ],
+      "answer": 3,
+      "explanation": "h ≈ 6.626 × 10⁻³⁴ J·s। / Standard physical constant."
+    },
+    {
+      "id": "C12PHY-11-007",
+      "q": "एक फोटॉन की ऊर्जा (E) और संवेग (p) का सूत्र है: / Energy E and momentum p of a photon of wavelength λ are:",
+      "options": [
+        "E = hλ / c, p = hλ",
+        "E = hc / λ, p = h / λ",
+        "E = hν, p = hνc",
+        "E = h / λ, p = hc / λ"
+      ],
+      "answer": 1,
+      "explanation": "E = pc और p = h/λ। / Standard photon relations."
+    },
+    {
+      "id": "C12PHY-11-008",
+      "q": "आइंस्टीन का प्रकाश विद्युत समीकरण है: / Einstein's photoelectric equation is:",
+      "options": [
+        "K_max = hν - φ₀ = h(ν - ν₀)",
+        "K_max = φ₀ - hν",
+        "K_max = hν / φ₀",
+        "K_max = hν + φ₀"
+      ],
+      "answer": 0,
+      "explanation": "जहाँ φ₀ = hν₀ कार्य फलन है। / φ₀ is the work function."
+    },
+    {
+      "id": "C12PHY-11-009",
+      "q": "कार्य फलन (work function φ₀) का SI मात्रक क्या होता है? / What is the unit commonly used for work function φ₀?",
+      "options": [
+        "हर्ट्ज (Hz)",
+        "एम्पियर (A)",
+        "इलेक्ट्रॉन-वोल्ट (eV) / SI में जूल (J)",
+        "वोल्ट (V)"
+      ],
+      "answer": 2,
+      "explanation": "धातु से इलेक्ट्रॉन निकालने की न्यूनतम ऊर्जा। / Minimum energy to eject an electron."
+    },
+    {
+      "id": "C12PHY-11-010",
+      "q": "निरोधी विभव (stopping potential V₀) और अधिकतम गतिज ऊर्जा (K_max) में संबंध है: / Relation between stopping potential V₀ and maximum KE of photoelectrons is:",
+      "options": [
+        "K_max = V₀ / e",
+        "K_max = e V₀",
+        "K_max = e / V₀",
+        "V₀ = e K_max"
+      ],
+      "answer": 1,
+      "explanation": "V₀ प्रकाश की आवृत्ति पर निर्भर करता है, तीव्रता पर नहीं। / V₀ depends on frequency, not intensity."
+    },
+    {
+      "id": "C12PHY-11-011",
+      "q": "प्रकाश विद्युत उत्सर्जन में देहली आवृत्ति (threshold frequency ν₀) क्या है? / What is threshold frequency (ν₀)?",
+      "options": [
+        "तीव्रता की माप",
+        "अधिकतम आवृत्ति",
+        "वह न्यूनतम आवृत्ति जिसके नीचे प्रकाश विद्युत उत्सर्जन नहीं होता / Minimum frequency below which no photoemission occurs",
+        "प्रकाश की औसत आवृत्ति"
+      ],
+      "answer": 2,
+      "explanation": "ν < ν₀ पर चाहे तीव्रता कितनी भी हो, इलेक्ट्रॉन नहीं निकलते। / No emission below ν₀."
+    },
+    {
+      "id": "C12PHY-11-012",
+      "q": "प्रकाश विद्युत धारा (photoelectric current) किसके अनुक्रमानुपाती होती है (जब ν > ν₀)? / For ν > ν₀, photoelectric current is directly proportional to:",
+      "options": [
+        "तरंगदैर्ध्य",
+        "आपतित प्रकाश की तीव्रता / Intensity of incident light",
+        "प्रकाश की आवृत्ति",
+        "धातु का द्रव्यमान"
+      ],
+      "answer": 1,
+      "explanation": "अधिक तीव्रता ⇒ प्रति सेकंड अधिक फोटॉन ⇒ अधिक उत्सर्जित इलेक्ट्रॉन। / More photons per second means more photoelectrons."
+    },
+    {
+      "id": "C12PHY-11-013",
+      "q": "उत्सर्जित फोटोइलेक्ट्रॉनों की अधिकतम गतिज ऊर्जा किस पर निर्भर करती है? / Maximum kinetic energy of emitted photoelectrons depends on:",
+      "options": [
+        "केवल प्लेट क्षेत्रफल पर",
+        "आपतित प्रकाश की आवृत्ति और धातु की प्रकृति (φ₀) पर / Frequency of incident light and work function of metal",
+        "आपतन समय पर",
+        "प्रकाश की तीव्रता पर"
+      ],
+      "answer": 1,
+      "explanation": "तीव्रता बढ़ाने से K_max नहीं बढ़ती। / Independent of intensity."
+    },
+    {
+      "id": "C12PHY-11-014",
+      "q": "निरोधी विभव (V₀) और आपतित आवृत्ति (ν) के बीच ग्राफ की प्रवणता (slope) क्या होती है? / The slope of the stopping potential (V₀) vs frequency (ν) graph is:",
+      "options": [
+        "φ₀ / e",
+        "h / e",
+        "e / h",
+        "h"
+      ],
+      "answer": 1,
+      "explanation": "V₀ = (h/e)ν - φ₀/e ⇒ ढाल = h/e (सभी धातुओं के लिए समान)। / Universal slope h/e."
+    },
+    {
+      "id": "C12PHY-11-015",
+      "q": "विभिन्न धातुओं के लिए V₀ बनाम ν ग्राफ की रेखाएँ कैसी होती हैं? / The V₀ vs ν graphs for different metals are:",
+      "options": [
+        "परस्पर लंबवत्",
+        "वक्राकार",
+        "परस्पर समानांतर / Parallel to each other",
+        "एक बिंदु पर मिलती हैं"
+      ],
+      "answer": 2,
+      "explanation": "सभी की ढाल h/e समान होती है। / Same slope h/e for all metals."
+    },
+    {
+      "id": "C12PHY-11-016",
+      "q": "निम्न में से किस धातु का कार्य फलन सबसे कम होता है (सबसे अधिक प्रकाश-सुग्राही)? / Which metal has the lowest work function (most photosensitive)?",
+      "options": [
+        "प्लैटिनम (Pt)",
+        "सीज़ियम (Cs)",
+        "लोहा (Fe)",
+        "ताँबा (Cu)"
+      ],
+      "answer": 1,
+      "explanation": "सीज़ियम (φ₀ ≈ 2.14 eV) सबसे सुग्राही धातु है। / Caesium has ~2.14 eV work function."
+    },
+    {
+      "id": "C12PHY-11-017",
+      "q": "डी-ब्रॉग्ली (de Broglie) के अनुसार द्रव्य तरंग की तरंगदैर्ध्य (λ) का सूत्र है: / According to de Broglie, the wavelength of a matter wave of momentum p is:",
+      "options": [
+        "λ = h / p = h / (mv)",
+        "λ = p / h",
+        "λ = h / (mv²)",
+        "λ = h m v"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/√(2mK)। / λ = h/p."
+    },
+    {
+      "id": "C12PHY-11-018",
+      "q": "V वोल्ट से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य का लगभग सूत्र (Å में) है: / Approximate de Broglie wavelength (in Å) of an electron accelerated through potential difference V is:",
+      "options": [
+        "λ ≈ 122.7 / √V Å",
+        "λ ≈ 12.27 √V Å",
+        "λ ≈ 12.27 / √V Å",
+        "λ ≈ 1.227 / √V Å"
+      ],
+      "answer": 2,
+      "explanation": "V = 100 V के लिए λ ≈ 1.227 Å। / For V = 100 V, λ ≈ 1.227 Å."
+    },
+    {
+      "id": "C12PHY-11-019",
+      "q": "100 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / De Broglie wavelength of an electron accelerated through 100 V is approximately:",
+      "options": [
+        "1.23 Å (0.123 nm)",
+        "123 Å",
+        "12.27 Å",
+        "0.012 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√100 = 1.227 Å ≈ 1.23 Å। / λ ≈ 1.23 Å."
+    },
+    {
+      "id": "C12PHY-11-020",
+      "q": "एक इलेक्ट्रॉन और एक प्रोटॉन की गतिज ऊर्जा समान है। किसकी डी-ब्रॉग्ली तरंगदैर्ध्य अधिक होगी? / An electron and a proton have the same kinetic energy. Which has the longer de Broglie wavelength?",
+      "options": [
+        "इलेक्ट्रॉन / Electron",
+        "प्रोटॉन / Proton",
+        "दोनों की बराबर",
+        "निर्धारित नहीं कर सकते"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/√(2mK) ⇒ λ ∝ 1/√m; इलेक्ट्रॉन हल्का होने से λ बड़ी होगी। / Lighter particle has longer wavelength."
+    },
+    {
+      "id": "C12PHY-11-021",
+      "q": "एक इलेक्ट्रॉन और एक प्रोटॉन की चाल समान है। किसकी डी-ब्रॉग्ली तरंगदैर्ध्य अधिक होगी? / An electron and a proton move with the same speed. Which has the longer de Broglie wavelength?",
+      "options": [
+        "इलेक्ट्रॉन / Electron",
+        "प्रोटॉन / Proton",
+        "दोनों की समान",
+        "शून्य"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/(mv) ⇒ λ ∝ 1/m। / Electron has smaller mass, hence longer λ."
+    },
+    {
+      "id": "C12PHY-11-022",
+      "q": "एक इलेक्ट्रॉन का संवेग p होने पर डी-ब्रॉग्ली तरंगदैर्ध्य λ है। संवेग दोगुना करने पर नई तरंगदैर्ध्य होगी: / If momentum of a particle is doubled, its de Broglie wavelength becomes:",
+      "options": [
+        "λ / 4",
+        "2λ",
+        "λ / 2",
+        "λ"
+      ],
+      "answer": 2,
+      "explanation": "λ ∝ 1/p। / Halves when p doubles."
+    },
+    {
+      "id": "C12PHY-11-023",
+      "q": "प्रकाश की तरंगदैर्ध्य λ (nm में) होने पर फोटॉन की ऊर्जा eV में निकालने का त्वरित सूत्र है: / Quick formula for photon energy (in eV) when wavelength λ is in nm is:",
+      "options": [
+        "E ≈ 12400 / λ",
+        "E (eV) ≈ 1240 / λ (nm)",
+        "E ≈ 1240 × λ",
+        "E ≈ 124 / λ"
+      ],
+      "answer": 1,
+      "explanation": "hc ≈ 1240 eV·nm। / Very useful board numerical shortcut."
+    },
+    {
+      "id": "C12PHY-11-024",
+      "q": "620 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग कितनी होगी? / Approximate energy of a 620 nm photon is:",
+      "options": [
+        "4 eV",
+        "1 eV",
+        "6.2 eV",
+        "2 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240 / 620 = 2 eV। / E ≈ 2 eV."
+    },
+    {
+      "id": "C12PHY-11-025",
+      "q": "कार्य फलन 2.0 eV वाली धातु के लिए देहली तरंगदैर्ध्य (λ₀) लगभग होगी: / Approximate threshold wavelength for a metal with work function 2.0 eV is:",
+      "options": [
+        "400 nm",
+        "310 nm",
+        "1240 nm",
+        "620 nm"
+      ],
+      "answer": 3,
+      "explanation": "λ₀ ≈ 1240 / 2.0 = 620 nm। / λ₀ ≈ 620 nm."
+    },
+    {
+      "id": "C12PHY-11-026",
+      "q": "1 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 1 V is:",
+      "options": [
+        "24.54 Å",
+        "122.7 Å",
+        "6.135 Å",
+        "12.27 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√1 ≈ 12.27 Å। / λ ≈ 12.27 Å."
+    },
+    {
+      "id": "C12PHY-11-027",
+      "q": "4 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 4 V is:",
+      "options": [
+        "12.27 Å",
+        "61.35 Å",
+        "3.067 Å",
+        "6.135 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√4 ≈ 6.135 Å। / λ ≈ 6.135 Å."
+    },
+    {
+      "id": "C12PHY-11-028",
+      "q": "9 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 9 V is:",
+      "options": [
+        "4.09 Å",
+        "8.18 Å",
+        "2.045 Å",
+        "40.9 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√9 ≈ 4.09 Å। / λ ≈ 4.09 Å."
+    },
+    {
+      "id": "C12PHY-11-029",
+      "q": "16 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 16 V is:",
+      "options": [
+        "30.67 Å",
+        "1.534 Å",
+        "3.067 Å",
+        "6.134 Å"
+      ],
+      "answer": 2,
+      "explanation": "λ = 12.27/√16 ≈ 3.067 Å। / λ ≈ 3.067 Å."
+    },
+    {
+      "id": "C12PHY-11-030",
+      "q": "25 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 25 V is:",
+      "options": [
+        "24.54 Å",
+        "1.227 Å",
+        "4.908 Å",
+        "2.454 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√25 ≈ 2.454 Å। / λ ≈ 2.454 Å."
+    },
+    {
+      "id": "C12PHY-11-031",
+      "q": "36 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 36 V is:",
+      "options": [
+        "4.09 Å",
+        "1.022 Å",
+        "2.045 Å",
+        "20.45 Å"
+      ],
+      "answer": 2,
+      "explanation": "λ = 12.27/√36 ≈ 2.045 Å। / λ ≈ 2.045 Å."
+    },
+    {
+      "id": "C12PHY-11-032",
+      "q": "49 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 49 V is:",
+      "options": [
+        "17.53 Å",
+        "1.753 Å",
+        "3.506 Å",
+        "0.876 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√49 ≈ 1.753 Å। / λ ≈ 1.753 Å."
+    },
+    {
+      "id": "C12PHY-11-033",
+      "q": "64 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 64 V is:",
+      "options": [
+        "1.534 Å",
+        "3.068 Å",
+        "15.34 Å",
+        "0.767 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√64 ≈ 1.534 Å। / λ ≈ 1.534 Å."
+    },
+    {
+      "id": "C12PHY-11-034",
+      "q": "81 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 81 V is:",
+      "options": [
+        "1.363 Å",
+        "0.681 Å",
+        "2.726 Å",
+        "13.63 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√81 ≈ 1.363 Å। / λ ≈ 1.363 Å."
+    },
+    {
+      "id": "C12PHY-11-035",
+      "q": "144 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 144 V is:",
+      "options": [
+        "0.511 Å",
+        "10.22 Å",
+        "2.044 Å",
+        "1.022 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√144 ≈ 1.022 Å। / λ ≈ 1.022 Å."
+    },
+    {
+      "id": "C12PHY-11-036",
+      "q": "169 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 169 V is:",
+      "options": [
+        "0.944 Å",
+        "0.472 Å",
+        "1.888 Å",
+        "9.44 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√169 ≈ 0.944 Å। / λ ≈ 0.944 Å."
+    },
+    {
+      "id": "C12PHY-11-037",
+      "q": "196 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 196 V is:",
+      "options": [
+        "0.438 Å",
+        "0.876 Å",
+        "8.76 Å",
+        "1.752 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√196 ≈ 0.876 Å। / λ ≈ 0.876 Å."
+    },
+    {
+      "id": "C12PHY-11-038",
+      "q": "225 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 225 V is:",
+      "options": [
+        "8.18 Å",
+        "0.818 Å",
+        "0.409 Å",
+        "1.636 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√225 ≈ 0.818 Å। / λ ≈ 0.818 Å."
+    },
+    {
+      "id": "C12PHY-11-039",
+      "q": "256 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 256 V is:",
+      "options": [
+        "0.767 Å",
+        "0.384 Å",
+        "7.67 Å",
+        "1.534 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√256 ≈ 0.767 Å। / λ ≈ 0.767 Å."
+    },
+    {
+      "id": "C12PHY-11-040",
+      "q": "289 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 289 V is:",
+      "options": [
+        "0.722 Å",
+        "7.22 Å",
+        "1.444 Å",
+        "0.361 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√289 ≈ 0.722 Å। / λ ≈ 0.722 Å."
+    },
+    {
+      "id": "C12PHY-11-041",
+      "q": "324 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 324 V is:",
+      "options": [
+        "0.341 Å",
+        "6.82 Å",
+        "1.364 Å",
+        "0.682 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√324 ≈ 0.682 Å। / λ ≈ 0.682 Å."
+    },
+    {
+      "id": "C12PHY-11-042",
+      "q": "361 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 361 V is:",
+      "options": [
+        "0.646 Å",
+        "6.46 Å",
+        "1.292 Å",
+        "0.323 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√361 ≈ 0.646 Å। / λ ≈ 0.646 Å."
+    },
+    {
+      "id": "C12PHY-11-043",
+      "q": "400 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 400 V is:",
+      "options": [
+        "1.226 Å",
+        "0.613 Å",
+        "0.306 Å",
+        "6.13 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√400 ≈ 0.613 Å। / λ ≈ 0.613 Å."
+    },
+    {
+      "id": "C12PHY-11-044",
+      "q": "441 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 441 V is:",
+      "options": [
+        "5.84 Å",
+        "0.584 Å",
+        "1.168 Å",
+        "0.292 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√441 ≈ 0.584 Å। / λ ≈ 0.584 Å."
+    },
+    {
+      "id": "C12PHY-11-045",
+      "q": "484 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 484 V is:",
+      "options": [
+        "0.558 Å",
+        "5.58 Å",
+        "0.279 Å",
+        "1.116 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√484 ≈ 0.558 Å। / λ ≈ 0.558 Å."
+    },
+    {
+      "id": "C12PHY-11-046",
+      "q": "529 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 529 V is:",
+      "options": [
+        "0.267 Å",
+        "1.066 Å",
+        "5.33 Å",
+        "0.533 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√529 ≈ 0.533 Å। / λ ≈ 0.533 Å."
+    },
+    {
+      "id": "C12PHY-11-047",
+      "q": "576 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 576 V is:",
+      "options": [
+        "1.022 Å",
+        "5.11 Å",
+        "0.511 Å",
+        "0.256 Å"
+      ],
+      "answer": 2,
+      "explanation": "λ = 12.27/√576 ≈ 0.511 Å। / λ ≈ 0.511 Å."
+    },
+    {
+      "id": "C12PHY-11-048",
+      "q": "625 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 625 V is:",
+      "options": [
+        "0.491 Å",
+        "0.245 Å",
+        "0.982 Å",
+        "4.91 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√625 ≈ 0.491 Å। / λ ≈ 0.491 Å."
+    },
+    {
+      "id": "C12PHY-11-049",
+      "q": "784 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 784 V is:",
+      "options": [
+        "0.438 Å",
+        "4.38 Å",
+        "0.219 Å",
+        "0.876 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√784 ≈ 0.438 Å। / λ ≈ 0.438 Å."
+    },
+    {
+      "id": "C12PHY-11-050",
+      "q": "900 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 900 V is:",
+      "options": [
+        "0.204 Å",
+        "4.09 Å",
+        "0.818 Å",
+        "0.409 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√900 ≈ 0.409 Å। / λ ≈ 0.409 Å."
+    },
+    {
+      "id": "C12PHY-11-051",
+      "q": "1024 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 1024 V is:",
+      "options": [
+        "0.766 Å",
+        "0.192 Å",
+        "0.383 Å",
+        "3.83 Å"
+      ],
+      "answer": 2,
+      "explanation": "λ = 12.27/√1024 ≈ 0.383 Å। / λ ≈ 0.383 Å."
+    },
+    {
+      "id": "C12PHY-11-052",
+      "q": "1600 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 1600 V is:",
+      "options": [
+        "0.614 Å",
+        "3.07 Å",
+        "0.153 Å",
+        "0.307 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√1600 ≈ 0.307 Å। / λ ≈ 0.307 Å."
+    },
+    {
+      "id": "C12PHY-11-053",
+      "q": "2500 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 2500 V is:",
+      "options": [
+        "0.245 Å",
+        "2.45 Å",
+        "0.49 Å",
+        "0.122 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = 12.27/√2500 ≈ 0.245 Å। / λ ≈ 0.245 Å."
+    },
+    {
+      "id": "C12PHY-11-054",
+      "q": "3600 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 3600 V is:",
+      "options": [
+        "0.408 Å",
+        "2.04 Å",
+        "0.102 Å",
+        "0.204 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√3600 ≈ 0.204 Å। / λ ≈ 0.204 Å."
+    },
+    {
+      "id": "C12PHY-11-055",
+      "q": "4900 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 4900 V is:",
+      "options": [
+        "1.75 Å",
+        "0.175 Å",
+        "0.087 Å",
+        "0.35 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√4900 ≈ 0.175 Å। / λ ≈ 0.175 Å."
+    },
+    {
+      "id": "C12PHY-11-056",
+      "q": "6400 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 6400 V is:",
+      "options": [
+        "0.076 Å",
+        "0.153 Å",
+        "1.53 Å",
+        "0.306 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√6400 ≈ 0.153 Å। / λ ≈ 0.153 Å."
+    },
+    {
+      "id": "C12PHY-11-057",
+      "q": "8100 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 8100 V is:",
+      "options": [
+        "0.068 Å",
+        "1.36 Å",
+        "0.272 Å",
+        "0.136 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = 12.27/√8100 ≈ 0.136 Å। / λ ≈ 0.136 Å."
+    },
+    {
+      "id": "C12PHY-11-058",
+      "q": "10000 V विभवान्तर से त्वरित इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of an electron accelerated through 10000 V is:",
+      "options": [
+        "0.246 Å",
+        "0.123 Å",
+        "1.23 Å",
+        "0.061 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = 12.27/√10000 ≈ 0.123 Å। / λ ≈ 0.123 Å."
+    },
+    {
+      "id": "C12PHY-11-059",
+      "q": "100 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 100 nm is:",
+      "options": [
+        "24.8 eV",
+        "12.4 eV",
+        "1.24 eV",
+        "6.2 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/100 ≈ 12.4 eV। / E ≈ 12.4 eV."
+    },
+    {
+      "id": "C12PHY-11-060",
+      "q": "124 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 124 nm is:",
+      "options": [
+        "5.0 eV",
+        "10.0 eV",
+        "20.0 eV",
+        "1.0 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/124 ≈ 10.0 eV। / E ≈ 10.0 eV."
+    },
+    {
+      "id": "C12PHY-11-061",
+      "q": "200 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 200 nm is:",
+      "options": [
+        "6.2 eV",
+        "12.4 eV",
+        "3.1 eV",
+        "0.62 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/200 ≈ 6.2 eV। / E ≈ 6.2 eV."
+    },
+    {
+      "id": "C12PHY-11-062",
+      "q": "248 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 248 nm is:",
+      "options": [
+        "10.0 eV",
+        "0.5 eV",
+        "2.5 eV",
+        "5.0 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240/248 ≈ 5.0 eV। / E ≈ 5.0 eV."
+    },
+    {
+      "id": "C12PHY-11-063",
+      "q": "310 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 310 nm is:",
+      "options": [
+        "8.0 eV",
+        "4.0 eV",
+        "2.0 eV",
+        "0.4 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/310 ≈ 4.0 eV। / E ≈ 4.0 eV."
+    },
+    {
+      "id": "C12PHY-11-064",
+      "q": "400 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 400 nm is:",
+      "options": [
+        "0.31 eV",
+        "3.1 eV",
+        "6.2 eV",
+        "1.55 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/400 ≈ 3.1 eV। / E ≈ 3.1 eV."
+    },
+    {
+      "id": "C12PHY-11-065",
+      "q": "413 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 413 nm is:",
+      "options": [
+        "0.3 eV",
+        "1.5 eV",
+        "3.0 eV",
+        "6.0 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/413 ≈ 3.0 eV। / E ≈ 3.0 eV."
+    },
+    {
+      "id": "C12PHY-11-066",
+      "q": "496 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 496 nm is:",
+      "options": [
+        "0.25 eV",
+        "5.0 eV",
+        "2.5 eV",
+        "1.25 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/496 ≈ 2.5 eV। / E ≈ 2.5 eV."
+    },
+    {
+      "id": "C12PHY-11-067",
+      "q": "500 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 500 nm is:",
+      "options": [
+        "1.24 eV",
+        "0.25 eV",
+        "4.96 eV",
+        "2.48 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240/500 ≈ 2.48 eV। / E ≈ 2.48 eV."
+    },
+    {
+      "id": "C12PHY-11-068",
+      "q": "550 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 550 nm is:",
+      "options": [
+        "2.25 eV",
+        "1.12 eV",
+        "4.5 eV",
+        "0.23 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/550 ≈ 2.25 eV। / E ≈ 2.25 eV."
+    },
+    {
+      "id": "C12PHY-11-069",
+      "q": "600 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 600 nm is:",
+      "options": [
+        "0.21 eV",
+        "4.14 eV",
+        "2.07 eV",
+        "1.03 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/600 ≈ 2.07 eV। / E ≈ 2.07 eV."
+    },
+    {
+      "id": "C12PHY-11-070",
+      "q": "650 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 650 nm is:",
+      "options": [
+        "0.19 eV",
+        "3.82 eV",
+        "1.91 eV",
+        "0.95 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/650 ≈ 1.91 eV। / E ≈ 1.91 eV."
+    },
+    {
+      "id": "C12PHY-11-071",
+      "q": "700 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 700 nm is:",
+      "options": [
+        "1.77 eV",
+        "0.18 eV",
+        "0.89 eV",
+        "3.54 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/700 ≈ 1.77 eV। / E ≈ 1.77 eV."
+    },
+    {
+      "id": "C12PHY-11-072",
+      "q": "775 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 775 nm is:",
+      "options": [
+        "1.6 eV",
+        "0.8 eV",
+        "0.16 eV",
+        "3.2 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/775 ≈ 1.6 eV। / E ≈ 1.6 eV."
+    },
+    {
+      "id": "C12PHY-11-073",
+      "q": "800 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 800 nm is:",
+      "options": [
+        "0.78 eV",
+        "3.1 eV",
+        "0.16 eV",
+        "1.55 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240/800 ≈ 1.55 eV। / E ≈ 1.55 eV."
+    },
+    {
+      "id": "C12PHY-11-074",
+      "q": "900 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 900 nm is:",
+      "options": [
+        "2.76 eV",
+        "1.38 eV",
+        "0.69 eV",
+        "0.14 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/900 ≈ 1.38 eV। / E ≈ 1.38 eV."
+    },
+    {
+      "id": "C12PHY-11-075",
+      "q": "1000 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 1000 nm is:",
+      "options": [
+        "2.48 eV",
+        "0.62 eV",
+        "1.24 eV",
+        "0.12 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/1000 ≈ 1.24 eV। / E ≈ 1.24 eV."
+    },
+    {
+      "id": "C12PHY-11-076",
+      "q": "1240 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 1240 nm is:",
+      "options": [
+        "0.1 eV",
+        "2.0 eV",
+        "1.0 eV",
+        "0.5 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/1240 ≈ 1.0 eV। / E ≈ 1.0 eV."
+    },
+    {
+      "id": "C12PHY-11-077",
+      "q": "1550 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 1550 nm is:",
+      "options": [
+        "0.4 eV",
+        "1.6 eV",
+        "0.8 eV",
+        "0.08 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/1550 ≈ 0.8 eV। / E ≈ 0.8 eV."
+    },
+    {
+      "id": "C12PHY-11-078",
+      "q": "2000 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 2000 nm is:",
+      "options": [
+        "0.31 eV",
+        "1.24 eV",
+        "0.06 eV",
+        "0.62 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240/2000 ≈ 0.62 eV। / E ≈ 0.62 eV."
+    },
+    {
+      "id": "C12PHY-11-079",
+      "q": "2480 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 2480 nm is:",
+      "options": [
+        "0.05 eV",
+        "0.5 eV",
+        "0.25 eV",
+        "1.0 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/2480 ≈ 0.5 eV। / E ≈ 0.5 eV."
+    },
+    {
+      "id": "C12PHY-11-080",
+      "q": "3100 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 3100 nm is:",
+      "options": [
+        "0.04 eV",
+        "0.2 eV",
+        "0.8 eV",
+        "0.4 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240/3100 ≈ 0.4 eV। / E ≈ 0.4 eV."
+    },
+    {
+      "id": "C12PHY-11-081",
+      "q": "4000 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 4000 nm is:",
+      "options": [
+        "0.62 eV",
+        "0.15 eV",
+        "0.31 eV",
+        "0.03 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/4000 ≈ 0.31 eV। / E ≈ 0.31 eV."
+    },
+    {
+      "id": "C12PHY-11-082",
+      "q": "50 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 50 nm is:",
+      "options": [
+        "24.8 eV",
+        "49.6 eV",
+        "2.48 eV",
+        "12.4 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/50 ≈ 24.8 eV। / E ≈ 24.8 eV."
+    },
+    {
+      "id": "C12PHY-11-083",
+      "q": "40 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 40 nm is:",
+      "options": [
+        "15.5 eV",
+        "62.0 eV",
+        "31.0 eV",
+        "3.1 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/40 ≈ 31.0 eV। / E ≈ 31.0 eV."
+    },
+    {
+      "id": "C12PHY-11-084",
+      "q": "25 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 25 nm is:",
+      "options": [
+        "24.8 eV",
+        "49.6 eV",
+        "99.2 eV",
+        "4.96 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/25 ≈ 49.6 eV। / E ≈ 49.6 eV."
+    },
+    {
+      "id": "C12PHY-11-085",
+      "q": "20 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 20 nm is:",
+      "options": [
+        "124.0 eV",
+        "62.0 eV",
+        "6.2 eV",
+        "31.0 eV"
+      ],
+      "answer": 1,
+      "explanation": "E ≈ 1240/20 ≈ 62.0 eV। / E ≈ 62.0 eV."
+    },
+    {
+      "id": "C12PHY-11-086",
+      "q": "12.4 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 12.4 nm is:",
+      "options": [
+        "100.0 eV",
+        "200.0 eV",
+        "10.0 eV",
+        "50.0 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/12.4 ≈ 100.0 eV। / E ≈ 100.0 eV."
+    },
+    {
+      "id": "C12PHY-11-087",
+      "q": "10 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 10 nm is:",
+      "options": [
+        "12.4 eV",
+        "62.0 eV",
+        "248.0 eV",
+        "124.0 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240/10 ≈ 124.0 eV। / E ≈ 124.0 eV."
+    },
+    {
+      "id": "C12PHY-11-088",
+      "q": "8 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 8 nm is:",
+      "options": [
+        "155.0 eV",
+        "77.5 eV",
+        "15.5 eV",
+        "310.0 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/8 ≈ 155.0 eV। / E ≈ 155.0 eV."
+    },
+    {
+      "id": "C12PHY-11-089",
+      "q": "6.2 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 6.2 nm is:",
+      "options": [
+        "100.0 eV",
+        "20.0 eV",
+        "400.0 eV",
+        "200.0 eV"
+      ],
+      "answer": 3,
+      "explanation": "E ≈ 1240/6.2 ≈ 200.0 eV। / E ≈ 200.0 eV."
+    },
+    {
+      "id": "C12PHY-11-090",
+      "q": "5 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 5 nm is:",
+      "options": [
+        "24.8 eV",
+        "496.0 eV",
+        "248.0 eV",
+        "124.0 eV"
+      ],
+      "answer": 2,
+      "explanation": "E ≈ 1240/5 ≈ 248.0 eV। / E ≈ 248.0 eV."
+    },
+    {
+      "id": "C12PHY-11-091",
+      "q": "4 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 4 nm is:",
+      "options": [
+        "310.0 eV",
+        "155.0 eV",
+        "31.0 eV",
+        "620.0 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/4 ≈ 310.0 eV। / E ≈ 310.0 eV."
+    },
+    {
+      "id": "C12PHY-11-092",
+      "q": "3.1 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 3.1 nm is:",
+      "options": [
+        "400.0 eV",
+        "40.0 eV",
+        "800.0 eV",
+        "200.0 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/3.1 ≈ 400.0 eV। / E ≈ 400.0 eV."
+    },
+    {
+      "id": "C12PHY-11-093",
+      "q": "2 nm तरंगदैर्ध्य के फोटॉन की ऊर्जा लगभग होगी: / Approximate energy of a photon of wavelength 2 nm is:",
+      "options": [
+        "620.0 eV",
+        "1240.0 eV",
+        "62.0 eV",
+        "310.0 eV"
+      ],
+      "answer": 0,
+      "explanation": "E ≈ 1240/2 ≈ 620.0 eV। / E ≈ 620.0 eV."
+    },
+    {
+      "id": "C12PHY-11-094",
+      "q": "यदि कार्य फलन 2.0 eV वाली धातु पर 5.0 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 5.0 eV fall on a metal of work function 2.0 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "3.0 eV, 3.0 V",
+        "7.0 eV, 7.0 V",
+        "2.0 eV, 2.0 V",
+        "6.0 eV, 6.0 V"
+      ],
+      "answer": 0,
+      "explanation": "K_max = E - φ₀ = 5.0 - 2.0 = 3.0 eV ⇒ V₀ = 3.0 V। / K_max = 3.0 eV."
+    },
+    {
+      "id": "C12PHY-11-095",
+      "q": "यदि कार्य फलन 2.5 eV वाली धातु पर 4.5 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 4.5 eV fall on a metal of work function 2.5 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "2.0 eV, 2.0 V",
+        "2.5 eV, 2.5 V",
+        "4.0 eV, 4.0 V",
+        "7.0 eV, 7.0 V"
+      ],
+      "answer": 0,
+      "explanation": "K_max = E - φ₀ = 4.5 - 2.5 = 2.0 eV ⇒ V₀ = 2.0 V। / K_max = 2.0 eV."
+    },
+    {
+      "id": "C12PHY-11-096",
+      "q": "यदि कार्य फलन 1.5 eV वाली धातु पर 3.5 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 3.5 eV fall on a metal of work function 1.5 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "5.0 eV, 5.0 V",
+        "1.5 eV, 1.5 V",
+        "2.0 eV, 2.0 V",
+        "4.0 eV, 4.0 V"
+      ],
+      "answer": 2,
+      "explanation": "K_max = E - φ₀ = 3.5 - 1.5 = 2.0 eV ⇒ V₀ = 2.0 V। / K_max = 2.0 eV."
+    },
+    {
+      "id": "C12PHY-11-097",
+      "q": "यदि कार्य फलन 2.2 eV वाली धातु पर 4.0 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 4.0 eV fall on a metal of work function 2.2 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "6.2 eV, 6.2 V",
+        "3.6 eV, 3.6 V",
+        "1.8 eV, 1.8 V",
+        "2.2 eV, 2.2 V"
+      ],
+      "answer": 2,
+      "explanation": "K_max = E - φ₀ = 4.0 - 2.2 = 1.8 eV ⇒ V₀ = 1.8 V। / K_max = 1.8 eV."
+    },
+    {
+      "id": "C12PHY-11-098",
+      "q": "यदि कार्य फलन 2.1 eV वाली धातु पर 5.5 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 5.5 eV fall on a metal of work function 2.1 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "7.6 eV, 7.6 V",
+        "6.8 eV, 6.8 V",
+        "3.4 eV, 3.4 V",
+        "2.1 eV, 2.1 V"
+      ],
+      "answer": 2,
+      "explanation": "K_max = E - φ₀ = 5.5 - 2.1 = 3.4 eV ⇒ V₀ = 3.4 V। / K_max = 3.4 eV."
+    },
+    {
+      "id": "C12PHY-11-099",
+      "q": "यदि कार्य फलन 4.2 eV वाली धातु पर 6.2 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 6.2 eV fall on a metal of work function 4.2 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "4.0 eV, 4.0 V",
+        "10.4 eV, 10.4 V",
+        "4.2 eV, 4.2 V",
+        "2.0 eV, 2.0 V"
+      ],
+      "answer": 3,
+      "explanation": "K_max = E - φ₀ = 6.2 - 4.2 = 2.0 eV ⇒ V₀ = 2.0 V। / K_max = 2.0 eV."
+    },
+    {
+      "id": "C12PHY-11-100",
+      "q": "यदि कार्य फलन 3.0 eV वाली धातु पर 7.0 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 7.0 eV fall on a metal of work function 3.0 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "10.0 eV, 10.0 V",
+        "4.0 eV, 4.0 V",
+        "8.0 eV, 8.0 V",
+        "3.0 eV, 3.0 V"
+      ],
+      "answer": 1,
+      "explanation": "K_max = E - φ₀ = 7.0 - 3.0 = 4.0 eV ⇒ V₀ = 4.0 V। / K_max = 4.0 eV."
+    },
+    {
+      "id": "C12PHY-11-101",
+      "q": "यदि कार्य फलन 4.5 eV वाली धातु पर 8.0 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 8.0 eV fall on a metal of work function 4.5 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "3.5 eV, 3.5 V",
+        "4.5 eV, 4.5 V",
+        "7.0 eV, 7.0 V",
+        "12.5 eV, 12.5 V"
+      ],
+      "answer": 0,
+      "explanation": "K_max = E - φ₀ = 8.0 - 4.5 = 3.5 eV ⇒ V₀ = 3.5 V। / K_max = 3.5 eV."
+    },
+    {
+      "id": "C12PHY-11-102",
+      "q": "यदि कार्य फलन 2.3 eV वाली धातु पर 4.8 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 4.8 eV fall on a metal of work function 2.3 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "7.1 eV, 7.1 V",
+        "2.5 eV, 2.5 V",
+        "5.0 eV, 5.0 V",
+        "2.3 eV, 2.3 V"
+      ],
+      "answer": 1,
+      "explanation": "K_max = E - φ₀ = 4.8 - 2.3 = 2.5 eV ⇒ V₀ = 2.5 V। / K_max = 2.5 eV."
+    },
+    {
+      "id": "C12PHY-11-103",
+      "q": "यदि कार्य फलन 3.1 eV वाली धातु पर 5.2 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 5.2 eV fall on a metal of work function 3.1 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "2.1 eV, 2.1 V",
+        "8.3 eV, 8.3 V",
+        "4.2 eV, 4.2 V",
+        "3.1 eV, 3.1 V"
+      ],
+      "answer": 0,
+      "explanation": "K_max = E - φ₀ = 5.2 - 3.1 = 2.1 eV ⇒ V₀ = 2.1 V। / K_max = 2.1 eV."
+    },
+    {
+      "id": "C12PHY-11-104",
+      "q": "यदि कार्य फलन 2.1 eV वाली धातु पर 3.8 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 3.8 eV fall on a metal of work function 2.1 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "2.1 eV, 2.1 V",
+        "5.9 eV, 5.9 V",
+        "3.4 eV, 3.4 V",
+        "1.7 eV, 1.7 V"
+      ],
+      "answer": 3,
+      "explanation": "K_max = E - φ₀ = 3.8 - 2.1 = 1.7 eV ⇒ V₀ = 1.7 V। / K_max = 1.7 eV."
+    },
+    {
+      "id": "C12PHY-11-105",
+      "q": "यदि कार्य फलन 2.5 eV वाली धातु पर 6.5 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 6.5 eV fall on a metal of work function 2.5 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "2.5 eV, 2.5 V",
+        "4.0 eV, 4.0 V",
+        "8.0 eV, 8.0 V",
+        "9.0 eV, 9.0 V"
+      ],
+      "answer": 1,
+      "explanation": "K_max = E - φ₀ = 6.5 - 2.5 = 4.0 eV ⇒ V₀ = 4.0 V। / K_max = 4.0 eV."
+    },
+    {
+      "id": "C12PHY-11-106",
+      "q": "यदि कार्य फलन 4.0 eV वाली धातु पर 9.0 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 9.0 eV fall on a metal of work function 4.0 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "5.0 eV, 5.0 V",
+        "13.0 eV, 13.0 V",
+        "10.0 eV, 10.0 V",
+        "4.0 eV, 4.0 V"
+      ],
+      "answer": 0,
+      "explanation": "K_max = E - φ₀ = 9.0 - 4.0 = 5.0 eV ⇒ V₀ = 5.0 V। / K_max = 5.0 eV."
+    },
+    {
+      "id": "C12PHY-11-107",
+      "q": "यदि कार्य फलन 4.5 eV वाली धातु पर 10.0 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 10.0 eV fall on a metal of work function 4.5 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "11.0 eV, 11.0 V",
+        "14.5 eV, 14.5 V",
+        "4.5 eV, 4.5 V",
+        "5.5 eV, 5.5 V"
+      ],
+      "answer": 3,
+      "explanation": "K_max = E - φ₀ = 10.0 - 4.5 = 5.5 eV ⇒ V₀ = 5.5 V। / K_max = 5.5 eV."
+    },
+    {
+      "id": "C12PHY-11-108",
+      "q": "यदि कार्य फलन 1.8 eV वाली धातु पर 4.2 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 4.2 eV fall on a metal of work function 1.8 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "1.8 eV, 1.8 V",
+        "2.4 eV, 2.4 V",
+        "6.0 eV, 6.0 V",
+        "4.8 eV, 4.8 V"
+      ],
+      "answer": 1,
+      "explanation": "K_max = E - φ₀ = 4.2 - 1.8 = 2.4 eV ⇒ V₀ = 2.4 V। / K_max = 2.4 eV."
+    },
+    {
+      "id": "C12PHY-11-109",
+      "q": "यदि कार्य फलन 2.8 eV वाली धातु पर 5.8 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 5.8 eV fall on a metal of work function 2.8 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "2.8 eV, 2.8 V",
+        "6.0 eV, 6.0 V",
+        "3.0 eV, 3.0 V",
+        "8.6 eV, 8.6 V"
+      ],
+      "answer": 2,
+      "explanation": "K_max = E - φ₀ = 5.8 - 2.8 = 3.0 eV ⇒ V₀ = 3.0 V। / K_max = 3.0 eV."
+    },
+    {
+      "id": "C12PHY-11-110",
+      "q": "यदि कार्य फलन 3.2 eV वाली धातु पर 6.8 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 6.8 eV fall on a metal of work function 3.2 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "3.6 eV, 3.6 V",
+        "7.2 eV, 7.2 V",
+        "10.0 eV, 10.0 V",
+        "3.2 eV, 3.2 V"
+      ],
+      "answer": 0,
+      "explanation": "K_max = E - φ₀ = 6.8 - 3.2 = 3.6 eV ⇒ V₀ = 3.6 V। / K_max = 3.6 eV."
+    },
+    {
+      "id": "C12PHY-11-111",
+      "q": "यदि कार्य फलन 2.0 eV वाली धातु पर 3.2 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 3.2 eV fall on a metal of work function 2.0 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "2.0 eV, 2.0 V",
+        "5.2 eV, 5.2 V",
+        "1.2 eV, 1.2 V",
+        "2.4 eV, 2.4 V"
+      ],
+      "answer": 2,
+      "explanation": "K_max = E - φ₀ = 3.2 - 2.0 = 1.2 eV ⇒ V₀ = 1.2 V। / K_max = 1.2 eV."
+    },
+    {
+      "id": "C12PHY-11-112",
+      "q": "यदि कार्य फलन 2.1 eV वाली धातु पर 4.6 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 4.6 eV fall on a metal of work function 2.1 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "6.7 eV, 6.7 V",
+        "2.1 eV, 2.1 V",
+        "5.0 eV, 5.0 V",
+        "2.5 eV, 2.5 V"
+      ],
+      "answer": 3,
+      "explanation": "K_max = E - φ₀ = 4.6 - 2.1 = 2.5 eV ⇒ V₀ = 2.5 V। / K_max = 2.5 eV."
+    },
+    {
+      "id": "C12PHY-11-113",
+      "q": "यदि कार्य फलन 2.4 eV वाली धातु पर 5.4 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 5.4 eV fall on a metal of work function 2.4 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "7.8 eV, 7.8 V",
+        "2.4 eV, 2.4 V",
+        "6.0 eV, 6.0 V",
+        "3.0 eV, 3.0 V"
+      ],
+      "answer": 3,
+      "explanation": "K_max = E - φ₀ = 5.4 - 2.4 = 3.0 eV ⇒ V₀ = 3.0 V। / K_max = 3.0 eV."
+    },
+    {
+      "id": "C12PHY-11-114",
+      "q": "यदि कार्य फलन 3.4 eV वाली धातु पर 6.4 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 6.4 eV fall on a metal of work function 3.4 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "3.4 eV, 3.4 V",
+        "3.0 eV, 3.0 V",
+        "6.0 eV, 6.0 V",
+        "9.8 eV, 9.8 V"
+      ],
+      "answer": 1,
+      "explanation": "K_max = E - φ₀ = 6.4 - 3.4 = 3.0 eV ⇒ V₀ = 3.0 V। / K_max = 3.0 eV."
+    },
+    {
+      "id": "C12PHY-11-115",
+      "q": "यदि कार्य फलन 4.2 eV वाली धातु पर 7.2 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 7.2 eV fall on a metal of work function 4.2 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "4.2 eV, 4.2 V",
+        "6.0 eV, 6.0 V",
+        "3.0 eV, 3.0 V",
+        "11.4 eV, 11.4 V"
+      ],
+      "answer": 2,
+      "explanation": "K_max = E - φ₀ = 7.2 - 4.2 = 3.0 eV ⇒ V₀ = 3.0 V। / K_max = 3.0 eV."
+    },
+    {
+      "id": "C12PHY-11-116",
+      "q": "यदि कार्य फलन 3.5 eV वाली धातु पर 8.5 eV ऊर्जा के फोटॉन गिरें, तो अधिकतम गतिज ऊर्जा और निरोधी विभव होंगे: / Photons of 8.5 eV fall on a metal of work function 3.5 eV. K_max and stopping potential V₀ are:",
+      "options": [
+        "5.0 eV, 5.0 V",
+        "10.0 eV, 10.0 V",
+        "3.5 eV, 3.5 V",
+        "12.0 eV, 12.0 V"
+      ],
+      "answer": 0,
+      "explanation": "K_max = E - φ₀ = 8.5 - 3.5 = 5.0 eV ⇒ V₀ = 5.0 V। / K_max = 5.0 eV."
+    },
+    {
+      "id": "C12PHY-11-117",
+      "q": "प्रकाश विद्युत प्रभाव में धारा और तीव्रता का ग्राफ (ν > ν₀) होता है: / Graph of photoelectric current vs intensity (for ν > ν₀) is:",
+      "options": [
+        "क्षैतिज रेखा",
+        "परवलय",
+        "चरघातांकी वक्र",
+        "मूल बिंदु से गुजरती सरल रेखा / Straight line through the origin"
+      ],
+      "answer": 3,
+      "explanation": "I ∝ Intensity। / Linear through origin."
+    },
+    {
+      "id": "C12PHY-11-118",
+      "q": "प्रकाश विद्युत उत्सर्जन कैसी प्रक्रिया है? / Photoelectric emission is a/an:",
+      "options": [
+        "तात्क्षणिक प्रक्रिया (समय अंतराल < 10⁻⁹ s) / Instantaneous process (< 10⁻⁹ s)",
+        "नाभिकीय प्रक्रिया",
+        "ऊष्मीय प्रक्रिया",
+        "बहुत धीमी प्रक्रिया"
+      ],
+      "answer": 0,
+      "explanation": "प्रकाश गिरते ही इलेक्ट्रॉन निकलते हैं। / Virtually instantaneous."
+    },
+    {
+      "id": "C12PHY-11-119",
+      "q": "इलेक्ट्रॉन उत्सर्जन की चार विधियों में से प्रकाश से उत्सर्जन कहलाता है: / Emission of electrons by incident light of suitable frequency is called:",
+      "options": [
+        "द्वितीयक उत्सर्जन",
+        "क्षेत्र उत्सर्जन / Field emission",
+        "तापायनिक उत्सर्जन / Thermionic emission",
+        "प्रकाश विद्युत उत्सर्जन / Photoelectric emission"
+      ],
+      "answer": 3,
+      "explanation": "अन्य हैं तापायनिक, क्षेत्र और द्वितीयक उत्सर्जन। / Photoelectric emission."
+    },
+    {
+      "id": "C12PHY-11-120",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] डेविसन और जर्मर प्रयोग ने क्या सिद्ध किया था? / What did the Davisson-Germer experiment verify?",
+      "options": [
+        "नाभिक का आकार",
+        "इलेक्ट्रॉनों की तरंग प्रकृति (द्रव्य तरंगें) / Wave nature of electrons",
+        "प्रोटॉन की खोज",
+        "फोटॉन का आवेश"
+      ],
+      "answer": 1,
+      "explanation": "निकेल क्रिस्टल से इलेक्ट्रॉनों का विवर्तन देखा गया। / Verified de Broglie hypothesis. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-11-121",
+      "q": "निम्न में से किसने तरंग सिद्धांत द्वारा प्रकाश विद्युत प्रभाव की असफलता का कारण बताया? / Why does classical wave theory fail to explain the photoelectric effect?",
+      "options": [
+        "इसमें तरंगदैर्ध्य नहीं होती",
+        "यह देहली आवृत्ति और तात्क्षणिक उत्सर्जन नहीं समझा सका / Could not explain threshold frequency or instantaneous emission",
+        "इसमें ऊर्जा नहीं होती",
+        "यह प्रकाश की चाल गलत बताता है"
+      ],
+      "answer": 1,
+      "explanation": "क्वांटम सिद्धांत ने इसे हल किया। / Quantum theory explained all observations."
+    },
+    {
+      "id": "C12PHY-11-122",
+      "q": "सभी फोटॉन जो एक ही आवृत्ति के हैं, रखते हैं: / All photons of a given frequency have the same:",
+      "options": [
+        "तीव्रता केवल",
+        "ऊर्जा और संवेग / Energy and momentum",
+        "द्रव्यमान केवल",
+        "विद्युत आवेश (शून्य)"
+      ],
+      "answer": 1,
+      "explanation": "E = hν और p = hν/c। / Identical energy and momentum."
+    },
+    {
+      "id": "C12PHY-11-123",
+      "q": "प्रकाश की तीव्रता बढ़ाने पर फोटॉन की ऊर्जा: / Increasing intensity of monochromatic light affects photon energy by:",
+      "options": [
+        "शून्य हो जाती है",
+        "बढ़ जाती है",
+        "घट जाती है",
+        "अपरिवर्तित रहती है / Remains unchanged"
+      ],
+      "answer": 3,
+      "explanation": "तीव्रता बढ़ने पर केवल फोटॉनों की संख्या बढ़ती है। / Only photon flux increases."
+    },
+    {
+      "id": "C12PHY-11-124",
+      "q": "एक फोटॉन का गतिक द्रव्यमान (m = E/c²) का सूत्र है: / Effective (relativistic) mass of a photon of wavelength λ is:",
+      "options": [
+        "m = c / (h λ)",
+        "m = h λ / c",
+        "m = h / (c λ)",
+        "m = h c λ"
+      ],
+      "answer": 2,
+      "explanation": "m = E/c² = (hc/λ)/c² = h/(cλ)। / Dynamic mass h/(cλ)."
+    },
+    {
+      "id": "C12PHY-11-125",
+      "q": "331 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 331 nm is:",
+      "options": [
+        "20.0 × 10⁻²⁷ kg·m/s",
+        "4.0 × 10⁻²⁷ kg·m/s",
+        "2.0 × 10⁻²⁷ kg·m/s",
+        "1.0 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 2,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(331×10⁻⁹) ≈ 2.0×10⁻²⁷ kg·m/s। / p ≈ 2.0×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-126",
+      "q": "400 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 400 nm is:",
+      "options": [
+        "16.6 × 10⁻²⁷ kg·m/s",
+        "3.32 × 10⁻²⁷ kg·m/s",
+        "0.83 × 10⁻²⁷ kg·m/s",
+        "1.66 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 3,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(400×10⁻⁹) ≈ 1.66×10⁻²⁷ kg·m/s। / p ≈ 1.66×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-127",
+      "q": "442 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 442 nm is:",
+      "options": [
+        "0.75 × 10⁻²⁷ kg·m/s",
+        "1.5 × 10⁻²⁷ kg·m/s",
+        "3.0 × 10⁻²⁷ kg·m/s",
+        "15.0 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 1,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(442×10⁻⁹) ≈ 1.5×10⁻²⁷ kg·m/s। / p ≈ 1.5×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-128",
+      "q": "500 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 500 nm is:",
+      "options": [
+        "1.33 × 10⁻²⁷ kg·m/s",
+        "2.66 × 10⁻²⁷ kg·m/s",
+        "0.67 × 10⁻²⁷ kg·m/s",
+        "13.3 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 0,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(500×10⁻⁹) ≈ 1.33×10⁻²⁷ kg·m/s। / p ≈ 1.33×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-129",
+      "q": "550 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 550 nm is:",
+      "options": [
+        "0.6 × 10⁻²⁷ kg·m/s",
+        "12.1 × 10⁻²⁷ kg·m/s",
+        "1.21 × 10⁻²⁷ kg·m/s",
+        "2.42 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 2,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(550×10⁻⁹) ≈ 1.21×10⁻²⁷ kg·m/s। / p ≈ 1.21×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-130",
+      "q": "600 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 600 nm is:",
+      "options": [
+        "11.0 × 10⁻²⁷ kg·m/s",
+        "2.2 × 10⁻²⁷ kg·m/s",
+        "0.55 × 10⁻²⁷ kg·m/s",
+        "1.1 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 3,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(600×10⁻⁹) ≈ 1.1×10⁻²⁷ kg·m/s। / p ≈ 1.1×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-131",
+      "q": "663 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 663 nm is:",
+      "options": [
+        "10.0 × 10⁻²⁷ kg·m/s",
+        "2.0 × 10⁻²⁷ kg·m/s",
+        "1.0 × 10⁻²⁷ kg·m/s",
+        "0.5 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 2,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(663×10⁻⁹) ≈ 1.0×10⁻²⁷ kg·m/s। / p ≈ 1.0×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-132",
+      "q": "700 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 700 nm is:",
+      "options": [
+        "0.47 × 10⁻²⁷ kg·m/s",
+        "1.9 × 10⁻²⁷ kg·m/s",
+        "0.95 × 10⁻²⁷ kg·m/s",
+        "9.5 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 2,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(700×10⁻⁹) ≈ 0.95×10⁻²⁷ kg·m/s। / p ≈ 0.95×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-133",
+      "q": "200 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 200 nm is:",
+      "options": [
+        "1.66 × 10⁻²⁷ kg·m/s",
+        "6.62 × 10⁻²⁷ kg·m/s",
+        "33.1 × 10⁻²⁷ kg·m/s",
+        "3.31 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 3,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(200×10⁻⁹) ≈ 3.31×10⁻²⁷ kg·m/s। / p ≈ 3.31×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-134",
+      "q": "250 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 250 nm is:",
+      "options": [
+        "5.3 × 10⁻²⁷ kg·m/s",
+        "26.5 × 10⁻²⁷ kg·m/s",
+        "1.32 × 10⁻²⁷ kg·m/s",
+        "2.65 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 3,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(250×10⁻⁹) ≈ 2.65×10⁻²⁷ kg·m/s। / p ≈ 2.65×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-135",
+      "q": "300 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 300 nm is:",
+      "options": [
+        "1.1 × 10⁻²⁷ kg·m/s",
+        "2.21 × 10⁻²⁷ kg·m/s",
+        "22.1 × 10⁻²⁷ kg·m/s",
+        "4.42 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 1,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(300×10⁻⁹) ≈ 2.21×10⁻²⁷ kg·m/s। / p ≈ 2.21×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-136",
+      "q": "100 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 100 nm is:",
+      "options": [
+        "3.31 × 10⁻²⁷ kg·m/s",
+        "66.3 × 10⁻²⁷ kg·m/s",
+        "6.63 × 10⁻²⁷ kg·m/s",
+        "13.26 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 2,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(100×10⁻⁹) ≈ 6.63×10⁻²⁷ kg·m/s। / p ≈ 6.63×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-137",
+      "q": "150 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 150 nm is:",
+      "options": [
+        "2.21 × 10⁻²⁷ kg·m/s",
+        "8.84 × 10⁻²⁷ kg·m/s",
+        "44.2 × 10⁻²⁷ kg·m/s",
+        "4.42 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 3,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(150×10⁻⁹) ≈ 4.42×10⁻²⁷ kg·m/s। / p ≈ 4.42×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-138",
+      "q": "800 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 800 nm is:",
+      "options": [
+        "8.3 × 10⁻²⁷ kg·m/s",
+        "0.41 × 10⁻²⁷ kg·m/s",
+        "1.66 × 10⁻²⁷ kg·m/s",
+        "0.83 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 3,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(800×10⁻⁹) ≈ 0.83×10⁻²⁷ kg·m/s। / p ≈ 0.83×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-139",
+      "q": "1000 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 1000 nm is:",
+      "options": [
+        "0.33 × 10⁻²⁷ kg·m/s",
+        "1.32 × 10⁻²⁷ kg·m/s",
+        "0.66 × 10⁻²⁷ kg·m/s",
+        "6.6 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 2,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(1000×10⁻⁹) ≈ 0.66×10⁻²⁷ kg·m/s। / p ≈ 0.66×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-140",
+      "q": "1200 nm तरंगदैर्ध्य वाले फोटॉन का संवेग लगभग होगा: / Approximate momentum of a photon of wavelength 1200 nm is:",
+      "options": [
+        "0.28 × 10⁻²⁷ kg·m/s",
+        "1.1 × 10⁻²⁷ kg·m/s",
+        "0.55 × 10⁻²⁷ kg·m/s",
+        "5.5 × 10⁻²⁷ kg·m/s"
+      ],
+      "answer": 2,
+      "explanation": "p = h/λ = (6.63×10⁻³⁴)/(1200×10⁻⁹) ≈ 0.55×10⁻²⁷ kg·m/s। / p ≈ 0.55×10⁻²⁷ kg·m/s."
+    },
+    {
+      "id": "C12PHY-11-141",
+      "q": "संवेग 1.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 1.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "3.31 Å",
+        "66.3 Å",
+        "13.26 Å",
+        "6.63 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = h/p = 6.63 Å। / λ ≈ 6.63 Å."
+    },
+    {
+      "id": "C12PHY-11-142",
+      "q": "संवेग 1.5 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 1.5 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "8.84 Å",
+        "2.21 Å",
+        "44.2 Å",
+        "4.42 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = h/p = 4.42 Å। / λ ≈ 4.42 Å."
+    },
+    {
+      "id": "C12PHY-11-143",
+      "q": "संवेग 2.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 2.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "33.2 Å",
+        "1.66 Å",
+        "6.64 Å",
+        "3.32 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = h/p = 3.32 Å। / λ ≈ 3.32 Å."
+    },
+    {
+      "id": "C12PHY-11-144",
+      "q": "संवेग 2.21 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 2.21 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "1.5 Å",
+        "6.0 Å",
+        "30.0 Å",
+        "3.0 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = h/p = 3.0 Å। / λ ≈ 3.0 Å."
+    },
+    {
+      "id": "C12PHY-11-145",
+      "q": "संवेग 3.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 3.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "4.42 Å",
+        "2.21 Å",
+        "1.1 Å",
+        "22.1 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = h/p = 2.21 Å। / λ ≈ 2.21 Å."
+    },
+    {
+      "id": "C12PHY-11-146",
+      "q": "संवेग 3.315 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 3.315 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "2.0 Å",
+        "20.0 Å",
+        "4.0 Å",
+        "1.0 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/p = 2.0 Å। / λ ≈ 2.0 Å."
+    },
+    {
+      "id": "C12PHY-11-147",
+      "q": "संवेग 4.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 4.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "3.32 Å",
+        "0.83 Å",
+        "16.6 Å",
+        "1.66 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = h/p = 1.66 Å। / λ ≈ 1.66 Å."
+    },
+    {
+      "id": "C12PHY-11-148",
+      "q": "संवेग 5.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 5.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "1.33 Å",
+        "2.66 Å",
+        "13.3 Å",
+        "0.67 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/p = 1.33 Å। / λ ≈ 1.33 Å."
+    },
+    {
+      "id": "C12PHY-11-149",
+      "q": "संवेग 6.63 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 6.63 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "10.0 Å",
+        "1.0 Å",
+        "2.0 Å",
+        "0.5 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = h/p = 1.0 Å। / λ ≈ 1.0 Å."
+    },
+    {
+      "id": "C12PHY-11-150",
+      "q": "संवेग 1.326 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 1.326 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "5.0 Å",
+        "2.5 Å",
+        "10.0 Å",
+        "50.0 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/p = 5.0 Å। / λ ≈ 5.0 Å."
+    },
+    {
+      "id": "C12PHY-11-151",
+      "q": "संवेग 2.652 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 2.652 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "5.0 Å",
+        "2.5 Å",
+        "25.0 Å",
+        "1.25 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = h/p = 2.5 Å। / λ ≈ 2.5 Å."
+    },
+    {
+      "id": "C12PHY-11-152",
+      "q": "संवेग 4.42 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 4.42 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "1.5 Å",
+        "0.75 Å",
+        "3.0 Å",
+        "15.0 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/p = 1.5 Å। / λ ≈ 1.5 Å."
+    },
+    {
+      "id": "C12PHY-11-153",
+      "q": "संवेग 0.5 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 0.5 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "6.63 Å",
+        "132.6 Å",
+        "26.52 Å",
+        "13.26 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = h/p = 13.26 Å। / λ ≈ 13.26 Å."
+    },
+    {
+      "id": "C12PHY-11-154",
+      "q": "संवेग 0.663 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 0.663 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "100.0 Å",
+        "20.0 Å",
+        "10.0 Å",
+        "5.0 Å"
+      ],
+      "answer": 2,
+      "explanation": "λ = h/p = 10.0 Å। / λ ≈ 10.0 Å."
+    },
+    {
+      "id": "C12PHY-11-155",
+      "q": "संवेग 1.105 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 1.105 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "12.0 Å",
+        "60.0 Å",
+        "6.0 Å",
+        "3.0 Å"
+      ],
+      "answer": 2,
+      "explanation": "λ = h/p = 6.0 Å। / λ ≈ 6.0 Å."
+    },
+    {
+      "id": "C12PHY-11-156",
+      "q": "संवेग 8.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 8.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "8.3 Å",
+        "1.66 Å",
+        "0.41 Å",
+        "0.83 Å"
+      ],
+      "answer": 3,
+      "explanation": "λ = h/p = 0.83 Å। / λ ≈ 0.83 Å."
+    },
+    {
+      "id": "C12PHY-11-157",
+      "q": "संवेग 10.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 10.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "6.6 Å",
+        "0.66 Å",
+        "0.33 Å",
+        "1.32 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = h/p = 0.66 Å। / λ ≈ 0.66 Å."
+    },
+    {
+      "id": "C12PHY-11-158",
+      "q": "संवेग 13.26 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 13.26 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "5.0 Å",
+        "0.5 Å",
+        "0.25 Å",
+        "1.0 Å"
+      ],
+      "answer": 1,
+      "explanation": "λ = h/p = 0.5 Å। / λ ≈ 0.5 Å."
+    },
+    {
+      "id": "C12PHY-11-159",
+      "q": "संवेग 20.0 × 10⁻²⁴ kg·m/s वाले कण की डी-ब्रॉग्ली तरंगदैर्ध्य लगभग होगी: / Approximate de Broglie wavelength of a particle with momentum 20.0 × 10⁻²⁴ kg·m/s is:",
+      "options": [
+        "0.33 Å",
+        "0.17 Å",
+        "0.66 Å",
+        "3.3 Å"
+      ],
+      "answer": 0,
+      "explanation": "λ = h/p = 0.33 Å। / λ ≈ 0.33 Å."
+    }
+  ]
+}

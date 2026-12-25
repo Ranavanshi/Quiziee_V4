@@ -1,0 +1,1915 @@
+{
+  "chapter": 13,
+  "chapterName": "नाभिक / Nuclei",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-13-001",
+      "q": "नाभिक की त्रिज्या (R) और द्रव्यमान संख्या (A) में सही संबंध है: / Correct relation between nuclear radius (R) and mass number (A) is:",
+      "options": [
+        "R = R₀ A¹/³",
+        "R = R₀ A²/³",
+        "R = R₀ A³",
+        "R = R₀ A"
+      ],
+      "answer": 0,
+      "explanation": "जहाँ R₀ ≈ 1.2 × 10⁻¹⁵ m (1.2 fm) है। / R₀ ≈ 1.2 fm."
+    },
+    {
+      "id": "C12PHY-13-002",
+      "q": "नाभिकीय घनत्व (nuclear density) द्रव्यमान संख्या A पर कैसे निर्भर करता है? / How does nuclear density depend on mass number A?",
+      "options": [
+        "A से स्वतंत्र (लगभग नियत ~2.3 × 10¹⁷ kg/m³) / Independent of A (nearly constant)",
+        "A के अनुक्रमानुपाती",
+        "A के व्युत्क्रमानुपाती",
+        "A¹/³ के अनुक्रमानुपाती"
+      ],
+      "answer": 0,
+      "explanation": "सभी नाभिकों का घनत्व लगभग समान होता है। / Density is nearly constant for all nuclei."
+    },
+    {
+      "id": "C12PHY-13-003",
+      "q": "1 परमाणु द्रव्यमान मात्रक (1 amu या 1 u) के तुल्य ऊर्जा लगभग कितनी होती है? / Energy equivalent of 1 atomic mass unit (1 u) is approximately:",
+      "options": [
+        "0.511 MeV",
+        "100 MeV",
+        "13.6 eV",
+        "931.5 MeV"
+      ],
+      "answer": 3,
+      "explanation": "E = Δmc² से 1 u ≈ 931.5 MeV। / 1 u ≈ 931.5 MeV."
+    },
+    {
+      "id": "C12PHY-13-004",
+      "q": "1 फर्मी (1 fm) कितने मीटर के बराबर होता है? / 1 fermi (1 fm) equals:",
+      "options": [
+        "10⁻⁹ m",
+        "10⁻¹⁰ m",
+        "10⁻¹² m",
+        "10⁻¹⁵ m"
+      ],
+      "answer": 3,
+      "explanation": "नाभिकीय दूरियाँ फर्मी में मापी जाती हैं। / Nuclear scale unit."
+    },
+    {
+      "id": "C12PHY-13-005",
+      "q": "समस्थानिक (Isotopes) वे नाभिक होते हैं जिनमें: / Isotopes are nuclei having the same:",
+      "options": [
+        "प्रोटॉन संख्या (Z) समान, न्यूट्रॉन संख्या भिन्न / Same atomic number Z, different mass number A",
+        "द्रव्यमान संख्या A समान",
+        "न्यूट्रॉन संख्या N समान",
+        "दोनों भिन्न"
+      ],
+      "answer": 0,
+      "explanation": "जैसे ¹H₁, ²H₁, ³H₁। / Same Z, different A."
+    },
+    {
+      "id": "C12PHY-13-006",
+      "q": "समभारिक (Isobars) वे नाभिक होते हैं जिनमें: / Isobars are nuclei having the same:",
+      "options": [
+        "द्रव्यमान संख्या (A) समान, परमाणु क्रमांक (Z) भिन्न / Same mass number A, different Z",
+        "परमाणु क्रमांक Z समान",
+        "समान आवेश",
+        "न्यूट्रॉन संख्या N समान"
+      ],
+      "answer": 0,
+      "explanation": "जैसे ³H₁ और ³He₂। / Same A, different Z."
+    },
+    {
+      "id": "C12PHY-13-007",
+      "q": "समन्यूट्रॉनिक (Isotones) वे नाभिक हैं जिनमें: / Isotones are nuclei having the same:",
+      "options": [
+        "न्यूट्रॉन संख्या (A - Z) समान / Same number of neutrons (N = A - Z)",
+        "द्रव्यमान संख्या A समान",
+        "ऊर्जा समान",
+        "प्रोटॉन संख्या Z समान"
+      ],
+      "answer": 0,
+      "explanation": "जैसे ¹⁴C₆ और ¹⁵N₇ (दोनों में N = 8)। / Equal neutron count."
+    },
+    {
+      "id": "C12PHY-13-008",
+      "q": "द्रव्यमान क्षति (mass defect Δm) और बंधन ऊर्जा (BE) में संबंध है: / Binding energy (BE) in terms of mass defect (Δm) is:",
+      "options": [
+        "BE = Δm × c²",
+        "BE = Δm / c²",
+        "BE = c² / Δm",
+        "BE = Δm × c"
+      ],
+      "answer": 0,
+      "explanation": "आइंस्टीन के द्रव्यमान-ऊर्जा समीकरण से। / Einstein's mass-energy equivalence."
+    },
+    {
+      "id": "C12PHY-13-009",
+      "q": "प्रकृति का सबसे अधिक स्थायी नाभिक (अधिकतम प्रति न्यूक्लिऑन बंधन ऊर्जा ≈ 8.75 MeV) कौन-सा है? / Which nucleus has the highest binding energy per nucleon (~8.75 MeV)?",
+      "options": [
+        "लोहा (⁵⁶Fe₂₆)",
+        "हीलियम (⁴He₂)",
+        "यूरेनियम (²³⁵U₉₂)",
+        "हाइड्रोजन (¹H₁)"
+      ],
+      "answer": 0,
+      "explanation": "A = 56 के निकट बंधन ऊर्जा प्रति न्यूक्लिऑन सर्वाधिक है। / Iron-56 is most tightly bound."
+    },
+    {
+      "id": "C12PHY-13-010",
+      "q": "नाभिकीय बल (nuclear force) की मुख्य विशेषता कौन-सी है? / Which is a key property of the strong nuclear force?",
+      "options": [
+        "केवल प्रोटॉनों के बीच",
+        "अल्प परासी, अत्यंत प्रबल और आवेश-स्वतंत्र / Short-range, strongest force, and charge-independent",
+        "दीर्घ परासी और दुर्बल",
+        "व्युत्क्रम वर्ग नियम का पालन"
+      ],
+      "answer": 1,
+      "explanation": "यह n-n, p-p और n-p सभी के बीच समान रूप से लगता है। / Short range (~1–2 fm), charge independent."
+    },
+    {
+      "id": "C12PHY-13-011",
+      "q": "नाभिकीय रिएक्टर में भारी नाभिक के दो हल्के नाभिकों में टूटने की क्रिया कहलाती है: / Splitting of a heavy nucleus into two lighter nuclei is called:",
+      "options": [
+        "आयनन",
+        "ध्रुवण",
+        "नाभिकीय विखंडन (Nuclear fission)",
+        "नाभिकीय संलयन (Nuclear fusion)"
+      ],
+      "answer": 2,
+      "explanation": "जैसे ²³⁵U₉₂ का तापीय न्यूट्रॉन द्वारा विखंडन। / Source of energy in reactors."
+    },
+    {
+      "id": "C12PHY-13-012",
+      "q": "सूर्य और तारों में ऊर्जा उत्पन्न होने का मुख्य कारण है: / The main source of energy in the Sun and stars is:",
+      "options": [
+        "नाभिकीय विखंडन (Nuclear fission)",
+        "गुरुत्वीय घर्षण",
+        "रासायनिक दहन",
+        "नाभिकीय संलयन (Nuclear fusion)"
+      ],
+      "answer": 3,
+      "explanation": "चार प्रोटॉन संलयित होकर हीलियम नाभिक व विशाल ऊर्जा बनाते हैं। / Hydrogen fuses into helium."
+    },
+    {
+      "id": "C12PHY-13-013",
+      "q": "नाभिकीय रिएक्टर में न्यूट्रॉनों की गति को धीमा करने के लिए किसका प्रयोग होता है (मन्दक / Moderator)? / Which material acts as a moderator in a nuclear reactor to slow down neutrons?",
+      "options": [
+        "बोरॉन छड़ें",
+        "कैडमियम छड़ें",
+        "भारी जल (D₂O) या ग्रेफाइट / Heavy water (D₂O) or graphite",
+        "यूरेनियम"
+      ],
+      "answer": 2,
+      "explanation": "तेज न्यूट्रॉनों को तापीय न्यूट्रॉन में बदलता है। / Slows fast neutrons."
+    },
+    {
+      "id": "C12PHY-13-014",
+      "q": "नाभिकीय रिएक्टर में नियंत्रक छड़ें (control rods) किसकी बनी होती हैं? / Control rods in a nuclear reactor are made of:",
+      "options": [
+        "ग्रेफाइट",
+        "कैडमियम या बोरॉन / Cadmium or boron",
+        "ताँबा",
+        "भारी जल"
+      ],
+      "answer": 1,
+      "explanation": "ये अतिरिक्त न्यूट्रॉनों को अवशोषित कर श्रृंखला अभिक्रिया नियंत्रित करती हैं। / Absorb excess neutrons."
+    },
+    {
+      "id": "C12PHY-13-015",
+      "q": "अल्फा (α) क्षय होने पर नाभिक के परमाणु क्रमांक Z और द्रव्यमान संख्या A में परिवर्तन होता है: / During alpha (α) decay, Z and A change by:",
+      "options": [
+        "Z में 2 की कमी, A में 4 की कमी / Z decreases by 2, A decreases by 4",
+        "Z में 1 की वृद्धि, A अपरिवर्तित",
+        "Z और A दोनों अपरिवर्तित",
+        "Z में 1 की कमी, A अपरिवर्तित"
+      ],
+      "answer": 0,
+      "explanation": "α-कण एक हीलियम नाभिक (⁴He₂) है। / Emission of ⁴He₂."
+    },
+    {
+      "id": "C12PHY-13-016",
+      "q": "बीटा ऋण (β⁻) क्षय में Z और A में क्या परिवर्तन होता है? / During β⁻ decay, Z and A change by:",
+      "options": [
+        "Z में 1 की वृद्धि, A अपरिवर्तित / Z increases by 1, A unchanged",
+        "Z में 1 की कमी, A अपरिवर्तित",
+        "Z में 2 की कमी, A में 4 की कमी",
+        "दोनों अपरिवर्तित"
+      ],
+      "answer": 0,
+      "explanation": "एक न्यूट्रॉन प्रोटॉन, इलेक्ट्रॉन व एंटीन्यूट्रिनो में टूटता है। / n → p + e⁻ + ν̄."
+    },
+    {
+      "id": "C12PHY-13-017",
+      "q": "गामा (γ) क्षय होने पर नाभिक के Z और A पर क्या प्रभाव पड़ता है? / During gamma (γ) decay, Z and A:",
+      "options": [
+        "दोनों अपरिवर्तित रहते हैं / Both remain unchanged",
+        "Z बढ़ता है",
+        "A घटता है",
+        "दोनों घटते हैं"
+      ],
+      "answer": 0,
+      "explanation": "केवल उत्तेजित नाभिक ऊर्जा उत्सर्जित कर मूल स्तर में आता है। / Pure electromagnetic radiation."
+    },
+    {
+      "id": "C12PHY-13-018",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] रेडियोएक्टिव क्षय नियम के अनुसार अर्ध-आयु (T_1/2) और क्षय नियतांक (λ) में संबंध है: / Relation between half-life (T_1/2) and decay constant (λ) is:",
+      "options": [
+        "T_1/2 = λ / 0.693",
+        "T_1/2 = ln 2 / λ ≈ 0.693 / λ",
+        "T_1/2 = 1 / λ",
+        "T_1/2 = 0.693 λ"
+      ],
+      "answer": 1,
+      "explanation": "यूपी बोर्ड सिलेबस में रेडियोएक्टिवता शामिल है। / Standard decay law relation. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-019",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 10 दिन है। कितने दिनों बाद उसका 1/4 भाग शेष बचेगा? / Half-life of a radioactive substance is 10 days. After how many days will 1/4 of it remain?",
+      "options": [
+        "40 दिन",
+        "30 दिन",
+        "10 दिन",
+        "20 दिन / 20 days"
+      ],
+      "answer": 3,
+      "explanation": "N/N₀ = (1/2)ⁿ = 1/4 ⇒ n = 2 अर्ध-आयु = 20 दिन। / 2 half-lives = 20 days. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-020",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] रेडियोएक्टिव सक्रियता (activity) का SI मात्रक क्या है? / What is the SI unit of radioactivity?",
+      "options": [
+        "बेकरेल (Bq = 1 क्षय/सेकंड)",
+        "रदरफोर्ड",
+        "जूल",
+        "क्यूरी (Ci)"
+      ],
+      "answer": 0,
+      "explanation": "1 Ci = 3.7 × 10¹⁰ Bq। / SI unit is becquerel (Bq). [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-021",
+      "q": "द्रव्यमान संख्या A = 8 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=8 (R₀=1.2 fm) is:",
+      "options": [
+        "9.6 fm",
+        "1.2 fm",
+        "2.4 fm",
+        "4.8 fm"
+      ],
+      "answer": 2,
+      "explanation": "R = 1.2 × (8)¹/³ ≈ 2.4 fm। / R ≈ 2.4 fm."
+    },
+    {
+      "id": "C12PHY-13-022",
+      "q": "द्रव्यमान संख्या A = 27 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=27 (R₀=1.2 fm) is:",
+      "options": [
+        "7.2 fm",
+        "3.6 fm",
+        "32.4 fm",
+        "1.8 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (27)¹/³ ≈ 3.6 fm। / R ≈ 3.6 fm."
+    },
+    {
+      "id": "C12PHY-13-023",
+      "q": "द्रव्यमान संख्या A = 64 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=64 (R₀=1.2 fm) is:",
+      "options": [
+        "4.8 fm",
+        "9.6 fm",
+        "2.4 fm",
+        "76.8 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (64)¹/³ ≈ 4.8 fm। / R ≈ 4.8 fm."
+    },
+    {
+      "id": "C12PHY-13-024",
+      "q": "द्रव्यमान संख्या A = 125 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=125 (R₀=1.2 fm) is:",
+      "options": [
+        "6.0 fm",
+        "12.0 fm",
+        "3.0 fm",
+        "150.0 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (125)¹/³ ≈ 6.0 fm। / R ≈ 6.0 fm."
+    },
+    {
+      "id": "C12PHY-13-025",
+      "q": "द्रव्यमान संख्या A = 216 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=216 (R₀=1.2 fm) is:",
+      "options": [
+        "14.4 fm",
+        "259.2 fm",
+        "7.2 fm",
+        "3.6 fm"
+      ],
+      "answer": 2,
+      "explanation": "R = 1.2 × (216)¹/³ ≈ 7.2 fm। / R ≈ 7.2 fm."
+    },
+    {
+      "id": "C12PHY-13-026",
+      "q": "द्रव्यमान संख्या A = 12 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=12 (R₀=1.2 fm) is:",
+      "options": [
+        "14.4 fm",
+        "2.75 fm",
+        "5.5 fm",
+        "1.38 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (12)¹/³ ≈ 2.75 fm। / R ≈ 2.75 fm."
+    },
+    {
+      "id": "C12PHY-13-027",
+      "q": "द्रव्यमान संख्या A = 16 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=16 (R₀=1.2 fm) is:",
+      "options": [
+        "19.2 fm",
+        "6.04 fm",
+        "3.02 fm",
+        "1.51 fm"
+      ],
+      "answer": 2,
+      "explanation": "R = 1.2 × (16)¹/³ ≈ 3.02 fm। / R ≈ 3.02 fm."
+    },
+    {
+      "id": "C12PHY-13-028",
+      "q": "द्रव्यमान संख्या A = 23 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=23 (R₀=1.2 fm) is:",
+      "options": [
+        "27.6 fm",
+        "1.71 fm",
+        "6.82 fm",
+        "3.41 fm"
+      ],
+      "answer": 3,
+      "explanation": "R = 1.2 × (23)¹/³ ≈ 3.41 fm। / R ≈ 3.41 fm."
+    },
+    {
+      "id": "C12PHY-13-029",
+      "q": "द्रव्यमान संख्या A = 28 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=28 (R₀=1.2 fm) is:",
+      "options": [
+        "1.82 fm",
+        "3.64 fm",
+        "33.6 fm",
+        "7.28 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (28)¹/³ ≈ 3.64 fm। / R ≈ 3.64 fm."
+    },
+    {
+      "id": "C12PHY-13-030",
+      "q": "द्रव्यमान संख्या A = 32 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=32 (R₀=1.2 fm) is:",
+      "options": [
+        "7.62 fm",
+        "1.91 fm",
+        "38.4 fm",
+        "3.81 fm"
+      ],
+      "answer": 3,
+      "explanation": "R = 1.2 × (32)¹/³ ≈ 3.81 fm। / R ≈ 3.81 fm."
+    },
+    {
+      "id": "C12PHY-13-031",
+      "q": "द्रव्यमान संख्या A = 40 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=40 (R₀=1.2 fm) is:",
+      "options": [
+        "8.2 fm",
+        "4.1 fm",
+        "2.05 fm",
+        "48.0 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (40)¹/³ ≈ 4.1 fm। / R ≈ 4.1 fm."
+    },
+    {
+      "id": "C12PHY-13-032",
+      "q": "द्रव्यमान संख्या A = 56 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=56 (R₀=1.2 fm) is:",
+      "options": [
+        "67.2 fm",
+        "4.59 fm",
+        "9.18 fm",
+        "2.29 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (56)¹/³ ≈ 4.59 fm। / R ≈ 4.59 fm."
+    },
+    {
+      "id": "C12PHY-13-033",
+      "q": "द्रव्यमान संख्या A = 63 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=63 (R₀=1.2 fm) is:",
+      "options": [
+        "2.38 fm",
+        "4.77 fm",
+        "9.54 fm",
+        "75.6 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (63)¹/³ ≈ 4.77 fm। / R ≈ 4.77 fm."
+    },
+    {
+      "id": "C12PHY-13-034",
+      "q": "द्रव्यमान संख्या A = 75 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=75 (R₀=1.2 fm) is:",
+      "options": [
+        "5.06 fm",
+        "90.0 fm",
+        "10.12 fm",
+        "2.53 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (75)¹/³ ≈ 5.06 fm। / R ≈ 5.06 fm."
+    },
+    {
+      "id": "C12PHY-13-035",
+      "q": "द्रव्यमान संख्या A = 100 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=100 (R₀=1.2 fm) is:",
+      "options": [
+        "5.57 fm",
+        "11.14 fm",
+        "120.0 fm",
+        "2.79 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (100)¹/³ ≈ 5.57 fm। / R ≈ 5.57 fm."
+    },
+    {
+      "id": "C12PHY-13-036",
+      "q": "द्रव्यमान संख्या A = 118 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=118 (R₀=1.2 fm) is:",
+      "options": [
+        "2.94 fm",
+        "141.6 fm",
+        "11.78 fm",
+        "5.89 fm"
+      ],
+      "answer": 3,
+      "explanation": "R = 1.2 × (118)¹/³ ≈ 5.89 fm। / R ≈ 5.89 fm."
+    },
+    {
+      "id": "C12PHY-13-037",
+      "q": "द्रव्यमान संख्या A = 137 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=137 (R₀=1.2 fm) is:",
+      "options": [
+        "12.38 fm",
+        "6.19 fm",
+        "164.4 fm",
+        "3.1 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (137)¹/³ ≈ 6.19 fm। / R ≈ 6.19 fm."
+    },
+    {
+      "id": "C12PHY-13-038",
+      "q": "द्रव्यमान संख्या A = 197 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=197 (R₀=1.2 fm) is:",
+      "options": [
+        "6.98 fm",
+        "13.96 fm",
+        "3.49 fm",
+        "236.4 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (197)¹/³ ≈ 6.98 fm। / R ≈ 6.98 fm."
+    },
+    {
+      "id": "C12PHY-13-039",
+      "q": "द्रव्यमान संख्या A = 208 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=208 (R₀=1.2 fm) is:",
+      "options": [
+        "7.11 fm",
+        "14.22 fm",
+        "3.56 fm",
+        "249.6 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (208)¹/³ ≈ 7.11 fm। / R ≈ 7.11 fm."
+    },
+    {
+      "id": "C12PHY-13-040",
+      "q": "द्रव्यमान संख्या A = 235 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=235 (R₀=1.2 fm) is:",
+      "options": [
+        "7.41 fm",
+        "3.71 fm",
+        "282.0 fm",
+        "14.82 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (235)¹/³ ≈ 7.41 fm। / R ≈ 7.41 fm."
+    },
+    {
+      "id": "C12PHY-13-041",
+      "q": "द्रव्यमान संख्या A = 238 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=238 (R₀=1.2 fm) is:",
+      "options": [
+        "7.44 fm",
+        "14.88 fm",
+        "3.72 fm",
+        "285.6 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (238)¹/³ ≈ 7.44 fm। / R ≈ 7.44 fm."
+    },
+    {
+      "id": "C12PHY-13-042",
+      "q": "द्रव्यमान संख्या A = 240 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=240 (R₀=1.2 fm) is:",
+      "options": [
+        "7.46 fm",
+        "14.92 fm",
+        "3.73 fm",
+        "288.0 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (240)¹/³ ≈ 7.46 fm। / R ≈ 7.46 fm."
+    },
+    {
+      "id": "C12PHY-13-043",
+      "q": "द्रव्यमान संख्या A = 2 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=2 (R₀=1.2 fm) is:",
+      "options": [
+        "1.51 fm",
+        "3.02 fm",
+        "2.4 fm",
+        "0.76 fm"
+      ],
+      "answer": 0,
+      "explanation": "R = 1.2 × (2)¹/³ ≈ 1.51 fm। / R ≈ 1.51 fm."
+    },
+    {
+      "id": "C12PHY-13-044",
+      "q": "द्रव्यमान संख्या A = 4 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=4 (R₀=1.2 fm) is:",
+      "options": [
+        "3.8 fm",
+        "4.8 fm",
+        "0.95 fm",
+        "1.9 fm"
+      ],
+      "answer": 3,
+      "explanation": "R = 1.2 × (4)¹/³ ≈ 1.9 fm। / R ≈ 1.9 fm."
+    },
+    {
+      "id": "C12PHY-13-045",
+      "q": "द्रव्यमान संख्या A = 7 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=7 (R₀=1.2 fm) is:",
+      "options": [
+        "1.15 fm",
+        "2.3 fm",
+        "4.6 fm",
+        "8.4 fm"
+      ],
+      "answer": 1,
+      "explanation": "R = 1.2 × (7)¹/³ ≈ 2.3 fm। / R ≈ 2.3 fm."
+    },
+    {
+      "id": "C12PHY-13-046",
+      "q": "द्रव्यमान संख्या A = 14 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=14 (R₀=1.2 fm) is:",
+      "options": [
+        "1.45 fm",
+        "5.78 fm",
+        "16.8 fm",
+        "2.89 fm"
+      ],
+      "answer": 3,
+      "explanation": "R = 1.2 × (14)¹/³ ≈ 2.89 fm। / R ≈ 2.89 fm."
+    },
+    {
+      "id": "C12PHY-13-047",
+      "q": "द्रव्यमान संख्या A = 19 वाले नाभिक की त्रिज्या (R₀ = 1.2 fm) लगभग होगी: / Approximate nuclear radius for mass number A=19 (R₀=1.2 fm) is:",
+      "options": [
+        "1.6 fm",
+        "6.4 fm",
+        "3.2 fm",
+        "22.8 fm"
+      ],
+      "answer": 2,
+      "explanation": "R = 1.2 × (19)¹/³ ≈ 3.2 fm। / R ≈ 3.2 fm."
+    },
+    {
+      "id": "C12PHY-13-048",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.002 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.002 u is:",
+      "options": [
+        "0.93 MeV",
+        "3.72 MeV",
+        "0.2 MeV",
+        "1.86 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 1.86 MeV। / BE = 1.86 MeV."
+    },
+    {
+      "id": "C12PHY-13-049",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.004 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.004 u is:",
+      "options": [
+        "7.46 MeV",
+        "3.73 MeV",
+        "0.4 MeV",
+        "1.86 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 3.73 MeV। / BE = 3.73 MeV."
+    },
+    {
+      "id": "C12PHY-13-050",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.005 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.005 u is:",
+      "options": [
+        "0.5 MeV",
+        "2.33 MeV",
+        "4.66 MeV",
+        "9.32 MeV"
+      ],
+      "answer": 2,
+      "explanation": "BE = Δm × 931.5 = 4.66 MeV। / BE = 4.66 MeV."
+    },
+    {
+      "id": "C12PHY-13-051",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.008 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.008 u is:",
+      "options": [
+        "7.45 MeV",
+        "14.9 MeV",
+        "0.8 MeV",
+        "3.73 MeV"
+      ],
+      "answer": 0,
+      "explanation": "BE = Δm × 931.5 = 7.45 MeV। / BE = 7.45 MeV."
+    },
+    {
+      "id": "C12PHY-13-052",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.01 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.01 u is:",
+      "options": [
+        "1.0 MeV",
+        "4.66 MeV",
+        "18.62 MeV",
+        "9.31 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 9.31 MeV। / BE = 9.31 MeV."
+    },
+    {
+      "id": "C12PHY-13-053",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.015 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.015 u is:",
+      "options": [
+        "1.5 MeV",
+        "6.99 MeV",
+        "27.94 MeV",
+        "13.97 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 13.97 MeV। / BE = 13.97 MeV."
+    },
+    {
+      "id": "C12PHY-13-054",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.02 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.02 u is:",
+      "options": [
+        "2.0 MeV",
+        "9.31 MeV",
+        "18.63 MeV",
+        "37.26 MeV"
+      ],
+      "answer": 2,
+      "explanation": "BE = Δm × 931.5 = 18.63 MeV। / BE = 18.63 MeV."
+    },
+    {
+      "id": "C12PHY-13-055",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.025 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.025 u is:",
+      "options": [
+        "11.64 MeV",
+        "46.58 MeV",
+        "2.5 MeV",
+        "23.29 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 23.29 MeV। / BE = 23.29 MeV."
+    },
+    {
+      "id": "C12PHY-13-056",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.03 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.03 u is:",
+      "options": [
+        "13.97 MeV",
+        "55.9 MeV",
+        "27.95 MeV",
+        "3.0 MeV"
+      ],
+      "answer": 2,
+      "explanation": "BE = Δm × 931.5 = 27.95 MeV। / BE = 27.95 MeV."
+    },
+    {
+      "id": "C12PHY-13-057",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.04 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.04 u is:",
+      "options": [
+        "37.26 MeV",
+        "74.52 MeV",
+        "18.63 MeV",
+        "4.0 MeV"
+      ],
+      "answer": 0,
+      "explanation": "BE = Δm × 931.5 = 37.26 MeV। / BE = 37.26 MeV."
+    },
+    {
+      "id": "C12PHY-13-058",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.05 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.05 u is:",
+      "options": [
+        "46.58 MeV",
+        "5.0 MeV",
+        "23.29 MeV",
+        "93.16 MeV"
+      ],
+      "answer": 0,
+      "explanation": "BE = Δm × 931.5 = 46.58 MeV। / BE = 46.58 MeV."
+    },
+    {
+      "id": "C12PHY-13-059",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.06 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.06 u is:",
+      "options": [
+        "6.0 MeV",
+        "55.89 MeV",
+        "111.78 MeV",
+        "27.95 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 55.89 MeV। / BE = 55.89 MeV."
+    },
+    {
+      "id": "C12PHY-13-060",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.08 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.08 u is:",
+      "options": [
+        "149.04 MeV",
+        "74.52 MeV",
+        "37.26 MeV",
+        "8.0 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 74.52 MeV। / BE = 74.52 MeV."
+    },
+    {
+      "id": "C12PHY-13-061",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.1 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.1 u is:",
+      "options": [
+        "93.15 MeV",
+        "10.0 MeV",
+        "186.3 MeV",
+        "46.58 MeV"
+      ],
+      "answer": 0,
+      "explanation": "BE = Δm × 931.5 = 93.15 MeV। / BE = 93.15 MeV."
+    },
+    {
+      "id": "C12PHY-13-062",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.12 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.12 u is:",
+      "options": [
+        "111.78 MeV",
+        "223.56 MeV",
+        "12.0 MeV",
+        "55.89 MeV"
+      ],
+      "answer": 0,
+      "explanation": "BE = Δm × 931.5 = 111.78 MeV। / BE = 111.78 MeV."
+    },
+    {
+      "id": "C12PHY-13-063",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.15 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.15 u is:",
+      "options": [
+        "69.86 MeV",
+        "279.44 MeV",
+        "139.72 MeV",
+        "15.0 MeV"
+      ],
+      "answer": 2,
+      "explanation": "BE = Δm × 931.5 = 139.72 MeV। / BE = 139.72 MeV."
+    },
+    {
+      "id": "C12PHY-13-064",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.2 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.2 u is:",
+      "options": [
+        "186.3 MeV",
+        "20.0 MeV",
+        "372.6 MeV",
+        "93.15 MeV"
+      ],
+      "answer": 0,
+      "explanation": "BE = Δm × 931.5 = 186.3 MeV। / BE = 186.3 MeV."
+    },
+    {
+      "id": "C12PHY-13-065",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.25 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.25 u is:",
+      "options": [
+        "25.0 MeV",
+        "116.44 MeV",
+        "465.76 MeV",
+        "232.88 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 232.88 MeV। / BE = 232.88 MeV."
+    },
+    {
+      "id": "C12PHY-13-066",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.3 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.3 u is:",
+      "options": [
+        "139.72 MeV",
+        "279.45 MeV",
+        "30.0 MeV",
+        "558.9 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 279.45 MeV। / BE = 279.45 MeV."
+    },
+    {
+      "id": "C12PHY-13-067",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.5 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.5 u is:",
+      "options": [
+        "232.88 MeV",
+        "465.75 MeV",
+        "931.5 MeV",
+        "50.0 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 465.75 MeV। / BE = 465.75 MeV."
+    },
+    {
+      "id": "C12PHY-13-068",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.012 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.012 u is:",
+      "options": [
+        "1.2 MeV",
+        "5.59 MeV",
+        "22.36 MeV",
+        "11.18 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 11.18 MeV। / BE = 11.18 MeV."
+    },
+    {
+      "id": "C12PHY-13-069",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.018 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.018 u is:",
+      "options": [
+        "1.8 MeV",
+        "16.77 MeV",
+        "33.54 MeV",
+        "8.38 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 16.77 MeV। / BE = 16.77 MeV."
+    },
+    {
+      "id": "C12PHY-13-070",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.022 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.022 u is:",
+      "options": [
+        "2.2 MeV",
+        "20.49 MeV",
+        "10.24 MeV",
+        "40.98 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 20.49 MeV। / BE = 20.49 MeV."
+    },
+    {
+      "id": "C12PHY-13-071",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.035 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.035 u is:",
+      "options": [
+        "3.5 MeV",
+        "32.6 MeV",
+        "65.2 MeV",
+        "16.3 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 32.6 MeV। / BE = 32.6 MeV."
+    },
+    {
+      "id": "C12PHY-13-072",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.045 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.045 u is:",
+      "options": [
+        "83.84 MeV",
+        "4.5 MeV",
+        "20.96 MeV",
+        "41.92 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 41.92 MeV। / BE = 41.92 MeV."
+    },
+    {
+      "id": "C12PHY-13-073",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.075 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.075 u is:",
+      "options": [
+        "34.93 MeV",
+        "69.86 MeV",
+        "139.72 MeV",
+        "7.5 MeV"
+      ],
+      "answer": 1,
+      "explanation": "BE = Δm × 931.5 = 69.86 MeV। / BE = 69.86 MeV."
+    },
+    {
+      "id": "C12PHY-13-074",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.09 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.09 u is:",
+      "options": [
+        "41.91 MeV",
+        "167.66 MeV",
+        "9.0 MeV",
+        "83.83 MeV"
+      ],
+      "answer": 3,
+      "explanation": "BE = Δm × 931.5 = 83.83 MeV। / BE = 83.83 MeV."
+    },
+    {
+      "id": "C12PHY-13-075",
+      "q": "यदि किसी नाभिक की द्रव्यमान क्षति Δm = 0.11 u है, तो बंधन ऊर्जा लगभग होगी: / Binding energy corresponding to a mass defect of 0.11 u is:",
+      "options": [
+        "204.94 MeV",
+        "11.0 MeV",
+        "102.47 MeV",
+        "51.23 MeV"
+      ],
+      "answer": 2,
+      "explanation": "BE = Δm × 931.5 = 102.47 MeV। / BE = 102.47 MeV."
+    },
+    {
+      "id": "C12PHY-13-076",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 2 दिन है। 6 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 2 days. Fraction remaining after 6 days is:",
+      "options": [
+        "1/16",
+        "1/6",
+        "3/8",
+        "1/8"
+      ],
+      "answer": 3,
+      "explanation": "n = 6/2 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-077",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 5 दिन है। 15 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 5 days. Fraction remaining after 15 days is:",
+      "options": [
+        "1/6",
+        "3/8",
+        "1/8",
+        "1/16"
+      ],
+      "answer": 2,
+      "explanation": "n = 15/5 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-078",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 8 दिन है। 24 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 8 days. Fraction remaining after 24 days is:",
+      "options": [
+        "1/8",
+        "1/16",
+        "3/8",
+        "1/6"
+      ],
+      "answer": 0,
+      "explanation": "n = 24/8 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-079",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 10 दिन है। 30 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 10 days. Fraction remaining after 30 days is:",
+      "options": [
+        "3/8",
+        "1/8",
+        "1/6",
+        "1/16"
+      ],
+      "answer": 1,
+      "explanation": "n = 30/10 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-080",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 12 दिन है। 36 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 12 days. Fraction remaining after 36 days is:",
+      "options": [
+        "1/16",
+        "1/6",
+        "1/8",
+        "3/8"
+      ],
+      "answer": 2,
+      "explanation": "n = 36/12 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-081",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 15 दिन है। 45 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 15 days. Fraction remaining after 45 days is:",
+      "options": [
+        "1/6",
+        "1/8",
+        "1/16",
+        "3/8"
+      ],
+      "answer": 1,
+      "explanation": "n = 45/15 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-082",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 20 दिन है। 60 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 20 days. Fraction remaining after 60 days is:",
+      "options": [
+        "1/16",
+        "1/6",
+        "1/8",
+        "3/8"
+      ],
+      "answer": 2,
+      "explanation": "n = 60/20 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-083",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 30 दिन है। 90 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 30 days. Fraction remaining after 90 days is:",
+      "options": [
+        "3/8",
+        "1/16",
+        "1/8",
+        "1/6"
+      ],
+      "answer": 2,
+      "explanation": "n = 90/30 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-084",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 50 दिन है। 150 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 50 days. Fraction remaining after 150 days is:",
+      "options": [
+        "1/6",
+        "1/8",
+        "1/16",
+        "3/8"
+      ],
+      "answer": 1,
+      "explanation": "n = 150/50 = 3 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/8। / Remaining fraction = 1/8. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-085",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 2 दिन है। 8 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 2 days. Fraction remaining after 8 days is:",
+      "options": [
+        "1/8",
+        "1/16",
+        "4/16",
+        "1/32"
+      ],
+      "answer": 1,
+      "explanation": "n = 8/2 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-086",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 5 दिन है। 20 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 5 days. Fraction remaining after 20 days is:",
+      "options": [
+        "1/32",
+        "1/8",
+        "1/16",
+        "4/16"
+      ],
+      "answer": 2,
+      "explanation": "n = 20/5 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-087",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 8 दिन है। 32 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 8 days. Fraction remaining after 32 days is:",
+      "options": [
+        "4/16",
+        "1/32",
+        "1/16",
+        "1/8"
+      ],
+      "answer": 2,
+      "explanation": "n = 32/8 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-088",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 10 दिन है। 40 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 10 days. Fraction remaining after 40 days is:",
+      "options": [
+        "1/8",
+        "4/16",
+        "1/32",
+        "1/16"
+      ],
+      "answer": 3,
+      "explanation": "n = 40/10 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-089",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 12 दिन है। 48 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 12 days. Fraction remaining after 48 days is:",
+      "options": [
+        "1/32",
+        "4/16",
+        "1/16",
+        "1/8"
+      ],
+      "answer": 2,
+      "explanation": "n = 48/12 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-090",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 15 दिन है। 60 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 15 days. Fraction remaining after 60 days is:",
+      "options": [
+        "1/8",
+        "4/16",
+        "1/16",
+        "1/32"
+      ],
+      "answer": 2,
+      "explanation": "n = 60/15 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-091",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 20 दिन है। 80 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 20 days. Fraction remaining after 80 days is:",
+      "options": [
+        "1/8",
+        "4/16",
+        "1/16",
+        "1/32"
+      ],
+      "answer": 2,
+      "explanation": "n = 80/20 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-092",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 30 दिन है। 120 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 30 days. Fraction remaining after 120 days is:",
+      "options": [
+        "1/8",
+        "1/16",
+        "4/16",
+        "1/32"
+      ],
+      "answer": 1,
+      "explanation": "n = 120/30 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-093",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 50 दिन है। 200 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 50 days. Fraction remaining after 200 days is:",
+      "options": [
+        "4/16",
+        "1/32",
+        "1/8",
+        "1/16"
+      ],
+      "answer": 3,
+      "explanation": "n = 200/50 = 4 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/16। / Remaining fraction = 1/16. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-094",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 2 दिन है। 10 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 2 days. Fraction remaining after 10 days is:",
+      "options": [
+        "1/32",
+        "1/10",
+        "5/32",
+        "1/64"
+      ],
+      "answer": 0,
+      "explanation": "n = 10/2 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-095",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 5 दिन है। 25 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 5 days. Fraction remaining after 25 days is:",
+      "options": [
+        "5/32",
+        "1/64",
+        "1/32",
+        "1/10"
+      ],
+      "answer": 2,
+      "explanation": "n = 25/5 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-096",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 8 दिन है। 40 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 8 days. Fraction remaining after 40 days is:",
+      "options": [
+        "5/32",
+        "1/32",
+        "1/64",
+        "1/10"
+      ],
+      "answer": 1,
+      "explanation": "n = 40/8 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-097",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 10 दिन है। 50 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 10 days. Fraction remaining after 50 days is:",
+      "options": [
+        "1/32",
+        "1/64",
+        "5/32",
+        "1/10"
+      ],
+      "answer": 0,
+      "explanation": "n = 50/10 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-098",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 12 दिन है। 60 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 12 days. Fraction remaining after 60 days is:",
+      "options": [
+        "5/32",
+        "1/32",
+        "1/10",
+        "1/64"
+      ],
+      "answer": 1,
+      "explanation": "n = 60/12 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-099",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 15 दिन है। 75 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 15 days. Fraction remaining after 75 days is:",
+      "options": [
+        "5/32",
+        "1/10",
+        "1/64",
+        "1/32"
+      ],
+      "answer": 3,
+      "explanation": "n = 75/15 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-100",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 20 दिन है। 100 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 20 days. Fraction remaining after 100 days is:",
+      "options": [
+        "1/32",
+        "1/10",
+        "5/32",
+        "1/64"
+      ],
+      "answer": 0,
+      "explanation": "n = 100/20 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-101",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 30 दिन है। 150 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 30 days. Fraction remaining after 150 days is:",
+      "options": [
+        "5/32",
+        "1/10",
+        "1/32",
+        "1/64"
+      ],
+      "answer": 2,
+      "explanation": "n = 150/30 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-102",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 50 दिन है। 250 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 50 days. Fraction remaining after 250 days is:",
+      "options": [
+        "5/32",
+        "1/10",
+        "1/64",
+        "1/32"
+      ],
+      "answer": 3,
+      "explanation": "n = 250/50 = 5 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/32। / Remaining fraction = 1/32. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-103",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 2 दिन है। 12 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 2 days. Fraction remaining after 12 days is:",
+      "options": [
+        "1/12",
+        "6/64",
+        "1/128",
+        "1/64"
+      ],
+      "answer": 3,
+      "explanation": "n = 12/2 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-104",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 5 दिन है। 30 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 5 days. Fraction remaining after 30 days is:",
+      "options": [
+        "1/12",
+        "1/128",
+        "6/64",
+        "1/64"
+      ],
+      "answer": 3,
+      "explanation": "n = 30/5 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-105",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 8 दिन है। 48 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 8 days. Fraction remaining after 48 days is:",
+      "options": [
+        "6/64",
+        "1/12",
+        "1/128",
+        "1/64"
+      ],
+      "answer": 3,
+      "explanation": "n = 48/8 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-106",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 10 दिन है। 60 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 10 days. Fraction remaining after 60 days is:",
+      "options": [
+        "1/12",
+        "1/128",
+        "6/64",
+        "1/64"
+      ],
+      "answer": 3,
+      "explanation": "n = 60/10 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-107",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 12 दिन है। 72 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 12 days. Fraction remaining after 72 days is:",
+      "options": [
+        "1/128",
+        "1/12",
+        "6/64",
+        "1/64"
+      ],
+      "answer": 3,
+      "explanation": "n = 72/12 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-108",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 15 दिन है। 90 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 15 days. Fraction remaining after 90 days is:",
+      "options": [
+        "6/64",
+        "1/128",
+        "1/12",
+        "1/64"
+      ],
+      "answer": 3,
+      "explanation": "n = 90/15 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-109",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 20 दिन है। 120 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 20 days. Fraction remaining after 120 days is:",
+      "options": [
+        "1/64",
+        "1/128",
+        "6/64",
+        "1/12"
+      ],
+      "answer": 0,
+      "explanation": "n = 120/20 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-110",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 30 दिन है। 180 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 30 days. Fraction remaining after 180 days is:",
+      "options": [
+        "1/12",
+        "1/128",
+        "6/64",
+        "1/64"
+      ],
+      "answer": 3,
+      "explanation": "n = 180/30 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-111",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] एक रेडियोएक्टिव पदार्थ की अर्ध-आयु 50 दिन है। 300 दिन बाद शेष अविघटित नाभिकों का अंश होगा: / Half-life is 50 days. Fraction remaining after 300 days is:",
+      "options": [
+        "6/64",
+        "1/12",
+        "1/64",
+        "1/128"
+      ],
+      "answer": 2,
+      "explanation": "n = 300/50 = 6 अर्ध-आयु ⇒ N/N₀ = (1/2)ⁿ = 1/64। / Remaining fraction = 1/64. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-112",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.693 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.693 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "0.693 s",
+        "1.0 s",
+        "2.0 s",
+        "0.5 s"
+      ],
+      "answer": 1,
+      "explanation": "T_1/2 = 0.693/λ = 1.0 s। / T_1/2 = 1.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-113",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.3465 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.3465 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "1.0 s",
+        "0.3465 s",
+        "4.0 s",
+        "2.0 s"
+      ],
+      "answer": 3,
+      "explanation": "T_1/2 = 0.693/λ = 2.0 s। / T_1/2 = 2.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-114",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.231 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.231 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "3.0 s",
+        "0.231 s",
+        "6.0 s",
+        "1.5 s"
+      ],
+      "answer": 0,
+      "explanation": "T_1/2 = 0.693/λ = 3.0 s। / T_1/2 = 3.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-115",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.1386 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.1386 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "5.0 s",
+        "10.0 s",
+        "2.5 s",
+        "0.1386 s"
+      ],
+      "answer": 0,
+      "explanation": "T_1/2 = 0.693/λ = 5.0 s। / T_1/2 = 5.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-116",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.0693 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.0693 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "5.0 s",
+        "10.0 s",
+        "20.0 s",
+        "0.0693 s"
+      ],
+      "answer": 1,
+      "explanation": "T_1/2 = 0.693/λ = 10.0 s। / T_1/2 = 10.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-117",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.03465 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.03465 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "20.0 s",
+        "10.0 s",
+        "40.0 s",
+        "0.03465 s"
+      ],
+      "answer": 0,
+      "explanation": "T_1/2 = 0.693/λ = 20.0 s। / T_1/2 = 20.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-118",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.0231 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.0231 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "30.0 s",
+        "15.0 s",
+        "60.0 s",
+        "0.0231 s"
+      ],
+      "answer": 0,
+      "explanation": "T_1/2 = 0.693/λ = 30.0 s। / T_1/2 = 30.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-119",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.01386 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.01386 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "50.0 s",
+        "25.0 s",
+        "0.01386 s",
+        "100.0 s"
+      ],
+      "answer": 0,
+      "explanation": "T_1/2 = 0.693/λ = 50.0 s। / T_1/2 = 50.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-120",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 0.00693 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 0.00693 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "200.0 s",
+        "50.0 s",
+        "0.00693 s",
+        "100.0 s"
+      ],
+      "answer": 3,
+      "explanation": "T_1/2 = 0.693/λ = 100.0 s। / T_1/2 = 100.0 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-121",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 1.386 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 1.386 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "0.5 s",
+        "1.386 s",
+        "0.25 s",
+        "1.0 s"
+      ],
+      "answer": 0,
+      "explanation": "T_1/2 = 0.693/λ = 0.5 s। / T_1/2 = 0.5 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-122",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 2.31 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 2.31 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "2.31 s",
+        "0.3 s",
+        "0.6 s",
+        "0.15 s"
+      ],
+      "answer": 1,
+      "explanation": "T_1/2 = 0.693/λ = 0.3 s। / T_1/2 = 0.3 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-123",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] यदि रेडियोएक्टिव क्षय नियतांक λ = 3.465 s⁻¹ है, तो अर्ध-आयु T_1/2 होगी: / If decay constant λ = 3.465 s⁻¹, the half-life T_1/2 is:",
+      "options": [
+        "0.1 s",
+        "0.2 s",
+        "0.4 s",
+        "3.465 s"
+      ],
+      "answer": 1,
+      "explanation": "T_1/2 = 0.693/λ = 0.2 s। / T_1/2 = 0.2 s. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-124",
+      "q": "नाभिक ²³⁵U₉₂ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ²³⁵U₉₂?",
+      "options": [
+        "143",
+        "92",
+        "235",
+        "145"
+      ],
+      "answer": 0,
+      "explanation": "N = A - Z = 235 - 92 = 143। / N = 143."
+    },
+    {
+      "id": "C12PHY-13-125",
+      "q": "नाभिक ²³⁸U₉₂ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ²³⁸U₉₂?",
+      "options": [
+        "148",
+        "146",
+        "238",
+        "92"
+      ],
+      "answer": 1,
+      "explanation": "N = A - Z = 238 - 92 = 146। / N = 146."
+    },
+    {
+      "id": "C12PHY-13-126",
+      "q": "नाभिक ²³⁹Pu₉₄ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ²³⁹Pu₉₄?",
+      "options": [
+        "145",
+        "147",
+        "94",
+        "239"
+      ],
+      "answer": 0,
+      "explanation": "N = A - Z = 239 - 94 = 145। / N = 145."
+    },
+    {
+      "id": "C12PHY-13-127",
+      "q": "नाभिक ⁵⁶Fe₂₆ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ⁵⁶Fe₂₆?",
+      "options": [
+        "56",
+        "30",
+        "32",
+        "26"
+      ],
+      "answer": 1,
+      "explanation": "N = A - Z = 56 - 26 = 30। / N = 30."
+    },
+    {
+      "id": "C12PHY-13-128",
+      "q": "नाभिक ¹⁴C₆ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ¹⁴C₆?",
+      "options": [
+        "10",
+        "14",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "N = A - Z = 14 - 6 = 8। / N = 8."
+    },
+    {
+      "id": "C12PHY-13-129",
+      "q": "नाभिक ²³Na₁₁ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ²³Na₁₁?",
+      "options": [
+        "11",
+        "14",
+        "12",
+        "23"
+      ],
+      "answer": 2,
+      "explanation": "N = A - Z = 23 - 11 = 12। / N = 12."
+    },
+    {
+      "id": "C12PHY-13-130",
+      "q": "नाभिक ²⁷Al₁₃ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ²⁷Al₁₃?",
+      "options": [
+        "16",
+        "13",
+        "27",
+        "14"
+      ],
+      "answer": 3,
+      "explanation": "N = A - Z = 27 - 13 = 14। / N = 14."
+    },
+    {
+      "id": "C12PHY-13-131",
+      "q": "नाभिक ⁷Li₃ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ⁷Li₃?",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "N = A - Z = 7 - 3 = 4। / N = 4."
+    },
+    {
+      "id": "C12PHY-13-132",
+      "q": "नाभिक ¹⁹F₉ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ¹⁹F₉?",
+      "options": [
+        "19",
+        "12",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "N = A - Z = 19 - 9 = 10। / N = 10."
+    },
+    {
+      "id": "C12PHY-13-133",
+      "q": "नाभिक ³⁵Cl₁₇ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ³⁵Cl₁₇?",
+      "options": [
+        "20",
+        "35",
+        "18",
+        "17"
+      ],
+      "answer": 2,
+      "explanation": "N = A - Z = 35 - 17 = 18। / N = 18."
+    },
+    {
+      "id": "C12PHY-13-134",
+      "q": "नाभिक ⁴⁰Ar₁₈ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ⁴⁰Ar₁₈?",
+      "options": [
+        "22",
+        "40",
+        "18",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "N = A - Z = 40 - 18 = 22। / N = 22."
+    },
+    {
+      "id": "C12PHY-13-135",
+      "q": "नाभिक ⁶³Cu₂₉ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ⁶³Cu₂₉?",
+      "options": [
+        "34",
+        "36",
+        "29",
+        "63"
+      ],
+      "answer": 0,
+      "explanation": "N = A - Z = 63 - 29 = 34। / N = 34."
+    },
+    {
+      "id": "C12PHY-13-136",
+      "q": "नाभिक ¹⁹⁷Au₇₉ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ¹⁹⁷Au₇₉?",
+      "options": [
+        "118",
+        "197",
+        "120",
+        "79"
+      ],
+      "answer": 0,
+      "explanation": "N = A - Z = 197 - 79 = 118। / N = 118."
+    },
+    {
+      "id": "C12PHY-13-137",
+      "q": "नाभिक ²⁰⁸Pb₈₂ में न्यूट्रॉनों की संख्या कितनी होती है? / How many neutrons are present in nucleus ²⁰⁸Pb₈₂?",
+      "options": [
+        "128",
+        "208",
+        "126",
+        "82"
+      ],
+      "answer": 2,
+      "explanation": "N = A - Z = 208 - 82 = 126। / N = 126."
+    },
+    {
+      "id": "C12PHY-13-138",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²³⁸U₉₂ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²³⁸U₉₂ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(90, 234)",
+        "(91, 234)",
+        "(88, 230)",
+        "(92, 238)"
+      ],
+      "answer": 0,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-139",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²³⁵U₉₂ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²³⁵U₉₂ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(92, 235)",
+        "(90, 231)",
+        "(88, 227)",
+        "(91, 231)"
+      ],
+      "answer": 1,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-140",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²²⁶Ra₈₈ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²²⁶Ra₈₈ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(84, 218)",
+        "(86, 222)",
+        "(87, 222)",
+        "(88, 226)"
+      ],
+      "answer": 1,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-141",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²³²Th₉₀ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²³²Th₉₀ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(90, 232)",
+        "(88, 228)",
+        "(89, 228)",
+        "(86, 224)"
+      ],
+      "answer": 1,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-142",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²¹⁰Po₈₄ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²¹⁰Po₈₄ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(82, 206)",
+        "(83, 206)",
+        "(80, 202)",
+        "(84, 210)"
+      ],
+      "answer": 0,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-143",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²²²Rn₈₆ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²²²Rn₈₆ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(86, 222)",
+        "(82, 214)",
+        "(84, 218)",
+        "(85, 218)"
+      ],
+      "answer": 2,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-144",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²³⁹Pu₉₄ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²³⁹Pu₉₄ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(92, 235)",
+        "(94, 239)",
+        "(93, 235)",
+        "(90, 231)"
+      ],
+      "answer": 0,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-145",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²⁴¹Am₉₅ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²⁴¹Am₉₅ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(95, 241)",
+        "(94, 237)",
+        "(93, 237)",
+        "(91, 233)"
+      ],
+      "answer": 2,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-146",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²¹⁴Bi₈₃ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²¹⁴Bi₈₃ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(83, 214)",
+        "(81, 210)",
+        "(82, 210)",
+        "(79, 206)"
+      ],
+      "answer": 1,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-147",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²¹⁸Po₈₄ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²¹⁸Po₈₄ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(83, 214)",
+        "(80, 210)",
+        "(84, 218)",
+        "(82, 214)"
+      ],
+      "answer": 3,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-148",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²²⁴Ra₈₈ एक α-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²²⁴Ra₈₈ undergoes α-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(84, 216)",
+        "(87, 220)",
+        "(86, 220)",
+        "(88, 224)"
+      ],
+      "answer": 2,
+      "explanation": "α-क्षय में Z में 2 और A में 4 की कमी होती है। / Z decreases by 2, A by 4. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-149",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ¹⁴C₆ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ¹⁴C₆ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(7, 14)",
+        "(5, 10)",
+        "(7, 15)",
+        "(6, 14)"
+      ],
+      "answer": 0,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-150",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ³H₁ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ³H₁ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(0, -1)",
+        "(2, 4)",
+        "(2, 3)",
+        "(1, 3)"
+      ],
+      "answer": 2,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-151",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ³²P₁₅ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ³²P₁₅ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(15, 32)",
+        "(16, 32)",
+        "(14, 28)",
+        "(16, 33)"
+      ],
+      "answer": 1,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-152",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ⁶⁰Co₂₇ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ⁶⁰Co₂₇ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(28, 61)",
+        "(27, 60)",
+        "(28, 60)",
+        "(26, 56)"
+      ],
+      "answer": 2,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-153",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ⁹⁰Sr₃₈ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ⁹⁰Sr₃₈ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(38, 90)",
+        "(39, 91)",
+        "(37, 86)",
+        "(39, 90)"
+      ],
+      "answer": 3,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-154",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ¹³¹I₅₃ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ¹³¹I₅₃ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(54, 132)",
+        "(53, 131)",
+        "(52, 127)",
+        "(54, 131)"
+      ],
+      "answer": 3,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-155",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²³⁴Th₉₀ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²³⁴Th₉₀ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(91, 234)",
+        "(91, 235)",
+        "(89, 230)",
+        "(90, 234)"
+      ],
+      "answer": 0,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-156",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²¹⁰Pb₈₂ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²¹⁰Pb₈₂ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(83, 211)",
+        "(82, 210)",
+        "(81, 206)",
+        "(83, 210)"
+      ],
+      "answer": 3,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-157",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²¹⁴Pb₈₂ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²¹⁴Pb₈₂ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(83, 214)",
+        "(83, 215)",
+        "(81, 210)",
+        "(82, 214)"
+      ],
+      "answer": 0,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-158",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ²⁴Na₁₁ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ²⁴Na₁₁ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(12, 25)",
+        "(10, 20)",
+        "(11, 24)",
+        "(12, 24)"
+      ],
+      "answer": 3,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    },
+    {
+      "id": "C12PHY-13-159",
+      "q": "[NCERT से हटाया गया / UPMSP 2026-27 में शामिल | Removed from NCERT / Retained in UPMSP] जब नाभिक ⁴⁰K₁₉ एक β⁻-कण उत्सर्जित करता है, तो पुत्री नाभिक के (Z, A) होंगे: / When ⁴⁰K₁₉ undergoes β⁻-decay, the daughter nucleus has (Z, A):",
+      "options": [
+        "(18, 36)",
+        "(20, 41)",
+        "(19, 40)",
+        "(20, 40)"
+      ],
+      "answer": 3,
+      "explanation": "β⁻-क्षय में Z में 1 की वृद्धि होती है और A अपरिवर्तित रहता है। / Z increases by 1, A unchanged. [नोट: यह विषय संशोधित NCERT से हटाया गया है, परंतु UPMSP 2026-27 पाठ्यक्रम में शामिल है / Note: Removed from rationalized NCERT, but retained in UPMSP 2026-27 syllabus.]"
+    }
+  ]
+}

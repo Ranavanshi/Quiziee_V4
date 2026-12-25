@@ -1,0 +1,1903 @@
+{
+  "chapter": 12,
+  "chapterName": "परमाणु / Atoms",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-12-001",
+      "q": "रदरफोर्ड के अल्फा-कण प्रकीर्णन प्रयोग ने परमाणु के किस भाग की खोज की? / Rutherford's alpha-particle scattering experiment led to the discovery of the:",
+      "options": [
+        "प्रोटॉन की कक्षाएँ",
+        "परमाणु नाभिक (Atomic nucleus)",
+        "न्यूट्रॉन",
+        "इलेक्ट्रॉन"
+      ],
+      "answer": 1,
+      "explanation": "लगभग सभी धनावेश व द्रव्यमान अत्यंत छोटे नाभिक में केंद्रित होता है। / Discovered the tiny massive nucleus."
+    },
+    {
+      "id": "C12PHY-12-002",
+      "q": "अल्फा-कण प्रकीर्णन प्रयोग में किस पतली पन्नी (foil) का उपयोग किया गया था? / Which metal foil was used in Rutherford's scattering experiment?",
+      "options": [
+        "सोने की पन्नी (Gold foil)",
+        "ताँबे की पन्नी",
+        "लोहे की पन्नी",
+        "चाँदी की पन्नी"
+      ],
+      "answer": 0,
+      "explanation": "सोना अत्यंत आघातवर्ध्य है, अतः बहुत पतली पन्नी बनाई जा सकती है। / Gold is highly malleable."
+    },
+    {
+      "id": "C12PHY-12-003",
+      "q": "बोर के क्वांटमीकरण नियम के अनुसार स्थायी कक्षा में इलेक्ट्रॉन का कोणीय संवेग होता है: / According to Bohr's postulate, angular momentum of an electron in the n-th orbit is:",
+      "options": [
+        "L = n h / (2π)",
+        "L = h / (2πn)",
+        "L = n² h / (2π)",
+        "L = n h"
+      ],
+      "answer": 0,
+      "explanation": "n = 1, 2, 3, ... मुख्य क्वांटम संख्या है। / Quantised in multiples of h/(2π)."
+    },
+    {
+      "id": "C12PHY-12-004",
+      "q": "हाइड्रोजन परमाणु की n-वीं कक्षा की त्रिज्या (r_n) और क्वांटम संख्या n में संबंध है: / Radius of the n-th Bohr orbit in hydrogen varies with n as:",
+      "options": [
+        "r_n ∝ 1 / n²",
+        "r_n ∝ n²",
+        "r_n ∝ n",
+        "r_n ∝ 1 / n"
+      ],
+      "answer": 1,
+      "explanation": "प्रथम कक्षा (बोर त्रिज्या) r₁ ≈ 0.53 Å होती है। / r_n = 0.53 n² Å."
+    },
+    {
+      "id": "C12PHY-12-005",
+      "q": "हाइड्रोजन परमाणु की प्रथम बोर कक्षा (n = 1) की त्रिज्या लगभग है: / Radius of the first Bohr orbit of hydrogen is approximately:",
+      "options": [
+        "1.06 Å",
+        "5.3 Å",
+        "0.53 Å (5.3 × 10⁻¹¹ m)",
+        "0.26 Å"
+      ],
+      "answer": 2,
+      "explanation": "इसे बोर त्रिज्या (a₀) कहते हैं। / Called the Bohr radius."
+    },
+    {
+      "id": "C12PHY-12-006",
+      "q": "हाइड्रोजन परमाणु की n-वीं कक्षा में इलेक्ट्रॉन की ऊर्जा का सूत्र है: / Energy of an electron in the n-th orbit of a hydrogen atom is:",
+      "options": [
+        "E_n = -13.6 / n eV",
+        "E_n = +13.6 / n² eV",
+        "E_n = -13.6 × n² eV",
+        "E_n = -13.6 / n² eV"
+      ],
+      "answer": 3,
+      "explanation": "ऋणात्मक चिह्न दर्शाता है कि इलेक्ट्रॉन नाभिक से बँधा है। / Bound state energy."
+    },
+    {
+      "id": "C12PHY-12-007",
+      "q": "हाइड्रोजन परमाणु की निम्नतम अवस्था (ground state, n = 1) की ऊर्जा है: / Ground state energy of hydrogen atom is:",
+      "options": [
+        "-13.6 eV",
+        "-0.85 eV",
+        "-1.51 eV",
+        "-3.4 eV"
+      ],
+      "answer": 0,
+      "explanation": "n = 1 रखने पर E₁ = -13.6 eV। / E₁ = -13.6 eV."
+    },
+    {
+      "id": "C12PHY-12-008",
+      "q": "हाइड्रोजन परमाणु की प्रथम उत्तेजित अवस्था (n = 2) की ऊर्जा है: / Energy of the first excited state (n = 2) of hydrogen is:",
+      "options": [
+        "-6.8 eV",
+        "-3.4 eV",
+        "-13.6 eV",
+        "-1.51 eV"
+      ],
+      "answer": 1,
+      "explanation": "E₂ = -13.6/4 = -3.4 eV। / E₂ = -3.4 eV."
+    },
+    {
+      "id": "C12PHY-12-009",
+      "q": "हाइड्रोजन परमाणु की आयनन ऊर्जा (ionization energy) कितनी होती है? / What is the ionization energy of a hydrogen atom in ground state?",
+      "options": [
+        "+13.6 eV",
+        "-13.6 eV",
+        "+3.4 eV",
+        "+10.2 eV"
+      ],
+      "answer": 0,
+      "explanation": "इलेक्ट्रॉन को n = 1 से n = ∞ ले जाने हेतु आवश्यक ऊर्जा। / Required to free the electron."
+    },
+    {
+      "id": "C12PHY-12-010",
+      "q": "हाइड्रोजन स्पेक्ट्रम की लाइमन श्रेणी (Lyman series) विद्युत चुम्बकीय स्पेक्ट्रम के किस भाग में स्थित है? / The Lyman series of hydrogen lies in which region?",
+      "options": [
+        "पराबैंगनी (Ultraviolet / UV)",
+        "X-किरण",
+        "अवरक्त (Infrared)",
+        "दृश्य प्रकाश (Visible)"
+      ],
+      "answer": 0,
+      "explanation": "लाइमन श्रेणी में संक्रमण उच्च स्तरों से n₁ = 1 पर होते हैं। / Transitions ending at n = 1."
+    },
+    {
+      "id": "C12PHY-12-011",
+      "q": "हाइड्रोजन स्पेक्ट्रम की बामर श्रेणी (Balmer series) किस क्षेत्र में होती है? / The Balmer series of hydrogen lies in which region?",
+      "options": [
+        "पराबैंगनी (UV)",
+        "दृश्य प्रकाश (Visible)",
+        "अवरक्त (Infrared)",
+        "सूक्ष्म तरंग"
+      ],
+      "answer": 1,
+      "explanation": "संक्रमण उच्च स्तरों से n₁ = 2 पर होते हैं। / Transitions ending at n = 2."
+    },
+    {
+      "id": "C12PHY-12-012",
+      "q": "पाशन (Paschen), ब्रैकेट (Brackett) और फंड (Pfund) श्रेणियाँ किस क्षेत्र में स्थित हैं? / Paschen, Brackett, and Pfund series lie in which region?",
+      "options": [
+        "दृश्य (Visible)",
+        "गामा किरण",
+        "पराबैंगनी (UV)",
+        "अवरक्त (Infrared / IR)"
+      ],
+      "answer": 3,
+      "explanation": "क्रमशः n₁ = 3, 4, 5 पर संक्रमण। / All in infrared region."
+    },
+    {
+      "id": "C12PHY-12-013",
+      "q": "हाइड्रोजन स्पेक्ट्रम की तरंग संख्या (1/λ) का रिडबर्ग सूत्र है: / Rydberg formula for wave number of hydrogen spectral lines is:",
+      "options": [
+        "λ = R (1/n₁² - 1/n₂²)",
+        "1/λ = R (n₂² - n₁²)",
+        "1/λ = R (1/n₁² - 1/n₂²)",
+        "1/λ = R (1/n₁ - 1/n₂)"
+      ],
+      "answer": 2,
+      "explanation": "जहाँ रिडबर्ग नियतांक R ≈ 1.097 × 10⁷ m⁻¹। / Standard Rydberg formula."
+    },
+    {
+      "id": "C12PHY-12-014",
+      "q": "हाइड्रोजन परमाणु की n-वीं कक्षा में इलेक्ट्रॉन की चाल (v_n) किस प्रकार निर्भर करती है? / Speed of an electron in the n-th Bohr orbit varies with n as:",
+      "options": [
+        "v_n ∝ n",
+        "v_n ∝ 1 / n²",
+        "v_n ∝ n²",
+        "v_n ∝ 1 / n"
+      ],
+      "answer": 3,
+      "explanation": "प्रथम कक्षा में चाल लगभग c/137 होती है। / Inversely proportional to n."
+    },
+    {
+      "id": "C12PHY-12-015",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन की कुल ऊर्जा E, गतिज ऊर्जा K और स्थितिज ऊर्जा U में सही संबंध है: / Relation between total energy E, kinetic energy K, and potential energy U in Bohr orbit is:",
+      "options": [
+        "K = -E और U = 2E",
+        "K = U = E",
+        "K = E और U = -E",
+        "K = -2E और U = E"
+      ],
+      "answer": 0,
+      "explanation": "n = 1 पर: E = -13.6 eV, K = +13.6 eV, U = -27.2 eV। / K = -E, U = 2E."
+    },
+    {
+      "id": "C12PHY-12-016",
+      "q": "बोर के मॉडल की मुख्य सीमा (limitation) क्या है? / A major limitation of Bohr's atomic model is:",
+      "options": [
+        "यह हाइड्रोजन स्पेक्ट्रम नहीं समझा सकता",
+        "इसमें क्वांटम संख्या नहीं होती",
+        "यह केवल एक-इलेक्ट्रॉन परमाणुओं (H, He⁺, Li²⁺) के लिए सटीक है / Works only for single-electron (hydrogen-like) atoms",
+        "यह नाभिक नहीं मानता"
+      ],
+      "answer": 2,
+      "explanation": "बहु-इलेक्ट्रॉन परमाणुओं व जीमान प्रभाव की व्याख्या नहीं करता। / Cannot explain multi-electron atoms."
+    },
+    {
+      "id": "C12PHY-12-017",
+      "q": "जब हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 2 से n = 1 पर आता है, तो उत्सर्जित फोटॉन की ऊर्जा होगी: / Energy of photon emitted when an electron transitions from n = 2 to n = 1 in hydrogen is:",
+      "options": [
+        "1.89 eV",
+        "10.2 eV",
+        "13.6 eV",
+        "3.4 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = -3.4 - (-13.6) = 10.2 eV। / ΔE = 10.2 eV."
+    },
+    {
+      "id": "C12PHY-12-018",
+      "q": "बामर श्रेणी की प्रथम रेखा (H_α, n = 3 से n = 2) के फोटॉन की ऊर्जा लगभग होती है: / Energy of H_α line (n = 3 to n = 2) of hydrogen is approximately:",
+      "options": [
+        "10.2 eV",
+        "12.09 eV",
+        "3.4 eV",
+        "1.89 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = -1.51 - (-3.4) = 1.89 eV (लाल रंग, ~656 nm)। / Red H_α line."
+    },
+    {
+      "id": "C12PHY-12-019",
+      "q": "यदि हाइड्रोजन परमाणु n = 4 अवस्था में है, तो निम्नतम अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ उत्सर्जित हो सकती हैं? / Maximum number of spectral lines emitted from n = 4 to ground state is:",
+      "options": [
+        "12",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "सूत्र n(n-1)/2 = 4(3)/2 = 6। / n(n-1)/2 = 6."
+    },
+    {
+      "id": "C12PHY-12-020",
+      "q": "रदरफोर्ड के परमाणु मॉडल की सबसे बड़ी कमी क्या थी? / Major drawback of Rutherford's nuclear model was:",
+      "options": [
+        "आवेश संरक्षण का उल्लंघन",
+        "नाभिक का पता नहीं था",
+        "यह परमाणु के स्थायित्व और रेखीय स्पेक्ट्रम की व्याख्या नहीं कर सका / Could not explain stability of atom and line spectra",
+        "इसमें इलेक्ट्रॉन नहीं थे"
+      ],
+      "answer": 2,
+      "explanation": "चिरसम्मत सिद्धांत से त्वरित इलेक्ट्रॉन ऊर्जा खोकर नाभिक में गिर जाना चाहिए। / Classical physics predicts rapid collapse."
+    },
+    {
+      "id": "C12PHY-12-021",
+      "q": "H (Z=1) परमाणु की n = 1 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=1 orbit of H (Z=1) is:",
+      "options": [
+        "-6.8 eV",
+        "-27.2 eV",
+        "13.6 eV",
+        "-13.6 eV"
+      ],
+      "answer": 3,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 1/1 = -13.6 eV। / E_n = -13.6 eV."
+    },
+    {
+      "id": "C12PHY-12-022",
+      "q": "H (Z=1) परमाणु की n = 2 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=2 orbit of H (Z=1) is:",
+      "options": [
+        "-6.8 eV",
+        "-3.4 eV",
+        "-1.7 eV",
+        "3.4 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 1/4 = -3.4 eV। / E_n = -3.4 eV."
+    },
+    {
+      "id": "C12PHY-12-023",
+      "q": "H (Z=1) परमाणु की n = 3 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=3 orbit of H (Z=1) is:",
+      "options": [
+        "-3.02 eV",
+        "-0.76 eV",
+        "-1.51 eV",
+        "1.51 eV"
+      ],
+      "answer": 2,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 1/9 = -1.51 eV। / E_n = -1.51 eV."
+    },
+    {
+      "id": "C12PHY-12-024",
+      "q": "H (Z=1) परमाणु की n = 4 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=4 orbit of H (Z=1) is:",
+      "options": [
+        "-0.85 eV",
+        "-1.7 eV",
+        "-0.42 eV",
+        "0.85 eV"
+      ],
+      "answer": 0,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 1/16 = -0.85 eV। / E_n = -0.85 eV."
+    },
+    {
+      "id": "C12PHY-12-025",
+      "q": "H (Z=1) परमाणु की n = 5 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=5 orbit of H (Z=1) is:",
+      "options": [
+        "-0.27 eV",
+        "-1.08 eV",
+        "0.54 eV",
+        "-0.54 eV"
+      ],
+      "answer": 3,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 1/25 = -0.54 eV। / E_n = -0.54 eV."
+    },
+    {
+      "id": "C12PHY-12-026",
+      "q": "H (Z=1) परमाणु की n = 6 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=6 orbit of H (Z=1) is:",
+      "options": [
+        "-0.76 eV",
+        "-0.19 eV",
+        "-0.38 eV",
+        "0.38 eV"
+      ],
+      "answer": 2,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 1/36 = -0.38 eV। / E_n = -0.38 eV."
+    },
+    {
+      "id": "C12PHY-12-027",
+      "q": "H (Z=1) परमाणु की n = 7 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=7 orbit of H (Z=1) is:",
+      "options": [
+        "-0.14 eV",
+        "0.28 eV",
+        "-0.56 eV",
+        "-0.28 eV"
+      ],
+      "answer": 3,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 1/49 = -0.28 eV। / E_n = -0.28 eV."
+    },
+    {
+      "id": "C12PHY-12-028",
+      "q": "He⁺ (Z=2) परमाणु की n = 1 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=1 orbit of He⁺ (Z=2) is:",
+      "options": [
+        "-54.4 eV",
+        "-108.8 eV",
+        "-27.2 eV",
+        "54.4 eV"
+      ],
+      "answer": 0,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 4/1 = -54.4 eV। / E_n = -54.4 eV."
+    },
+    {
+      "id": "C12PHY-12-029",
+      "q": "He⁺ (Z=2) परमाणु की n = 2 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=2 orbit of He⁺ (Z=2) is:",
+      "options": [
+        "-6.8 eV",
+        "-27.2 eV",
+        "13.6 eV",
+        "-13.6 eV"
+      ],
+      "answer": 3,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 4/4 = -13.6 eV। / E_n = -13.6 eV."
+    },
+    {
+      "id": "C12PHY-12-030",
+      "q": "He⁺ (Z=2) परमाणु की n = 3 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=3 orbit of He⁺ (Z=2) is:",
+      "options": [
+        "-6.04 eV",
+        "-3.02 eV",
+        "-12.08 eV",
+        "6.04 eV"
+      ],
+      "answer": 0,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 4/9 = -6.04 eV। / E_n = -6.04 eV."
+    },
+    {
+      "id": "C12PHY-12-031",
+      "q": "He⁺ (Z=2) परमाणु की n = 4 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=4 orbit of He⁺ (Z=2) is:",
+      "options": [
+        "-6.8 eV",
+        "-3.4 eV",
+        "3.4 eV",
+        "-1.7 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 4/16 = -3.4 eV। / E_n = -3.4 eV."
+    },
+    {
+      "id": "C12PHY-12-032",
+      "q": "He⁺ (Z=2) परमाणु की n = 5 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=5 orbit of He⁺ (Z=2) is:",
+      "options": [
+        "2.18 eV",
+        "-2.18 eV",
+        "-1.09 eV",
+        "-4.36 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 4/25 = -2.18 eV। / E_n = -2.18 eV."
+    },
+    {
+      "id": "C12PHY-12-033",
+      "q": "He⁺ (Z=2) परमाणु की n = 6 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=6 orbit of He⁺ (Z=2) is:",
+      "options": [
+        "-3.02 eV",
+        "-1.51 eV",
+        "-0.76 eV",
+        "1.51 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 4/36 = -1.51 eV। / E_n = -1.51 eV."
+    },
+    {
+      "id": "C12PHY-12-034",
+      "q": "He⁺ (Z=2) परमाणु की n = 7 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=7 orbit of He⁺ (Z=2) is:",
+      "options": [
+        "-2.22 eV",
+        "1.11 eV",
+        "-1.11 eV",
+        "-0.56 eV"
+      ],
+      "answer": 2,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 4/49 = -1.11 eV। / E_n = -1.11 eV."
+    },
+    {
+      "id": "C12PHY-12-035",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 1 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=1 orbit of Li²⁺ (Z=3) is:",
+      "options": [
+        "-61.2 eV",
+        "-122.4 eV",
+        "-244.8 eV",
+        "122.4 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 9/1 = -122.4 eV। / E_n = -122.4 eV."
+    },
+    {
+      "id": "C12PHY-12-036",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 2 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=2 orbit of Li²⁺ (Z=3) is:",
+      "options": [
+        "30.6 eV",
+        "-61.2 eV",
+        "-15.3 eV",
+        "-30.6 eV"
+      ],
+      "answer": 3,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 9/4 = -30.6 eV। / E_n = -30.6 eV."
+    },
+    {
+      "id": "C12PHY-12-037",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 3 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=3 orbit of Li²⁺ (Z=3) is:",
+      "options": [
+        "-13.6 eV",
+        "-27.2 eV",
+        "-6.8 eV",
+        "13.6 eV"
+      ],
+      "answer": 0,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 9/9 = -13.6 eV। / E_n = -13.6 eV."
+    },
+    {
+      "id": "C12PHY-12-038",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 4 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=4 orbit of Li²⁺ (Z=3) is:",
+      "options": [
+        "-15.3 eV",
+        "-7.65 eV",
+        "-3.83 eV",
+        "7.65 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 9/16 = -7.65 eV। / E_n = -7.65 eV."
+    },
+    {
+      "id": "C12PHY-12-039",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 5 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=5 orbit of Li²⁺ (Z=3) is:",
+      "options": [
+        "-9.8 eV",
+        "-2.45 eV",
+        "4.9 eV",
+        "-4.9 eV"
+      ],
+      "answer": 3,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 9/25 = -4.9 eV। / E_n = -4.9 eV."
+    },
+    {
+      "id": "C12PHY-12-040",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 6 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=6 orbit of Li²⁺ (Z=3) is:",
+      "options": [
+        "3.4 eV",
+        "-3.4 eV",
+        "-6.8 eV",
+        "-1.7 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 9/36 = -3.4 eV। / E_n = -3.4 eV."
+    },
+    {
+      "id": "C12PHY-12-041",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 7 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=7 orbit of Li²⁺ (Z=3) is:",
+      "options": [
+        "-1.25 eV",
+        "-5.0 eV",
+        "-2.5 eV",
+        "2.5 eV"
+      ],
+      "answer": 2,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 9/49 = -2.5 eV। / E_n = -2.5 eV."
+    },
+    {
+      "id": "C12PHY-12-042",
+      "q": "Be³⁺ (Z=4) परमाणु की n = 1 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=1 orbit of Be³⁺ (Z=4) is:",
+      "options": [
+        "-217.6 eV",
+        "217.6 eV",
+        "-435.2 eV",
+        "-108.8 eV"
+      ],
+      "answer": 0,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 16/1 = -217.6 eV। / E_n = -217.6 eV."
+    },
+    {
+      "id": "C12PHY-12-043",
+      "q": "Be³⁺ (Z=4) परमाणु की n = 2 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=2 orbit of Be³⁺ (Z=4) is:",
+      "options": [
+        "-54.4 eV",
+        "54.4 eV",
+        "-27.2 eV",
+        "-108.8 eV"
+      ],
+      "answer": 0,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 16/4 = -54.4 eV। / E_n = -54.4 eV."
+    },
+    {
+      "id": "C12PHY-12-044",
+      "q": "Be³⁺ (Z=4) परमाणु की n = 3 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=3 orbit of Be³⁺ (Z=4) is:",
+      "options": [
+        "-48.36 eV",
+        "-24.18 eV",
+        "24.18 eV",
+        "-12.09 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 16/9 = -24.18 eV। / E_n = -24.18 eV."
+    },
+    {
+      "id": "C12PHY-12-045",
+      "q": "Be³⁺ (Z=4) परमाणु की n = 4 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=4 orbit of Be³⁺ (Z=4) is:",
+      "options": [
+        "-27.2 eV",
+        "13.6 eV",
+        "-13.6 eV",
+        "-6.8 eV"
+      ],
+      "answer": 2,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 16/16 = -13.6 eV। / E_n = -13.6 eV."
+    },
+    {
+      "id": "C12PHY-12-046",
+      "q": "Be³⁺ (Z=4) परमाणु की n = 5 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=5 orbit of Be³⁺ (Z=4) is:",
+      "options": [
+        "-4.35 eV",
+        "-8.7 eV",
+        "8.7 eV",
+        "-17.4 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 16/25 = -8.7 eV। / E_n = -8.7 eV."
+    },
+    {
+      "id": "C12PHY-12-047",
+      "q": "Be³⁺ (Z=4) परमाणु की n = 6 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=6 orbit of Be³⁺ (Z=4) is:",
+      "options": [
+        "-6.04 eV",
+        "-12.08 eV",
+        "6.04 eV",
+        "-3.02 eV"
+      ],
+      "answer": 0,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 16/36 = -6.04 eV। / E_n = -6.04 eV."
+    },
+    {
+      "id": "C12PHY-12-048",
+      "q": "Be³⁺ (Z=4) परमाणु की n = 7 कक्षा में इलेक्ट्रॉन की कुल ऊर्जा होगी: / Total energy of an electron in the n=7 orbit of Be³⁺ (Z=4) is:",
+      "options": [
+        "-2.22 eV",
+        "-4.44 eV",
+        "-8.88 eV",
+        "4.44 eV"
+      ],
+      "answer": 1,
+      "explanation": "E_n = -13.6 × Z²/n² = -13.6 × 16/49 = -4.44 eV। / E_n = -4.44 eV."
+    },
+    {
+      "id": "C12PHY-12-049",
+      "q": "H (Z=1) परमाणु की n = 1 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=1 Bohr orbit of H (Z=1) is approximately:",
+      "options": [
+        "0.53 Å",
+        "0.265 Å",
+        "1.06 Å",
+        "5.3 Å"
+      ],
+      "answer": 0,
+      "explanation": "r_n = 0.53 × n²/Z = 0.53 Å। / r_n = 0.53 Å."
+    },
+    {
+      "id": "C12PHY-12-050",
+      "q": "H (Z=1) परमाणु की n = 2 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=2 Bohr orbit of H (Z=1) is approximately:",
+      "options": [
+        "2.12 Å",
+        "4.24 Å",
+        "1.06 Å",
+        "21.2 Å"
+      ],
+      "answer": 0,
+      "explanation": "r_n = 0.53 × n²/Z = 2.12 Å। / r_n = 2.12 Å."
+    },
+    {
+      "id": "C12PHY-12-051",
+      "q": "H (Z=1) परमाणु की n = 3 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=3 Bohr orbit of H (Z=1) is approximately:",
+      "options": [
+        "9.54 Å",
+        "2.385 Å",
+        "47.7 Å",
+        "4.77 Å"
+      ],
+      "answer": 3,
+      "explanation": "r_n = 0.53 × n²/Z = 4.77 Å। / r_n = 4.77 Å."
+    },
+    {
+      "id": "C12PHY-12-052",
+      "q": "H (Z=1) परमाणु की n = 4 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=4 Bohr orbit of H (Z=1) is approximately:",
+      "options": [
+        "16.96 Å",
+        "4.24 Å",
+        "84.8 Å",
+        "8.48 Å"
+      ],
+      "answer": 3,
+      "explanation": "r_n = 0.53 × n²/Z = 8.48 Å। / r_n = 8.48 Å."
+    },
+    {
+      "id": "C12PHY-12-053",
+      "q": "H (Z=1) परमाणु की n = 5 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=5 Bohr orbit of H (Z=1) is approximately:",
+      "options": [
+        "13.25 Å",
+        "132.5 Å",
+        "26.5 Å",
+        "6.625 Å"
+      ],
+      "answer": 0,
+      "explanation": "r_n = 0.53 × n²/Z = 13.25 Å। / r_n = 13.25 Å."
+    },
+    {
+      "id": "C12PHY-12-054",
+      "q": "H (Z=1) परमाणु की n = 6 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=6 Bohr orbit of H (Z=1) is approximately:",
+      "options": [
+        "19.08 Å",
+        "38.16 Å",
+        "9.54 Å",
+        "190.8 Å"
+      ],
+      "answer": 0,
+      "explanation": "r_n = 0.53 × n²/Z = 19.08 Å। / r_n = 19.08 Å."
+    },
+    {
+      "id": "C12PHY-12-055",
+      "q": "He⁺ (Z=2) परमाणु की n = 1 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=1 Bohr orbit of He⁺ (Z=2) is approximately:",
+      "options": [
+        "0.53 Å",
+        "0.133 Å",
+        "2.65 Å",
+        "0.265 Å"
+      ],
+      "answer": 3,
+      "explanation": "r_n = 0.53 × n²/Z = 0.265 Å। / r_n = 0.265 Å."
+    },
+    {
+      "id": "C12PHY-12-056",
+      "q": "He⁺ (Z=2) परमाणु की n = 2 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=2 Bohr orbit of He⁺ (Z=2) is approximately:",
+      "options": [
+        "10.6 Å",
+        "0.53 Å",
+        "1.06 Å",
+        "2.12 Å"
+      ],
+      "answer": 2,
+      "explanation": "r_n = 0.53 × n²/Z = 1.06 Å। / r_n = 1.06 Å."
+    },
+    {
+      "id": "C12PHY-12-057",
+      "q": "He⁺ (Z=2) परमाणु की n = 3 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=3 Bohr orbit of He⁺ (Z=2) is approximately:",
+      "options": [
+        "23.85 Å",
+        "4.77 Å",
+        "2.385 Å",
+        "1.192 Å"
+      ],
+      "answer": 2,
+      "explanation": "r_n = 0.53 × n²/Z = 2.385 Å। / r_n = 2.385 Å."
+    },
+    {
+      "id": "C12PHY-12-058",
+      "q": "He⁺ (Z=2) परमाणु की n = 4 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=4 Bohr orbit of He⁺ (Z=2) is approximately:",
+      "options": [
+        "42.4 Å",
+        "8.48 Å",
+        "4.24 Å",
+        "2.12 Å"
+      ],
+      "answer": 2,
+      "explanation": "r_n = 0.53 × n²/Z = 4.24 Å। / r_n = 4.24 Å."
+    },
+    {
+      "id": "C12PHY-12-059",
+      "q": "He⁺ (Z=2) परमाणु की n = 5 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=5 Bohr orbit of He⁺ (Z=2) is approximately:",
+      "options": [
+        "13.25 Å",
+        "6.625 Å",
+        "3.312 Å",
+        "66.25 Å"
+      ],
+      "answer": 1,
+      "explanation": "r_n = 0.53 × n²/Z = 6.625 Å। / r_n = 6.625 Å."
+    },
+    {
+      "id": "C12PHY-12-060",
+      "q": "He⁺ (Z=2) परमाणु की n = 6 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=6 Bohr orbit of He⁺ (Z=2) is approximately:",
+      "options": [
+        "4.77 Å",
+        "19.08 Å",
+        "9.54 Å",
+        "95.4 Å"
+      ],
+      "answer": 2,
+      "explanation": "r_n = 0.53 × n²/Z = 9.54 Å। / r_n = 9.54 Å."
+    },
+    {
+      "id": "C12PHY-12-061",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 1 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=1 Bohr orbit of Li²⁺ (Z=3) is approximately:",
+      "options": [
+        "0.088 Å",
+        "0.177 Å",
+        "1.77 Å",
+        "0.354 Å"
+      ],
+      "answer": 1,
+      "explanation": "r_n = 0.53 × n²/Z = 0.177 Å। / r_n = 0.177 Å."
+    },
+    {
+      "id": "C12PHY-12-062",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 2 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=2 Bohr orbit of Li²⁺ (Z=3) is approximately:",
+      "options": [
+        "0.707 Å",
+        "0.353 Å",
+        "7.07 Å",
+        "1.414 Å"
+      ],
+      "answer": 0,
+      "explanation": "r_n = 0.53 × n²/Z = 0.707 Å। / r_n = 0.707 Å."
+    },
+    {
+      "id": "C12PHY-12-063",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 3 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=3 Bohr orbit of Li²⁺ (Z=3) is approximately:",
+      "options": [
+        "3.18 Å",
+        "15.9 Å",
+        "0.795 Å",
+        "1.59 Å"
+      ],
+      "answer": 3,
+      "explanation": "r_n = 0.53 × n²/Z = 1.59 Å। / r_n = 1.59 Å."
+    },
+    {
+      "id": "C12PHY-12-064",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 4 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=4 Bohr orbit of Li²⁺ (Z=3) is approximately:",
+      "options": [
+        "28.27 Å",
+        "2.827 Å",
+        "1.413 Å",
+        "5.654 Å"
+      ],
+      "answer": 1,
+      "explanation": "r_n = 0.53 × n²/Z = 2.827 Å। / r_n = 2.827 Å."
+    },
+    {
+      "id": "C12PHY-12-065",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 5 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=5 Bohr orbit of Li²⁺ (Z=3) is approximately:",
+      "options": [
+        "2.208 Å",
+        "44.17 Å",
+        "8.834 Å",
+        "4.417 Å"
+      ],
+      "answer": 3,
+      "explanation": "r_n = 0.53 × n²/Z = 4.417 Å। / r_n = 4.417 Å."
+    },
+    {
+      "id": "C12PHY-12-066",
+      "q": "Li²⁺ (Z=3) परमाणु की n = 6 कक्षा की त्रिज्या लगभग होगी: / Radius of the n=6 Bohr orbit of Li²⁺ (Z=3) is approximately:",
+      "options": [
+        "3.18 Å",
+        "63.6 Å",
+        "6.36 Å",
+        "12.72 Å"
+      ],
+      "answer": 2,
+      "explanation": "r_n = 0.53 × n²/Z = 6.36 Å। / r_n = 6.36 Å."
+    },
+    {
+      "id": "C12PHY-12-067",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 2 से n = 1 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=2 to n=1 is:",
+      "options": [
+        "5.1 eV",
+        "11.7 eV",
+        "10.2 eV",
+        "20.4 eV"
+      ],
+      "answer": 2,
+      "explanation": "ΔE = E_2 - E_1 ≈ 10.2 eV। / ΔE ≈ 10.2 eV."
+    },
+    {
+      "id": "C12PHY-12-068",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 3 से n = 1 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=3 to n=1 is:",
+      "options": [
+        "12.09 eV",
+        "6.04 eV",
+        "24.18 eV",
+        "13.59 eV"
+      ],
+      "answer": 0,
+      "explanation": "ΔE = E_3 - E_1 ≈ 12.09 eV। / ΔE ≈ 12.09 eV."
+    },
+    {
+      "id": "C12PHY-12-069",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 3 से n = 2 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=3 to n=2 is:",
+      "options": [
+        "0.94 eV",
+        "3.39 eV",
+        "3.78 eV",
+        "1.89 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_3 - E_2 ≈ 1.89 eV। / ΔE ≈ 1.89 eV."
+    },
+    {
+      "id": "C12PHY-12-070",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 4 से n = 1 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=4 to n=1 is:",
+      "options": [
+        "12.75 eV",
+        "14.25 eV",
+        "25.5 eV",
+        "6.38 eV"
+      ],
+      "answer": 0,
+      "explanation": "ΔE = E_4 - E_1 ≈ 12.75 eV। / ΔE ≈ 12.75 eV."
+    },
+    {
+      "id": "C12PHY-12-071",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 4 से n = 2 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=4 to n=2 is:",
+      "options": [
+        "5.1 eV",
+        "2.55 eV",
+        "4.05 eV",
+        "1.27 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_4 - E_2 ≈ 2.55 eV। / ΔE ≈ 2.55 eV."
+    },
+    {
+      "id": "C12PHY-12-072",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 4 से n = 3 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=4 to n=3 is:",
+      "options": [
+        "1.32 eV",
+        "2.16 eV",
+        "0.33 eV",
+        "0.66 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_4 - E_3 ≈ 0.66 eV। / ΔE ≈ 0.66 eV."
+    },
+    {
+      "id": "C12PHY-12-073",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 5 से n = 1 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=5 to n=1 is:",
+      "options": [
+        "26.12 eV",
+        "14.56 eV",
+        "13.06 eV",
+        "6.53 eV"
+      ],
+      "answer": 2,
+      "explanation": "ΔE = E_5 - E_1 ≈ 13.06 eV। / ΔE ≈ 13.06 eV."
+    },
+    {
+      "id": "C12PHY-12-074",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 5 से n = 2 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=5 to n=2 is:",
+      "options": [
+        "4.36 eV",
+        "2.86 eV",
+        "1.43 eV",
+        "5.72 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_5 - E_2 ≈ 2.86 eV। / ΔE ≈ 2.86 eV."
+    },
+    {
+      "id": "C12PHY-12-075",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 5 से n = 3 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=5 to n=3 is:",
+      "options": [
+        "1.94 eV",
+        "0.97 eV",
+        "0.48 eV",
+        "2.47 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_5 - E_3 ≈ 0.97 eV। / ΔE ≈ 0.97 eV."
+    },
+    {
+      "id": "C12PHY-12-076",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 5 से n = 4 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=5 to n=4 is:",
+      "options": [
+        "0.62 eV",
+        "0.31 eV",
+        "1.81 eV",
+        "0.15 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_5 - E_4 ≈ 0.31 eV। / ΔE ≈ 0.31 eV."
+    },
+    {
+      "id": "C12PHY-12-077",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 6 से n = 1 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=6 to n=1 is:",
+      "options": [
+        "13.22 eV",
+        "6.61 eV",
+        "14.72 eV",
+        "26.44 eV"
+      ],
+      "answer": 0,
+      "explanation": "ΔE = E_6 - E_1 ≈ 13.22 eV। / ΔE ≈ 13.22 eV."
+    },
+    {
+      "id": "C12PHY-12-078",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 6 से n = 2 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=6 to n=2 is:",
+      "options": [
+        "6.04 eV",
+        "1.51 eV",
+        "3.02 eV",
+        "4.52 eV"
+      ],
+      "answer": 2,
+      "explanation": "ΔE = E_6 - E_2 ≈ 3.02 eV। / ΔE ≈ 3.02 eV."
+    },
+    {
+      "id": "C12PHY-12-079",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 6 से n = 3 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=6 to n=3 is:",
+      "options": [
+        "0.56 eV",
+        "2.63 eV",
+        "2.26 eV",
+        "1.13 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_6 - E_3 ≈ 1.13 eV। / ΔE ≈ 1.13 eV."
+    },
+    {
+      "id": "C12PHY-12-080",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 6 से n = 4 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=6 to n=4 is:",
+      "options": [
+        "0.94 eV",
+        "0.47 eV",
+        "1.97 eV",
+        "0.23 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_6 - E_4 ≈ 0.47 eV। / ΔE ≈ 0.47 eV."
+    },
+    {
+      "id": "C12PHY-12-081",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 6 से n = 5 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=6 to n=5 is:",
+      "options": [
+        "0.09 eV",
+        "0.17 eV",
+        "0.34 eV",
+        "1.67 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_6 - E_5 ≈ 0.17 eV। / ΔE ≈ 0.17 eV."
+    },
+    {
+      "id": "C12PHY-12-082",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 7 से n = 1 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=7 to n=1 is:",
+      "options": [
+        "26.64 eV",
+        "14.82 eV",
+        "6.66 eV",
+        "13.32 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_7 - E_1 ≈ 13.32 eV। / ΔE ≈ 13.32 eV."
+    },
+    {
+      "id": "C12PHY-12-083",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 7 से n = 2 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=7 to n=2 is:",
+      "options": [
+        "3.12 eV",
+        "1.56 eV",
+        "4.62 eV",
+        "6.24 eV"
+      ],
+      "answer": 0,
+      "explanation": "ΔE = E_7 - E_2 ≈ 3.12 eV। / ΔE ≈ 3.12 eV."
+    },
+    {
+      "id": "C12PHY-12-084",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 7 से n = 3 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=7 to n=3 is:",
+      "options": [
+        "0.61 eV",
+        "1.23 eV",
+        "2.73 eV",
+        "2.46 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_7 - E_3 ≈ 1.23 eV। / ΔE ≈ 1.23 eV."
+    },
+    {
+      "id": "C12PHY-12-085",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 7 से n = 4 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=7 to n=4 is:",
+      "options": [
+        "0.57 eV",
+        "1.14 eV",
+        "0.28 eV",
+        "2.07 eV"
+      ],
+      "answer": 0,
+      "explanation": "ΔE = E_7 - E_4 ≈ 0.57 eV। / ΔE ≈ 0.57 eV."
+    },
+    {
+      "id": "C12PHY-12-086",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 7 से n = 5 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=7 to n=5 is:",
+      "options": [
+        "0.27 eV",
+        "0.14 eV",
+        "1.77 eV",
+        "0.54 eV"
+      ],
+      "answer": 0,
+      "explanation": "ΔE = E_7 - E_5 ≈ 0.27 eV। / ΔE ≈ 0.27 eV."
+    },
+    {
+      "id": "C12PHY-12-087",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 7 से n = 6 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=7 to n=6 is:",
+      "options": [
+        "0.05 eV",
+        "0.1 eV",
+        "0.2 eV",
+        "1.6 eV"
+      ],
+      "answer": 1,
+      "explanation": "ΔE = E_7 - E_6 ≈ 0.1 eV। / ΔE ≈ 0.1 eV."
+    },
+    {
+      "id": "C12PHY-12-088",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 8 से n = 1 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=8 to n=1 is:",
+      "options": [
+        "26.78 eV",
+        "14.89 eV",
+        "6.7 eV",
+        "13.39 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_8 - E_1 ≈ 13.39 eV। / ΔE ≈ 13.39 eV."
+    },
+    {
+      "id": "C12PHY-12-089",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 8 से n = 2 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=8 to n=2 is:",
+      "options": [
+        "6.38 eV",
+        "1.59 eV",
+        "4.69 eV",
+        "3.19 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_8 - E_2 ≈ 3.19 eV। / ΔE ≈ 3.19 eV."
+    },
+    {
+      "id": "C12PHY-12-090",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 8 से n = 3 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=8 to n=3 is:",
+      "options": [
+        "2.8 eV",
+        "0.65 eV",
+        "2.6 eV",
+        "1.3 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_8 - E_3 ≈ 1.3 eV। / ΔE ≈ 1.3 eV."
+    },
+    {
+      "id": "C12PHY-12-091",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 8 से n = 4 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=8 to n=4 is:",
+      "options": [
+        "0.32 eV",
+        "1.28 eV",
+        "0.64 eV",
+        "2.14 eV"
+      ],
+      "answer": 2,
+      "explanation": "ΔE = E_8 - E_4 ≈ 0.64 eV। / ΔE ≈ 0.64 eV."
+    },
+    {
+      "id": "C12PHY-12-092",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 8 से n = 5 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=8 to n=5 is:",
+      "options": [
+        "0.33 eV",
+        "1.83 eV",
+        "0.66 eV",
+        "0.17 eV"
+      ],
+      "answer": 0,
+      "explanation": "ΔE = E_8 - E_5 ≈ 0.33 eV। / ΔE ≈ 0.33 eV."
+    },
+    {
+      "id": "C12PHY-12-093",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 8 से n = 6 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=8 to n=6 is:",
+      "options": [
+        "1.67 eV",
+        "0.34 eV",
+        "0.09 eV",
+        "0.17 eV"
+      ],
+      "answer": 3,
+      "explanation": "ΔE = E_8 - E_6 ≈ 0.17 eV। / ΔE ≈ 0.17 eV."
+    },
+    {
+      "id": "C12PHY-12-094",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 8 से n = 7 स्तर पर संक्रमण करता है। उत्सर्जित फोटॉन की ऊर्जा लगभग होगी: / Photon energy emitted in hydrogen transition from n=8 to n=7 is:",
+      "options": [
+        "0.14 eV",
+        "0.04 eV",
+        "0.07 eV",
+        "1.57 eV"
+      ],
+      "answer": 2,
+      "explanation": "ΔE = E_8 - E_7 ≈ 0.07 eV। / ΔE ≈ 0.07 eV."
+    },
+    {
+      "id": "C12PHY-12-095",
+      "q": "हाइड्रोजन परमाणु की n = 5 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=5 to ground state in hydrogen is:",
+      "options": [
+        "4",
+        "10",
+        "5",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "n(n-1)/2 = 5(4)/2 = 10। / 10 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-096",
+      "q": "हाइड्रोजन परमाणु की n = 6 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=6 to ground state in hydrogen is:",
+      "options": [
+        "6",
+        "15",
+        "5",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "n(n-1)/2 = 6(5)/2 = 15। / 15 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-097",
+      "q": "हाइड्रोजन परमाणु की n = 7 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=7 to ground state in hydrogen is:",
+      "options": [
+        "7",
+        "6",
+        "21",
+        "28"
+      ],
+      "answer": 2,
+      "explanation": "n(n-1)/2 = 7(6)/2 = 21। / 21 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-098",
+      "q": "हाइड्रोजन परमाणु की n = 8 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=8 to ground state in hydrogen is:",
+      "options": [
+        "36",
+        "28",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "n(n-1)/2 = 8(7)/2 = 28। / 28 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-099",
+      "q": "हाइड्रोजन परमाणु की n = 9 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=9 to ground state in hydrogen is:",
+      "options": [
+        "36",
+        "8",
+        "9",
+        "45"
+      ],
+      "answer": 0,
+      "explanation": "n(n-1)/2 = 9(8)/2 = 36। / 36 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-100",
+      "q": "हाइड्रोजन परमाणु की n = 10 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=10 to ground state in hydrogen is:",
+      "options": [
+        "55",
+        "45",
+        "9",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "n(n-1)/2 = 10(9)/2 = 45। / 45 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-101",
+      "q": "हाइड्रोजन परमाणु की n = 11 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=11 to ground state in hydrogen is:",
+      "options": [
+        "66",
+        "10",
+        "11",
+        "55"
+      ],
+      "answer": 3,
+      "explanation": "n(n-1)/2 = 11(10)/2 = 55। / 55 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-102",
+      "q": "हाइड्रोजन परमाणु की n = 12 उत्तेजित अवस्था से मूल अवस्था तक लौटने पर अधिकतम कितनी स्पेक्ट्रम रेखाएँ मिल सकती हैं? / Maximum spectral lines emitted from n=12 to ground state in hydrogen is:",
+      "options": [
+        "66",
+        "78",
+        "11",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "n(n-1)/2 = 12(11)/2 = 66। / 66 spectral lines."
+    },
+    {
+      "id": "C12PHY-12-103",
+      "q": "हाइड्रोजन परमाणु की n = 1 कक्षा में इलेक्ट्रॉन की गतिज ऊर्जा (K) और स्थितिज ऊर्जा (U) क्रमशः होंगी: / Kinetic energy K and potential energy U of electron in n=1 orbit of hydrogen are:",
+      "options": [
+        "-27.2 eV, +13.6 eV",
+        "+13.6 eV, -27.2 eV",
+        "-13.6 eV, 13.6 eV",
+        "+13.6 eV, -13.6 eV"
+      ],
+      "answer": 1,
+      "explanation": "K = -E = +13.6 eV, U = 2E = -27.2 eV। / K = +13.6 eV, U = -27.2 eV."
+    },
+    {
+      "id": "C12PHY-12-104",
+      "q": "हाइड्रोजन परमाणु की n = 2 कक्षा में इलेक्ट्रॉन की गतिज ऊर्जा (K) और स्थितिज ऊर्जा (U) क्रमशः होंगी: / Kinetic energy K and potential energy U of electron in n=2 orbit of hydrogen are:",
+      "options": [
+        "-3.4 eV, 3.4 eV",
+        "+3.4 eV, -6.8 eV",
+        "-6.8 eV, +3.4 eV",
+        "+3.4 eV, -3.4 eV"
+      ],
+      "answer": 1,
+      "explanation": "K = -E = +3.4 eV, U = 2E = -6.8 eV। / K = +3.4 eV, U = -6.8 eV."
+    },
+    {
+      "id": "C12PHY-12-105",
+      "q": "हाइड्रोजन परमाणु की n = 3 कक्षा में इलेक्ट्रॉन की गतिज ऊर्जा (K) और स्थितिज ऊर्जा (U) क्रमशः होंगी: / Kinetic energy K and potential energy U of electron in n=3 orbit of hydrogen are:",
+      "options": [
+        "-3.02 eV, +1.51 eV",
+        "+1.51 eV, -3.02 eV",
+        "+1.51 eV, -1.51 eV",
+        "-1.51 eV, 1.51 eV"
+      ],
+      "answer": 1,
+      "explanation": "K = -E = +1.51 eV, U = 2E = -3.02 eV। / K = +1.51 eV, U = -3.02 eV."
+    },
+    {
+      "id": "C12PHY-12-106",
+      "q": "हाइड्रोजन परमाणु की n = 4 कक्षा में इलेक्ट्रॉन की गतिज ऊर्जा (K) और स्थितिज ऊर्जा (U) क्रमशः होंगी: / Kinetic energy K and potential energy U of electron in n=4 orbit of hydrogen are:",
+      "options": [
+        "+0.85 eV, -1.7 eV",
+        "-1.7 eV, +0.85 eV",
+        "-0.85 eV, 0.85 eV",
+        "+0.85 eV, -0.85 eV"
+      ],
+      "answer": 0,
+      "explanation": "K = -E = +0.85 eV, U = 2E = -1.7 eV। / K = +0.85 eV, U = -1.7 eV."
+    },
+    {
+      "id": "C12PHY-12-107",
+      "q": "हाइड्रोजन परमाणु की n = 5 कक्षा में इलेक्ट्रॉन की गतिज ऊर्जा (K) और स्थितिज ऊर्जा (U) क्रमशः होंगी: / Kinetic energy K and potential energy U of electron in n=5 orbit of hydrogen are:",
+      "options": [
+        "+0.54 eV, -1.08 eV",
+        "-0.54 eV, 0.54 eV",
+        "+0.54 eV, -0.54 eV",
+        "-1.08 eV, +0.54 eV"
+      ],
+      "answer": 0,
+      "explanation": "K = -E = +0.54 eV, U = 2E = -1.08 eV। / K = +0.54 eV, U = -1.08 eV."
+    },
+    {
+      "id": "C12PHY-12-108",
+      "q": "हाइड्रोजन परमाणु की n = 6 कक्षा में इलेक्ट्रॉन की गतिज ऊर्जा (K) और स्थितिज ऊर्जा (U) क्रमशः होंगी: / Kinetic energy K and potential energy U of electron in n=6 orbit of hydrogen are:",
+      "options": [
+        "-0.76 eV, +0.38 eV",
+        "-0.38 eV, 0.38 eV",
+        "+0.38 eV, -0.76 eV",
+        "+0.38 eV, -0.38 eV"
+      ],
+      "answer": 2,
+      "explanation": "K = -E = +0.38 eV, U = 2E = -0.76 eV। / K = +0.38 eV, U = -0.76 eV."
+    },
+    {
+      "id": "C12PHY-12-109",
+      "q": "बोर कक्षा n = 1 में इलेक्ट्रॉन का कोणीय संवेग लगभग होगा: / Angular momentum of an electron in the n=1 Bohr orbit is approximately:",
+      "options": [
+        "10.5 × 10⁻³⁴ J·s",
+        "1.05 × 10⁻³⁴ J·s",
+        "2.1 × 10⁻³⁴ J·s",
+        "0.53 × 10⁻³⁴ J·s"
+      ],
+      "answer": 1,
+      "explanation": "L = nh/(2π) = 1 × 1.055×10⁻³⁴ ≈ 1.05×10⁻³⁴ J·s। / L ≈ 1.05×10⁻³⁴ J·s."
+    },
+    {
+      "id": "C12PHY-12-110",
+      "q": "बोर कक्षा n = 2 में इलेक्ट्रॉन का कोणीय संवेग लगभग होगा: / Angular momentum of an electron in the n=2 Bohr orbit is approximately:",
+      "options": [
+        "4.22 × 10⁻³⁴ J·s",
+        "1.05 × 10⁻³⁴ J·s",
+        "21.1 × 10⁻³⁴ J·s",
+        "2.11 × 10⁻³⁴ J·s"
+      ],
+      "answer": 3,
+      "explanation": "L = nh/(2π) = 2 × 1.055×10⁻³⁴ ≈ 2.11×10⁻³⁴ J·s। / L ≈ 2.11×10⁻³⁴ J·s."
+    },
+    {
+      "id": "C12PHY-12-111",
+      "q": "बोर कक्षा n = 3 में इलेक्ट्रॉन का कोणीय संवेग लगभग होगा: / Angular momentum of an electron in the n=3 Bohr orbit is approximately:",
+      "options": [
+        "31.7 × 10⁻³⁴ J·s",
+        "3.17 × 10⁻³⁴ J·s",
+        "1.58 × 10⁻³⁴ J·s",
+        "6.34 × 10⁻³⁴ J·s"
+      ],
+      "answer": 1,
+      "explanation": "L = nh/(2π) = 3 × 1.055×10⁻³⁴ ≈ 3.17×10⁻³⁴ J·s। / L ≈ 3.17×10⁻³⁴ J·s."
+    },
+    {
+      "id": "C12PHY-12-112",
+      "q": "बोर कक्षा n = 4 में इलेक्ट्रॉन का कोणीय संवेग लगभग होगा: / Angular momentum of an electron in the n=4 Bohr orbit is approximately:",
+      "options": [
+        "42.2 × 10⁻³⁴ J·s",
+        "4.22 × 10⁻³⁴ J·s",
+        "2.11 × 10⁻³⁴ J·s",
+        "8.44 × 10⁻³⁴ J·s"
+      ],
+      "answer": 1,
+      "explanation": "L = nh/(2π) = 4 × 1.055×10⁻³⁴ ≈ 4.22×10⁻³⁴ J·s। / L ≈ 4.22×10⁻³⁴ J·s."
+    },
+    {
+      "id": "C12PHY-12-113",
+      "q": "बोर कक्षा n = 5 में इलेक्ट्रॉन का कोणीय संवेग लगभग होगा: / Angular momentum of an electron in the n=5 Bohr orbit is approximately:",
+      "options": [
+        "10.54 × 10⁻³⁴ J·s",
+        "52.7 × 10⁻³⁴ J·s",
+        "2.63 × 10⁻³⁴ J·s",
+        "5.27 × 10⁻³⁴ J·s"
+      ],
+      "answer": 3,
+      "explanation": "L = nh/(2π) = 5 × 1.055×10⁻³⁴ ≈ 5.27×10⁻³⁴ J·s। / L ≈ 5.27×10⁻³⁴ J·s."
+    },
+    {
+      "id": "C12PHY-12-114",
+      "q": "बोर कक्षा n = 6 में इलेक्ट्रॉन का कोणीय संवेग लगभग होगा: / Angular momentum of an electron in the n=6 Bohr orbit is approximately:",
+      "options": [
+        "12.66 × 10⁻³⁴ J·s",
+        "63.3 × 10⁻³⁴ J·s",
+        "6.33 × 10⁻³⁴ J·s",
+        "3.17 × 10⁻³⁴ J·s"
+      ],
+      "answer": 2,
+      "explanation": "L = nh/(2π) = 6 × 1.055×10⁻³⁴ ≈ 6.33×10⁻³⁴ J·s। / L ≈ 6.33×10⁻³⁴ J·s."
+    },
+    {
+      "id": "C12PHY-12-115",
+      "q": "संघट्ट प्राचल (impact parameter b) के शून्य होने पर α-कण का प्रकीर्णन कोण θ होता है: / When impact parameter b = 0, scattering angle θ of an α-particle is:",
+      "options": [
+        "90°",
+        "180°",
+        "45°",
+        "0°"
+      ],
+      "answer": 1,
+      "explanation": "सीधी टक्कर में कण ठीक पीछे लौट जाता है। / Head-on collision gives back-scattering."
+    },
+    {
+      "id": "C12PHY-12-116",
+      "q": "निकटतम पहुँच की दूरी (distance of closest approach r₀) किस ऊर्जा से निर्धारित होती है? / Distance of closest approach r₀ is determined by equating:",
+      "options": [
+        "रेडियोधर्मी ऊर्जा",
+        "केवल चुम्बकीय ऊर्जा",
+        "α-कण की गतिज ऊर्जा और स्थिरवैद्युत स्थितिज ऊर्जा / KE of α-particle and electrostatic PE",
+        "केवल गुरुत्वाकर्षण"
+      ],
+      "answer": 2,
+      "explanation": "K = (1/4πε₀)(2Ze²/r₀)। / K = k(2e)(Ze)/r₀."
+    },
+    {
+      "id": "C12PHY-12-117",
+      "q": "थॉमसन का परमाणु मॉडल किस नाम से प्रसिद्ध था? / Thomson's atomic model was popularly known as:",
+      "options": [
+        "क्वांटम मॉडल",
+        "बोर मॉडल",
+        "सौरमंडल मॉडल",
+        "प्लम पुडिंग मॉडल / Plum pudding model"
+      ],
+      "answer": 3,
+      "explanation": "धनावेशित गोले में इलेक्ट्रॉन धँसे हुए माने गए थे। / Electrons embedded in positive sphere."
+    },
+    {
+      "id": "C12PHY-12-118",
+      "q": "परमाणु स्पेक्ट्रम कैसा होता है? / What type of spectrum is emitted by isolated atoms of a gas?",
+      "options": [
+        "विविक्त रेखीय स्पेक्ट्रम (Discrete line spectrum)",
+        "बैंड स्पेक्ट्रम",
+        "सतत स्पेक्ट्रम",
+        "कोई नहीं"
+      ],
+      "answer": 0,
+      "explanation": "इलेक्ट्रॉन निश्चित ऊर्जा स्तरों के बीच संक्रमण करते हैं। / Quantised energy levels give line spectra."
+    },
+    {
+      "id": "C12PHY-12-119",
+      "q": "हाइड्रोजन की लाइमन (Lyman) श्रेणी में n = 2 से n = 1 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in लाइमन (Lyman) series (n=2 → n=1) is:",
+      "options": [
+        "121.6 nm",
+        "60.8 nm",
+        "171.6 nm",
+        "243.2 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 10.2 eV ⇒ λ ≈ 1240/10.2 ≈ 121.6 nm (पराबैंगनी / Ultraviolet)। / λ ≈ 121.6 nm."
+    },
+    {
+      "id": "C12PHY-12-120",
+      "q": "हाइड्रोजन की लाइमन (Lyman) श्रेणी में n = 3 से n = 1 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in लाइमन (Lyman) series (n=3 → n=1) is:",
+      "options": [
+        "205.2 nm",
+        "102.6 nm",
+        "51.3 nm",
+        "152.6 nm"
+      ],
+      "answer": 1,
+      "explanation": "ΔE ≈ 12.09 eV ⇒ λ ≈ 1240/12.09 ≈ 102.6 nm (पराबैंगनी / Ultraviolet)। / λ ≈ 102.6 nm."
+    },
+    {
+      "id": "C12PHY-12-121",
+      "q": "हाइड्रोजन की लाइमन (Lyman) श्रेणी में n = 4 से n = 1 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in लाइमन (Lyman) series (n=4 → n=1) is:",
+      "options": [
+        "194.6 nm",
+        "147.3 nm",
+        "97.3 nm",
+        "48.6 nm"
+      ],
+      "answer": 2,
+      "explanation": "ΔE ≈ 12.75 eV ⇒ λ ≈ 1240/12.75 ≈ 97.3 nm (पराबैंगनी / Ultraviolet)। / λ ≈ 97.3 nm."
+    },
+    {
+      "id": "C12PHY-12-122",
+      "q": "हाइड्रोजन की लाइमन (Lyman) श्रेणी में n = 5 से n = 1 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in लाइमन (Lyman) series (n=5 → n=1) is:",
+      "options": [
+        "189.8 nm",
+        "144.9 nm",
+        "47.5 nm",
+        "94.9 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 13.06 eV ⇒ λ ≈ 1240/13.06 ≈ 94.9 nm (पराबैंगनी / Ultraviolet)। / λ ≈ 94.9 nm."
+    },
+    {
+      "id": "C12PHY-12-123",
+      "q": "हाइड्रोजन की लाइमन (Lyman) श्रेणी में n = 6 से n = 1 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in लाइमन (Lyman) series (n=6 → n=1) is:",
+      "options": [
+        "143.8 nm",
+        "46.9 nm",
+        "93.8 nm",
+        "187.6 nm"
+      ],
+      "answer": 2,
+      "explanation": "ΔE ≈ 13.22 eV ⇒ λ ≈ 1240/13.22 ≈ 93.8 nm (पराबैंगनी / Ultraviolet)। / λ ≈ 93.8 nm."
+    },
+    {
+      "id": "C12PHY-12-124",
+      "q": "हाइड्रोजन की लाइमन (Lyman) श्रेणी में n = 7 से n = 1 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in लाइमन (Lyman) series (n=7 → n=1) is:",
+      "options": [
+        "143.1 nm",
+        "46.5 nm",
+        "186.2 nm",
+        "93.1 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 13.32 eV ⇒ λ ≈ 1240/13.32 ≈ 93.1 nm (पराबैंगनी / Ultraviolet)। / λ ≈ 93.1 nm."
+    },
+    {
+      "id": "C12PHY-12-125",
+      "q": "हाइड्रोजन की बामर (Balmer) श्रेणी में n = 3 से n = 2 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in बामर (Balmer) series (n=3 → n=2) is:",
+      "options": [
+        "1312.2 nm",
+        "328.1 nm",
+        "656.1 nm",
+        "706.1 nm"
+      ],
+      "answer": 2,
+      "explanation": "ΔE ≈ 1.89 eV ⇒ λ ≈ 1240/1.89 ≈ 656.1 nm (दृश्य प्रकाश / Visible)। / λ ≈ 656.1 nm."
+    },
+    {
+      "id": "C12PHY-12-126",
+      "q": "हाइड्रोजन की बामर (Balmer) श्रेणी में n = 4 से n = 2 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in बामर (Balmer) series (n=4 → n=2) is:",
+      "options": [
+        "486.3 nm",
+        "536.3 nm",
+        "972.6 nm",
+        "243.2 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 2.55 eV ⇒ λ ≈ 1240/2.55 ≈ 486.3 nm (दृश्य प्रकाश / Visible)। / λ ≈ 486.3 nm."
+    },
+    {
+      "id": "C12PHY-12-127",
+      "q": "हाइड्रोजन की बामर (Balmer) श्रेणी में n = 5 से n = 2 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in बामर (Balmer) series (n=5 → n=2) is:",
+      "options": [
+        "433.6 nm",
+        "867.2 nm",
+        "483.6 nm",
+        "216.8 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 2.86 eV ⇒ λ ≈ 1240/2.86 ≈ 433.6 nm (दृश्य प्रकाश / Visible)। / λ ≈ 433.6 nm."
+    },
+    {
+      "id": "C12PHY-12-128",
+      "q": "हाइड्रोजन की बामर (Balmer) श्रेणी में n = 6 से n = 2 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in बामर (Balmer) series (n=6 → n=2) is:",
+      "options": [
+        "410.6 nm",
+        "460.6 nm",
+        "205.3 nm",
+        "821.2 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 3.02 eV ⇒ λ ≈ 1240/3.02 ≈ 410.6 nm (दृश्य प्रकाश / Visible)। / λ ≈ 410.6 nm."
+    },
+    {
+      "id": "C12PHY-12-129",
+      "q": "हाइड्रोजन की बामर (Balmer) श्रेणी में n = 7 से n = 2 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in बामर (Balmer) series (n=7 → n=2) is:",
+      "options": [
+        "397.4 nm",
+        "794.8 nm",
+        "447.4 nm",
+        "198.7 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 3.12 eV ⇒ λ ≈ 1240/3.12 ≈ 397.4 nm (दृश्य प्रकाश / Visible)। / λ ≈ 397.4 nm."
+    },
+    {
+      "id": "C12PHY-12-130",
+      "q": "हाइड्रोजन की बामर (Balmer) श्रेणी में n = 8 से n = 2 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in बामर (Balmer) series (n=8 → n=2) is:",
+      "options": [
+        "388.7 nm",
+        "194.3 nm",
+        "438.7 nm",
+        "777.4 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 3.19 eV ⇒ λ ≈ 1240/3.19 ≈ 388.7 nm (दृश्य प्रकाश / Visible)। / λ ≈ 388.7 nm."
+    },
+    {
+      "id": "C12PHY-12-131",
+      "q": "हाइड्रोजन की पाशन (Paschen) श्रेणी में n = 4 से n = 3 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in पाशन (Paschen) series (n=4 → n=3) is:",
+      "options": [
+        "1878.8 nm",
+        "3757.6 nm",
+        "1928.8 nm",
+        "939.4 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 0.66 eV ⇒ λ ≈ 1240/0.66 ≈ 1878.8 nm (अवरक्त / Infrared)। / λ ≈ 1878.8 nm."
+    },
+    {
+      "id": "C12PHY-12-132",
+      "q": "हाइड्रोजन की पाशन (Paschen) श्रेणी में n = 5 से n = 3 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in पाशन (Paschen) series (n=5 → n=3) is:",
+      "options": [
+        "1278.4 nm",
+        "2556.8 nm",
+        "639.2 nm",
+        "1328.4 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 0.97 eV ⇒ λ ≈ 1240/0.97 ≈ 1278.4 nm (अवरक्त / Infrared)। / λ ≈ 1278.4 nm."
+    },
+    {
+      "id": "C12PHY-12-133",
+      "q": "हाइड्रोजन की पाशन (Paschen) श्रेणी में n = 6 से n = 3 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in पाशन (Paschen) series (n=6 → n=3) is:",
+      "options": [
+        "1097.3 nm",
+        "2194.6 nm",
+        "548.6 nm",
+        "1147.3 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 1.13 eV ⇒ λ ≈ 1240/1.13 ≈ 1097.3 nm (अवरक्त / Infrared)। / λ ≈ 1097.3 nm."
+    },
+    {
+      "id": "C12PHY-12-134",
+      "q": "हाइड्रोजन की पाशन (Paschen) श्रेणी में n = 7 से n = 3 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in पाशन (Paschen) series (n=7 → n=3) is:",
+      "options": [
+        "1008.1 nm",
+        "2016.2 nm",
+        "504.1 nm",
+        "1058.1 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 1.23 eV ⇒ λ ≈ 1240/1.23 ≈ 1008.1 nm (अवरक्त / Infrared)। / λ ≈ 1008.1 nm."
+    },
+    {
+      "id": "C12PHY-12-135",
+      "q": "हाइड्रोजन की पाशन (Paschen) श्रेणी में n = 8 से n = 3 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in पाशन (Paschen) series (n=8 → n=3) is:",
+      "options": [
+        "476.9 nm",
+        "1003.8 nm",
+        "953.8 nm",
+        "1907.6 nm"
+      ],
+      "answer": 2,
+      "explanation": "ΔE ≈ 1.3 eV ⇒ λ ≈ 1240/1.3 ≈ 953.8 nm (अवरक्त / Infrared)। / λ ≈ 953.8 nm."
+    },
+    {
+      "id": "C12PHY-12-136",
+      "q": "हाइड्रोजन की पाशन (Paschen) श्रेणी में n = 9 से n = 3 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in पाशन (Paschen) series (n=9 → n=3) is:",
+      "options": [
+        "1850.8 nm",
+        "462.7 nm",
+        "975.4 nm",
+        "925.4 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 1.34 eV ⇒ λ ≈ 1240/1.34 ≈ 925.4 nm (अवरक्त / Infrared)। / λ ≈ 925.4 nm."
+    },
+    {
+      "id": "C12PHY-12-137",
+      "q": "हाइड्रोजन की ब्रैकेट (Brackett) श्रेणी में n = 5 से n = 4 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in ब्रैकेट (Brackett) series (n=5 → n=4) is:",
+      "options": [
+        "8100.0 nm",
+        "2025.0 nm",
+        "3000.0 nm",
+        "4050.0 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 0.31 eV ⇒ λ ≈ 1240/0.31 ≈ 4000.0 nm (अवरक्त / Infrared)। / λ ≈ 4000.0 nm."
+    },
+    {
+      "id": "C12PHY-12-138",
+      "q": "हाइड्रोजन की ब्रैकेट (Brackett) श्रेणी में n = 6 से n = 4 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in ब्रैकेट (Brackett) series (n=6 → n=4) is:",
+      "options": [
+        "2638.3 nm",
+        "2688.3 nm",
+        "5276.6 nm",
+        "1319.2 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 0.47 eV ⇒ λ ≈ 1240/0.47 ≈ 2638.3 nm (अवरक्त / Infrared)। / λ ≈ 2638.3 nm."
+    },
+    {
+      "id": "C12PHY-12-139",
+      "q": "हाइड्रोजन की ब्रैकेट (Brackett) श्रेणी में n = 7 से n = 4 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in ब्रैकेट (Brackett) series (n=7 → n=4) is:",
+      "options": [
+        "2225.4 nm",
+        "4350.8 nm",
+        "1087.7 nm",
+        "2175.4 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 0.57 eV ⇒ λ ≈ 1240/0.57 ≈ 2175.4 nm (अवरक्त / Infrared)। / λ ≈ 2175.4 nm."
+    },
+    {
+      "id": "C12PHY-12-140",
+      "q": "हाइड्रोजन की ब्रैकेट (Brackett) श्रेणी में n = 8 से n = 4 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in ब्रैकेट (Brackett) series (n=8 → n=4) is:",
+      "options": [
+        "1987.5 nm",
+        "1937.5 nm",
+        "968.8 nm",
+        "3875.0 nm"
+      ],
+      "answer": 1,
+      "explanation": "ΔE ≈ 0.64 eV ⇒ λ ≈ 1240/0.64 ≈ 1937.5 nm (अवरक्त / Infrared)। / λ ≈ 1937.5 nm."
+    },
+    {
+      "id": "C12PHY-12-141",
+      "q": "हाइड्रोजन की ब्रैकेट (Brackett) श्रेणी में n = 9 से n = 4 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in ब्रैकेट (Brackett) series (n=9 → n=4) is:",
+      "options": [
+        "1873.5 nm",
+        "911.8 nm",
+        "1823.5 nm",
+        "3647.0 nm"
+      ],
+      "answer": 2,
+      "explanation": "ΔE ≈ 0.68 eV ⇒ λ ≈ 1240/0.68 ≈ 1823.5 nm (अवरक्त / Infrared)। / λ ≈ 1823.5 nm."
+    },
+    {
+      "id": "C12PHY-12-142",
+      "q": "हाइड्रोजन की ब्रैकेट (Brackett) श्रेणी में n = 10 से n = 4 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in ब्रैकेट (Brackett) series (n=10 → n=4) is:",
+      "options": [
+        "873.2 nm",
+        "1796.5 nm",
+        "3493.0 nm",
+        "1746.5 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 0.71 eV ⇒ λ ≈ 1240/0.71 ≈ 1746.5 nm (अवरक्त / Infrared)। / λ ≈ 1746.5 nm."
+    },
+    {
+      "id": "C12PHY-12-143",
+      "q": "हाइड्रोजन की फंड (Pfund) श्रेणी में n = 6 से n = 5 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in फंड (Pfund) series (n=6 → n=5) is:",
+      "options": [
+        "7458.4 nm",
+        "14916.8 nm",
+        "3729.2 nm",
+        "7958.4 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 0.17 eV ⇒ λ ≈ 1240/0.17 ≈ 7294.1 nm (अवरक्त / Infrared)। / λ ≈ 7294.1 nm."
+    },
+    {
+      "id": "C12PHY-12-144",
+      "q": "हाइड्रोजन की फंड (Pfund) श्रेणी में n = 7 से n = 5 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in फंड (Pfund) series (n=7 → n=5) is:",
+      "options": [
+        "9305.6 nm",
+        "4652.8 nm",
+        "2326.4 nm",
+        "5152.8 nm"
+      ],
+      "answer": 1,
+      "explanation": "ΔE ≈ 0.27 eV ⇒ λ ≈ 1240/0.27 ≈ 4592.6 nm (अवरक्त / Infrared)। / λ ≈ 4592.6 nm."
+    },
+    {
+      "id": "C12PHY-12-145",
+      "q": "हाइड्रोजन की फंड (Pfund) श्रेणी में n = 8 से n = 5 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in फंड (Pfund) series (n=8 → n=5) is:",
+      "options": [
+        "3757.6 nm",
+        "7515.2 nm",
+        "1878.8 nm",
+        "3807.6 nm"
+      ],
+      "answer": 0,
+      "explanation": "ΔE ≈ 0.33 eV ⇒ λ ≈ 1240/0.33 ≈ 3757.6 nm (अवरक्त / Infrared)। / λ ≈ 3757.6 nm."
+    },
+    {
+      "id": "C12PHY-12-146",
+      "q": "हाइड्रोजन की फंड (Pfund) श्रेणी में n = 9 से n = 5 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in फंड (Pfund) series (n=9 → n=5) is:",
+      "options": [
+        "6592.6 nm",
+        "1648.2 nm",
+        "3796.3 nm",
+        "3296.3 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 0.38 eV ⇒ λ ≈ 1240/0.38 ≈ 3263.2 nm (अवरक्त / Infrared)। / λ ≈ 3263.2 nm."
+    },
+    {
+      "id": "C12PHY-12-147",
+      "q": "हाइड्रोजन की फंड (Pfund) श्रेणी में n = 10 से n = 5 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in फंड (Pfund) series (n=10 → n=5) is:",
+      "options": [
+        "6048.8 nm",
+        "1512.2 nm",
+        "3074.4 nm",
+        "3024.4 nm"
+      ],
+      "answer": 3,
+      "explanation": "ΔE ≈ 0.41 eV ⇒ λ ≈ 1240/0.41 ≈ 3024.4 nm (अवरक्त / Infrared)। / λ ≈ 3024.4 nm."
+    },
+    {
+      "id": "C12PHY-12-148",
+      "q": "हाइड्रोजन की फंड (Pfund) श्रेणी में n = 11 से n = 5 संक्रमण से उत्सर्जित फोटॉन की तरंगदैर्ध्य लगभग होगी: / Approximate wavelength of photon emitted in फंड (Pfund) series (n=11 → n=5) is:",
+      "options": [
+        "1441.8 nm",
+        "2883.7 nm",
+        "2933.7 nm",
+        "5767.4 nm"
+      ],
+      "answer": 1,
+      "explanation": "ΔE ≈ 0.43 eV ⇒ λ ≈ 1240/0.43 ≈ 2883.7 nm (अवरक्त / Infrared)। / λ ≈ 2883.7 nm."
+    },
+    {
+      "id": "C12PHY-12-149",
+      "q": "हाइड्रोजन परमाणु की n = 1 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=1 Bohr orbit of hydrogen is:",
+      "options": [
+        "1.09 × 10⁶ m/s",
+        "3.0 × 10⁸ m/s",
+        "4.36 × 10⁶ m/s",
+        "2.18 × 10⁶ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v_n = 2.18×10⁶ / n = 2.18 × 10⁶ m/s। / v_n ≈ 2.18 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-150",
+      "q": "हाइड्रोजन परमाणु की n = 2 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=2 Bohr orbit of hydrogen is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "0.55 × 10⁶ m/s",
+        "1.09 × 10⁶ m/s",
+        "2.18 × 10⁶ m/s"
+      ],
+      "answer": 2,
+      "explanation": "v_n = 2.18×10⁶ / n = 1.09 × 10⁶ m/s। / v_n ≈ 1.09 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-151",
+      "q": "हाइड्रोजन परमाणु की n = 3 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=3 Bohr orbit of hydrogen is:",
+      "options": [
+        "1.46 × 10⁶ m/s",
+        "0.73 × 10⁶ m/s",
+        "0.36 × 10⁶ m/s",
+        "3.0 × 10⁸ m/s"
+      ],
+      "answer": 1,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.73 × 10⁶ m/s। / v_n ≈ 0.73 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-152",
+      "q": "हाइड्रोजन परमाणु की n = 4 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=4 Bohr orbit of hydrogen is:",
+      "options": [
+        "0.28 × 10⁶ m/s",
+        "1.1 × 10⁶ m/s",
+        "0.55 × 10⁶ m/s",
+        "3.0 × 10⁸ m/s"
+      ],
+      "answer": 2,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.55 × 10⁶ m/s। / v_n ≈ 0.55 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-153",
+      "q": "हाइड्रोजन परमाणु की n = 5 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=5 Bohr orbit of hydrogen is:",
+      "options": [
+        "0.22 × 10⁶ m/s",
+        "0.88 × 10⁶ m/s",
+        "3.0 × 10⁸ m/s",
+        "0.44 × 10⁶ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.44 × 10⁶ m/s। / v_n ≈ 0.44 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-154",
+      "q": "हाइड्रोजन परमाणु की n = 6 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=6 Bohr orbit of hydrogen is:",
+      "options": [
+        "0.36 × 10⁶ m/s",
+        "3.0 × 10⁸ m/s",
+        "0.18 × 10⁶ m/s",
+        "0.72 × 10⁶ m/s"
+      ],
+      "answer": 0,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.36 × 10⁶ m/s। / v_n ≈ 0.36 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-155",
+      "q": "हाइड्रोजन परमाणु की n = 7 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=7 Bohr orbit of hydrogen is:",
+      "options": [
+        "0.31 × 10⁶ m/s",
+        "0.15 × 10⁶ m/s",
+        "3.0 × 10⁸ m/s",
+        "0.62 × 10⁶ m/s"
+      ],
+      "answer": 0,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.31 × 10⁶ m/s। / v_n ≈ 0.31 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-156",
+      "q": "हाइड्रोजन परमाणु की n = 8 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=8 Bohr orbit of hydrogen is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "0.14 × 10⁶ m/s",
+        "0.54 × 10⁶ m/s",
+        "0.27 × 10⁶ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.27 × 10⁶ m/s। / v_n ≈ 0.27 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-157",
+      "q": "हाइड्रोजन परमाणु की n = 9 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=9 Bohr orbit of hydrogen is:",
+      "options": [
+        "0.48 × 10⁶ m/s",
+        "3.0 × 10⁸ m/s",
+        "0.12 × 10⁶ m/s",
+        "0.24 × 10⁶ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.24 × 10⁶ m/s। / v_n ≈ 0.24 × 10⁶ m/s."
+    },
+    {
+      "id": "C12PHY-12-158",
+      "q": "हाइड्रोजन परमाणु की n = 10 बोर कक्षा में इलेक्ट्रॉन की चाल लगभग होती है: / Approximate speed of an electron in the n=10 Bohr orbit of hydrogen is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "0.11 × 10⁶ m/s",
+        "0.44 × 10⁶ m/s",
+        "0.22 × 10⁶ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v_n = 2.18×10⁶ / n = 0.22 × 10⁶ m/s। / v_n ≈ 0.22 × 10⁶ m/s."
+    }
+  ]
+}

@@ -1,0 +1,2011 @@
+{
+  "chapter": 2,
+  "chapterName": "स्थिरवैद्युत विभव तथा धारिता / Electrostatic Potential and Capacitance",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-02-001",
+      "q": "वैद्युत विभव का SI मात्रक क्या है? / What is the SI unit of electric potential?",
+      "options": [
+        "वोल्ट (J/C) / Volt (J/C)",
+        "जूल-कूलॉम (J·C)",
+        "फैरड (F)",
+        "न्यूटन/कूलॉम (N/C)"
+      ],
+      "answer": 0,
+      "explanation": "V = W/q से वैद्युत विभव का SI मात्रक जूल प्रति कूलॉम (वोल्ट) होता है। / From V = W/q, the SI unit is joule per coulomb, called volt (V)."
+    },
+    {
+      "id": "C12PHY-02-002",
+      "q": "वैद्युत विभव का विमीय सूत्र क्या है? / What is the dimensional formula of electric potential?",
+      "options": [
+        "[M L T⁻³ A⁻¹]",
+        "[M L² T⁻³ A⁻¹]",
+        "[M⁻¹ L⁻² T³ A]",
+        "[M L² T⁻² A⁻¹]"
+      ],
+      "answer": 1,
+      "explanation": "[V] = [W]/[q] = [ML²T⁻²]/[AT] = [ML²T⁻³A⁻¹]। / [V] = [W]/[q] = [ML²T⁻³A⁻¹]."
+    },
+    {
+      "id": "C12PHY-02-003",
+      "q": "वैद्युत विभव किस प्रकार की भौतिक राशि है? / Electric potential is which type of physical quantity?",
+      "options": [
+        "विमाहीन राशि / Dimensionless quantity",
+        "सदिश राशि / Vector quantity",
+        "प्रदिश राशि / Tensor quantity",
+        "अदिश राशि / Scalar quantity"
+      ],
+      "answer": 3,
+      "explanation": "कार्य और आवेश दोनों अदिश हैं, अतः वैद्युत विभव अदिश राशि है। / Both work and charge are scalars, so electric potential is a scalar quantity."
+    },
+    {
+      "id": "C12PHY-02-004",
+      "q": "निर्वात् में बिंदु आवेश q से r दूरी पर वैद्युत विभव का सूत्र है: / The electric potential at distance r from a point charge q in vacuum is:",
+      "options": [
+        "V = q / (4πε₀r³)",
+        "V = 4πε₀ q / r",
+        "V = q / (4πε₀r²)",
+        "V = q / (4πε₀r)"
+      ],
+      "answer": 3,
+      "explanation": "बिंदु आवेश के कारण विभव दूरी के व्युत्क्रमानुपाती (1/r) होता है। / Potential due to a point charge varies inversely as distance (1/r)."
+    },
+    {
+      "id": "C12PHY-02-005",
+      "q": "1 इलेक्ट्रॉन-वोल्ट (1 eV) कितने जूल के बराबर होता है? / 1 electron-volt (1 eV) equals how many joules?",
+      "options": [
+        "1.6 × 10⁻¹⁹ J",
+        "6.63 × 10⁻³⁴ J",
+        "1.6 × 10⁻¹⁶ J",
+        "9.1 × 10⁻³¹ J"
+      ],
+      "answer": 0,
+      "explanation": "1 eV = e × 1 V = 1.6×10⁻¹⁹ C × 1 V = 1.6 × 10⁻¹⁹ J। / 1 eV = 1.6 × 10⁻¹⁹ J."
+    },
+    {
+      "id": "C12PHY-02-006",
+      "q": "इलेक्ट्रॉन-वोल्ट (eV) किस भौतिक राशि का मात्रक है? / Electron-volt (eV) is the unit of which physical quantity?",
+      "options": [
+        "वैद्युत क्षेत्र / Electric field",
+        "ऊर्जा / Energy",
+        "आवेश / Charge",
+        "विभव / Potential"
+      ],
+      "answer": 1,
+      "explanation": "1 eV वह ऊर्जा है जो एक इलेक्ट्रॉन 1 V विभवान्तर से त्वरित होने पर प्राप्त करता है। / 1 eV is the energy gained by an electron accelerated through 1 V."
+    },
+    {
+      "id": "C12PHY-02-007",
+      "q": "वैद्युत क्षेत्र (E) और विभव प्रवणता (dV/dr) में सही संबंध है: / The correct relation between electric field (E) and potential gradient (dV/dr) is:",
+      "options": [
+        "E = dV / dr",
+        "E = -V / r²",
+        "V = -dE / dr",
+        "E = -dV / dr"
+      ],
+      "answer": 3,
+      "explanation": "ऋणात्मक चिह्न दर्शाता है कि वैद्युत क्षेत्र की दिशा में विभव घटता है। / The negative sign indicates potential decreases in the direction of electric field."
+    },
+    {
+      "id": "C12PHY-02-008",
+      "q": "विभव प्रवणता का SI मात्रक क्या होता है? / What is the SI unit of potential gradient?",
+      "options": [
+        "जूल/कूलॉम (J/C)",
+        "न्यूटन-मीटर (N·m)",
+        "वोल्ट/मीटर (V/m) / Volt/metre (V/m)",
+        "वोल्ट-मीटर (V·m)"
+      ],
+      "answer": 2,
+      "explanation": "विभव प्रवणता dV/dr का मात्रक V/m है, जो N/C के बराबर होता है। / Unit of dV/dr is V/m, equivalent to N/C."
+    },
+    {
+      "id": "C12PHY-02-009",
+      "q": "एक धनावेश को उच्च विभव से निम्न विभव की ओर छोड़ने पर वह किस दिशा में गति करेगा? / A positive charge released from rest moves in the direction of:",
+      "options": [
+        "विभव के लंबवत् / Perpendicular to potential",
+        "नियत विभव के अनुदिश / Constant potential",
+        "बढ़ते विभव की ओर / Increasing potential",
+        "घटते विभव की ओर / Decreasing potential"
+      ],
+      "answer": 3,
+      "explanation": "धनावेश पर बल वैद्युत क्षेत्र की दिशा में लगता है, जिस ओर विभव घटता है। / Positive charges move along E, i.e., toward lower potential."
+    },
+    {
+      "id": "C12PHY-02-010",
+      "q": "एक ऋणावेश (इलेक्ट्रॉन) को स्वतंत्र छोड़ने पर वह किस दिशा में त्वरित होता है? / A free electron accelerates toward:",
+      "options": [
+        "उच्च विभव की ओर / Higher potential",
+        "स्थिर रहता है / Remains at rest",
+        "निम्न विभव की ओर / Lower potential",
+        "समान विभव की ओर / Equal potential"
+      ],
+      "answer": 0,
+      "explanation": "इलेक्ट्रॉन पर बल E के विपरीत लगता है, अतः वह निम्न से उच्च विभव की ओर जाता है। / Electrons accelerate opposite to E, toward higher potential."
+    },
+    {
+      "id": "C12PHY-02-011",
+      "q": "अनंत पर वैद्युत विभव का मान परंपरागत रूप से कितना लिया जाता है? / By convention, the electric potential at infinity is taken as:",
+      "options": [
+        "शून्य / Zero",
+        "अनंत / Infinite",
+        "-1 V",
+        "1 V"
+      ],
+      "answer": 0,
+      "explanation": "अनंत को संदर्भ बिंदु मानकर V(∞) = 0 लिया जाता है। / Taking infinity as reference, V(∞) = 0."
+    },
+    {
+      "id": "C12PHY-02-012",
+      "q": "एक बिंदु आवेश +2 μC को 10 V विभव से 30 V विभव तक ले जाने में बाह्य स्रोत द्वारा किया गया कार्य होगा: / Work done by an external agent in moving +2 μC from 10 V to 30 V is:",
+      "options": [
+        "40 μJ",
+        "20 μJ",
+        "80 μJ",
+        "60 μJ"
+      ],
+      "answer": 0,
+      "explanation": "W = q(V₂ - V₁) = 2×10⁻⁶ × (30 - 10) = 40 μJ। / W = 2 μC × 20 V = 40 μJ."
+    },
+    {
+      "id": "C12PHY-02-013",
+      "q": "दो बिंदुओं के बीच विभवान्तर 50 V है। 4 C आवेश को एक बिंदु से दूसरे बिंदु तक ले जाने में किया गया कार्य होगा: / The potential difference between two points is 50 V. Work done in moving 4 C charge between them is:",
+      "options": [
+        "12.5 J",
+        "200 J",
+        "100 J",
+        "54 J"
+      ],
+      "answer": 1,
+      "explanation": "W = qΔV = 4 × 50 = 200 J। / W = 4 × 50 = 200 J."
+    },
+    {
+      "id": "C12PHY-02-014",
+      "q": "एक +4 μC आवेश से 9 cm दूरी पर वैद्युत विभव कितना होगा? / What is the electric potential at 9 cm from a +4 μC point charge?",
+      "options": [
+        "4 × 10⁵ V",
+        "3.6 × 10⁵ V",
+        "9 × 10⁵ V",
+        "4 × 10⁴ V"
+      ],
+      "answer": 0,
+      "explanation": "V = kq/r = (9×10⁹ × 4×10⁻⁶)/0.09 = 4 × 10⁵ V। / V = (3.6×10⁴)/0.09 = 4 × 10⁵ V."
+    },
+    {
+      "id": "C12PHY-02-015",
+      "q": "किसी छोटे वैद्युत द्विध्रुव की निरक्षीय रेखा पर वैद्युत विभव का मान होता है: / The electric potential at any point on the equatorial line of a short electric dipole is:",
+      "options": [
+        "शून्य / Zero",
+        "2kp / r²",
+        "kp / r³",
+        "kp / r²"
+      ],
+      "answer": 0,
+      "explanation": "निरक्षीय बिंदु दोनों आवेशों (+q और -q) से समान दूरी पर होता है, अतः V = kq/r - kq/r = 0। / Equidistant from +q and -q, potentials cancel to zero."
+    },
+    {
+      "id": "C12PHY-02-016",
+      "q": "किसी छोटे वैद्युत द्विध्रुव की अक्षीय रेखा पर r दूरी पर वैद्युत विभव होता है: / The electric potential at distance r on the axial line of a short electric dipole is:",
+      "options": [
+        "V = 2p / (4πε₀r²)",
+        "V = p / (4πε₀r³)",
+        "शून्य / Zero",
+        "V = p / (4πε₀r²)"
+      ],
+      "answer": 3,
+      "explanation": "छोटे द्विध्रुव के लिए अक्षीय रेखा पर V = kp/r² होता है। / On the axial line, V = kp/r²."
+    },
+    {
+      "id": "C12PHY-02-017",
+      "q": "किसी छोटे द्विध्रुव से r दूरी और अक्ष से θ कोण पर वैद्युत विभव का व्यापक सूत्र है: / The general formula for electric potential of a short dipole at (r, θ) is:",
+      "options": [
+        "V = (2p cosθ) / (4πε₀r³)",
+        "V = (p cosθ) / (4πε₀r²)",
+        "V = (p sinθ) / (4πε₀r²)",
+        "V = p / (4πε₀r)"
+      ],
+      "answer": 1,
+      "explanation": "θ = 0° पर V = kp/r² और θ = 90° पर V = 0 मिलता है। / Gives kp/r² at θ=0° and 0 at θ=90°."
+    },
+    {
+      "id": "C12PHY-02-018",
+      "q": "द्विध्रुव के कारण वैद्युत विभव दूरी r पर किस प्रकार निर्भर करता है? / Electric potential due to a short electric dipole varies with distance r as:",
+      "options": [
+        "नियत / Constant",
+        "1 / r",
+        "1 / r³",
+        "1 / r²"
+      ],
+      "answer": 3,
+      "explanation": "बिंदु आवेश के लिए V ∝ 1/r, जबकि द्विध्रुव के लिए V ∝ 1/r² होता है। / Dipole potential varies as 1/r²."
+    },
+    {
+      "id": "C12PHY-02-019",
+      "q": "एक आवेशित खोखले चालक गोले (त्रिज्या R) के अंदर केंद्र से r दूरी पर वैद्युत विभव होता है: / The electric potential inside a charged hollow conducting sphere of radius R is:",
+      "options": [
+        "सतह के विभव के बराबर (नियत) / Equal to surface potential (constant)",
+        "शून्य / Zero",
+        "r के अनुक्रमानुपाती / Proportional to r",
+        "सतह से अधिक / Greater than surface"
+      ],
+      "answer": 0,
+      "explanation": "भीतर E = 0 ⇒ dV/dr = 0 ⇒ V = नियत = kq/R। / Inside E = 0, so V is constant and equals kq/R."
+    },
+    {
+      "id": "C12PHY-02-020",
+      "q": "10 cm त्रिज्या के एक आवेशित खोखले धातु गोले की सतह पर विभव 10 V है। गोले के केंद्र पर विभव होगा: / The potential on the surface of a 10 cm hollow metal sphere is 10 V. The potential at its centre is:",
+      "options": [
+        "10 V",
+        "20 V",
+        "0 V",
+        "5 V"
+      ],
+      "answer": 0,
+      "explanation": "खोखले चालक गोले के अंदर प्रत्येक बिंदु पर विभव सतह के समान (10 V) होता है। / Potential inside a hollow conductor equals the surface potential (10 V)."
+    },
+    {
+      "id": "C12PHY-02-021",
+      "q": "यदि किसी स्थान पर वैद्युत क्षेत्र शून्य है, तो वहाँ वैद्युत विभव: / If the electric field is zero in a region, the electric potential there is:",
+      "options": [
+        "अवश्य शून्य होगा / Must be zero",
+        "नियत (शून्य होना आवश्यक नहीं) / Constant (not necessarily zero)",
+        "अनंत होगा / Must be infinite",
+        "धनात्मक होगा / Must be positive"
+      ],
+      "answer": 1,
+      "explanation": "E = -dV/dr = 0 का अर्थ है कि V नियत है (शून्य या अशून्य दोनों हो सकता है)। / E = 0 implies V is constant, which can be zero or non-zero."
+    },
+    {
+      "id": "C12PHY-02-022",
+      "q": "यदि किसी बिंदु पर वैद्युत विभव शून्य हो, तो क्या वहाँ वैद्युत क्षेत्र शून्य होना आवश्यक है? / If electric potential is zero at a point, must the electric field be zero there?",
+      "options": [
+        "हाँ, सदैव / Yes, always",
+        "केवल चालक के बाहर / Only outside a conductor",
+        "केवल निर्वात् में / Only in vacuum",
+        "नहीं (उदाहरण: द्विध्रुव का निरक्षीय बिंदु) / No (e.g., equatorial point of a dipole)"
+      ],
+      "answer": 3,
+      "explanation": "द्विध्रुव की निरक्षीय रेखा पर V = 0 होता है परंतु E = kp/r³ ≠ 0। / On a dipole's equatorial line, V = 0 while E ≠ 0."
+    },
+    {
+      "id": "C12PHY-02-023",
+      "q": "एक वर्ग के चारों कोनों पर +q, +q, -q, -q आवेश रखे हैं। वर्ग के केंद्र पर वैद्युत विभव होगा: / Charges +q, +q, -q, -q are at the corners of a square. Potential at the centre is:",
+      "options": [
+        "2kq/r",
+        "kq/r",
+        "शून्य / Zero",
+        "4kq/r"
+      ],
+      "answer": 2,
+      "explanation": "V = k(q+q-q-q)/r = 0। / Algebraic sum of potentials is zero."
+    },
+    {
+      "id": "C12PHY-02-024",
+      "q": "एक वर्ग की भुजा a है और चारों कोनों पर +q आवेश हैं। केंद्र पर वैद्युत विभव होगा: / Four equal charges +q are at the corners of a square of side a. Potential at the centre is:",
+      "options": [
+        "2√2 kq / a",
+        "4√2 kq / a",
+        "शून्य / Zero",
+        "4 kq / a"
+      ],
+      "answer": 1,
+      "explanation": "प्रत्येक कोने से केंद्र की दूरी r = a/√2, अतः V = 4 × kq/(a/√2) = 4√2 kq/a। / Distance to centre is a/√2, so V = 4√2 kq/a."
+    },
+    {
+      "id": "C12PHY-02-025",
+      "q": "दो बिंदु आवेश +10 μC और -10 μC दूरी 2a पर स्थित हैं। उनके मध्य बिंदु पर वैद्युत विभव है: / Two charges +10 μC and -10 μC are separated by 2a. Potential at the midpoint is:",
+      "options": [
+        "शून्य / Zero",
+        "kq/a",
+        "2kq/a",
+        "-kq/a"
+      ],
+      "answer": 0,
+      "explanation": "मध्य बिंदु से दूरी बराबर होने से विभव निरस्त हो जाते हैं। / Equal and opposite potentials cancel at the midpoint."
+    },
+    {
+      "id": "C12PHY-02-026",
+      "q": "वैद्युत क्षेत्र E = 20î + 30ĵ में बिंदु A से B तक विभव में परिवर्तन का सूत्र है: / Change in potential between points A and B in electric field E⃗ is:",
+      "options": [
+        "V_B - V_A = ∫ E⃗ × dr⃗",
+        "V_B - V_A = E·r²",
+        "V_B - V_A = -∫ E⃗ · dr⃗",
+        "V_B - V_A = ∫ E⃗ · dr⃗"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार V_B - V_A = -∫_A^B E⃗ · dr⃗। / By definition, ΔV = -∫ E⃗ · dr⃗."
+    },
+    {
+      "id": "C12PHY-02-027",
+      "q": "समविभव पृष्ठ (equipotential surface) पर किसी आवेश को एक बिंदु से दूसरे बिंदु तक ले जाने में किया गया कार्य होता है: / Work done in moving a charge between two points on an equipotential surface is:",
+      "options": [
+        "qV",
+        "अनंत / Infinite",
+        "qE",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "समविभव पृष्ठ पर ΔV = 0 होता है, अतः W = qΔV = 0। / On an equipotential surface ΔV = 0, so W = 0."
+    },
+    {
+      "id": "C12PHY-02-028",
+      "q": "वैद्युत क्षेत्र रेखाएँ समविभव पृष्ठ के साथ कितना कोण बनाती हैं? / What angle do electric field lines make with an equipotential surface?",
+      "options": [
+        "0°",
+        "180°",
+        "45°",
+        "90°"
+      ],
+      "answer": 3,
+      "explanation": "यदि कोण 90° न होता, तो पृष्ठ के अनुदिश E का घटक होता और कार्य शून्य न होता। / Field lines are always perpendicular (90°) to equipotential surfaces."
+    },
+    {
+      "id": "C12PHY-02-029",
+      "q": "दो समविभव पृष्ठ एक-दूसरे को कभी नहीं काटते क्योंकि: / Two equipotential surfaces never intersect because:",
+      "options": [
+        "एक बिंदु पर विभव के दो मान नहीं हो सकते / A point cannot have two values of potential",
+        "उन पर विभव शून्य होता है / Potential is zero on them",
+        "वे चालक होते हैं / They are conductors",
+        "वे सदैव गोलाकार होते हैं / They are always spherical"
+      ],
+      "answer": 0,
+      "explanation": "कटान बिंदु पर विभव के दो भिन्न मान और क्षेत्र की दो दिशाएँ होंगी जो असंभव है। / Intersection would give two potentials and two field directions at one point."
+    },
+    {
+      "id": "C12PHY-02-030",
+      "q": "एक विलगित बिंदु आवेश के लिए समविभव पृष्ठ की आकृति कैसी होती है? / What is the shape of equipotential surfaces for an isolated point charge?",
+      "options": [
+        "परवलयज / Paraboloids",
+        "संकेंद्रीय बेलन / Concentric cylinders",
+        "संकेंद्रीय गोले / Concentric spheres",
+        "समानांतर समतल / Parallel planes"
+      ],
+      "answer": 2,
+      "explanation": "समान दूरी r पर V = kq/r नियत रहता है, अतः पृष्ठ संकेंद्रीय गोले होते हैं। / Constant V at fixed r gives concentric spherical surfaces."
+    },
+    {
+      "id": "C12PHY-02-031",
+      "q": "एकसमान वैद्युत क्षेत्र के लिए समविभव पृष्ठ होते हैं: / Equipotential surfaces for a uniform electric field are:",
+      "options": [
+        "वक्र पृष्ठ / Curved surfaces",
+        "क्षेत्र के लंबवत् समानांतर समतल / Parallel planes perpendicular to the field",
+        "बेलनाकार पृष्ठ / Cylindrical surfaces",
+        "संकेंद्रीय गोले / Concentric spheres"
+      ],
+      "answer": 1,
+      "explanation": "E के लंबवत् तलों पर विभव नियत रहता है। / Planes normal to a uniform field are equipotential."
+    },
+    {
+      "id": "C12PHY-02-032",
+      "q": "एक अनंत लंबाई की सीधी आवेशित तार के लिए समविभव पृष्ठ होते हैं: / Equipotential surfaces for an infinitely long straight line charge are:",
+      "options": [
+        "समतल पृष्ठ / Planes",
+        "संकेंद्रीय गोले / Concentric spheres",
+        "समाक्षीय बेलन / Coaxial cylinders",
+        "घन / Cubes"
+      ],
+      "answer": 2,
+      "explanation": "तार से समान लंबवत् दूरी r पर सभी बिंदु समान विभव पर होते हैं। / Points at equal radial distance r from the wire form coaxial cylinders."
+    },
+    {
+      "id": "C12PHY-02-033",
+      "q": "किसी चालक की संपूर्ण सतह स्थिरवैद्युत अवस्था में कैसी होती है? / In electrostatics, the entire surface of a conductor is:",
+      "options": [
+        "असमान विभव पृष्ठ / Non-equipotential surface",
+        "चुम्बकीय पृष्ठ / Magnetic surface",
+        "समविभव पृष्ठ / An equipotential surface",
+        "शून्य विभव पृष्ठ सदैव / Always zero potential"
+      ],
+      "answer": 2,
+      "explanation": "चालक के भीतर व सतह पर मुक्त आवेश स्थिर रहने के लिए विभव समान होना आवश्यक है। / Electrostatic equilibrium requires the conductor surface to be equipotential."
+    },
+    {
+      "id": "C12PHY-02-034",
+      "q": "दो बिंदु आवेशों q₁ और q₂ को r दूरी पर रखने से बने निकाय की स्थिरवैद्युत स्थितिज ऊर्जा है: / The electrostatic potential energy of two point charges q₁ and q₂ separated by distance r is:",
+      "options": [
+        "U = q₁q₂ / (4πε₀r)",
+        "U = 4πε₀ q₁q₂ / r",
+        "U = q₁q₂ / (4πε₀r²)",
+        "U = q₁q₂ / (2πε₀r)"
+      ],
+      "answer": 0,
+      "explanation": "U = (1/4πε₀)(q₁q₂/r); सजातीय आवेशों के लिए U धनात्मक व विजातीय के लिए ऋणात्मक होता है। / Positive for like charges, negative for unlike charges."
+    },
+    {
+      "id": "C12PHY-02-035",
+      "q": "स्थिरवैद्युत स्थितिज ऊर्जा का SI मात्रक क्या है? / What is the SI unit of electrostatic potential energy?",
+      "options": [
+        "कूलॉम (C)",
+        "जूल (J) / Joule (J)",
+        "वोल्ट (V)",
+        "वाट (W)"
+      ],
+      "answer": 1,
+      "explanation": "स्थितिज ऊर्जा का मात्रक जूल (J) या छोटे पैमाने पर इलेक्ट्रॉन-वोल्ट (eV) होता है। / SI unit of energy is joule (J)."
+    },
+    {
+      "id": "C12PHY-02-036",
+      "q": "यदि दो समान धनावेशों को एक-दूसरे के समीप लाया जाए, तो निकाय की स्थितिज ऊर्जा: / When two like charges are brought closer together, the potential energy of the system:",
+      "options": [
+        "बढ़ जाती है / Increases",
+        "घट जाती है / Decreases",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "शून्य हो जाती है / Becomes zero"
+      ],
+      "answer": 0,
+      "explanation": "प्रतिकर्षण बल के विरुद्ध कार्य करना पड़ता है, अतः U बढ़ती है। / Work must be done against repulsion, so U increases."
+    },
+    {
+      "id": "C12PHY-02-037",
+      "q": "यदि एक धनावेश और एक ऋणावेश को एक-दूसरे से दूर ले जाया जाए, तो निकाय की स्थितिज ऊर्जा: / When a positive and a negative charge are moved farther apart, the potential energy of the system:",
+      "options": [
+        "शून्य हो जाती है / Becomes zero",
+        "बढ़ जाती है (कम ऋणात्मक होती है) / Increases (becomes less negative)",
+        "घट जाती है / Decreases",
+        "वही रहती है / Remains same"
+      ],
+      "answer": 1,
+      "explanation": "आकर्षण बल के विरुद्ध कार्य करना पड़ता है, अतः U बढ़कर 0 की ओर जाती है। / Work is done against attraction, so U increases toward zero."
+    },
+    {
+      "id": "C12PHY-02-038",
+      "q": "एकसमान वैद्युत क्षेत्र E⃗ में रखे वैद्युत द्विध्रुव p⃗ की स्थितिज ऊर्जा है: / The potential energy of an electric dipole p⃗ in a uniform electric field E⃗ is:",
+      "options": [
+        "U = -p⃗ · E⃗ = -pE cosθ",
+        "U = pE sinθ",
+        "U = pE cosθ",
+        "U = -pE sinθ"
+      ],
+      "answer": 0,
+      "explanation": "संदर्भ कोण θ = 90° मानने पर U = -pE cosθ प्राप्त होता है। / Taking zero energy at θ = 90° gives U = -pE cosθ."
+    },
+    {
+      "id": "C12PHY-02-039",
+      "q": "एक वैद्युत द्विध्रुव की स्थितिज ऊर्जा किस कोण पर न्यूनतम होती है? / At what angle is the potential energy of an electric dipole minimum?",
+      "options": [
+        "θ = 0°",
+        "θ = 45°",
+        "θ = 180°",
+        "θ = 90°"
+      ],
+      "answer": 0,
+      "explanation": "θ = 0° पर U = -pE (न्यूनतम, स्थायी संतुलन)। / At θ = 0°, U = -pE is minimum (stable equilibrium)."
+    },
+    {
+      "id": "C12PHY-02-040",
+      "q": "एक वैद्युत द्विध्रुव की स्थितिज ऊर्जा किस कोण पर अधिकतम होती है? / At what angle is the potential energy of an electric dipole maximum?",
+      "options": [
+        "θ = 180°",
+        "θ = 0°",
+        "θ = 90°",
+        "θ = 270°"
+      ],
+      "answer": 0,
+      "explanation": "θ = 180° पर U = +pE (अधिकतम, अस्थायी संतुलन)। / At θ = 180°, U = +pE is maximum (unstable equilibrium)."
+    },
+    {
+      "id": "C12PHY-02-041",
+      "q": "एक वैद्युत द्विध्रुव को क्षेत्र के लंबवत् (θ = 90°) रखने पर उसकी स्थितिज ऊर्जा कितनी होती है? / What is the potential energy of a dipole placed perpendicular (θ = 90°) to a uniform electric field?",
+      "options": [
+        "2pE",
+        "pE",
+        "शून्य / Zero",
+        "-pE"
+      ],
+      "answer": 2,
+      "explanation": "U = -pE cos90° = 0। / U = -pE cos90° = 0."
+    },
+    {
+      "id": "C12PHY-02-042",
+      "q": "दो समविभव पृष्ठों के बीच की दूरी कहाँ कम होती है? / Where are equipotential surfaces closer together?",
+      "options": [
+        "जहाँ वैद्युत क्षेत्र प्रबल हो / Where the electric field is stronger",
+        "जहाँ विभव शून्य हो / Where potential is zero",
+        "जहाँ वैद्युत क्षेत्र दुर्बल हो / Where the electric field is weaker",
+        "सभी जगह समान दूरी / Uniformly everywhere"
+      ],
+      "answer": 0,
+      "explanation": "E = -dV/dr ⇒ समान ΔV के लिए dr ∝ 1/E। / For fixed ΔV, spacing dr is inversely proportional to E."
+    },
+    {
+      "id": "C12PHY-02-043",
+      "q": "तीन आवेशों के निकाय की स्थितिज ऊर्जा में कितने आवेश युग्म (pairs) होते हैं? / How many charge pairs contribute to the potential energy of a system of 3 point charges?",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "n(n-1)/2 = 3(2)/2 = 3 युग्म। / Number of pairs = n(n-1)/2 = 3."
+    },
+    {
+      "id": "C12PHY-02-044",
+      "q": "चार आवेशों के निकाय की कुल स्थितिज ऊर्जा में कितने युग्म होते हैं? / How many charge pairs are in a system of 4 point charges?",
+      "options": [
+        "6",
+        "12",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "4(3)/2 = 6 युग्म। / 4(3)/2 = 6 pairs."
+    },
+    {
+      "id": "C12PHY-02-045",
+      "q": "एक प्रोटॉन को 1 V विभवान्तर से त्वरित करने पर उसकी गतिज ऊर्जा होगी: / The kinetic energy gained by a proton accelerated through 1 V is:",
+      "options": [
+        "0.5 eV",
+        "1 J",
+        "1 eV",
+        "1836 eV"
+      ],
+      "answer": 2,
+      "explanation": "प्रोटॉन पर आवेश +e है, अतः K = qV = 1 eV = 1.6×10⁻¹⁹ J। / Proton has charge +e, so K = 1 eV."
+    },
+    {
+      "id": "C12PHY-02-046",
+      "q": "एक α-कण को 100 V विभवान्तर से त्वरित करने पर उसकी गतिज ऊर्जा होगी: / Kinetic energy gained by an α-particle accelerated through 100 V is:",
+      "options": [
+        "400 eV",
+        "100 eV",
+        "50 eV",
+        "200 eV"
+      ],
+      "answer": 3,
+      "explanation": "α-कण पर आवेश 2e है, अतः K = 2e × 100 V = 200 eV। / Charge on α-particle is 2e, so K = 200 eV."
+    },
+    {
+      "id": "C12PHY-02-047",
+      "q": "स्थिरवैद्युत परिरक्षण (electrostatic shielding) किस सिद्धांत पर आधारित है? / Electrostatic shielding is based on the fact that:",
+      "options": [
+        "चालक में चुम्बकीय क्षेत्र शून्य होता है / Magnetic field inside a conductor is zero",
+        "चालक का विभव शून्य होता है / Potential of a conductor is zero",
+        "परावैद्युत में धारा बहती है / Current flows in a dielectric",
+        "खोखले चालक की गुहा में वैद्युत क्षेत्र शून्य होता है / Electric field inside a hollow conductor cavity is zero"
+      ],
+      "answer": 3,
+      "explanation": "आकाशीय बिजली से बचने के लिए बंद कार की धातु की बॉडी स्थिरवैद्युत परिरक्षण प्रदान करती है। / Inside any conducting cavity, E = 0 regardless of external fields."
+    },
+    {
+      "id": "C12PHY-02-048",
+      "q": "परावैद्युत ध्रुवण (polarisation vector P⃗) का SI मात्रक क्या है? / What is the SI unit of polarisation vector (P⃗)?",
+      "options": [
+        "C / m",
+        "C · m",
+        "C / m²",
+        "V / m"
+      ],
+      "answer": 2,
+      "explanation": "ध्रुवण P प्रति एकांक आयतन द्विध्रुव आघूर्ण है: (C·m)/m³ = C/m²। / Dipole moment per unit volume has unit C/m²."
+    },
+    {
+      "id": "C12PHY-02-049",
+      "q": "किसी रैखिक समदैशिक परावैद्युत में ध्रुवण P⃗ और परिणामी वैद्युत क्षेत्र E⃗ का संबंध है: / In a linear isotropic dielectric, polarisation P⃗ is related to electric field E⃗ as:",
+      "options": [
+        "P⃗ = χₑ / E⃗",
+        "P⃗ = E⃗ / ε₀",
+        "P⃗ = ε₀ χₑ E⃗",
+        "P⃗ = μ₀ χₑ E⃗"
+      ],
+      "answer": 2,
+      "explanation": "χₑ वैद्युत प्रवृत्ति (electric susceptibility) है जो विमाहीन होती है। / χₑ is the dimensionless electric susceptibility."
+    },
+    {
+      "id": "C12PHY-02-050",
+      "q": "परावैद्युतांक K और वैद्युत प्रवृत्ति χₑ में सही संबंध है: / The correct relation between dielectric constant K and electric susceptibility χₑ is:",
+      "options": [
+        "K = χₑ",
+        "χₑ = 1 + K",
+        "K = 1 + χₑ",
+        "K = 1 - χₑ"
+      ],
+      "answer": 2,
+      "explanation": "K = εᵣ = 1 + χₑ। / K = 1 + χₑ."
+    },
+    {
+      "id": "C12PHY-02-051",
+      "q": "किसी परावैद्युत पदार्थ को बाह्य वैद्युत क्षेत्र E₀ में रखने पर उसके भीतर परिणामी वैद्युत क्षेत्र E हो जाता है: / When a dielectric of constant K is placed in an external electric field E₀, the net field inside becomes:",
+      "options": [
+        "E = 0",
+        "E = K E₀",
+        "E = E₀ / K",
+        "E = E₀ - K"
+      ],
+      "answer": 2,
+      "explanation": "प्रेरित ध्रुवण क्षेत्र बाह्य क्षेत्र का विरोध करता है जिससे E = E₀/K घट जाता है। / Induced polarization opposes E₀, reducing the net field to E₀/K."
+    },
+    {
+      "id": "C12PHY-02-052",
+      "q": "अध्रुवीय परावैद्युत (non-polar dielectric) का उदाहरण है: / An example of a non-polar dielectric is:",
+      "options": [
+        "हाइड्रोजन क्लोराइड (HCl)",
+        "ऑक्सीजन (O₂)",
+        "जल (H₂O)",
+        "अमोनिया (NH₃)"
+      ],
+      "answer": 1,
+      "explanation": "O₂ सममित अणु है जिसका स्थायी द्विध्रुव आघूर्ण शून्य है। / O₂ is symmetric with zero permanent dipole moment."
+    },
+    {
+      "id": "C12PHY-02-053",
+      "q": "परावैद्युत सामर्थ्य (dielectric strength) का SI मात्रक क्या होता है? / What is the SI unit of dielectric strength?",
+      "options": [
+        "V / m",
+        "F / m",
+        "V · m",
+        "C / m²"
+      ],
+      "answer": 0,
+      "explanation": "यह वह अधिकतम वैद्युत क्षेत्र है जिसे कोई परावैद्युत बिना भंजन के सहन कर सकता है। / Maximum electric field a dielectric can withstand without breakdown."
+    },
+    {
+      "id": "C12PHY-02-054",
+      "q": "वैद्युत धारिता (Capacitance) का SI मात्रक क्या है? / What is the SI unit of electrical capacitance?",
+      "options": [
+        "हेनरी (H)",
+        "फैरड (F) / Farad (F)",
+        "कूलॉम (C)",
+        "वोल्ट (V)"
+      ],
+      "answer": 1,
+      "explanation": "C = q/V से धारिता का मात्रक कूलॉम/वोल्ट या फैरड (F) है। / SI unit of capacitance is C/V, called farad (F)."
+    },
+    {
+      "id": "C12PHY-02-055",
+      "q": "वैद्युत धारिता का विमीय सूत्र क्या है? / What is the dimensional formula of capacitance?",
+      "options": [
+        "[M L² T⁻³ A⁻¹]",
+        "[M L² T⁻⁴ A⁻²]",
+        "[M⁻¹ L⁻² T⁴ A²]",
+        "[M⁻¹ L⁻² T³ A]"
+      ],
+      "answer": 2,
+      "explanation": "[C] = [q]/[V] = [AT]/[ML²T⁻³A⁻¹] = [M⁻¹L⁻²T⁴A²]। / [C] = [q]/[V] = [M⁻¹L⁻²T⁴A²]."
+    },
+    {
+      "id": "C12PHY-02-056",
+      "q": "1 फैरड (1 F) कितने पिकोफैरड (pF) के बराबर होता है? / 1 farad equals how many picofarads (pF)?",
+      "options": [
+        "10⁶ pF",
+        "10¹² pF",
+        "10⁹ pF",
+        "10⁻¹² pF"
+      ],
+      "answer": 1,
+      "explanation": "1 pF = 10⁻¹² F, अतः 1 F = 10¹² pF। / 1 F = 10¹² pF."
+    },
+    {
+      "id": "C12PHY-02-057",
+      "q": "त्रिज्या R के विलगित गोलीय चालक की धारिता का सूत्र है: / The capacitance of an isolated spherical conductor of radius R is:",
+      "options": [
+        "C = R / (4πε₀)",
+        "C = 4πε₀R²",
+        "C = ε₀R",
+        "C = 4πε₀R"
+      ],
+      "answer": 3,
+      "explanation": "V = q/(4πε₀R) से C = q/V = 4πε₀R। / C = q/V = 4πε₀R."
+    },
+    {
+      "id": "C12PHY-02-058",
+      "q": "पृथ्वी (त्रिज्या ≈ 6400 km) की लगभग वैद्युत धारिता कितनी होती है? / The approximate capacitance of the Earth (radius ≈ 6400 km) is:",
+      "options": [
+        "711 μF",
+        "711 pF",
+        "6400 μF",
+        "1 F"
+      ],
+      "answer": 0,
+      "explanation": "C = 4πε₀R = (6.4×10⁶)/(9×10⁹) ≈ 7.11 × 10⁻⁴ F = 711 μF। / C ≈ 711 μF."
+    },
+    {
+      "id": "C12PHY-02-059",
+      "q": "समानांतर प्लेट संधारित्र की धारिता (जब प्लेटों के बीच वायु हो) का सूत्र है: / The capacitance of a parallel plate capacitor with air between plates is:",
+      "options": [
+        "C = A / (ε₀d)",
+        "C = ε₀d / A",
+        "C = ε₀A / d",
+        "C = ε₀A / d²"
+      ],
+      "answer": 2,
+      "explanation": "धारिता प्लेट क्षेत्रफल A के अनुक्रमानुपाती और दूरी d के व्युत्क्रमानुपाती होती है। / C = ε₀A/d."
+    },
+    {
+      "id": "C12PHY-02-060",
+      "q": "समानांतर प्लेट संधारित्र की प्लेटों के बीच परावैद्युतांक K वाला माध्यम पूरा भरने पर धारिता: / When the space between plates of a parallel plate capacitor is completely filled with a dielectric of constant K, the capacitance:",
+      "options": [
+        "K गुना बढ़ जाती है / Increases K times",
+        "K गुना घट जाती है / Decreases K times",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "शून्य हो जाती है / Becomes zero"
+      ],
+      "answer": 0,
+      "explanation": "C' = Kε₀A/d = KC। / C' = KC."
+    },
+    {
+      "id": "C12PHY-02-061",
+      "q": "समानांतर प्लेट संधारित्र की प्लेटों के बीच यदि t मोटाई (t < d) का परावैद्युत गुटका (K) रखा जाए, तो धारिता होगी: / Capacitance of a parallel plate capacitor with a dielectric slab of thickness t (< d) and constant K is:",
+      "options": [
+        "C = ε₀A / (d + t - t/K)",
+        "C = Kε₀A / (d - t)",
+        "C = ε₀A / (d - t/K)",
+        "C = ε₀A / (d - t + t/K)"
+      ],
+      "answer": 3,
+      "explanation": "प्रभावी वायु मोटाई (d - t) + t/K होती है। / Effective distance becomes d - t + t/K."
+    },
+    {
+      "id": "C12PHY-02-062",
+      "q": "समानांतर प्लेट संधारित्र की प्लेटों के बीच t मोटाई की धातु (चालक) की प्लेट रखने पर धारिता: / Capacitance with a metal slab of thickness t (< d) inserted between the plates is:",
+      "options": [
+        "शून्य / Zero",
+        "C = ε₀A / (d - t)",
+        "C = ε₀A / (d + t)",
+        "C = ε₀A / d"
+      ],
+      "answer": 1,
+      "explanation": "धातु के लिए K = ∞, अतः t/K = 0 और C = ε₀A/(d - t)। / For metal, K = ∞, giving C = ε₀A/(d - t)."
+    },
+    {
+      "id": "C12PHY-02-063",
+      "q": "श्रेणीक्रम (series) में जुड़े दो संधारित्रों C₁ और C₂ की तुल्य धारिता होती है: / Equivalent capacitance of two capacitors C₁ and C₂ in series is:",
+      "options": [
+        "(C₁ + C₂) / C₁C₂",
+        "C₁C₂ / (C₁ + C₂)",
+        "C₁ + C₂",
+        "C₁ - C₂"
+      ],
+      "answer": 1,
+      "explanation": "1/C_eq = 1/C₁ + 1/C₂ ⇒ C_eq = C₁C₂/(C₁+C₂)। / In series, 1/C_eq = 1/C₁ + 1/C₂."
+    },
+    {
+      "id": "C12PHY-02-064",
+      "q": "समानांतर क्रम (parallel) में जुड़े दो संधारित्रों C₁ और C₂ की तुल्य धारिता है: / Equivalent capacitance of two capacitors C₁ and C₂ in parallel is:",
+      "options": [
+        "C₁ + C₂",
+        "√(C₁C₂)",
+        "1/C₁ + 1/C₂",
+        "C₁C₂ / (C₁ + C₂)"
+      ],
+      "answer": 0,
+      "explanation": "समानांतर क्रम में धारिताएँ सीधे जुड़ जाती हैं: C_eq = C₁ + C₂। / In parallel, capacitances add directly."
+    },
+    {
+      "id": "C12PHY-02-065",
+      "q": "श्रेणीक्रम में जुड़े संधारित्रों पर कौन-सी राशि समान रहती है? / Which quantity remains the same for capacitors connected in series?",
+      "options": [
+        "धारिता (C) / Capacitance (C)",
+        "आवेश (q) / Charge (q)",
+        "विभवान्तर (V) / Potential difference (V)",
+        "ऊर्जा (U) / Energy (U)"
+      ],
+      "answer": 1,
+      "explanation": "श्रेणीक्रम में प्रत्येक संधारित्र पर समान आवेश q संचित होता है। / In series, charge q is identical on every capacitor."
+    },
+    {
+      "id": "C12PHY-02-066",
+      "q": "समानांतर क्रम में जुड़े संधारित्रों पर कौन-सी राशि समान होती है? / Which quantity remains the same for capacitors connected in parallel?",
+      "options": [
+        "वैद्युत ऊर्जा (U) / Energy (U)",
+        "आवेश (q) / Charge (q)",
+        "विभवान्तर (V) / Potential difference (V)",
+        "क्षेत्रफल (A) / Area (A)"
+      ],
+      "answer": 2,
+      "explanation": "समानांतर क्रम में सभी संधारित्र समान विभवान्तर V के बीच जुड़े होते हैं। / All capacitors in parallel share the same potential difference V."
+    },
+    {
+      "id": "C12PHY-02-067",
+      "q": "यदि C धारिता के n समान संधारित्र श्रेणीक्रम में जुड़े हों, तो तुल्य धारिता होगी: / If n identical capacitors each of capacitance C are in series, the equivalent capacitance is:",
+      "options": [
+        "C / n²",
+        "C / n",
+        "n²C",
+        "nC"
+      ],
+      "answer": 1,
+      "explanation": "1/C_eq = n/C ⇒ C_eq = C/n। / Equivalent capacitance is C/n."
+    },
+    {
+      "id": "C12PHY-02-068",
+      "q": "यदि C धारिता के n समान संधारित्र समानांतर क्रम में जुड़े हों, तो तुल्य धारिता होगी: / If n identical capacitors each of capacitance C are in parallel, the equivalent capacitance is:",
+      "options": [
+        "n²C",
+        "C",
+        "nC",
+        "C / n"
+      ],
+      "answer": 2,
+      "explanation": "C_eq = C + C + ... (n बार) = nC। / C_eq = nC."
+    },
+    {
+      "id": "C12PHY-02-069",
+      "q": "6 μF के तीन संधारित्र श्रेणीक्रम में जोड़े गए हैं। तुल्य धारिता होगी: / Three capacitors of 6 μF each are connected in series. Equivalent capacitance is:",
+      "options": [
+        "18 μF",
+        "6 μF",
+        "3 μF",
+        "2 μF"
+      ],
+      "answer": 3,
+      "explanation": "C_eq = C/n = 6/3 = 2 μF। / C_eq = 6/3 = 2 μF."
+    },
+    {
+      "id": "C12PHY-02-070",
+      "q": "6 μF के तीन संधारित्र समानांतर क्रम में जोड़े गए हैं। तुल्य धारिता होगी: / Three capacitors of 6 μF each are connected in parallel. Equivalent capacitance is:",
+      "options": [
+        "18 μF",
+        "2 μF",
+        "6 μF",
+        "12 μF"
+      ],
+      "answer": 0,
+      "explanation": "C_eq = nC = 3 × 6 = 18 μF। / C_eq = 3 × 6 = 18 μF."
+    },
+    {
+      "id": "C12PHY-02-071",
+      "q": "संधारित्र में संचित स्थिरवैद्युत ऊर्जा का सही सूत्र है: / The correct formula for energy stored in a capacitor is:",
+      "options": [
+        "U = CV²",
+        "U = Q² / C",
+        "U = ½ CV² = Q² / (2C) = ½ QV",
+        "U = 2CV²"
+      ],
+      "answer": 2,
+      "explanation": "तीनों सूत्र समतुल्य हैं और संधारित्र की संचित ऊर्जा देते हैं। / All three forms are equivalent."
+    },
+    {
+      "id": "C12PHY-02-072",
+      "q": "संधारित्र में वैद्युत ऊर्जा कहाँ संचित होती है? / Where is the electrical energy stored in a charged capacitor?",
+      "options": [
+        "केवल धातु की प्लेटों में / Only inside the metal plates",
+        "बैटरी में / In the battery",
+        "प्लेटों के बीच वैद्युत क्षेत्र में / In the electric field between the plates",
+        "संयोजक तारों में / In the connecting wires"
+      ],
+      "answer": 2,
+      "explanation": "ऊर्जा घनत्व u = ½ε₀E² प्लेटों के बीच वैद्युत क्षेत्र में निहित होता है। / Energy resides in the electric field between the plates."
+    },
+    {
+      "id": "C12PHY-02-073",
+      "q": "निर्वात् में वैद्युत ऊर्जा घनत्व (ऊर्जा प्रति एकांक आयतन) का सूत्र है: / The energy density (energy per unit volume) of an electric field in vacuum is:",
+      "options": [
+        "u = ½ ε₀ E",
+        "u = ε₀ E²",
+        "u = E² / (2ε₀)",
+        "u = ½ ε₀ E²"
+      ],
+      "answer": 3,
+      "explanation": "u = U/(Ad) = ½ε₀E²। / u = ½ε₀E²."
+    },
+    {
+      "id": "C12PHY-02-074",
+      "q": "वैद्युत ऊर्जा घनत्व का SI मात्रक क्या होता है? / What is the SI unit of electric energy density?",
+      "options": [
+        "N / C",
+        "J · m",
+        "J / m²",
+        "J / m³"
+      ],
+      "answer": 3,
+      "explanation": "ऊर्जा प्रति एकांक आयतन का मात्रक जूल प्रति घन मीटर (J/m³) है। / SI unit is J/m³."
+    },
+    {
+      "id": "C12PHY-02-075",
+      "q": "10 μF के एक संधारित्र को 100 V तक आवेशित किया जाता है। उसमें संचित ऊर्जा होगी: / A 10 μF capacitor is charged to 100 V. The energy stored in it is:",
+      "options": [
+        "0.005 J",
+        "5 J",
+        "0.05 J",
+        "0.5 J"
+      ],
+      "answer": 2,
+      "explanation": "U = ½CV² = ½ × 10×10⁻⁶ × (100)² = 0.05 J। / U = ½ × 10⁻⁵ × 10⁴ = 0.05 J."
+    },
+    {
+      "id": "C12PHY-02-076",
+      "q": "समानांतर प्लेट संधारित्र की दो प्लेटों के बीच आकर्षण बल का परिमाण होता है: / Magnitude of attractive force between the two plates of a parallel plate capacitor is:",
+      "options": [
+        "F = QV / d",
+        "F = Q² / (2ε₀A)",
+        "F = Q² / (ε₀A)",
+        "F = QE"
+      ],
+      "answer": 1,
+      "explanation": "एक प्लेट दूसरी प्लेट के क्षेत्र E = σ/(2ε₀) में होती है, अतः F = QE = Q²/(2ε₀A)। / F = Q × σ/(2ε₀) = Q²/(2ε₀A)."
+    },
+    {
+      "id": "C12PHY-02-077",
+      "q": "यदि एक आवेशित संधारित्र को बैटरी से जोड़कर रखा जाए और प्लेटों के बीच K परावैद्युतांक वाला गुटका डाला जाए, तो प्लेटों के बीच विभवान्तर: / A capacitor remains connected to a battery and a dielectric slab (K) is inserted. The potential difference V:",
+      "options": [
+        "अपरिवर्तित रहता है / Remains unchanged",
+        "K गुना घट जाता है / Decreases K times",
+        "शून्य हो जाता है / Becomes zero",
+        "K गुना बढ़ जाता है / Increases K times"
+      ],
+      "answer": 0,
+      "explanation": "बैटरी जुड़ी रहने से V नियत रहता है (आवेश K गुना बढ़ जाता है)। / Connected battery keeps V constant while q becomes Kq."
+    },
+    {
+      "id": "C12PHY-02-078",
+      "q": "यदि एक आवेशित संधारित्र को बैटरी से अलग करके प्लेटों के बीच परावैद्युत (K) डाला जाए, तो विभवान्तर: / A charged capacitor is disconnected from the battery and a dielectric (K) is inserted. The potential difference V:",
+      "options": [
+        "K गुना घट जाता है / Decreases K times",
+        "अपरिवर्तित रहता है / Remains unchanged",
+        "K गुना बढ़ जाता है / Increases K times",
+        "दोगुना हो जाता है / Doubles"
+      ],
+      "answer": 0,
+      "explanation": "बैटरी हटने से q नियत रहता है, C बढ़कर KC हो जाता है, अतः V' = q/(KC) = V/K। / With charge constant, V' = V/K."
+    },
+    {
+      "id": "C12PHY-02-079",
+      "q": "बैटरी से अलग किए गए आवेशित संधारित्र में परावैद्युत (K) डालने पर संचित ऊर्जा: / When a dielectric (K) is inserted into an isolated charged capacitor, the stored energy:",
+      "options": [
+        "शून्य हो जाती है / Becomes zero",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "K गुना बढ़ जाती है (KU) / Increases K times (KU)",
+        "K गुना घट जाती है (U/K) / Decreases K times (U/K)"
+      ],
+      "answer": 3,
+      "explanation": "U' = q²/(2KC) = U/K। / Since q is constant and C becomes KC, U' = U/K."
+    },
+    {
+      "id": "C12PHY-02-080",
+      "q": "बैटरी से जुड़े हुए संधारित्र में परावैद्युत (K) डालने पर संचित ऊर्जा: / When a dielectric (K) is inserted into a capacitor still connected to a battery, the stored energy:",
+      "options": [
+        "K गुना बढ़ जाती है (KU) / Increases K times (KU)",
+        "K गुना घट जाती है (U/K) / Decreases K times (U/K)",
+        "शून्य हो जाती है / Becomes zero",
+        "अपरिवर्तित रहती है / Remains unchanged"
+      ],
+      "answer": 0,
+      "explanation": "V नियत रहता है और C बढ़कर KC हो जाता है, अतः U' = ½(KC)V² = KU। / With V constant, U' = KU."
+    },
+    {
+      "id": "C12PHY-02-081",
+      "q": "एक आवेशित संधारित्र (C₁, V₁) को एक अनावेशित संधारित्र (C₂) से जोड़ने पर उभयनिष्ठ विभव (common potential) होता है: / Common potential when a charged capacitor (C₁, V₁) is connected in parallel to an uncharged one (C₂) is:",
+      "options": [
+        "V = V₁ / 2",
+        "V = C₁V₁ / (C₁ + C₂)",
+        "V = (C₁ + C₂)V₁ / C₁",
+        "V = C₂V₁ / (C₁ + C₂)"
+      ],
+      "answer": 1,
+      "explanation": "आवेश संरक्षण से V = कुल आवेश / कुल धारिता = C₁V₁/(C₁+C₂)। / By charge conservation, V = C₁V₁/(C₁+C₂)."
+    },
+    {
+      "id": "C12PHY-02-082",
+      "q": "दो आवेशित चालकों को जोड़ने पर आवेश के पुनर्वितरण में सदैव क्या होता है? / During redistribution of charge between two conductors at different potentials, there is always:",
+      "options": [
+        "ऊर्जा संरक्षित रहती है / No change in energy",
+        "ऊर्जा का लाभ / Gain of energy",
+        "आवेश की हानि / Loss of charge",
+        "ऊर्जा की हानि (ऊष्मा/विद्युत चुम्बकीय तरंग के रूप में) / Loss of energy (as heat/radiation)"
+      ],
+      "answer": 3,
+      "explanation": "आवेश संरक्षित रहता है, परंतु ΔU = ½ [C₁C₂/(C₁+C₂)](V₁ - V₂)² > 0 ऊर्जा की हानि होती है। / Charge is conserved, while electrostatic energy is lost."
+    },
+    {
+      "id": "C12PHY-02-083",
+      "q": "संधारित्र की धारिता निम्न में से किस पर निर्भर नहीं करती? / Capacitance of a capacitor does NOT depend on:",
+      "options": [
+        "प्लेटों के बीच के माध्यम पर / Medium between plates",
+        "प्लेटों के बीच की दूरी पर / Distance between plates",
+        "प्लेटों की धातु की प्रकृति और आवेश पर / Material of plates and charge given",
+        "प्लेटों के क्षेत्रफल पर / Area of plates"
+      ],
+      "answer": 2,
+      "explanation": "C = Kε₀A/d केवल ज्यामिति और माध्यम पर निर्भर करता है, धातु या आवेश पर नहीं। / Capacitance depends only on geometry and dielectric medium."
+    },
+    {
+      "id": "C12PHY-02-084",
+      "q": "किसी संधारित्र के लिए q-V ग्राफ की प्रवणता (slope) क्या दर्शाती है? / What does the slope of the q-V graph of a capacitor represent?",
+      "options": [
+        "ऊर्जा (U) / Energy (U)",
+        "प्रतिरोध (R) / Resistance (R)",
+        "धारिता (C) / Capacitance (C)",
+        "वैद्युत क्षेत्र (E) / Electric field (E)"
+      ],
+      "answer": 2,
+      "explanation": "q = CV एक सरल रेखा है जिसकी प्रवणता dq/dV = C होती है। / Slope of q vs V is C."
+    },
+    {
+      "id": "C12PHY-02-085",
+      "q": "संधारित्र के q-V ग्राफ और V-अक्ष के बीच का क्षेत्रफल क्या निरूपित करता है? / What does the area under the q-V graph of a capacitor represent?",
+      "options": [
+        "संचित ऊर्जा (U = ½qV) / Stored energy (U = ½qV)",
+        "विभवान्तर (V) / Potential difference (V)",
+        "धारिता (C) / Capacitance (C)",
+        "शक्ति (P) / Power (P)"
+      ],
+      "answer": 0,
+      "explanation": "त्रिभुज का क्षेत्रफल = ½ × आधार × ऊँचाई = ½Vq = U। / Area = ½qV = U."
+    },
+    {
+      "id": "C12PHY-02-086",
+      "q": "n समान बूँदों को, जिनमें प्रत्येक की धारिता C है, मिलाकर एक बड़ी बूँद बनाने पर नई धारिता होगी: / If n identical small spherical drops each of capacitance C coalesce into one large drop, its capacitance is:",
+      "options": [
+        "n C",
+        "n³ C",
+        "n¹/³ C",
+        "n²/³ C"
+      ],
+      "answer": 2,
+      "explanation": "R' = n¹/³ R और C ∝ R, अतः C' = n¹/³ C। / Volume conservation gives R' = n¹/³R, so C' = n¹/³C."
+    },
+    {
+      "id": "C12PHY-02-087",
+      "q": "n समान बूँदों (प्रत्येक का विभव V) को मिलाकर एक बड़ी बूँद बनाने पर बड़ी बूँद का विभव होगा: / If n identical charged drops each at potential V merge into one large drop, the new potential is:",
+      "options": [
+        "n²/³ V",
+        "n¹/³ V",
+        "n V",
+        "V"
+      ],
+      "answer": 0,
+      "explanation": "Q' = nq और R' = n¹/³R, अतः V' = Q'/(4πε₀R') = n²/³ V। / V' = nq / n¹/³R = n²/³ V."
+    },
+    {
+      "id": "C12PHY-02-088",
+      "q": "27 समान बूँदों को (प्रत्येक पर विभव 10 V) मिलाकर एक बड़ी बूँद बनाने पर उसका विभव होगा: / 27 identical charged drops each at 10 V coalesce into a single drop. The potential of the big drop is:",
+      "options": [
+        "30 V",
+        "270 V",
+        "90 V",
+        "10 V"
+      ],
+      "answer": 2,
+      "explanation": "V' = n²/³ V = (27)²/³ × 10 = 9 × 10 = 90 V। / V' = 9 × 10 = 90 V."
+    },
+    {
+      "id": "C12PHY-02-089",
+      "q": "एक समानांतर प्लेट संधारित्र की प्लेटों का क्षेत्रफल दोगुना और बीच की दूरी आधी कर देने पर धारिता: / If plate area is doubled and separation is halved, the capacitance of a parallel plate capacitor:",
+      "options": [
+        "आधी हो जाती है / Halves",
+        "चार गुना हो जाती है / Becomes four times",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "दोगुनी हो जाती है / Doubles"
+      ],
+      "answer": 1,
+      "explanation": "C' = ε₀(2A)/(d/2) = 4C। / C' = 4C."
+    },
+    {
+      "id": "C12PHY-02-090",
+      "q": "किसी समानांतर प्लेट संधारित्र में जब दो भिन्न परावैद्युतांक K₁ और K₂ की समान मोटाई (d/2) की पट्टियाँ श्रेणीक्रम में रखी जाएँ, तो तुल्य परावैद्युतांक होगा: / Equivalent dielectric constant when two slabs K₁, K₂ of equal thickness d/2 fill a capacitor in series is:",
+      "options": [
+        "√(K₁K₂)",
+        "(K₁ + K₂) / 2",
+        "K₁ + K₂",
+        "2K₁K₂ / (K₁ + K₂)"
+      ],
+      "answer": 3,
+      "explanation": "श्रेणीक्रम में हरात्मक माध्य: K_eq = 2K₁K₂/(K₁+K₂)। / Harmonic mean: 2K₁K₂/(K₁+K₂)."
+    },
+    {
+      "id": "C12PHY-02-091",
+      "q": "दो परावैद्युतांक K₁ और K₂ की पट्टियाँ समान क्षेत्रफल (A/2) में समानांतर क्रम में रखी जाएँ, तो तुल्य परावैद्युतांक होगा: / Equivalent dielectric constant when two slabs K₁, K₂ fill equal half-areas (A/2) in parallel is:",
+      "options": [
+        "√(K₁K₂)",
+        "K₁K₂",
+        "2K₁K₂ / (K₁ + K₂)",
+        "(K₁ + K₂) / 2"
+      ],
+      "answer": 3,
+      "explanation": "समानांतर क्रम में समांतर माध्य: K_eq = (K₁+K₂)/2। / Arithmetic mean: (K₁+K₂)/2."
+    },
+    {
+      "id": "C12PHY-02-092",
+      "q": "12 pF का एक संधारित्र 50 V बैटरी से जुड़ा है। उसमें संचित ऊर्जा कितनी होगी? / A 12 pF capacitor is connected to a 50 V battery. How much electrostatic energy is stored?",
+      "options": [
+        "1.5 × 10⁻⁸ J",
+        "6.0 × 10⁻⁹ J",
+        "3.0 × 10⁻⁸ J",
+        "1.5 × 10⁻⁷ J"
+      ],
+      "answer": 0,
+      "explanation": "U = ½CV² = ½ × 12×10⁻¹² × 2500 = 1.5 × 10⁻⁸ J। / U = ½ × 12×10⁻¹² × 2500 = 1.5 × 10⁻⁸ J."
+    },
+    {
+      "id": "C12PHY-02-093",
+      "q": "यदि 3 μF और 6 μF के दो संधारित्र श्रेणीक्रम में 12 V बैटरी से जुड़े हैं, तो 3 μF संधारित्र पर आवेश होगा: / A 3 μF and 6 μF capacitor are in series across 12 V. The charge on the 3 μF capacitor is:",
+      "options": [
+        "24 μC",
+        "72 μC",
+        "12 μC",
+        "36 μC"
+      ],
+      "answer": 0,
+      "explanation": "C_eq = (3×6)/(3+6) = 2 μF; q = C_eq V = 2 × 12 = 24 μC। / C_eq = 2 μF, so q = 24 μC on each."
+    },
+    {
+      "id": "C12PHY-02-094",
+      "q": "उपर्युक्त 3 μF और 6 μF के श्रेणी संयोजन (12 V) में 3 μF संधारित्र के सिरों पर विभवान्तर होगा: / In the above series combination (3 μF, 6 μF across 12 V), the voltage across 3 μF is:",
+      "options": [
+        "8 V",
+        "6 V",
+        "12 V",
+        "4 V"
+      ],
+      "answer": 0,
+      "explanation": "V₁ = q/C₁ = 24/3 = 8 V। / V₁ = 24 μC / 3 μF = 8 V."
+    },
+    {
+      "id": "C12PHY-02-095",
+      "q": "दो संधारित्रों C₁ = 4 μF और C₂ = 6 μF के समानांतर संयोजन को 10 V से जोड़ने पर कुल संचित आवेश होगा: / Total charge stored when 4 μF and 6 μF in parallel are connected to 10 V is:",
+      "options": [
+        "100 μC",
+        "40 μC",
+        "60 μC",
+        "24 μC"
+      ],
+      "answer": 0,
+      "explanation": "C_eq = 4 + 6 = 10 μF; q = 10 × 10 = 100 μC। / q = (4+6)×10 = 100 μC."
+    },
+    {
+      "id": "C12PHY-02-096",
+      "q": "कथन (A): समविभव पृष्ठ पर दो बिंदुओं के बीच आवेश को ले जाने में कोई कार्य नहीं करना पड़ता। कारण (R): समविभव पृष्ठ पर वैद्युत क्षेत्र रेखाएँ पृष्ठ के अभिलंबवत् होती हैं। / Assertion (A): No work is done in moving a charge between two points on an equipotential surface. Reason (R): Electric field lines are normal to equipotential surfaces.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "विस्थापन और बल लंबवत् होने से dW = F⃗·dr⃗ = 0। / Displacement along the surface is perpendicular to E⃗, so dW = 0."
+    },
+    {
+      "id": "C12PHY-02-097",
+      "q": "कथन (A): तड़ित झंझावात (thunderstorm) के समय बंद कार के भीतर बैठना सुरक्षित होता है। कारण (R): कार की धातु की बॉडी स्थिरवैद्युत परिरक्षण प्रदान करती है। / Assertion (A): It is safer to sit inside a closed car during a thunderstorm. Reason (R): The metal body provides electrostatic shielding.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "चालक खोल के भीतर वैद्युत क्षेत्र शून्य रहता है। / Electric field inside a conducting enclosure remains zero."
+    },
+    {
+      "id": "C12PHY-02-098",
+      "q": "कथन (A): संधारित्र की धारिता परावैद्युत माध्यम डालने पर बढ़ती है। कारण (R): परावैद्युत ध्रुवण के कारण प्लेटों के बीच परिणामी वैद्युत क्षेत्र और विभवान्तर घट जाता है। / Assertion (A): Capacitance increases when a dielectric is inserted. Reason (R): Polarization reduces the net electric field and potential difference.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "C = Q/V में V घटने पर C बढ़ जाता है। / Reduced V for the same Q increases C."
+    },
+    {
+      "id": "C12PHY-02-099",
+      "q": "कथन (A): आवेशित चालक के भीतर प्रत्येक बिंदु पर विभव समान होता है। कारण (R): चालक के भीतर वैद्युत क्षेत्र शून्य होता है। / Assertion (A): Potential is constant throughout a charged conductor in equilibrium. Reason (R): Electric field inside the conductor is zero.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "E = -dV/dr = 0 से V = नियतांक। / Zero electric field implies zero potential gradient."
+    },
+    {
+      "id": "C12PHY-02-100",
+      "q": "एक प्रोटॉन को 10 kV विभवान्तर से त्वरित करने पर इसकी गतिज ऊर्जा जूल में होगी: / Kinetic energy of a proton accelerated through 10 kV in joules is:",
+      "options": [
+        "1.6 × 10⁻¹⁹ J",
+        "1.6 × 10⁻¹⁵ J",
+        "1.6 × 10⁻¹⁶ J",
+        "1.6 × 10⁻¹⁴ J"
+      ],
+      "answer": 1,
+      "explanation": "K = qV = 1.6×10⁻¹⁹ × 10⁴ = 1.6 × 10⁻¹⁵ J। / K = 1.6×10⁻¹⁹ × 10⁴ = 1.6 × 10⁻¹⁵ J."
+    },
+    {
+      "id": "C12PHY-02-101",
+      "q": "दो समविभव पृष्ठों A (20 V) और B (30 V) के बीच लंबवत् दूरी 2 cm है। वैद्युत क्षेत्र का परिमाण होगा: / Two equipotential surfaces at 20 V and 30 V are 2 cm apart. Electric field magnitude is:",
+      "options": [
+        "500 V/m",
+        "200 V/m",
+        "50 V/m",
+        "5 V/m"
+      ],
+      "answer": 0,
+      "explanation": "E = ΔV/Δr = (30-20)/0.02 = 500 V/m। / E = 10 / 0.02 = 500 V/m."
+    },
+    {
+      "id": "C12PHY-02-102",
+      "q": "एक धनावेशित चालक से दूसरे धनावेशित चालक में आवेश किस दिशा में प्रवाहित होगा? / Between two positively charged conductors connected by a wire, charge flows from:",
+      "options": [
+        "उच्च विभव से निम्न विभव की ओर / Higher potential to lower potential",
+        "निम्न विभव से उच्च विभव की ओर / Lower potential to higher potential",
+        "बड़े आकार से छोटे आकार की ओर / Larger size to smaller size",
+        "अधिक आवेश से कम आवेश की ओर / Larger charge to smaller charge"
+      ],
+      "answer": 0,
+      "explanation": "आवेश प्रवाह की दिशा सदैव विभवान्तर पर निर्भर करती है, कुल आवेश की मात्रा पर नहीं। / Charge flow is governed by potential difference, not quantity of charge."
+    },
+    {
+      "id": "C12PHY-02-103",
+      "q": "पृथ्वी का वैद्युत विभव कितना माना जाता है? / The electric potential of the Earth is conventionally taken as:",
+      "options": [
+        "-100 V",
+        "अनंत / Infinite",
+        "शून्य (0 V) / Zero (0 V)",
+        "100 V"
+      ],
+      "answer": 2,
+      "explanation": "पृथ्वी को अनंत धारिता वाला संदर्भ चालक मानकर V = 0 लिया जाता है। / Earth is treated as zero-potential reference."
+    },
+    {
+      "id": "C12PHY-02-104",
+      "q": "किसी संधारित्र को आवेशित करते समय बैटरी द्वारा दी गई ऊर्जा का कितना भाग ऊष्मा के रूप में क्षय होता है? / What fraction of energy supplied by a battery in charging a capacitor is lost as heat?",
+      "options": [
+        "25%",
+        "50% (आधा) / 50% (half)",
+        "0%",
+        "100%"
+      ],
+      "answer": 1,
+      "explanation": "बैटरी द्वारा कार्य W = QV = CV², जबकि संधारित्र में संचित ऊर्जा U = ½CV² होती है। / Half is stored in the capacitor and half is dissipated as heat."
+    },
+    {
+      "id": "C12PHY-02-105",
+      "q": "वैद्युत द्विध्रुव के निरक्षीय तल पर एक आवेश q को बिंदु A से B तक ले जाने में किया गया कार्य होगा: / Work done in moving a charge q from A to B in the equatorial plane of an electric dipole is:",
+      "options": [
+        "qE",
+        "शून्य / Zero",
+        "2qp / r²",
+        "qp / r²"
+      ],
+      "answer": 1,
+      "explanation": "निरक्षीय तल पर प्रत्येक बिंदु पर V = 0 होता है, अतः यह एक समविभव तल है। / The equatorial plane is an equipotential surface with V = 0."
+    },
+    {
+      "id": "C12PHY-02-106",
+      "q": "1 μF, 2 μF और 3 μF धारिता के तीन संधारित्रों से न्यूनतम तुल्य धारिता प्राप्त करने के लिए उन्हें किस क्रम में जोड़ें? / To obtain minimum equivalent capacitance from 1 μF, 2 μF and 3 μF capacitors, connect them in:",
+      "options": [
+        "समानांतर क्रम में / Parallel",
+        "मिश्रित क्रम में / Mixed",
+        "श्रेणीक्रम में / Series",
+        "केवल दो को समानांतर में / Two in parallel"
+      ],
+      "answer": 2,
+      "explanation": "श्रेणीक्रम में तुल्य धारिता सबसे छोटे संधारित्र से भी कम (6/11 μF) होती है। / Series gives 6/11 μF, less than the smallest capacitor."
+    },
+    {
+      "id": "C12PHY-02-107",
+      "q": "1 μF, 2 μF और 3 μF से अधिकतम तुल्य धारिता कितनी प्राप्त हो सकती है? / What is the maximum equivalent capacitance obtainable from 1 μF, 2 μF and 3 μF?",
+      "options": [
+        "6 μF",
+        "1 μF",
+        "0.55 μF",
+        "3 μF"
+      ],
+      "answer": 0,
+      "explanation": "समानांतर क्रम में C_max = 1 + 2 + 3 = 6 μF। / Parallel gives 1 + 2 + 3 = 6 μF."
+    },
+    {
+      "id": "C12PHY-02-108",
+      "q": "दो समान प्लेटों वाले वायु संधारित्र की प्लेटों के बीच वैद्युत क्षेत्र E = 2 × 10⁴ V/m है और दूरी 2 mm है। प्लेटों के बीच विभवान्तर होगा: / Electric field between plates of a capacitor 2 mm apart is 2 × 10⁴ V/m. Potential difference is:",
+      "options": [
+        "20 V",
+        "40 V",
+        "400 V",
+        "10 V"
+      ],
+      "answer": 1,
+      "explanation": "V = Ed = (2×10⁴)(2×10⁻³) = 40 V। / V = Ed = 40 V."
+    },
+    {
+      "id": "C12PHY-02-109",
+      "q": "एक गोलाकार चालक की धारिता 1 μF होने के लिए उसकी त्रिज्या लगभग कितनी होनी चाहिए? / What must be the radius of a spherical conductor to have a capacitance of 1 μF?",
+      "options": [
+        "9 km",
+        "1 m",
+        "1 km",
+        "9 m"
+      ],
+      "answer": 0,
+      "explanation": "R = C/(4πε₀) = (10⁻⁶)×(9×10⁹) = 9000 m = 9 km। / R = 9 × 10³ m = 9 km."
+    },
+    {
+      "id": "C12PHY-02-110",
+      "q": "किसी संधारित्र की प्लेटों को K गुना मोटे और K परावैद्युतांक के परावैद्युत से भरने के बजाय प्लेटों की दूरी आधी करने पर ऊर्जा (समान आवेश पर): / At constant charge, if the separation between plates of a parallel plate capacitor is halved, the stored energy:",
+      "options": [
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "दोगुनी हो जाती है / Doubles",
+        "चार गुना हो जाती है / Becomes four times",
+        "आधी हो जाती है / Becomes half"
+      ],
+      "answer": 3,
+      "explanation": "C दोगुना हो जाता है और U = Q²/(2C) ⇒ U' = U/2। / C doubles, so U = Q²/(2C) halves."
+    },
+    {
+      "id": "C12PHY-02-111",
+      "q": "विद्युत द्विध्रुव आघूर्ण p वाले द्विध्रुव को एकसमान क्षेत्र E में स्थायी संतुलन से 180° घुमाने में किया गया कार्य है: / Work done to rotate a dipole from stable equilibrium by 180° in uniform field E is:",
+      "options": [
+        "2pE",
+        "-2pE",
+        "pE",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "W = U_f - U_i = (+pE) - (-pE) = 2pE। / W = pE - (-pE) = 2pE."
+    },
+    {
+      "id": "C12PHY-02-112",
+      "q": "किसी बिंदु पर वैद्युत विभव V(x) = 5x² + 10x है। x = 1 m पर वैद्युत क्षेत्र Eₓ होगा: / If V(x) = 5x² + 10x volts, then electric field Eₓ at x = 1 m is:",
+      "options": [
+        "-15 V/m",
+        "-20 V/m",
+        "+20 V/m",
+        "-10 V/m"
+      ],
+      "answer": 1,
+      "explanation": "Eₓ = -dV/dx = -(10x + 10); x = 1 पर Eₓ = -20 V/m। / Eₓ = -(10x+10) = -20 V/m at x=1."
+    },
+    {
+      "id": "C12PHY-02-113",
+      "q": "यदि V(x) = 4x² वोल्ट है, तो (1, 0, 2) पर वैद्युत क्षेत्र का परिमाण होगा: / If V(x) = 4x² volts, the magnitude of electric field at (1, 0, 2) is:",
+      "options": [
+        "8 V/m",
+        "4 V/m",
+        "2 V/m",
+        "16 V/m"
+      ],
+      "answer": 0,
+      "explanation": "E = -dV/dx = -8x; x = 1 पर परिमाण = 8 V/m। / At x = 1, |E| = 8 V/m."
+    },
+    {
+      "id": "C12PHY-02-114",
+      "q": "निम्न में से कौन-सा संबंध सही नहीं है? / Which of the following relations is NOT correct?",
+      "options": [
+        "1 eV = 1.6 × 10⁻¹⁹ J",
+        "1 F = 1 C / V",
+        "1 F = 1 V / C",
+        "1 V = 1 J / C"
+      ],
+      "answer": 2,
+      "explanation": "धारिता C = q/V होती है, इसलिए 1 F = 1 C/V (न कि V/C)। / 1 F = 1 C/V, not V/C."
+    },
+    {
+      "id": "C12PHY-02-115",
+      "q": "संधारित्र के अनावेशन (discharging) के समय उसकी संचित ऊर्जा किस रूप में परिवर्तित होती है? / During discharging of a capacitor, its stored energy converts into:",
+      "options": [
+        "ऊष्मा, प्रकाश या विद्युत चुम्बकीय ऊर्जा / Heat, light or electromagnetic energy",
+        "गुरुत्वाकर्षण ऊर्जा / Gravitational energy",
+        "नाभिकीय ऊर्जा / Nuclear energy",
+        "द्रव्यमान / Mass"
+      ],
+      "answer": 0,
+      "explanation": "परिपथ के प्रतिरोध में ऊर्जा I²Rt ऊष्मा या चिंगारी में बदल जाती है। / Energy dissipates as heat, spark, or radiation."
+    },
+    {
+      "id": "C12PHY-02-116",
+      "q": "एक आवेशित कण q को विभवान्तर V से त्वरित करने पर प्राप्त वेग v का सूत्र है: / Velocity gained by a particle of charge q and mass m accelerated from rest through potential difference V is:",
+      "options": [
+        "v = √(qV / 2m)",
+        "v = qV / m",
+        "v = √(2qV / m)",
+        "v = 2qV / m"
+      ],
+      "answer": 2,
+      "explanation": "½mv² = qV ⇒ v = √(2qV/m)। / From ½mv² = qV, v = √(2qV/m)."
+    },
+    {
+      "id": "C12PHY-02-117",
+      "q": "एक 2 μF संधारित्र पर 200 μC आवेश है। उसकी प्लेटों के बीच विभवान्तर होगा: / A 2 μF capacitor holds 200 μC charge. The potential difference across its plates is:",
+      "options": [
+        "200 V",
+        "400 V",
+        "100 V",
+        "50 V"
+      ],
+      "answer": 2,
+      "explanation": "V = q/C = 200/2 = 100 V। / V = 200 μC / 2 μF = 100 V."
+    },
+    {
+      "id": "C12PHY-02-118",
+      "q": "एक संधारित्र की धारिता 5 μF है। इसे 400 V तक आवेशित करने पर इस पर आवेश कितना होगा? / A 5 μF capacitor is charged to 400 V. The charge on it is:",
+      "options": [
+        "2 × 10⁻³ C",
+        "8 × 10⁻⁵ C",
+        "2 × 10⁻⁶ C",
+        "2 × 10⁻² C"
+      ],
+      "answer": 0,
+      "explanation": "q = CV = 5×10⁻⁶ × 400 = 2 × 10⁻³ C। / q = 2 mC = 2 × 10⁻³ C."
+    },
+    {
+      "id": "C12PHY-02-119",
+      "q": "निम्न में से कौन-सा उपकरण उच्च विभव और ऊर्जा संचय के लिए प्रयुक्त होता है? / Which device is used primarily to store electric charge and electrostatic energy?",
+      "options": [
+        "प्रतिरोधक / Resistor",
+        "अमीटर / Ammeter",
+        "वोल्टमीटर / Voltmeter",
+        "संधारित्र / Capacitor"
+      ],
+      "answer": 3,
+      "explanation": "संधारित्र आवेश और स्थिरवैद्युत ऊर्जा को संचित करने की युक्ति है। / A capacitor stores electric charge and energy."
+    },
+    {
+      "id": "C12PHY-02-120",
+      "q": "एक परावैद्युत प्लेट जिसकी धारिता बिना परावैद्युत के 10 pF है, को K = 6 के परावैद्युत से पूरा भरने पर नई धारिता होगी: / A capacitor of 10 pF with air is completely filled with a dielectric of K = 6. The new capacitance is:",
+      "options": [
+        "1.67 pF",
+        "36 pF",
+        "60 pF",
+        "10 pF"
+      ],
+      "answer": 2,
+      "explanation": "C' = KC = 6 × 10 = 60 pF। / C' = 60 pF."
+    },
+    {
+      "id": "C12PHY-02-121",
+      "q": "श्रेणीक्रम में जुड़े 2 μF और 2 μF के दो संधारित्रों के समानांतर 4 μF जोड़ा जाए तो तुल्य धारिता होगी: / Two 2 μF capacitors in series are connected in parallel with a 4 μF capacitor. Equivalent capacitance is:",
+      "options": [
+        "3 μF",
+        "5 μF",
+        "2 μF",
+        "8 μF"
+      ],
+      "answer": 1,
+      "explanation": "श्रेणीक्रम: 2/2 = 1 μF; समानांतर: 1 + 4 = 5 μF। / Series = 1 μF; parallel = 1 + 4 = 5 μF."
+    },
+    {
+      "id": "C12PHY-02-122",
+      "q": "दो 4 μF के संधारित्र समानांतर क्रम में जोड़कर 2 μF के साथ श्रेणीक्रम में जोड़ने पर तुल्य धारिता होगी: / Two 4 μF capacitors in parallel are placed in series with a 2 μF capacitor. Equivalent capacitance is:",
+      "options": [
+        "2 μF",
+        "1.6 μF",
+        "4 μF",
+        "10 μF"
+      ],
+      "answer": 1,
+      "explanation": "समानांतर: 4+4 = 8 μF; श्रेणीक्रम: (8×2)/(8+2) = 16/10 = 1.6 μF। / Parallel = 8 μF; series = 16/10 = 1.6 μF."
+    },
+    {
+      "id": "C12PHY-02-123",
+      "q": "यदि एक समानांतर प्लेट संधारित्र की प्लेटों को जोड़ दिया जाए (शॉर्ट-सर्किट), तो उसका विभवान्तर होगा: / If the two plates of a charged capacitor are connected by a conducting wire, the potential difference becomes:",
+      "options": [
+        "दोगुना / Double",
+        "आधा / Half",
+        "अनंत / Infinite",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "संपूर्ण आवेश प्रवाहित होकर उदासीन हो जाता है और V = 0 हो जाता है। / Plates reach the same potential so V = 0."
+    },
+    {
+      "id": "C12PHY-02-124",
+      "q": "किस उपकरण का उपयोग दो बिंदुओं के बीच वैद्युत विभवान्तर मापने के लिए किया जाता है? / Which instrument is used to measure electric potential difference between two points?",
+      "options": [
+        "अमीटर / Ammeter",
+        "धारामापी / Galvanometer",
+        "वोल्टमीटर / Voltmeter",
+        "विद्युतदर्शी / Electroscope"
+      ],
+      "answer": 2,
+      "explanation": "वोल्टमीटर को परिपथ में समानांतर क्रम में जोड़ा जाता है। / Voltmeter is connected in parallel to measure potential difference."
+    },
+    {
+      "id": "C12PHY-02-125",
+      "q": "विभव को किस अदिश क्षेत्र के ऋणात्मक प्रवणता के रूप में E⃗ को लिखा जाता है? / E⃗ is written as the negative gradient of which scalar field?",
+      "options": [
+        "वैद्युत फ्लक्स (Φ) / Electric flux (Φ)",
+        "वैद्युत विभव (V) / Electric potential (V)",
+        "ऊर्जा घनत्व (u) / Energy density (u)",
+        "धारिता (C) / Capacitance (C)"
+      ],
+      "answer": 1,
+      "explanation": "E⃗ = -∇V। / E⃗ = -∇V."
+    },
+    {
+      "id": "C12PHY-02-126",
+      "q": "एक एकसमान वैद्युत क्षेत्र E₀ में +q और -q आवेशों से बने द्विध्रुव पर कुल ऊर्जा की परास (range) होती है: / The potential energy of a dipole p in a uniform electric field E₀ ranges between:",
+      "options": [
+        "0 से 2pE₀",
+        "0 से pE₀",
+        "-pE₀ से +pE₀",
+        "-2pE₀ से 0"
+      ],
+      "answer": 2,
+      "explanation": "cosθ का मान -1 से +1 के बीच रहता है, अतः U ∈ [-pE₀, +pE₀]। / Since cosθ ∈ [-1, 1], U ∈ [-pE₀, +pE₀]."
+    },
+    {
+      "id": "C12PHY-02-127",
+      "q": "एक इलेक्ट्रॉन को 100 V विभवान्तर से त्वरित करने पर प्राप्त ऊर्जा जूल में लगभग होगी: / Kinetic energy of an electron accelerated through 100 V is:",
+      "options": [
+        "1.6 × 10⁻¹⁹ J",
+        "1.6 × 10⁻¹⁷ J",
+        "1.6 × 10⁻¹⁵ J",
+        "9.1 × 10⁻²⁹ J"
+      ],
+      "answer": 1,
+      "explanation": "K = 100 eV = 100 × 1.6×10⁻¹⁹ = 1.6 × 10⁻¹⁷ J। / K = 1.6 × 10⁻¹⁷ J."
+    },
+    {
+      "id": "C12PHY-02-128",
+      "q": "किसी संधारित्र की दोनों प्लेटों पर कुल नेट आवेश कितना होता है? / What is the net (total) charge on a charged capacitor as a whole?",
+      "options": [
+        "Q",
+        "2Q",
+        "शून्य / Zero",
+        "Q/2"
+      ],
+      "answer": 2,
+      "explanation": "एक प्लेट पर +Q और दूसरी प्लेट पर -Q होता है, अतः कुल आवेश = 0। / +Q on one plate and -Q on the other sum to zero."
+    },
+    {
+      "id": "C12PHY-02-129",
+      "q": "यदि एक संधारित्र की प्लेटों के बीच की दूरी बहुत कम (d → 0) कर दी जाए, तो क्षेत्र रेखाएँ: / In a parallel plate capacitor with very small separation d, electric field lines between the plates are:",
+      "options": [
+        "गोलीय / Spherical",
+        "वक्राकार अंदर की ओर / Curved inward",
+        "शून्य / Zero",
+        "एकसमान और समानांतर / Uniform and parallel"
+      ],
+      "answer": 3,
+      "explanation": "किनारे के प्रभाव (fringing) को नगण्य मानने पर भीतर का क्षेत्र एकसमान होता है। / Neglecting edge effects, the field inside is uniform."
+    },
+    {
+      "id": "C12PHY-02-130",
+      "q": "5 μC आवेश को 25 V विभवान्तर वाले दो बिंदुओं के बीच ले जाने में किया गया कार्य होगा: / Work done in moving a 5 μC charge across a potential difference of 25 V is:",
+      "options": [
+        "250 μJ",
+        "62 μJ",
+        "125 μJ",
+        "135 μJ"
+      ],
+      "answer": 2,
+      "explanation": "W = qV = 5 × 25 = 125 μJ। / W = 5 μC × 25 V = 125 μJ."
+    },
+    {
+      "id": "C12PHY-02-131",
+      "q": "3 μC आवेश को 120 V विभवान्तर से ले जाने में कार्य होगा: / Work done in moving 3 μC across 120 V is:",
+      "options": [
+        "370 μJ",
+        "180 μJ",
+        "720 μJ",
+        "360 μJ"
+      ],
+      "answer": 3,
+      "explanation": "W = qV = 3 × 120 = 360 μJ। / W = 3 μC × 120 V = 360 μJ."
+    },
+    {
+      "id": "C12PHY-02-132",
+      "q": "8 μC आवेश को 15 V विभवान्तर से ले जाने में कार्य होगा: / Work done in moving 8 μC across 15 V is:",
+      "options": [
+        "130 μJ",
+        "240 μJ",
+        "120 μJ",
+        "60 μJ"
+      ],
+      "answer": 2,
+      "explanation": "W = qV = 8 × 15 = 120 μJ। / W = 8 μC × 15 V = 120 μJ."
+    },
+    {
+      "id": "C12PHY-02-133",
+      "q": "4 μF के संधारित्र को 50 V तक आवेशित करने पर संचित ऊर्जा होगी: / Energy stored in a 4 μF capacitor charged to 50 V is:",
+      "options": [
+        "5.0 mJ",
+        "10.0 mJ",
+        "20.0 mJ",
+        "2.5 mJ"
+      ],
+      "answer": 0,
+      "explanation": "U = ½CV² = ½ × 4×10⁻⁶ × 50² = 5.0 mJ। / U = 5.0 mJ."
+    },
+    {
+      "id": "C12PHY-02-134",
+      "q": "20 μF के संधारित्र को 10 V तक आवेशित करने पर संचित ऊर्जा होगी: / Energy stored in a 20 μF capacitor charged to 10 V is:",
+      "options": [
+        "2.0 mJ",
+        "1.0 mJ",
+        "0.5 mJ",
+        "4.0 mJ"
+      ],
+      "answer": 1,
+      "explanation": "U = ½CV² = ½ × 20×10⁻⁶ × 10² = 1.0 mJ। / U = 1.0 mJ."
+    },
+    {
+      "id": "C12PHY-02-135",
+      "q": "8 μF के संधारित्र को 50 V तक आवेशित करने पर संचित ऊर्जा होगी: / Energy stored in a 8 μF capacitor charged to 50 V is:",
+      "options": [
+        "20.0 mJ",
+        "40.0 mJ",
+        "10.0 mJ",
+        "5.0 mJ"
+      ],
+      "answer": 2,
+      "explanation": "U = ½CV² = ½ × 8×10⁻⁶ × 50² = 10.0 mJ। / U = 10.0 mJ."
+    },
+    {
+      "id": "C12PHY-02-136",
+      "q": "50 μF के संधारित्र को 20 V तक आवेशित करने पर संचित ऊर्जा होगी: / Energy stored in a 50 μF capacitor charged to 20 V is:",
+      "options": [
+        "10.0 mJ",
+        "20.0 mJ",
+        "5.0 mJ",
+        "40.0 mJ"
+      ],
+      "answer": 0,
+      "explanation": "U = ½CV² = ½ × 50×10⁻⁶ × 20² = 10.0 mJ। / U = 10.0 mJ."
+    },
+    {
+      "id": "C12PHY-02-137",
+      "q": "2 μF के संधारित्र को 100 V तक आवेशित करने पर संचित ऊर्जा होगी: / Energy stored in a 2 μF capacitor charged to 100 V is:",
+      "options": [
+        "10.0 mJ",
+        "40.0 mJ",
+        "20.0 mJ",
+        "5.0 mJ"
+      ],
+      "answer": 0,
+      "explanation": "U = ½CV² = ½ × 2×10⁻⁶ × 100² = 10.0 mJ। / U = 10.0 mJ."
+    },
+    {
+      "id": "C12PHY-02-138",
+      "q": "16 μF के संधारित्र को 25 V तक आवेशित करने पर संचित ऊर्जा होगी: / Energy stored in a 16 μF capacitor charged to 25 V is:",
+      "options": [
+        "20.0 mJ",
+        "10.0 mJ",
+        "2.5 mJ",
+        "5.0 mJ"
+      ],
+      "answer": 3,
+      "explanation": "U = ½CV² = ½ × 16×10⁻⁶ × 25² = 5.0 mJ। / U = 5.0 mJ."
+    },
+    {
+      "id": "C12PHY-02-139",
+      "q": "बिंदु आवेश के कारण r दूरी पर विभव V और वैद्युत क्षेत्र E में संबंध है: / For a point charge, potential V and electric field E at distance r are related by:",
+      "options": [
+        "E = V × r",
+        "V = E × r",
+        "V = E × r²",
+        "V = E / r"
+      ],
+      "answer": 1,
+      "explanation": "V = kq/r और E = kq/r² से V = Er। / Since V = kq/r and E = kq/r², V = Er."
+    },
+    {
+      "id": "C12PHY-02-140",
+      "q": "एक +q आवेश R त्रिज्या के अचालक ठोस गोले के केंद्र पर है और उसकी सतह पर विभव V है। गोले के बाहर 2R दूरी पर विभव होगा: / A point charge +q produces potential V at distance R. At distance 2R, the potential is:",
+      "options": [
+        "V",
+        "V / 4",
+        "2V",
+        "V / 2"
+      ],
+      "answer": 3,
+      "explanation": "V ∝ 1/r, अतः दूरी दोगुनी होने पर विभव आधा हो जाता है। / Since V ∝ 1/r, doubling distance halves V."
+    },
+    {
+      "id": "C12PHY-02-141",
+      "q": "यदि एक बिंदु आवेश से 1 m दूरी पर विभव 9 V है, तो आवेश का परिमाण होगा: / If electric potential at 1 m from a point charge is 9 V, the charge magnitude is:",
+      "options": [
+        "1 μC",
+        "9 nC",
+        "1 nC",
+        "1 pC"
+      ],
+      "answer": 2,
+      "explanation": "q = Vr/k = (9×1)/(9×10⁹) = 10⁻⁹ C = 1 nC। / q = 10⁻⁹ C = 1 nC."
+    },
+    {
+      "id": "C12PHY-02-142",
+      "q": "दो बिंदु आवेश +10 μC और -2 μC दूरी 0.6 m पर स्थित हैं। उनके मध्य बिंदु पर विभव होगा: / Two charges +10 μC and -2 μC are 0.6 m apart. Potential at their midpoint (r = 0.3 m) is:",
+      "options": [
+        "1.2 × 10⁵ V",
+        "4.8 × 10⁵ V",
+        "3.6 × 10⁵ V",
+        "2.4 × 10⁵ V"
+      ],
+      "answer": 3,
+      "explanation": "V = k(q₁+q₂)/r = (9×10⁹ × 8×10⁻⁶)/0.3 = 2.4 × 10⁵ V। / V = 7.2×10⁴ / 0.3 = 2.4 × 10⁵ V."
+    },
+    {
+      "id": "C12PHY-02-143",
+      "q": "एक समानांतर प्लेट संधारित्र की धारिता C = 10 μF है। यदि इसे श्रेणीक्रम में दो समान संधारित्रों में बाँटा जाए (प्लेट दूरी आधी कर दी जाए), तो प्रत्येक भाग की धारिता होगी: / If the distance between plates of a 10 μF capacitor is halved, its new capacitance is:",
+      "options": [
+        "5 μF",
+        "40 μF",
+        "20 μF",
+        "10 μF"
+      ],
+      "answer": 2,
+      "explanation": "C ∝ 1/d; दूरी आधी करने पर धारिता दोगुनी = 20 μF हो जाती है। / Halving d doubles C to 20 μF."
+    },
+    {
+      "id": "C12PHY-02-144",
+      "q": "परावैद्युत पदार्थ को बाह्य क्षेत्र में रखने पर क्या प्रेरित होता है? / What is induced when a dielectric is placed in an external electric field?",
+      "options": [
+        "नाभिकीय विखंडन / Nuclear fission",
+        "मुक्त विद्युत धारा / Free electric current",
+        "द्विध्रुव आघूर्ण (वैद्युत ध्रुवण) / Dipole moment (electric polarisation)",
+        "चुम्बकीय ध्रुव / Magnetic poles"
+      ],
+      "answer": 2,
+      "explanation": "बाह्य क्षेत्र से अणुओं के धनात्मक व ऋणात्मक आवेश केंद्र विस्थापित होकर ध्रुवण उत्पन्न करते हैं। / Positive and negative charge centres shift, inducing polarisation."
+    },
+    {
+      "id": "C12PHY-02-145",
+      "q": "निम्न में से कौन-सा संधारित्र अधिक धारिता प्रदान करने के लिए प्रयुक्त होता है (पतले परावैद्युत सहित)? / Which type of capacitor uses a dielectric between two parallel metal plates?",
+      "options": [
+        "समानांतर प्लेट संधारित्र / Parallel plate capacitor",
+        "विलगित गोला / Isolated sphere",
+        "प्रतिरोध बॉक्स / Resistance box",
+        "सीधा तार / Straight wire"
+      ],
+      "answer": 0,
+      "explanation": "समानांतर प्लेट संधारित्र में कम स्थान में अधिक धारिता प्राप्त की जाती है। / Parallel plate capacitors provide practical, high capacitance."
+    },
+    {
+      "id": "C12PHY-02-146",
+      "q": "आवेश q और धारिता C के पदों में ऊर्जा का सूत्र है: / Energy stored in terms of charge q and capacitance C is:",
+      "options": [
+        "q² / (2C)",
+        "q / (2C)",
+        "q²C / 2",
+        "qC² / 2"
+      ],
+      "answer": 0,
+      "explanation": "V = q/C रखने पर U = ½CV² = q²/(2C)। / U = q²/(2C)."
+    },
+    {
+      "id": "C12PHY-02-147",
+      "q": "100 μF के एक संधारित्र में 0.5 J ऊर्जा संचित है। संधारित्र पर आरोपित विभवान्तर होगा: / A 100 μF capacitor stores 0.5 J energy. The voltage across it is:",
+      "options": [
+        "50 V",
+        "100 V",
+        "10 V",
+        "200 V"
+      ],
+      "answer": 1,
+      "explanation": "V = √(2U/C) = √(1 / 10⁻⁴) = 100 V। / V = √(10⁴) = 100 V."
+    },
+    {
+      "id": "C12PHY-02-148",
+      "q": "एक आवेशित खोखले चालक गोले के अंदर से बाहर तक V-r ग्राफ कैसा होता है? / How does the V-r graph look for a uniformly charged spherical shell?",
+      "options": [
+        "r ≤ R के लिए नियत, r > R के लिए 1/r के अनुसार घटता है / Constant for r ≤ R, falls as 1/r for r > R",
+        "सभी r के लिए नियत / Constant for all r",
+        "r > R के लिए रेखीय बढ़ता है / Increases linearly for r > R",
+        "r < R के लिए शून्य / Zero for r < R"
+      ],
+      "answer": 0,
+      "explanation": "अंदर V = kq/R नियत और बाहर V = kq/r घटता है। / Constant inside and on surface, decaying as 1/r outside."
+    },
+    {
+      "id": "C12PHY-02-149",
+      "q": "किसी समानांतर प्लेट संधारित्र में प्लेटों के बीच क्षेत्रफल A = 1 m² और दूरी d = 8.85 mm हो तो धारिता लगभग कितनी होगी? / Capacitance of a parallel plate capacitor with A = 1 m² and d = 8.85 mm is approximately:",
+      "options": [
+        "10 nF",
+        "1 μF",
+        "1 pF",
+        "1 nF"
+      ],
+      "answer": 3,
+      "explanation": "C = ε₀A/d = (8.85×10⁻¹² × 1)/(8.85×10⁻³) = 10⁻⁹ F = 1 nF। / C = 10⁻⁹ F = 1 nF."
+    },
+    {
+      "id": "C12PHY-02-150",
+      "q": "एक +q आवेश को एक समबाहु त्रिभुज के एक कोने से दूसरे कोने तक ले जाने में (यदि तीसरे कोने पर +Q आवेश हो) किया गया कार्य होगा: / Charge +Q is at one vertex of an equilateral triangle. Work done in moving +q between the other two vertices is:",
+      "options": [
+        "2kqQ / a",
+        "kqQ / a",
+        "शून्य / Zero",
+        "-kqQ / a"
+      ],
+      "answer": 2,
+      "explanation": "दोनों अन्य कोने +Q से समान दूरी a पर होने से समान विभव पर हैं, अतः ΔV = 0 और W = 0। / Both vertices are equidistant from +Q, so ΔV = 0."
+    },
+    {
+      "id": "C12PHY-02-151",
+      "q": "स्थिरवैद्युत विभव का CGS (स्थिरवैद्युत) मात्रक क्या है? / What is the CGS electrostatic unit of electric potential?",
+      "options": [
+        "अर्ग / Erg",
+        "स्थैतवोल्ट / Statvolt",
+        "कूलॉम / Coulomb",
+        "डाइन / Dyne"
+      ],
+      "answer": 1,
+      "explanation": "1 statvolt ≈ 300 V। / 1 statvolt ≈ 300 V."
+    },
+    {
+      "id": "C12PHY-02-152",
+      "q": "वैद्युत द्विध्रुव आघूर्ण के कारण विभव की गणना में r >> 2a की शर्त क्यों ली जाती है? / Why is the condition r >> 2a used in short dipole potential formula?",
+      "options": [
+        "ताकि V = ∞ हो जाए / So that V = ∞",
+        "ताकि (r² - a²cos²θ) ≈ r² माना जा सके / So that r² - a²cos²θ ≈ r²",
+        "ताकि E = 0 हो जाए / So that E = 0",
+        "ताकि q = 0 हो जाए / So that q = 0"
+      ],
+      "answer": 1,
+      "explanation": "छोटे द्विध्रुव के लिए a/r अत्यंत छोटा होता है जिससे सरल सूत्र V = kp cosθ/r² मिलता है। / Neglecting a² compared to r² yields V = kp cosθ/r²."
+    },
+    {
+      "id": "C12PHY-02-153",
+      "q": "समान धारिता वाले दो संधारित्रों के श्रेणी और समानांतर तुल्य धारिताओं (C_s : C_p) का अनुपात होगा: / For two identical capacitors, the ratio of series to parallel equivalent capacitance (C_s : C_p) is:",
+      "options": [
+        "4 : 1",
+        "1 : 2",
+        "2 : 1",
+        "1 : 4"
+      ],
+      "answer": 3,
+      "explanation": "C_s = C/2 और C_p = 2C ⇒ C_s/C_p = 1/4। / C_s/C_p = (C/2)/(2C) = 1/4."
+    },
+    {
+      "id": "C12PHY-02-154",
+      "q": "एक आवेशित संधारित्र में ऊर्जा घनत्व वैद्युत क्षेत्र E के किस घात के समानुपाती होता है? / Energy density in an electric field is proportional to which power of E?",
+      "options": [
+        "E²",
+        "E³",
+        "E⁻¹",
+        "E"
+      ],
+      "answer": 0,
+      "explanation": "u = ½ε₀E², अतः u ∝ E²। / u = ½ε₀E², so u ∝ E²."
+    },
+    {
+      "id": "C12PHY-02-155",
+      "q": "किसी परावैद्युत की ध्रुवण क्षमता किस भौतिक राशि से व्यक्त की जाती है? / The polarisability response of a dielectric is characterised by:",
+      "options": [
+        "चालकता (σ) / Conductivity (σ)",
+        "प्रेरकत्व (L) / Inductance (L)",
+        "वैद्युत प्रवृत्ति (χₑ) / Electric susceptibility (χₑ)",
+        "प्रतिरोधकता (ρ) / Resistivity (ρ)"
+      ],
+      "answer": 2,
+      "explanation": "P⃗ = ε₀χₑE⃗ में χₑ ध्रुवण की माप है। / χₑ measures ease of polarization."
+    },
+    {
+      "id": "C12PHY-02-156",
+      "q": "एक इलेक्ट्रॉन को V विभवान्तर से त्वरित करने पर उसके द्वारा प्राप्त वेग और √V का संबंध है: / Speed v of an electron accelerated through potential difference V varies with V as:",
+      "options": [
+        "v ∝ V²",
+        "v ∝ V",
+        "v ∝ √V",
+        "v ∝ 1/√V"
+      ],
+      "answer": 2,
+      "explanation": "v = √(2eV/m) ⇒ v ∝ √V। / v ∝ √V."
+    },
+    {
+      "id": "C12PHY-02-157",
+      "q": "चालक की धारिता बढ़ाने का सबसे सरल तरीका क्या है? / The simplest way to increase capacitance of a conductor is:",
+      "options": [
+        "उसके पास एक भूसम्पर्कित चालक प्लेट रखना / Placing an earthed conducting plate near it",
+        "उसे गर्म करना / Heating it",
+        "उसे रगड़ना / Rubbing it",
+        "उसे चुम्बकित करना / Magnetising it"
+      ],
+      "answer": 0,
+      "explanation": "पास रखी भूसम्पर्कित प्लेट प्रेरण द्वारा विभव को कम करती है, जिससे C = q/V बढ़ जाता है। / Earthing a nearby plate lowers potential V, increasing C = q/V."
+    },
+    {
+      "id": "C12PHY-02-158",
+      "q": "3 μF के संधारित्र को 10 V से 20 V तक आवेशित करने में किया गया अतिरिक्त कार्य (ऊर्जा वृद्धि) होगा: / Extra work required to raise voltage of a 3 μF capacitor from 10 V to 20 V is:",
+      "options": [
+        "300 μJ",
+        "600 μJ",
+        "450 μJ",
+        "150 μJ"
+      ],
+      "answer": 2,
+      "explanation": "ΔU = ½C(V₂² - V₁²) = ½ × 3×10⁻⁶ × (400 - 100) = 450 μJ। / ΔU = 1.5 × 300 = 450 μJ."
+    },
+    {
+      "id": "C12PHY-02-159",
+      "q": "दो बिंदुओं P(10 V) और Q(-5 V) के बीच विभवान्तर (V_P - V_Q) होगा: / Potential difference V_P - V_Q between points at +10 V and -5 V is:",
+      "options": [
+        "5 V",
+        "-15 V",
+        "-5 V",
+        "15 V"
+      ],
+      "answer": 3,
+      "explanation": "V_P - V_Q = 10 - (-5) = 15 V। / 10 - (-5) = 15 V."
+    },
+    {
+      "id": "C12PHY-02-160",
+      "q": "एक +2 C आवेश को Q(-5 V) से P(+10 V) तक ले जाने में किया गया कार्य होगा: / Work done in moving +2 C from -5 V to +10 V is:",
+      "options": [
+        "15 J",
+        "30 J",
+        "10 J",
+        "-30 J"
+      ],
+      "answer": 1,
+      "explanation": "W = q(V_P - V_Q) = 2 × 15 = 30 J। / W = 2 × 15 = 30 J."
+    },
+    {
+      "id": "C12PHY-02-161",
+      "q": "एक इलेक्ट्रॉन (e = 1.6×10⁻¹⁹ C) को 1000 V विभवान्तर से त्वरित करने पर प्राप्त गतिज ऊर्जा होगी: / Kinetic energy of an electron accelerated through 1000 V is:",
+      "options": [
+        "100 eV",
+        "1 MeV",
+        "1 keV",
+        "10 eV"
+      ],
+      "answer": 2,
+      "explanation": "K = 1000 eV = 1 keV। / K = 1 keV."
+    },
+    {
+      "id": "C12PHY-02-162",
+      "q": "वैद्युत विभव किस अक्ष पर समान रहता है जब वैद्युत क्षेत्र E⃗ = E₀î हो? / For a uniform electric field E⃗ = E₀î, electric potential is constant on:",
+      "options": [
+        "केवल मूल बिंदु पर / Origin only",
+        "x-y तल पर / x-y plane",
+        "y-z तल के समानांतर समतलों पर / Planes parallel to the y-z plane",
+        "x-अक्ष पर / x-axis"
+      ],
+      "answer": 2,
+      "explanation": "समविभव पृष्ठ सदैव क्षेत्र (x-अक्ष) के लंबवत् अर्थात् y-z तल के समानांतर होते हैं। / Equipotential surfaces are perpendicular to x-axis (parallel to y-z plane)."
+    },
+    {
+      "id": "C12PHY-02-163",
+      "q": "एक वैद्युत द्विध्रुव का आवेश ±2 μC और दूरी 1 cm है। इसके अक्ष पर केंद्र से 1 m दूरी पर विभव लगभग होगा: / Dipole with charges ±2 μC separated by 1 cm: potential at 1 m on its axial line is:",
+      "options": [
+        "18 V",
+        "90 V",
+        "360 V",
+        "180 V"
+      ],
+      "answer": 3,
+      "explanation": "p = 2×10⁻⁶ × 10⁻² = 2×10⁻⁸ C m; V = kp/r² = (9×10⁹ × 2×10⁻⁸)/1 = 180 V। / V = 180 V."
+    },
+    {
+      "id": "C12PHY-02-164",
+      "q": "एक समानांतर प्लेट संधारित्र की प्लेटों के बीच वैद्युत क्षेत्र की तीव्रता (पृष्ठीय आवेश घनत्व σ) होती है: / Electric field between plates of a parallel plate capacitor with surface charge density σ is:",
+      "options": [
+        "σ / (2ε₀)",
+        "2σ / ε₀",
+        "σ / ε₀",
+        "शून्य / Zero"
+      ],
+      "answer": 2,
+      "explanation": "दोनों प्लेटों (+σ, -σ) का क्षेत्र बीच में जुड़कर σ/ε₀ होता है। / Fields add up between the plates to give σ/ε₀."
+    },
+    {
+      "id": "C12PHY-02-165",
+      "q": "पृष्ठीय आवेश घनत्व σ और परावैद्युतांक K वाले संधारित्र में प्लेटों के बीच क्षेत्र होता है: / Electric field inside a parallel plate capacitor filled with dielectric K is:",
+      "options": [
+        "σ / (2Kε₀)",
+        "σ / ε₀",
+        "Kσ / ε₀",
+        "σ / (Kε₀)"
+      ],
+      "answer": 3,
+      "explanation": "परावैद्युत के कारण क्षेत्र K गुना घट जाता है। / Dielectric reduces the field by factor K."
+    },
+    {
+      "id": "C12PHY-02-166",
+      "q": "एक गोलाकार संधारित्र जिसकी आंतरिक व बाहरी त्रिज्याएँ r₁ व r₂ हैं (बाहरी गोला भूसम्पर्कित), की धारिता होती है: / Capacitance of a spherical capacitor (inner radius r₁, earthed outer radius r₂) is:",
+      "options": [
+        "4πε₀ (r₁ + r₂)",
+        "4πε₀ (r₂ - r₁) / r₁r₂",
+        "4πε₀ r₁",
+        "4πε₀ r₁r₂ / (r₂ - r₁)"
+      ],
+      "answer": 3,
+      "explanation": "C = 4πε₀ r₁r₂/(r₂ - r₁)। / Standard formula for spherical capacitor."
+    },
+    {
+      "id": "C12PHY-02-167",
+      "q": "एक बेलनाकार संधारित्र की प्रति एकांक लंबाई धारिता होती है: / Capacitance per unit length of a coaxial cylindrical capacitor (radii r₁ < r₂) is:",
+      "options": [
+        "2πε₀ / ln(r₂ / r₁)",
+        "ε₀ ln(r₂ / r₁)",
+        "2πε₀ ln(r₂ / r₁)",
+        "4πε₀ / ln(r₂ / r₁)"
+      ],
+      "answer": 0,
+      "explanation": "C/L = 2πε₀ / ln(r₂/r₁)। / Standard formula for cylindrical capacitor."
+    }
+  ]
+}

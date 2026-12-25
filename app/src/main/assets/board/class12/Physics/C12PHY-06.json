@@ -1,0 +1,1855 @@
+{
+  "chapter": 6,
+  "chapterName": "विद्युत चुम्बकीय प्रेरण / Electromagnetic Induction",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-06-001",
+      "q": "चुम्बकीय फ्लक्स (Φ_B) का SI मात्रक क्या है? / What is the SI unit of magnetic flux (Φ_B)?",
+      "options": [
+        "हेनरी (H)",
+        "टेस्ला (T)",
+        "गॉस (G)",
+        "वेबर (Wb) / Weber (Wb)"
+      ],
+      "answer": 3,
+      "explanation": "Φ_B = B·A से मात्रक T·m² जिसे वेबर (Wb) कहते हैं। / SI unit of magnetic flux is weber (Wb) = T m²."
+    },
+    {
+      "id": "C12PHY-06-002",
+      "q": "चुम्बकीय फ्लक्स का विमीय सूत्र है: / The dimensional formula of magnetic flux is:",
+      "options": [
+        "[M L² T⁻² A⁻²]",
+        "[M L T⁻² A⁻¹]",
+        "[M T⁻² A⁻¹]",
+        "[M L² T⁻² A⁻¹]"
+      ],
+      "answer": 3,
+      "explanation": "[Φ] = [B][A] = [MT⁻²A⁻¹][L²] = [ML²T⁻²A⁻¹]। / [Φ] = [ML²T⁻²A⁻¹]."
+    },
+    {
+      "id": "C12PHY-06-003",
+      "q": "1 वेबर (Wb) कितने मैक्सवेल (Maxwell) के बराबर होता है? / 1 weber equals how many maxwells?",
+      "options": [
+        "10⁴ मैक्सवेल",
+        "10⁶ मैक्सवेल",
+        "10⁻⁸ मैक्सवेल",
+        "10⁸ मैक्सवेल / 10⁸ maxwell"
+      ],
+      "answer": 3,
+      "explanation": "मैक्सवेल CGS मात्रक है: 1 Wb = 10⁸ Mx। / 1 Wb = 10⁸ maxwells."
+    },
+    {
+      "id": "C12PHY-06-004",
+      "q": "चुम्बकीय फ्लक्स किस प्रकार की भौतिक राशि है? / Magnetic flux is which type of quantity?",
+      "options": [
+        "अदिश राशि / Scalar quantity",
+        "विमाहीन / Dimensionless",
+        "प्रदिश / Tensor",
+        "सदिश राशि / Vector quantity"
+      ],
+      "answer": 0,
+      "explanation": "Φ = B⃗·A⃗ दो सदिशों का अदिश गुणनफल है। / Dot product of two vectors is scalar."
+    },
+    {
+      "id": "C12PHY-06-005",
+      "q": "फैराडे के विद्युत चुम्बकीय प्रेरण के नियम के अनुसार प्रेरित विद्युत वाहक बल (ε) का सूत्र है: / According to Faraday's law of electromagnetic induction, induced EMF is:",
+      "options": [
+        "ε = -N dt / dΦ_B",
+        "ε = Φ_B / N",
+        "ε = N Φ_B t",
+        "ε = -N dΦ_B / dt"
+      ],
+      "answer": 3,
+      "explanation": "प्रेरित EMF फ्लक्स परिवर्तन की ऋणात्मक दर के बराबर होता है। / Equal to negative rate of change of magnetic flux linkage."
+    },
+    {
+      "id": "C12PHY-06-006",
+      "q": "लेंज का नियम (Lenz's law) किस संरक्षण नियम पर आधारित है? / Lenz's law is a consequence of the law of conservation of:",
+      "options": [
+        "संवेग / Momentum",
+        "द्रव्यमान / Mass",
+        "ऊर्जा / Energy",
+        "आवेश / Charge"
+      ],
+      "answer": 2,
+      "explanation": "प्रेरित धारा सदैव उस कारण का विरोध करती है जिससे वह उत्पन्न होती है, अतः यांत्रिक कार्य विद्युत ऊर्जा में बदलता है। / Opposing the change requires mechanical work, conserving energy."
+    },
+    {
+      "id": "C12PHY-06-007",
+      "q": "फैराडे के नियम में ऋणात्मक चिह्न किस नियम को व्यक्त करता है? / The negative sign in Faraday's law ε = -dΦ/dt represents:",
+      "options": [
+        "कूलॉम का नियम / Coulomb's law",
+        "किरचॉफ का नियम / Kirchhoff's law",
+        "ओम का नियम / Ohm's law",
+        "लेंज का नियम / Lenz's law"
+      ],
+      "answer": 3,
+      "explanation": "यह दर्शाता है कि प्रेरित EMF फ्लक्स परिवर्तन का विरोध करता है। / Sign indicates opposition to the flux change."
+    },
+    {
+      "id": "C12PHY-06-008",
+      "q": "किसी कुंडली से संबद्ध चुम्बकीय फ्लक्स को किन विधियों से बदला जा सकता है? / Magnetic flux linked with a coil can be changed by changing:",
+      "options": [
+        "केवल प्रतिरोध बदलकर / Only resistance",
+        "केवल पदार्थ बदलकर / Only material",
+        "B, A या कोण θ को बदलकर / Changing B, A, or orientation angle θ",
+        "केवल ताप बदलकर / Only temperature"
+      ],
+      "answer": 2,
+      "explanation": "Φ = BA cosθ; इन तीनों में से किसी को भी बदलने पर EMF प्रेरित होता है। / Any change in B, A, or θ induces EMF."
+    },
+    {
+      "id": "C12PHY-06-009",
+      "q": "प्रेरित धारा की दिशा ज्ञात करने वाला नियम है: / Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "options": [
+        "गॉस का नियम / Gauss's law",
+        "ओम का नियम / Ohm's law",
+        "फ्लेमिंग का बाएँ हाथ का नियम / Fleming's left-hand rule",
+        "फ्लेमिंग का दाएँ हाथ का नियम / Fleming's right-hand rule"
+      ],
+      "answer": 3,
+      "explanation": "अंगूठा गति v, तर्जनी B, तो मध्यमा प्रेरित धारा I बताती है। / Thumb: motion, forefinger: B, middle: induced current."
+    },
+    {
+      "id": "C12PHY-06-010",
+      "q": "एकसमान चुम्बकीय क्षेत्र B में वेग v से लंबवत् गतिशील लंबाई l की चालक छड़ में प्रेरित गतिक EMF (motional EMF) है: / Motional EMF induced across a rod of length l moving with velocity v perpendicular to field B is:",
+      "options": [
+        "ε = B v / l",
+        "ε = B l v",
+        "ε = B l / v",
+        "ε = ½ B l v"
+      ],
+      "answer": 1,
+      "explanation": "लॉरेंज बल से छड़ के सिरों के बीच विभवान्तर ε = Blv उत्पन्न होता है। / ε = Blv."
+    },
+    {
+      "id": "C12PHY-06-011",
+      "q": "यदि एक चालक छड़ B के समानांतर चले, तो उसमें प्रेरित EMF कितना होगा? / Induced EMF across a conductor moving parallel to a uniform magnetic field is:",
+      "options": [
+        "शून्य / Zero",
+        "2Blv",
+        "Blv/2",
+        "Blv"
+      ],
+      "answer": 0,
+      "explanation": "कोई फ्लक्स रेखा नहीं काटी जाती, अतः ε = Blv sin0° = 0। / No magnetic field lines are cut, so ε = 0."
+    },
+    {
+      "id": "C12PHY-06-012",
+      "q": "एकसमान चुम्बकीय क्षेत्र B में कोणीय वेग ω से घूमती लंबाई l की छड़ (एक सिरे के परितः) के सिरों पर प्रेरित EMF है: / EMF induced between ends of a rod of length l rotating with angular speed ω about one end in perpendicular field B is:",
+      "options": [
+        "ε = ½ B ω l",
+        "ε = B ω l",
+        "ε = ½ B ω l²",
+        "ε = B ω l²"
+      ],
+      "answer": 2,
+      "explanation": "क्षेत्रफल काटने की दर ½l²ω है, अतः ε = ½Bωl²। / Rate of sweeping area is ½ωl²."
+    },
+    {
+      "id": "C12PHY-06-013",
+      "q": "स्वप्रेरकत्व (self-inductance L) का SI मात्रक क्या है? / What is the SI unit of self-inductance (L)?",
+      "options": [
+        "फैरड (F)",
+        "टेस्ला (T)",
+        "वेबर (Wb)",
+        "हेनरी (H) / Henry (H)"
+      ],
+      "answer": 3,
+      "explanation": "L = Φ/I से मात्रक Wb/A या V·s/A जिसे हेनरी (H) कहते हैं। / SI unit of L is henry (H)."
+    },
+    {
+      "id": "C12PHY-06-014",
+      "q": "स्वप्रेरकत्व (L) का विमीय सूत्र है: / The dimensional formula of inductance (L) is:",
+      "options": [
+        "[M L² T⁻² A⁻²]",
+        "[M L T⁻² A⁻²]",
+        "[M L² T⁻² A⁻¹]",
+        "[M⁻¹ L⁻² T⁴ A²]"
+      ],
+      "answer": 0,
+      "explanation": "[L] = [Φ]/[I] = [ML²T⁻²A⁻¹]/[A] = [ML²T⁻²A⁻²]। / [L] = [ML²T⁻²A⁻²]."
+    },
+    {
+      "id": "C12PHY-06-015",
+      "q": "किसी कुंडली में प्रेरित विद्युत वाहक बल ε का स्वप्रेरकत्व L और धारा परिवर्तन दर (dI/dt) के साथ संबंध है: / Self-induced EMF in a coil of inductance L is:",
+      "options": [
+        "ε = -L dt / dI",
+        "ε = -L dI / dt",
+        "ε = -L I",
+        "ε = L d²I / dt²"
+      ],
+      "answer": 1,
+      "explanation": "Φ = LI ⇒ ε = -dΦ/dt = -L dI/dt। / ε = -L dI/dt."
+    },
+    {
+      "id": "C12PHY-06-016",
+      "q": "एक लंबी परिनालिका (लंबाई l, अनुप्रस्थ काट A, कुल फेरे N, निर्वात् क्रोड) के स्वप्रेरकत्व का सूत्र है: / Self-inductance of a long solenoid (length l, area A, turns N) is:",
+      "options": [
+        "L = μ₀ N² l / A",
+        "L = μ₀ N A / l",
+        "L = μ₀ N A l",
+        "L = μ₀ N² A / l"
+      ],
+      "answer": 3,
+      "explanation": "प्रति एकांक लंबाई फेरे n = N/l रखने पर L = μ₀n²Al। / L = μ₀N²A/l."
+    },
+    {
+      "id": "C12PHY-06-017",
+      "q": "यदि किसी परिनालिका में फेरों की संख्या दोगुनी कर दी जाए (बाकी सब नियत), तो उसका स्वप्रेरकत्व: / If the number of turns in a solenoid is doubled (length and area constant), its self-inductance becomes:",
+      "options": [
+        "दोगुना / Doubles",
+        "चार गुना / Four times",
+        "अपरिवर्तित / Unchanged",
+        "आधा / Halves"
+      ],
+      "answer": 1,
+      "explanation": "L ∝ N², अतः N दोगुना करने पर L चार गुना हो जाता है। / L ∝ N², so L quadruples."
+    },
+    {
+      "id": "C12PHY-06-018",
+      "q": "किसी परिनालिका के भीतर μᵣ आपेक्षिक चुम्बकशीलता वाली लोहे की क्रोड रखने पर स्वप्रेरकत्व: / Inserting a core of relative permeability μᵣ inside a solenoid multiplies its self-inductance by:",
+      "options": [
+        "μᵣ² गुना / μᵣ² times",
+        "कोई परिवर्तन नहीं / No change",
+        "μᵣ गुना / μᵣ times",
+        "1/μᵣ गुना / 1/μᵣ times"
+      ],
+      "answer": 2,
+      "explanation": "L = μᵣ μ₀ n² A l। / L increases by factor μᵣ."
+    },
+    {
+      "id": "C12PHY-06-019",
+      "q": "धारा I प्रवाहित होने वाले प्रेरक (inductance L) में संचित चुम्बकीय ऊर्जा का सूत्र है: / Magnetic energy stored in an inductor L carrying current I is:",
+      "options": [
+        "U = L I²",
+        "U = ½ L I²",
+        "U = L I",
+        "U = ½ L² I"
+      ],
+      "answer": 1,
+      "explanation": "U = ∫ L I dI = ½LI²। / U = ½LI²."
+    },
+    {
+      "id": "C12PHY-06-020",
+      "q": "चुम्बकीय क्षेत्र B में प्रति एकांक आयतन ऊर्जा घनत्व (magnetic energy density) का सूत्र है: / Magnetic energy density (energy per unit volume) in a magnetic field B in vacuum is:",
+      "options": [
+        "u_B = B² / (2μ₀)",
+        "u_B = B² / μ₀",
+        "u_B = B / (2μ₀)",
+        "u_B = ½ μ₀ B²"
+      ],
+      "answer": 0,
+      "explanation": "यह वैद्युत ऊर्जा घनत्व ½ε₀E² के समतुल्य है। / Analogous to ½ε₀E²."
+    },
+    {
+      "id": "C12PHY-06-021",
+      "q": "विद्युत जड़त्व (electrical inertia) किसे कहते हैं? / Which quantity is called the analogue of inertia (mass) in electric circuits?",
+      "options": [
+        "विभव (V) / Potential (V)",
+        "प्रतिरोध (R) / Resistance (R)",
+        "धारिता (C) / Capacitance (C)",
+        "स्वप्रेरकत्व (L) / Self-inductance (L)"
+      ],
+      "answer": 3,
+      "explanation": "यह परिपथ में धारा परिवर्तन का विरोध करता है। / Opposes any change in electric current."
+    },
+    {
+      "id": "C12PHY-06-022",
+      "q": "अन्योन्य प्रेरकत्व (mutual inductance M) का SI मात्रक है: / What is the SI unit of mutual inductance (M)?",
+      "options": [
+        "हेनरी (H) / Henry (H)",
+        "ओम (Ω)",
+        "वेबर (Wb)",
+        "टेस्ला (T)"
+      ],
+      "answer": 0,
+      "explanation": "M का मात्रक और विमाएँ L के समान हैं। / Same unit as self-inductance, henry (H)."
+    },
+    {
+      "id": "C12PHY-06-023",
+      "q": "दो समाक्षीय लंबी परिनालिकाओं (फेरों N₁, N₂, लंबाई l, क्षेत्रफल A) का अन्योन्य प्रेरकत्व है: / Mutual inductance of two coaxial long solenoids of length l and area A is:",
+      "options": [
+        "M = μ₀ N₁ N₂ l / A",
+        "M = μ₀ N₁ A / (N₂ l)",
+        "M = μ₀ N₁ N₂ A / l",
+        "M = μ₀ (N₁ + N₂) A / l"
+      ],
+      "answer": 2,
+      "explanation": "M = μ₀n₁n₂Al = μ₀N₁N₂A/l। / M = μ₀N₁N₂A/l."
+    },
+    {
+      "id": "C12PHY-06-024",
+      "q": "दो कुंडलियों के स्वप्रेरकत्व L₁ और L₂ हैं। यदि युग्मन गुणांक (coupling coefficient) k हो, तो अन्योन्य प्रेरकत्व M होगा: / Mutual inductance between two coils of inductances L₁, L₂ with coupling coefficient k is:",
+      "options": [
+        "M = k (L₁ + L₂)",
+        "M = k √(L₁ L₂)",
+        "M = √(L₁ L₂) / k",
+        "M = k L₁ L₂"
+      ],
+      "answer": 1,
+      "explanation": "पूर्ण युग्मन (k = 1) पर M_max = √(L₁L₂)। / Maximum M = √(L₁L₂) for k = 1."
+    },
+    {
+      "id": "C12PHY-06-025",
+      "q": "श्रेणीक्रम में जुड़ी दो असंबद्ध (non-coupled) कुंडलियों L₁ और L₂ का तुल्य प्रेरकत्व है: / Equivalent inductance of two uncoupled inductors L₁ and L₂ in series is:",
+      "options": [
+        "L₁L₂ / (L₁ + L₂)",
+        "L₁ + L₂",
+        "L₁ - L₂",
+        "√(L₁L₂)"
+      ],
+      "answer": 1,
+      "explanation": "श्रेणीक्रम में प्रेरकत्व सीधे जुड़ जाते हैं। / Inductances add in series."
+    },
+    {
+      "id": "C12PHY-06-026",
+      "q": "समानांतर क्रम में जुड़े दो असंबद्ध प्रेरकों L₁ और L₂ का तुल्य प्रेरकत्व है: / Equivalent inductance of two uncoupled inductors L₁ and L₂ in parallel is:",
+      "options": [
+        "1/L₁ + 1/L₂",
+        "L₁ + L₂",
+        "L₁L₂ / (L₁ + L₂)",
+        "√(L₁L₂)"
+      ],
+      "answer": 2,
+      "explanation": "1/L_eq = 1/L₁ + 1/L₂। / 1/L_eq = 1/L₁ + 1/L₂."
+    },
+    {
+      "id": "C12PHY-06-027",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] भँवर धाराएँ (Eddy currents) क्या होती हैं? / What are eddy currents?",
+      "options": [
+        "कुचालकों में धारा / Current in insulators",
+        "बदलते चुम्बकीय फ्लक्स के कारण ठोस धातु के भीतर उत्पन्न प्रेरित धाराएँ / Induced circulating currents in bulk conductors due to changing magnetic flux",
+        "केवल AC जनित्र की धारा / Current in AC generator only",
+        "बैटरी से बहने वाली धारा / Current from a battery"
+      ],
+      "answer": 1,
+      "explanation": "इन्हें फौकॉल्ट धाराएँ भी कहते हैं; इनके कारण ऊष्मा हानि होती है। / Also called Foucault currents. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-06-028",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] ट्रांसफार्मर और डायनेमो की क्रोड को पटलित (laminated) क्यों बनाया जाता है? / Why are transformer and dynamo cores laminated?",
+      "options": [
+        "भँवर धारा हानि (eddy current loss) कम करने के लिए / To reduce eddy current loss",
+        "प्रतिरोध घटाने के लिए / To lower resistance",
+        "वजन बढ़ाने के लिए / To increase weight",
+        "धारिता बढ़ाने के लिए / To increase capacitance"
+      ],
+      "answer": 0,
+      "explanation": "पटलन (lamination) से प्रतिरोध बढ़ता है जिससे भँवर धाराएँ और ऊष्मा क्षय कम होते हैं। / Thin insulated sheets increase resistance and suppress eddy currents. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-06-029",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] भँवर धाराओं का एक उपयोगी अनुप्रयोग है: / A useful application of eddy currents is:",
+      "options": [
+        "ओम का नियम / Ohm's law",
+        "प्रेरण भट्टी (Induction furnace) और चुम्बकीय ब्रेक / Induction furnace and magnetic brakes",
+        "बैटरी चार्ज करना / Battery charging",
+        "संधारित्र / Capacitor"
+      ],
+      "answer": 1,
+      "explanation": "धातुओं को पिघलाने और रेल के चुम्बकीय ब्रेकों में इनका उपयोग होता है। / Used in induction furnaces, magnetic braking, and galvanometer damping. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-06-030",
+      "q": "प्रत्यावर्ती धारा जनित्र (AC generator) किस सिद्धांत पर कार्य करता है? / On what principle does an AC generator work?",
+      "options": [
+        "कूलॉम नियम / Coulomb's law",
+        "प्रकाश विद्युत प्रभाव / Photoelectric effect",
+        "विद्युत चुम्बकीय प्रेरण / Electromagnetic induction",
+        "जूल तापन प्रभाव / Joule heating"
+      ],
+      "answer": 2,
+      "explanation": "कुंडली को चुम्बकीय क्षेत्र में घुमाने से फ्लक्स बदलता है और प्रत्यावर्ती EMF प्रेरित होता है। / Rotating coil in magnetic field changes flux."
+    },
+    {
+      "id": "C12PHY-06-031",
+      "q": "AC जनित्र में प्रेरित विद्युत वाहक बल का अधिकतम मान (ε₀) होता है: / Peak induced EMF in an AC generator (N turns, area A, field B, angular speed ω) is:",
+      "options": [
+        "ε₀ = N B A ω",
+        "ε₀ = ½ N B A ω",
+        "ε₀ = N B ω / A",
+        "ε₀ = N B A / ω"
+      ],
+      "answer": 0,
+      "explanation": "ε = NBAω sin(ωt) ⇒ ε₀ = NBAω। / Maximum value when sin(ωt) = 1."
+    },
+    {
+      "id": "C12PHY-06-032",
+      "q": "एक कुंडली से संबद्ध फ्लक्स Φ = 3t² + 4t + 9 Wb है। t = 2 s पर प्रेरित EMF का परिमाण होगा: / Flux linked with a coil is Φ = 3t² + 4t + 9 Wb. Induced EMF magnitude at t = 2 s is:",
+      "options": [
+        "16 V",
+        "20 V",
+        "29 V",
+        "12 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = dΦ/dt = 6t + 4; t = 2 पर 6(2) + 4 = 16 V। / |ε| = 6(2)+4 = 16 V."
+    },
+    {
+      "id": "C12PHY-06-033",
+      "q": "एक कुंडली का स्वप्रेरकत्व 2 H है। यदि धारा 0.2 s में 4 A से 10 A हो जाती है, तो औसत प्रेरित EMF का परिमाण होगा: / Self-inductance of a coil is 2 H. Current changes from 4 A to 10 A in 0.2 s. Average induced EMF magnitude is:",
+      "options": [
+        "12 V",
+        "120 V",
+        "60 V",
+        "30 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = L ΔI/Δt = 2 × (10-4)/0.2 = 2 × 30 = 60 V। / |ε| = 60 V."
+    },
+    {
+      "id": "C12PHY-06-034",
+      "q": "एक 4 H के प्रेरक में 5 A धारा प्रवाहित हो रही है। उसमें संचित चुम्बकीय ऊर्जा होगी: / Magnetic energy stored in a 4 H inductor carrying 5 A is:",
+      "options": [
+        "20 J",
+        "50 J",
+        "25 J",
+        "100 J"
+      ],
+      "answer": 1,
+      "explanation": "U = ½LI² = ½ × 4 × 25 = 50 J। / U = 50 J."
+    },
+    {
+      "id": "C12PHY-06-035",
+      "q": "एक कुंडली में धारा 0.5 s में 2 A से 0 A होती है जिससे पास की दूसरी कुंडली में 10 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M होगा: / Current changes from 2 A to 0 in 0.5 s in primary, inducing 10 V in secondary. Mutual inductance M is:",
+      "options": [
+        "5 H",
+        "2.5 H",
+        "1.25 H",
+        "10 H"
+      ],
+      "answer": 1,
+      "explanation": "M = |ε| / (ΔI/Δt) = 10 / (2/0.5) = 10/4 = 2.5 H। / M = 2.5 H."
+    },
+    {
+      "id": "C12PHY-06-036",
+      "q": "किसी परिपथ में 0.5 m लंबाई की छड़ 0.4 T क्षेत्र के लंबवत् 5 m/s वेग से चल रही है। प्रेरित EMF होगा: / A 0.5 m rod moves at 5 m/s perpendicular to a 0.4 T magnetic field. Induced EMF is:",
+      "options": [
+        "2.0 V",
+        "0.5 V",
+        "0.1 V",
+        "1.0 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = Blv = 0.4 × 0.5 × 5 = 1.0 V। / ε = 1.0 V."
+    },
+    {
+      "id": "C12PHY-06-037",
+      "q": "प्रेरित आवेश (induced charge Δq) का मान फ्लक्स परिवर्तन ΔΦ और परिपथ के प्रतिरोध R के पदों में होता है: / Induced charge flowing in a closed coil of resistance R and N turns due to flux change ΔΦ is:",
+      "options": [
+        "Δq = N ΔΦ R",
+        "Δq = R / (N ΔΦ)",
+        "Δq = ΔΦ / (N R)",
+        "Δq = N ΔΦ / R"
+      ],
+      "answer": 3,
+      "explanation": "Δq = I Δt = (ε/R)Δt = NΔΦ/R, जो समय Δt पर निर्भर नहीं करता। / Independent of time taken for the change."
+    },
+    {
+      "id": "C12PHY-06-038",
+      "q": "प्रेरित आवेश किस पर निर्भर नहीं करता? / Induced charge due to a given change in magnetic flux does NOT depend on:",
+      "options": [
+        "प्रतिरोध पर / Resistance of coil",
+        "फेरों की संख्या पर / Number of turns",
+        "फ्लक्स परिवर्तन के परिमाण पर / Magnitude of flux change",
+        "फ्लक्स परिवर्तन में लगे समय पर / Time taken for the flux change"
+      ],
+      "answer": 3,
+      "explanation": "Δq = NΔΦ/R समय से स्वतंत्र है। / Independent of rate of change."
+    },
+    {
+      "id": "C12PHY-06-039",
+      "q": "जब एक चुम्बक का उत्तरी ध्रुव किसी बंद कुंडली की ओर लाया जाता है, तो कुंडली का सामने वाला तल किस ध्रुव की भाँति व्यवहार करता है? / When the N-pole of a magnet is pushed toward a closed coil, the nearer face of the coil acts as:",
+      "options": [
+        "उत्तरी ध्रुव (N-pole)",
+        "ऋणावेश / Negative charge",
+        "उदासीन / Neutral",
+        "दक्षिणी ध्रुव (S-pole)"
+      ],
+      "answer": 0,
+      "explanation": "लेंज नियम से यह गति का विरोध करता है (प्रतिकर्षण)। / Repels the approaching N-pole."
+    },
+    {
+      "id": "C12PHY-06-040",
+      "q": "जब एक चुम्बक का उत्तरी ध्रुव कुंडली से दूर ले जाया जाता है, तो सामने वाला तल कौन-सा ध्रुव बनता है? / When the N-pole of a magnet is pulled away from a coil, the nearer face acts as:",
+      "options": [
+        "दक्षिणी ध्रुव (S-pole)",
+        "उत्तरी ध्रुव (N-pole)",
+        "धनावेश / Positive charge",
+        "उदासीन / Neutral"
+      ],
+      "answer": 0,
+      "explanation": "आकर्षण द्वारा दूर जाने का विरोध करने हेतु S-ध्रुव बनता है। / Attracts the receding N-pole."
+    },
+    {
+      "id": "C12PHY-06-041",
+      "q": "एक छड़ चुम्बक एक ऊर्ध्वाधर ताँबे की बंद वलय में से गिरता है। इसका त्वरण a गुरुत्वीय त्वरण g की तुलना में होगा: / A bar magnet falls through a closed horizontal copper ring. Its acceleration a is:",
+      "options": [
+        "a < g",
+        "a = g",
+        "a = 0",
+        "a > g"
+      ],
+      "answer": 0,
+      "explanation": "प्रेरित धारा गिरते चुम्बक का विरोध करती है (लेंज नियम)। / Lenz's law opposes the motion, so a < g."
+    },
+    {
+      "id": "C12PHY-06-042",
+      "q": "यदि उपर्युक्त ताँबे की वलय में एक छोटा कट (दरार) हो, तो चुम्बक का त्वरण होगा: / If the copper ring above has a cut (open circuit), the acceleration of the falling magnet is:",
+      "options": [
+        "a = g",
+        "a < g",
+        "0",
+        "a > g"
+      ],
+      "answer": 0,
+      "explanation": "खुले परिपथ में प्रेरित धारा नहीं बह सकती, अतः कोई विरोधी बल नहीं लगता। / No induced current flows in an open ring."
+    },
+    {
+      "id": "C12PHY-06-043",
+      "q": "एक हवाई जहाज के पंखों के बीच की दूरी 40 m है। वह 360 km/h (100 m/s) से उड़ रहा है और पृथ्वी के चुम्बकीय क्षेत्र का ऊर्ध्वाधर घटक 5 × 10⁻⁵ T है। पंखों के सिरों पर प्रेरित EMF होगा: / An aircraft of wingspan 40 m flies horizontally at 100 m/s where B_V = 5 × 10⁻⁵ T. Induced EMF across wings is:",
+      "options": [
+        "2.0 V",
+        "0.02 V",
+        "1.0 V",
+        "0.2 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = B_V l v = (5×10⁻⁵)(40)(100) = 0.2 V। / ε = 0.2 V."
+    },
+    {
+      "id": "C12PHY-06-044",
+      "q": "1 H·A² किस भौतिक राशि का मात्रक है? / What physical quantity has the unit H·A²?",
+      "options": [
+        "फ्लक्स (वेबर) / Flux (weber)",
+        "विभवान्तर (वोल्ट) / Voltage (volt)",
+        "शक्ति (वाट) / Power (watt)",
+        "ऊर्जा (जूल) / Energy (joule)"
+      ],
+      "answer": 3,
+      "explanation": "U = ½LI² से H·A² ऊर्जा (जूल) का मात्रक है। / U = ½LI² has unit joule."
+    },
+    {
+      "id": "C12PHY-06-045",
+      "q": "L/R (प्रेरकत्व बटे प्रतिरोध) का विमीय सूत्र और मात्रक किस राशि के समान है? / L/R (time constant) has the same unit and dimensions as:",
+      "options": [
+        "आवृत्ति / Frequency",
+        "समय (सेकंड) / Time (second)",
+        "ऊर्जा / Energy",
+        "धारा / Current"
+      ],
+      "answer": 1,
+      "explanation": "L/R LR-परिपथ का कालांक (time constant) है। / Time constant τ = L/R is in seconds."
+    },
+    {
+      "id": "C12PHY-06-046",
+      "q": "1 सेकंड में फ्लक्स परिवर्तन की दर 1 Wb/s हो, तो प्रेरित EMF का परिमाण होगा: / Rate of change of flux of 1 Wb/s in a single-turn coil induces an EMF of:",
+      "options": [
+        "1 A",
+        "1 T",
+        "1 V",
+        "1 H"
+      ],
+      "answer": 2,
+      "explanation": "1 V = 1 Wb/s। / 1 V = 1 Wb/s."
+    },
+    {
+      "id": "C12PHY-06-047",
+      "q": "प्रेरकत्व L का मान निर्भर करता है: / Self-inductance of a coil depends on:",
+      "options": [
+        "बैटरी की वोल्टता पर / Battery voltage",
+        "समय पर / Time",
+        "कुंडली की ज्यामिति, फेरों की संख्या और क्रोड के माध्यम पर / Geometry, number of turns, and core material",
+        "धारा के मान पर / Magnitude of current"
+      ],
+      "answer": 2,
+      "explanation": "L = μ₀μᵣN²A/l। / Independent of current."
+    },
+    {
+      "id": "C12PHY-06-048",
+      "q": "किसी कुंडली के अंदर धारा समान वेग (नियत दर dI/dt = 0) से बह रही हो, तो स्वप्रेरित EMF होगा: / If a steady (constant) current flows through an inductor, the self-induced EMF is:",
+      "options": [
+        "अनंत / Infinite",
+        "½LI²",
+        "LI",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "नियत धारा के लिए dI/dt = 0 ⇒ ε = 0। / Zero EMF for constant current."
+    },
+    {
+      "id": "C12PHY-06-049",
+      "q": "प्रतिरोध बॉक्स के भीतर तारों को दोहरा मोड़कर (doubled back) क्यों लपेटा जाता है? / Why are resistance coils in a resistance box wound doubled back on themselves?",
+      "options": [
+        "स्वप्रेरण प्रभाव को समाप्त करने के लिए / To nullify self-induction effects",
+        "धारा बढ़ाने के लिए / To increase current",
+        "प्रतिरोध बढ़ाने के लिए / To increase resistance",
+        "ऊष्मा बचाने के लिए / To save heat"
+      ],
+      "answer": 0,
+      "explanation": "विपरीत दिशा की धाराएँ चुम्बकीय फ्लक्स को निरस्त कर देती हैं। / Cancels magnetic fields, making them non-inductive."
+    },
+    {
+      "id": "C12PHY-06-050",
+      "q": "एक बंद लूप जिसका क्षेत्रफल 0.1 m² है, 0.5 T के क्षेत्र के लंबवत् है। इससे गुजरने वाला चुम्बकीय फ्लक्स होगा: / Magnetic flux through a 0.1 m² loop perpendicular to a 0.5 T field is:",
+      "options": [
+        "0.5 Wb",
+        "0.005 Wb",
+        "5 Wb",
+        "0.05 Wb"
+      ],
+      "answer": 3,
+      "explanation": "Φ = BA cos0° = 0.5 × 0.1 = 0.05 Wb। / Φ = 0.05 Wb."
+    },
+    {
+      "id": "C12PHY-06-051",
+      "q": "कथन (A): लेंज का नियम ऊर्जा संरक्षण का परिणाम है। कारण (R): प्रेरित धारा फ्लक्स परिवर्तन का विरोध करती है जिससे यांत्रिक कार्य विद्युत ऊर्जा में बदलता है। / Assertion (A): Lenz's law follows from energy conservation. Reason (R): Induced current opposes the flux change, converting mechanical work into electrical energy.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "विरोध के विरुद्ध कार्य ही विद्युत ऊर्जा देता है। / Work done against opposition supplies electrical energy."
+    },
+    {
+      "id": "C12PHY-06-052",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] कथन (A): ट्रांसफार्मर की क्रोड को पटलित (laminated) किया जाता है। कारण (R): पटलित क्रोड में भँवर धारा हानि कम होती है। / Assertion (A): Transformer core is laminated. Reason (R): Lamination reduces eddy current loss.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "पतली अवरोधित पत्तियाँ भँवर धारा का मार्ग बाधित करती हैं। / Thin sheets reduce circulating eddy currents. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-06-053",
+      "q": "यदि एक कुंडली का तल चुम्बकीय क्षेत्र के समानांतर (θ = 90°) हो, तो उससे संबद्ध चुम्बकीय फ्लक्स होगा: / Magnetic flux through a coil whose plane is parallel to B is:",
+      "options": [
+        "BA",
+        "BA/2",
+        "2BA",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "अभिलंब और B के बीच 90° कोण होने से cos90° = 0। / Normal is perpendicular to B."
+    },
+    {
+      "id": "C12PHY-06-054",
+      "q": "फैराडे के प्रयोग में यदि चुम्बक और कुंडली दोनों समान वेग से एक ही दिशा में चलें, तो प्रेरित EMF होगा: / If a magnet and a coil move with the same velocity in the same direction, induced EMF is:",
+      "options": [
+        "शून्य / Zero",
+        "दोगुना / Double",
+        "आधा / Half",
+        "अधिकतम / Maximum"
+      ],
+      "answer": 0,
+      "explanation": "सापेक्ष गति शून्य होने से फ्लक्स में परिवर्तन नहीं होता। / Zero relative motion means zero flux change."
+    },
+    {
+      "id": "C12PHY-06-055",
+      "q": "एक AC जनित्र किस ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है? / An AC generator converts:",
+      "options": [
+        "रासायनिक ऊर्जा को विद्युत ऊर्जा में / Chemical to electrical",
+        "विद्युत ऊर्जा को यांत्रिक ऊर्जा में / Electrical to mechanical",
+        "ऊष्मीय ऊर्जा को प्रकाश में / Heat to light",
+        "यांत्रिक ऊर्जा को विद्युत ऊर्जा में / Mechanical energy to electrical energy"
+      ],
+      "answer": 3,
+      "explanation": "घूर्णन की यांत्रिक ऊर्जा विद्युत ऊर्जा बनती है। / Mechanical to electrical."
+    },
+    {
+      "id": "C12PHY-06-056",
+      "q": "प्रेरित EMF केवल तब उत्पन्न होता है जब: / Induced EMF is produced only when:",
+      "options": [
+        "कुंडली में प्रतिरोध शून्य हो / Resistance is zero",
+        "चुम्बकीय क्षेत्र प्रबल और स्थिर हो / Field is strong and static",
+        "कुंडली खुली हो / Coil is open",
+        "चुम्बकीय फ्लक्स समय के साथ बदले / Magnetic flux changes with time"
+      ],
+      "answer": 3,
+      "explanation": "ε = -dΦ/dt। / Requires changing magnetic flux."
+    },
+    {
+      "id": "C12PHY-06-057",
+      "q": "यदि किसी परिनालिका की लंबाई दोगुनी और फेरे दोगुने कर दिए जाएँ (समान क्षेत्रफल), तो स्वप्रेरकत्व: / If length and turns of a solenoid are both doubled (same area), L:",
+      "options": [
+        "दोगुना हो जाता है / Doubles",
+        "अपरिवर्तित रहता है / Remains unchanged",
+        "आधा हो जाता है / Halves",
+        "चार गुना हो जाता है / Quadruples"
+      ],
+      "answer": 0,
+      "explanation": "L = μ₀N²A/l ⇒ (4/2)L = 2L। / L doubles."
+    },
+    {
+      "id": "C12PHY-06-058",
+      "q": "1 मिलीहेनरी (1 mH) बराबर होता है: / 1 millihenry equals:",
+      "options": [
+        "10⁻⁶ H",
+        "10⁻³ H",
+        "10⁻⁹ H",
+        "10³ H"
+      ],
+      "answer": 1,
+      "explanation": "मिली = 10⁻³। / 1 mH = 10⁻³ H."
+    },
+    {
+      "id": "C12PHY-06-059",
+      "q": "किसी परिपथ का कालांक τ = L/R किस स्थिति में बढ़ता है? / The time constant L/R of an LR circuit increases when:",
+      "options": [
+        "L बढ़ाया जाए या R घटाया जाए / L is increased or R is decreased",
+        "बैटरी बदली जाए / Battery changed",
+        "R बढ़ाया जाए / R increased",
+        "L घटाया जाए / L decreased"
+      ],
+      "answer": 0,
+      "explanation": "τ = L/R। / Increases with L, decreases with R."
+    },
+    {
+      "id": "C12PHY-06-060",
+      "q": "दो कुंडलियों के बीच अन्योन्य प्रेरकत्व किस पर निर्भर करता है? / Mutual inductance between two coils depends on:",
+      "options": [
+        "केवल समय पर / Time only",
+        "केवल धारा पर / Current only",
+        "केवल ताप पर / Temperature only",
+        "उनकी ज्यामिति, सापेक्ष स्थिति व माध्यम पर / Geometry, relative orientation/separation, and core medium"
+      ],
+      "answer": 3,
+      "explanation": "अन्योन्य प्रेरकत्व ज्यामितीय और माध्यम गुण है। / Purely geometric and medium property."
+    },
+    {
+      "id": "C12PHY-06-061",
+      "q": "एक परिपथ में 500 फेरों की कुंडली से गुजरने वाला फ्लक्स 0.1 s में 2 Wb से घटकर 0 हो जाता है। प्रेरित EMF होगा: / Flux through a 500-turn coil drops from 2 Wb to 0 in 0.1 s. Induced EMF magnitude is:",
+      "options": [
+        "1000 V",
+        "10000 V (10 kV)",
+        "100 V",
+        "500 V"
+      ],
+      "answer": 1,
+      "explanation": "ε = N ΔΦ/Δt = 500 × 2/0.1 = 10000 V। / ε = 10 kV."
+    },
+    {
+      "id": "C12PHY-06-062",
+      "q": "एक AC जनित्र की आवृत्ति f और कोणीय वेग ω में संबंध है: / Relation between angular speed ω and frequency f of an AC generator is:",
+      "options": [
+        "ω = f / (2π)",
+        "ω = πf",
+        "ω = 2f / π",
+        "ω = 2πf"
+      ],
+      "answer": 3,
+      "explanation": "एक चक्कर में कोण 2π रेडियन। / ω = 2πf."
+    },
+    {
+      "id": "C12PHY-06-063",
+      "q": "यदि AC जनित्र में कुंडली की घूर्णन चाल दोगुनी कर दी जाए, तो प्रेरित अधिकतम EMF: / Doubling the rotation speed of an AC generator coil makes its peak EMF:",
+      "options": [
+        "दोगुना / Double",
+        "अपरिवर्तित / Unchanged",
+        "चार गुना / Four times",
+        "आधा / Half"
+      ],
+      "answer": 0,
+      "explanation": "ε₀ = NBAω ⇒ ε₀ ∝ ω। / Peak EMF doubles."
+    },
+    {
+      "id": "C12PHY-06-064",
+      "q": "दो कुंडलियों का अन्योन्य प्रेरकत्व 0.5 H है। यदि प्राथमिक में धारा 10 A/s की दर से बदलती है, तो द्वितीयक में प्रेरित EMF होगा: / M = 0.5 H. If current changes at 10 A/s in primary, EMF induced in secondary is:",
+      "options": [
+        "5 V",
+        "2.5 V",
+        "0.05 V",
+        "20 V"
+      ],
+      "answer": 0,
+      "explanation": "ε = M dI/dt = 0.5 × 10 = 5 V। / ε = 5 V."
+    },
+    {
+      "id": "C12PHY-06-065",
+      "q": "चुम्बकीय ऊर्जा घनत्व u_B का मात्रक क्या है? / SI unit of magnetic energy density u_B is:",
+      "options": [
+        "J / m³",
+        "H / m",
+        "J / m²",
+        "Wb / m²"
+      ],
+      "answer": 0,
+      "explanation": "ऊर्जा प्रति एकांक आयतन = J/m³। / J/m³."
+    },
+    {
+      "id": "C12PHY-06-066",
+      "q": "एक कुंडली में 1 A की धारा से 0.5 Wb फ्लक्स संबद्ध है। इसका स्वप्रेरकत्व होगा: / If 1 A produces 0.5 Wb flux linkage in a coil, its self-inductance is:",
+      "options": [
+        "1 H",
+        "0.25 H",
+        "0.5 H",
+        "2 H"
+      ],
+      "answer": 2,
+      "explanation": "L = Φ/I = 0.5/1 = 0.5 H। / L = 0.5 H."
+    },
+    {
+      "id": "C12PHY-06-067",
+      "q": "यदि किसी चालक में धारा धीरे-धीरे बढ़ रही हो, तो स्वप्रेरित EMF की दिशा होगी: / When current in a coil is increasing, the self-induced EMF acts to:",
+      "options": [
+        "धारा के विपरीत दिशा में (वृद्धि का विरोध) / Oppose the increasing current",
+        "लंबवत् / Perpendicular",
+        "शून्य / Zero",
+        "धारा की दिशा में / Support the current"
+      ],
+      "answer": 0,
+      "explanation": "लेंज नियम के अनुसार। / Opposes the increase."
+    },
+    {
+      "id": "C12PHY-06-068",
+      "q": "यदि किसी प्रेरक में धारा घट रही हो, तो स्वप्रेरित EMF की दिशा होगी: / When current in a coil is decreasing, the self-induced EMF acts to:",
+      "options": [
+        "अपरिभाषित / Undefined",
+        "धारा के विपरीत / Oppose the current",
+        "धारा की दिशा में (गिरावट का विरोध) / Maintain (support) the current",
+        "शून्य / Zero"
+      ],
+      "answer": 2,
+      "explanation": "धारा को बनाए रखने का प्रयास करता है। / Opposes the decrease."
+    },
+    {
+      "id": "C12PHY-06-069",
+      "q": "दो कुंडलियाँ एक-दूसरे के लंबवत् रखी हैं। उनके बीच अन्योन्य प्रेरकत्व होगा: / Mutual inductance between two coils placed perpendicular to each other is approximately:",
+      "options": [
+        "शून्य / Zero",
+        "अधिकतम / Maximum",
+        "√(L₁L₂)",
+        "L₁ + L₂"
+      ],
+      "answer": 0,
+      "explanation": "एक का फ्लक्स दूसरी कुंडली से नहीं गुजरता (cos90°=0)। / Zero flux linkage."
+    },
+    {
+      "id": "C12PHY-06-070",
+      "q": "एक पहिये की धातु की तीलियाँ (spokes) संख्या n व लंबाई l एकसमान चुम्बकीय क्षेत्र B में ω से घूमती हैं। केंद्र और रिम के बीच प्रेरित EMF होगा: / Induced EMF between centre and rim of a spoked wheel (radius l, n spokes) rotating at ω in perpendicular field B is:",
+      "options": [
+        "½ n B ω l²",
+        "B ω l²",
+        "½ B ω l²",
+        "n B ω l²"
+      ],
+      "answer": 2,
+      "explanation": "सभी तीलियाँ समानांतर क्रम में जुड़ी होती हैं, अतः EMF तीलियों की संख्या n पर निर्भर नहीं करता। / All spokes are in parallel, independent of n."
+    },
+    {
+      "id": "C12PHY-06-071",
+      "q": "विद्युत चुम्बकीय प्रेरण की खोज किस वैज्ञानिक ने की थी? / Who discovered electromagnetic induction?",
+      "options": [
+        "कूलॉम / Coulomb",
+        "एम्पियर / Ampere",
+        "ओम / Ohm",
+        "माइकल फैराडे / Michael Faraday"
+      ],
+      "answer": 3,
+      "explanation": "1831 में माइकल फैराडे ने खोज की। / Discovered by Michael Faraday in 1831."
+    },
+    {
+      "id": "C12PHY-06-072",
+      "q": "एक वृत्ताकार कुंडली जिसकी त्रिज्या 0.1 m है, 0.2 T के क्षेत्र के लंबवत् है। यदि क्षेत्र 0.01 s में शून्य हो जाए, तो एक फेरे में प्रेरित EMF लगभग होगा: / A coil (radius 0.1 m) is perpendicular to 0.2 T. If B drops to 0 in 0.01 s, EMF induced per turn is:",
+      "options": [
+        "0.0628 V",
+        "6.28 V",
+        "0.2 V",
+        "0.628 V"
+      ],
+      "answer": 3,
+      "explanation": "A = π(0.01) ≈ 0.0314 m²; ε = 0.2×0.0314/0.01 ≈ 0.628 V। / ε ≈ 0.628 V."
+    },
+    {
+      "id": "C12PHY-06-073",
+      "q": "0.4 m लंबी चालक छड़ 0.2 T के लंबवत् चुम्बकीय क्षेत्र में 10 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.4 m rod moving at 10 m/s perpendicular to 0.2 T is:",
+      "options": [
+        "0.8 V",
+        "1.3 V",
+        "0.4 V",
+        "1.6 V"
+      ],
+      "answer": 0,
+      "explanation": "ε = Blv = 0.2×0.4×10 = 0.8 V। / ε = 0.8 V."
+    },
+    {
+      "id": "C12PHY-06-074",
+      "q": "0.5 m लंबी चालक छड़ 0.3 T के लंबवत् चुम्बकीय क्षेत्र में 4 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.5 m rod moving at 4 m/s perpendicular to 0.3 T is:",
+      "options": [
+        "1.2 V",
+        "1.1 V",
+        "0.6 V",
+        "0.3 V"
+      ],
+      "answer": 2,
+      "explanation": "ε = Blv = 0.3×0.5×4 = 0.6 V। / ε = 0.6 V."
+    },
+    {
+      "id": "C12PHY-06-075",
+      "q": "1.0 m लंबी चालक छड़ 0.4 T के लंबवत् चुम्बकीय क्षेत्र में 2 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 1.0 m rod moving at 2 m/s perpendicular to 0.4 T is:",
+      "options": [
+        "1.6 V",
+        "1.3 V",
+        "0.8 V",
+        "0.4 V"
+      ],
+      "answer": 2,
+      "explanation": "ε = Blv = 0.4×1.0×2 = 0.8 V। / ε = 0.8 V."
+    },
+    {
+      "id": "C12PHY-06-076",
+      "q": "0.6 m लंबी चालक छड़ 0.5 T के लंबवत् चुम्बकीय क्षेत्र में 5 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.6 m rod moving at 5 m/s perpendicular to 0.5 T is:",
+      "options": [
+        "0.75 V",
+        "2.0 V",
+        "3.0 V",
+        "1.5 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = Blv = 0.5×0.6×5 = 1.5 V। / ε = 1.5 V."
+    },
+    {
+      "id": "C12PHY-06-077",
+      "q": "0.8 m लंबी चालक छड़ 0.25 T के लंबवत् चुम्बकीय क्षेत्र में 10 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.8 m rod moving at 10 m/s perpendicular to 0.25 T is:",
+      "options": [
+        "4.0 V",
+        "2.5 V",
+        "1.0 V",
+        "2.0 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = Blv = 0.25×0.8×10 = 2.0 V। / ε = 2.0 V."
+    },
+    {
+      "id": "C12PHY-06-078",
+      "q": "1.2 m लंबी चालक छड़ 0.1 T के लंबवत् चुम्बकीय क्षेत्र में 5 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 1.2 m rod moving at 5 m/s perpendicular to 0.1 T is:",
+      "options": [
+        "0.6 V",
+        "1.2 V",
+        "1.1 V",
+        "0.3 V"
+      ],
+      "answer": 0,
+      "explanation": "ε = Blv = 0.1×1.2×5 = 0.6 V। / ε = 0.6 V."
+    },
+    {
+      "id": "C12PHY-06-079",
+      "q": "0.3 m लंबी चालक छड़ 0.4 T के लंबवत् चुम्बकीय क्षेत्र में 10 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.3 m rod moving at 10 m/s perpendicular to 0.4 T is:",
+      "options": [
+        "1.7 V",
+        "0.6 V",
+        "1.2 V",
+        "2.4 V"
+      ],
+      "answer": 2,
+      "explanation": "ε = Blv = 0.4×0.3×10 = 1.2 V। / ε = 1.2 V."
+    },
+    {
+      "id": "C12PHY-06-080",
+      "q": "2.0 m लंबी चालक छड़ 0.2 T के लंबवत् चुम्बकीय क्षेत्र में 3 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 2.0 m rod moving at 3 m/s perpendicular to 0.2 T is:",
+      "options": [
+        "1.7 V",
+        "2.4 V",
+        "1.2 V",
+        "0.6 V"
+      ],
+      "answer": 2,
+      "explanation": "ε = Blv = 0.2×2.0×3 = 1.2 V। / ε = 1.2 V."
+    },
+    {
+      "id": "C12PHY-06-081",
+      "q": "0.5 m लंबी चालक छड़ 0.25 T के लंबवत् चुम्बकीय क्षेत्र में 8 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.5 m rod moving at 8 m/s perpendicular to 0.25 T is:",
+      "options": [
+        "0.5 V",
+        "1.5 V",
+        "2.0 V",
+        "1.0 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = Blv = 0.25×0.5×8 = 1.0 V। / ε = 1.0 V."
+    },
+    {
+      "id": "C12PHY-06-082",
+      "q": "0.4 m लंबी चालक छड़ 0.6 T के लंबवत् चुम्बकीय क्षेत्र में 5 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.4 m rod moving at 5 m/s perpendicular to 0.6 T is:",
+      "options": [
+        "2.4 V",
+        "0.6 V",
+        "1.7 V",
+        "1.2 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = Blv = 0.6×0.4×5 = 1.2 V। / ε = 1.2 V."
+    },
+    {
+      "id": "C12PHY-06-083",
+      "q": "1.5 m लंबी चालक छड़ 0.2 T के लंबवत् चुम्बकीय क्षेत्र में 4 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 1.5 m rod moving at 4 m/s perpendicular to 0.2 T is:",
+      "options": [
+        "1.7 V",
+        "2.4 V",
+        "1.2 V",
+        "0.6 V"
+      ],
+      "answer": 2,
+      "explanation": "ε = Blv = 0.2×1.5×4 = 1.2 V। / ε = 1.2 V."
+    },
+    {
+      "id": "C12PHY-06-084",
+      "q": "0.25 m लंबी चालक छड़ 0.4 T के लंबवत् चुम्बकीय क्षेत्र में 8 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.25 m rod moving at 8 m/s perpendicular to 0.4 T is:",
+      "options": [
+        "1.6 V",
+        "1.3 V",
+        "0.4 V",
+        "0.8 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = Blv = 0.4×0.25×8 = 0.8 V। / ε = 0.8 V."
+    },
+    {
+      "id": "C12PHY-06-085",
+      "q": "1.0 m लंबी चालक छड़ 0.3 T के लंबवत् चुम्बकीय क्षेत्र में 6 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 1.0 m rod moving at 6 m/s perpendicular to 0.3 T is:",
+      "options": [
+        "1.8 V",
+        "0.9 V",
+        "2.3 V",
+        "3.6 V"
+      ],
+      "answer": 0,
+      "explanation": "ε = Blv = 0.3×1.0×6 = 1.8 V। / ε = 1.8 V."
+    },
+    {
+      "id": "C12PHY-06-086",
+      "q": "0.5 m लंबी चालक छड़ 0.2 T के लंबवत् चुम्बकीय क्षेत्र में 12 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.5 m rod moving at 12 m/s perpendicular to 0.2 T is:",
+      "options": [
+        "0.6 V",
+        "1.7 V",
+        "1.2 V",
+        "2.4 V"
+      ],
+      "answer": 2,
+      "explanation": "ε = Blv = 0.2×0.5×12 = 1.2 V। / ε = 1.2 V."
+    },
+    {
+      "id": "C12PHY-06-087",
+      "q": "0.8 m लंबी चालक छड़ 0.5 T के लंबवत् चुम्बकीय क्षेत्र में 5 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.8 m rod moving at 5 m/s perpendicular to 0.5 T is:",
+      "options": [
+        "1.0 V",
+        "4.0 V",
+        "2.0 V",
+        "2.5 V"
+      ],
+      "answer": 2,
+      "explanation": "ε = Blv = 0.5×0.8×5 = 2.0 V। / ε = 2.0 V."
+    },
+    {
+      "id": "C12PHY-06-088",
+      "q": "0.2 m लंबी चालक छड़ 0.3 T के लंबवत् चुम्बकीय क्षेत्र में 20 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.2 m rod moving at 20 m/s perpendicular to 0.3 T is:",
+      "options": [
+        "2.4 V",
+        "1.2 V",
+        "0.6 V",
+        "1.7 V"
+      ],
+      "answer": 1,
+      "explanation": "ε = Blv = 0.3×0.2×20 = 1.2 V। / ε = 1.2 V."
+    },
+    {
+      "id": "C12PHY-06-089",
+      "q": "0.6 m लंबी चालक छड़ 0.15 T के लंबवत् चुम्बकीय क्षेत्र में 10 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.6 m rod moving at 10 m/s perpendicular to 0.15 T is:",
+      "options": [
+        "1.4 V",
+        "0.9 V",
+        "0.45 V",
+        "1.8 V"
+      ],
+      "answer": 1,
+      "explanation": "ε = Blv = 0.15×0.6×10 = 0.9 V। / ε = 0.9 V."
+    },
+    {
+      "id": "C12PHY-06-090",
+      "q": "0.4 m लंबी चालक छड़ 0.2 T के लंबवत् चुम्बकीय क्षेत्र में 15 m/s वेग से चल रही है। प्रेरित EMF होगा: / Motional EMF across a 0.4 m rod moving at 15 m/s perpendicular to 0.2 T is:",
+      "options": [
+        "1.2 V",
+        "0.6 V",
+        "1.7 V",
+        "2.4 V"
+      ],
+      "answer": 0,
+      "explanation": "ε = Blv = 0.2×0.4×15 = 1.2 V। / ε = 1.2 V."
+    },
+    {
+      "id": "C12PHY-06-091",
+      "q": "2 H प्रेरकत्व वाली कुंडली में 3 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 2 H inductor carrying 3 A is:",
+      "options": [
+        "9.0 J",
+        "4.5 J",
+        "11.0 J",
+        "18.0 J"
+      ],
+      "answer": 0,
+      "explanation": "U = ½LI² = ½×2×3² = 9.0 J। / U = 9.0 J."
+    },
+    {
+      "id": "C12PHY-06-092",
+      "q": "4 H प्रेरकत्व वाली कुंडली में 2 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 4 H inductor carrying 2 A is:",
+      "options": [
+        "10.0 J",
+        "4.0 J",
+        "16.0 J",
+        "8.0 J"
+      ],
+      "answer": 3,
+      "explanation": "U = ½LI² = ½×4×2² = 8.0 J। / U = 8.0 J."
+    },
+    {
+      "id": "C12PHY-06-093",
+      "q": "0.5 H प्रेरकत्व वाली कुंडली में 4 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 0.5 H inductor carrying 4 A is:",
+      "options": [
+        "4.0 J",
+        "2.0 J",
+        "8.0 J",
+        "6.0 J"
+      ],
+      "answer": 0,
+      "explanation": "U = ½LI² = ½×0.5×4² = 4.0 J। / U = 4.0 J."
+    },
+    {
+      "id": "C12PHY-06-094",
+      "q": "3 H प्रेरकत्व वाली कुंडली में 2 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 3 H inductor carrying 2 A is:",
+      "options": [
+        "8.0 J",
+        "6.0 J",
+        "3.0 J",
+        "12.0 J"
+      ],
+      "answer": 1,
+      "explanation": "U = ½LI² = ½×3×2² = 6.0 J। / U = 6.0 J."
+    },
+    {
+      "id": "C12PHY-06-095",
+      "q": "5 H प्रेरकत्व वाली कुंडली में 2 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 5 H inductor carrying 2 A is:",
+      "options": [
+        "12.0 J",
+        "5.0 J",
+        "10.0 J",
+        "20.0 J"
+      ],
+      "answer": 2,
+      "explanation": "U = ½LI² = ½×5×2² = 10.0 J। / U = 10.0 J."
+    },
+    {
+      "id": "C12PHY-06-096",
+      "q": "0.2 H प्रेरकत्व वाली कुंडली में 5 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 0.2 H inductor carrying 5 A is:",
+      "options": [
+        "4.5 J",
+        "2.5 J",
+        "1.25 J",
+        "5.0 J"
+      ],
+      "answer": 1,
+      "explanation": "U = ½LI² = ½×0.2×5² = 2.5 J। / U = 2.5 J."
+    },
+    {
+      "id": "C12PHY-06-097",
+      "q": "0.4 H प्रेरकत्व वाली कुंडली में 5 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 0.4 H inductor carrying 5 A is:",
+      "options": [
+        "5.0 J",
+        "10.0 J",
+        "2.5 J",
+        "7.0 J"
+      ],
+      "answer": 0,
+      "explanation": "U = ½LI² = ½×0.4×5² = 5.0 J। / U = 5.0 J."
+    },
+    {
+      "id": "C12PHY-06-098",
+      "q": "1 H प्रेरकत्व वाली कुंडली में 4 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 1 H inductor carrying 4 A is:",
+      "options": [
+        "4.0 J",
+        "16.0 J",
+        "8.0 J",
+        "10.0 J"
+      ],
+      "answer": 2,
+      "explanation": "U = ½LI² = ½×1×4² = 8.0 J। / U = 8.0 J."
+    },
+    {
+      "id": "C12PHY-06-099",
+      "q": "2 H प्रेरकत्व वाली कुंडली में 5 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 2 H inductor carrying 5 A is:",
+      "options": [
+        "12.5 J",
+        "50.0 J",
+        "27.0 J",
+        "25.0 J"
+      ],
+      "answer": 3,
+      "explanation": "U = ½LI² = ½×2×5² = 25.0 J। / U = 25.0 J."
+    },
+    {
+      "id": "C12PHY-06-100",
+      "q": "6 H प्रेरकत्व वाली कुंडली में 2 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 6 H inductor carrying 2 A is:",
+      "options": [
+        "14.0 J",
+        "24.0 J",
+        "6.0 J",
+        "12.0 J"
+      ],
+      "answer": 3,
+      "explanation": "U = ½LI² = ½×6×2² = 12.0 J। / U = 12.0 J."
+    },
+    {
+      "id": "C12PHY-06-101",
+      "q": "0.1 H प्रेरकत्व वाली कुंडली में 10 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 0.1 H inductor carrying 10 A is:",
+      "options": [
+        "2.5 J",
+        "5.0 J",
+        "7.0 J",
+        "10.0 J"
+      ],
+      "answer": 1,
+      "explanation": "U = ½LI² = ½×0.1×10² = 5.0 J। / U = 5.0 J."
+    },
+    {
+      "id": "C12PHY-06-102",
+      "q": "1.5 H प्रेरकत्व वाली कुंडली में 2 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 1.5 H inductor carrying 2 A is:",
+      "options": [
+        "6.0 J",
+        "3.0 J",
+        "5.0 J",
+        "1.5 J"
+      ],
+      "answer": 1,
+      "explanation": "U = ½LI² = ½×1.5×2² = 3.0 J। / U = 3.0 J."
+    },
+    {
+      "id": "C12PHY-06-103",
+      "q": "2.5 H प्रेरकत्व वाली कुंडली में 2 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 2.5 H inductor carrying 2 A is:",
+      "options": [
+        "5.0 J",
+        "10.0 J",
+        "7.0 J",
+        "2.5 J"
+      ],
+      "answer": 0,
+      "explanation": "U = ½LI² = ½×2.5×2² = 5.0 J। / U = 5.0 J."
+    },
+    {
+      "id": "C12PHY-06-104",
+      "q": "8 H प्रेरकत्व वाली कुंडली में 1 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 8 H inductor carrying 1 A is:",
+      "options": [
+        "4.0 J",
+        "6.0 J",
+        "8.0 J",
+        "2.0 J"
+      ],
+      "answer": 0,
+      "explanation": "U = ½LI² = ½×8×1² = 4.0 J। / U = 4.0 J."
+    },
+    {
+      "id": "C12PHY-06-105",
+      "q": "0.8 H प्रेरकत्व वाली कुंडली में 5 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 0.8 H inductor carrying 5 A is:",
+      "options": [
+        "12.0 J",
+        "20.0 J",
+        "5.0 J",
+        "10.0 J"
+      ],
+      "answer": 3,
+      "explanation": "U = ½LI² = ½×0.8×5² = 10.0 J। / U = 10.0 J."
+    },
+    {
+      "id": "C12PHY-06-106",
+      "q": "3 H प्रेरकत्व वाली कुंडली में 4 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 3 H inductor carrying 4 A is:",
+      "options": [
+        "12.0 J",
+        "26.0 J",
+        "24.0 J",
+        "48.0 J"
+      ],
+      "answer": 2,
+      "explanation": "U = ½LI² = ½×3×4² = 24.0 J। / U = 24.0 J."
+    },
+    {
+      "id": "C12PHY-06-107",
+      "q": "4 H प्रेरकत्व वाली कुंडली में 3 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 4 H inductor carrying 3 A is:",
+      "options": [
+        "18.0 J",
+        "20.0 J",
+        "9.0 J",
+        "36.0 J"
+      ],
+      "answer": 0,
+      "explanation": "U = ½LI² = ½×4×3² = 18.0 J। / U = 18.0 J."
+    },
+    {
+      "id": "C12PHY-06-108",
+      "q": "10 H प्रेरकत्व वाली कुंडली में 1 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 10 H inductor carrying 1 A is:",
+      "options": [
+        "7.0 J",
+        "5.0 J",
+        "10.0 J",
+        "2.5 J"
+      ],
+      "answer": 1,
+      "explanation": "U = ½LI² = ½×10×1² = 5.0 J। / U = 5.0 J."
+    },
+    {
+      "id": "C12PHY-06-109",
+      "q": "0.5 H प्रेरकत्व वाली कुंडली में 6 A धारा प्रवाहित होने पर संचित चुम्बकीय ऊर्जा होगी: / Energy stored in a 0.5 H inductor carrying 6 A is:",
+      "options": [
+        "4.5 J",
+        "18.0 J",
+        "9.0 J",
+        "11.0 J"
+      ],
+      "answer": 2,
+      "explanation": "U = ½LI² = ½×0.5×6² = 9.0 J। / U = 9.0 J."
+    },
+    {
+      "id": "C12PHY-06-110",
+      "q": "2 H स्वप्रेरकत्व वाली कुंडली में धारा 0.5 s में 4 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 2 H coil changes by 4 A in 0.5 s. Magnitude of induced EMF is:",
+      "options": [
+        "21.0 V",
+        "8.0 V",
+        "32.0 V",
+        "16.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = L ΔI/Δt = 2×4/0.5 = 16.0 V। / |ε| = 16.0 V."
+    },
+    {
+      "id": "C12PHY-06-111",
+      "q": "1 H स्वप्रेरकत्व वाली कुंडली में धारा 0.2 s में 5 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 1 H coil changes by 5 A in 0.2 s. Magnitude of induced EMF is:",
+      "options": [
+        "30.0 V",
+        "50.0 V",
+        "25.0 V",
+        "12.5 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = L ΔI/Δt = 1×5/0.2 = 25.0 V। / |ε| = 25.0 V."
+    },
+    {
+      "id": "C12PHY-06-112",
+      "q": "0.5 H स्वप्रेरकत्व वाली कुंडली में धारा 0.3 s में 6 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 0.5 H coil changes by 6 A in 0.3 s. Magnitude of induced EMF is:",
+      "options": [
+        "15.0 V",
+        "10.0 V",
+        "5.0 V",
+        "20.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = L ΔI/Δt = 0.5×6/0.3 = 10.0 V। / |ε| = 10.0 V."
+    },
+    {
+      "id": "C12PHY-06-113",
+      "q": "4 H स्वप्रेरकत्व वाली कुंडली में धारा 0.4 s में 2 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 4 H coil changes by 2 A in 0.4 s. Magnitude of induced EMF is:",
+      "options": [
+        "25.0 V",
+        "20.0 V",
+        "10.0 V",
+        "40.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = L ΔI/Δt = 4×2/0.4 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-114",
+      "q": "3 H स्वप्रेरकत्व वाली कुंडली में धारा 0.5 s में 3 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 3 H coil changes by 3 A in 0.5 s. Magnitude of induced EMF is:",
+      "options": [
+        "18.0 V",
+        "36.0 V",
+        "9.0 V",
+        "23.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = L ΔI/Δt = 3×3/0.5 = 18.0 V। / |ε| = 18.0 V."
+    },
+    {
+      "id": "C12PHY-06-115",
+      "q": "0.2 H स्वप्रेरकत्व वाली कुंडली में धारा 0.1 s में 10 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 0.2 H coil changes by 10 A in 0.1 s. Magnitude of induced EMF is:",
+      "options": [
+        "25.0 V",
+        "10.0 V",
+        "40.0 V",
+        "20.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = L ΔI/Δt = 0.2×10/0.1 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-116",
+      "q": "1.5 H स्वप्रेरकत्व वाली कुंडली में धारा 0.2 s में 4 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 1.5 H coil changes by 4 A in 0.2 s. Magnitude of induced EMF is:",
+      "options": [
+        "15.0 V",
+        "35.0 V",
+        "30.0 V",
+        "60.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = L ΔI/Δt = 1.5×4/0.2 = 30.0 V। / |ε| = 30.0 V."
+    },
+    {
+      "id": "C12PHY-06-117",
+      "q": "2 H स्वप्रेरकत्व वाली कुंडली में धारा 0.5 s में 10 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 2 H coil changes by 10 A in 0.5 s. Magnitude of induced EMF is:",
+      "options": [
+        "80.0 V",
+        "45.0 V",
+        "40.0 V",
+        "20.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = L ΔI/Δt = 2×10/0.5 = 40.0 V। / |ε| = 40.0 V."
+    },
+    {
+      "id": "C12PHY-06-118",
+      "q": "0.4 H स्वप्रेरकत्व वाली कुंडली में धारा 0.2 s में 8 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 0.4 H coil changes by 8 A in 0.2 s. Magnitude of induced EMF is:",
+      "options": [
+        "8.0 V",
+        "32.0 V",
+        "16.0 V",
+        "21.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = L ΔI/Δt = 0.4×8/0.2 = 16.0 V। / |ε| = 16.0 V."
+    },
+    {
+      "id": "C12PHY-06-119",
+      "q": "5 H स्वप्रेरकत्व वाली कुंडली में धारा 0.5 s में 2 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 5 H coil changes by 2 A in 0.5 s. Magnitude of induced EMF is:",
+      "options": [
+        "40.0 V",
+        "25.0 V",
+        "10.0 V",
+        "20.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = L ΔI/Δt = 5×2/0.5 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-120",
+      "q": "0.1 H स्वप्रेरकत्व वाली कुंडली में धारा 0.05 s में 5 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 0.1 H coil changes by 5 A in 0.05 s. Magnitude of induced EMF is:",
+      "options": [
+        "20.0 V",
+        "15.0 V",
+        "10.0 V",
+        "5.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = L ΔI/Δt = 0.1×5/0.05 = 10.0 V। / |ε| = 10.0 V."
+    },
+    {
+      "id": "C12PHY-06-121",
+      "q": "3 H स्वप्रेरकत्व वाली कुंडली में धारा 0.2 s में 6 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 3 H coil changes by 6 A in 0.2 s. Magnitude of induced EMF is:",
+      "options": [
+        "90.0 V",
+        "45.0 V",
+        "95.0 V",
+        "180.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = L ΔI/Δt = 3×6/0.2 = 90.0 V। / |ε| = 90.0 V."
+    },
+    {
+      "id": "C12PHY-06-122",
+      "q": "2.5 H स्वप्रेरकत्व वाली कुंडली में धारा 0.5 s में 4 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 2.5 H coil changes by 4 A in 0.5 s. Magnitude of induced EMF is:",
+      "options": [
+        "10.0 V",
+        "20.0 V",
+        "40.0 V",
+        "25.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = L ΔI/Δt = 2.5×4/0.5 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-123",
+      "q": "1 H स्वप्रेरकत्व वाली कुंडली में धारा 0.4 s में 8 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 1 H coil changes by 8 A in 0.4 s. Magnitude of induced EMF is:",
+      "options": [
+        "20.0 V",
+        "10.0 V",
+        "25.0 V",
+        "40.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = L ΔI/Δt = 1×8/0.4 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-124",
+      "q": "0.5 H स्वप्रेरकत्व वाली कुंडली में धारा 0.1 s में 4 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 0.5 H coil changes by 4 A in 0.1 s. Magnitude of induced EMF is:",
+      "options": [
+        "25.0 V",
+        "40.0 V",
+        "20.0 V",
+        "10.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = L ΔI/Δt = 0.5×4/0.1 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-125",
+      "q": "6 H स्वप्रेरकत्व वाली कुंडली में धारा 0.4 s में 2 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 6 H coil changes by 2 A in 0.4 s. Magnitude of induced EMF is:",
+      "options": [
+        "15.0 V",
+        "30.0 V",
+        "60.0 V",
+        "35.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = L ΔI/Δt = 6×2/0.4 = 30.0 V। / |ε| = 30.0 V."
+    },
+    {
+      "id": "C12PHY-06-126",
+      "q": "4 H स्वप्रेरकत्व वाली कुंडली में धारा 0.5 s में 5 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 4 H coil changes by 5 A in 0.5 s. Magnitude of induced EMF is:",
+      "options": [
+        "20.0 V",
+        "40.0 V",
+        "45.0 V",
+        "80.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = L ΔI/Δt = 4×5/0.5 = 40.0 V। / |ε| = 40.0 V."
+    },
+    {
+      "id": "C12PHY-06-127",
+      "q": "0.8 H स्वप्रेरकत्व वाली कुंडली में धारा 0.2 s में 5 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 0.8 H coil changes by 5 A in 0.2 s. Magnitude of induced EMF is:",
+      "options": [
+        "10.0 V",
+        "40.0 V",
+        "25.0 V",
+        "20.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = L ΔI/Δt = 0.8×5/0.2 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-128",
+      "q": "2 H स्वप्रेरकत्व वाली कुंडली में धारा 0.3 s में 6 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 2 H coil changes by 6 A in 0.3 s. Magnitude of induced EMF is:",
+      "options": [
+        "40.0 V",
+        "45.0 V",
+        "80.0 V",
+        "20.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = L ΔI/Δt = 2×6/0.3 = 40.0 V। / |ε| = 40.0 V."
+    },
+    {
+      "id": "C12PHY-06-129",
+      "q": "1.2 H स्वप्रेरकत्व वाली कुंडली में धारा 0.3 s में 5 A बदलती है। प्रेरित EMF का परिमाण होगा: / Current in a 1.2 H coil changes by 5 A in 0.3 s. Magnitude of induced EMF is:",
+      "options": [
+        "25.0 V",
+        "10.0 V",
+        "40.0 V",
+        "20.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = L ΔI/Δt = 1.2×5/0.3 = 20.0 V। / |ε| = 20.0 V."
+    },
+    {
+      "id": "C12PHY-06-130",
+      "q": "100 फेरों की कुंडली से संबद्ध फ्लक्स 0.1 s में 0.2 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 100-turn coil changes by 0.2 Wb in 0.1 s. Induced EMF is:",
+      "options": [
+        "210.0 V",
+        "400.0 V",
+        "200.0 V",
+        "100.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N ΔΦ/Δt = 100×0.2/0.1 = 200.0 V। / |ε| = 200.0 V."
+    },
+    {
+      "id": "C12PHY-06-131",
+      "q": "50 फेरों की कुंडली से संबद्ध फ्लक्स 0.2 s में 0.4 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 50-turn coil changes by 0.4 Wb in 0.2 s. Induced EMF is:",
+      "options": [
+        "50.0 V",
+        "200.0 V",
+        "100.0 V",
+        "110.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N ΔΦ/Δt = 50×0.4/0.2 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-132",
+      "q": "200 फेरों की कुंडली से संबद्ध फ्लक्स 0.5 s में 0.1 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 200-turn coil changes by 0.1 Wb in 0.5 s. Induced EMF is:",
+      "options": [
+        "40.0 V",
+        "50.0 V",
+        "20.0 V",
+        "80.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = N ΔΦ/Δt = 200×0.1/0.5 = 40.0 V। / |ε| = 40.0 V."
+    },
+    {
+      "id": "C12PHY-06-133",
+      "q": "500 फेरों की कुंडली से संबद्ध फ्लक्स 0.1 s में 0.02 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 500-turn coil changes by 0.02 Wb in 0.1 s. Induced EMF is:",
+      "options": [
+        "110.0 V",
+        "200.0 V",
+        "50.0 V",
+        "100.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = N ΔΦ/Δt = 500×0.02/0.1 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-134",
+      "q": "100 फेरों की कुंडली से संबद्ध फ्लक्स 0.25 s में 0.5 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 100-turn coil changes by 0.5 Wb in 0.25 s. Induced EMF is:",
+      "options": [
+        "400.0 V",
+        "200.0 V",
+        "210.0 V",
+        "100.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = N ΔΦ/Δt = 100×0.5/0.25 = 200.0 V। / |ε| = 200.0 V."
+    },
+    {
+      "id": "C12PHY-06-135",
+      "q": "400 फेरों की कुंडली से संबद्ध फ्लक्स 0.2 s में 0.05 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 400-turn coil changes by 0.05 Wb in 0.2 s. Induced EMF is:",
+      "options": [
+        "50.0 V",
+        "110.0 V",
+        "200.0 V",
+        "100.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = N ΔΦ/Δt = 400×0.05/0.2 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-136",
+      "q": "300 फेरों की कुंडली से संबद्ध फ्लक्स 0.3 s में 0.1 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 300-turn coil changes by 0.1 Wb in 0.3 s. Induced EMF is:",
+      "options": [
+        "50.0 V",
+        "200.0 V",
+        "110.0 V",
+        "100.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = N ΔΦ/Δt = 300×0.1/0.3 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-137",
+      "q": "250 फेरों की कुंडली से संबद्ध फ्लक्स 0.2 s में 0.08 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 250-turn coil changes by 0.08 Wb in 0.2 s. Induced EMF is:",
+      "options": [
+        "50.0 V",
+        "100.0 V",
+        "110.0 V",
+        "200.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = N ΔΦ/Δt = 250×0.08/0.2 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-138",
+      "q": "50 फेरों की कुंडली से संबद्ध फ्लक्स 0.3 s में 0.6 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 50-turn coil changes by 0.6 Wb in 0.3 s. Induced EMF is:",
+      "options": [
+        "50.0 V",
+        "110.0 V",
+        "100.0 V",
+        "200.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N ΔΦ/Δt = 50×0.6/0.3 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-139",
+      "q": "150 फेरों की कुंडली से संबद्ध फ्लक्स 0.5 s में 0.2 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 150-turn coil changes by 0.2 Wb in 0.5 s. Induced EMF is:",
+      "options": [
+        "60.0 V",
+        "70.0 V",
+        "120.0 V",
+        "30.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = N ΔΦ/Δt = 150×0.2/0.5 = 60.0 V। / |ε| = 60.0 V."
+    },
+    {
+      "id": "C12PHY-06-140",
+      "q": "1000 फेरों की कुंडली से संबद्ध फ्लक्स 0.1 s में 0.01 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 1000-turn coil changes by 0.01 Wb in 0.1 s. Induced EMF is:",
+      "options": [
+        "100.0 V",
+        "200.0 V",
+        "110.0 V",
+        "50.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = N ΔΦ/Δt = 1000×0.01/0.1 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-141",
+      "q": "200 फेरों की कुंडली से संबद्ध फ्लक्स 0.3 s में 0.15 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 200-turn coil changes by 0.15 Wb in 0.3 s. Induced EMF is:",
+      "options": [
+        "50.0 V",
+        "200.0 V",
+        "110.0 V",
+        "100.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = N ΔΦ/Δt = 200×0.15/0.3 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-142",
+      "q": "80 फेरों की कुंडली से संबद्ध फ्लक्स 0.2 s में 0.25 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 80-turn coil changes by 0.25 Wb in 0.2 s. Induced EMF is:",
+      "options": [
+        "100.0 V",
+        "110.0 V",
+        "200.0 V",
+        "50.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = N ΔΦ/Δt = 80×0.25/0.2 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-143",
+      "q": "60 फेरों की कुंडली से संबद्ध फ्लक्स 0.25 s में 0.5 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 60-turn coil changes by 0.5 Wb in 0.25 s. Induced EMF is:",
+      "options": [
+        "60.0 V",
+        "130.0 V",
+        "120.0 V",
+        "240.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N ΔΦ/Δt = 60×0.5/0.25 = 120.0 V। / |ε| = 120.0 V."
+    },
+    {
+      "id": "C12PHY-06-144",
+      "q": "40 फेरों की कुंडली से संबद्ध फ्लक्स 0.2 s में 0.3 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 40-turn coil changes by 0.3 Wb in 0.2 s. Induced EMF is:",
+      "options": [
+        "70.0 V",
+        "120.0 V",
+        "60.0 V",
+        "30.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N ΔΦ/Δt = 40×0.3/0.2 = 60.0 V। / |ε| = 60.0 V."
+    },
+    {
+      "id": "C12PHY-06-145",
+      "q": "500 फेरों की कुंडली से संबद्ध फ्लक्स 0.2 s में 0.04 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 500-turn coil changes by 0.04 Wb in 0.2 s. Induced EMF is:",
+      "options": [
+        "110.0 V",
+        "200.0 V",
+        "50.0 V",
+        "100.0 V"
+      ],
+      "answer": 3,
+      "explanation": "|ε| = N ΔΦ/Δt = 500×0.04/0.2 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-146",
+      "q": "100 फेरों की कुंडली से संबद्ध फ्लक्स 0.4 s में 0.8 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 100-turn coil changes by 0.8 Wb in 0.4 s. Induced EMF is:",
+      "options": [
+        "210.0 V",
+        "100.0 V",
+        "200.0 V",
+        "400.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N ΔΦ/Δt = 100×0.8/0.4 = 200.0 V। / |ε| = 200.0 V."
+    },
+    {
+      "id": "C12PHY-06-147",
+      "q": "250 फेरों की कुंडली से संबद्ध फ्लक्स 0.1 s में 0.04 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 250-turn coil changes by 0.04 Wb in 0.1 s. Induced EMF is:",
+      "options": [
+        "110.0 V",
+        "100.0 V",
+        "50.0 V",
+        "200.0 V"
+      ],
+      "answer": 1,
+      "explanation": "|ε| = N ΔΦ/Δt = 250×0.04/0.1 = 100.0 V। / |ε| = 100.0 V."
+    },
+    {
+      "id": "C12PHY-06-148",
+      "q": "300 फेरों की कुंडली से संबद्ध फ्लक्स 0.5 s में 0.2 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 300-turn coil changes by 0.2 Wb in 0.5 s. Induced EMF is:",
+      "options": [
+        "120.0 V",
+        "60.0 V",
+        "130.0 V",
+        "240.0 V"
+      ],
+      "answer": 0,
+      "explanation": "|ε| = N ΔΦ/Δt = 300×0.2/0.5 = 120.0 V। / |ε| = 120.0 V."
+    },
+    {
+      "id": "C12PHY-06-149",
+      "q": "120 फेरों की कुंडली से संबद्ध फ्लक्स 0.2 s में 0.1 Wb बदलता है। प्रेरित EMF का परिमाण होगा: / Flux through a 120-turn coil changes by 0.1 Wb in 0.2 s. Induced EMF is:",
+      "options": [
+        "120.0 V",
+        "30.0 V",
+        "60.0 V",
+        "70.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N ΔΦ/Δt = 120×0.1/0.2 = 60.0 V। / |ε| = 60.0 V."
+    },
+    {
+      "id": "C12PHY-06-150",
+      "q": "एकसमान चुम्बकीय क्षेत्र 0.5 T में 0.5 m लंबी छड़ एक सिरे के परितः 8 rad/s से घूम रही है। प्रेरित EMF होगा: / A 0.5 m rod rotates at 8 rad/s about one end in perpendicular 0.5 T field. Induced EMF is:",
+      "options": [
+        "0.5 V",
+        "1.0 V",
+        "1.5 V",
+        "0.25 V"
+      ],
+      "answer": 0,
+      "explanation": "ε = ½Bωl² = ½×0.5×8×0.5² = 0.5 V। / ε = 0.5 V."
+    },
+    {
+      "id": "C12PHY-06-151",
+      "q": "एकसमान चुम्बकीय क्षेत्र 0.6 T में 0.5 m लंबी छड़ एक सिरे के परितः 10 rad/s से घूम रही है। प्रेरित EMF होगा: / A 0.5 m rod rotates at 10 rad/s about one end in perpendicular 0.6 T field. Induced EMF is:",
+      "options": [
+        "1.75 V",
+        "0.75 V",
+        "0.38 V",
+        "1.5 V"
+      ],
+      "answer": 1,
+      "explanation": "ε = ½Bωl² = ½×0.6×10×0.5² = 0.75 V। / ε = 0.75 V."
+    },
+    {
+      "id": "C12PHY-06-152",
+      "q": "एकसमान चुम्बकीय क्षेत्र 1.0 T में 0.5 m लंबी छड़ एक सिरे के परितः 4 rad/s से घूम रही है। प्रेरित EMF होगा: / A 0.5 m rod rotates at 4 rad/s about one end in perpendicular 1.0 T field. Induced EMF is:",
+      "options": [
+        "1.5 V",
+        "0.25 V",
+        "1.0 V",
+        "0.5 V"
+      ],
+      "answer": 3,
+      "explanation": "ε = ½Bωl² = ½×1.0×4×0.5² = 0.5 V। / ε = 0.5 V."
+    },
+    {
+      "id": "C12PHY-06-153",
+      "q": "एकसमान चुम्बकीय क्षेत्र 0.8 T में 1.0 m लंबी छड़ एक सिरे के परितः 5 rad/s से घूम रही है। प्रेरित EMF होगा: / A 1.0 m rod rotates at 5 rad/s about one end in perpendicular 0.8 T field. Induced EMF is:",
+      "options": [
+        "2.0 V",
+        "4.0 V",
+        "1.0 V",
+        "3.0 V"
+      ],
+      "answer": 0,
+      "explanation": "ε = ½Bωl² = ½×0.8×5×1.0² = 2.0 V। / ε = 2.0 V."
+    },
+    {
+      "id": "C12PHY-06-154",
+      "q": "एकसमान चुम्बकीय क्षेत्र 0.5 T में 0.8 m लंबी छड़ एक सिरे के परितः 10 rad/s से घूम रही है। प्रेरित EMF होगा: / A 0.8 m rod rotates at 10 rad/s about one end in perpendicular 0.5 T field. Induced EMF is:",
+      "options": [
+        "3.2 V",
+        "1.6 V",
+        "0.8 V",
+        "2.6 V"
+      ],
+      "answer": 1,
+      "explanation": "ε = ½Bωl² = ½×0.5×10×0.8² = 1.6 V। / ε = 1.6 V."
+    }
+  ]
+}

@@ -1,0 +1,1915 @@
+{
+  "chapter": 3,
+  "chapterName": "विद्युत धारा / Current Electricity",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-03-001",
+      "q": "विद्युत धारा का SI मात्रक क्या है? / What is the SI unit of electric current?",
+      "options": [
+        "एम्पियर (A) / Ampere (A)",
+        "ओम (Ω)",
+        "वोल्ट (V)",
+        "कूलॉम (C)"
+      ],
+      "answer": 0,
+      "explanation": "I = q/t से धारा का SI मात्रक कूलॉम प्रति सेकंड अर्थात् एम्पियर (A) है। / From I = q/t, the SI unit is ampere (A)."
+    },
+    {
+      "id": "C12PHY-03-002",
+      "q": "विद्युत धारा किस प्रकार की भौतिक राशि है? / Electric current is which type of physical quantity?",
+      "options": [
+        "अदिश राशि / Scalar quantity",
+        "प्रदिश राशि / Tensor quantity",
+        "विमाहीन राशि / Dimensionless",
+        "सदिश राशि / Vector quantity"
+      ],
+      "answer": 0,
+      "explanation": "धारा में दिशा होने पर भी यह सदिश योग नियम का पालन नहीं करती, अतः यह अदिश राशि है। / Though it has direction, current does not obey vector addition, so it is scalar."
+    },
+    {
+      "id": "C12PHY-03-003",
+      "q": "धारा घनत्व (J⃗) किस प्रकार की राशि है और इसका SI मात्रक क्या है? / Current density (J⃗) is what type of quantity and what is its SI unit?",
+      "options": [
+        "अदिश, A/m² / Scalar, A/m²",
+        "सदिश, A/m² / Vector, A/m²",
+        "सदिश, A·m / Vector, A·m",
+        "अदिश, A/m / Scalar, A/m"
+      ],
+      "answer": 1,
+      "explanation": "J = I/A एक सदिश राशि है जिसकी दिशा क्षेत्र E⃗ की दिशा में होती है। / J = I/A is a vector directed along E⃗."
+    },
+    {
+      "id": "C12PHY-03-004",
+      "q": "किसी चालक में अनुगमन वेग (drift velocity v_d) और विद्युत धारा (I) में सही संबंध है: / The correct relation between electric current (I) and drift velocity (v_d) is:",
+      "options": [
+        "I = n A / (e v_d)",
+        "I = A v_d / (n e)",
+        "I = n e v_d / A",
+        "I = n e A v_d"
+      ],
+      "answer": 3,
+      "explanation": "जहाँ n एकांक आयतन में मुक्त इलेक्ट्रॉनों की संख्या और A अनुप्रस्थ काट क्षेत्रफल है। / Here n is free-electron density and A is cross-sectional area."
+    },
+    {
+      "id": "C12PHY-03-005",
+      "q": "धारा घनत्व (J) और अनुगमन वेग (v_d) में संबंध है: / The relation between current density (J) and drift velocity (v_d) is:",
+      "options": [
+        "J = v_d / (n e)",
+        "J = n e v_d",
+        "J = n e / v_d",
+        "J = n e v_d²"
+      ],
+      "answer": 1,
+      "explanation": "J = I/A = n e v_d। / J = I/A = n e v_d."
+    },
+    {
+      "id": "C12PHY-03-006",
+      "q": "चालक में इलेक्ट्रॉनों के अनुगमन वेग (v_d) का क्रम (order) लगभग कितना होता है? / What is the typical order of magnitude of drift velocity of electrons in a metallic conductor?",
+      "options": [
+        "10⁶ m/s",
+        "10⁸ m/s",
+        "10⁻⁴ m/s",
+        "10 m/s"
+      ],
+      "answer": 2,
+      "explanation": "धात्विक चालकों में अनुगमन वेग लगभग कुछ mm/s या 10⁻⁴ m/s के क्रम का होता है। / Drift velocity in metals is very small, about 10⁻⁴ m/s."
+    },
+    {
+      "id": "C12PHY-03-007",
+      "q": "धात्विक चालक में मुक्त इलेक्ट्रॉनों की तापीय (ऊष्मीय) चाल का क्रम होता है: / The order of thermal speed of free electrons in a metal at room temperature is:",
+      "options": [
+        "10⁵ m/s",
+        "10⁻¹⁰ m/s",
+        "3 × 10⁸ m/s",
+        "10⁻⁴ m/s"
+      ],
+      "answer": 0,
+      "explanation": "कमरे के ताप पर यादृच्छिक तापीय वेग ≈ 10⁵ m/s होता है, पर औसत तापीय वेग शून्य होता है। / Random thermal speed is ~10⁵ m/s, though average velocity is zero."
+    },
+    {
+      "id": "C12PHY-03-008",
+      "q": "अनुगमन वेग (v_d) और वैद्युत क्षेत्र (E) में संबंध है: / Drift velocity (v_d) is related to electric field (E) and relaxation time (τ) by:",
+      "options": [
+        "v_d = m E / (e τ)",
+        "v_d = E τ / (e m)",
+        "v_d = e E τ / m",
+        "v_d = e m τ / E"
+      ],
+      "answer": 2,
+      "explanation": "त्वरण a = -eE/m और विश्रांति काल τ से v_d = aτ = eEτ/m। / From a = eE/m, drift speed is v_d = eEτ/m."
+    },
+    {
+      "id": "C12PHY-03-009",
+      "q": "गतिशीलता (mobility μ) की परिभाषा है: / Mobility (μ) of a charge carrier is defined as:",
+      "options": [
+        "μ = E / |v_d|",
+        "μ = |v_d| / E",
+        "μ = v_d × E",
+        "μ = I / V"
+      ],
+      "answer": 1,
+      "explanation": "एकांक वैद्युत क्षेत्र में आवेश वाहक के अनुगमन वेग के परिमाण को गतिशीलता कहते हैं। / Mobility is drift velocity magnitude per unit electric field."
+    },
+    {
+      "id": "C12PHY-03-010",
+      "q": "गतिशीलता (μ) का SI मात्रक क्या है? / What is the SI unit of mobility (μ)?",
+      "options": [
+        "m V⁻¹ s⁻¹",
+        "m² V s",
+        "m² V⁻¹ s⁻¹",
+        "C m⁻¹ s⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "μ = v_d/E = (m/s)/(V/m) = m² V⁻¹ s⁻¹। / Unit of μ is m² V⁻¹ s⁻¹."
+    },
+    {
+      "id": "C12PHY-03-011",
+      "q": "विश्रांति काल (relaxation time τ) के पदों में गतिशीलता का सूत्र है: / Mobility in terms of relaxation time τ is:",
+      "options": [
+        "μ = e m / τ",
+        "μ = m τ / e",
+        "μ = e τ / m",
+        "μ = τ / (e m)"
+      ],
+      "answer": 2,
+      "explanation": "μ = v_d/E = eτ/m। / μ = eτ/m."
+    },
+    {
+      "id": "C12PHY-03-012",
+      "q": "ताप बढ़ाने पर धातुओं में इलेक्ट्रॉनों का विश्रांति काल (τ): / On increasing temperature, the relaxation time (τ) of electrons in a metal:",
+      "options": [
+        "घट जाता है / Decreases",
+        "शून्य हो जाता है / Becomes zero",
+        "अपरिवर्तित रहता है / Remains unchanged",
+        "बढ़ जाता है / Increases"
+      ],
+      "answer": 0,
+      "explanation": "ताप बढ़ने पर तापीय वेग बढ़ता है और टक्करें अधिक जल्दी होती हैं, अतः τ घट जाता है। / More frequent collisions reduce τ."
+    },
+    {
+      "id": "C12PHY-03-013",
+      "q": "यदि एक तार में 1 A की धारा प्रवाहित हो रही हो, तो प्रति सेकंड उसके अनुप्रस्थ काट से गुजरने वाले इलेक्ट्रॉनों की संख्या होगी: / If 1 A current flows through a wire, the number of electrons crossing any section per second is:",
+      "options": [
+        "6.02 × 10²³",
+        "6.25 × 10¹⁸",
+        "3 × 10⁸",
+        "1.6 × 10¹⁹"
+      ],
+      "answer": 1,
+      "explanation": "n/t = I/e = 1/(1.6×10⁻¹⁹) = 6.25 × 10¹⁸। / n/t = 6.25 × 10¹⁸ electrons/s."
+    },
+    {
+      "id": "C12PHY-03-014",
+      "q": "एक तार में 2 मिनट में 60 C आवेश प्रवाहित होता है। तार में विद्युत धारा होगी: / If 60 C of charge flows in 2 minutes, the electric current is:",
+      "options": [
+        "2 A",
+        "30 A",
+        "1 A",
+        "0.5 A"
+      ],
+      "answer": 3,
+      "explanation": "I = q/t = 60 / (2×60) = 0.5 A। / I = 60 / 120 = 0.5 A."
+    },
+    {
+      "id": "C12PHY-03-015",
+      "q": "ताँबे के एक तार के अनुप्रस्थ काट से समान धारा बह रही है, परंतु उसका एक भाग पतला और दूसरा मोटा है। पतले भाग में इलेक्ट्रॉनों का अनुगमन वेग: / A steady current flows through a copper wire of non-uniform cross-section. The drift velocity in the narrower part is:",
+      "options": [
+        "समान होगा / Same",
+        "कम होगा / Smaller",
+        "अधिक होगा / Greater",
+        "शून्य होगा / Zero"
+      ],
+      "answer": 2,
+      "explanation": "I = neAv_d नियत रहने से v_d ∝ 1/A। / Since I is constant, v_d ∝ 1/A."
+    },
+    {
+      "id": "C12PHY-03-016",
+      "q": "धारा के प्रवाहित होने के लिए चालक के अंदर वैद्युत क्षेत्र होना चाहिए: / To maintain a steady electric current inside a conductor, the electric field inside it is:",
+      "options": [
+        "लंबवत् / Perpendicular to wire",
+        "सदैव शून्य / Always zero",
+        "अनंत / Infinite",
+        "अशून्य / Non-zero"
+      ],
+      "answer": 3,
+      "explanation": "इलेक्ट्रॉनों को चलाने के लिए J = σE के अनुसार अशून्य E आवश्यक है। / A steady current requires non-zero E inside the conductor."
+    },
+    {
+      "id": "C12PHY-03-017",
+      "q": "स्विच ऑन करते ही बल्ब तुरंत क्यों जल जाता है, यद्यपि इलेक्ट्रॉनों का अनुगमन वेग बहुत कम है? / Why does a bulb glow instantly when switched on despite very low drift velocity?",
+      "options": [
+        "बल्ब पहले से गर्म होता है / Bulb is pre-heated",
+        "इलेक्ट्रॉन प्रकाश की चाल से चलते हैं / Electrons travel at speed of light",
+        "आवेश उत्पन्न होता है / Charge is created inside bulb",
+        "वैद्युत क्षेत्र (विद्युत संकेत) लगभग प्रकाश की चाल से फैलता है / Electric field propagates near the speed of light"
+      ],
+      "answer": 3,
+      "explanation": "परिपथ में सभी मुक्त इलेक्ट्रॉन वैद्युत क्षेत्र के संचरण से लगभग एक साथ गति प्रारंभ कर देते हैं। / The electric field establishes throughout the wire almost instantaneously."
+    },
+    {
+      "id": "C12PHY-03-018",
+      "q": "अर्धचालकों में धारा प्रवाह किन आवेश वाहकों के कारण होता है? / Which charge carriers are responsible for current in semiconductors?",
+      "options": [
+        "इलेक्ट्रॉन और कोटर (होल्स) दोनों / Both electrons and holes",
+        "केवल इलेक्ट्रॉन / Only electrons",
+        "केवल प्रोटॉन / Only protons",
+        "केवल धनायन / Only positive ions"
+      ],
+      "answer": 0,
+      "explanation": "अर्धचालकों में मुक्त इलेक्ट्रॉन तथा होल दोनों धारा का संचालन करते हैं। / Both electrons and holes carry current in semiconductors."
+    },
+    {
+      "id": "C12PHY-03-019",
+      "q": "विद्युत अपघट्य (electrolytes) में धारा के वाहक होते हैं: / Charge carriers in electrolytes are:",
+      "options": [
+        "केवल होल्स / Only holes",
+        "न्यूट्रॉन / Neutrons",
+        "केवल मुक्त इलेक्ट्रॉन / Only free electrons",
+        "धनात्मक और ऋणात्मक आयन / Positive and negative ions"
+      ],
+      "answer": 3,
+      "explanation": "विद्युत अपघट्यों में आयनों की गति से चालन होता है। / Conduction in electrolytes is due to ions."
+    },
+    {
+      "id": "C12PHY-03-020",
+      "q": "धारा घनत्व J⃗, चालकता σ और वैद्युत क्षेत्र E⃗ में ओम के नियम का सूक्ष्म रूप है: / The microscopic (vector) form of Ohm's law is:",
+      "options": [
+        "J⃗ = E⃗ / σ",
+        "J⃗ = ρ E⃗",
+        "E⃗ = σ J⃗",
+        "J⃗ = σ E⃗"
+      ],
+      "answer": 3,
+      "explanation": "J = σE या E = ρJ ओम के नियम का सदिश रूप है। / J⃗ = σE⃗ (or E⃗ = ρJ⃗)."
+    },
+    {
+      "id": "C12PHY-03-021",
+      "q": "ओम के नियम (V = IR) के अनुसार V और I के बीच ग्राफ (नियत ताप पर) कैसा होता है? / According to Ohm's law, the V-I graph at constant temperature is:",
+      "options": [
+        "परवलय / Parabola",
+        "वृत्त / Circle",
+        "मूल बिंदु से गुजरती सरल रेखा / Straight line passing through the origin",
+        "अतिपरवलय / Hyperbola"
+      ],
+      "answer": 2,
+      "explanation": "V ∝ I, अतः V-I ग्राफ मूल बिंदु से गुजरने वाली सीधी रेखा है जिसकी ढाल R है। / Straight line through origin with slope R."
+    },
+    {
+      "id": "C12PHY-03-022",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] निम्न में से कौन-सा ओम के नियम का पालन नहीं करता (अनओमीय युक्ति)? / Which of the following is a non-ohmic device?",
+      "options": [
+        "ताँबे का तार / Copper wire",
+        "नाइक्रोम तार / Nichrome wire",
+        "p-n संधि डायोड / p-n junction diode",
+        "कार्बन प्रतिरोधक / Carbon resistor"
+      ],
+      "answer": 2,
+      "explanation": "डायोड में I-V ग्राफ अरेखीय होता है। / Diode has a non-linear I-V characteristic. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-023",
+      "q": "वैद्युत प्रतिरोध का SI मात्रक और विमीय सूत्र है: / The SI unit and dimensional formula of electrical resistance are:",
+      "options": [
+        "ओम-मीटर, [M L³ T⁻³ A⁻²]",
+        "वोल्ट, [M L² T⁻³ A⁻¹]",
+        "म्हो, [M⁻¹ L⁻² T³ A²]",
+        "ओम (Ω), [M L² T⁻³ A⁻²]"
+      ],
+      "answer": 3,
+      "explanation": "R = V/I से [R] = [ML²T⁻³A⁻¹]/[A] = [ML²T⁻³A⁻²]। / [R] = [ML²T⁻³A⁻²]."
+    },
+    {
+      "id": "C12PHY-03-024",
+      "q": "विशिष्ट प्रतिरोध (प्रतिरोधकता ρ) का SI मात्रक है: / The SI unit of resistivity (specific resistance ρ) is:",
+      "options": [
+        "सीमेन्स/मीटर (S/m)",
+        "ओम/मीटर (Ω/m)",
+        "ओम-मीटर (Ω m) / Ohm-metre (Ω m)",
+        "ओम (Ω)"
+      ],
+      "answer": 2,
+      "explanation": "R = ρL/A ⇒ ρ = RA/L, अतः मात्रक Ω·m। / Unit of ρ is Ω·m."
+    },
+    {
+      "id": "C12PHY-03-025",
+      "q": "प्रतिरोधकता (ρ) का सूत्र मुक्त इलेक्ट्रॉन घनत्व (n) और विश्रांति काल (τ) के पदों में है: / Resistivity (ρ) in terms of electron density (n) and relaxation time (τ) is:",
+      "options": [
+        "ρ = m τ / (n e²)",
+        "ρ = n e τ / m",
+        "ρ = n e² τ / m",
+        "ρ = m / (n e² τ)"
+      ],
+      "answer": 3,
+      "explanation": "चालकता σ = ne²τ/m का व्युत्क्रम ρ = m/(ne²τ) है। / ρ = m/(ne²τ)."
+    },
+    {
+      "id": "C12PHY-03-026",
+      "q": "वैद्युत चालकता (σ) का SI मात्रक क्या है? / What is the SI unit of electrical conductivity (σ)?",
+      "options": [
+        "ओम-मीटर (Ω·m)",
+        "Ω/m",
+        "ओम⁻¹ (Ω⁻¹)",
+        "सीमेन्स/मीटर (S/m) या Ω⁻¹m⁻¹"
+      ],
+      "answer": 3,
+      "explanation": "σ = 1/ρ, अतः मात्रक Ω⁻¹m⁻¹ या S/m है। / σ = 1/ρ has unit S/m."
+    },
+    {
+      "id": "C12PHY-03-027",
+      "q": "चालकत्व (conductance G = 1/R) का SI मात्रक क्या है? / What is the SI unit of conductance (G)?",
+      "options": [
+        "ओम (Ω)",
+        "वाट (W)",
+        "ओम-मीटर (Ω·m)",
+        "सीमेन्स (S) या म्हो (℧) / Siemens (S) or mho"
+      ],
+      "answer": 3,
+      "explanation": "प्रतिरोध के व्युत्क्रम को चालकत्व कहते हैं; मात्रक म्हो (Ω⁻¹) या सीमेन्स (S) है। / Unit of G = 1/R is siemens (S) or mho."
+    },
+    {
+      "id": "C12PHY-03-028",
+      "q": "किसी पदार्थ की प्रतिरोधकता (ρ) किस पर निर्भर करती है? / Resistivity (ρ) of a material depends on:",
+      "options": [
+        "तार की लंबाई पर / Length of wire",
+        "तार के आयतन पर / Volume of wire",
+        "पदार्थ की प्रकृति और ताप पर / Nature of material and temperature",
+        "अनुप्रस्थ काट के क्षेत्रफल पर / Cross-sectional area"
+      ],
+      "answer": 2,
+      "explanation": "ρ तार की ज्यामिति (L, A) पर नहीं, बल्कि पदार्थ और ताप पर निर्भर करती है। / ρ is independent of dimensions; it depends on material and temperature."
+    },
+    {
+      "id": "C12PHY-03-029",
+      "q": "यदि किसी तार को खींचकर उसकी लंबाई दोगुनी कर दी जाए (आयतन नियत), तो उसका नया प्रतिरोध हो जाएगा: / If a wire is stretched to double its length (volume constant), its new resistance becomes:",
+      "options": [
+        "आधा (R/2) / Half (R/2)",
+        "चार गुना (4R) / Four times (4R)",
+        "दोगुना (2R) / Twice (2R)",
+        "आठ गुना (8R) / Eight times (8R)"
+      ],
+      "answer": 1,
+      "explanation": "आयतन नियत होने पर R ∝ L²; L' = 2L ⇒ R' = 4R। / Stretching keeps volume constant, so R ∝ L² ⇒ R' = 4R."
+    },
+    {
+      "id": "C12PHY-03-030",
+      "q": "एक तार को खींचकर उसकी त्रिज्या आधी कर देने पर नया प्रतिरोध होगा: / If a wire is stretched to half its radius, its new resistance becomes:",
+      "options": [
+        "8R",
+        "2R",
+        "4R",
+        "16R"
+      ],
+      "answer": 3,
+      "explanation": "आयतन नियत ⇒ R ∝ 1/r⁴; r' = r/2 ⇒ R' = 2⁴R = 16R। / With constant volume, R ∝ 1/r⁴ ⇒ R' = 16R."
+    },
+    {
+      "id": "C12PHY-03-031",
+      "q": "यदि किसी तार की लंबाई L को काटकर आधा (L/2) कर दिया जाए, तो उसका नया प्रतिरोध होगा: / If a wire of resistance R is cut into two equal halves, the resistance of each half is:",
+      "options": [
+        "R",
+        "R / 2",
+        "2R",
+        "R / 4"
+      ],
+      "answer": 1,
+      "explanation": "काटने पर क्षेत्रफल A वही रहता है और लंबाई आधी हो जाती है, अतः R' = R/2। / Cutting leaves A unchanged, so R' = R/2."
+    },
+    {
+      "id": "C12PHY-03-032",
+      "q": "एक तार को खींचकर उसकी लंबाई n गुनी कर दी जाती है। नया प्रतिरोध R' होगा: / A wire of resistance R is stretched to n times its original length. Its new resistance is:",
+      "options": [
+        "R / n",
+        "n² R",
+        "R / n²",
+        "n R"
+      ],
+      "answer": 1,
+      "explanation": "R' = ρ(nL)/(A/n) = n²R। / R' = n²R."
+    },
+    {
+      "id": "C12PHY-03-033",
+      "q": "ताप बढ़ाने पर धातुओं (चालकों) का प्रतिरोध और प्रतिरोधकता: / With increase in temperature, the resistance and resistivity of metals:",
+      "options": [
+        "बढ़ते हैं / Increase",
+        "घटते हैं / Decrease",
+        "शून्य हो जाते हैं / Become zero",
+        "अपरिवर्तित रहते हैं / Remain unchanged"
+      ],
+      "answer": 0,
+      "explanation": "धातुओं के लिए प्रतिरोध ताप गुणांक α धनात्मक होता है। / Metals have a positive temperature coefficient of resistance α."
+    },
+    {
+      "id": "C12PHY-03-034",
+      "q": "ताप बढ़ाने पर अर्धचालकों (जैसे Si, Ge) की प्रतिरोधकता: / With increase in temperature, the resistivity of semiconductors (Si, Ge):",
+      "options": [
+        "बढ़ती है / Increases",
+        "अनंत हो जाती है / Becomes infinite",
+        "घटती है / Decreases",
+        "नियत रहती है / Remains constant"
+      ],
+      "answer": 2,
+      "explanation": "अर्धचालकों के लिए ताप गुणांक α ऋणात्मक होता है क्योंकि ताप बढ़ने पर वाहक संख्या तेजी से बढ़ती है। / Semiconductors have negative α."
+    },
+    {
+      "id": "C12PHY-03-035",
+      "q": "मानक प्रतिरोधक बनाने के लिए मैंगनिन (Manganin) या कॉन्सटैंटन (Constantan) का उपयोग क्यों किया जाता है? / Why are Manganin and Constantan used for making standard resistors?",
+      "options": [
+        "इनका α ऋणात्मक होता है / Negative α",
+        "इनकी प्रतिरोधकता उच्च और ताप गुणांक α बहुत कम होता है / High resistivity and very low temperature coefficient α",
+        "ये बहुत सस्ते होते हैं / Very cheap",
+        "इनका प्रतिरोध बहुत कम होता है / Very low resistance"
+      ],
+      "answer": 1,
+      "explanation": "कम α होने से ताप बदलने पर इनका प्रतिरोध लगभग नहीं बदलता। / Very low α ensures resistance stays nearly constant with temperature."
+    },
+    {
+      "id": "C12PHY-03-036",
+      "q": "प्रतिरोध ताप गुणांक (α) का SI मात्रक क्या होता है? / What is the SI unit of temperature coefficient of resistance (α)?",
+      "options": [
+        "°C⁻¹ या K⁻¹",
+        "विमाहीन / Dimensionless",
+        "Ω/°C",
+        "Ω·°C"
+      ],
+      "answer": 0,
+      "explanation": "α = (R_t - R_0)/(R_0 ΔT) से मात्रक K⁻¹ या °C⁻¹ है। / Unit of α is K⁻¹ or °C⁻¹."
+    },
+    {
+      "id": "C12PHY-03-037",
+      "q": "निम्न में से किसका प्रतिरोध ताप गुणांक ऋणात्मक होता है? / Which of the following has a negative temperature coefficient of resistance?",
+      "options": [
+        "ताँबा (Cu) / Copper",
+        "जर्मेनियम (Ge) / Germanium",
+        "लोहा (Fe) / Iron",
+        "चाँदी (Ag) / Silver"
+      ],
+      "answer": 1,
+      "explanation": "अर्धचालकों (Si, Ge) तथा कार्बन का ताप गुणांक α ऋणात्मक होता है। / Semiconductors have negative α."
+    },
+    {
+      "id": "C12PHY-03-038",
+      "q": "निम्न में से कौन-सी मिश्रधातु हीटर की कुंडली (heating element) बनाने में प्रयुक्त होती है? / Which alloy is commonly used as the heating element in electric heaters?",
+      "options": [
+        "पीतल (Brass)",
+        "टंगस्टन (Tungsten)",
+        "ताँबा (Copper)",
+        "नाइक्रोम (Nichrome)"
+      ],
+      "answer": 3,
+      "explanation": "नाइक्रोम की उच्च प्रतिरोधकता और उच्च गलनांक इसे हीटर के लिए उपयुक्त बनाते हैं। / High resistivity and melting point make nichrome ideal."
+    },
+    {
+      "id": "C12PHY-03-039",
+      "q": "यदि R₁ = 4 Ω और R₂ = 6 Ω समानांतर क्रम में जुड़े हों, तो तुल्य प्रतिरोध होगा: / Equivalent resistance of 4 Ω and 6 Ω in parallel is:",
+      "options": [
+        "1.2 Ω",
+        "10 Ω",
+        "5 Ω",
+        "2.4 Ω"
+      ],
+      "answer": 3,
+      "explanation": "R_eq = (4×6)/(4+6) = 24/10 = 2.4 Ω। / R_eq = 2.4 Ω."
+    },
+    {
+      "id": "C12PHY-03-040",
+      "q": "यदि R प्रतिरोध के n समान प्रतिरोधकों को समानांतर क्रम में जोड़ा जाए, तो तुल्य प्रतिरोध होगा: / Equivalent resistance of n identical resistors each of resistance R in parallel is:",
+      "options": [
+        "n²R",
+        "R / n²",
+        "nR",
+        "R / n"
+      ],
+      "answer": 3,
+      "explanation": "1/R_eq = n/R ⇒ R_eq = R/n। / R_eq = R/n."
+    },
+    {
+      "id": "C12PHY-03-041",
+      "q": "समान प्रतिरोध के दो तारों के श्रेणी व समानांतर तुल्य प्रतिरोधों (R_s : R_p) का अनुपात होगा: / Ratio of series to parallel equivalent resistance (R_s : R_p) for two identical resistors is:",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "answer": 2,
+      "explanation": "R_s = 2R और R_p = R/2 ⇒ R_s/R_p = 4। / R_s/R_p = 4 : 1."
+    },
+    {
+      "id": "C12PHY-03-042",
+      "q": "10 Ω के एक तार को मोड़कर एक बंद वृत्त बनाया गया है। इसके किसी व्यास के सिरों के बीच तुल्य प्रतिरोध होगा: / A 10 Ω wire is bent into a closed circle. Equivalent resistance across any diameter is:",
+      "options": [
+        "2.5 Ω",
+        "10 Ω",
+        "1.25 Ω",
+        "5 Ω"
+      ],
+      "answer": 0,
+      "explanation": "व्यास के दोनों ओर 5 Ω और 5 Ω के दो अर्धवृत्त समानांतर क्रम में हैं: (5×5)/(5+5) = 2.5 Ω। / Two 5 Ω halves in parallel give 2.5 Ω."
+    },
+    {
+      "id": "C12PHY-03-043",
+      "q": "12 Ω के तार को मोड़कर एक समबाहु त्रिभुज बनाया गया है। किसी एक भुजा के सिरों के बीच तुल्य प्रतिरोध होगा: / A 12 Ω wire is bent into an equilateral triangle. Equivalent resistance across any one side is:",
+      "options": [
+        "4 Ω",
+        "6 Ω",
+        "3 Ω",
+        "8/3 Ω (≈ 2.67 Ω)"
+      ],
+      "answer": 3,
+      "explanation": "एक भुजा 4 Ω तथा शेष दो भुजाएँ 4+4 = 8 Ω समानांतर में हैं: (4×8)/(4+8) = 32/12 = 8/3 Ω। / 4 Ω in parallel with 8 Ω gives 8/3 Ω."
+    },
+    {
+      "id": "C12PHY-03-044",
+      "q": "ओम के नियम का पालन न करने वाला (गैर-रैखिक) उदाहरण है: / Which of the following is NOT an ohmic conductor?",
+      "options": [
+        "मैंगनिन / Manganin",
+        "सोने का तार / Gold wire",
+        "एल्युमीनियम / Aluminium",
+        "वैक्यूम ट्यूब / Vacuum tube"
+      ],
+      "answer": 3,
+      "explanation": "वैक्यूम ट्यूब और अर्धचालक युक्तियाँ अनओमीय हैं। / Vacuum tubes are non-ohmic."
+    },
+    {
+      "id": "C12PHY-03-045",
+      "q": "अतिचालक (superconductor) के लिए प्रतिरोधकता का मान होता है: / What is the resistivity of a superconductor below its critical temperature?",
+      "options": [
+        "शून्य / Zero",
+        "अनंत / Infinite",
+        "बहुत कम पर अशून्य / Very small non-zero",
+        "1 Ω·m"
+      ],
+      "answer": 0,
+      "explanation": "क्रांतिक ताप के नीचे अतिचालक की प्रतिरोधकता ठीक शून्य हो जाती है। / Below critical temperature, resistivity drops to zero."
+    },
+    {
+      "id": "C12PHY-03-046",
+      "q": "किसी तार में विद्युत शक्ति (P) के सभी सही सूत्र हैं: / The correct formulas for electrical power dissipated in a resistor R are:",
+      "options": [
+        "P = VI² = V²R",
+        "P = IR² = V/R",
+        "P = V/I = I²/R",
+        "P = VI = I²R = V²/R"
+      ],
+      "answer": 3,
+      "explanation": "तीनों रूप ओम के नियम से आपस में परिवर्तित किए जा सकते हैं। / All three forms are equivalent."
+    },
+    {
+      "id": "C12PHY-03-047",
+      "q": "1 किलोवाट-घंटा (1 kWh) कितने जूल के बराबर होता है? / 1 kilowatt-hour (1 kWh) equals how many joules?",
+      "options": [
+        "3.6 × 10⁵ J",
+        "60 J",
+        "1000 J",
+        "3.6 × 10⁶ J"
+      ],
+      "answer": 3,
+      "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J। / 1 kWh = 3.6 × 10⁶ J."
+    },
+    {
+      "id": "C12PHY-03-048",
+      "q": "किलोवाट-घंटा (kWh) किस भौतिक राशि का मात्रक है? / Kilowatt-hour (kWh) is the commercial unit of:",
+      "options": [
+        "विभवान्तर / Potential difference",
+        "वैद्युत शक्ति / Electrical power",
+        "वैद्युत आवेश / Electric charge",
+        "वैद्युत ऊर्जा / Electrical energy"
+      ],
+      "answer": 3,
+      "explanation": "घरेलू बिजली के बिल में ऊर्जा को kWh (यूनिट) में मापा जाता है। / kWh is the unit of electrical energy."
+    },
+    {
+      "id": "C12PHY-03-049",
+      "q": "100 W – 220 V के बल्ब का प्रतिरोध कितना होगा? / What is the resistance of a 100 W – 220 V bulb?",
+      "options": [
+        "100 Ω",
+        "2.2 Ω",
+        "484 Ω",
+        "220 Ω"
+      ],
+      "answer": 2,
+      "explanation": "R = V²/P = (220)²/100 = 48400/100 = 484 Ω। / R = 220²/100 = 484 Ω."
+    },
+    {
+      "id": "C12PHY-03-050",
+      "q": "220 V लाइन पर जुड़े 100 W बल्ब और 60 W बल्ब में से किसका प्रतिरोध अधिक होगा? / Between a 100 W and a 60 W bulb rated at 220 V, which has higher resistance?",
+      "options": [
+        "60 W बल्ब का / 60 W bulb",
+        "100 W बल्ब का / 100 W bulb",
+        "दोनों का समान / Both equal",
+        "निर्धारित नहीं कर सकते / Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "R = V²/P ⇒ समान V पर कम शक्ति वाले बल्ब का प्रतिरोध अधिक होता है। / Lower power rating gives higher resistance."
+    },
+    {
+      "id": "C12PHY-03-051",
+      "q": "यदि 100 W और 60 W के दो बल्बों को श्रेणीक्रम में 220 V से जोड़ा जाए, तो कौन-सा बल्ब अधिक चमकेगा? / If a 100 W and a 60 W bulb (both 220 V) are connected in series, which glows brighter?",
+      "options": [
+        "60 W वाला बल्ब / 60 W bulb",
+        "100 W वाला बल्ब / 100 W bulb",
+        "दोनों समान / Both equally",
+        "दोनों नहीं जलेंगे / Neither glows"
+      ],
+      "answer": 0,
+      "explanation": "श्रेणीक्रम में धारा I समान है, अतः P = I²R ∝ R; 60 W बल्ब का R अधिक है। / In series P = I²R, so higher-resistance 60 W bulb glows brighter."
+    },
+    {
+      "id": "C12PHY-03-052",
+      "q": "220 V के एक हीटर में 5 A की धारा बहती है। हीटर की शक्ति कितनी है? / A heater draws 5 A from a 220 V supply. Its power is:",
+      "options": [
+        "1100 W",
+        "225 W",
+        "44 W",
+        "550 W"
+      ],
+      "answer": 0,
+      "explanation": "P = VI = 220 × 5 = 1100 W (1.1 kW)। / P = 220 × 5 = 1100 W."
+    },
+    {
+      "id": "C12PHY-03-053",
+      "q": "एक 20 Ω प्रतिरोधक से 2 A की धारा 10 सेकंड तक प्रवाहित होती है। उत्पन्न ऊष्मा होगी: / Heat produced in a 20 Ω resistor carrying 2 A for 10 s is:",
+      "options": [
+        "200 J",
+        "1600 J",
+        "400 J",
+        "800 J"
+      ],
+      "answer": 3,
+      "explanation": "H = I²Rt = 4 × 20 × 10 = 800 J। / H = I²Rt = 800 J."
+    },
+    {
+      "id": "C12PHY-03-054",
+      "q": "यदि किसी प्रतिरोधक में प्रवाहित धारा दोगुनी कर दी जाए, तो उत्पन्न ऊष्मा की दर (शक्ति): / If the current through a resistor is doubled, the rate of heat production:",
+      "options": [
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "दोगुनी हो जाती है / Doubles",
+        "चार गुना हो जाती है / Becomes four times",
+        "आधी हो जाती है / Halves"
+      ],
+      "answer": 2,
+      "explanation": "P = I²R ⇒ I' = 2I होने पर P' = 4P। / P ∝ I², so doubling I quadruples P."
+    },
+    {
+      "id": "C12PHY-03-055",
+      "q": "दो तार समान पदार्थ के बने हैं जिनकी लंबाइयाँ समान व त्रिज्याएँ 1 : 2 अनुपात में हैं। उनके प्रतिरोधों का अनुपात होगा: / Two wires of the same material and length have radii in ratio 1 : 2. Ratio of their resistances is:",
+      "options": [
+        "2 : 1",
+        "4 : 1",
+        "1 : 2",
+        "1 : 4"
+      ],
+      "answer": 1,
+      "explanation": "R ∝ 1/r² ⇒ R₁/R₂ = (r₂/r₁)² = 4/1। / R₁/R₂ = 4 : 1."
+    },
+    {
+      "id": "C12PHY-03-056",
+      "q": "दो तारों की लंबाइयों का अनुपात 1 : 2 और व्यास का अनुपात 1 : 2 है (समान पदार्थ)। उनके प्रतिरोधों का अनुपात है: / Two wires of same material have lengths in ratio 1:2 and diameters in ratio 1:2. Ratio of resistances is:",
+      "options": [
+        "2 : 1",
+        "1 : 4",
+        "1 : 2",
+        "4 : 1"
+      ],
+      "answer": 0,
+      "explanation": "R₁/R₂ = (L₁/L₂)(d₂/d₁)² = (1/2)(4) = 2/1। / R₁/R₂ = 2 : 1."
+    },
+    {
+      "id": "C12PHY-03-057",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] कार्बन प्रतिरोधक (यद्यपि आधुनिक UPMSP पाठ्यक्रम में कम जोर) में रंग-कोड का उपयोग क्यों होता था? / Color coding on a carbon resistor indicates its:",
+      "options": [
+        "प्रतिरोध और सह्यता (tolerance) / Resistance and tolerance",
+        "केवल शक्ति / Only power",
+        "आवेश / Charge",
+        "केवल ताप गुणांक / Only temperature coefficient"
+      ],
+      "answer": 0,
+      "explanation": "रंग-बैंड प्रतिरोध मान व प्रतिशत त्रुटि (tolerance) दर्शाते हैं। / Color bands show resistance and tolerance. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-058",
+      "q": "सेल के विद्युत वाहक बल (EMF) का SI मात्रक क्या है? / What is the SI unit of EMF of a cell?",
+      "options": [
+        "वोल्ट (J/C) / Volt (J/C)",
+        "ओम (Ω)",
+        "एम्पियर (A)",
+        "न्यूटन (N)"
+      ],
+      "answer": 0,
+      "explanation": "विद्युत वाहक बल वास्तव में बल नहीं बल्कि प्रति एकांक आवेश किया गया कार्य (ऊर्जा) है। / EMF is work per unit charge, measured in volt."
+    },
+    {
+      "id": "C12PHY-03-059",
+      "q": "सेल का विद्युत वाहक बल (ε), टर्मिनल विभवान्तर (V), धारा (I) और आंतरिक प्रतिरोध (r) में सही संबंध (निरावेशन में) है: / During discharging of a cell, the relation between EMF (ε), terminal voltage (V), current (I) and internal resistance (r) is:",
+      "options": [
+        "V = ε + Ir",
+        "ε = V - Ir",
+        "V = ε - Ir",
+        "V = ε / Ir"
+      ],
+      "answer": 2,
+      "explanation": "बैटरी से धारा लेने पर आंतरिक विभव पतन Ir होता है, अतः V = ε - Ir। / During discharging, V = ε - Ir."
+    },
+    {
+      "id": "C12PHY-03-060",
+      "q": "सेल को आवेशित (charging) करते समय टर्मिनल विभवान्तर V का मान होता है: / During charging of a cell, its terminal potential difference V is:",
+      "options": [
+        "V = ε + Ir",
+        "V = 0",
+        "V = ε - Ir",
+        "V = ε"
+      ],
+      "answer": 0,
+      "explanation": "आवेशन में धारा बाह्य स्रोत से सेल में प्रवेश करती है, अतः V > ε। / During charging, V = ε + Ir > ε."
+    },
+    {
+      "id": "C12PHY-03-061",
+      "q": "खुले परिपथ (open circuit, I = 0) में सेल का टर्मिनल विभवान्तर किसके बराबर होता है? / In an open circuit (I = 0), the terminal potential difference of a cell equals:",
+      "options": [
+        "ε / 2",
+        "Ir",
+        "शून्य / Zero",
+        "विद्युत वाहक बल (ε) / EMF (ε)"
+      ],
+      "answer": 3,
+      "explanation": "I = 0 रखने पर V = ε - 0 = ε। / When I = 0, V = ε."
+    },
+    {
+      "id": "C12PHY-03-062",
+      "q": "सेल का आंतरिक प्रतिरोध (r) निम्न में से किस पर निर्भर करता है? / Internal resistance (r) of a cell depends on:",
+      "options": [
+        "संयोजक तार की मोटाई पर / Connecting wire thickness",
+        "केवल बाह्य प्रतिरोध पर / External resistance only",
+        "केवल EMF पर / EMF only",
+        "इलेक्ट्रोडों के बीच दूरी, विद्युत अपघट्य की प्रकृति और ताप पर / Separation of electrodes, electrolyte nature and temperature"
+      ],
+      "answer": 3,
+      "explanation": "इलेक्ट्रोडों की दूरी बढ़ाने से r बढ़ता है और ताप बढ़ाने या डूबे क्षेत्रफल बढ़ने से घटता है। / r depends on electrode separation, area, electrolyte and temperature."
+    },
+    {
+      "id": "C12PHY-03-063",
+      "q": "यदि EMF ε और आंतरिक प्रतिरोध r के सेल को बाह्य प्रतिरोध R से जोड़ा जाए, तो परिपथ में धारा I होगी: / Current I when a cell (ε, r) is connected to external resistance R is:",
+      "options": [
+        "I = ε / (R - r)",
+        "I = ε(R + r)",
+        "I = ε / (R + r)",
+        "I = ε / R"
+      ],
+      "answer": 2,
+      "explanation": "कुल प्रतिरोध (R + r) होने से I = ε/(R+r)। / I = ε/(R+r)."
+    },
+    {
+      "id": "C12PHY-03-064",
+      "q": "एक सेल (ε, r) से बाह्य प्रतिरोध R में अधिकतम शक्ति कब स्थानांतरित होती है? / Maximum power is transferred from a cell (ε, r) to an external load R when:",
+      "options": [
+        "R >> r",
+        "R << r",
+        "R = r",
+        "R = 2r"
+      ],
+      "answer": 2,
+      "explanation": "अधिकतम शक्ति प्रमेय के अनुसार P_max = ε²/(4r) जब R = r हो। / Maximum power transfer occurs when R = r."
+    },
+    {
+      "id": "C12PHY-03-065",
+      "q": "10 V EMF और 1 Ω आंतरिक प्रतिरोध की बैटरी को 4 Ω के बाह्य प्रतिरोध से जोड़ा जाता है। परिपथ में धारा होगी: / A 10 V battery with 1 Ω internal resistance is connected to a 4 Ω resistor. Current is:",
+      "options": [
+        "2 A",
+        "0.5 A",
+        "2.5 A",
+        "10 A"
+      ],
+      "answer": 0,
+      "explanation": "I = ε/(R+r) = 10/(4+1) = 2 A। / I = 10/5 = 2 A."
+    },
+    {
+      "id": "C12PHY-03-066",
+      "q": "उपर्युक्त प्रश्न (ε=10 V, r=1 Ω, R=4 Ω) में बैटरी के टर्मिनलों के बीच विभवान्तर V होगा: / In the above circuit (ε=10 V, r=1 Ω, R=4 Ω), the terminal voltage V is:",
+      "options": [
+        "8 V",
+        "2 V",
+        "4 V",
+        "10 V"
+      ],
+      "answer": 0,
+      "explanation": "V = ε - Ir = 10 - (2×1) = 8 V (या V = IR = 2×4 = 8 V)। / V = 10 - 2 = 8 V."
+    },
+    {
+      "id": "C12PHY-03-067",
+      "q": "यदि n समान सेल (प्रत्येक ε, r) श्रेणीक्रम में जुड़े हों, तो तुल्य EMF और आंतरिक प्रतिरोध होंगे: / When n identical cells (ε, r) are connected in series, equivalent EMF and internal resistance are:",
+      "options": [
+        "nε, nr",
+        "ε, r/n",
+        "nε, r/n",
+        "ε, nr"
+      ],
+      "answer": 0,
+      "explanation": "श्रेणीक्रम में EMF और आंतरिक प्रतिरोध दोनों जुड़ जाते हैं। / Both EMF and internal resistance add up in series."
+    },
+    {
+      "id": "C12PHY-03-068",
+      "q": "यदि n समान सेल (प्रत्येक ε, r) समानांतर क्रम में जुड़े हों, तो तुल्य EMF और आंतरिक प्रतिरोध होंगे: / When n identical cells (ε, r) are connected in parallel, equivalent EMF and internal resistance are:",
+      "options": [
+        "ε/n, r",
+        "nε, r/n",
+        "nε, nr",
+        "ε, r/n"
+      ],
+      "answer": 3,
+      "explanation": "समानांतर क्रम में EMF वही रहता है और आंतरिक प्रतिरोध r/n हो जाता है। / EMF stays ε; internal resistance becomes r/n."
+    },
+    {
+      "id": "C12PHY-03-069",
+      "q": "श्रेणीक्रम में सेलों का संयोजन कब अधिकतम धारा देता है? / Series combination of cells gives maximum current when:",
+      "options": [
+        "R = r/n",
+        "R >> nr (बाह्य प्रतिरोध अधिक हो) / External resistance R is very large",
+        "R = 0",
+        "R << r"
+      ],
+      "answer": 1,
+      "explanation": "R >> nr होने पर I ≈ nε/R जो एक सेल से n गुना अधिक है। / Series helps when external resistance R is much larger than nr."
+    },
+    {
+      "id": "C12PHY-03-070",
+      "q": "समानांतर क्रम में सेलों का संयोजन कब अधिकतम धारा देता है? / Parallel combination of cells is advantageous when:",
+      "options": [
+        "R = nr",
+        "R << r (बाह्य प्रतिरोध बहुत कम हो) / External resistance R is very small",
+        "R = ∞",
+        "R >> nr"
+      ],
+      "answer": 1,
+      "explanation": "R << r/n होने पर I ≈ nε/r प्राप्त होती है। / Parallel helps when external resistance R is much smaller than r."
+    },
+    {
+      "id": "C12PHY-03-071",
+      "q": "एक सेल का खुला परिपथ विभव 2 V है। जब इससे 2 A धारा ली जाती है तो टर्मिनल विभव 1.6 V रह जाता है। सेल का आंतरिक प्रतिरोध होगा: / A cell has EMF 2 V. When delivering 2 A, its terminal voltage drops to 1.6 V. Its internal resistance is:",
+      "options": [
+        "1.0 Ω",
+        "0.2 Ω",
+        "0.4 Ω",
+        "0.8 Ω"
+      ],
+      "answer": 1,
+      "explanation": "r = (ε - V)/I = (2 - 1.6)/2 = 0.2 Ω। / r = 0.4 / 2 = 0.2 Ω."
+    },
+    {
+      "id": "C12PHY-03-072",
+      "q": "यदि बाह्य प्रतिरोध R में धारा I₁ हो जब R₁ जुड़ा हो, और I₂ जब R₂ जुड़ा हो, तो सेल का आंतरिक प्रतिरोध: / If a cell of internal resistance r sends current I through R, and terminal voltage is V, then r equals:",
+      "options": [
+        "R (ε/V - 1)",
+        "R (V/ε - 1)",
+        "V / I",
+        "ε / (I + R)"
+      ],
+      "answer": 0,
+      "explanation": "V = εR/(R+r) ⇒ r = R(ε/V - 1)। / r = R(ε/V - 1)."
+    },
+    {
+      "id": "C12PHY-03-073",
+      "q": "किरचॉफ का प्रथम नियम (संधि नियम / KCL) किस भौतिक राशि के संरक्षण पर आधारित है? / Kirchhoff's first rule (Junction rule / KCL) is based on conservation of:",
+      "options": [
+        "ऊर्जा / Energy",
+        "संवेग / Momentum",
+        "द्रव्यमान / Mass",
+        "आवेश / Charge"
+      ],
+      "answer": 3,
+      "explanation": "किसी संधि पर आने वाली कुल धारा जाने वाली कुल धारा के बराबर होती है (ΣI = 0)। / Sum of currents entering equals sum leaving (charge conservation)."
+    },
+    {
+      "id": "C12PHY-03-074",
+      "q": "किरचॉफ का द्वितीय नियम (लूप नियम / KVL) किस संरक्षण सिद्धांत पर आधारित है? / Kirchhoff's second rule (Loop rule / KVL) is based on conservation of:",
+      "options": [
+        "कोणीय संवेग / Angular momentum",
+        "आवेश / Charge",
+        "रेखीय संवेग / Linear momentum",
+        "ऊर्जा / Energy"
+      ],
+      "answer": 3,
+      "explanation": "किसी बंद लूप में सभी विभवान्तरों का बीजगणितीय योग शून्य होता है (ΣΔV = 0)। / Algebraic sum of potential changes around a closed loop is zero."
+    },
+    {
+      "id": "C12PHY-03-075",
+      "q": "किरचॉफ के संधि नियम के अनुसार किसी संधि पर ∑I = ? / According to Kirchhoff's junction law, at any node ΣI equals:",
+      "options": [
+        "∞",
+        "0",
+        "V/R",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "किसी संधि पर आवेश एकत्रित नहीं हो सकता, अतः ΣI = 0। / No charge accumulates at a junction, so ΣI = 0."
+    },
+    {
+      "id": "C12PHY-03-076",
+      "q": "व्हीटस्टोन सेतु (Wheatstone bridge) की संतुलन अवस्था की शर्त क्या है (जहाँ P, Q, R, S चारों भुजाओं के प्रतिरोध हैं)? / The balance condition of a Wheatstone bridge with resistors P, Q, R, S is:",
+      "options": [
+        "P + Q = R + S",
+        "P × Q = R × S",
+        "P / Q = R / S",
+        "P / R = S / Q"
+      ],
+      "answer": 2,
+      "explanation": "संतुलन अवस्था में धारामापी (galvanometer) से कोई धारा नहीं बहती और P/Q = R/S होता है। / At balance, zero current flows through the galvanometer and P/Q = R/S."
+    },
+    {
+      "id": "C12PHY-03-077",
+      "q": "संतुलित व्हीटस्टोन सेतु में धारामापी (galvanometer) से प्रवाहित धारा कितनी होती है? / In a balanced Wheatstone bridge, the current through the galvanometer is:",
+      "options": [
+        "शून्य / Zero",
+        "अधिकतम / Maximum",
+        "ε / G",
+        "I / 2"
+      ],
+      "answer": 0,
+      "explanation": "दोनों मध्य बिंदुओं का विभव समान होने से धारामापी में धारा शून्य होती है। / Both bridge nodes are at equal potential, so I_g = 0."
+    },
+    {
+      "id": "C12PHY-03-078",
+      "q": "व्हीटस्टोन सेतु सबसे अधिक सुग्राही (sensitive) कब होता है? / When is a Wheatstone bridge most sensitive?",
+      "options": [
+        "जब बैटरी उलटी हो / When battery is reversed",
+        "जब P >> Q हो / When P >> Q",
+        "जब चारों प्रतिरोध समान क्रम (लगभग बराबर) के हों / When all four resistances are of the same order",
+        "जब G = ∞ हो / When G = ∞"
+      ],
+      "answer": 2,
+      "explanation": "P ≈ Q ≈ R ≈ S होने पर अल्प असंतुलन से भी पर्याप्त विक्षेप मिलता है। / Maximum sensitivity occurs when all four arms are comparable."
+    },
+    {
+      "id": "C12PHY-03-079",
+      "q": "संतुलित व्हीटस्टोन सेतु में यदि बैटरी और धारामापी की स्थितियाँ आपस में बदल दी जाएँ, तो संतुलन पर क्या प्रभाव पड़ता है? / If battery and galvanometer are interchanged in a balanced Wheatstone bridge:",
+      "options": [
+        "प्रतिरोध दोगुना हो जाता है / Resistance doubles",
+        "धारा शून्य हो जाती है / All currents become zero",
+        "सेतु असंतुलित हो जाता है / The bridge becomes unbalanced",
+        "सेतु संतुलित ही रहता है / The bridge remains balanced"
+      ],
+      "answer": 3,
+      "explanation": "संतुलन शर्त P/Q = R/S ⇔ P/R = Q/S अपरिवर्तित रहती है। / Balance condition remains unchanged."
+    },
+    {
+      "id": "C12PHY-03-080",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] मीटर सेतु (Meter bridge) किस सिद्धांत पर कार्य करता है? / On which principle does a meter bridge work?",
+      "options": [
+        "व्हीटस्टोन सेतु / Wheatstone bridge",
+        "ओम के नियम केवल / Ohm's law only",
+        "किरचॉफ का संधि नियम केवल / KCL only",
+        "फैराडे के नियम / Faraday's law"
+      ],
+      "answer": 0,
+      "explanation": "मीटर सेतु संतुलित व्हीटस्टोन सेतु का प्रायोगिक रूप है। / Meter bridge is a practical form of Wheatstone bridge. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-081",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] मीटर सेतु का तार सामान्यतः किस धातु/मिश्रधातु का बनाया जाता है? / The wire of a meter bridge is usually made of:",
+      "options": [
+        "लोहा / Iron",
+        "एल्युमीनियम / Aluminium",
+        "ताँबा / Copper",
+        "मैंगनिन या कॉन्सटैंटन / Manganin or Constantan"
+      ],
+      "answer": 3,
+      "explanation": "इनका प्रतिरोध ताप गुणांक अत्यंत कम और प्रतिरोधकता उच्च होती है। / Low temperature coefficient and high resistivity. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-082",
+      "q": "एक संतुलित व्हीटस्टोन सेतु में P = 4 Ω, Q = 6 Ω और R = 8 Ω है। अज्ञात प्रतिरोध S का मान होगा: / In a balanced Wheatstone bridge, P = 4 Ω, Q = 6 Ω and R = 8 Ω. Then S is:",
+      "options": [
+        "12 Ω",
+        "3 Ω",
+        "5.33 Ω",
+        "16 Ω"
+      ],
+      "answer": 0,
+      "explanation": "P/Q = R/S ⇒ 4/6 = 8/S ⇒ S = 48/4 = 12 Ω। / S = QR/P = 48/4 = 12 Ω."
+    },
+    {
+      "id": "C12PHY-03-083",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक मीटर सेतु में संतुलन बिंदु सिरे A से 40 cm दूरी पर प्राप्त होता है। यदि ज्ञात प्रतिरोध S = 15 Ω हो, तो अज्ञात प्रतिरोध R होगा: / In a meter bridge, balance length is 40 cm from A with known resistance S = 15 Ω. Unknown resistance R is:",
+      "options": [
+        "10 Ω",
+        "15 Ω",
+        "6 Ω",
+        "22.5 Ω"
+      ],
+      "answer": 0,
+      "explanation": "R/S = l/(100-l) = 40/60 = 2/3 ⇒ R = (2/3)×15 = 10 Ω। / R = (40/60)×15 = 10 Ω. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-084",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] विभवमापी (Potentiometer) किसी सेल का EMF सही-सही क्यों माप सकता है? / Why can a potentiometer measure EMF of a cell accurately?",
+      "options": [
+        "संतुलन बिंदु पर सेल से कोई धारा नहीं लेता / It draws no current from the cell at balance",
+        "यह AC पर कार्य करता है / It works on AC",
+        "इसका तार छोटा है / Its wire is very short",
+        "इसका प्रतिरोध शून्य है / Its resistance is zero"
+      ],
+      "answer": 0,
+      "explanation": "शून्य विक्षेप विधि से V = ε - 0 = ε प्राप्त होता है। / Null deflection ensures zero current draw, measuring true EMF. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-085",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] विभवमापी की सुग्राहिता बढ़ाने के लिए क्या करना चाहिए? / How can the sensitivity of a potentiometer be increased?",
+      "options": [
+        "विभव प्रवणता (V/L) को कम करके / By decreasing potential gradient (V/L)",
+        "तार की लंबाई घटाकर / By shortening the wire",
+        "विभव प्रवणता बढ़ाकर / By increasing potential gradient",
+        "धारा बढ़ाकर / By increasing current"
+      ],
+      "answer": 0,
+      "explanation": "तार की लंबाई बढ़ाने पर विभव प्रवणता घटती है और संतुलन लंबाई बढ़कर अधिक सटीक हो जाती है। / Lower potential gradient gives greater sensitivity. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-086",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] विभव प्रवणता (k = V/L) का SI मात्रक क्या होता है? / What is the SI unit of potential gradient in a potentiometer?",
+      "options": [
+        "V · m",
+        "Ω / m",
+        "A / m",
+        "V / m"
+      ],
+      "answer": 3,
+      "explanation": "k = ΔV/ΔL का मात्रक वोल्ट प्रति मीटर (V/m) है। / Unit is V/m. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-087",
+      "q": "कथन (A): धातुओं का ताप बढ़ाने पर उनकी चालकता घट जाती है। कारण (R): ताप बढ़ने पर मुक्त इलेक्ट्रॉनों की टक्करों की आवृत्ति बढ़ जाती है जिससे विश्रांति काल τ घट जाता है। / Assertion (A): Conductivity of metals decreases with temperature. Reason (R): Collision frequency increases, decreasing relaxation time τ.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "σ = ne²τ/m; τ घटने से σ घटती है। / Decreasing τ directly lowers conductivity σ."
+    },
+    {
+      "id": "C12PHY-03-088",
+      "q": "कथन (A): किरचॉफ का लूप नियम ऊर्जा संरक्षण पर आधारित है। कारण (R): स्थिरवैद्युत बल संरक्षी बल है। / Assertion (A): Kirchhoff's loop rule follows from energy conservation. Reason (R): Electrostatic force is conservative.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "बंद लूप में संरक्षी क्षेत्र द्वारा कुल कार्य शून्य होने से ΣΔV = 0। / Work around a closed loop in a conservative field is zero."
+    },
+    {
+      "id": "C12PHY-03-089",
+      "q": "कथन (A): किसी तार को खींचकर दोगुना लंबा करने पर प्रतिरोधकता दोगुनी हो जाती है। कारण (R): प्रतिरोधकता पदार्थ की प्रकृति और ताप पर निर्भर करती है। / Assertion (A): Stretching a wire to double its length doubles its resistivity. Reason (R): Resistivity depends on material and temperature.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं / Both A and R are true",
+        "A और R दोनों असत्य हैं / Both A and R are false"
+      ],
+      "answer": 0,
+      "explanation": "खींचने पर प्रतिरोध चार गुना होता है, प्रतिरोधकता अपरिवर्तित रहती है। / Resistivity does not change on stretching."
+    },
+    {
+      "id": "C12PHY-03-090",
+      "q": "कथन (A): घरेलू परिपथों में सभी उपकरण समानांतर क्रम में जोड़े जाते हैं। कारण (R): समानांतर क्रम में प्रत्येक उपकरण को समान विभवान्तर (220 V) मिलता है। / Assertion (A): Domestic appliances are connected in parallel. Reason (R): Every appliance gets the same supply voltage (220 V).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "समानांतर संयोजन से प्रत्येक उपकरण स्वतंत्र रूप से समान वोल्टता पर चलता है। / Parallel wiring ensures independent operation at full voltage."
+    },
+    {
+      "id": "C12PHY-03-091",
+      "q": "एक तार में समय t पर प्रवाहित आवेश q = 3t² + 2t + 5 है। t = 2 s पर तात्क्षणिक धारा होगी: / Charge passing through a wire is q = 3t² + 2t + 5 coulombs. Instantaneous current at t = 2 s is:",
+      "options": [
+        "12 A",
+        "16 A",
+        "21 A",
+        "14 A"
+      ],
+      "answer": 3,
+      "explanation": "I = dq/dt = 6t + 2; t = 2 पर I = 6(2) + 2 = 14 A। / I = 6t + 2 = 14 A at t=2 s."
+    },
+    {
+      "id": "C12PHY-03-092",
+      "q": "एक तार में धारा I = 2t + 1 A बहती है। t = 0 से t = 3 s तक प्रवाहित कुल आवेश होगा: / Current I = 2t + 1 A flows through a wire. Total charge passed from t = 0 to t = 3 s is:",
+      "options": [
+        "12 C",
+        "15 C",
+        "7 C",
+        "9 C"
+      ],
+      "answer": 0,
+      "explanation": "q = ∫₀³ (2t+1)dt = [t²+t]₀³ = 9 + 3 = 12 C। / q = 9 + 3 = 12 C."
+    },
+    {
+      "id": "C12PHY-03-093",
+      "q": "1 Ω, 2 Ω और 3 Ω के प्रतिरोधकों से न्यूनतम तुल्य प्रतिरोध प्राप्त करने के लिए इन्हें कैसे जोड़ें? / To get minimum resistance from 1 Ω, 2 Ω and 3 Ω, connect them in:",
+      "options": [
+        "कोई भी क्रम / Any order",
+        "समानांतर क्रम में / Parallel",
+        "दो श्रेणी एक समानांतर / Two series one parallel",
+        "श्रेणीक्रम में / Series"
+      ],
+      "answer": 1,
+      "explanation": "समानांतर क्रम में R_eq = 6/11 Ω (< 1 Ω)। / Parallel gives 6/11 Ω."
+    },
+    {
+      "id": "C12PHY-03-094",
+      "q": "एक आदर्श वोल्टमीटर का प्रतिरोध कितना होना चाहिए? / What is the resistance of an ideal voltmeter?",
+      "options": [
+        "शून्य (0) / Zero (0)",
+        "100 Ω",
+        "1 Ω",
+        "अनंत (∞) / Infinite (∞)"
+      ],
+      "answer": 3,
+      "explanation": "ताकि यह परिपथ से कोई धारा न खींचे। / So that it draws no current from the circuit."
+    },
+    {
+      "id": "C12PHY-03-095",
+      "q": "एक आदर्श अमीटर का प्रतिरोध कितना होना चाहिए? / What is the resistance of an ideal ammeter?",
+      "options": [
+        "शून्य (0) / Zero (0)",
+        "अनंत (∞) / Infinite (∞)",
+        "10 Ω",
+        "1000 Ω"
+      ],
+      "answer": 0,
+      "explanation": "ताकि इसके सिरों पर कोई विभव पतन न हो। / So that it introduces no voltage drop."
+    },
+    {
+      "id": "C12PHY-03-096",
+      "q": "विद्युत फ्यूज (electric fuse) किस गुण के आधार पर बनाया जाता है? / An electric fuse wire is chosen to have:",
+      "options": [
+        "उच्च प्रतिरोध और उच्च गलनांक / High resistance and high melting point",
+        "कम प्रतिरोध और उच्च गलनांक / Low resistance and high melting point",
+        "शून्य प्रतिरोध / Zero resistance",
+        "उच्च प्रतिरोध और कम गलनांक / High resistance and low melting point"
+      ],
+      "answer": 3,
+      "explanation": "अतिधारा पर यह शीघ्र गर्म होकर पिघल जाता है और परिपथ की रक्षा करता है। / Melts quickly during overcurrent to protect appliances."
+    },
+    {
+      "id": "C12PHY-03-097",
+      "q": "एक तांबे के तार का 0°C पर प्रतिरोध 10 Ω है। यदि α = 0.004 /°C हो, तो 100°C पर इसका प्रतिरोध होगा: / A copper wire has resistance 10 Ω at 0°C. If α = 0.004 /°C, its resistance at 100°C is:",
+      "options": [
+        "14 Ω",
+        "40 Ω",
+        "10.4 Ω",
+        "12 Ω"
+      ],
+      "answer": 0,
+      "explanation": "R_t = R_0(1 + αΔt) = 10(1 + 0.004×100) = 14 Ω। / R_t = 10(1.4) = 14 Ω."
+    },
+    {
+      "id": "C12PHY-03-098",
+      "q": "एक सेल का EMF 1.5 V है और आंतरिक प्रतिरोध 0.5 Ω है। इससे अधिकतम कितनी धारा प्राप्त की जा सकती है (शॉर्ट-सर्किट में)? / Maximum current obtainable from a 1.5 V cell of internal resistance 0.5 Ω is:",
+      "options": [
+        "6 A",
+        "0.75 A",
+        "1.5 A",
+        "3 A"
+      ],
+      "answer": 3,
+      "explanation": "R = 0 रखने पर I_max = ε/r = 1.5/0.5 = 3 A। / I_max = 1.5/0.5 = 3 A."
+    },
+    {
+      "id": "C12PHY-03-099",
+      "q": "दो सेल 2 V (r=1 Ω) और 4 V (r=1 Ω) श्रेणीक्रम में एक ही दिशा में जुड़े हैं। तुल्य EMF और आंतरिक प्रतिरोध होंगे: / Two cells of 2 V (1 Ω) and 4 V (1 Ω) are connected in aiding series. Equivalent EMF and r are:",
+      "options": [
+        "3 V, 1 Ω",
+        "2 V, 2 Ω",
+        "6 V, 0.5 Ω",
+        "6 V, 2 Ω"
+      ],
+      "answer": 3,
+      "explanation": "ε_eq = 2+4 = 6 V, r_eq = 1+1 = 2 Ω। / ε_eq = 6 V, r_eq = 2 Ω."
+    },
+    {
+      "id": "C12PHY-03-100",
+      "q": "दो सेल 2 V (1 Ω) और 4 V (1 Ω) विपरीत क्रम (opposing series) में जुड़े हैं। तुल्य EMF और आंतरिक प्रतिरोध होंगे: / If the above two cells are connected in opposing series, equivalent EMF and r are:",
+      "options": [
+        "6 V, 2 Ω",
+        "2 V, 0 Ω",
+        "4 V, 1 Ω",
+        "2 V, 2 Ω"
+      ],
+      "answer": 3,
+      "explanation": "ε_eq = 4 - 2 = 2 V, किंतु आंतरिक प्रतिरोध जुड़ते हैं r_eq = 1+1 = 2 Ω। / ε_eq = 2 V, r_eq = 2 Ω."
+    },
+    {
+      "id": "C12PHY-03-101",
+      "q": "4 समान प्रतिरोधक (प्रत्येक 8 Ω) को समानांतर क्रम में जोड़ने पर तुल्य प्रतिरोध होगा: / Equivalent resistance of four 8 Ω resistors in parallel is:",
+      "options": [
+        "1 Ω",
+        "2 Ω",
+        "4 Ω",
+        "32 Ω"
+      ],
+      "answer": 1,
+      "explanation": "R_eq = 8/4 = 2 Ω। / R_eq = 2 Ω."
+    },
+    {
+      "id": "C12PHY-03-102",
+      "q": "एक 3 Ω और एक 6 Ω प्रतिरोधक के समानांतर संयोजन को 4 Ω के साथ श्रेणीक्रम में जोड़ने पर कुल प्रतिरोध होगा: / A 3 Ω and 6 Ω parallel combination in series with 4 Ω gives total resistance:",
+      "options": [
+        "13 Ω",
+        "5 Ω",
+        "6 Ω",
+        "2 Ω"
+      ],
+      "answer": 2,
+      "explanation": "समानांतर: (3×6)/9 = 2 Ω; श्रेणीक्रम: 2 + 4 = 6 Ω। / Parallel = 2 Ω; total = 2+4 = 6 Ω."
+    },
+    {
+      "id": "C12PHY-03-103",
+      "q": "ओम के नियम की वैधता की शर्त क्या है? / What is the necessary condition for Ohm's law to hold?",
+      "options": [
+        "विभव प्रत्यावर्ती हो / Voltage must be AC",
+        "ताप व भौतिक अवस्थाएँ नियत रहें / Temperature and physical conditions remain constant",
+        "तार बहुत लंबा हो / Wire must be very long",
+        "धारा बहुत अधिक हो / Current must be very large"
+      ],
+      "answer": 1,
+      "explanation": "भौतिक अवस्थाएँ जैसे ताप व यांत्रिक विकृति स्थिर रहने पर ही V ∝ I। / Constant temperature and mechanical state."
+    },
+    {
+      "id": "C12PHY-03-104",
+      "q": "विशिष्ट चालकता (σ) का मात्रक निम्न में से क्या नहीं है? / Which of the following is NOT a unit of conductivity (σ)?",
+      "options": [
+        "S m⁻¹",
+        "Ω m",
+        "mho m⁻¹",
+        "Ω⁻¹ m⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "Ω m प्रतिरोधकता (ρ) का मात्रक है, चालकता का नहीं। / Ω m is the unit of resistivity."
+    },
+    {
+      "id": "C12PHY-03-105",
+      "q": "किसी परिपथ में 2 A की धारा से 10 V विभवान्तर उत्पन्न करने वाले प्रतिरोध का मान होगा: / Resistance across which 2 A current produces 10 V is:",
+      "options": [
+        "5 Ω",
+        "20 Ω",
+        "0.2 Ω",
+        "12 Ω"
+      ],
+      "answer": 0,
+      "explanation": "R = V/I = 10/2 = 5 Ω। / R = 10/2 = 5 Ω."
+    },
+    {
+      "id": "C12PHY-03-106",
+      "q": "यदि एक चालक का प्रतिरोध R है, तो उसकी चालकता (σ), लंबाई (L) और क्षेत्रफल (A) के पदों में सही सूत्र है: / Resistance R in terms of conductivity σ, length L and area A is:",
+      "options": [
+        "R = σ A / L",
+        "R = L / (σ A)",
+        "R = σ L / A",
+        "R = A / (σ L)"
+      ],
+      "answer": 1,
+      "explanation": "R = ρL/A और ρ = 1/σ से R = L/(σA)। / R = L/(σA)."
+    },
+    {
+      "id": "C12PHY-03-107",
+      "q": "एक तार के प्रतिरोध को मापने के लिए 2 V बैटरी लगाने पर 0.5 A धारा बहती है। तार में ऊर्जा क्षय की दर होगी: / Rate of energy dissipation when a 2 V battery drives 0.5 A through a wire is:",
+      "options": [
+        "0.25 W",
+        "2.5 W",
+        "1 W",
+        "4 W"
+      ],
+      "answer": 2,
+      "explanation": "P = VI = 2 × 0.5 = 1 W। / P = 2 × 0.5 = 1 W."
+    },
+    {
+      "id": "C12PHY-03-108",
+      "q": "वैद्युत परिपथ में ऊर्जा व्यय की दर को क्या कहते हैं? / What is the rate of dissipation of electrical energy in a circuit called?",
+      "options": [
+        "वैद्युत धारिता / Capacitance",
+        "विभव / Potential",
+        "विभवान्तर / Potential difference",
+        "वैद्युत शक्ति / Electrical power"
+      ],
+      "answer": 3,
+      "explanation": "P = W/t = VI वैद्युत शक्ति है; SI मात्रक वाट (W) है। / P = W/t is electrical power."
+    },
+    {
+      "id": "C12PHY-03-109",
+      "q": "1 वाट (W) किसके बराबर होता है? / 1 watt (W) is equal to:",
+      "options": [
+        "1 J · s",
+        "1 C / s",
+        "1 V / A",
+        "1 J / s"
+      ],
+      "answer": 3,
+      "explanation": "1 W = 1 जूल/सेकंड। / 1 W = 1 J/s."
+    },
+    {
+      "id": "C12PHY-03-110",
+      "q": "वैद्युत धारा की दिशा परंपरागत रूप से किस ओर मानी जाती है? / Conventional direction of electric current is taken along:",
+      "options": [
+        "इलेक्ट्रॉनों के प्रवाह की दिशा / Direction of electron flow",
+        "धनावेशों के प्रवाह की दिशा / Direction of flow of positive charges",
+        "निम्न से उच्च विभव की ओर / Lower to higher potential",
+        "क्षेत्र के विपरीत / Opposite to electric field"
+      ],
+      "answer": 1,
+      "explanation": "इलेक्ट्रॉनों के प्रवाह के विपरीत (उच्च से निम्न विभव की ओर)। / Opposite to electron flow, from higher to lower potential."
+    },
+    {
+      "id": "C12PHY-03-111",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] निम्न में से किस उपकरण से किसी सेल का आंतरिक प्रतिरोध ज्ञात किया जा सकता है? / Which instrument is commonly used in UP Board labs to find internal resistance of a primary cell accurately?",
+      "options": [
+        "गैल्वेनोमीटर केवल / Galvanometer only",
+        "साधारण अमीटर / Simple ammeter",
+        "विभवमापी / Potentiometer",
+        "ट्रांसफार्मर / Transformer"
+      ],
+      "answer": 2,
+      "explanation": "विभवमापी शून्य विक्षेप पर कार्य करके सटीक मान देता है। / Potentiometer uses null method for accurate measurement. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-112",
+      "q": "जब एक बंद परिपथ में धारा प्रवाहित हो रही है, तो बाह्य प्रतिरोध R में धारा किसकी दिशा में बहती है? / Inside the external resistor connected to a cell, conventional current flows from:",
+      "options": [
+        "धन टर्मिनल से ऋण टर्मिनल की ओर / Positive to negative terminal",
+        "बदलती रहती है / Alternates",
+        "शून्य / Zero",
+        "ऋण से धन की ओर / Negative to positive terminal"
+      ],
+      "answer": 0,
+      "explanation": "बाह्य परिपथ में धारा + से - की ओर और सेल के भीतर - से + की ओर बहती है। / External: + to -; inside cell: - to +."
+    },
+    {
+      "id": "C12PHY-03-113",
+      "q": "सेल के भीतर (इलेक्ट्रोलाइट में) पारंपरिक धारा किस दिशा में बहती है? / Inside a discharging cell, conventional current flows from:",
+      "options": [
+        "धन से ऋण टर्मिनल की ओर / Positive to negative terminal",
+        "ऋण टर्मिनल से धन टर्मिनल की ओर / Negative to positive terminal",
+        "बाहर की ओर / Outward",
+        "शून्य / Zero"
+      ],
+      "answer": 1,
+      "explanation": "बंद लूप पूरा करने के लिए सेल के अंदर धारा ऋण से धन इलेक्ट्रोड की ओर चलती है। / Inside the cell, current flows from - to + terminal."
+    },
+    {
+      "id": "C12PHY-03-114",
+      "q": "किसी परिपथ की किसी शाखा में प्रतिरोध R में ऊर्जा क्षय I²R होता है। इसे कौन-सा नियम कहते हैं? / Heat dissipated H = I²Rt in a resistor is known as:",
+      "options": [
+        "जूल का तापन नियम / Joule's law of heating",
+        "ओम का नियम / Ohm's law",
+        "फैराडे का नियम / Faraday's law",
+        "लेंज का नियम / Lenz's law"
+      ],
+      "answer": 0,
+      "explanation": "जूल के नियम के अनुसार उत्पन्न ऊष्मा I², R और t के अनुक्रमानुपाती होती है। / H = I²Rt is Joule's law of heating."
+    },
+    {
+      "id": "C12PHY-03-115",
+      "q": "श्रेणीक्रम में जुड़े प्रतिरोधकों में कौन-सी भौतिक राशि समान होती है? / Which quantity is the same across all resistors connected in series?",
+      "options": [
+        "शक्ति (P) / Power (P)",
+        "विद्युत धारा (I) / Electric current (I)",
+        "विभवान्तर (V) / Potential difference (V)",
+        "ऊष्मा (H) / Heat (H)"
+      ],
+      "answer": 1,
+      "explanation": "श्रेणीक्रम में धारा के प्रवाह का केवल एक मार्ग होता है। / Only one path exists, so current I is identical."
+    },
+    {
+      "id": "C12PHY-03-116",
+      "q": "समानांतर क्रम में जुड़े प्रतिरोधकों के बीच कौन-सी भौतिक राशि समान होती है? / Which quantity is the same across all resistors connected in parallel?",
+      "options": [
+        "आवेश घनत्व / Charge density",
+        "प्रतिरोध (R) / Resistance (R)",
+        "विद्युत धारा (I) / Electric current (I)",
+        "विभवान्तर (V) / Potential difference (V)"
+      ],
+      "answer": 3,
+      "explanation": "सभी प्रतिरोधक समान दो बिंदुओं के बीच जुड़े होते हैं, अतः V समान होता है। / All share the same two nodes, so V is identical."
+    },
+    {
+      "id": "C12PHY-03-117",
+      "q": "एक तार का प्रतिरोध 20 Ω है। इसे 4 बराबर भागों में काटकर सभी को समानांतर क्रम में जोड़ा जाता है। तुल्य प्रतिरोध होगा: / A 20 Ω wire is cut into 4 equal pieces and connected in parallel. Equivalent resistance is:",
+      "options": [
+        "80 Ω",
+        "20 Ω",
+        "1.25 Ω",
+        "5 Ω"
+      ],
+      "answer": 2,
+      "explanation": "प्रत्येक टुकड़े का प्रतिरोध = 20/4 = 5 Ω; समानांतर में 5/4 = 1.25 Ω। / Each piece = 5 Ω; 4 in parallel = 1.25 Ω."
+    },
+    {
+      "id": "C12PHY-03-118",
+      "q": "एक तार का प्रतिरोध R है। इसे n बराबर टुकड़ों में काटकर समानांतर क्रम में जोड़ने पर तुल्य प्रतिरोध होगा: / A wire of resistance R is cut into n equal pieces and connected in parallel. Equivalent resistance is:",
+      "options": [
+        "R / n",
+        "nR",
+        "n²R",
+        "R / n²"
+      ],
+      "answer": 3,
+      "explanation": "प्रत्येक टुकड़ा R/n; समानांतर क्रम में (R/n)/n = R/n²। / Each piece is R/n; parallel gives R/n²."
+    },
+    {
+      "id": "C12PHY-03-119",
+      "q": "किसी परिपथ में धारा घनत्व (J) का मान ज्ञात कीजिए यदि 2 mm² अनुप्रस्थ काट से 4 A धारा प्रवाहित हो रही है। / Find current density if 4 A flows through a cross-section of 2 mm².",
+      "options": [
+        "2 × 10³ A/m²",
+        "2 × 10⁶ A/m²",
+        "8 × 10⁶ A/m²",
+        "2 A/m²"
+      ],
+      "answer": 1,
+      "explanation": "J = I/A = 4/(2×10⁻⁶) = 2 × 10⁶ A/m²। / J = 4 / 2×10⁻⁶ = 2 × 10⁶ A/m²."
+    },
+    {
+      "id": "C12PHY-03-120",
+      "q": "यदि एक चालक के सिरों के बीच विभवान्तर V बढ़ाकर 2V कर दिया जाए (नियत ताप पर), तो अनुगमन वेग v_d: / If potential difference across a conductor at constant temperature is doubled, drift velocity:",
+      "options": [
+        "अपरिवर्तित रहता है / Remains unchanged",
+        "आधा हो जाता है / Halves",
+        "दोगुना हो जाता है / Doubles",
+        "चार गुना हो जाता है / Quadruples"
+      ],
+      "answer": 2,
+      "explanation": "v_d = eEτ/m = eVτ/(mL) ⇒ v_d ∝ V। / v_d is proportional to V."
+    },
+    {
+      "id": "C12PHY-03-121",
+      "q": "ताँबे के तार की लंबाई L को दोगुना किया जाए (समान वोल्टता V पर), तो अनुगमन वेग v_d: / If length of a conductor is doubled at constant applied voltage V, drift velocity:",
+      "options": [
+        "दोगुना हो जाता है / Doubles",
+        "चार गुना हो जाता है / Quadruples",
+        "आधा हो जाता है / Halves",
+        "अपरिवर्तित रहता है / Remains unchanged"
+      ],
+      "answer": 2,
+      "explanation": "E = V/L, अतः L दोगुना होने पर E और v_d आधे हो जाते हैं। / Doubling L halves E and v_d."
+    },
+    {
+      "id": "C12PHY-03-122",
+      "q": "एक अनंत लंबाई की सीढ़ी (ladder) जैसे परिपथ को हल करने में सामान्यतः किस विधि का प्रयोग होता है? / Which assumption helps solve an infinite resistive ladder network?",
+      "options": [
+        "कुल प्रतिरोध शून्य होता है / Total resistance is zero",
+        "एक इकाई हटाने या जोड़ने से तुल्य प्रतिरोध नहीं बदलता / Adding or removing one section leaves equivalent resistance unchanged",
+        "धारा शून्य होती है / Current is zero",
+        "सभी प्रतिरोध श्रेणी में हैं / All are in series"
+      ],
+      "answer": 1,
+      "explanation": "अनंत आवर्ती संरचना में एक खंड के बाद भी तुल्य प्रतिरोध वही R रहता है। / Self-similarity means remaining ladder also has resistance R."
+    },
+    {
+      "id": "C12PHY-03-123",
+      "q": "किसी सेल की दक्षता (efficiency) जब वह R बाह्य प्रतिरोध में धारा भेजता है, क्या होती है? / The efficiency of a cell (internal resistance r) supplying load R is:",
+      "options": [
+        "r / (R + r)",
+        "R / (R + r)",
+        "R / r",
+        "(R + r) / R"
+      ],
+      "answer": 1,
+      "explanation": "η = आउटपुट शक्ति / कुल शक्ति = I²R / [I²(R+r)] = R/(R+r)। / η = R/(R+r)."
+    },
+    {
+      "id": "C12PHY-03-124",
+      "q": "अधिकतम शक्ति स्थानांतरण (R = r) की स्थिति में सेल की दक्षता कितनी होती है? / What is the efficiency of a cell at maximum power transfer (R = r)?",
+      "options": [
+        "75%",
+        "25%",
+        "100%",
+        "50%"
+      ],
+      "answer": 3,
+      "explanation": "η = r/(r+r) = 1/2 = 50%। / η = 50%."
+    },
+    {
+      "id": "C12PHY-03-125",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] निम्नलिखित में से किसका मान परिपथ के खुले होने पर अधिकतम होता है? / Which of the following is measured with a high-resistance voltmeter connected across a cell in open circuit?",
+      "options": [
+        "आंतरिक प्रतिरोध",
+        "विभव प्रवणता",
+        "लघु-पथन धारा",
+        "EMF (विद्युत वाहक बल)"
+      ],
+      "answer": 3,
+      "explanation": "खुले परिपथ (I≈0) में वोल्टमीटर लगभग EMF पढ़ता है। / Open-circuit terminal voltage equals EMF. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-126",
+      "q": "ओम के नियम का सत्यापन करते समय किस यंत्र को श्रेणीक्रम और किसको समानांतर क्रम में जोड़ते हैं? / To verify Ohm's law, how are ammeter and voltmeter connected?",
+      "options": [
+        "अमीटर श्रेणीक्रम में, वोल्टमीटर समानांतर क्रम में / Ammeter in series, voltmeter in parallel",
+        "दोनों श्रेणीक्रम में / Both in series",
+        "दोनों समानांतर क्रम में / Both in parallel",
+        "अमीटर समानांतर, वोल्टमीटर श्रेणी में / Ammeter parallel, voltmeter series"
+      ],
+      "answer": 0,
+      "explanation": "अमीटर धारा मापने हेतु श्रेणी में और वोल्टमीटर विभवान्तर मापने हेतु समानांतर में जोड़ा जाता है। / Standard circuit connection."
+    },
+    {
+      "id": "C12PHY-03-127",
+      "q": "विभवान्तर V और धारा I का अनुपात V/I सदैव प्रतिरोध R कहलाता है, चाहे चालक ओमीय हो या अनओमीय। इसका SI मात्रक है: / The ratio V/I defining resistance R at a given operating point has unit:",
+      "options": [
+        "सीमेन्स (S)",
+        "फैरड (F)",
+        "ओम (Ω)",
+        "हेनरी (H)"
+      ],
+      "answer": 2,
+      "explanation": "R = V/I का मात्रक सदैव ओम होता है। / Unit of R is ohm (Ω)."
+    },
+    {
+      "id": "C12PHY-03-128",
+      "q": "एक तार में I = 3 A धारा 4 सेकंड तक बहती है। तार से प्रवाहित कुल आवेश है: / Total charge flowing when 3 A passes for 4 s is:",
+      "options": [
+        "1.33 C",
+        "0.75 C",
+        "12 C",
+        "7 C"
+      ],
+      "answer": 2,
+      "explanation": "q = It = 3 × 4 = 12 C। / q = 12 C."
+    },
+    {
+      "id": "C12PHY-03-129",
+      "q": "1.5 V, 2 V और 2.5 V की तीन बैटरियाँ सहायता क्रम (aiding series) में जुड़ी हैं। परिणामी EMF होगा: / Resultant EMF of 1.5 V, 2 V and 2.5 V cells in aiding series is:",
+      "options": [
+        "1.5 V",
+        "6 V",
+        "2 V",
+        "3 V"
+      ],
+      "answer": 1,
+      "explanation": "ε = 1.5 + 2 + 2.5 = 6 V। / ε = 6 V."
+    },
+    {
+      "id": "C12PHY-03-130",
+      "q": "यदि तीन प्रतिरोधक 5 Ω, 10 Ω और 15 Ω श्रेणीक्रम में जुड़े हैं, तो तुल्य प्रतिरोध होगा: / Equivalent resistance of 5 Ω, 10 Ω and 15 Ω in series is:",
+      "options": [
+        "30 Ω",
+        "2.73 Ω",
+        "10 Ω",
+        "15 Ω"
+      ],
+      "answer": 0,
+      "explanation": "R_eq = 5 + 10 + 15 = 30 Ω। / R_eq = 30 Ω."
+    },
+    {
+      "id": "C12PHY-03-131",
+      "q": "एक बल्ब पर 220 V, 44 W लिखा है। यह 220 V पर कितनी धारा लेगा? / A bulb rated 220 V, 44 W draws a current of:",
+      "options": [
+        "0.2 A",
+        "0.5 A",
+        "2 A",
+        "5 A"
+      ],
+      "answer": 0,
+      "explanation": "I = P/V = 44/220 = 0.2 A। / I = 0.2 A."
+    },
+    {
+      "id": "C12PHY-03-132",
+      "q": "दो 2 Ω प्रतिरोधकों को समानांतर क्रम में जोड़ने पर तुल्य प्रतिरोध होगा: / Equivalent resistance of two 2 Ω resistors in parallel is:",
+      "options": [
+        "2 Ω",
+        "4 Ω",
+        "1 Ω",
+        "0.5 Ω"
+      ],
+      "answer": 2,
+      "explanation": "R_eq = 2/2 = 1 Ω। / R_eq = 1 Ω."
+    },
+    {
+      "id": "C12PHY-03-133",
+      "q": "एक 10 Ω प्रतिरोधक पर 5 V विभवान्तर लगाया गया है। इसमें शक्ति क्षय होगा: / Power dissipated in a 10 Ω resistor across 5 V is:",
+      "options": [
+        "5 W",
+        "50 W",
+        "2.5 W",
+        "0.5 W"
+      ],
+      "answer": 2,
+      "explanation": "P = V²/R = 25/10 = 2.5 W। / P = 2.5 W."
+    },
+    {
+      "id": "C12PHY-03-134",
+      "q": "एक चालक में 10²⁰ इलेक्ट्रॉन प्रति सेकंड प्रवाहित हो रहे हैं। धारा का मान लगभग होगा: / If 10²⁰ electrons cross a section per second, the current is:",
+      "options": [
+        "16 A",
+        "160 A",
+        "0.16 A",
+        "1.6 A"
+      ],
+      "answer": 0,
+      "explanation": "I = (n/t)e = 10²⁰ × 1.6×10⁻¹⁹ = 16 A। / I = 16 A."
+    },
+    {
+      "id": "C12PHY-03-135",
+      "q": "यदि एक चालक का I-V ग्राफ दिया हो, तो ग्राफ की ढाल (slope = ΔI/ΔV) क्या निरूपित करती है? / The slope (ΔI/ΔV) of a conductor's I-V graph represents:",
+      "options": [
+        "शक्ति (P) / Power (P)",
+        "आवेश (q) / Charge (q)",
+        "चालकत्व (G = 1/R) / Conductance (G = 1/R)",
+        "प्रतिरोध (R) / Resistance (R)"
+      ],
+      "answer": 2,
+      "explanation": "ΔI/ΔV = 1/R = चालकत्व। / Slope of I-V graph is 1/R."
+    },
+    {
+      "id": "C12PHY-03-136",
+      "q": "निम्न में से कौन-सी राशि धारावाही चालक में ताप बढ़ने पर बढ़ती है (धातु के लिए)? / For a metallic conductor, which quantity increases with temperature?",
+      "options": [
+        "विश्रांति काल (τ) / Relaxation time (τ)",
+        "चालकता (σ) / Conductivity (σ)",
+        "प्रतिरोधकता (ρ) / Resistivity (ρ)",
+        "गतिशीलता (μ) / Mobility (μ)"
+      ],
+      "answer": 2,
+      "explanation": "τ घटता है जिससे σ व μ घटते हैं और ρ बढ़ती है। / ρ increases while τ, σ, μ decrease."
+    },
+    {
+      "id": "C12PHY-03-137",
+      "q": "एक इलेक्ट्रॉनिक युक्ति में V-I वक्र का वह भाग जहाँ V बढ़ने पर I घटती है, क्या कहलाता है? / The region of a V-I curve where current decreases as voltage increases is called:",
+      "options": [
+        "संतृप्ति क्षेत्र / Saturation region",
+        "अतिचालक क्षेत्र / Superconducting region",
+        "ओमीय क्षेत्र / Ohmic region",
+        "ऋणात्मक प्रतिरोध क्षेत्र / Negative resistance region"
+      ],
+      "answer": 3,
+      "explanation": "जैसे GaAs और टनल डायोड में dV/dI < 0 होता है। / Negative differential resistance."
+    },
+    {
+      "id": "C12PHY-03-138",
+      "q": "विद्युत धारा का CGS विद्युत-चुम्बकीय मात्रक (emu) क्या है? / What is the CGS electromagnetic unit of current?",
+      "options": [
+        "ऐबएम्पियर (abampere) / Abampere",
+        "वोल्ट / Volt",
+        "ओम / Ohm",
+        "कूलॉम / Coulomb"
+      ],
+      "answer": 0,
+      "explanation": "1 abampere = 10 A। / 1 abampere = 10 A."
+    },
+    {
+      "id": "C12PHY-03-139",
+      "q": "1 एम्पियर कितने मिलीएम्पियर (mA) के बराबर होता है? / 1 ampere equals how many milliamperes (mA)?",
+      "options": [
+        "10⁻³ mA",
+        "100 mA",
+        "10⁶ mA",
+        "1000 mA"
+      ],
+      "answer": 3,
+      "explanation": "1 A = 10³ mA। / 1 A = 1000 mA."
+    },
+    {
+      "id": "C12PHY-03-140",
+      "q": "किसी परिपथ में धारा प्रवाह के दौरान विद्युत ऊर्जा का ऊष्मा में रूपांतरण क्यों होता है? / Why does electrical energy convert to heat in a resistor?",
+      "options": [
+        "मुक्त इलेक्ट्रॉनों की जालक आयनों से टक्करों के कारण / Collisions of drifting electrons with lattice ions",
+        "आवेश नष्ट होने से / Destruction of charge",
+        "गुरुत्वाकर्षण से / Gravity",
+        "चुम्बकीय बल से / Magnetic force"
+      ],
+      "answer": 0,
+      "explanation": "इलेक्ट्रॉन अपनी गतिज ऊर्जा जाली के आयनों को स्थानांतरित करते हैं। / Electrons transfer kinetic energy to vibrating lattice ions."
+    },
+    {
+      "id": "C12PHY-03-141",
+      "q": "धातु की प्रतिरोधकता ρ और ताप T के बीच रैखिक संबंध (लघु ताप परिवर्तन के लिए) है: / Approximate relation between resistivity and temperature for metals is:",
+      "options": [
+        "ρ_T = ρ_0 / [1 + α(T - T_0)]",
+        "ρ_T = ρ_0 α T²",
+        "ρ_T = ρ_0 [1 + α(T - T_0)]",
+        "ρ_T = ρ_0 e^(αT)"
+      ],
+      "answer": 2,
+      "explanation": "यह धातुओं के लिए मानक रैखिक सन्निकटन है। / Standard linear relation for metals."
+    },
+    {
+      "id": "C12PHY-03-142",
+      "q": "नाइक्रोम के लिए ρ-T ग्राफ 0 K पर कैसा होता है? / For nichrome, as temperature approaches 0 K, its resistivity:",
+      "options": [
+        "शून्य नहीं होती (अवशिष्ट प्रतिरोधकता रहती है) / Remains non-zero (residual resistivity)",
+        "ऋणात्मक हो जाती है / Becomes negative",
+        "शून्य हो जाती है / Becomes zero",
+        "अनंत हो जाती है / Becomes infinite"
+      ],
+      "answer": 0,
+      "explanation": "मिश्रधातु में अशुद्धि प्रकीर्णन के कारण 0 K पर भी अवशिष्ट प्रतिरोधकता होती है। / Nichrome exhibits residual resistivity even near 0 K."
+    },
+    {
+      "id": "C12PHY-03-143",
+      "q": "एक कार्बन/अर्धचालक के लिए ρ-T ग्राफ ताप बढ़ने पर कैसा होता है? / How does resistivity ρ vary with temperature T for a semiconductor?",
+      "options": [
+        "चरघातांकी रूप से घटता है / Decreases exponentially",
+        "पहले बढ़ता फिर घटता है / Rises then falls",
+        "रेखीय बढ़ता है / Increases linearly",
+        "नियत रहता है / Remains constant"
+      ],
+      "answer": 0,
+      "explanation": "ऊष्मीय उत्तेजन से आवेश वाहकों का घनत्व तेजी से बढ़ता है। / Carrier density rises rapidly, reducing ρ."
+    },
+    {
+      "id": "C12PHY-03-144",
+      "q": "एक 60 W के पंखे को प्रतिदिन 10 घंटे चलाया जाता है। 30 दिनों में व्यय ऊर्जा (यूनिट/kWh में) होगी: / A 60 W fan runs 10 hours daily for 30 days. Energy consumed in kWh is:",
+      "options": [
+        "180 kWh",
+        "6 kWh",
+        "1.8 kWh",
+        "18 kWh"
+      ],
+      "answer": 3,
+      "explanation": "E = (60 × 10 × 30)/1000 = 18 kWh। / E = 18000 Wh = 18 kWh."
+    },
+    {
+      "id": "C12PHY-03-145",
+      "q": "यदि एक मीटर तार का प्रतिरोध 2 Ω है, तो उसी पदार्थ के 5 मीटर लंबे (समान मोटाई के) तार का प्रतिरोध होगा: / If 1 m of a uniform wire has 2 Ω resistance, 5 m of the same wire has resistance:",
+      "options": [
+        "50 Ω",
+        "0.4 Ω",
+        "10 Ω",
+        "2 Ω"
+      ],
+      "answer": 2,
+      "explanation": "R ∝ L ⇒ R = 5 × 2 = 10 Ω। / R = 10 Ω."
+    },
+    {
+      "id": "C12PHY-03-146",
+      "q": "किसी तार में समान धारा बहने पर धारा घनत्व J उसके अनुप्रस्थ काट क्षेत्रफल A पर किस प्रकार निर्भर करता है? / For constant current, current density J varies with area A as:",
+      "options": [
+        "J ∝ A",
+        "स्वतंत्र / Independent",
+        "J ∝ A²",
+        "J ∝ 1 / A"
+      ],
+      "answer": 3,
+      "explanation": "J = I/A ⇒ J ∝ 1/A। / J ∝ 1/A."
+    },
+    {
+      "id": "C12PHY-03-147",
+      "q": "दो बल्बों को श्रेणीक्रम में जोड़ने पर कुल शक्ति P_eq का सूत्र (समान वोल्टता रेटिंग पर) है: / Equivalent power when two bulbs (rated P₁, P₂ at same voltage) are connected in series is:",
+      "options": [
+        "2(P₁ + P₂)",
+        "√(P₁P₂)",
+        "P₁ + P₂",
+        "P₁P₂ / (P₁ + P₂)"
+      ],
+      "answer": 3,
+      "explanation": "श्रेणीक्रम में R = R₁+R₂ ⇒ 1/P_eq = 1/P₁ + 1/P₂। / 1/P_eq = 1/P₁ + 1/P₂."
+    },
+    {
+      "id": "C12PHY-03-148",
+      "q": "दो बल्बों (P₁, P₂ समान वोल्टता रेटिंग) को समानांतर क्रम में जोड़ने पर कुल शक्ति होगी: / Equivalent power when two bulbs (rated P₁, P₂ at same voltage) are connected in parallel is:",
+      "options": [
+        "P₁P₂",
+        "|P₁ - P₂|",
+        "P₁ + P₂",
+        "P₁P₂ / (P₁ + P₂)"
+      ],
+      "answer": 2,
+      "explanation": "समानांतर में शक्तियाँ सीधे जुड़ती हैं। / Powers add directly in parallel."
+    },
+    {
+      "id": "C12PHY-03-149",
+      "q": "यदि एक सेल का EMF 12 V है और वह 2 A की धारा भेजते हुए 10 V टर्मिनल विभवान्तर देता है, तो बाह्य प्रतिरोध R और आंतरिक प्रतिरोध r क्रमशः होंगे: / A 12 V cell delivers 2 A at terminal voltage 10 V. External R and internal r are:",
+      "options": [
+        "5 Ω, 2 Ω",
+        "5 Ω, 1 Ω",
+        "1 Ω, 5 Ω",
+        "6 Ω, 1 Ω"
+      ],
+      "answer": 1,
+      "explanation": "R = V/I = 10/2 = 5 Ω; r = (ε-V)/I = 2/2 = 1 Ω। / R = 5 Ω, r = 1 Ω."
+    },
+    {
+      "id": "C12PHY-03-150",
+      "q": "ओम के नियम में R = V/I का SI मात्रक Ω निम्न में से किसके बराबर है? / In Ohm's law, 1 ohm (Ω) is equivalent to:",
+      "options": [
+        "1 V · A",
+        "1 V / A",
+        "1 A / V",
+        "1 J / C"
+      ],
+      "answer": 1,
+      "explanation": "R = V/I ⇒ 1 Ω = 1 V/A। / 1 Ω = 1 V/A."
+    },
+    {
+      "id": "C12PHY-03-151",
+      "q": "विद्युत धारा घनत्व J का विमीय सूत्र क्या है? / What is the dimensional formula of current density J?",
+      "options": [
+        "[L² A]",
+        "[M L⁻² A]",
+        "[L⁻² A]",
+        "[L⁻¹ A]"
+      ],
+      "answer": 2,
+      "explanation": "J = I/A ⇒ [A]/[L²] = [L⁻²A]। / [J] = [L⁻²A]."
+    },
+    {
+      "id": "C12PHY-03-152",
+      "q": "विशिष्ट प्रतिरोध (प्रतिरोधकता ρ) का विमीय सूत्र क्या है? / What is the dimensional formula of resistivity ρ?",
+      "options": [
+        "[M L² T⁻³ A⁻²]",
+        "[M L³ T⁻² A⁻¹]",
+        "[M L³ T⁻³ A⁻²]",
+        "[M⁻¹ L⁻³ T³ A²]"
+      ],
+      "answer": 2,
+      "explanation": "ρ = RA/L ⇒ [ML²T⁻³A⁻²][L] = [ML³T⁻³A⁻²]। / [ρ] = [ML³T⁻³A⁻²]."
+    },
+    {
+      "id": "C12PHY-03-153",
+      "q": "विद्युत चालकता σ का विमीय सूत्र क्या है? / What is the dimensional formula of conductivity σ?",
+      "options": [
+        "[M⁻¹ L⁻² T³ A²]",
+        "[M⁻¹ L⁻³ T³ A²]",
+        "[L⁻² A]",
+        "[M L³ T⁻³ A⁻²]"
+      ],
+      "answer": 1,
+      "explanation": "σ = 1/ρ। / Inverse of resistivity dimensions."
+    },
+    {
+      "id": "C12PHY-03-154",
+      "q": "विद्युत वाहक बल (EMF) का विमीय सूत्र किस राशि के समान है? / Dimensions of EMF are identical to:",
+      "options": [
+        "विद्युत शक्ति (P) / Power",
+        "विद्युत बल (F) / Electric force",
+        "विभवान्तर (V) / Potential difference",
+        "विद्युत धारा (I) / Electric current"
+      ],
+      "answer": 2,
+      "explanation": "दोनों का मात्रक वोल्ट (J/C) है। / Both have unit volt (J/C)."
+    },
+    {
+      "id": "C12PHY-03-155",
+      "q": "एक आदर्श सेल के लिए आंतरिक प्रतिरोध r का मान कितना होता है? / What is the internal resistance of an ideal cell?",
+      "options": [
+        "1 Ω",
+        "अनंत (∞ Ω)",
+        "10 Ω",
+        "शून्य (0 Ω) / Zero"
+      ],
+      "answer": 3,
+      "explanation": "आदर्श सेल में कोई आंतरिक विभव पतन नहीं होता (V = ε)। / Zero internal voltage drop."
+    },
+    {
+      "id": "C12PHY-03-156",
+      "q": "यदि तीन प्रतिरोधक R₁ = 6 Ω, R₂ = 12 Ω, R₃ = 4 Ω समानांतर क्रम में जुड़े हों, तो तुल्य प्रतिरोध होगा: / Equivalent resistance of 6 Ω, 12 Ω and 4 Ω in parallel is:",
+      "options": [
+        "3 Ω",
+        "2 Ω",
+        "22 Ω",
+        "1 Ω"
+      ],
+      "answer": 1,
+      "explanation": "1/R = 1/6 + 1/12 + 1/4 = 6/12 = 1/2 ⇒ R = 2 Ω। / R_eq = 2 Ω."
+    },
+    {
+      "id": "C12PHY-03-157",
+      "q": "एक व्हीटस्टोन सेतु में P = 10 Ω, Q = 20 Ω, R = 15 Ω और S = 30 Ω हैं। सेतु की स्थिति होगी: / A Wheatstone bridge has P=10 Ω, Q=20 Ω, R=15 Ω, S=30 Ω. The bridge is:",
+      "options": [
+        "असंतुलित / Unbalanced",
+        "लघु पथित / Short-circuited",
+        "खुला / Open",
+        "संतुलित / Balanced"
+      ],
+      "answer": 3,
+      "explanation": "P/Q = 10/20 = 1/2 और R/S = 15/30 = 1/2। / P/Q = R/S, so balanced."
+    },
+    {
+      "id": "C12PHY-03-158",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] विभवमापी का उपयोग निम्न में से किसके लिए नहीं किया जाता? / A potentiometer is NOT used to:",
+      "options": [
+        "सटीक विभवान्तर मापने के लिए",
+        "दो सेलों के EMF की तुलना करने के लिए",
+        "सेल का आंतरिक प्रतिरोध मापने के लिए",
+        "विद्युत आवेश संचय करने के लिए / Store electric charge"
+      ],
+      "answer": 3,
+      "explanation": "आवेश संचय संधारित्र का कार्य है। / Capacitors store charge. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-03-159",
+      "q": "विद्युत हीटर का तंतु (element) लाल-तप्त होने पर भी नहीं पिघलता क्योंकि नाइक्रोम का: / A heater coil made of nichrome does not melt even when red-hot because it has:",
+      "options": [
+        "उच्च गलनांक और उच्च प्रतिरोधकता / High melting point and high resistivity",
+        "उच्च चालकता",
+        "कम गलनांक",
+        "शून्य प्रतिरोध"
+      ],
+      "answer": 0,
+      "explanation": "उच्च गलनांक के कारण सुरक्षित रहता है। / Resists melting and oxidation."
+    }
+  ]
+}

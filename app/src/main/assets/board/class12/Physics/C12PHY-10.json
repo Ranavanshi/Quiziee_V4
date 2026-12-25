@@ -1,0 +1,1891 @@
+{
+  "chapter": 10,
+  "chapterName": "तरंग प्रकाशिकी / Wave Optics",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-10-001",
+      "q": "हाइगेन्स (Huygens) के सिद्धांत के अनुसार समान कला में कंपन करने वाले सभी बिंदुओं का बिन्दुपथ कहलाता है: / The locus of all points vibrating in the same phase is called a:",
+      "options": [
+        "फोटॉन (Photon)",
+        "प्रिज्म (Prism)",
+        "तरंगाग्र (Wavefront)",
+        "किरण (Ray)"
+      ],
+      "answer": 2,
+      "explanation": "समान कला वाले माध्यम कणों का पृष्ठ तरंगाग्र होता है। / Wavefront is a surface of constant phase."
+    },
+    {
+      "id": "C12PHY-10-002",
+      "q": "एक बिंदु प्रकाश स्रोत से उत्पन्न तरंगाग्र की आकृति कैसी होती है? / What is the shape of wavefront emitted by a point source?",
+      "options": [
+        "गोलाकार (Spherical)",
+        "शंक्वाकार (Conical)",
+        "समतल (Plane)",
+        "बेलनाकार (Cylindrical)"
+      ],
+      "answer": 0,
+      "explanation": "बिंदु स्रोत से सभी दिशाओं में प्रकाश समान चाल से फैलता है। / Spherical wavefronts."
+    },
+    {
+      "id": "C12PHY-10-003",
+      "q": "एक रेखीय प्रकाश स्रोत (जैसे पतली झिरी या ट्यूबलाइट) से उत्पन्न तरंगाग्र होता है: / Wavefront emitted by a linear light source (like a slit) is:",
+      "options": [
+        "समतल (Plane)",
+        "बेलनाकार (Cylindrical)",
+        "गोलाकार (Spherical)",
+        "घनाकार (Cubic)"
+      ],
+      "answer": 1,
+      "explanation": "रेखीय स्रोत से समान लंबवत् दूरी पर बिंदु बेलन बनाते हैं। / Cylindrical wavefronts."
+    },
+    {
+      "id": "C12PHY-10-004",
+      "q": "अनंत दूरी पर स्थित प्रकाश स्रोत से आने वाला तरंगाग्र कैसा होता है? / Wavefront coming from a source at infinity (like a distant star) is:",
+      "options": [
+        "समतल (Plane)",
+        "बेलनाकार",
+        "वृत्ताकार",
+        "गोलाकार"
+      ],
+      "answer": 0,
+      "explanation": "बहुत बड़ी त्रिज्या के गोले का छोटा भाग समतल होता है। / Plane wavefront."
+    },
+    {
+      "id": "C12PHY-10-005",
+      "q": "प्रकाश तरंग और उसके तरंगाग्र के बीच का कोण कितना होता है? / Angle between a light ray and its corresponding wavefront is:",
+      "options": [
+        "90° (लंबवत्)",
+        "180°",
+        "0°",
+        "45°"
+      ],
+      "answer": 0,
+      "explanation": "किरण सदैव तरंगाग्र के अभिलंबवत् होती है। / Rays are perpendicular to wavefronts."
+    },
+    {
+      "id": "C12PHY-10-006",
+      "q": "प्रकाश के व्यतिकरण (interference) के लिए दो स्रोतों का कैसा होना अनिवार्य है? / For sustained interference pattern, two light sources must be:",
+      "options": [
+        "कला-संबद्ध (Coherent)",
+        "भिन्न आवृत्ति के",
+        "असंबद्ध (Incoherent)",
+        "सफेद प्रकाश"
+      ],
+      "answer": 0,
+      "explanation": "कला-संबद्ध स्रोतों के बीच कलांतर समय के साथ नियत रहता है। / Constant phase difference is required."
+    },
+    {
+      "id": "C12PHY-10-007",
+      "q": "प्रकाश के व्यतिकरण में किस भौतिक राशि का पुनर्वितरण होता है? / Interference of light is the redistribution of:",
+      "options": [
+        "ऊर्जा (तीव्रता) / Energy (Intensity)",
+        "तरंगदैर्ध्य / Wavelength",
+        "आवेश / Charge",
+        "आवृत्ति / Frequency"
+      ],
+      "answer": 0,
+      "explanation": "व्यतिकरण ऊर्जा संरक्षण के नियम का पालन करता है। / Total energy is conserved; redistributed between bright and dark fringes."
+    },
+    {
+      "id": "C12PHY-10-008",
+      "q": "यंग के द्वि-झिरी प्रयोग (YDSE) में दो कला-संबद्ध तरंगों का संपोषी व्यतिकरण (दीप्त फ्रिंज) कब होता है? / Condition for constructive interference (bright fringe) in terms of path difference Δx is:",
+      "options": [
+        "Δx = (2n+1)λ/2",
+        "Δx = nλ (n = 0, 1, 2, ...)",
+        "Δx = nλ/3",
+        "Δx = λ/4"
+      ],
+      "answer": 1,
+      "explanation": "पथांतर λ का पूर्णांक गुणज और कलांतर 2nπ होता है। / Phase difference 2nπ."
+    },
+    {
+      "id": "C12PHY-10-009",
+      "q": "विनाशी व्यतिकरण (अदीप्त फ्रिंज) के लिए पथांतर की शर्त है: / Condition for destructive interference (dark fringe) in terms of path difference Δx is:",
+      "options": [
+        "Δx = nλ/4",
+        "Δx = nλ",
+        "Δx = 2nλ",
+        "Δx = (2n - 1) λ/2"
+      ],
+      "answer": 3,
+      "explanation": "पथांतर λ/2 का विषम गुणज और कलांतर (2n-1)π होता है। / Odd multiple of λ/2."
+    },
+    {
+      "id": "C12PHY-10-010",
+      "q": "यंग के द्वि-झिरी प्रयोग में फ्रिंज चौड़ाई (β) का सूत्र है: / Formula for fringe width (β) in Young's double-slit experiment is:",
+      "options": [
+        "β = λ d / D",
+        "β = D d / λ",
+        "β = λ D / d",
+        "β = λ / (D d)"
+      ],
+      "answer": 2,
+      "explanation": "जहाँ D पर्दे की दूरी और d झिरियों के बीच दूरी है। / All bright and dark fringes have equal width."
+    },
+    {
+      "id": "C12PHY-10-011",
+      "q": "यंग के द्वि-झिरी प्रयोग में यदि झिरियों के बीच दूरी d आधी कर दी जाए, तो फ्रिंज चौड़ाई β: / If slit separation d is halved in YDSE, fringe width β:",
+      "options": [
+        "अपरिवर्तित रहेगी / Unchanged",
+        "चार गुना होगी / Quadruples",
+        "दोगुनी हो जाएगी / Doubles",
+        "आधी हो जाएगी / Halves"
+      ],
+      "answer": 2,
+      "explanation": "β ∝ 1/d। / Inversely proportional to d."
+    },
+    {
+      "id": "C12PHY-10-012",
+      "q": "यंग के प्रयोग में लाल और नीले प्रकाश में से किसकी फ्रिंज चौड़ाई अधिक होगी? / Between red and blue light in YDSE, which produces wider fringes?",
+      "options": [
+        "लाल प्रकाश / Red light",
+        "नीला प्रकाश / Blue light",
+        "दोनों की बराबर",
+        "कोई नहीं"
+      ],
+      "answer": 0,
+      "explanation": "β ∝ λ; λ_red > λ_blue ⇒ β_red > β_blue। / Longer wavelength gives wider fringes."
+    },
+    {
+      "id": "C12PHY-10-013",
+      "q": "यंग के द्वि-झिरी प्रयोग को वायु की अपेक्षा जल (n = 4/3) में डुबो देने पर फ्रिंज चौड़ाई: / When YDSE apparatus is immersed in water (n = 4/3), the fringe width:",
+      "options": [
+        "बढ़ जाती है",
+        "अपरिवर्तित रहती है",
+        "शून्य हो जाती है",
+        "घट जाती है (β' = β / n) / Decreases (β/n)"
+      ],
+      "answer": 3,
+      "explanation": "जल में λ घटकर λ/n हो जाती है। / Wavelength shrinks by factor n."
+    },
+    {
+      "id": "C12PHY-10-014",
+      "q": "समान तीव्रता I₀ वाली दो कला-संबद्ध तरंगों के व्यतिकरण में अधिकतम और न्यूनतम तीव्रताएँ क्रमशः हैं: / For two coherent waves each of intensity I₀, maximum and minimum intensities are:",
+      "options": [
+        "2I₀, 0",
+        "4I₀, 0",
+        "4I₀, I₀",
+        "I₀, 0"
+      ],
+      "answer": 1,
+      "explanation": "I_max = (√I₀+√I₀)² = 4I₀; I_min = (√I₀-√I₀)² = 0। / 4I₀ and 0."
+    },
+    {
+      "id": "C12PHY-10-015",
+      "q": "एकल झिरी विवर्तन (Single-slit diffraction) में केंद्रीय उच्चिष्ठ (central maximum) की कोणीय चौड़ाई है: / Angular width of the central maximum in single-slit diffraction (slit width a) is:",
+      "options": [
+        "a / λ",
+        "λ / a",
+        "2 λ / a",
+        "λ / (2a)"
+      ],
+      "answer": 2,
+      "explanation": "दोनों ओर प्रथम निम्निष्ठ ±λ/a पर होते हैं। / Total angular width = 2λ/a."
+    },
+    {
+      "id": "C12PHY-10-016",
+      "q": "एकल झिरी विवर्तन में प्रथम निम्निष्ठ (first minimum) के लिए शर्त है: / Condition for the first minimum in single-slit diffraction is:",
+      "options": [
+        "a sin θ = 3λ / 2",
+        "a sin θ = λ / 2",
+        "a sin θ = 0",
+        "a sin θ = λ"
+      ],
+      "answer": 3,
+      "explanation": "व्यापक निम्निष्ठ शर्त a sinθ = nλ। / First minimum at n = 1."
+    },
+    {
+      "id": "C12PHY-10-017",
+      "q": "विवर्तन (diffraction) की घटना अधिक स्पष्ट कब होती है? / Diffraction is most prominent when obstacle/slit size is:",
+      "options": [
+        "तरंग की तरंगदैर्ध्य के क्रम का हो / Comparable to the wavelength of the wave",
+        "अनंत हो",
+        "शून्य हो",
+        "बहुत बड़ा हो"
+      ],
+      "answer": 0,
+      "explanation": "इसी कारण ध्वनि का विवर्तन आसानी से दिखता है, प्रकाश का नहीं। / Requires aperture size ~ λ."
+    },
+    {
+      "id": "C12PHY-10-018",
+      "q": "प्रकाश की कौन-सी घटना यह सिद्ध करती है कि प्रकाश तरंगें अनुप्रस्थ (transverse) हैं? / Which phenomenon proves that light waves are transverse in nature?",
+      "options": [
+        "ध्रुवण (Polarisation)",
+        "व्यतिकरण (Interference)",
+        "विवर्तन (Diffraction)",
+        "परावर्तन (Reflection)"
+      ],
+      "answer": 0,
+      "explanation": "अनुदैर्ध्य तरंगों (जैसे ध्वनि) का ध्रुवण संभव नहीं है। / Longitudinal waves cannot be polarised."
+    },
+    {
+      "id": "C12PHY-10-019",
+      "q": "मैलस का नियम (Malus's law) क्या है? / What is Malus's law for intensity of light transmitted through an analyser?",
+      "options": [
+        "I = ½ I₀ cos θ",
+        "I = I₀ cos² θ",
+        "I = I₀ cos θ",
+        "I = I₀ sin² θ"
+      ],
+      "answer": 1,
+      "explanation": "जहाँ θ ध्रुवक और विश्लेषक के संचरण अक्षों के बीच कोण है। / I = I₀ cos²θ."
+    },
+    {
+      "id": "C12PHY-10-020",
+      "q": "अध्रुवित प्रकाश (तीव्रता I₀) के किसी आदर्श पोलरॉयड से गुजरने के बाद पारगत तीव्रता होती है: / Intensity of unpolarised light (I₀) transmitted through a single ideal Polaroid is:",
+      "options": [
+        "0",
+        "I₀ / 4",
+        "I₀",
+        "I₀ / 2"
+      ],
+      "answer": 3,
+      "explanation": "cos²θ का औसत मान ½ होता है। / Average of cos²θ is 1/2."
+    },
+    {
+      "id": "C12PHY-10-021",
+      "q": "यदि ध्रुवक और विश्लेषक के अक्ष परस्पर लंबवत् (क्रॉस्ड, θ = 90°) हों, तो पारगत प्रकाश की तीव्रता होगी: / If polariser and analyser are crossed (θ = 90°), transmitted intensity is:",
+      "options": [
+        "I₀",
+        "शून्य / Zero",
+        "I₀ / 2",
+        "I₀ / 4"
+      ],
+      "answer": 1,
+      "explanation": "cos90° = 0 ⇒ I = 0। / Zero transmission."
+    },
+    {
+      "id": "C12PHY-10-022",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] ब्रूस्टर का नियम (Brewster's law) है: / Brewster's law relating refractive index n and polarising angle i_p is:",
+      "options": [
+        "n = sin i_p",
+        "n = tan i_p",
+        "n = cot i_p",
+        "n = cos i_p"
+      ],
+      "answer": 1,
+      "explanation": "ध्रुवण कोण पर परावर्तित और अपवर्तित किरणों के बीच कोण 90° होता है। / At i_p, reflected and refracted rays are perpendicular. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-023",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] ध्रुवण कोण पर परावर्तित प्रकाश कैसा होता है? / At Brewster's angle, the reflected light is:",
+      "options": [
+        "गायब",
+        "पूर्णतः समतल ध्रुवित / Completely plane polarised",
+        "आंशिक ध्रुवित",
+        "अध्रुवित / Unpolarised"
+      ],
+      "answer": 1,
+      "explanation": "कंपन आपतन तल के लंबवत् होते हैं। / Vibrations perpendicular to plane of incidence. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-024",
+      "q": "पोलरॉयड का उपयोग निम्न में से किसमें किया जाता है? / Polaroids are used in:",
+      "options": [
+        "धारा बढ़ाने में",
+        "चमक (glare) कम करने वाले धूप के चश्मों और 3D फिल्मों में / Anti-glare sunglasses, car headlights, and 3D movies",
+        "ताप मापने में",
+        "प्रतिरोध मापने में"
+      ],
+      "answer": 1,
+      "explanation": "चकाचौंध कम करने हेतु व्यापक उपयोग। / Common optical application."
+    },
+    {
+      "id": "C12PHY-10-025",
+      "q": "व्यतिकरण और विवर्तन में एक मुख्य अंतर क्या है? / A key difference between YDSE interference and single-slit diffraction fringes is:",
+      "options": [
+        "व्यतिकरण में सभी दीप्त फ्रिंज समान चौड़ाई व समान तीव्रता के; विवर्तन में केंद्रीय उच्चिष्ठ दोगुना चौड़ा व सबसे चमकीला / Equal intensity/width in interference; wide bright central max in diffraction",
+        "दोनों में समान",
+        "विवर्तन में केवल एक फ्रिंज",
+        "व्यतिकरण में रंग नहीं होते"
+      ],
+      "answer": 0,
+      "explanation": "उच्च क्रम के विवर्तन उच्चिष्ठों की तीव्रता तेजी से घटती है। / Secondary diffraction maxima fade rapidly."
+    },
+    {
+      "id": "C12PHY-10-026",
+      "q": "यदि YDSE में d = 1 mm, D = 1 m और λ = 500 nm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE, d = 1 mm, D = 1 m, λ = 500 nm. Fringe width β is:",
+      "options": [
+        "0.05 mm",
+        "1 mm",
+        "0.5 mm",
+        "5 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = (500×10⁻⁹ × 1)/10⁻³ = 5×10⁻⁴ m = 0.5 mm। / β = 0.5 mm."
+    },
+    {
+      "id": "C12PHY-10-027",
+      "q": "दो तरंगों के आयामों का अनुपात 3 : 2 है। व्यतिकरण में अधिकतम और न्यूनतम तीव्रताओं का अनुपात (I_max : I_min) होगा: / Amplitude ratio of two coherent waves is 3 : 2. Ratio I_max : I_min is:",
+      "options": [
+        "5 : 1",
+        "13 : 5",
+        "25 : 1",
+        "9 : 4"
+      ],
+      "answer": 2,
+      "explanation": "(3+2)² : (3-2)² = 25 : 1। / I_max/I_min = (a₁+a₂)²/(a₁-a₂)² = 25:1."
+    },
+    {
+      "id": "C12PHY-10-028",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] ध्रुवण कोण i_p = 60° वाले पारदर्शी माध्यम का अपवर्तनांक होगा: / Refractive index of a medium with Brewster's angle 60° is:",
+      "options": [
+        "2",
+        "1",
+        "1 / √3",
+        "√3 (≈ 1.732)"
+      ],
+      "answer": 3,
+      "explanation": "n = tan60° = √3। / n = √3. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-029",
+      "q": "कथन (A): दो स्वतंत्र बल्ब स्थायी व्यतिकरण पैटर्न नहीं बना सकते। कारण (R): स्वतंत्र प्रकाश स्रोत कला-संबद्ध नहीं होते। / Assertion (A): Two independent bulbs cannot produce sustained interference. Reason (R): Independent sources are not coherent.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "दोनों के बीच कलांतर अनियमित रूप से बदलता रहता है। / Random phase jumps wash out fringes."
+    },
+    {
+      "id": "C12PHY-10-030",
+      "q": "मैलस के नियम के अनुसार जब ध्रुवित प्रकाश (I₀) और विश्लेषक के बीच कोण 60° हो, तो पारगत तीव्रता होगी: / If θ = 60° between polariser and analyser, transmitted intensity is:",
+      "options": [
+        "I₀ / 2",
+        "0",
+        "3I₀ / 4",
+        "I₀ / 4"
+      ],
+      "answer": 3,
+      "explanation": "I = I₀ cos²60° = I₀(1/2)² = I₀/4। / I = I₀/4."
+    },
+    {
+      "id": "C12PHY-10-031",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 500 nm, D = 1.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=500 nm, D=1.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "5.0 mm",
+        "0.25 mm",
+        "0.5 mm",
+        "1.0 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 0.5 mm। / β = 0.5 mm."
+    },
+    {
+      "id": "C12PHY-10-032",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 600 nm, D = 1.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=600 nm, D=1.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "1.2 mm",
+        "0.6 mm",
+        "6.0 mm",
+        "0.3 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 0.6 mm। / β = 0.6 mm."
+    },
+    {
+      "id": "C12PHY-10-033",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 400 nm, D = 1.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=400 nm, D=1.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "4.0 mm",
+        "0.8 mm",
+        "0.4 mm",
+        "0.2 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 0.4 mm। / β = 0.4 mm."
+    },
+    {
+      "id": "C12PHY-10-034",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 500 nm, D = 2.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=500 nm, D=2.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "10.0 mm",
+        "1.0 mm",
+        "2.0 mm",
+        "0.5 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 1.0 mm। / β = 1.0 mm."
+    },
+    {
+      "id": "C12PHY-10-035",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 600 nm, D = 1.5 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=600 nm, D=1.5 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "0.9 mm",
+        "9.0 mm",
+        "1.8 mm",
+        "0.45 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 0.9 mm। / β = 0.9 mm."
+    },
+    {
+      "id": "C12PHY-10-036",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 550 nm, D = 1.0 m, d = 0.5 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=550 nm, D=1.0 m, d=0.5 mm, fringe width β is:",
+      "options": [
+        "2.2 mm",
+        "0.55 mm",
+        "1.1 mm",
+        "11.0 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 1.1 mm। / β = 1.1 mm."
+    },
+    {
+      "id": "C12PHY-10-037",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 450 nm, D = 1.0 m, d = 0.5 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=450 nm, D=1.0 m, d=0.5 mm, fringe width β is:",
+      "options": [
+        "0.45 mm",
+        "9.0 mm",
+        "0.9 mm",
+        "1.8 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 0.9 mm। / β = 0.9 mm."
+    },
+    {
+      "id": "C12PHY-10-038",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 650 nm, D = 2.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=650 nm, D=2.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "1.3 mm",
+        "13.0 mm",
+        "2.6 mm",
+        "0.65 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 1.3 mm। / β = 1.3 mm."
+    },
+    {
+      "id": "C12PHY-10-039",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 500 nm, D = 1.0 m, d = 2.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=500 nm, D=1.0 m, d=2.0 mm, fringe width β is:",
+      "options": [
+        "0.5 mm",
+        "0.25 mm",
+        "0.125 mm",
+        "2.5 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 0.25 mm। / β = 0.25 mm."
+    },
+    {
+      "id": "C12PHY-10-040",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 600 nm, D = 1.2 m, d = 0.6 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=600 nm, D=1.2 m, d=0.6 mm, fringe width β is:",
+      "options": [
+        "1.2 mm",
+        "12.0 mm",
+        "2.4 mm",
+        "0.6 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 1.2 mm। / β = 1.2 mm."
+    },
+    {
+      "id": "C12PHY-10-041",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 480 nm, D = 1.0 m, d = 0.8 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=480 nm, D=1.0 m, d=0.8 mm, fringe width β is:",
+      "options": [
+        "0.6 mm",
+        "6.0 mm",
+        "1.2 mm",
+        "0.3 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 0.6 mm। / β = 0.6 mm."
+    },
+    {
+      "id": "C12PHY-10-042",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 520 nm, D = 1.5 m, d = 0.5 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=520 nm, D=1.5 m, d=0.5 mm, fringe width β is:",
+      "options": [
+        "3.12 mm",
+        "0.78 mm",
+        "1.56 mm",
+        "15.6 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 1.56 mm। / β = 1.56 mm."
+    },
+    {
+      "id": "C12PHY-10-043",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 560 nm, D = 1.0 m, d = 0.4 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=560 nm, D=1.0 m, d=0.4 mm, fringe width β is:",
+      "options": [
+        "2.8 mm",
+        "0.7 mm",
+        "14.0 mm",
+        "1.4 mm"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d = 1.4 mm। / β = 1.4 mm."
+    },
+    {
+      "id": "C12PHY-10-044",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 700 nm, D = 1.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=700 nm, D=1.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "1.4 mm",
+        "7.0 mm",
+        "0.7 mm",
+        "0.35 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 0.7 mm। / β = 0.7 mm."
+    },
+    {
+      "id": "C12PHY-10-045",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 400 nm, D = 2.0 m, d = 0.5 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=400 nm, D=2.0 m, d=0.5 mm, fringe width β is:",
+      "options": [
+        "1.6 mm",
+        "3.2 mm",
+        "0.8 mm",
+        "16.0 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 1.6 mm। / β = 1.6 mm."
+    },
+    {
+      "id": "C12PHY-10-046",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 600 nm, D = 1.0 m, d = 0.4 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=600 nm, D=1.0 m, d=0.4 mm, fringe width β is:",
+      "options": [
+        "1.5 mm",
+        "3.0 mm",
+        "15.0 mm",
+        "0.75 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 1.5 mm। / β = 1.5 mm."
+    },
+    {
+      "id": "C12PHY-10-047",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 500 nm, D = 1.5 m, d = 0.5 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=500 nm, D=1.5 m, d=0.5 mm, fringe width β is:",
+      "options": [
+        "15.0 mm",
+        "0.75 mm",
+        "1.5 mm",
+        "3.0 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 1.5 mm। / β = 1.5 mm."
+    },
+    {
+      "id": "C12PHY-10-048",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 450 nm, D = 2.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=450 nm, D=2.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "9.0 mm",
+        "1.8 mm",
+        "0.9 mm",
+        "0.45 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 0.9 mm। / β = 0.9 mm."
+    },
+    {
+      "id": "C12PHY-10-049",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 580 nm, D = 1.0 m, d = 1.0 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=580 nm, D=1.0 m, d=1.0 mm, fringe width β is:",
+      "options": [
+        "5.8 mm",
+        "0.29 mm",
+        "0.58 mm",
+        "1.16 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 0.58 mm। / β = 0.58 mm."
+    },
+    {
+      "id": "C12PHY-10-050",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 620 nm, D = 1.0 m, d = 0.5 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=620 nm, D=1.0 m, d=0.5 mm, fringe width β is:",
+      "options": [
+        "12.4 mm",
+        "2.48 mm",
+        "0.62 mm",
+        "1.24 mm"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d = 1.24 mm। / β = 1.24 mm."
+    },
+    {
+      "id": "C12PHY-10-051",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 500 nm, D = 1.2 m, d = 0.4 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=500 nm, D=1.2 m, d=0.4 mm, fringe width β is:",
+      "options": [
+        "0.75 mm",
+        "3.0 mm",
+        "15.0 mm",
+        "1.5 mm"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d = 1.5 mm। / β = 1.5 mm."
+    },
+    {
+      "id": "C12PHY-10-052",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 600 nm, D = 2.0 m, d = 1.2 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=600 nm, D=2.0 m, d=1.2 mm, fringe width β is:",
+      "options": [
+        "0.5 mm",
+        "1.0 mm",
+        "2.0 mm",
+        "10.0 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 1.0 mm। / β = 1.0 mm."
+    },
+    {
+      "id": "C12PHY-10-053",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 400 nm, D = 1.5 m, d = 0.6 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=400 nm, D=1.5 m, d=0.6 mm, fringe width β is:",
+      "options": [
+        "2.0 mm",
+        "10.0 mm",
+        "1.0 mm",
+        "0.5 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 1.0 mm। / β = 1.0 mm."
+    },
+    {
+      "id": "C12PHY-10-054",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 550 nm, D = 2.0 m, d = 1.1 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=550 nm, D=2.0 m, d=1.1 mm, fringe width β is:",
+      "options": [
+        "2.0 mm",
+        "1.0 mm",
+        "10.0 mm",
+        "0.5 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 1.0 mm। / β = 1.0 mm."
+    },
+    {
+      "id": "C12PHY-10-055",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 640 nm, D = 1.0 m, d = 0.8 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=640 nm, D=1.0 m, d=0.8 mm, fringe width β is:",
+      "options": [
+        "1.6 mm",
+        "0.8 mm",
+        "0.4 mm",
+        "8.0 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 0.8 mm। / β = 0.8 mm."
+    },
+    {
+      "id": "C12PHY-10-056",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 420 nm, D = 1.0 m, d = 0.6 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=420 nm, D=1.0 m, d=0.6 mm, fringe width β is:",
+      "options": [
+        "0.7 mm",
+        "1.4 mm",
+        "0.35 mm",
+        "7.0 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 0.7 mm। / β = 0.7 mm."
+    },
+    {
+      "id": "C12PHY-10-057",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 540 nm, D = 1.0 m, d = 0.9 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=540 nm, D=1.0 m, d=0.9 mm, fringe width β is:",
+      "options": [
+        "1.2 mm",
+        "0.3 mm",
+        "0.6 mm",
+        "6.0 mm"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d = 0.6 mm। / β = 0.6 mm."
+    },
+    {
+      "id": "C12PHY-10-058",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 660 nm, D = 1.0 m, d = 1.1 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=660 nm, D=1.0 m, d=1.1 mm, fringe width β is:",
+      "options": [
+        "6.0 mm",
+        "0.6 mm",
+        "1.2 mm",
+        "0.3 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 0.6 mm। / β = 0.6 mm."
+    },
+    {
+      "id": "C12PHY-10-059",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 490 nm, D = 1.0 m, d = 0.7 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=490 nm, D=1.0 m, d=0.7 mm, fringe width β is:",
+      "options": [
+        "0.7 mm",
+        "1.4 mm",
+        "7.0 mm",
+        "0.35 mm"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d = 0.7 mm। / β = 0.7 mm."
+    },
+    {
+      "id": "C12PHY-10-060",
+      "q": "यंग द्वि-झिरी प्रयोग में λ = 630 nm, D = 1.0 m, d = 0.9 mm हो, तो फ्रिंज चौड़ाई β होगी: / In YDSE with λ=630 nm, D=1.0 m, d=0.9 mm, fringe width β is:",
+      "options": [
+        "7.0 mm",
+        "0.7 mm",
+        "0.35 mm",
+        "1.4 mm"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d = 0.7 mm। / β = 0.7 mm."
+    },
+    {
+      "id": "C12PHY-10-061",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 2 : 1 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 2:1. Ratio I_max : I_min is:",
+      "options": [
+        "3 : 1",
+        "4 : 1",
+        "1 : 9",
+        "9 : 1"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (2+1)²/(2-1)² = 9/1 = 9:1। / Ratio is 9:1."
+    },
+    {
+      "id": "C12PHY-10-062",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 4 : 1 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 4:1. Ratio I_max : I_min is:",
+      "options": [
+        "25 : 9",
+        "16 : 1",
+        "9 : 25",
+        "5 : 3"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (4+1)²/(4-1)² = 25/9 = 25:9। / Ratio is 25:9."
+    },
+    {
+      "id": "C12PHY-10-063",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 5 : 1 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 5:1. Ratio I_max : I_min is:",
+      "options": [
+        "4 : 9",
+        "6 : 4",
+        "9 : 4",
+        "25 : 1"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (5+1)²/(5-1)² = 36/16 = 9:4। / Ratio is 9:4."
+    },
+    {
+      "id": "C12PHY-10-064",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 4 : 3 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 4:3. Ratio I_max : I_min is:",
+      "options": [
+        "16 : 9",
+        "49 : 1",
+        "1 : 49",
+        "7 : 1"
+      ],
+      "answer": 1,
+      "explanation": "I_max/I_min = (4+3)²/(4-3)² = 49/1 = 49:1। / Ratio is 49:1."
+    },
+    {
+      "id": "C12PHY-10-065",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 5 : 2 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 5:2. Ratio I_max : I_min is:",
+      "options": [
+        "9 : 49",
+        "7 : 3",
+        "49 : 9",
+        "25 : 4"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (5+2)²/(5-2)² = 49/9 = 49:9। / Ratio is 49:9."
+    },
+    {
+      "id": "C12PHY-10-066",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 5 : 3 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 5:3. Ratio I_max : I_min is:",
+      "options": [
+        "16 : 1",
+        "25 : 9",
+        "8 : 2",
+        "1 : 16"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (5+3)²/(5-3)² = 64/4 = 16:1। / Ratio is 16:1."
+    },
+    {
+      "id": "C12PHY-10-067",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 6 : 1 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 6:1. Ratio I_max : I_min is:",
+      "options": [
+        "36 : 1",
+        "49 : 25",
+        "7 : 5",
+        "25 : 49"
+      ],
+      "answer": 1,
+      "explanation": "I_max/I_min = (6+1)²/(6-1)² = 49/25 = 49:25। / Ratio is 49:25."
+    },
+    {
+      "id": "C12PHY-10-068",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 7 : 3 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 7:3. Ratio I_max : I_min is:",
+      "options": [
+        "49 : 9",
+        "25 : 4",
+        "4 : 25",
+        "10 : 4"
+      ],
+      "answer": 1,
+      "explanation": "I_max/I_min = (7+3)²/(7-3)² = 100/16 = 25:4। / Ratio is 25:4."
+    },
+    {
+      "id": "C12PHY-10-069",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 3 : 1 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 3:1. Ratio I_max : I_min is:",
+      "options": [
+        "9 : 1",
+        "4 : 2",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (3+1)²/(3-1)² = 16/4 = 4:1। / Ratio is 4:1."
+    },
+    {
+      "id": "C12PHY-10-070",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 5 : 4 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 5:4. Ratio I_max : I_min is:",
+      "options": [
+        "1 : 81",
+        "25 : 16",
+        "81 : 1",
+        "9 : 1"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (5+4)²/(5-4)² = 81/1 = 81:1। / Ratio is 81:1."
+    },
+    {
+      "id": "C12PHY-10-071",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 7 : 1 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 7:1. Ratio I_max : I_min is:",
+      "options": [
+        "16 : 9",
+        "8 : 6",
+        "9 : 16",
+        "49 : 1"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (7+1)²/(7-1)² = 64/36 = 16:9। / Ratio is 16:9."
+    },
+    {
+      "id": "C12PHY-10-072",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 8 : 2 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 8:2. Ratio I_max : I_min is:",
+      "options": [
+        "64 : 4",
+        "9 : 25",
+        "25 : 9",
+        "10 : 6"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (8+2)²/(8-2)² = 100/36 = 25:9। / Ratio is 25:9."
+    },
+    {
+      "id": "C12PHY-10-073",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 6 : 2 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 6:2. Ratio I_max : I_min is:",
+      "options": [
+        "4 : 1",
+        "36 : 4",
+        "8 : 4",
+        "1 : 4"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (6+2)²/(6-2)² = 64/16 = 4:1। / Ratio is 4:1."
+    },
+    {
+      "id": "C12PHY-10-074",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 7 : 2 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 7:2. Ratio I_max : I_min is:",
+      "options": [
+        "9 : 5",
+        "81 : 25",
+        "49 : 4",
+        "25 : 81"
+      ],
+      "answer": 1,
+      "explanation": "I_max/I_min = (7+2)²/(7-2)² = 81/25 = 81:25। / Ratio is 81:25."
+    },
+    {
+      "id": "C12PHY-10-075",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 9 : 1 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 9:1. Ratio I_max : I_min is:",
+      "options": [
+        "81 : 1",
+        "16 : 25",
+        "25 : 16",
+        "10 : 8"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (9+1)²/(9-1)² = 100/64 = 25:16। / Ratio is 25:16."
+    },
+    {
+      "id": "C12PHY-10-076",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 8 : 3 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 8:3. Ratio I_max : I_min is:",
+      "options": [
+        "121 : 25",
+        "11 : 5",
+        "64 : 9",
+        "25 : 121"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (8+3)²/(8-3)² = 121/25 = 121:25। / Ratio is 121:25."
+    },
+    {
+      "id": "C12PHY-10-077",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 9 : 4 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 9:4. Ratio I_max : I_min is:",
+      "options": [
+        "13 : 5",
+        "25 : 169",
+        "81 : 16",
+        "169 : 25"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (9+4)²/(9-4)² = 169/25 = 169:25। / Ratio is 169:25."
+    },
+    {
+      "id": "C12PHY-10-078",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 4 : 2 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 4:2. Ratio I_max : I_min is:",
+      "options": [
+        "16 : 4",
+        "1 : 9",
+        "6 : 2",
+        "9 : 1"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (4+2)²/(4-2)² = 36/4 = 9:1। / Ratio is 9:1."
+    },
+    {
+      "id": "C12PHY-10-079",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 6 : 4 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 6:4. Ratio I_max : I_min is:",
+      "options": [
+        "1 : 25",
+        "10 : 2",
+        "36 : 16",
+        "25 : 1"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (6+4)²/(6-4)² = 100/4 = 25:1। / Ratio is 25:1."
+    },
+    {
+      "id": "C12PHY-10-080",
+      "q": "दो कला-संबद्ध तरंगों के आयामों का अनुपात 10 : 2 है। व्यतिकरण में I_max : I_min होगा: / Amplitude ratio of two coherent waves is 10:2. Ratio I_max : I_min is:",
+      "options": [
+        "9 : 4",
+        "100 : 4",
+        "4 : 9",
+        "12 : 8"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (10+2)²/(10-2)² = 144/64 = 9:4। / Ratio is 9:4."
+    },
+    {
+      "id": "C12PHY-10-081",
+      "q": "मैलस नियम के अनुसार θ = 0° पर पारगत ध्रुवित प्रकाश की तीव्रता I₀ के पदों में होगी: / By Malus's law at θ = 0°, transmitted intensity is:",
+      "options": [
+        "0.50 I₀",
+        "1.00 I₀",
+        "2.00 I₀",
+        "0.00 I₀"
+      ],
+      "answer": 1,
+      "explanation": "I = I₀ cos²(0°) = 1.00 I₀। / I = 1.00 I₀."
+    },
+    {
+      "id": "C12PHY-10-082",
+      "q": "मैलस नियम के अनुसार θ = 30° पर पारगत ध्रुवित प्रकाश की तीव्रता I₀ के पदों में होगी: / By Malus's law at θ = 30°, transmitted intensity is:",
+      "options": [
+        "0.75 I₀",
+        "0.38 I₀",
+        "2.00 I₀",
+        "0.25 I₀"
+      ],
+      "answer": 0,
+      "explanation": "I = I₀ cos²(30°) = 0.75 I₀। / I = 0.75 I₀."
+    },
+    {
+      "id": "C12PHY-10-083",
+      "q": "मैलस नियम के अनुसार θ = 60° पर पारगत ध्रुवित प्रकाश की तीव्रता I₀ के पदों में होगी: / By Malus's law at θ = 60°, transmitted intensity is:",
+      "options": [
+        "2.00 I₀",
+        "0.12 I₀",
+        "0.75 I₀",
+        "0.25 I₀"
+      ],
+      "answer": 3,
+      "explanation": "I = I₀ cos²(60°) = 0.25 I₀। / I = 0.25 I₀."
+    },
+    {
+      "id": "C12PHY-10-084",
+      "q": "मैलस नियम के अनुसार θ = 120° पर पारगत ध्रुवित प्रकाश की तीव्रता I₀ के पदों में होगी: / By Malus's law at θ = 120°, transmitted intensity is:",
+      "options": [
+        "0.75 I₀",
+        "0.25 I₀",
+        "0.12 I₀",
+        "2.00 I₀"
+      ],
+      "answer": 1,
+      "explanation": "I = I₀ cos²(120°) = 0.25 I₀। / I = 0.25 I₀."
+    },
+    {
+      "id": "C12PHY-10-085",
+      "q": "मैलस नियम के अनुसार θ = 150° पर पारगत ध्रुवित प्रकाश की तीव्रता I₀ के पदों में होगी: / By Malus's law at θ = 150°, transmitted intensity is:",
+      "options": [
+        "0.25 I₀",
+        "0.38 I₀",
+        "0.75 I₀",
+        "2.00 I₀"
+      ],
+      "answer": 2,
+      "explanation": "I = I₀ cos²(150°) = 0.75 I₀। / I = 0.75 I₀."
+    },
+    {
+      "id": "C12PHY-10-086",
+      "q": "मैलस नियम के अनुसार θ = 180° पर पारगत ध्रुवित प्रकाश की तीव्रता I₀ के पदों में होगी: / By Malus's law at θ = 180°, transmitted intensity is:",
+      "options": [
+        "0.00 I₀",
+        "0.50 I₀",
+        "1.00 I₀",
+        "2.00 I₀"
+      ],
+      "answer": 2,
+      "explanation": "I = I₀ cos²(180°) = 1.00 I₀। / I = 1.00 I₀."
+    },
+    {
+      "id": "C12PHY-10-087",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 4 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 4:1. Ratio I_max : I_min is:",
+      "options": [
+        "9 : 1",
+        "4 : 1",
+        "3 : 1",
+        "10 : 8"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (√4+√1)²/(√4-√1)² = 9:1। / Ratio is 9:1."
+    },
+    {
+      "id": "C12PHY-10-088",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 9 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 9:1. Ratio I_max : I_min is:",
+      "options": [
+        "4 : 1",
+        "4 : 2",
+        "20 : 12",
+        "9 : 1"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (√9+√1)²/(√9-√1)² = 4:1। / Ratio is 4:1."
+    },
+    {
+      "id": "C12PHY-10-089",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 16 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 16:1. Ratio I_max : I_min is:",
+      "options": [
+        "34 : 16",
+        "25 : 9",
+        "5 : 3",
+        "16 : 1"
+      ],
+      "answer": 1,
+      "explanation": "I_max/I_min = (√16+√1)²/(√16-√1)² = 25:9। / Ratio is 25:9."
+    },
+    {
+      "id": "C12PHY-10-090",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 25 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 25:1. Ratio I_max : I_min is:",
+      "options": [
+        "6 : 4",
+        "25 : 1",
+        "52 : 20",
+        "9 : 4"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (√25+√1)²/(√25-√1)² = 9:4। / Ratio is 9:4."
+    },
+    {
+      "id": "C12PHY-10-091",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 9 : 4 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 9:4. Ratio I_max : I_min is:",
+      "options": [
+        "26 : 24",
+        "25 : 1",
+        "9 : 4",
+        "5 : 1"
+      ],
+      "answer": 1,
+      "explanation": "I_max/I_min = (√9+√4)²/(√9-√4)² = 25:1। / Ratio is 25:1."
+    },
+    {
+      "id": "C12PHY-10-092",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 16 : 9 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 16:9. Ratio I_max : I_min is:",
+      "options": [
+        "7 : 1",
+        "49 : 1",
+        "50 : 48",
+        "16 : 9"
+      ],
+      "answer": 1,
+      "explanation": "I_max/I_min = (√16+√9)²/(√16-√9)² = 49:1। / Ratio is 49:1."
+    },
+    {
+      "id": "C12PHY-10-093",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 25 : 4 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 25:4. Ratio I_max : I_min is:",
+      "options": [
+        "49 : 9",
+        "25 : 4",
+        "58 : 40",
+        "7 : 3"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (√25+√4)²/(√25-√4)² = 49:9। / Ratio is 49:9."
+    },
+    {
+      "id": "C12PHY-10-094",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 25 : 9 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 25:9. Ratio I_max : I_min is:",
+      "options": [
+        "68 : 60",
+        "25 : 9",
+        "8 : 2",
+        "16 : 1"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (√25+√9)²/(√25-√9)² = 16:1। / Ratio is 16:1."
+    },
+    {
+      "id": "C12PHY-10-095",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 36 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 36:1. Ratio I_max : I_min is:",
+      "options": [
+        "36 : 1",
+        "74 : 24",
+        "7 : 5",
+        "49 : 25"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (√36+√1)²/(√36-√1)² = 49:25। / Ratio is 49:25."
+    },
+    {
+      "id": "C12PHY-10-096",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 49 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 49:1. Ratio I_max : I_min is:",
+      "options": [
+        "16 : 9",
+        "100 : 28",
+        "49 : 1",
+        "8 : 6"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (√49+√1)²/(√49-√1)² = 16:9। / Ratio is 16:9."
+    },
+    {
+      "id": "C12PHY-10-097",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 16 : 4 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 16:4. Ratio I_max : I_min is:",
+      "options": [
+        "40 : 32",
+        "16 : 4",
+        "6 : 2",
+        "9 : 1"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (√16+√4)²/(√16-√4)² = 9:1। / Ratio is 9:1."
+    },
+    {
+      "id": "C12PHY-10-098",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 36 : 4 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 36:4. Ratio I_max : I_min is:",
+      "options": [
+        "36 : 4",
+        "8 : 4",
+        "4 : 1",
+        "80 : 48"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (√36+√4)²/(√36-√4)² = 4:1। / Ratio is 4:1."
+    },
+    {
+      "id": "C12PHY-10-099",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 49 : 9 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 49:9. Ratio I_max : I_min is:",
+      "options": [
+        "49 : 9",
+        "116 : 84",
+        "10 : 4",
+        "25 : 4"
+      ],
+      "answer": 3,
+      "explanation": "I_max/I_min = (√49+√9)²/(√49-√9)² = 25:4। / Ratio is 25:4."
+    },
+    {
+      "id": "C12PHY-10-100",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 64 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 64:1. Ratio I_max : I_min is:",
+      "options": [
+        "81 : 49",
+        "9 : 7",
+        "130 : 32",
+        "64 : 1"
+      ],
+      "answer": 0,
+      "explanation": "I_max/I_min = (√64+√1)²/(√64-√1)² = 81:49। / Ratio is 81:49."
+    },
+    {
+      "id": "C12PHY-10-101",
+      "q": "दो कला-संबद्ध प्रकाश तरंगों की तीव्रताओं का अनुपात 81 : 1 है। व्यतिकरण में I_max : I_min होगा: / Intensity ratio of two coherent waves is 81:1. Ratio I_max : I_min is:",
+      "options": [
+        "81 : 1",
+        "10 : 8",
+        "25 : 16",
+        "164 : 36"
+      ],
+      "answer": 2,
+      "explanation": "I_max/I_min = (√81+√1)²/(√81-√1)² = 25:16। / Ratio is 25:16."
+    },
+    {
+      "id": "C12PHY-10-102",
+      "q": "एकल झिरी विवर्तन में λ = 500 nm और झिरी चौड़ाई a = 0.5 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=500 nm, slit width a=0.5 mm is:",
+      "options": [
+        "4.0 mrad",
+        "0.5 mrad",
+        "1.0 mrad",
+        "2.0 mrad"
+      ],
+      "answer": 3,
+      "explanation": "2θ = 2λ/a = 2.0 mrad। / 2θ = 2.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-103",
+      "q": "एकल झिरी विवर्तन में λ = 600 nm और झिरी चौड़ाई a = 0.6 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=600 nm, slit width a=0.6 mm is:",
+      "options": [
+        "2.0 mrad",
+        "0.5 mrad",
+        "1.0 mrad",
+        "4.0 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 2.0 mrad। / 2θ = 2.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-104",
+      "q": "एकल झिरी विवर्तन में λ = 400 nm और झिरी चौड़ाई a = 0.4 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=400 nm, slit width a=0.4 mm is:",
+      "options": [
+        "2.0 mrad",
+        "1.0 mrad",
+        "4.0 mrad",
+        "0.5 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 2.0 mrad। / 2θ = 2.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-105",
+      "q": "एकल झिरी विवर्तन में λ = 500 nm और झिरी चौड़ाई a = 0.25 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=500 nm, slit width a=0.25 mm is:",
+      "options": [
+        "2.0 mrad",
+        "4.0 mrad",
+        "8.0 mrad",
+        "1.0 mrad"
+      ],
+      "answer": 1,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-106",
+      "q": "एकल झिरी विवर्तन में λ = 600 nm और झिरी चौड़ाई a = 0.3 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=600 nm, slit width a=0.3 mm is:",
+      "options": [
+        "8.0 mrad",
+        "4.0 mrad",
+        "2.0 mrad",
+        "1.0 mrad"
+      ],
+      "answer": 1,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-107",
+      "q": "एकल झिरी विवर्तन में λ = 450 nm और झिरी चौड़ाई a = 0.9 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=450 nm, slit width a=0.9 mm is:",
+      "options": [
+        "0.5 mrad",
+        "0.25 mrad",
+        "1.0 mrad",
+        "2.0 mrad"
+      ],
+      "answer": 2,
+      "explanation": "2θ = 2λ/a = 1.0 mrad। / 2θ = 1.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-108",
+      "q": "एकल झिरी विवर्तन में λ = 550 nm और झिरी चौड़ाई a = 0.55 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=550 nm, slit width a=0.55 mm is:",
+      "options": [
+        "2.0 mrad",
+        "0.5 mrad",
+        "1.0 mrad",
+        "4.0 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 2.0 mrad। / 2θ = 2.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-109",
+      "q": "एकल झिरी विवर्तन में λ = 650 nm और झिरी चौड़ाई a = 0.65 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=650 nm, slit width a=0.65 mm is:",
+      "options": [
+        "1.0 mrad",
+        "0.5 mrad",
+        "2.0 mrad",
+        "4.0 mrad"
+      ],
+      "answer": 2,
+      "explanation": "2θ = 2λ/a = 2.0 mrad। / 2θ = 2.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-110",
+      "q": "एकल झिरी विवर्तन में λ = 500 nm और झिरी चौड़ाई a = 1.0 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=500 nm, slit width a=1.0 mm is:",
+      "options": [
+        "0.25 mrad",
+        "2.0 mrad",
+        "0.5 mrad",
+        "1.0 mrad"
+      ],
+      "answer": 3,
+      "explanation": "2θ = 2λ/a = 1.0 mrad। / 2θ = 1.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-111",
+      "q": "एकल झिरी विवर्तन में λ = 600 nm और झिरी चौड़ाई a = 1.0 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=600 nm, slit width a=1.0 mm is:",
+      "options": [
+        "2.4 mrad",
+        "0.3 mrad",
+        "0.6 mrad",
+        "1.2 mrad"
+      ],
+      "answer": 3,
+      "explanation": "2θ = 2λ/a = 1.2 mrad। / 2θ = 1.2 mrad."
+    },
+    {
+      "id": "C12PHY-10-112",
+      "q": "एकल झिरी विवर्तन में λ = 400 nm और झिरी चौड़ाई a = 0.5 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=400 nm, slit width a=0.5 mm is:",
+      "options": [
+        "3.2 mrad",
+        "0.8 mrad",
+        "0.4 mrad",
+        "1.6 mrad"
+      ],
+      "answer": 3,
+      "explanation": "2θ = 2λ/a = 1.6 mrad। / 2θ = 1.6 mrad."
+    },
+    {
+      "id": "C12PHY-10-113",
+      "q": "एकल झिरी विवर्तन में λ = 500 nm और झिरी चौड़ाई a = 0.2 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=500 nm, slit width a=0.2 mm is:",
+      "options": [
+        "2.5 mrad",
+        "5.0 mrad",
+        "10.0 mrad",
+        "1.25 mrad"
+      ],
+      "answer": 1,
+      "explanation": "2θ = 2λ/a = 5.0 mrad। / 2θ = 5.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-114",
+      "q": "एकल झिरी विवर्तन में λ = 600 nm और झिरी चौड़ाई a = 0.4 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=600 nm, slit width a=0.4 mm is:",
+      "options": [
+        "3.0 mrad",
+        "1.5 mrad",
+        "0.75 mrad",
+        "6.0 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 3.0 mrad। / 2θ = 3.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-115",
+      "q": "एकल झिरी विवर्तन में λ = 480 nm और झिरी चौड़ाई a = 0.48 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=480 nm, slit width a=0.48 mm is:",
+      "options": [
+        "4.0 mrad",
+        "0.5 mrad",
+        "1.0 mrad",
+        "2.0 mrad"
+      ],
+      "answer": 3,
+      "explanation": "2θ = 2λ/a = 2.0 mrad। / 2θ = 2.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-116",
+      "q": "एकल झिरी विवर्तन में λ = 520 nm और झिरी चौड़ाई a = 0.26 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=520 nm, slit width a=0.26 mm is:",
+      "options": [
+        "1.0 mrad",
+        "4.0 mrad",
+        "2.0 mrad",
+        "8.0 mrad"
+      ],
+      "answer": 1,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-117",
+      "q": "एकल झिरी विवर्तन में λ = 700 nm और झिरी चौड़ाई a = 0.7 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=700 nm, slit width a=0.7 mm is:",
+      "options": [
+        "0.5 mrad",
+        "2.0 mrad",
+        "4.0 mrad",
+        "1.0 mrad"
+      ],
+      "answer": 1,
+      "explanation": "2θ = 2λ/a = 2.0 mrad। / 2θ = 2.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-118",
+      "q": "एकल झिरी विवर्तन में λ = 500 nm और झिरी चौड़ाई a = 0.1 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=500 nm, slit width a=0.1 mm is:",
+      "options": [
+        "20.0 mrad",
+        "2.5 mrad",
+        "5.0 mrad",
+        "10.0 mrad"
+      ],
+      "answer": 3,
+      "explanation": "2θ = 2λ/a = 10.0 mrad। / 2θ = 10.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-119",
+      "q": "एकल झिरी विवर्तन में λ = 600 nm और झिरी चौड़ाई a = 0.2 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=600 nm, slit width a=0.2 mm is:",
+      "options": [
+        "3.0 mrad",
+        "6.0 mrad",
+        "12.0 mrad",
+        "1.5 mrad"
+      ],
+      "answer": 1,
+      "explanation": "2θ = 2λ/a = 6.0 mrad। / 2θ = 6.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-120",
+      "q": "एकल झिरी विवर्तन में λ = 400 nm और झिरी चौड़ाई a = 0.2 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=400 nm, slit width a=0.2 mm is:",
+      "options": [
+        "4.0 mrad",
+        "2.0 mrad",
+        "8.0 mrad",
+        "1.0 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-121",
+      "q": "एकल झिरी विवर्तन में λ = 550 nm और झिरी चौड़ाई a = 0.5 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=550 nm, slit width a=0.5 mm is:",
+      "options": [
+        "2.2 mrad",
+        "4.4 mrad",
+        "1.1 mrad",
+        "0.55 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 2.2 mrad। / 2θ = 2.2 mrad."
+    },
+    {
+      "id": "C12PHY-10-122",
+      "q": "एकल झिरी विवर्तन में λ = 650 nm और झिरी चौड़ाई a = 0.5 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=650 nm, slit width a=0.5 mm is:",
+      "options": [
+        "5.2 mrad",
+        "0.65 mrad",
+        "2.6 mrad",
+        "1.3 mrad"
+      ],
+      "answer": 2,
+      "explanation": "2θ = 2λ/a = 2.6 mrad। / 2θ = 2.6 mrad."
+    },
+    {
+      "id": "C12PHY-10-123",
+      "q": "एकल झिरी विवर्तन में λ = 580 nm और झिरी चौड़ाई a = 0.29 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=580 nm, slit width a=0.29 mm is:",
+      "options": [
+        "4.0 mrad",
+        "1.0 mrad",
+        "2.0 mrad",
+        "8.0 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-124",
+      "q": "एकल झिरी विवर्तन में λ = 620 nm और झिरी चौड़ाई a = 0.31 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=620 nm, slit width a=0.31 mm is:",
+      "options": [
+        "1.0 mrad",
+        "2.0 mrad",
+        "4.0 mrad",
+        "8.0 mrad"
+      ],
+      "answer": 2,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-125",
+      "q": "एकल झिरी विवर्तन में λ = 460 nm और झिरी चौड़ाई a = 0.23 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=460 nm, slit width a=0.23 mm is:",
+      "options": [
+        "4.0 mrad",
+        "8.0 mrad",
+        "2.0 mrad",
+        "1.0 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-126",
+      "q": "एकल झिरी विवर्तन में λ = 540 nm और झिरी चौड़ाई a = 0.27 mm हो, तो केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई होगी: / Angular width of central maximum for λ=540 nm, slit width a=0.27 mm is:",
+      "options": [
+        "4.0 mrad",
+        "2.0 mrad",
+        "8.0 mrad",
+        "1.0 mrad"
+      ],
+      "answer": 0,
+      "explanation": "2θ = 2λ/a = 4.0 mrad। / 2θ = 4.0 mrad."
+    },
+    {
+      "id": "C12PHY-10-127",
+      "q": "कला-संबद्ध स्रोत प्राप्त करने की एक प्रमुख व्यावहारिक विधि है: / A standard method to obtain coherent light sources is:",
+      "options": [
+        "एक ही स्रोत से तरंगाग्र का विभाजन (जैसे YDSE) / Division of wavefront from a single source (YDSE)",
+        "दो अलग मोमबत्तियाँ",
+        "दो अलग लेज़र",
+        "दो अलग बल्ब जलाना"
+      ],
+      "answer": 0,
+      "explanation": "दोनों का कलांतर समय के साथ स्थिर रहता है। / Constant phase difference."
+    },
+    {
+      "id": "C12PHY-10-128",
+      "q": "व्यतिकरण में यदि दो तरंगों के बीच कलांतर π हो, तो वह कैसा व्यतिकरण होगा? / Phase difference of π between two coherent waves causes:",
+      "options": [
+        "संपोषी व्यतिकरण",
+        "कोई प्रभाव नहीं",
+        "विनाशी व्यतिकरण (Destructive interference)",
+        "ध्रुवण"
+      ],
+      "answer": 2,
+      "explanation": "cosπ = -1 ⇒ तीव्रता न्यूनतम। / Destructive interference."
+    },
+    {
+      "id": "C12PHY-10-129",
+      "q": "पथांतर और कलांतर (Δφ) में सही संबंध है: / Correct relation between phase difference Δφ and path difference Δx is:",
+      "options": [
+        "Δφ = π Δx / λ",
+        "Δφ = (2π / λ) Δx",
+        "Δφ = 2π λ Δx",
+        "Δφ = (λ / 2π) Δx"
+      ],
+      "answer": 1,
+      "explanation": "एक पूर्ण तरंगदैर्ध्य λ पर कलांतर 2π होता है। / Standard wave relation."
+    },
+    {
+      "id": "C12PHY-10-130",
+      "q": "हाइगेन्स के अनुसार किसी तरंगाग्र का प्रत्येक बिंदु किसकी तरह कार्य करता है? / According to Huygens' principle, each point on a wavefront acts as a source of:",
+      "options": [
+        "द्वितीयक तरंगिकाओं (Secondary wavelets)",
+        "ध्वनि तरंग",
+        "इलेक्ट्रॉन",
+        "फोटॉन"
+      ],
+      "answer": 0,
+      "explanation": "ये सभी दिशाओं में मूल चाल से फैलती हैं। / Source of secondary spherical wavelets."
+    },
+    {
+      "id": "C12PHY-10-131",
+      "q": "हाइगेन्स के तरंग सिद्धांत से किन नियमों की व्याख्या होती है? / Huygens' wave theory successfully explains:",
+      "options": [
+        "केवल नाभिकीय क्षय",
+        "केवल प्रकाश विद्युत प्रभाव",
+        "परावर्तन, अपवर्तन, व्यतिकरण और विवर्तन / Reflection, refraction, interference, and diffraction",
+        "केवल कॉम्पटन प्रभाव"
+      ],
+      "answer": 2,
+      "explanation": "तरंग घटनाओं की व्याख्या करता है। / Explains wave phenomena."
+    },
+    {
+      "id": "C12PHY-10-132",
+      "q": "यदि एकल झिरी की चौड़ाई a घटाई जाए, तो केंद्रीय उच्चिष्ठ की चौड़ाई: / Decreasing slit width a in single-slit diffraction makes the central maximum:",
+      "options": [
+        "और चौड़ा हो जाता है / Wider",
+        "अपरिवर्तित",
+        "गायब",
+        "और संकरा"
+      ],
+      "answer": 0,
+      "explanation": "चौड़ाई ∝ 1/a। / Inversely proportional to slit width."
+    },
+    {
+      "id": "C12PHY-10-133",
+      "q": "द्वि-झिरी प्रयोग में यदि एक झिरी को बंद कर दिया जाए, तो पर्दे पर क्या दिखेगा? / In YDSE, if one slit is closed, the pattern on the screen becomes:",
+      "options": [
+        "पहले जैसा ही व्यतिकरण",
+        "पूर्ण अंधेरा",
+        "सफेद धब्बा केवल",
+        "एकल झिरी विवर्तन पैटर्न / Single-slit diffraction pattern"
+      ],
+      "answer": 3,
+      "explanation": "केवल एक झिरी से विवर्तन होगा। / Diffraction from remaining slit."
+    },
+    {
+      "id": "C12PHY-10-134",
+      "q": "यंग के प्रयोग में श्वेत प्रकाश प्रयुक्त करने पर केंद्रीय उच्चिष्ठ (central fringe) कैसा दिखेगा? / Using white light in YDSE, the central fringe at path difference zero is:",
+      "options": [
+        "श्वेत (White)",
+        "लाल",
+        "बैंगनी",
+        "काला"
+      ],
+      "answer": 0,
+      "explanation": "केंद्र पर सभी रंगों का पथांतर शून्य होता है। / Zero path difference for all wavelengths."
+    },
+    {
+      "id": "C12PHY-10-135",
+      "q": "निम्न में से किस प्रकाश का ध्रुवण संभव है? / Which wave can be polarised?",
+      "options": [
+        "प्रकाश तरंग (अनुप्रस्थ) / Light waves (transverse)",
+        "वायु में ध्वनि तरंग (अनुदैर्ध्य)",
+        "स्प्रिंग में अनुदैर्ध्य तरंग",
+        "कोई नहीं"
+      ],
+      "answer": 0,
+      "explanation": "केवल अनुप्रस्थ तरंगों का ध्रुवण होता है। / Only transverse waves can be polarised."
+    },
+    {
+      "id": "C12PHY-10-136",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] काँच (n = 1.5) के लिए ब्रूस्टर कोण लगभग कितना होता है? / Approximate Brewster's angle for glass (n = 1.5) is:",
+      "options": [
+        "42°",
+        "45°",
+        "56.3°",
+        "60°"
+      ],
+      "answer": 2,
+      "explanation": "tan⁻¹(1.5) ≈ 56.3°। / ~56.3°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-137",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 1 m से बदलकर 2 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 1 m to 2 m in YDSE changes fringe width to:",
+      "options": [
+        "4β",
+        "β",
+        "β/2",
+        "2β"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-138",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 2 m से बदलकर 4 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 2 m to 4 m in YDSE changes fringe width to:",
+      "options": [
+        "β/2",
+        "β",
+        "4β",
+        "2β"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-139",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 3 m से बदलकर 6 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 3 m to 6 m in YDSE changes fringe width to:",
+      "options": [
+        "4β",
+        "2β",
+        "β",
+        "β/2"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-140",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 4 m से बदलकर 8 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 4 m to 8 m in YDSE changes fringe width to:",
+      "options": [
+        "4β",
+        "2β",
+        "β/2",
+        "β"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-141",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 5 m से बदलकर 10 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 5 m to 10 m in YDSE changes fringe width to:",
+      "options": [
+        "β",
+        "4β",
+        "2β",
+        "β/2"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-142",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 6 m से बदलकर 12 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 6 m to 12 m in YDSE changes fringe width to:",
+      "options": [
+        "β/2",
+        "4β",
+        "β",
+        "2β"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-143",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 7 m से बदलकर 14 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 7 m to 14 m in YDSE changes fringe width to:",
+      "options": [
+        "β/2",
+        "β",
+        "2β",
+        "4β"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-144",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 8 m से बदलकर 16 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 8 m to 16 m in YDSE changes fringe width to:",
+      "options": [
+        "β",
+        "β/2",
+        "2β",
+        "4β"
+      ],
+      "answer": 2,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-145",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 9 m से बदलकर 18 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 9 m to 18 m in YDSE changes fringe width to:",
+      "options": [
+        "β/2",
+        "β",
+        "4β",
+        "2β"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-146",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 10 m से बदलकर 20 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 10 m to 20 m in YDSE changes fringe width to:",
+      "options": [
+        "2β",
+        "4β",
+        "β/2",
+        "β"
+      ],
+      "answer": 0,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-147",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 11 m से बदलकर 22 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 11 m to 22 m in YDSE changes fringe width to:",
+      "options": [
+        "4β",
+        "β",
+        "β/2",
+        "2β"
+      ],
+      "answer": 3,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-148",
+      "q": "यदि यंग द्वि-झिरी प्रयोग में पर्दे की दूरी D = 12 m से बदलकर 24 m कर दी जाए, तो फ्रिंज चौड़ाई β: / Doubling screen distance D from 12 m to 24 m in YDSE changes fringe width to:",
+      "options": [
+        "4β",
+        "2β",
+        "β",
+        "β/2"
+      ],
+      "answer": 1,
+      "explanation": "β = λD/d ⇒ β ∝ D। / Directly proportional to D."
+    },
+    {
+      "id": "C12PHY-10-149",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.2 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.2 is:",
+      "options": [
+        "50.2°",
+        "45.0°",
+        "25.1°",
+        "39.8°"
+      ],
+      "answer": 0,
+      "explanation": "i_p = tan⁻¹(1.2) ≈ 50.2°। / i_p ≈ 50.2°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-150",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.33 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.33 is:",
+      "options": [
+        "36.9°",
+        "53.1°",
+        "45.0°",
+        "26.6°"
+      ],
+      "answer": 1,
+      "explanation": "i_p = tan⁻¹(1.33) ≈ 53.1°। / i_p ≈ 53.1°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-151",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.4 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.4 is:",
+      "options": [
+        "54.5°",
+        "35.5°",
+        "27.2°",
+        "45.0°"
+      ],
+      "answer": 0,
+      "explanation": "i_p = tan⁻¹(1.4) ≈ 54.5°। / i_p ≈ 54.5°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-152",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.45 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.45 is:",
+      "options": [
+        "55.4°",
+        "45.0°",
+        "27.7°",
+        "34.6°"
+      ],
+      "answer": 0,
+      "explanation": "i_p = tan⁻¹(1.45) ≈ 55.4°। / i_p ≈ 55.4°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-153",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.5 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.5 is:",
+      "options": [
+        "33.7°",
+        "45.0°",
+        "28.1°",
+        "56.3°"
+      ],
+      "answer": 3,
+      "explanation": "i_p = tan⁻¹(1.5) ≈ 56.3°। / i_p ≈ 56.3°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-154",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.52 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.52 is:",
+      "options": [
+        "33.3°",
+        "45.0°",
+        "28.4°",
+        "56.7°"
+      ],
+      "answer": 3,
+      "explanation": "i_p = tan⁻¹(1.52) ≈ 56.7°। / i_p ≈ 56.7°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-155",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.6 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.6 is:",
+      "options": [
+        "45.0°",
+        "32.0°",
+        "58.0°",
+        "29.0°"
+      ],
+      "answer": 2,
+      "explanation": "i_p = tan⁻¹(1.6) ≈ 58.0°। / i_p ≈ 58.0°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-156",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.65 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.65 is:",
+      "options": [
+        "45.0°",
+        "29.4°",
+        "58.8°",
+        "31.2°"
+      ],
+      "answer": 2,
+      "explanation": "i_p = tan⁻¹(1.65) ≈ 58.8°। / i_p ≈ 58.8°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-10-157",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] अपवर्तनांक n = 1.8 वाले पारदर्शी माध्यम के लिए ब्रूस्टर (ध्रुवण) कोण लगभग होगा: / Approximate Brewster's polarising angle for a medium of refractive index 1.8 is:",
+      "options": [
+        "29.1°",
+        "30.4°",
+        "60.9°",
+        "45.0°"
+      ],
+      "answer": 2,
+      "explanation": "i_p = tan⁻¹(1.8) ≈ 60.9°। / i_p ≈ 60.9°. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    }
+  ]
+}

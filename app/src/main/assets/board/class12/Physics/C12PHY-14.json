@@ -1,0 +1,1891 @@
+{
+  "chapter": 14,
+  "chapterName": "अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ / Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-14-001",
+      "q": "ठोसों में ऊर्जा बैंड के अनुसार चालकों में वर्जित ऊर्जा अंतराल (forbidden energy gap E_g) होता है: / In conductors, the forbidden energy gap (E_g) is:",
+      "options": [
+        "लगभग 0.7 eV",
+        "लगभग शून्य (बैंड अतिव्यापित होते हैं) / Almost zero (bands overlap)",
+        "बहुत बड़ा (> 3 eV)",
+        "लगभग 1.1 eV"
+      ],
+      "answer": 1,
+      "explanation": "संयोजकता और चालन बैंड आपस में अतिव्यापित रहते हैं। / Overlapping valence and conduction bands."
+    },
+    {
+      "id": "C12PHY-14-002",
+      "q": "कुचालकों (insulators) में वर्जित ऊर्जा अंतराल E_g का मान होता है: / In insulators, the forbidden energy gap E_g is typically:",
+      "options": [
+        "1.1 eV",
+        "3 eV से अधिक (E_g > 3 eV)",
+        "0 eV",
+        "0.7 eV"
+      ],
+      "answer": 1,
+      "explanation": "जैसे हीरा में लगभग 5.4 eV। / E_g > 3 eV."
+    },
+    {
+      "id": "C12PHY-14-003",
+      "q": "कमरे के ताप पर सिलिकॉन (Si) और जर्मेनियम (Ge) के ऊर्जा अंतराल क्रमशः होते हैं: / Band gap energy E_g of Silicon (Si) and Germanium (Ge) at room temperature are:",
+      "options": [
+        "3 eV, 5 eV",
+        "0 eV, 1 eV",
+        "0.7 eV (Si), 1.1 eV (Ge)",
+        "1.1 eV (Si), 0.7 eV (Ge)"
+      ],
+      "answer": 3,
+      "explanation": "Si ≈ 1.1 eV और Ge ≈ 0.72 eV। / Standard NCERT values."
+    },
+    {
+      "id": "C12PHY-14-004",
+      "q": "परम शून्य ताप (0 K) पर शुद्ध (निज) अर्धचालक कैसा व्यवहार करता है? / At absolute zero temperature (0 K), an intrinsic semiconductor behaves as a:",
+      "options": [
+        "पूर्ण कुचालक (Insulator)",
+        "चुम्बक",
+        "अतिचालक",
+        "उत्तम चालक"
+      ],
+      "answer": 0,
+      "explanation": "चालन बैंड पूर्णतः रिक्त रहता है। / Conduction band is completely empty."
+    },
+    {
+      "id": "C12PHY-14-005",
+      "q": "शुद्ध (intrinsic) अर्धचालक में इलेक्ट्रॉनों (n_e) और कोटरों (n_h) की संख्या का संबंध है: / In an intrinsic semiconductor, electron density (n_e) and hole density (n_h) satisfy:",
+      "options": [
+        "n_e = n_h = n_i",
+        "n_e >> n_h",
+        "n_e = 0",
+        "n_h >> n_e"
+      ],
+      "answer": 0,
+      "explanation": "प्रत्येक मुक्त इलेक्ट्रॉन एक होल पीछे छोड़ता है। / Equal numbers of electrons and holes."
+    },
+    {
+      "id": "C12PHY-14-006",
+      "q": "n-टाइप अर्धचालक बनाने के लिए शुद्ध Si या Ge में कौन-सी अशुद्धि मिलाई जाती है? / To make an n-type semiconductor, pure Si/Ge is doped with:",
+      "options": [
+        "त्रिसंयोजी अशुद्धि (B, Al, Ga, In)",
+        "चतुर्संयोजी",
+        "पंचसंयोजी अशुद्धि (P, As, Sb) / Pentavalent impurity (P, As, Sb)",
+        "निष्क्रिय गैस"
+      ],
+      "answer": 2,
+      "explanation": "पंचसंयोजी दाता परमाणु अतिरिक्त मुक्त इलेक्ट्रॉन देते हैं। / Group 15 donor impurities."
+    },
+    {
+      "id": "C12PHY-14-007",
+      "q": "p-टाइप अर्धचालक बनाने के लिए कौन-सी अशुद्धि मिलाई जाती है? / To make a p-type semiconductor, pure Si/Ge is doped with:",
+      "options": [
+        "ताँबा",
+        "पंचसंयोजी अशुद्धि (P, As, Sb)",
+        "सोना",
+        "त्रिसंयोजी अशुद्धि (B, Al, In, Ga) / Trivalent impurity (B, Al, In, Ga)"
+      ],
+      "answer": 3,
+      "explanation": "त्रिसंयोजी ग्राही परमाणु होल उत्पन्न करते हैं। / Group 13 acceptor impurities."
+    },
+    {
+      "id": "C12PHY-14-008",
+      "q": "n-टाइप अर्धचालक में बहुसंख्यक और अल्पसंख्यक आवेश वाहक क्रमशः हैं: / In an n-type semiconductor, majority and minority charge carriers are:",
+      "options": [
+        "आयन, इलेक्ट्रॉन",
+        "प्रोटॉन, इलेक्ट्रॉन",
+        "इलेक्ट्रॉन, कोटर (होल्स) / Electrons, Holes",
+        "कोटर, इलेक्ट्रॉन / Holes, Electrons"
+      ],
+      "answer": 2,
+      "explanation": "n का अर्थ ऋणात्मक आवेश वाहक (इलेक्ट्रॉन) की बहुलता। / Electrons are majority carriers."
+    },
+    {
+      "id": "C12PHY-14-009",
+      "q": "p-टाइप अर्धचालक में बहुसंख्यक और अल्पसंख्यक आवेश वाहक क्रमशः हैं: / In a p-type semiconductor, majority and minority charge carriers are:",
+      "options": [
+        "इलेक्ट्रॉन, कोटर",
+        "कोटर (होल्स), इलेक्ट्रॉन / Holes, Electrons",
+        "केवल इलेक्ट्रॉन",
+        "केवल न्यूट्रॉन"
+      ],
+      "answer": 1,
+      "explanation": "होल बहुसंख्यक वाहक होते हैं। / Holes are majority carriers."
+    },
+    {
+      "id": "C12PHY-14-010",
+      "q": "क्या n-टाइप या p-टाइप अर्धचालक समग्र रूप से विद्युत आवेशित होते हैं? / Are n-type and p-type semiconductors electrically charged overall?",
+      "options": [
+        "नहीं, दोनों विद्युत रूप से उदासीन होते हैं / No, both are electrically neutral",
+        "n-टाइप ऋणावेशित है",
+        "p-टाइप धनावेशित है",
+        "दोनों धनावेशित हैं"
+      ],
+      "answer": 0,
+      "explanation": "डोपिंग परमाणु स्वयं भी उदासीन होते हैं। / Total positive charge equals total negative charge."
+    },
+    {
+      "id": "C12PHY-14-011",
+      "q": "p-n संधि डायोड में अवक्षय परत (depletion layer) में क्या उपस्थित रहता है? / What exists inside the depletion layer of an unbiased p-n junction?",
+      "options": [
+        "मुक्त होल केवल",
+        "मुक्त इलेक्ट्रॉन केवल",
+        "केवल स्थिर (निश्चल) दाता व ग्राही आयन / Only immobile donor and acceptor ions",
+        "अधिक धारा"
+      ],
+      "answer": 2,
+      "explanation": "यह परत मुक्त आवेश वाहकों से खाली होती है। / Depleted of mobile charge carriers."
+    },
+    {
+      "id": "C12PHY-14-012",
+      "q": "p-n संधि डायोड को अग्र अभिनति (forward bias) में कैसे जोड़ा जाता है? / How is a p-n junction diode forward-biased?",
+      "options": [
+        "p-सिरे को बैटरी के धन (+) और n-सिरे को ऋण (-) से / p-side to positive (+), n-side to negative (-)",
+        "p को (-) और n को (+) से",
+        "दोनों को (+) से",
+        "दोनों को (-) से"
+      ],
+      "answer": 0,
+      "explanation": "अग्र अभिनति में अवक्षय परत पतली हो जाती है और धारा बहती है। / Reduces barrier height."
+    },
+    {
+      "id": "C12PHY-14-013",
+      "q": "पश्च अभिनति (reverse bias) में p-n संधि की अवक्षय परत की चौड़ाई: / Under reverse bias, the width of the depletion layer in a p-n junction:",
+      "options": [
+        "बढ़ जाती है / Increases",
+        "घट जाती है",
+        "शून्य हो जाती है",
+        "अपरिवर्तित रहती है"
+      ],
+      "answer": 0,
+      "explanation": "विरोधी विभव के कारण बहुसंख्यक वाहक संधि से दूर खिंच जाते हैं। / Widens the depletion layer."
+    },
+    {
+      "id": "C12PHY-14-014",
+      "q": "डायोड को दिष्टकारी (rectifier) के रूप में उपयोग किया जाता है, जिसका कार्य है: / A diode rectifier is used to convert:",
+      "options": [
+        "उच्च वोल्टेज को निम्न में",
+        "DC को AC में",
+        "प्रकाश को बिजली में",
+        "प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में / AC into DC"
+      ],
+      "answer": 3,
+      "explanation": "एकदिशीय चालन गुण के कारण। / Unidirectional conduction."
+    },
+    {
+      "id": "C12PHY-14-015",
+      "q": "एक अर्ध-तरंग दिष्टकारी (half-wave rectifier) में कितने डायोड प्रयुक्त होते हैं? / How many diodes are used in a half-wave rectifier?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "इनपुट के केवल एक अर्ध-चक्र का चालन करता है। / One diode."
+    },
+    {
+      "id": "C12PHY-14-016",
+      "q": "एक पूर्ण-तरंग केंद्र-निष्कासित (centre-tapped full-wave) दिष्टकारी में कितने डायोड लगते हैं? / How many diodes are used in a centre-tapped full-wave rectifier?",
+      "options": [
+        "1",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "दोनों अर्ध-चक्रों में आउटपुट मिलता है। / Two diodes (4 in bridge rectifier)."
+    },
+    {
+      "id": "C12PHY-14-017",
+      "q": "यदि इनपुट AC की आवृत्ति 50 Hz हो, तो अर्ध-तरंग और पूर्ण-तरंग दिष्टकारी की आउटपुट स्पंद (ripple) आवृत्तियाँ क्रमशः होंगी: / For 50 Hz AC input, output ripple frequencies of half-wave and full-wave rectifiers are:",
+      "options": [
+        "25 Hz, 50 Hz",
+        "50 Hz, 50 Hz",
+        "50 Hz, 100 Hz",
+        "100 Hz, 50 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग में आवृत्ति दोगुनी हो जाती है। / Full-wave doubles the ripple frequency."
+    },
+    {
+      "id": "C12PHY-14-018",
+      "q": "द्रव्यमान क्रिया नियम (mass action law) के अनुसार किसी अर्धचालक में ताप नियत रहने पर n_e × n_h = ? / According to the mass action law for a semiconductor at constant temperature:",
+      "options": [
+        "n_e + n_h = n_i",
+        "n_e / n_h = n_i",
+        "n_e n_h = n_i²",
+        "n_e n_h = 0"
+      ],
+      "answer": 2,
+      "explanation": "डोपिंग से गुणनफल नहीं बदलता। / Product stays constant."
+    },
+    {
+      "id": "C12PHY-14-019",
+      "q": "पश्च अभिनति में बहने वाली अत्यंत अल्प धारा (μA क्रम की) किसके कारण होती है? / Very small reverse saturation current in a p-n diode is due to:",
+      "options": [
+        "अवक्षय परत न होने से",
+        "अल्पसंख्यक आवेश वाहकों (minority carriers) के कारण / Minority charge carriers",
+        "बाहरी तारों से",
+        "बहुसंख्यक वाहकों से"
+      ],
+      "answer": 1,
+      "explanation": "यह ताप बढ़ने पर तेजी से बढ़ती है। / Thermally generated minority carriers."
+    },
+    {
+      "id": "C12PHY-14-020",
+      "q": "आदर्श डायोड के लिए अग्र और पश्च अभिनति प्रतिरोध क्रमशः होते हैं: / Forward and reverse resistances of an ideal diode are respectively:",
+      "options": [
+        "शून्य, अनंत / Zero, Infinity",
+        "अनंत, शून्य",
+        "10 Ω, 100 Ω",
+        "दोनों शून्य"
+      ],
+      "answer": 0,
+      "explanation": "अग्र में बंद स्विच और पश्च में खुले स्विच की तरह कार्य करता है। / Acts as a closed/open switch."
+    },
+    {
+      "id": "C12PHY-14-021",
+      "q": "डायोड के अग्र अभिनति में वक्र का वह बिंदु जहाँ धारा तेजी से बढ़ने लगती है, कहलाता है: / The forward voltage beyond which diode current rises sharply is called:",
+      "options": [
+        "जेनर वोल्टता",
+        "निरोधी विभव",
+        "कट-इन / नी वोल्टता (Knee / Cut-in voltage)",
+        "भंजन वोल्टता"
+      ],
+      "answer": 2,
+      "explanation": "Si के लिए ~0.7 V और Ge के लिए ~0.3 V। / ~0.7 V for Si, ~0.3 V for Ge."
+    },
+    {
+      "id": "C12PHY-14-022",
+      "q": "सिलिकॉन (Si) और जर्मेनियम (Ge) डायोड की नी वोल्टता (knee voltage) क्रमशः होती है: / Approximate knee voltage of Si and Ge diodes are:",
+      "options": [
+        "1.1 V, 0.7 V",
+        "0.7 V, 0.3 V",
+        "5 V, 2 V",
+        "0.3 V, 0.7 V"
+      ],
+      "answer": 1,
+      "explanation": "Si डायोड ~0.7 V, Ge डायोड ~0.3 V। / Standard diode values."
+    },
+    {
+      "id": "C12PHY-14-023",
+      "q": "डोपिंग (doping) का क्या अर्थ है? / What is meant by doping a semiconductor?",
+      "options": [
+        "चुम्बक बनाना",
+        "अर्धचालक को ठंडा करना",
+        "अर्धचालक को गर्म करना",
+        "अशुद्धि परमाणुओं की सूक्ष्म मात्रा मिलाकर चालकता बढ़ाना / Adding controlled impurity atoms to increase conductivity"
+      ],
+      "answer": 3,
+      "explanation": "डोपिंग से वाहक घनत्व कई गुना बढ़ जाता है। / Controlled impurity addition."
+    },
+    {
+      "id": "C12PHY-14-024",
+      "q": "इलेक्ट्रॉन और कोटर (hole) में से किसकी गतिशीलता (mobility) अधिक होती है? / Which charge carrier has higher mobility in a semiconductor?",
+      "options": [
+        "इलेक्ट्रॉन / Electron",
+        "कोटर (होल) / Hole",
+        "दोनों की बराबर",
+        "प्रोटॉन"
+      ],
+      "answer": 0,
+      "explanation": "इलेक्ट्रॉन चालन बैंड में स्वतंत्र रूप से चलते हैं। / Electrons move faster than holes."
+    },
+    {
+      "id": "C12PHY-14-025",
+      "q": "संयोजकता बैंड में इलेक्ट्रॉन की रिक्ति (vacancy) को क्या कहते हैं? / A vacancy created by an electron leaving the valence band is called a:",
+      "options": [
+        "मुक्त इलेक्ट्रॉन",
+        "कोटर / होल (Hole)",
+        "प्रोटॉन",
+        "न्यूट्रॉन"
+      ],
+      "answer": 1,
+      "explanation": "होल प्रभावी धनावेश की तरह व्यवहार करता है। / Acts as an effective positive charge."
+    },
+    {
+      "id": "C12PHY-14-026",
+      "q": "अर्धचालक में कुल धारा I किसके बराबर होती है? / Total current in a semiconductor is the sum of:",
+      "options": [
+        "केवल होल धारा",
+        "इलेक्ट्रॉन धारा और होल धारा (I_e + I_h) / Electron current and hole current",
+        "विस्थापन धारा",
+        "केवल इलेक्ट्रॉन धारा"
+      ],
+      "answer": 1,
+      "explanation": "विपरीत दिशाओं में गतिमान होकर भी दोनों एक ही दिशा में धारा जोड़ते हैं। / Currents add up."
+    },
+    {
+      "id": "C12PHY-14-027",
+      "q": "संधि डायोड का प्रतीक चिह्न (symbol) में तीर (arrow) किस ओर इंगित करता है? / In the circuit symbol of a p-n diode, the arrow points from:",
+      "options": [
+        "p से n की ओर / p-side to n-side",
+        "ऊपर की ओर",
+        "n से p की ओर",
+        "बाहर की ओर"
+      ],
+      "answer": 0,
+      "explanation": "अग्र अभिनति धारा की दिशा दर्शाता है। / Direction of conventional forward current."
+    },
+    {
+      "id": "C12PHY-14-028",
+      "q": "अग्र अभिनति में संधि विभव प्राचीर (potential barrier) का मान: / Under forward bias, the potential barrier height:",
+      "options": [
+        "बढ़ जाता है",
+        "अनंत हो जाता है",
+        "अपरिवर्तित रहता है",
+        "घट जाता है (V_B - V) / Decreases"
+      ],
+      "answer": 3,
+      "explanation": "आरोपित वोल्टेज प्राचीर का विरोध करता है। / Barrier reduces under forward bias."
+    },
+    {
+      "id": "C12PHY-14-029",
+      "q": "पश्च अभिनति में संधि विभव प्राचीर की ऊँचाई: / Under reverse bias, the effective potential barrier height:",
+      "options": [
+        "अपरिवर्तित रहती है",
+        "घट जाती है",
+        "बढ़ जाती है (V_B + V) / Increases",
+        "शून्य हो जाती है"
+      ],
+      "answer": 2,
+      "explanation": "बहुसंख्यक वाहकों का संधि पार करना रुक जाता है। / Barrier increases."
+    },
+    {
+      "id": "C12PHY-14-030",
+      "q": "एक अनियमित स्पंदमान DC को स्थिर DC बनाने हेतु दिष्टकारी के आउटपुट में क्या जोड़ा जाता है? / To smooth pulsating DC output from a rectifier, we connect a:",
+      "options": [
+        "फिल्टर परिपथ (जैसे संधारित्र) / Filter circuit (e.g., capacitor)",
+        "बैटरी केवल",
+        "धारामापी",
+        "ट्रांसफार्मर"
+      ],
+      "answer": 0,
+      "explanation": "संधारित्र AC रिपल घटक को शंट कर देता है। / Capacitor filter smooths voltage."
+    },
+    {
+      "id": "C12PHY-14-031",
+      "q": "कार्बन, सिलिकॉन और जर्मेनियम तीनों की संयोजकता 4 है, पर कार्बन कुचालक है क्योंकि: / Carbon, Si, and Ge all have 4 valence electrons, yet carbon (diamond) is an insulator because:",
+      "options": [
+        "कार्बन में इलेक्ट्रॉन नहीं",
+        "कार्बन का ऊर्जा अंतराल (5.4 eV) बहुत बड़ा है / Band gap of diamond (5.4 eV) is very large",
+        "कार्बन भारी है",
+        "कार्बन धातु है"
+      ],
+      "answer": 1,
+      "explanation": "कमरे के ताप पर इलेक्ट्रॉन चालन बैंड में नहीं जा पाते। / Too large energy gap."
+    },
+    {
+      "id": "C12PHY-14-032",
+      "q": "p-n संधि में आवेश वाहकों की दो मुख्य गति प्रक्रियाएँ कौन-सी हैं? / Two main mechanisms responsible for formation of a p-n junction are:",
+      "options": [
+        "विवर्तन और व्यतिकरण",
+        "परावर्तन और अपवर्तन",
+        "वाष्पन और संघनन",
+        "विसरण (Diffusion) और अपवाह (Drift)"
+      ],
+      "answer": 3,
+      "explanation": "संतुलन में विसरण और अपवाह धाराएँ बराबर व विपरीत होती हैं। / Diffusion equals drift at equilibrium."
+    },
+    {
+      "id": "C12PHY-14-033",
+      "q": "एक डायोड के साथ श्रेणी में एक 100 Ω प्रतिरोधक जुड़ा है और अग्र विभवान्तर 0.7 V है। 5.7 V की बैटरी लगाने पर धारा होगी: / A Si diode (0.7 V drop) in series with 100 Ω is connected to a 5.7 V battery (forward bias). Current is:",
+      "options": [
+        "5 mA",
+        "10 mA",
+        "50 mA (0.05 A)",
+        "57 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (5.7 - 0.7)/100 = 5/100 = 0.05 A = 50 mA। / I = 50 mA."
+    },
+    {
+      "id": "C12PHY-14-034",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 2.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 2.7 V battery carries:",
+      "options": [
+        "20.0 mA",
+        "40.0 mA",
+        "27.0 mA",
+        "10.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (2.7 - 0.7)/100 = 20.0 mA। / I = 20.0 mA."
+    },
+    {
+      "id": "C12PHY-14-035",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 2.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 2.7 V battery carries:",
+      "options": [
+        "5.0 mA",
+        "10.0 mA",
+        "13.5 mA",
+        "20.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (2.7 - 0.7)/200 = 10.0 mA। / I = 10.0 mA."
+    },
+    {
+      "id": "C12PHY-14-036",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 2.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 2.7 V battery carries:",
+      "options": [
+        "2.0 mA",
+        "8.0 mA",
+        "5.4 mA",
+        "4.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (2.7 - 0.7)/500 = 4.0 mA। / I = 4.0 mA."
+    },
+    {
+      "id": "C12PHY-14-037",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 2.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 2.7 V battery carries:",
+      "options": [
+        "2.7 mA",
+        "2.0 mA",
+        "1.0 mA",
+        "4.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (2.7 - 0.7)/1000 = 2.0 mA। / I = 2.0 mA."
+    },
+    {
+      "id": "C12PHY-14-038",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 3.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 3.7 V battery carries:",
+      "options": [
+        "60.0 mA",
+        "30.0 mA",
+        "37.0 mA",
+        "15.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (3.7 - 0.7)/100 = 30.0 mA। / I = 30.0 mA."
+    },
+    {
+      "id": "C12PHY-14-039",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 3.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 3.7 V battery carries:",
+      "options": [
+        "30.0 mA",
+        "7.5 mA",
+        "15.0 mA",
+        "18.5 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (3.7 - 0.7)/200 = 15.0 mA। / I = 15.0 mA."
+    },
+    {
+      "id": "C12PHY-14-040",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 3.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 3.7 V battery carries:",
+      "options": [
+        "12.0 mA",
+        "6.0 mA",
+        "3.0 mA",
+        "7.4 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (3.7 - 0.7)/500 = 6.0 mA। / I = 6.0 mA."
+    },
+    {
+      "id": "C12PHY-14-041",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 3.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 3.7 V battery carries:",
+      "options": [
+        "3.0 mA",
+        "6.0 mA",
+        "3.7 mA",
+        "1.5 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (3.7 - 0.7)/1000 = 3.0 mA। / I = 3.0 mA."
+    },
+    {
+      "id": "C12PHY-14-042",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 4.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 4.7 V battery carries:",
+      "options": [
+        "80.0 mA",
+        "40.0 mA",
+        "47.0 mA",
+        "20.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (4.7 - 0.7)/100 = 40.0 mA। / I = 40.0 mA."
+    },
+    {
+      "id": "C12PHY-14-043",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 4.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 4.7 V battery carries:",
+      "options": [
+        "40.0 mA",
+        "20.0 mA",
+        "10.0 mA",
+        "23.5 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (4.7 - 0.7)/200 = 20.0 mA। / I = 20.0 mA."
+    },
+    {
+      "id": "C12PHY-14-044",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 4.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 4.7 V battery carries:",
+      "options": [
+        "9.4 mA",
+        "4.0 mA",
+        "16.0 mA",
+        "8.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (4.7 - 0.7)/500 = 8.0 mA। / I = 8.0 mA."
+    },
+    {
+      "id": "C12PHY-14-045",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 4.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 4.7 V battery carries:",
+      "options": [
+        "4.7 mA",
+        "4.0 mA",
+        "2.0 mA",
+        "8.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (4.7 - 0.7)/1000 = 4.0 mA। / I = 4.0 mA."
+    },
+    {
+      "id": "C12PHY-14-046",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 5.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 5.7 V battery carries:",
+      "options": [
+        "25.0 mA",
+        "57.0 mA",
+        "100.0 mA",
+        "50.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (5.7 - 0.7)/100 = 50.0 mA। / I = 50.0 mA."
+    },
+    {
+      "id": "C12PHY-14-047",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 5.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 5.7 V battery carries:",
+      "options": [
+        "12.5 mA",
+        "25.0 mA",
+        "50.0 mA",
+        "28.5 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (5.7 - 0.7)/200 = 25.0 mA। / I = 25.0 mA."
+    },
+    {
+      "id": "C12PHY-14-048",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 5.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 5.7 V battery carries:",
+      "options": [
+        "10.0 mA",
+        "5.0 mA",
+        "20.0 mA",
+        "11.4 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (5.7 - 0.7)/500 = 10.0 mA। / I = 10.0 mA."
+    },
+    {
+      "id": "C12PHY-14-049",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 5.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 5.7 V battery carries:",
+      "options": [
+        "2.5 mA",
+        "5.0 mA",
+        "10.0 mA",
+        "5.7 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (5.7 - 0.7)/1000 = 5.0 mA। / I = 5.0 mA."
+    },
+    {
+      "id": "C12PHY-14-050",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 6.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 6.7 V battery carries:",
+      "options": [
+        "30.0 mA",
+        "60.0 mA",
+        "67.0 mA",
+        "120.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (6.7 - 0.7)/100 = 60.0 mA। / I = 60.0 mA."
+    },
+    {
+      "id": "C12PHY-14-051",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 6.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 6.7 V battery carries:",
+      "options": [
+        "30.0 mA",
+        "15.0 mA",
+        "60.0 mA",
+        "33.5 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (6.7 - 0.7)/200 = 30.0 mA। / I = 30.0 mA."
+    },
+    {
+      "id": "C12PHY-14-052",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 6.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 6.7 V battery carries:",
+      "options": [
+        "13.4 mA",
+        "12.0 mA",
+        "24.0 mA",
+        "6.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (6.7 - 0.7)/500 = 12.0 mA। / I = 12.0 mA."
+    },
+    {
+      "id": "C12PHY-14-053",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 6.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 6.7 V battery carries:",
+      "options": [
+        "12.0 mA",
+        "6.0 mA",
+        "6.7 mA",
+        "3.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (6.7 - 0.7)/1000 = 6.0 mA। / I = 6.0 mA."
+    },
+    {
+      "id": "C12PHY-14-054",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 7.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 7.7 V battery carries:",
+      "options": [
+        "70.0 mA",
+        "35.0 mA",
+        "77.0 mA",
+        "140.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (7.7 - 0.7)/100 = 70.0 mA। / I = 70.0 mA."
+    },
+    {
+      "id": "C12PHY-14-055",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 7.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 7.7 V battery carries:",
+      "options": [
+        "35.0 mA",
+        "70.0 mA",
+        "38.5 mA",
+        "17.5 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (7.7 - 0.7)/200 = 35.0 mA। / I = 35.0 mA."
+    },
+    {
+      "id": "C12PHY-14-056",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 7.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 7.7 V battery carries:",
+      "options": [
+        "28.0 mA",
+        "15.4 mA",
+        "14.0 mA",
+        "7.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (7.7 - 0.7)/500 = 14.0 mA। / I = 14.0 mA."
+    },
+    {
+      "id": "C12PHY-14-057",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 7.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 7.7 V battery carries:",
+      "options": [
+        "7.0 mA",
+        "14.0 mA",
+        "7.7 mA",
+        "3.5 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (7.7 - 0.7)/1000 = 7.0 mA। / I = 7.0 mA."
+    },
+    {
+      "id": "C12PHY-14-058",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 8.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 8.7 V battery carries:",
+      "options": [
+        "40.0 mA",
+        "87.0 mA",
+        "160.0 mA",
+        "80.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (8.7 - 0.7)/100 = 80.0 mA। / I = 80.0 mA."
+    },
+    {
+      "id": "C12PHY-14-059",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 8.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 8.7 V battery carries:",
+      "options": [
+        "40.0 mA",
+        "20.0 mA",
+        "80.0 mA",
+        "43.5 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (8.7 - 0.7)/200 = 40.0 mA। / I = 40.0 mA."
+    },
+    {
+      "id": "C12PHY-14-060",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 8.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 8.7 V battery carries:",
+      "options": [
+        "16.0 mA",
+        "32.0 mA",
+        "17.4 mA",
+        "8.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (8.7 - 0.7)/500 = 16.0 mA। / I = 16.0 mA."
+    },
+    {
+      "id": "C12PHY-14-061",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 8.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 8.7 V battery carries:",
+      "options": [
+        "8.0 mA",
+        "16.0 mA",
+        "8.7 mA",
+        "4.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (8.7 - 0.7)/1000 = 8.0 mA। / I = 8.0 mA."
+    },
+    {
+      "id": "C12PHY-14-062",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 9.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 9.7 V battery carries:",
+      "options": [
+        "97.0 mA",
+        "90.0 mA",
+        "45.0 mA",
+        "180.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (9.7 - 0.7)/100 = 90.0 mA। / I = 90.0 mA."
+    },
+    {
+      "id": "C12PHY-14-063",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 9.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 9.7 V battery carries:",
+      "options": [
+        "48.5 mA",
+        "22.5 mA",
+        "45.0 mA",
+        "90.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (9.7 - 0.7)/200 = 45.0 mA। / I = 45.0 mA."
+    },
+    {
+      "id": "C12PHY-14-064",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 9.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 9.7 V battery carries:",
+      "options": [
+        "36.0 mA",
+        "18.0 mA",
+        "9.0 mA",
+        "19.4 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (9.7 - 0.7)/500 = 18.0 mA। / I = 18.0 mA."
+    },
+    {
+      "id": "C12PHY-14-065",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 9.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 9.7 V battery carries:",
+      "options": [
+        "18.0 mA",
+        "4.5 mA",
+        "9.0 mA",
+        "9.7 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (9.7 - 0.7)/1000 = 9.0 mA। / I = 9.0 mA."
+    },
+    {
+      "id": "C12PHY-14-066",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 10.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 10.7 V battery carries:",
+      "options": [
+        "107.0 mA",
+        "200.0 mA",
+        "50.0 mA",
+        "100.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (10.7 - 0.7)/100 = 100.0 mA। / I = 100.0 mA."
+    },
+    {
+      "id": "C12PHY-14-067",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 10.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 10.7 V battery carries:",
+      "options": [
+        "53.5 mA",
+        "50.0 mA",
+        "25.0 mA",
+        "100.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (10.7 - 0.7)/200 = 50.0 mA। / I = 50.0 mA."
+    },
+    {
+      "id": "C12PHY-14-068",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 10.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 10.7 V battery carries:",
+      "options": [
+        "40.0 mA",
+        "10.0 mA",
+        "21.4 mA",
+        "20.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (10.7 - 0.7)/500 = 20.0 mA। / I = 20.0 mA."
+    },
+    {
+      "id": "C12PHY-14-069",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 10.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 10.7 V battery carries:",
+      "options": [
+        "20.0 mA",
+        "10.0 mA",
+        "5.0 mA",
+        "10.7 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (10.7 - 0.7)/1000 = 10.0 mA। / I = 10.0 mA."
+    },
+    {
+      "id": "C12PHY-14-070",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 100 Ω प्रतिरोधक और 12.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 100 Ω resistor and 12.7 V battery carries:",
+      "options": [
+        "240.0 mA",
+        "60.0 mA",
+        "127.0 mA",
+        "120.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (12.7 - 0.7)/100 = 120.0 mA। / I = 120.0 mA."
+    },
+    {
+      "id": "C12PHY-14-071",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 200 Ω प्रतिरोधक और 12.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 200 Ω resistor and 12.7 V battery carries:",
+      "options": [
+        "63.5 mA",
+        "30.0 mA",
+        "60.0 mA",
+        "120.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (12.7 - 0.7)/200 = 60.0 mA। / I = 60.0 mA."
+    },
+    {
+      "id": "C12PHY-14-072",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 500 Ω प्रतिरोधक और 12.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 500 Ω resistor and 12.7 V battery carries:",
+      "options": [
+        "12.0 mA",
+        "48.0 mA",
+        "25.4 mA",
+        "24.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (12.7 - 0.7)/500 = 24.0 mA। / I = 24.0 mA."
+    },
+    {
+      "id": "C12PHY-14-073",
+      "q": "अग्र अभिनति Si डायोड (V_D = 0.7 V) के श्रेणीक्रम में 1000 Ω प्रतिरोधक और 12.7 V बैटरी लगी है। धारा होगी: / Forward-biased Si diode (0.7 V) with 1000 Ω resistor and 12.7 V battery carries:",
+      "options": [
+        "24.0 mA",
+        "12.7 mA",
+        "6.0 mA",
+        "12.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (12.7 - 0.7)/1000 = 12.0 mA। / I = 12.0 mA."
+    },
+    {
+      "id": "C12PHY-14-074",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 25 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 25 Hz AC input is:",
+      "options": [
+        "100 Hz",
+        "50 Hz",
+        "25 Hz",
+        "12.5 Hz"
+      ],
+      "answer": 1,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×25 = 50 Hz हो जाती है। / Output ripple is 50 Hz."
+    },
+    {
+      "id": "C12PHY-14-075",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 30 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 30 Hz AC input is:",
+      "options": [
+        "60 Hz",
+        "120 Hz",
+        "15.0 Hz",
+        "30 Hz"
+      ],
+      "answer": 0,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×30 = 60 Hz हो जाती है। / Output ripple is 60 Hz."
+    },
+    {
+      "id": "C12PHY-14-076",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 40 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 40 Hz AC input is:",
+      "options": [
+        "80 Hz",
+        "20.0 Hz",
+        "160 Hz",
+        "40 Hz"
+      ],
+      "answer": 0,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×40 = 80 Hz हो जाती है। / Output ripple is 80 Hz."
+    },
+    {
+      "id": "C12PHY-14-077",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 45 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 45 Hz AC input is:",
+      "options": [
+        "45 Hz",
+        "22.5 Hz",
+        "180 Hz",
+        "90 Hz"
+      ],
+      "answer": 3,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×45 = 90 Hz हो जाती है। / Output ripple is 90 Hz."
+    },
+    {
+      "id": "C12PHY-14-078",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 55 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 55 Hz AC input is:",
+      "options": [
+        "110 Hz",
+        "27.5 Hz",
+        "55 Hz",
+        "220 Hz"
+      ],
+      "answer": 0,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×55 = 110 Hz हो जाती है। / Output ripple is 110 Hz."
+    },
+    {
+      "id": "C12PHY-14-079",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 60 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 60 Hz AC input is:",
+      "options": [
+        "30.0 Hz",
+        "60 Hz",
+        "120 Hz",
+        "240 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×60 = 120 Hz हो जाती है। / Output ripple is 120 Hz."
+    },
+    {
+      "id": "C12PHY-14-080",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 65 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 65 Hz AC input is:",
+      "options": [
+        "32.5 Hz",
+        "65 Hz",
+        "260 Hz",
+        "130 Hz"
+      ],
+      "answer": 3,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×65 = 130 Hz हो जाती है। / Output ripple is 130 Hz."
+    },
+    {
+      "id": "C12PHY-14-081",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 70 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 70 Hz AC input is:",
+      "options": [
+        "140 Hz",
+        "280 Hz",
+        "70 Hz",
+        "35.0 Hz"
+      ],
+      "answer": 0,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×70 = 140 Hz हो जाती है। / Output ripple is 140 Hz."
+    },
+    {
+      "id": "C12PHY-14-082",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 75 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 75 Hz AC input is:",
+      "options": [
+        "75 Hz",
+        "300 Hz",
+        "37.5 Hz",
+        "150 Hz"
+      ],
+      "answer": 3,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×75 = 150 Hz हो जाती है। / Output ripple is 150 Hz."
+    },
+    {
+      "id": "C12PHY-14-083",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 80 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 80 Hz AC input is:",
+      "options": [
+        "80 Hz",
+        "40.0 Hz",
+        "160 Hz",
+        "320 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×80 = 160 Hz हो जाती है। / Output ripple is 160 Hz."
+    },
+    {
+      "id": "C12PHY-14-084",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 90 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 90 Hz AC input is:",
+      "options": [
+        "360 Hz",
+        "45.0 Hz",
+        "180 Hz",
+        "90 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×90 = 180 Hz हो जाती है। / Output ripple is 180 Hz."
+    },
+    {
+      "id": "C12PHY-14-085",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 100 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 100 Hz AC input is:",
+      "options": [
+        "100 Hz",
+        "200 Hz",
+        "400 Hz",
+        "50.0 Hz"
+      ],
+      "answer": 1,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×100 = 200 Hz हो जाती है। / Output ripple is 200 Hz."
+    },
+    {
+      "id": "C12PHY-14-086",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 120 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 120 Hz AC input is:",
+      "options": [
+        "120 Hz",
+        "60.0 Hz",
+        "240 Hz",
+        "480 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×120 = 240 Hz हो जाती है। / Output ripple is 240 Hz."
+    },
+    {
+      "id": "C12PHY-14-087",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 150 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 150 Hz AC input is:",
+      "options": [
+        "150 Hz",
+        "75.0 Hz",
+        "300 Hz",
+        "600 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×150 = 300 Hz हो जाती है। / Output ripple is 300 Hz."
+    },
+    {
+      "id": "C12PHY-14-088",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 200 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 200 Hz AC input is:",
+      "options": [
+        "200 Hz",
+        "100.0 Hz",
+        "400 Hz",
+        "800 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×200 = 400 Hz हो जाती है। / Output ripple is 400 Hz."
+    },
+    {
+      "id": "C12PHY-14-089",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 250 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 250 Hz AC input is:",
+      "options": [
+        "250 Hz",
+        "1000 Hz",
+        "125.0 Hz",
+        "500 Hz"
+      ],
+      "answer": 3,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×250 = 500 Hz हो जाती है। / Output ripple is 500 Hz."
+    },
+    {
+      "id": "C12PHY-14-090",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 300 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 300 Hz AC input is:",
+      "options": [
+        "600 Hz",
+        "300 Hz",
+        "1200 Hz",
+        "150.0 Hz"
+      ],
+      "answer": 0,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×300 = 600 Hz हो जाती है। / Output ripple is 600 Hz."
+    },
+    {
+      "id": "C12PHY-14-091",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 400 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 400 Hz AC input is:",
+      "options": [
+        "800 Hz",
+        "400 Hz",
+        "1600 Hz",
+        "200.0 Hz"
+      ],
+      "answer": 0,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×400 = 800 Hz हो जाती है। / Output ripple is 800 Hz."
+    },
+    {
+      "id": "C12PHY-14-092",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 500 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 500 Hz AC input is:",
+      "options": [
+        "500 Hz",
+        "1000 Hz",
+        "250.0 Hz",
+        "2000 Hz"
+      ],
+      "answer": 1,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×500 = 1000 Hz हो जाती है। / Output ripple is 1000 Hz."
+    },
+    {
+      "id": "C12PHY-14-093",
+      "q": "यदि पूर्ण-तरंग दिष्टकारी का इनपुट AC 1000 Hz हो, तो आउटपुट रिपल आवृत्ति होगी: / Ripple frequency of a full-wave rectifier for 1000 Hz AC input is:",
+      "options": [
+        "4000 Hz",
+        "500.0 Hz",
+        "2000 Hz",
+        "1000 Hz"
+      ],
+      "answer": 2,
+      "explanation": "पूर्ण-तरंग दिष्टकारी में आवृत्ति दोगुनी = 2×1000 = 2000 Hz हो जाती है। / Output ripple is 2000 Hz."
+    },
+    {
+      "id": "C12PHY-14-094",
+      "q": "एक अर्धचालक में n_i = 10^16 m⁻³ है और दाता अशुद्धि n_d ≈ 10^21 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^16 m⁻³ and n_e ≈ 10^21 m⁻³, hole density n_h is:",
+      "options": [
+        "10^11 m⁻³",
+        "10^13 m⁻³",
+        "10^21 m⁻³",
+        "10^16 m⁻³"
+      ],
+      "answer": 0,
+      "explanation": "n_h = n_i²/n_e = 10^32/10^21 = 10^11 m⁻³। / n_h = 10^11 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-095",
+      "q": "एक अर्धचालक में n_i = 10^16 m⁻³ है और दाता अशुद्धि n_d ≈ 10^22 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^16 m⁻³ and n_e ≈ 10^22 m⁻³, hole density n_h is:",
+      "options": [
+        "10^12 m⁻³",
+        "10^16 m⁻³",
+        "10^22 m⁻³",
+        "10^10 m⁻³"
+      ],
+      "answer": 3,
+      "explanation": "n_h = n_i²/n_e = 10^32/10^22 = 10^10 m⁻³। / n_h = 10^10 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-096",
+      "q": "एक अर्धचालक में n_i = 10^16 m⁻³ है और दाता अशुद्धि n_d ≈ 10^23 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^16 m⁻³ and n_e ≈ 10^23 m⁻³, hole density n_h is:",
+      "options": [
+        "10^9 m⁻³",
+        "10^23 m⁻³",
+        "10^16 m⁻³",
+        "10^11 m⁻³"
+      ],
+      "answer": 0,
+      "explanation": "n_h = n_i²/n_e = 10^32/10^23 = 10^9 m⁻³। / n_h = 10^9 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-097",
+      "q": "एक अर्धचालक में n_i = 10^17 m⁻³ है और दाता अशुद्धि n_d ≈ 10^21 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^17 m⁻³ and n_e ≈ 10^21 m⁻³, hole density n_h is:",
+      "options": [
+        "10^21 m⁻³",
+        "10^15 m⁻³",
+        "10^17 m⁻³",
+        "10^13 m⁻³"
+      ],
+      "answer": 3,
+      "explanation": "n_h = n_i²/n_e = 10^34/10^21 = 10^13 m⁻³। / n_h = 10^13 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-098",
+      "q": "एक अर्धचालक में n_i = 10^17 m⁻³ है और दाता अशुद्धि n_d ≈ 10^22 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^17 m⁻³ and n_e ≈ 10^22 m⁻³, hole density n_h is:",
+      "options": [
+        "10^14 m⁻³",
+        "10^12 m⁻³",
+        "10^22 m⁻³",
+        "10^17 m⁻³"
+      ],
+      "answer": 1,
+      "explanation": "n_h = n_i²/n_e = 10^34/10^22 = 10^12 m⁻³। / n_h = 10^12 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-099",
+      "q": "एक अर्धचालक में n_i = 10^17 m⁻³ है और दाता अशुद्धि n_d ≈ 10^23 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^17 m⁻³ and n_e ≈ 10^23 m⁻³, hole density n_h is:",
+      "options": [
+        "10^13 m⁻³",
+        "10^11 m⁻³",
+        "10^23 m⁻³",
+        "10^17 m⁻³"
+      ],
+      "answer": 1,
+      "explanation": "n_h = n_i²/n_e = 10^34/10^23 = 10^11 m⁻³। / n_h = 10^11 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-100",
+      "q": "एक अर्धचालक में n_i = 10^18 m⁻³ है और दाता अशुद्धि n_d ≈ 10^21 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^18 m⁻³ and n_e ≈ 10^21 m⁻³, hole density n_h is:",
+      "options": [
+        "10^15 m⁻³",
+        "10^17 m⁻³",
+        "10^18 m⁻³",
+        "10^21 m⁻³"
+      ],
+      "answer": 0,
+      "explanation": "n_h = n_i²/n_e = 10^36/10^21 = 10^15 m⁻³। / n_h = 10^15 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-101",
+      "q": "एक अर्धचालक में n_i = 10^18 m⁻³ है और दाता अशुद्धि n_d ≈ 10^22 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^18 m⁻³ and n_e ≈ 10^22 m⁻³, hole density n_h is:",
+      "options": [
+        "10^22 m⁻³",
+        "10^16 m⁻³",
+        "10^14 m⁻³",
+        "10^18 m⁻³"
+      ],
+      "answer": 2,
+      "explanation": "n_h = n_i²/n_e = 10^36/10^22 = 10^14 m⁻³। / n_h = 10^14 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-102",
+      "q": "एक अर्धचालक में n_i = 10^18 m⁻³ है और दाता अशुद्धि n_d ≈ 10^23 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^18 m⁻³ and n_e ≈ 10^23 m⁻³, hole density n_h is:",
+      "options": [
+        "10^13 m⁻³",
+        "10^15 m⁻³",
+        "10^23 m⁻³",
+        "10^18 m⁻³"
+      ],
+      "answer": 0,
+      "explanation": "n_h = n_i²/n_e = 10^36/10^23 = 10^13 m⁻³। / n_h = 10^13 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-103",
+      "q": "एक अर्धचालक में n_i = 10^19 m⁻³ है और दाता अशुद्धि n_d ≈ 10^22 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^19 m⁻³ and n_e ≈ 10^22 m⁻³, hole density n_h is:",
+      "options": [
+        "10^19 m⁻³",
+        "10^18 m⁻³",
+        "10^16 m⁻³",
+        "10^22 m⁻³"
+      ],
+      "answer": 2,
+      "explanation": "n_h = n_i²/n_e = 10^38/10^22 = 10^16 m⁻³। / n_h = 10^16 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-104",
+      "q": "एक अर्धचालक में n_i = 10^19 m⁻³ है और दाता अशुद्धि n_d ≈ 10^23 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^19 m⁻³ and n_e ≈ 10^23 m⁻³, hole density n_h is:",
+      "options": [
+        "10^19 m⁻³",
+        "10^15 m⁻³",
+        "10^23 m⁻³",
+        "10^17 m⁻³"
+      ],
+      "answer": 1,
+      "explanation": "n_h = n_i²/n_e = 10^38/10^23 = 10^15 m⁻³। / n_h = 10^15 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-105",
+      "q": "एक अर्धचालक में n_i = 10^20 m⁻³ है और दाता अशुद्धि n_d ≈ 10^23 m⁻³ मिलाई गई है। कोटर घनत्व n_h लगभग होगा: / If n_i = 10^20 m⁻³ and n_e ≈ 10^23 m⁻³, hole density n_h is:",
+      "options": [
+        "10^20 m⁻³",
+        "10^17 m⁻³",
+        "10^23 m⁻³",
+        "10^19 m⁻³"
+      ],
+      "answer": 1,
+      "explanation": "n_h = n_i²/n_e = 10^40/10^23 = 10^17 m⁻³। / n_h = 10^17 m⁻³."
+    },
+    {
+      "id": "C12PHY-14-106",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 1.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 1.3 V battery carries:",
+      "options": [
+        "5.0 mA",
+        "13.0 mA",
+        "20.0 mA",
+        "10.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (1.3 - 0.3)/100 = 10.0 mA। / I = 10.0 mA."
+    },
+    {
+      "id": "C12PHY-14-107",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 1.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 1.3 V battery carries:",
+      "options": [
+        "2.5 mA",
+        "5.0 mA",
+        "6.5 mA",
+        "10.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (1.3 - 0.3)/200 = 5.0 mA। / I = 5.0 mA."
+    },
+    {
+      "id": "C12PHY-14-108",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 1.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 1.3 V battery carries:",
+      "options": [
+        "1.0 mA",
+        "2.6 mA",
+        "4.0 mA",
+        "2.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (1.3 - 0.3)/500 = 2.0 mA। / I = 2.0 mA."
+    },
+    {
+      "id": "C12PHY-14-109",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 1.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 1.3 V battery carries:",
+      "options": [
+        "2.0 mA",
+        "1.0 mA",
+        "1.3 mA",
+        "0.5 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (1.3 - 0.3)/1000 = 1.0 mA। / I = 1.0 mA."
+    },
+    {
+      "id": "C12PHY-14-110",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 2.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 2.3 V battery carries:",
+      "options": [
+        "40.0 mA",
+        "10.0 mA",
+        "23.0 mA",
+        "20.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (2.3 - 0.3)/100 = 20.0 mA। / I = 20.0 mA."
+    },
+    {
+      "id": "C12PHY-14-111",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 2.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 2.3 V battery carries:",
+      "options": [
+        "11.5 mA",
+        "20.0 mA",
+        "10.0 mA",
+        "5.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (2.3 - 0.3)/200 = 10.0 mA। / I = 10.0 mA."
+    },
+    {
+      "id": "C12PHY-14-112",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 2.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 2.3 V battery carries:",
+      "options": [
+        "2.0 mA",
+        "8.0 mA",
+        "4.6 mA",
+        "4.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (2.3 - 0.3)/500 = 4.0 mA। / I = 4.0 mA."
+    },
+    {
+      "id": "C12PHY-14-113",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 2.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 2.3 V battery carries:",
+      "options": [
+        "1.0 mA",
+        "2.3 mA",
+        "2.0 mA",
+        "4.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (2.3 - 0.3)/1000 = 2.0 mA। / I = 2.0 mA."
+    },
+    {
+      "id": "C12PHY-14-114",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 3.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 3.3 V battery carries:",
+      "options": [
+        "30.0 mA",
+        "15.0 mA",
+        "60.0 mA",
+        "33.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (3.3 - 0.3)/100 = 30.0 mA। / I = 30.0 mA."
+    },
+    {
+      "id": "C12PHY-14-115",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 3.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 3.3 V battery carries:",
+      "options": [
+        "16.5 mA",
+        "7.5 mA",
+        "15.0 mA",
+        "30.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (3.3 - 0.3)/200 = 15.0 mA। / I = 15.0 mA."
+    },
+    {
+      "id": "C12PHY-14-116",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 3.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 3.3 V battery carries:",
+      "options": [
+        "6.6 mA",
+        "12.0 mA",
+        "3.0 mA",
+        "6.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (3.3 - 0.3)/500 = 6.0 mA। / I = 6.0 mA."
+    },
+    {
+      "id": "C12PHY-14-117",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 3.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 3.3 V battery carries:",
+      "options": [
+        "3.3 mA",
+        "1.5 mA",
+        "3.0 mA",
+        "6.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (3.3 - 0.3)/1000 = 3.0 mA। / I = 3.0 mA."
+    },
+    {
+      "id": "C12PHY-14-118",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 4.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 4.3 V battery carries:",
+      "options": [
+        "43.0 mA",
+        "40.0 mA",
+        "80.0 mA",
+        "20.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (4.3 - 0.3)/100 = 40.0 mA। / I = 40.0 mA."
+    },
+    {
+      "id": "C12PHY-14-119",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 4.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 4.3 V battery carries:",
+      "options": [
+        "40.0 mA",
+        "21.5 mA",
+        "10.0 mA",
+        "20.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (4.3 - 0.3)/200 = 20.0 mA। / I = 20.0 mA."
+    },
+    {
+      "id": "C12PHY-14-120",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 4.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 4.3 V battery carries:",
+      "options": [
+        "16.0 mA",
+        "4.0 mA",
+        "8.0 mA",
+        "8.6 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (4.3 - 0.3)/500 = 8.0 mA। / I = 8.0 mA."
+    },
+    {
+      "id": "C12PHY-14-121",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 4.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 4.3 V battery carries:",
+      "options": [
+        "4.3 mA",
+        "8.0 mA",
+        "4.0 mA",
+        "2.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (4.3 - 0.3)/1000 = 4.0 mA। / I = 4.0 mA."
+    },
+    {
+      "id": "C12PHY-14-122",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 5.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 5.3 V battery carries:",
+      "options": [
+        "50.0 mA",
+        "53.0 mA",
+        "100.0 mA",
+        "25.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (5.3 - 0.3)/100 = 50.0 mA। / I = 50.0 mA."
+    },
+    {
+      "id": "C12PHY-14-123",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 5.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 5.3 V battery carries:",
+      "options": [
+        "12.5 mA",
+        "25.0 mA",
+        "26.5 mA",
+        "50.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (5.3 - 0.3)/200 = 25.0 mA। / I = 25.0 mA."
+    },
+    {
+      "id": "C12PHY-14-124",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 5.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 5.3 V battery carries:",
+      "options": [
+        "20.0 mA",
+        "5.0 mA",
+        "10.6 mA",
+        "10.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (5.3 - 0.3)/500 = 10.0 mA। / I = 10.0 mA."
+    },
+    {
+      "id": "C12PHY-14-125",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 5.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 5.3 V battery carries:",
+      "options": [
+        "5.3 mA",
+        "10.0 mA",
+        "5.0 mA",
+        "2.5 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (5.3 - 0.3)/1000 = 5.0 mA। / I = 5.0 mA."
+    },
+    {
+      "id": "C12PHY-14-126",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 6.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 6.3 V battery carries:",
+      "options": [
+        "60.0 mA",
+        "120.0 mA",
+        "63.0 mA",
+        "30.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (6.3 - 0.3)/100 = 60.0 mA। / I = 60.0 mA."
+    },
+    {
+      "id": "C12PHY-14-127",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 6.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 6.3 V battery carries:",
+      "options": [
+        "31.5 mA",
+        "15.0 mA",
+        "60.0 mA",
+        "30.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (6.3 - 0.3)/200 = 30.0 mA। / I = 30.0 mA."
+    },
+    {
+      "id": "C12PHY-14-128",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 6.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 6.3 V battery carries:",
+      "options": [
+        "6.0 mA",
+        "12.0 mA",
+        "12.6 mA",
+        "24.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (6.3 - 0.3)/500 = 12.0 mA। / I = 12.0 mA."
+    },
+    {
+      "id": "C12PHY-14-129",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 6.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 6.3 V battery carries:",
+      "options": [
+        "3.0 mA",
+        "6.3 mA",
+        "6.0 mA",
+        "12.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (6.3 - 0.3)/1000 = 6.0 mA। / I = 6.0 mA."
+    },
+    {
+      "id": "C12PHY-14-130",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 7.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 7.3 V battery carries:",
+      "options": [
+        "70.0 mA",
+        "140.0 mA",
+        "73.0 mA",
+        "35.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (7.3 - 0.3)/100 = 70.0 mA। / I = 70.0 mA."
+    },
+    {
+      "id": "C12PHY-14-131",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 7.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 7.3 V battery carries:",
+      "options": [
+        "35.0 mA",
+        "36.5 mA",
+        "70.0 mA",
+        "17.5 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (7.3 - 0.3)/200 = 35.0 mA। / I = 35.0 mA."
+    },
+    {
+      "id": "C12PHY-14-132",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 7.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 7.3 V battery carries:",
+      "options": [
+        "14.0 mA",
+        "14.6 mA",
+        "28.0 mA",
+        "7.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (7.3 - 0.3)/500 = 14.0 mA। / I = 14.0 mA."
+    },
+    {
+      "id": "C12PHY-14-133",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 7.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 7.3 V battery carries:",
+      "options": [
+        "14.0 mA",
+        "7.0 mA",
+        "3.5 mA",
+        "7.3 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (7.3 - 0.3)/1000 = 7.0 mA। / I = 7.0 mA."
+    },
+    {
+      "id": "C12PHY-14-134",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 8.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 8.3 V battery carries:",
+      "options": [
+        "83.0 mA",
+        "40.0 mA",
+        "80.0 mA",
+        "160.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (8.3 - 0.3)/100 = 80.0 mA। / I = 80.0 mA."
+    },
+    {
+      "id": "C12PHY-14-135",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 8.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 8.3 V battery carries:",
+      "options": [
+        "20.0 mA",
+        "41.5 mA",
+        "80.0 mA",
+        "40.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (8.3 - 0.3)/200 = 40.0 mA। / I = 40.0 mA."
+    },
+    {
+      "id": "C12PHY-14-136",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 8.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 8.3 V battery carries:",
+      "options": [
+        "16.0 mA",
+        "8.0 mA",
+        "32.0 mA",
+        "16.6 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (8.3 - 0.3)/500 = 16.0 mA। / I = 16.0 mA."
+    },
+    {
+      "id": "C12PHY-14-137",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 8.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 8.3 V battery carries:",
+      "options": [
+        "8.3 mA",
+        "8.0 mA",
+        "4.0 mA",
+        "16.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (8.3 - 0.3)/1000 = 8.0 mA। / I = 8.0 mA."
+    },
+    {
+      "id": "C12PHY-14-138",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 9.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 9.3 V battery carries:",
+      "options": [
+        "180.0 mA",
+        "93.0 mA",
+        "90.0 mA",
+        "45.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (9.3 - 0.3)/100 = 90.0 mA। / I = 90.0 mA."
+    },
+    {
+      "id": "C12PHY-14-139",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 9.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 9.3 V battery carries:",
+      "options": [
+        "90.0 mA",
+        "46.5 mA",
+        "22.5 mA",
+        "45.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (9.3 - 0.3)/200 = 45.0 mA। / I = 45.0 mA."
+    },
+    {
+      "id": "C12PHY-14-140",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 9.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 9.3 V battery carries:",
+      "options": [
+        "36.0 mA",
+        "18.6 mA",
+        "18.0 mA",
+        "9.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (9.3 - 0.3)/500 = 18.0 mA। / I = 18.0 mA."
+    },
+    {
+      "id": "C12PHY-14-141",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 9.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 9.3 V battery carries:",
+      "options": [
+        "4.5 mA",
+        "9.0 mA",
+        "9.3 mA",
+        "18.0 mA"
+      ],
+      "answer": 1,
+      "explanation": "I = (9.3 - 0.3)/1000 = 9.0 mA। / I = 9.0 mA."
+    },
+    {
+      "id": "C12PHY-14-142",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 100 Ω और 10.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 100 Ω and 10.3 V battery carries:",
+      "options": [
+        "100.0 mA",
+        "200.0 mA",
+        "50.0 mA",
+        "103.0 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (10.3 - 0.3)/100 = 100.0 mA। / I = 100.0 mA."
+    },
+    {
+      "id": "C12PHY-14-143",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 200 Ω और 10.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 200 Ω and 10.3 V battery carries:",
+      "options": [
+        "50.0 mA",
+        "100.0 mA",
+        "25.0 mA",
+        "51.5 mA"
+      ],
+      "answer": 0,
+      "explanation": "I = (10.3 - 0.3)/200 = 50.0 mA। / I = 50.0 mA."
+    },
+    {
+      "id": "C12PHY-14-144",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 500 Ω और 10.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 500 Ω and 10.3 V battery carries:",
+      "options": [
+        "20.6 mA",
+        "10.0 mA",
+        "40.0 mA",
+        "20.0 mA"
+      ],
+      "answer": 3,
+      "explanation": "I = (10.3 - 0.3)/500 = 20.0 mA। / I = 20.0 mA."
+    },
+    {
+      "id": "C12PHY-14-145",
+      "q": "अग्र अभिनति Ge डायोड (V_D = 0.3 V) के श्रेणीक्रम में 1000 Ω और 10.3 V बैटरी लगी है। धारा होगी: / Forward-biased Ge diode (0.3 V) with 1000 Ω and 10.3 V battery carries:",
+      "options": [
+        "20.0 mA",
+        "10.3 mA",
+        "10.0 mA",
+        "5.0 mA"
+      ],
+      "answer": 2,
+      "explanation": "I = (10.3 - 0.3)/1000 = 10.0 mA। / I = 10.0 mA."
+    },
+    {
+      "id": "C12PHY-14-146",
+      "q": "शुद्ध सिलिकॉन में फॉस्फोरस (P) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with फॉस्फोरस (P) produces which type of extrinsic semiconductor?",
+      "options": [
+        "n-टाइप / n-type",
+        "अतिचालक / Superconductor",
+        "निज अर्धचालक / Intrinsic",
+        "p-टाइप / p-type"
+      ],
+      "answer": 0,
+      "explanation": "फॉस्फोरस (P) मिलाने से n-टाइप अर्धचालक प्राप्त होता है। / Produces n-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-147",
+      "q": "शुद्ध सिलिकॉन में आर्सेनिक (As) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with आर्सेनिक (As) produces which type of extrinsic semiconductor?",
+      "options": [
+        "n-टाइप / n-type",
+        "निज अर्धचालक / Intrinsic",
+        "p-टाइप / p-type",
+        "अतिचालक / Superconductor"
+      ],
+      "answer": 0,
+      "explanation": "आर्सेनिक (As) मिलाने से n-टाइप अर्धचालक प्राप्त होता है। / Produces n-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-148",
+      "q": "शुद्ध सिलिकॉन में एंटीमनी (Sb) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with एंटीमनी (Sb) produces which type of extrinsic semiconductor?",
+      "options": [
+        "n-टाइप / n-type",
+        "अतिचालक / Superconductor",
+        "p-टाइप / p-type",
+        "निज अर्धचालक / Intrinsic"
+      ],
+      "answer": 0,
+      "explanation": "एंटीमनी (Sb) मिलाने से n-टाइप अर्धचालक प्राप्त होता है। / Produces n-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-149",
+      "q": "शुद्ध सिलिकॉन में बोरॉन (B) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with बोरॉन (B) produces which type of extrinsic semiconductor?",
+      "options": [
+        "p-टाइप / p-type",
+        "n-टाइप / n-type",
+        "निज अर्धचालक / Intrinsic",
+        "अतिचालक / Superconductor"
+      ],
+      "answer": 0,
+      "explanation": "बोरॉन (B) मिलाने से p-टाइप अर्धचालक प्राप्त होता है। / Produces p-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-150",
+      "q": "शुद्ध सिलिकॉन में एल्युमीनियम (Al) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with एल्युमीनियम (Al) produces which type of extrinsic semiconductor?",
+      "options": [
+        "अतिचालक / Superconductor",
+        "n-टाइप / n-type",
+        "निज अर्धचालक / Intrinsic",
+        "p-टाइप / p-type"
+      ],
+      "answer": 3,
+      "explanation": "एल्युमीनियम (Al) मिलाने से p-टाइप अर्धचालक प्राप्त होता है। / Produces p-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-151",
+      "q": "शुद्ध सिलिकॉन में इंडियम (In) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with इंडियम (In) produces which type of extrinsic semiconductor?",
+      "options": [
+        "निज अर्धचालक / Intrinsic",
+        "अतिचालक / Superconductor",
+        "n-टाइप / n-type",
+        "p-टाइप / p-type"
+      ],
+      "answer": 3,
+      "explanation": "इंडियम (In) मिलाने से p-टाइप अर्धचालक प्राप्त होता है। / Produces p-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-152",
+      "q": "शुद्ध सिलिकॉन में गैलियम (Ga) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with गैलियम (Ga) produces which type of extrinsic semiconductor?",
+      "options": [
+        "p-टाइप / p-type",
+        "अतिचालक / Superconductor",
+        "n-टाइप / n-type",
+        "निज अर्धचालक / Intrinsic"
+      ],
+      "answer": 0,
+      "explanation": "गैलियम (Ga) मिलाने से p-टाइप अर्धचालक प्राप्त होता है। / Produces p-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-153",
+      "q": "शुद्ध सिलिकॉन में बिस्मथ (Bi) मिलाने पर किस प्रकार का वाह्य अर्धचालक बनता है? / Doping pure silicon with बिस्मथ (Bi) produces which type of extrinsic semiconductor?",
+      "options": [
+        "अतिचालक / Superconductor",
+        "निज अर्धचालक / Intrinsic",
+        "p-टाइप / p-type",
+        "n-टाइप / n-type"
+      ],
+      "answer": 3,
+      "explanation": "बिस्मथ (Bi) मिलाने से n-टाइप अर्धचालक प्राप्त होता है। / Produces n-type semiconductor."
+    },
+    {
+      "id": "C12PHY-14-154",
+      "q": "कमरे के ताप पर हीरा (Diamond) का वर्जित ऊर्जा अंतराल E_g लगभग कितना होता है? / Approximate forbidden energy gap of हीरा (Diamond) at room temperature is:",
+      "options": [
+        "5.4 eV",
+        "0.0 eV",
+        "10.0 eV",
+        "0.2 eV"
+      ],
+      "answer": 0,
+      "explanation": "हीरा (Diamond) के लिए E_g ≈ 5.4 eV। / E_g ≈ 5.4 eV."
+    },
+    {
+      "id": "C12PHY-14-155",
+      "q": "कमरे के ताप पर सिलिकॉन कार्बाइड (SiC) का वर्जित ऊर्जा अंतराल E_g लगभग कितना होता है? / Approximate forbidden energy gap of silicon carbide (SiC) at room temperature is:",
+      "options": [
+        "0.0 eV",
+        "0.2 eV",
+        "3.0 eV",
+        "10.0 eV"
+      ],
+      "answer": 2,
+      "explanation": "कार्बन / SiC के लिए E_g ≈ 3.0 eV। / E_g ≈ 3.0 eV."
+    },
+    {
+      "id": "C12PHY-14-156",
+      "q": "कमरे के ताप पर गैलियम आर्सेनाइड (GaAs) का वर्जित ऊर्जा अंतराल E_g लगभग कितना होता है? / Approximate forbidden energy gap of गैलियम आर्सेनाइड (GaAs) at room temperature is:",
+      "options": [
+        "0.2 eV",
+        "1.43 eV",
+        "10.0 eV",
+        "0.0 eV"
+      ],
+      "answer": 1,
+      "explanation": "गैलियम आर्सेनाइड (GaAs) के लिए E_g ≈ 1.43 eV। / E_g ≈ 1.43 eV."
+    },
+    {
+      "id": "C12PHY-14-157",
+      "q": "कमरे के ताप पर इंडियम फॉस्फाइड (InP) का वर्जित ऊर्जा अंतराल E_g लगभग कितना होता है? / Approximate forbidden energy gap of इंडियम फॉस्फाइड (InP) at room temperature is:",
+      "options": [
+        "0.0 eV",
+        "0.2 eV",
+        "10.0 eV",
+        "1.35 eV"
+      ],
+      "answer": 3,
+      "explanation": "इंडियम फॉस्फाइड (InP) के लिए E_g ≈ 1.35 eV। / E_g ≈ 1.35 eV."
+    }
+  ]
+}

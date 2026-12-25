@@ -1,0 +1,1831 @@
+{
+  "chapter": 9,
+  "chapterName": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र / Ray Optics and Optical Instruments",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-09-001",
+      "q": "गोलीय दर्पण की फोकस दूरी (f) और वक्रता त्रिज्या (R) में संबंध है: / Relation between focal length (f) and radius of curvature (R) of a spherical mirror is:",
+      "options": [
+        "f = R / 2",
+        "f = 2R",
+        "f = R",
+        "f = R² / 2"
+      ],
+      "answer": 0,
+      "explanation": "R = 2f ⇒ f = R/2। / f = R/2."
+    },
+    {
+      "id": "C12PHY-09-002",
+      "q": "दर्पण सूत्र (Mirror formula) है: / The spherical mirror formula is:",
+      "options": [
+        "1/f = 1/u - 1/v",
+        "1/f = 1/v - 1/u",
+        "1/f = 1/v + 1/u",
+        "f = u + v"
+      ],
+      "answer": 2,
+      "explanation": "चिह्न परिपाटी के साथ 1/f = 1/v + 1/u। / Standard mirror formula."
+    },
+    {
+      "id": "C12PHY-09-003",
+      "q": "गोलीय दर्पण का रेखीय आवर्धन (m) का सूत्र है: / Linear magnification (m) of a spherical mirror is:",
+      "options": [
+        "m = v / u",
+        "m = u / v",
+        "m = -v / u = h_i / h_o",
+        "m = -u / v"
+      ],
+      "answer": 2,
+      "explanation": "वास्तविक प्रतिबिंब के लिए m ऋणात्मक और आभासी के लिए धनात्मक। / Negative for real, positive for virtual."
+    },
+    {
+      "id": "C12PHY-09-004",
+      "q": "समतल दर्पण की फोकस दूरी और शक्ति क्रमशः होती हैं: / Focal length and power of a plane mirror are respectively:",
+      "options": [
+        "शून्य, अनंत / Zero, Infinity",
+        "अनंत, शून्य / Infinity, Zero",
+        "0, 0",
+        "1 m, 1 D"
+      ],
+      "answer": 1,
+      "explanation": "समतल पृष्ठ के लिए R = ∞ ⇒ f = ∞, P = 0। / Plane mirror has infinite focal length."
+    },
+    {
+      "id": "C12PHY-09-005",
+      "q": "वाहन में पीछे का यातायात देखने के लिए किस दर्पण का प्रयोग होता है? / Which mirror is used as a rear-view mirror in vehicles?",
+      "options": [
+        "अवतल दर्पण (Concave mirror)",
+        "समतल दर्पण (Plane mirror)",
+        "उत्तल दर्पण (Convex mirror)",
+        "परवलयाकार दर्पण"
+      ],
+      "answer": 2,
+      "explanation": "यह सदैव सीधा, छोटा प्रतिबिंब और विस्तृत दृष्टि क्षेत्र देता है। / Forms erect diminished images with wide field of view."
+    },
+    {
+      "id": "C12PHY-09-006",
+      "q": "दाढ़ी बनाने (shaving) या दंत चिकित्सक द्वारा किस दर्पण का उपयोग किया जाता है? / Which mirror is used by dentists and for shaving?",
+      "options": [
+        "उत्तल दर्पण (Convex mirror)",
+        "अवतल दर्पण (Concave mirror)",
+        "समतल दर्पण",
+        "बेलनाकार दर्पण"
+      ],
+      "answer": 1,
+      "explanation": "वस्तु फोकस के भीतर रखने पर यह बड़ा व सीधा प्रतिबिंब बनाता है। / Forms enlarged erect image inside focus."
+    },
+    {
+      "id": "C12PHY-09-007",
+      "q": "अपवर्तन के दौरान प्रकाश की कौन-सी राशि अपरिवर्तित रहती है? / Which property of light remains unchanged during refraction?",
+      "options": [
+        "चाल (Speed)",
+        "आवृत्ति (Frequency)",
+        "तरंगदैर्ध्य (Wavelength)",
+        "दिशा (Direction)"
+      ],
+      "answer": 1,
+      "explanation": "आवृत्ति स्रोत पर निर्भर करती है, माध्यम पर नहीं। / Frequency depends only on the source."
+    },
+    {
+      "id": "C12PHY-09-008",
+      "q": "स्नेल का नियम (Snell's law) क्या है? / What is Snell's law of refraction?",
+      "options": [
+        "n₁ sin i = n₂ sin r",
+        "n₁ cos i = n₂ cos r",
+        "sin i × sin r = n",
+        "i / r = n"
+      ],
+      "answer": 0,
+      "explanation": "sin i / sin r = n₂/n₁ = ₁n₂। / Law of refraction."
+    },
+    {
+      "id": "C12PHY-09-009",
+      "q": "पूर्ण आन्तरिक परावर्तन (Total Internal Reflection / TIR) के लिए आवश्यक शर्तें हैं: / Necessary conditions for total internal reflection are:",
+      "options": [
+        "केवल सघन से विरल (i कोई भी)",
+        "प्रकाश सघन से विरल माध्यम में जाए और i > i_c / Light travels denser to rarer medium and i > critical angle",
+        "विरल से सघन में जाए और i < i_c",
+        "i = 0°"
+      ],
+      "answer": 1,
+      "explanation": "दोनों शर्तें अनिवार्य हैं। / Both conditions must hold."
+    },
+    {
+      "id": "C12PHY-09-010",
+      "q": "अपवर्तनांक (n) और क्रांतिक कोण (i_c) में संबंध है: / Relation between refractive index (n) and critical angle (i_c) for light going from medium to air is:",
+      "options": [
+        "n = sin i_c",
+        "n = 1 / cos i_c",
+        "n = cos i_c",
+        "n = 1 / sin i_c"
+      ],
+      "answer": 3,
+      "explanation": "sin i_c = 1/n। / sin i_c = 1/n."
+    },
+    {
+      "id": "C12PHY-09-011",
+      "q": "प्रकाशिक तंतु (Optical fibre) किस सिद्धांत पर कार्य करता है? / Optical fibres work on the principle of:",
+      "options": [
+        "पूर्ण आन्तरिक परावर्तन (TIR)",
+        "ध्रुवण (Polarisation)",
+        "व्यतिकरण (Interference)",
+        "विवर्तन (Diffraction)"
+      ],
+      "answer": 0,
+      "explanation": "कोर का अपवर्तनांक क्लैडिंग से अधिक होता है जिससे क्रमिक TIR होता है। / Core index > cladding index."
+    },
+    {
+      "id": "C12PHY-09-012",
+      "q": "हीरे की चमक (sparkling of diamond) का मुख्य कारण क्या है? / What is the main cause of brilliance of a diamond?",
+      "options": [
+        "विवर्तन",
+        "केवल परावर्तन",
+        "फ्लोरेसेंस",
+        "उच्च अपवर्तनांक (~2.42) व छोटा क्रांतिक कोण (~24.4°) और TIR / High n, small critical angle (~24.4°), and TIR"
+      ],
+      "answer": 3,
+      "explanation": "प्रकाश हीरे के भीतर कई बार TIR करके चमक उत्पन्न करता है। / Multiple total internal reflections."
+    },
+    {
+      "id": "C12PHY-09-013",
+      "q": "गर्मी के मौसम में मरीचिका (mirage) दिखाई देने का कारण है: / Mirage in deserts is caused by:",
+      "options": [
+        "ध्रुवण",
+        "प्रकीर्णन",
+        "केवल परावर्तन",
+        "वायु की परतों में अपवर्तन और पूर्ण आन्तरिक परावर्तन / Refraction and TIR in heated air layers"
+      ],
+      "answer": 3,
+      "explanation": "गर्म वायु विरल और ऊपर की ठंडी वायु सघन होती है। / Density gradient bends rays upward via TIR."
+    },
+    {
+      "id": "C12PHY-09-014",
+      "q": "गोलीय पृष्ठ से अपवर्तन का सूत्र है: / Formula for refraction at a single spherical surface (n₁ to n₂) is:",
+      "options": [
+        "n₂/v - n₁/u = (n₂ - n₁)/R",
+        "1/v - 1/u = 1/R",
+        "n₁/v - n₂/u = (n₂ - n₁)/R",
+        "n₂/v + n₁/u = (n₂ - n₁)/R"
+      ],
+      "answer": 0,
+      "explanation": "मानक गोलीय अपवर्तन सूत्र। / Standard spherical surface refraction formula."
+    },
+    {
+      "id": "C12PHY-09-015",
+      "q": "लेंस मेकर सूत्र (Lens maker's formula) है: / Lens maker's formula for a thin lens in air is:",
+      "options": [
+        "1/f = (n - 1)(1/R₁ + 1/R₂)",
+        "1/f = n(1/R₁ - 1/R₂)",
+        "1/f = (n + 1)(1/R₁ - 1/R₂)",
+        "1/f = (n - 1)(1/R₁ - 1/R₂)"
+      ],
+      "answer": 3,
+      "explanation": "जहाँ R₁, R₂ वक्रता त्रिज्याएँ हैं। / Relates focal length to refractive index and curvatures."
+    },
+    {
+      "id": "C12PHY-09-016",
+      "q": "पतले लेंस का सूत्र (Thin lens formula) है: / The thin lens formula is:",
+      "options": [
+        "1/f = 1/u - 1/v",
+        "f = v - u",
+        "1/f = 1/v + 1/u",
+        "1/f = 1/v - 1/u"
+      ],
+      "answer": 3,
+      "explanation": "चिह्न परिपाटी सहित। / Standard thin lens equation."
+    },
+    {
+      "id": "C12PHY-09-017",
+      "q": "लेंस की क्षमता (Power P) का SI मात्रक क्या है? / What is the SI unit of power of a lens?",
+      "options": [
+        "रेडियन (rad)",
+        "सेंटीमीटर (cm)",
+        "मीटर (m)",
+        "डायोप्टर (D = m⁻¹)"
+      ],
+      "answer": 3,
+      "explanation": "P = 1/f (मीटर में) = 100/f (सेमी में)। / 1 dioptre = 1 m⁻¹."
+    },
+    {
+      "id": "C12PHY-09-018",
+      "q": "उत्तल लेंस और अवतल लेंस की शक्ति क्रमशः कैसी होती है? / Power of a convex lens and a concave lens are respectively:",
+      "options": [
+        "धनात्मक, ऋणात्मक / Positive, Negative",
+        "ऋणात्मक, धनात्मक / Negative, Positive",
+        "दोनों धनात्मक",
+        "दोनों ऋणात्मक"
+      ],
+      "answer": 0,
+      "explanation": "अभिसारी लेंस (+), अपसारी लेंस (-)। / Converging is positive, diverging is negative."
+    },
+    {
+      "id": "C12PHY-09-019",
+      "q": "यदि काँच (n = 1.5) के उत्तल लेंस को जल (n = 1.33) में डुबो दिया जाए, तो उसकी फोकस दूरी: / When a glass convex lens (n=1.5) is immersed in water (n=1.33), its focal length:",
+      "options": [
+        "बढ़ जाती है (लगभग 4 गुना) / Increases (~4 times)",
+        "अपरिवर्तित रहती है",
+        "घट जाती है",
+        "शून्य हो जाती है"
+      ],
+      "answer": 0,
+      "explanation": "आपेक्षिक अपवर्तनांक घटने से f बढ़ जाता है। / Relative index drops, increasing f."
+    },
+    {
+      "id": "C12PHY-09-020",
+      "q": "यदि लेंस को अपने बराबर अपवर्तनांक वाले द्रव (n_l = n_g) में डुबोया जाए, तो लेंस: / A lens immersed in a liquid of equal refractive index:",
+      "options": [
+        "दर्पण बन जाता है",
+        "काला हो जाता है",
+        "अधिक अभिसारी बन जाता है",
+        "अदृश्य हो जाता है और समतल प्लेट जैसा व्यवहार करता है (f = ∞) / Disappears and behaves like a plane glass plate (f = ∞)"
+      ],
+      "answer": 3,
+      "explanation": "n_g/n_l - 1 = 0 ⇒ 1/f = 0 ⇒ f = ∞। / Zero refraction occurs."
+    },
+    {
+      "id": "C12PHY-09-021",
+      "q": "संपर्क में रखे दो पतले लेंसों (f₁, f₂) की संयुक्त फोकस दूरी और शक्ति है: / Combined focal length and power of two thin lenses in contact are:",
+      "options": [
+        "1/F = 1/f₁ + 1/f₂, P = P₁ + P₂",
+        "1/F = 1/f₁ - 1/f₂",
+        "F = √(f₁f₂)",
+        "F = f₁ + f₂, P = P₁P₂"
+      ],
+      "answer": 0,
+      "explanation": "शक्तियाँ बीजगणितीय रूप से जुड़ जाती हैं। / Powers add algebraically."
+    },
+    {
+      "id": "C12PHY-09-022",
+      "q": "एक +5 D और एक -3 D लेंस को संपर्क में रखने पर संयोजन की फोकस दूरी होगी: / A +5 D lens and a -3 D lens in contact have combined focal length:",
+      "options": [
+        "+50 cm (+0.5 m)",
+        "+20 cm",
+        "-50 cm",
+        "+2 m"
+      ],
+      "answer": 0,
+      "explanation": "P = 5 - 3 = +2 D ⇒ f = 1/2 = 0.5 m = +50 cm। / f = +50 cm."
+    },
+    {
+      "id": "C12PHY-09-023",
+      "q": "एक उत्तल लेंस को मुख्य अक्ष के लंबवत् क्षैतिज रूप से आधा काटने पर प्रत्येक भाग की फोकस दूरी: / Cutting a symmetric convex lens horizontally along the principal axis changes focal length to:",
+      "options": [
+        "2f हो जाती है",
+        "∞ हो जाती है",
+        "अपरिवर्तित (f) रहती है / Remains unchanged (f)",
+        "f/2 हो जाती है"
+      ],
+      "answer": 2,
+      "explanation": "वक्रता त्रिज्याएँ नहीं बदलतीं, केवल प्रतिबिंब की तीव्रता घटती है। / Intensity halves, f unchanged."
+    },
+    {
+      "id": "C12PHY-09-024",
+      "q": "प्रिज्म के पदार्थ के अपवर्तनांक का सूत्र न्यूनतम विचलन कोण δ_m और प्रिज्म कोण A के पदों में है: / Prism formula for refractive index n in terms of angle of prism A and minimum deviation δ_m is:",
+      "options": [
+        "n = δ_m / A",
+        "n = sin(A + δ_m) / sin A",
+        "n = sin[(A + δ_m)/2] / sin(A/2)",
+        "n = sin(A/2) / sin[(A + δ_m)/2]"
+      ],
+      "answer": 2,
+      "explanation": "न्यूनतम विचलन पर i = e और r₁ = r₂ = A/2। / Standard prism formula."
+    },
+    {
+      "id": "C12PHY-09-025",
+      "q": "पतले प्रिज्म (छोटे कोण A) के लिए विचलन कोण δ का सूत्र है: / Deviation produced by a thin prism of small angle A is:",
+      "options": [
+        "δ = (n + 1) A",
+        "δ = A / (n - 1)",
+        "δ = (n - 1) A",
+        "δ = n A"
+      ],
+      "answer": 2,
+      "explanation": "छोटे कोण के लिए sinθ ≈ θ। / Thin prism deviation."
+    },
+    {
+      "id": "C12PHY-09-026",
+      "q": "श्वेत प्रकाश के प्रिज्म से गुजरने पर सात रंगों में बँटने की घटना कहलाती है: / Splitting of white light into its constituent colours by a prism is called:",
+      "options": [
+        "विवर्तन (Diffraction)",
+        "ध्रुवण (Polarisation)",
+        "वर्ण-विक्षेपण (Dispersion)",
+        "व्यतिकरण (Interference)"
+      ],
+      "answer": 2,
+      "explanation": "अलग-अलग रंगों के लिए काँच का अपवर्तनांक अलग होता है। / Refractive index varies with wavelength."
+    },
+    {
+      "id": "C12PHY-09-027",
+      "q": "प्रिज्म द्वारा श्वेत प्रकाश के विक्षेपण में किस रंग का विचलन सबसे अधिक और किसका सबसे कम होता है? / In dispersion through a prism, which colour deviates most and which least?",
+      "options": [
+        "हरा सर्वाधिक",
+        "बैंगनी सर्वाधिक, लाल न्यूनतम / Violet most, Red least",
+        "पीला न्यूनतम",
+        "लाल सर्वाधिक, बैंगनी न्यूनतम"
+      ],
+      "answer": 1,
+      "explanation": "n_violet > n_red ⇒ δ_violet > δ_red। / Violet bends most."
+    },
+    {
+      "id": "C12PHY-09-028",
+      "q": "रैले प्रकीर्णन नियम (Rayleigh scattering) के अनुसार प्रकीर्णित प्रकाश की तीव्रता तरंगदैर्ध्य λ पर कैसे निर्भर करती है? / According to Rayleigh scattering, scattered intensity varies with wavelength λ as:",
+      "options": [
+        "I ∝ 1 / λ²",
+        "I ∝ λ⁴",
+        "I ∝ 1 / λ",
+        "I ∝ 1 / λ⁴"
+      ],
+      "answer": 3,
+      "explanation": "इसीलिए आकाश नीला दिखाई देता है। / Explains the blue colour of the sky."
+    },
+    {
+      "id": "C12PHY-09-029",
+      "q": "आकाश का रंग नीला दिखाई देने का मुख्य कारण है: / The sky appears blue primarily due to:",
+      "options": [
+        "पूर्ण आन्तरिक परावर्तन",
+        "प्रकाश का प्रकीर्णन (Scattering of light)",
+        "ध्रुवण",
+        "व्यतिकरण"
+      ],
+      "answer": 1,
+      "explanation": "कम तरंगदैर्ध्य वाला नीला प्रकाश अधिक प्रकीर्णित होता है। / Short wavelengths scatter much more strongly."
+    },
+    {
+      "id": "C12PHY-09-030",
+      "q": "सूर्योदय और सूर्यास्त के समय सूर्य लाल क्यों दिखाई देता है? / Why does the Sun look reddish at sunrise and sunset?",
+      "options": [
+        "लंबी दूरी में नीला प्रकाश प्रकीर्णित हो जाता है और लाल हमारी आँखों तक पहुँचता है / Blue scatters away over longer atmospheric path, red reaches us",
+        "सूर्य ठंडा होता है",
+        "विवर्तन से",
+        "लाल का अपवर्तनांक अधिक है"
+      ],
+      "answer": 0,
+      "explanation": "लाल रंग की तरंगदैर्ध्य सर्वाधिक होने से प्रकीर्णन न्यूनतम है। / Red light scatters least."
+    },
+    {
+      "id": "C12PHY-09-031",
+      "q": "सरल सूक्ष्मदर्शी (Simple microscope) की आवर्धन क्षमता जब प्रतिबिंब स्पष्ट दृष्टि की न्यूनतम दूरी D पर बने: / Magnifying power of a simple microscope when image forms at least distance D (25 cm) is:",
+      "options": [
+        "M = f / D",
+        "M = 1 + D / f",
+        "M = 1 - D / f",
+        "M = D / f"
+      ],
+      "answer": 1,
+      "explanation": "अंतिम प्रतिबिंब अनंत पर बने तो M = D/f। / Normal adjustment M = D/f."
+    },
+    {
+      "id": "C12PHY-09-032",
+      "q": "संयुक्त सूक्ष्मदर्शी (Compound microscope) में दोनों लेंस कैसे होते हैं? / Both objective and eyepiece of a compound microscope are:",
+      "options": [
+        "अभिदृश्यक छोटी फोकस दूरी का उत्तल लेंस, नेत्रिका अपेक्षाकृत बड़ी फोकस दूरी का उत्तल लेंस / Both convex; objective has shorter f than eyepiece",
+        "दोनों अवतल",
+        "अभिदृश्यक बड़ा उत्तल",
+        "अभिदृश्यक अवतल"
+      ],
+      "answer": 0,
+      "explanation": "छोटा f_o अधिक आवर्धन देता है। / Objective has smaller focal length and aperture."
+    },
+    {
+      "id": "C12PHY-09-033",
+      "q": "खगोलीय दूरदर्शी (Astronomical telescope) की सामान्य समायोजन (अनंत) में आवर्धन क्षमता और नली की लंबाई हैं: / In normal adjustment (image at infinity) of an astronomical telescope, magnification and tube length are:",
+      "options": [
+        "M = f_o / f_e, L = f_o - f_e",
+        "M = f_o f_e, L = f_o + f_e",
+        "M = f_o / f_e, L = f_o + f_e",
+        "M = f_e / f_o, L = f_o - f_e"
+      ],
+      "answer": 2,
+      "explanation": "अभिदृश्यक की फोकस दूरी और द्वारक दोनों बड़े होते हैं। / Large f_o and aperture increase magnification and resolution."
+    },
+    {
+      "id": "C12PHY-09-034",
+      "q": "परावर्ती दूरदर्शी (Reflecting telescope, जैसे Cassegrain) अपवर्ती दूरदर्शी से बेहतर क्यों माना जाता है? / Why is a reflecting telescope preferred over a refracting telescope?",
+      "options": [
+        "यह सस्ता होता है केवल",
+        "इसमें लेंस नहीं होते इसलिए भारी होता है",
+        "यह छोटा होता है केवल",
+        "इसमें वर्ण-विपथन (chromatic aberration) नहीं होता / Free from chromatic aberration and easier to make large apertures"
+      ],
+      "answer": 3,
+      "explanation": "दर्पण में प्रकाश का अपवर्तन नहीं होता। / No chromatic aberration in mirrors."
+    },
+    {
+      "id": "C12PHY-09-035",
+      "q": "एक वस्तु को अवतल दर्पण के वक्रता केंद्र (C) पर रखा गया है। उसका प्रतिबिंब कहाँ और कैसा बनेगा? / An object is placed at the centre of curvature C of a concave mirror. Its image is formed:",
+      "options": [
+        "दर्पण के पीछे, आभासी",
+        "C पर, वास्तविक, उलटा और समान आकार का / At C, real, inverted, same size",
+        "अनंत पर",
+        "F पर, बिंदु आकार"
+      ],
+      "answer": 1,
+      "explanation": "m = -1। / Real, inverted, equal size at C."
+    },
+    {
+      "id": "C12PHY-09-036",
+      "q": "एक उत्तल लेंस की फोकस दूरी 20 cm है। इसकी क्षमता (power) होगी: / Power of a convex lens of focal length 20 cm is:",
+      "options": [
+        "+0.05 D",
+        "+5 D",
+        "+2 D",
+        "-5 D"
+      ],
+      "answer": 1,
+      "explanation": "P = 100/20 = +5 D। / P = +5 D."
+    },
+    {
+      "id": "C12PHY-09-037",
+      "q": "काँच (n = 3/2) से वायु में जाने के लिए क्रांतिक कोण लगभग कितना होता है? / Approximate critical angle for glass (n = 1.5) to air is:",
+      "options": [
+        "42°",
+        "49°",
+        "24°",
+        "60°"
+      ],
+      "answer": 0,
+      "explanation": "sin⁻¹(1/1.5) = sin⁻¹(0.667) ≈ 41.8° ≈ 42°। / ~42° for glass-air."
+    },
+    {
+      "id": "C12PHY-09-038",
+      "q": "जल (n = 4/3) से वायु में जाने के लिए क्रांतिक कोण लगभग है: / Approximate critical angle for water (n = 1.33) to air is:",
+      "options": [
+        "49°",
+        "24°",
+        "42°",
+        "30°"
+      ],
+      "answer": 0,
+      "explanation": "sin⁻¹(3/4) ≈ 48.6° ≈ 49°। / ~49° for water-air."
+    },
+    {
+      "id": "C12PHY-09-039",
+      "q": "वायु के सापेक्ष काँच का अपवर्तनांक 1.5 है। काँच में प्रकाश की चाल होगी: / Refractive index of glass is 1.5. Speed of light in glass is:",
+      "options": [
+        "1.5 × 10⁸ m/s",
+        "4.5 × 10⁸ m/s",
+        "3 × 10⁸ m/s",
+        "2 × 10⁸ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v = c/n = (3×10⁸)/1.5 = 2×10⁸ m/s। / v = 2×10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-040",
+      "q": "उत्तल लेंस से वास्तविक और समान आकार का प्रतिबिंब प्राप्त करने के लिए वस्तु कहाँ रखें? / Where should an object be placed before a convex lens to get a real, inverted image of the same size?",
+      "options": [
+        "अनंत पर / At infinity",
+        "F पर / At F",
+        "F और O के बीच / Between F and O",
+        "2F पर / At 2F"
+      ],
+      "answer": 3,
+      "explanation": "u = -2f ⇒ v = +2f, m = -1। / At 2F."
+    },
+    {
+      "id": "C12PHY-09-041",
+      "q": "अवतल लेंस द्वारा बना प्रतिबिंब सदैव कैसा होता है? / The image formed by a concave (diverging) lens is always:",
+      "options": [
+        "आभासी, सीधा और छोटा / Virtual, erect, and diminished",
+        "वास्तविक और उलटा",
+        "आभासी और बड़ा",
+        "वास्तविक और बड़ा"
+      ],
+      "answer": 0,
+      "explanation": "अवतल लेंस किरणों को अपसरित करता है। / Always virtual, erect, diminished."
+    },
+    {
+      "id": "C12PHY-09-042",
+      "q": "उत्तल दर्पण द्वारा बना प्रतिबिंब सदैव कैसा होता है? / The image formed by a convex mirror is always:",
+      "options": [
+        "आभासी और बड़ा",
+        "समान आकार का",
+        "आभासी, सीधा और छोटा / Virtual, erect, and diminished",
+        "वास्तविक और उलटा"
+      ],
+      "answer": 2,
+      "explanation": "वस्तु की किसी भी स्थिति के लिए। / Always virtual, erect, smaller."
+    },
+    {
+      "id": "C12PHY-09-043",
+      "q": "स्वस्थ मानव नेत्र के लिए स्पष्ट दृष्टि की न्यूनतम दूरी (D) होती है: / Least distance of distinct vision for a normal human eye is:",
+      "options": [
+        "10 cm",
+        "25 m",
+        "25 cm",
+        "अनंत / Infinity"
+      ],
+      "answer": 2,
+      "explanation": "सामान्य आँख के लिए निकट बिंदु 25 cm है। / Near point is 25 cm."
+    },
+    {
+      "id": "C12PHY-09-044",
+      "q": "संपर्क में रखे 25 cm फोकस दूरी के दो उत्तल लेंसों की संयुक्त क्षमता होगी: / Combined power of two convex lenses of focal length 25 cm each in contact is:",
+      "options": [
+        "+2 D",
+        "+4 D",
+        "+8 D",
+        "+12.5 D"
+      ],
+      "answer": 2,
+      "explanation": "P₁ = P₂ = 100/25 = 4 D ⇒ P = 8 D। / P = +8 D."
+    },
+    {
+      "id": "C12PHY-09-045",
+      "q": "स्नेल के नियम में यदि प्रकाश लंबवत् (i = 0°) आपतित हो, तो अपवर्तन कोण r होगा: / For normal incidence (i = 0°) on a plane boundary, angle of refraction r is:",
+      "options": [
+        "90°",
+        "45°",
+        "0°",
+        "180°"
+      ],
+      "answer": 2,
+      "explanation": "बिना मुड़े सीधी निकल जाती है। / Undeviated normal ray."
+    },
+    {
+      "id": "C12PHY-09-046",
+      "q": "प्रकाशिक केंद्र (Optical centre) से गुजरने वाली किरण लेंस से बाहर निकलते समय: / A light ray passing through the optical centre of a thin lens:",
+      "options": [
+        "फोकस से गुजरती है",
+        "लौट जाती है",
+        "मुख्य अक्ष के समानांतर हो जाती है",
+        "बिना विचलित हुए सीधी निकल जाती है / Goes straight undeviated"
+      ],
+      "answer": 3,
+      "explanation": "पतले लेंस के लिए विचलन नगण्य है। / Emerges undeviated."
+    },
+    {
+      "id": "C12PHY-09-047",
+      "q": "आवर्धन का ऋणात्मक चिह्न क्या दर्शाता है? / A negative sign in magnification (m) indicates the image is:",
+      "options": [
+        "वास्तविक और उलटा / Real and inverted",
+        "आभासी और सीधा / Virtual and erect",
+        "बड़ा / Enlarged",
+        "छोटा / Diminished"
+      ],
+      "answer": 0,
+      "explanation": "वास्तविक प्रतिबिंब उलटा होता है। / Real and inverted."
+    },
+    {
+      "id": "C12PHY-09-048",
+      "q": "आवर्धन का धनात्मक चिह्न दर्शाता है: / A positive sign in magnification indicates:",
+      "options": [
+        "छोटा केवल",
+        "आभासी और सीधा प्रतिबिंब / Virtual and erect image",
+        "वास्तविक और उलटा",
+        "अनंत पर"
+      ],
+      "answer": 1,
+      "explanation": "सीधे प्रतिबिंब के लिए m > 0। / Virtual and erect."
+    },
+    {
+      "id": "C12PHY-09-049",
+      "q": "काँच की पट्टी की शक्ति (power) कितनी होती है? / What is the optical power of a thick plane glass slab?",
+      "options": [
+        "शून्य (0 D)",
+        "-1 D",
+        "+1 D",
+        "अनंत"
+      ],
+      "answer": 0,
+      "explanation": "समतल पृष्ठों के लिए f = ∞ ⇒ P = 0। / Zero power."
+    },
+    {
+      "id": "C12PHY-09-050",
+      "q": "अवतल दर्पण की फोकस दूरी चिह्न परिपाटी से सदैव होती है: / By New Cartesian sign convention, focal length of a concave mirror is:",
+      "options": [
+        "ऋणात्मक (-)",
+        "अनिश्चित",
+        "शून्य",
+        "धनात्मक (+)"
+      ],
+      "answer": 0,
+      "explanation": "फोकस दर्पण के सामने बाईं ओर होता है। / Negative."
+    },
+    {
+      "id": "C12PHY-09-051",
+      "q": "उत्तल दर्पण की फोकस दूरी चिह्न परिपाटी से होती है: / Focal length of a convex mirror is:",
+      "options": [
+        "अनंत",
+        "धनात्मक (+)",
+        "शून्य",
+        "ऋणात्मक (-)"
+      ],
+      "answer": 1,
+      "explanation": "फोकस दर्पण के पीछे दाईं ओर होता है। / Positive."
+    },
+    {
+      "id": "C12PHY-09-052",
+      "q": "संयुक्त सूक्ष्मदर्शी में अंतिम प्रतिबिंब कैसा बनता है? / The final image formed by a compound microscope is:",
+      "options": [
+        "वास्तविक और सीधा",
+        "आभासी और सीधा",
+        "आभासी, उलटा और अत्यंत आवर्धित / Virtual, inverted, and highly magnified",
+        "छोटा"
+      ],
+      "answer": 2,
+      "explanation": "वस्तु के सापेक्ष उलटा। / Inverted with respect to the object."
+    },
+    {
+      "id": "C12PHY-09-053",
+      "q": "एक प्रिज्म का कोण A = 60° और न्यूनतम विचलन कोण δ_m = 30° है। पदार्थ का अपवर्तनांक होगा: / A prism has A = 60° and δ_m = 30°. Refractive index is:",
+      "options": [
+        "1.33",
+        "√2 (≈ 1.414)",
+        "1.5",
+        "√3"
+      ],
+      "answer": 1,
+      "explanation": "sin(45°)/sin(30°) = (1/√2)/(1/2) = √2। / n = √2."
+    },
+    {
+      "id": "C12PHY-09-054",
+      "q": "एक दूरदर्शी में f_o = 100 cm और f_e = 5 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Telescope with f_o = 100 cm, f_e = 5 cm has normal magnifying power:",
+      "options": [
+        "0.05",
+        "500",
+        "105",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "M = f_o/f_e = 100/5 = 20। / M = 20."
+    },
+    {
+      "id": "C12PHY-09-055",
+      "q": "उपर्युक्त दूरदर्शी (f_o=100 cm, f_e=5 cm) की नली की लंबाई सामान्य समायोजन में होगी: / Tube length of the above telescope in normal adjustment is:",
+      "options": [
+        "105 cm",
+        "500 cm",
+        "95 cm",
+        "20 cm"
+      ],
+      "answer": 0,
+      "explanation": "L = f_o + f_e = 105 cm। / L = 105 cm."
+    },
+    {
+      "id": "C12PHY-09-056",
+      "q": "निकट वस्तु से चलने वाली किरणों का अपवर्तन किस स्थान पर अधिक मोड़ता है (अवतल या उत्तल)? / Which optical element is converging in air?",
+      "options": [
+        "उत्तल लेंस और अवतल दर्पण / Convex lens and concave mirror",
+        "अवतल लेंस और उत्तल दर्पण",
+        "दोनों दर्पण",
+        "समतल दर्पण"
+      ],
+      "answer": 0,
+      "explanation": "दोनों समानांतर किरणों को फोकस पर मिलाते हैं। / Both converge parallel rays."
+    },
+    {
+      "id": "C12PHY-09-057",
+      "q": "किसी दर्पण की फोकस दूरी किस माध्यम गुण पर निर्भर करती है? / Does the focal length of a spherical mirror change when immersed in water?",
+      "options": [
+        "बढ़ जाती है",
+        "घट जाती है",
+        "शून्य हो जाती है",
+        "नहीं, अपरिवर्तित रहती है / No, remains unchanged"
+      ],
+      "answer": 3,
+      "explanation": "परावर्तन का नियम माध्यम के अपवर्तनांक पर निर्भर नहीं करता। / Reflection is independent of medium."
+    },
+    {
+      "id": "C12PHY-09-058",
+      "q": "एक अवतल दर्पण की वक्रता त्रिज्या 30 cm है। इसकी फोकस दूरी होगी: / Focal length of a concave mirror of radius 30 cm is:",
+      "options": [
+        "+15 cm",
+        "-60 cm",
+        "+30 cm",
+        "-15 cm"
+      ],
+      "answer": 3,
+      "explanation": "f = -R/2 = -15 cm। / f = -15 cm."
+    },
+    {
+      "id": "C12PHY-09-059",
+      "q": "आभासी गहराई (d') और वास्तविक गहराई (d) में संबंध है: / Apparent depth d' of an object under a liquid of index n is:",
+      "options": [
+        "d' = d - n",
+        "d' = n d",
+        "d' = d / n",
+        "d' = n / d"
+      ],
+      "answer": 2,
+      "explanation": "ऊपर से लंबवत् देखने पर वस्तु ऊपर उठी दिखती है। / Appears shallower by factor n."
+    },
+    {
+      "id": "C12PHY-09-060",
+      "q": "एक प्रकाश किरण वायु से जल (n = 4/3) में प्रवेश करती है। यदि वायु में तरंगदैर्ध्य 600 nm हो, तो जल में तरंगदैर्ध्य होगी: / Light of wavelength 600 nm in air enters water (n=4/3). Wavelength in water is:",
+      "options": [
+        "800 nm",
+        "300 nm",
+        "450 nm",
+        "600 nm"
+      ],
+      "answer": 2,
+      "explanation": "λ_w = λ/n = 600/(4/3) = 450 nm। / λ_w = 450 nm."
+    },
+    {
+      "id": "C12PHY-09-061",
+      "q": "न्यूनतम विचलन की स्थिति में प्रिज्म के भीतर अपवर्तित किरण: / At minimum deviation in an equilateral prism, the refracted ray inside is:",
+      "options": [
+        "आधार के लंबवत् होती है",
+        "प्रिज्म के आधार के समानांतर होती है / Parallel to the base of the prism",
+        "अपवर्तक फलक के समानांतर",
+        "बाहर नहीं निकलती"
+      ],
+      "answer": 1,
+      "explanation": "सममित पथ के कारण r₁ = r₂ = A/2। / Symmetric path parallel to base."
+    },
+    {
+      "id": "C12PHY-09-062",
+      "q": "10 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 10 cm is:",
+      "options": [
+        "-10.00 D",
+        "+5.00 D",
+        "+20.00 D",
+        "+10.00 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(10) = +10.00 D। / P = +10.00 D."
+    },
+    {
+      "id": "C12PHY-09-063",
+      "q": "25 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 25 cm is:",
+      "options": [
+        "-4.00 D",
+        "+4.00 D",
+        "+2.00 D",
+        "+8.00 D"
+      ],
+      "answer": 1,
+      "explanation": "P = 100/f = 100/(25) = +4.00 D। / P = +4.00 D."
+    },
+    {
+      "id": "C12PHY-09-064",
+      "q": "40 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 40 cm is:",
+      "options": [
+        "+2.50 D",
+        "+1.25 D",
+        "-2.50 D",
+        "+5.00 D"
+      ],
+      "answer": 0,
+      "explanation": "P = 100/f = 100/(40) = +2.50 D। / P = +2.50 D."
+    },
+    {
+      "id": "C12PHY-09-065",
+      "q": "50 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 50 cm is:",
+      "options": [
+        "-2.00 D",
+        "+4.00 D",
+        "+2.00 D",
+        "+1.00 D"
+      ],
+      "answer": 2,
+      "explanation": "P = 100/f = 100/(50) = +2.00 D। / P = +2.00 D."
+    },
+    {
+      "id": "C12PHY-09-066",
+      "q": "80 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 80 cm is:",
+      "options": [
+        "+0.62 D",
+        "+1.25 D",
+        "-1.25 D",
+        "+2.50 D"
+      ],
+      "answer": 1,
+      "explanation": "P = 100/f = 100/(80) = +1.25 D। / P = +1.25 D."
+    },
+    {
+      "id": "C12PHY-09-067",
+      "q": "100 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 100 cm is:",
+      "options": [
+        "-1.00 D",
+        "+1.00 D",
+        "+0.50 D",
+        "+2.00 D"
+      ],
+      "answer": 1,
+      "explanation": "P = 100/f = 100/(100) = +1.00 D। / P = +1.00 D."
+    },
+    {
+      "id": "C12PHY-09-068",
+      "q": "10 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 10 cm is:",
+      "options": [
+        "-20.00 D",
+        "+10.00 D",
+        "-10.00 D",
+        "-5.00 D"
+      ],
+      "answer": 2,
+      "explanation": "P = 100/f = 100/(-10) = -10.00 D। / P = -10.00 D."
+    },
+    {
+      "id": "C12PHY-09-069",
+      "q": "20 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 20 cm is:",
+      "options": [
+        "-10.00 D",
+        "-2.50 D",
+        "+5.00 D",
+        "-5.00 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(-20) = -5.00 D। / P = -5.00 D."
+    },
+    {
+      "id": "C12PHY-09-070",
+      "q": "25 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 25 cm is:",
+      "options": [
+        "-2.00 D",
+        "+4.00 D",
+        "-8.00 D",
+        "-4.00 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(-25) = -4.00 D। / P = -4.00 D."
+    },
+    {
+      "id": "C12PHY-09-071",
+      "q": "40 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 40 cm is:",
+      "options": [
+        "+2.50 D",
+        "-1.25 D",
+        "-2.50 D",
+        "-5.00 D"
+      ],
+      "answer": 2,
+      "explanation": "P = 100/f = 100/(-40) = -2.50 D। / P = -2.50 D."
+    },
+    {
+      "id": "C12PHY-09-072",
+      "q": "50 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 50 cm is:",
+      "options": [
+        "-4.00 D",
+        "+2.00 D",
+        "-1.00 D",
+        "-2.00 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(-50) = -2.00 D। / P = -2.00 D."
+    },
+    {
+      "id": "C12PHY-09-073",
+      "q": "100 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 100 cm is:",
+      "options": [
+        "-1.00 D",
+        "+1.00 D",
+        "-0.50 D",
+        "-2.00 D"
+      ],
+      "answer": 0,
+      "explanation": "P = 100/f = 100/(-100) = -1.00 D। / P = -1.00 D."
+    },
+    {
+      "id": "C12PHY-09-074",
+      "q": "12.5 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 12.5 cm is:",
+      "options": [
+        "+8.00 D",
+        "+16.00 D",
+        "+4.00 D",
+        "-8.00 D"
+      ],
+      "answer": 0,
+      "explanation": "P = 100/f = 100/(12.5) = +8.00 D। / P = +8.00 D."
+    },
+    {
+      "id": "C12PHY-09-075",
+      "q": "12.5 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 12.5 cm is:",
+      "options": [
+        "+8.00 D",
+        "-4.00 D",
+        "-8.00 D",
+        "-16.00 D"
+      ],
+      "answer": 2,
+      "explanation": "P = 100/f = 100/(-12.5) = -8.00 D। / P = -8.00 D."
+    },
+    {
+      "id": "C12PHY-09-076",
+      "q": "5 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 5 cm is:",
+      "options": [
+        "-20.00 D",
+        "+20.00 D",
+        "+40.00 D",
+        "+10.00 D"
+      ],
+      "answer": 1,
+      "explanation": "P = 100/f = 100/(5) = +20.00 D। / P = +20.00 D."
+    },
+    {
+      "id": "C12PHY-09-077",
+      "q": "5 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 5 cm is:",
+      "options": [
+        "+20.00 D",
+        "-40.00 D",
+        "-20.00 D",
+        "-10.00 D"
+      ],
+      "answer": 2,
+      "explanation": "P = 100/f = 100/(-5) = -20.00 D। / P = -20.00 D."
+    },
+    {
+      "id": "C12PHY-09-078",
+      "q": "200 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 200 cm is:",
+      "options": [
+        "-0.50 D",
+        "+1.00 D",
+        "+0.25 D",
+        "+0.50 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(200) = +0.50 D। / P = +0.50 D."
+    },
+    {
+      "id": "C12PHY-09-079",
+      "q": "200 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 200 cm is:",
+      "options": [
+        "-1.00 D",
+        "-0.25 D",
+        "-0.50 D",
+        "+0.50 D"
+      ],
+      "answer": 2,
+      "explanation": "P = 100/f = 100/(-200) = -0.50 D। / P = -0.50 D."
+    },
+    {
+      "id": "C12PHY-09-080",
+      "q": "16 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 16 cm is:",
+      "options": [
+        "+6.25 D",
+        "-6.25 D",
+        "+3.12 D",
+        "+12.50 D"
+      ],
+      "answer": 0,
+      "explanation": "P = 100/f = 100/(16) = +6.25 D। / P = +6.25 D."
+    },
+    {
+      "id": "C12PHY-09-081",
+      "q": "16 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 16 cm is:",
+      "options": [
+        "-12.50 D",
+        "+6.25 D",
+        "-3.12 D",
+        "-6.25 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(-16) = -6.25 D। / P = -6.25 D."
+    },
+    {
+      "id": "C12PHY-09-082",
+      "q": "8 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 8 cm is:",
+      "options": [
+        "+25.00 D",
+        "-12.50 D",
+        "+6.25 D",
+        "+12.50 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(8) = +12.50 D। / P = +12.50 D."
+    },
+    {
+      "id": "C12PHY-09-083",
+      "q": "8 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 8 cm is:",
+      "options": [
+        "+12.50 D",
+        "-12.50 D",
+        "-6.25 D",
+        "-25.00 D"
+      ],
+      "answer": 1,
+      "explanation": "P = 100/f = 100/(-8) = -12.50 D। / P = -12.50 D."
+    },
+    {
+      "id": "C12PHY-09-084",
+      "q": "125 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 125 cm is:",
+      "options": [
+        "+0.40 D",
+        "-0.80 D",
+        "+1.60 D",
+        "+0.80 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 100/f = 100/(125) = +0.80 D। / P = +0.80 D."
+    },
+    {
+      "id": "C12PHY-09-085",
+      "q": "125 cm फोकस दूरी वाले अवतल लेंस की क्षमता (power) होगी: / Power of a concave lens of focal length 125 cm is:",
+      "options": [
+        "-1.60 D",
+        "-0.80 D",
+        "-0.40 D",
+        "+0.80 D"
+      ],
+      "answer": 1,
+      "explanation": "P = 100/f = 100/(-125) = -0.80 D। / P = -0.80 D."
+    },
+    {
+      "id": "C12PHY-09-086",
+      "q": "66.7 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (power) होगी: / Power of a convex lens of focal length 66.7 cm is:",
+      "options": [
+        "+1.50 D",
+        "+0.75 D",
+        "-1.50 D",
+        "+3.00 D"
+      ],
+      "answer": 0,
+      "explanation": "P = 100/f = 100/(66.7) = +1.50 D। / P = +1.50 D."
+    },
+    {
+      "id": "C12PHY-09-087",
+      "q": "संपर्क में रखे +2 D और +3 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +2 D and +3 D in contact is:",
+      "options": [
+        "-1 D",
+        "+6 D",
+        "+2.5 D",
+        "+5 D"
+      ],
+      "answer": 3,
+      "explanation": "P = P₁ + P₂ = 2 + (3) = +5 D। / P = +5 D."
+    },
+    {
+      "id": "C12PHY-09-088",
+      "q": "संपर्क में रखे +4 D और -1 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +4 D and -1 D in contact is:",
+      "options": [
+        "+3 D",
+        "-4 D",
+        "+1.5 D",
+        "+5 D"
+      ],
+      "answer": 0,
+      "explanation": "P = P₁ + P₂ = 4 + (-1) = +3 D। / P = +3 D."
+    },
+    {
+      "id": "C12PHY-09-089",
+      "q": "संपर्क में रखे +6 D और -2 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +6 D and -2 D in contact is:",
+      "options": [
+        "+4 D",
+        "-12 D",
+        "+2.0 D",
+        "+8 D"
+      ],
+      "answer": 0,
+      "explanation": "P = P₁ + P₂ = 6 + (-2) = +4 D। / P = +4 D."
+    },
+    {
+      "id": "C12PHY-09-090",
+      "q": "संपर्क में रखे +3 D और -5 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +3 D and -5 D in contact is:",
+      "options": [
+        "-15 D",
+        "-2 D",
+        "+8 D",
+        "-1.0 D"
+      ],
+      "answer": 1,
+      "explanation": "P = P₁ + P₂ = 3 + (-5) = -2 D। / P = -2 D."
+    },
+    {
+      "id": "C12PHY-09-091",
+      "q": "संपर्क में रखे +1 D और +4 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +1 D and +4 D in contact is:",
+      "options": [
+        "+2.5 D",
+        "+5 D",
+        "+4 D",
+        "-3 D"
+      ],
+      "answer": 1,
+      "explanation": "P = P₁ + P₂ = 1 + (4) = +5 D। / P = +5 D."
+    },
+    {
+      "id": "C12PHY-09-092",
+      "q": "संपर्क में रखे +7 D और -2 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +7 D and -2 D in contact is:",
+      "options": [
+        "+2.5 D",
+        "+9 D",
+        "+5 D",
+        "-14 D"
+      ],
+      "answer": 2,
+      "explanation": "P = P₁ + P₂ = 7 + (-2) = +5 D। / P = +5 D."
+    },
+    {
+      "id": "C12PHY-09-093",
+      "q": "संपर्क में रखे -3 D और -2 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of -3 D and -2 D in contact is:",
+      "options": [
+        "+6 D",
+        "-5 D",
+        "-2.5 D",
+        "-1 D"
+      ],
+      "answer": 1,
+      "explanation": "P = P₁ + P₂ = -3 + (-2) = -5 D। / P = -5 D."
+    },
+    {
+      "id": "C12PHY-09-094",
+      "q": "संपर्क में रखे +5 D और -5 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +5 D and -5 D in contact is:",
+      "options": [
+        "-25 D",
+        "+10 D",
+        "+0 D",
+        "+5 D"
+      ],
+      "answer": 2,
+      "explanation": "P = P₁ + P₂ = 5 + (-5) = +0 D। / P = +0 D."
+    },
+    {
+      "id": "C12PHY-09-095",
+      "q": "संपर्क में रखे +2.5 D और +1.5 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +2.5 D and +1.5 D in contact is:",
+      "options": [
+        "+1.0 D",
+        "+3.75 D",
+        "+4.0 D",
+        "+2.0 D"
+      ],
+      "answer": 2,
+      "explanation": "P = P₁ + P₂ = 2.5 + (1.5) = +4.0 D। / P = +4.0 D."
+    },
+    {
+      "id": "C12PHY-09-096",
+      "q": "संपर्क में रखे +4.5 D और -2.5 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +4.5 D and -2.5 D in contact is:",
+      "options": [
+        "-11.25 D",
+        "+2.0 D",
+        "+1.0 D",
+        "+7.0 D"
+      ],
+      "answer": 1,
+      "explanation": "P = P₁ + P₂ = 4.5 + (-2.5) = +2.0 D। / P = +2.0 D."
+    },
+    {
+      "id": "C12PHY-09-097",
+      "q": "संपर्क में रखे +8 D और -3 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +8 D and -3 D in contact is:",
+      "options": [
+        "+5 D",
+        "+2.5 D",
+        "-24 D",
+        "+11 D"
+      ],
+      "answer": 0,
+      "explanation": "P = P₁ + P₂ = 8 + (-3) = +5 D। / P = +5 D."
+    },
+    {
+      "id": "C12PHY-09-098",
+      "q": "संपर्क में रखे +10 D और -6 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +10 D and -6 D in contact is:",
+      "options": [
+        "+2.0 D",
+        "+4 D",
+        "-60 D",
+        "+16 D"
+      ],
+      "answer": 1,
+      "explanation": "P = P₁ + P₂ = 10 + (-6) = +4 D। / P = +4 D."
+    },
+    {
+      "id": "C12PHY-09-099",
+      "q": "संपर्क में रखे -4 D और +1 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of -4 D and +1 D in contact is:",
+      "options": [
+        "-1.5 D",
+        "-4 D",
+        "-3 D",
+        "-5 D"
+      ],
+      "answer": 2,
+      "explanation": "P = P₁ + P₂ = -4 + (1) = -3 D। / P = -3 D."
+    },
+    {
+      "id": "C12PHY-09-100",
+      "q": "संपर्क में रखे +3 D और +3 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +3 D and +3 D in contact is:",
+      "options": [
+        "+6 D",
+        "+0 D",
+        "+3.0 D",
+        "+9 D"
+      ],
+      "answer": 0,
+      "explanation": "P = P₁ + P₂ = 3 + (3) = +6 D। / P = +6 D."
+    },
+    {
+      "id": "C12PHY-09-101",
+      "q": "संपर्क में रखे +1.5 D और -3.5 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +1.5 D and -3.5 D in contact is:",
+      "options": [
+        "-5.25 D",
+        "-1.0 D",
+        "+5.0 D",
+        "-2.0 D"
+      ],
+      "answer": 3,
+      "explanation": "P = P₁ + P₂ = 1.5 + (-3.5) = -2.0 D। / P = -2.0 D."
+    },
+    {
+      "id": "C12PHY-09-102",
+      "q": "संपर्क में रखे +5 D और +2 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +5 D and +2 D in contact is:",
+      "options": [
+        "+3.5 D",
+        "+10 D",
+        "+7 D",
+        "+3 D"
+      ],
+      "answer": 2,
+      "explanation": "P = P₁ + P₂ = 5 + (2) = +7 D। / P = +7 D."
+    },
+    {
+      "id": "C12PHY-09-103",
+      "q": "संपर्क में रखे +6 D और -4 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +6 D and -4 D in contact is:",
+      "options": [
+        "-24 D",
+        "+2 D",
+        "+1.0 D",
+        "+10 D"
+      ],
+      "answer": 1,
+      "explanation": "P = P₁ + P₂ = 6 + (-4) = +2 D। / P = +2 D."
+    },
+    {
+      "id": "C12PHY-09-104",
+      "q": "संपर्क में रखे +2 D और -4 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +2 D and -4 D in contact is:",
+      "options": [
+        "-8 D",
+        "+6 D",
+        "-1.0 D",
+        "-2 D"
+      ],
+      "answer": 3,
+      "explanation": "P = P₁ + P₂ = 2 + (-4) = -2 D। / P = -2 D."
+    },
+    {
+      "id": "C12PHY-09-105",
+      "q": "संपर्क में रखे +9 D और -4 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +9 D and -4 D in contact is:",
+      "options": [
+        "+5 D",
+        "-36 D",
+        "+2.5 D",
+        "+13 D"
+      ],
+      "answer": 0,
+      "explanation": "P = P₁ + P₂ = 9 + (-4) = +5 D। / P = +5 D."
+    },
+    {
+      "id": "C12PHY-09-106",
+      "q": "संपर्क में रखे +3.5 D और +2.5 D क्षमता के दो पतले लेंसों की संयुक्त क्षमता होगी: / Combined power of two thin lenses of +3.5 D and +2.5 D in contact is:",
+      "options": [
+        "+1.0 D",
+        "+6.0 D",
+        "+3.0 D",
+        "+8.75 D"
+      ],
+      "answer": 1,
+      "explanation": "P = P₁ + P₂ = 3.5 + (2.5) = +6.0 D। / P = +6.0 D."
+    },
+    {
+      "id": "C12PHY-09-107",
+      "q": "हीरा (diamond) का अपवर्तनांक 2.4 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of diamond is 2.4. Speed of light in it is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "0.62 × 10⁸ m/s",
+        "1.88 × 10⁸ m/s",
+        "1.25 × 10⁸ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v = c/n = 3.0/2.4 ≈ 1.25 × 10⁸ m/s। / v ≈ 1.25 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-108",
+      "q": "बर्फ (ice) का अपवर्तनांक 1.31 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of ice is 1.31. Speed of light in it is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "1.15 × 10⁸ m/s",
+        "3.44 × 10⁸ m/s",
+        "2.29 × 10⁸ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v = c/n = 3.0/1.31 ≈ 2.29 × 10⁸ m/s। / v ≈ 2.29 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-109",
+      "q": "फ्लिंट काँच (flint glass) का अपवर्तनांक 1.6 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of flint glass is 1.6. Speed of light in it is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "0.94 × 10⁸ m/s",
+        "1.88 × 10⁸ m/s",
+        "2.82 × 10⁸ m/s"
+      ],
+      "answer": 2,
+      "explanation": "v = c/n = 3.0/1.6 ≈ 1.88 × 10⁸ m/s। / v ≈ 1.88 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-110",
+      "q": "तालाब का पानी (pond water) का अपवर्तनांक 1.33 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of pond water is 1.33. Speed of light in it is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "3.39 × 10⁸ m/s",
+        "2.26 × 10⁸ m/s",
+        "1.13 × 10⁸ m/s"
+      ],
+      "answer": 2,
+      "explanation": "v = c/n = 3.0/1.33 ≈ 2.26 × 10⁸ m/s। / v ≈ 2.26 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-111",
+      "q": "तारपीन का तेल (turpentine oil) का अपवर्तनांक 1.47 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of turpentine oil is 1.47. Speed of light in it is:",
+      "options": [
+        "3.06 × 10⁸ m/s",
+        "1.02 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s",
+        "2.04 × 10⁸ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v = c/n = 3.0/1.47 ≈ 2.04 × 10⁸ m/s। / v ≈ 2.04 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-112",
+      "q": "कार्बन डाइसल्फाइड (CS₂) का अपवर्तनांक 1.63 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of CS₂ is 1.63. Speed of light in it is:",
+      "options": [
+        "0.92 × 10⁸ m/s",
+        "2.76 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s",
+        "1.84 × 10⁸ m/s"
+      ],
+      "answer": 3,
+      "explanation": "v = c/n = 3.0/1.63 ≈ 1.84 × 10⁸ m/s। / v ≈ 1.84 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-113",
+      "q": "ग्लिसरीन (glycerin) का अपवर्तनांक 1.47 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of glycerin is 1.47. Speed of light in it is:",
+      "options": [
+        "3.06 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s",
+        "2.04 × 10⁸ m/s",
+        "1.02 × 10⁸ m/s"
+      ],
+      "answer": 2,
+      "explanation": "v = c/n = 3.0/1.47 ≈ 2.04 × 10⁸ m/s। / v ≈ 2.04 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-114",
+      "q": "नीलम (sapphire) का अपवर्तनांक 1.77 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of sapphire is 1.77. Speed of light in it is:",
+      "options": [
+        "1.69 × 10⁸ m/s",
+        "2.54 × 10⁸ m/s",
+        "0.84 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s"
+      ],
+      "answer": 0,
+      "explanation": "v = c/n = 3.0/1.77 ≈ 1.69 × 10⁸ m/s। / v ≈ 1.69 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-115",
+      "q": "सेंधा नमक (rock salt) का अपवर्तनांक 1.54 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of rock salt is 1.54. Speed of light in it is:",
+      "options": [
+        "2.92 × 10⁸ m/s",
+        "1.95 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s",
+        "0.97 × 10⁸ m/s"
+      ],
+      "answer": 1,
+      "explanation": "v = c/n = 3.0/1.54 ≈ 1.95 × 10⁸ m/s। / v ≈ 1.95 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-116",
+      "q": "एल्कोहल (alcohol) का अपवर्तनांक 1.36 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of alcohol is 1.36. Speed of light in it is:",
+      "options": [
+        "2.21 × 10⁸ m/s",
+        "3.31 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s",
+        "1.1 × 10⁸ m/s"
+      ],
+      "answer": 0,
+      "explanation": "v = c/n = 3.0/1.36 ≈ 2.21 × 10⁸ m/s। / v ≈ 2.21 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-117",
+      "q": "केरोसिन (kerosene) का अपवर्तनांक 1.44 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of kerosene is 1.44. Speed of light in it is:",
+      "options": [
+        "2.08 × 10⁸ m/s",
+        "3.12 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s",
+        "1.04 × 10⁸ m/s"
+      ],
+      "answer": 0,
+      "explanation": "v = c/n = 3.0/1.44 ≈ 2.08 × 10⁸ m/s। / v ≈ 2.08 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-118",
+      "q": "रूबी (ruby) का अपवर्तनांक 1.71 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of ruby is 1.71. Speed of light in it is:",
+      "options": [
+        "1.75 × 10⁸ m/s",
+        "2.62 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s",
+        "0.88 × 10⁸ m/s"
+      ],
+      "answer": 0,
+      "explanation": "v = c/n = 3.0/1.71 ≈ 1.75 × 10⁸ m/s। / v ≈ 1.75 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-119",
+      "q": "क्वार्ट्ज (quartz) का अपवर्तनांक 1.46 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of quartz is 1.46. Speed of light in it is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "2.05 × 10⁸ m/s",
+        "3.07 × 10⁸ m/s",
+        "1.02 × 10⁸ m/s"
+      ],
+      "answer": 1,
+      "explanation": "v = c/n = 3.0/1.46 ≈ 2.05 × 10⁸ m/s। / v ≈ 2.05 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-120",
+      "q": "क्राउन काँच (crown glass) का अपवर्तनांक 1.52 है। इसमें प्रकाश की चाल लगभग होगी: / Refractive index of crown glass is 1.52. Speed of light in it is:",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "1.97 × 10⁸ m/s",
+        "0.98 × 10⁸ m/s",
+        "2.96 × 10⁸ m/s"
+      ],
+      "answer": 1,
+      "explanation": "v = c/n = 3.0/1.52 ≈ 1.97 × 10⁸ m/s। / v ≈ 1.97 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-09-121",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की 4 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=80 cm, f_e=4 cm is:",
+      "options": [
+        "10.0",
+        "20.0",
+        "40.0",
+        "84"
+      ],
+      "answer": 1,
+      "explanation": "M = f_o/f_e = 80/4 = 20.0। / M = 20.0."
+    },
+    {
+      "id": "C12PHY-09-122",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की 3 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=60 cm, f_e=3 cm is:",
+      "options": [
+        "63",
+        "10.0",
+        "40.0",
+        "20.0"
+      ],
+      "answer": 3,
+      "explanation": "M = f_o/f_e = 60/3 = 20.0। / M = 20.0."
+    },
+    {
+      "id": "C12PHY-09-123",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की 4 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=120 cm, f_e=4 cm is:",
+      "options": [
+        "124",
+        "30.0",
+        "15.0",
+        "60.0"
+      ],
+      "answer": 1,
+      "explanation": "M = f_o/f_e = 120/4 = 30.0। / M = 30.0."
+    },
+    {
+      "id": "C12PHY-09-124",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 150 cm तथा नेत्रिका की 5 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=150 cm, f_e=5 cm is:",
+      "options": [
+        "30.0",
+        "15.0",
+        "155",
+        "60.0"
+      ],
+      "answer": 0,
+      "explanation": "M = f_o/f_e = 150/5 = 30.0। / M = 30.0."
+    },
+    {
+      "id": "C12PHY-09-125",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 50 cm तथा नेत्रिका की 2.5 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=50 cm, f_e=2.5 cm is:",
+      "options": [
+        "10.0",
+        "40.0",
+        "52.5",
+        "20.0"
+      ],
+      "answer": 3,
+      "explanation": "M = f_o/f_e = 50/2.5 = 20.0। / M = 20.0."
+    },
+    {
+      "id": "C12PHY-09-126",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 90 cm तथा नेत्रिका की 3 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=90 cm, f_e=3 cm is:",
+      "options": [
+        "60.0",
+        "30.0",
+        "15.0",
+        "93"
+      ],
+      "answer": 1,
+      "explanation": "M = f_o/f_e = 90/3 = 30.0। / M = 30.0."
+    },
+    {
+      "id": "C12PHY-09-127",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 75 cm तथा नेत्रिका की 5 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=75 cm, f_e=5 cm is:",
+      "options": [
+        "30.0",
+        "7.5",
+        "80",
+        "15.0"
+      ],
+      "answer": 3,
+      "explanation": "M = f_o/f_e = 75/5 = 15.0। / M = 15.0."
+    },
+    {
+      "id": "C12PHY-09-128",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 140 cm तथा नेत्रिका की 7 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=140 cm, f_e=7 cm is:",
+      "options": [
+        "147",
+        "10.0",
+        "40.0",
+        "20.0"
+      ],
+      "answer": 3,
+      "explanation": "M = f_o/f_e = 140/7 = 20.0। / M = 20.0."
+    },
+    {
+      "id": "C12PHY-09-129",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 200 cm तथा नेत्रिका की 5 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=200 cm, f_e=5 cm is:",
+      "options": [
+        "80.0",
+        "205",
+        "40.0",
+        "20.0"
+      ],
+      "answer": 2,
+      "explanation": "M = f_o/f_e = 200/5 = 40.0। / M = 40.0."
+    },
+    {
+      "id": "C12PHY-09-130",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 100 cm तथा नेत्रिका की 2 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=100 cm, f_e=2 cm is:",
+      "options": [
+        "102",
+        "100.0",
+        "50.0",
+        "25.0"
+      ],
+      "answer": 2,
+      "explanation": "M = f_o/f_e = 100/2 = 50.0। / M = 50.0."
+    },
+    {
+      "id": "C12PHY-09-131",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 120 cm तथा नेत्रिका की 6 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=120 cm, f_e=6 cm is:",
+      "options": [
+        "40.0",
+        "126",
+        "10.0",
+        "20.0"
+      ],
+      "answer": 3,
+      "explanation": "M = f_o/f_e = 120/6 = 20.0। / M = 20.0."
+    },
+    {
+      "id": "C12PHY-09-132",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 80 cm तथा नेत्रिका की 2 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=80 cm, f_e=2 cm is:",
+      "options": [
+        "20.0",
+        "80.0",
+        "40.0",
+        "82"
+      ],
+      "answer": 2,
+      "explanation": "M = f_o/f_e = 80/2 = 40.0। / M = 40.0."
+    },
+    {
+      "id": "C12PHY-09-133",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 60 cm तथा नेत्रिका की 2 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=60 cm, f_e=2 cm is:",
+      "options": [
+        "15.0",
+        "62",
+        "30.0",
+        "60.0"
+      ],
+      "answer": 2,
+      "explanation": "M = f_o/f_e = 60/2 = 30.0। / M = 30.0."
+    },
+    {
+      "id": "C12PHY-09-134",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 45 cm तथा नेत्रिका की 3 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=45 cm, f_e=3 cm is:",
+      "options": [
+        "7.5",
+        "48",
+        "15.0",
+        "30.0"
+      ],
+      "answer": 2,
+      "explanation": "M = f_o/f_e = 45/3 = 15.0। / M = 15.0."
+    },
+    {
+      "id": "C12PHY-09-135",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 160 cm तथा नेत्रिका की 4 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=160 cm, f_e=4 cm is:",
+      "options": [
+        "80.0",
+        "20.0",
+        "164",
+        "40.0"
+      ],
+      "answer": 3,
+      "explanation": "M = f_o/f_e = 160/4 = 40.0। / M = 40.0."
+    },
+    {
+      "id": "C12PHY-09-136",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 90 cm तथा नेत्रिका की 6 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=90 cm, f_e=6 cm is:",
+      "options": [
+        "15.0",
+        "30.0",
+        "96",
+        "7.5"
+      ],
+      "answer": 0,
+      "explanation": "M = f_o/f_e = 90/6 = 15.0। / M = 15.0."
+    },
+    {
+      "id": "C12PHY-09-137",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 110 cm तथा नेत्रिका की 5 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=110 cm, f_e=5 cm is:",
+      "options": [
+        "22.0",
+        "11.0",
+        "115",
+        "44.0"
+      ],
+      "answer": 0,
+      "explanation": "M = f_o/f_e = 110/5 = 22.0। / M = 22.0."
+    },
+    {
+      "id": "C12PHY-09-138",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 180 cm तथा नेत्रिका की 6 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=180 cm, f_e=6 cm is:",
+      "options": [
+        "30.0",
+        "15.0",
+        "60.0",
+        "186"
+      ],
+      "answer": 0,
+      "explanation": "M = f_o/f_e = 180/6 = 30.0। / M = 30.0."
+    },
+    {
+      "id": "C12PHY-09-139",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 40 cm तथा नेत्रिका की 2 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=40 cm, f_e=2 cm is:",
+      "options": [
+        "10.0",
+        "20.0",
+        "40.0",
+        "42"
+      ],
+      "answer": 1,
+      "explanation": "M = f_o/f_e = 40/2 = 20.0। / M = 20.0."
+    },
+    {
+      "id": "C12PHY-09-140",
+      "q": "खगोलीय दूरदर्शी के अभिदृश्यक की फोकस दूरी 70 cm तथा नेत्रिका की 3.5 cm है। सामान्य समायोजन में आवर्धन क्षमता होगी: / Normal magnifying power of a telescope with f_o=70 cm, f_e=3.5 cm is:",
+      "options": [
+        "73.5",
+        "10.0",
+        "20.0",
+        "40.0"
+      ],
+      "answer": 2,
+      "explanation": "M = f_o/f_e = 70/3.5 = 20.0। / M = 20.0."
+    },
+    {
+      "id": "C12PHY-09-141",
+      "q": "10 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 10 cm is:",
+      "options": [
+        "-5.0 cm",
+        "+5.0 cm",
+        "+20 cm",
+        "-10 cm"
+      ],
+      "answer": 1,
+      "explanation": "f = +R/2 = +5.0 cm। / f = +5.0 cm."
+    },
+    {
+      "id": "C12PHY-09-142",
+      "q": "12 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 12 cm is:",
+      "options": [
+        "-6.0 cm",
+        "+6.0 cm",
+        "-12 cm",
+        "+24 cm"
+      ],
+      "answer": 1,
+      "explanation": "f = +R/2 = +6.0 cm। / f = +6.0 cm."
+    },
+    {
+      "id": "C12PHY-09-143",
+      "q": "16 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 16 cm is:",
+      "options": [
+        "-8.0 cm",
+        "-16 cm",
+        "+8.0 cm",
+        "+32 cm"
+      ],
+      "answer": 2,
+      "explanation": "f = +R/2 = +8.0 cm। / f = +8.0 cm."
+    },
+    {
+      "id": "C12PHY-09-144",
+      "q": "20 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 20 cm is:",
+      "options": [
+        "+40 cm",
+        "-20 cm",
+        "-10.0 cm",
+        "+10.0 cm"
+      ],
+      "answer": 3,
+      "explanation": "f = +R/2 = +10.0 cm। / f = +10.0 cm."
+    },
+    {
+      "id": "C12PHY-09-145",
+      "q": "24 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 24 cm is:",
+      "options": [
+        "-12.0 cm",
+        "+12.0 cm",
+        "-24 cm",
+        "+48 cm"
+      ],
+      "answer": 1,
+      "explanation": "f = +R/2 = +12.0 cm। / f = +12.0 cm."
+    },
+    {
+      "id": "C12PHY-09-146",
+      "q": "28 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 28 cm is:",
+      "options": [
+        "-28 cm",
+        "-14.0 cm",
+        "+56 cm",
+        "+14.0 cm"
+      ],
+      "answer": 3,
+      "explanation": "f = +R/2 = +14.0 cm। / f = +14.0 cm."
+    },
+    {
+      "id": "C12PHY-09-147",
+      "q": "36 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 36 cm is:",
+      "options": [
+        "+18.0 cm",
+        "-36 cm",
+        "-18.0 cm",
+        "+72 cm"
+      ],
+      "answer": 0,
+      "explanation": "f = +R/2 = +18.0 cm। / f = +18.0 cm."
+    },
+    {
+      "id": "C12PHY-09-148",
+      "q": "40 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 40 cm is:",
+      "options": [
+        "-20.0 cm",
+        "+80 cm",
+        "-40 cm",
+        "+20.0 cm"
+      ],
+      "answer": 3,
+      "explanation": "f = +R/2 = +20.0 cm। / f = +20.0 cm."
+    },
+    {
+      "id": "C12PHY-09-149",
+      "q": "44 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 44 cm is:",
+      "options": [
+        "+22.0 cm",
+        "-44 cm",
+        "-22.0 cm",
+        "+88 cm"
+      ],
+      "answer": 0,
+      "explanation": "f = +R/2 = +22.0 cm। / f = +22.0 cm."
+    },
+    {
+      "id": "C12PHY-09-150",
+      "q": "50 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 50 cm is:",
+      "options": [
+        "+100 cm",
+        "-50 cm",
+        "-25.0 cm",
+        "+25.0 cm"
+      ],
+      "answer": 3,
+      "explanation": "f = +R/2 = +25.0 cm। / f = +25.0 cm."
+    },
+    {
+      "id": "C12PHY-09-151",
+      "q": "60 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 60 cm is:",
+      "options": [
+        "-30.0 cm",
+        "+120 cm",
+        "-60 cm",
+        "+30.0 cm"
+      ],
+      "answer": 3,
+      "explanation": "f = +R/2 = +30.0 cm। / f = +30.0 cm."
+    },
+    {
+      "id": "C12PHY-09-152",
+      "q": "80 cm वक्रता त्रिज्या वाले उत्तल दर्पण की फोकस दूरी होगी: / Focal length of a convex mirror of radius of curvature 80 cm is:",
+      "options": [
+        "-80 cm",
+        "+160 cm",
+        "+40.0 cm",
+        "-40.0 cm"
+      ],
+      "answer": 2,
+      "explanation": "f = +R/2 = +40.0 cm। / f = +40.0 cm."
+    }
+  ]
+}

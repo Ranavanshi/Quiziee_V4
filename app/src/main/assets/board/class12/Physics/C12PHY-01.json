@@ -1,0 +1,2167 @@
+{
+  "chapter": 1,
+  "chapterName": "वैद्युत आवेश तथा क्षेत्र / Electric Charges and Fields",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-01-001",
+      "q": "वैद्युत आवेश का SI मात्रक क्या है? / What is the SI unit of electric charge?",
+      "options": [
+        "वोल्ट / Volt",
+        "ओम / Ohm",
+        "एम्पियर / Ampere",
+        "कूलॉम / Coulomb"
+      ],
+      "answer": 3,
+      "explanation": "वैद्युत आवेश का SI मात्रक कूलॉम (C) है, जो 1 एम्पियर-सेकंड के बराबर होता है। / The SI unit of electric charge is the coulomb (C), equal to 1 ampere-second."
+    },
+    {
+      "id": "C12PHY-01-002",
+      "q": "वैद्युत आवेश की विमा (dimensional formula) क्या है? / What is the dimensional formula of electric charge?",
+      "options": [
+        "[A²T]",
+        "[AT⁻¹]",
+        "[MLT⁻¹]",
+        "[AT]"
+      ],
+      "answer": 3,
+      "explanation": "चूंकि q = I × t, अतः आवेश का विमीय सूत्र [AT] है। / Since q = I × t, the dimensional formula of charge is [AT]."
+    },
+    {
+      "id": "C12PHY-01-003",
+      "q": "एक इलेक्ट्रॉन पर आवेश का परिमाण कितना होता है? / What is the magnitude of charge on an electron?",
+      "options": [
+        "9.1 × 10⁻³¹ C",
+        "1.6 × 10⁻¹⁹ C",
+        "1.6 × 10⁻¹⁶ C",
+        "6.63 × 10⁻³⁴ C"
+      ],
+      "answer": 1,
+      "explanation": "एक इलेक्ट्रॉन पर मूल आवेश का परिमाण e = 1.6 × 10⁻¹⁹ C होता है। / The magnitude of elementary charge on an electron is e = 1.6 × 10⁻¹⁹ C."
+    },
+    {
+      "id": "C12PHY-01-004",
+      "q": "1 कूलॉम आवेश में इलेक्ट्रॉनों की संख्या लगभग कितनी होती है? / Approximately how many electrons constitute 1 coulomb of charge?",
+      "options": [
+        "6.02 × 10²³",
+        "1.6 × 10¹⁹",
+        "6.25 × 10¹⁸",
+        "3.0 × 10⁸"
+      ],
+      "answer": 2,
+      "explanation": "q = ne से, n = q/e = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ इलेक्ट्रॉन। / From q = ne, n = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons."
+    },
+    {
+      "id": "C12PHY-01-005",
+      "q": "आवेश का क्वांटमीकरण किस सूत्र द्वारा व्यक्त किया जाता है? / Quantisation of charge is expressed by which formula?",
+      "options": [
+        "q = ±ne",
+        "q = V/C",
+        "q = m/e",
+        "q = It²"
+      ],
+      "answer": 0,
+      "explanation": "किसी पिंड पर कुल आवेश मूल आवेश e का पूर्णांक गुणज होता है, अर्थात् q = ±ne (n = 0, 1, 2, ...)। / Total charge on a body is an integral multiple of elementary charge e, i.e., q = ±ne."
+    },
+    {
+      "id": "C12PHY-01-006",
+      "q": "यदि किसी चालक पर 8 × 10⁻¹⁹ C का ऋणावेश है, तो उस पर अतिरिक्त इलेक्ट्रॉनों की संख्या क्या होगी? / If a conductor has a negative charge of 8 × 10⁻¹⁹ C, how many excess electrons are present on it?",
+      "options": [
+        "4",
+        "8",
+        "10",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "n = q/e = (8 × 10⁻¹⁹) / (1.6 × 10⁻¹⁹) = 5 इलेक्ट्रॉन। / n = q/e = (8 × 10⁻¹⁹) / (1.6 × 10⁻¹⁹) = 5 electrons."
+    },
+    {
+      "id": "C12PHY-01-007",
+      "q": "जब काँच की छड़ को रेशम के कपड़े से रगड़ा जाता है, तो काँच की छड़ पर कौन-सा आवेश आता है? / When a glass rod is rubbed with silk cloth, what charge does the glass rod acquire?",
+      "options": [
+        "धनावेश / Positive charge",
+        "ऋणावेश / Negative charge",
+        "उदासीन रहता है / Remains neutral",
+        "धनात्मक और ऋणात्मक दोनों / Both positive and negative"
+      ],
+      "answer": 0,
+      "explanation": "रेशम से रगड़ने पर काँच की छड़ इलेक्ट्रॉन खो देती है, अतः धनावेशित हो जाती है। / On rubbing with silk, the glass rod loses electrons and becomes positively charged."
+    },
+    {
+      "id": "C12PHY-01-008",
+      "q": "एबोनाइट की छड़ को बिल्ली की खाल या ऊन से रगड़ने पर छड़ क्या होती है? / When an ebonite rod is rubbed with wool or cat's fur, the rod becomes:",
+      "options": [
+        "चुम्बकित / Magnetised",
+        "धनावेशित / Positively charged",
+        "ऋणावेशित / Negatively charged",
+        "अनावेशित / Uncharged"
+      ],
+      "answer": 2,
+      "explanation": "एबोनाइट की छड़ ऊन से इलेक्ट्रॉन ग्रहण कर ऋणावेशित हो जाती है। / The ebonite rod gains electrons from wool and becomes negatively charged."
+    },
+    {
+      "id": "C12PHY-01-009",
+      "q": "किसी वस्तु को ऋणावेशित करने पर उसके द्रव्यमान में क्या परिवर्तन होता है? / What happens to the mass of a body when it is negatively charged?",
+      "options": [
+        "शून्य हो जाता है / Becomes zero",
+        "थोड़ा बढ़ जाता है / Increases slightly",
+        "थोड़ा घट जाता है / Decreases slightly",
+        "अपरिवर्तित रहता है / Remains unchanged"
+      ],
+      "answer": 1,
+      "explanation": "ऋणावेशित होने के लिए वस्तु इलेक्ट्रॉन ग्रहण करती है, इसलिए उसका द्रव्यमान थोड़ा बढ़ जाता है। / To become negatively charged, a body gains electrons, so its mass increases slightly."
+    },
+    {
+      "id": "C12PHY-01-010",
+      "q": "वैद्युत आवेश के संरक्षण नियम के अनुसार विलगित निकाय का कुल आवेश: / According to the law of conservation of charge, the total charge of an isolated system:",
+      "options": [
+        "सदैव नियत रहता है / Always remains constant",
+        "शून्य हो जाता है / Becomes zero",
+        "समय के साथ घटता है / Decreases with time",
+        "समय के साथ बढ़ता है / Increases with time"
+      ],
+      "answer": 0,
+      "explanation": "आवेश को न तो उत्पन्न किया जा सकता है और न ही नष्ट; विलगित निकाय का कुल आवेश सदैव संरक्षित रहता है। / Charge can neither be created nor destroyed; total charge of an isolated system is conserved."
+    },
+    {
+      "id": "C12PHY-01-011",
+      "q": "निम्न में से कौन-सा आवेश किसी पिंड पर संभव नहीं है? / Which of the following charges is NOT possible on a body?",
+      "options": [
+        "8.0 × 10⁻¹⁹ C",
+        "3.2 × 10⁻¹⁹ C",
+        "2.4 × 10⁻¹⁹ C",
+        "4.8 × 10⁻¹⁹ C"
+      ],
+      "answer": 2,
+      "explanation": "2.4 × 10⁻¹⁹ / 1.6 × 10⁻¹⁹ = 1.5, जो पूर्णांक नहीं है। / 2.4 × 10⁻¹⁹ / 1.6 × 10⁻¹⁹ = 1.5, which is not an integer."
+    },
+    {
+      "id": "C12PHY-01-012",
+      "q": "वैद्युत आवेश किस प्रकार की भौतिक राशि है? / Electric charge is which type of physical quantity?",
+      "options": [
+        "प्रदिश राशि / Tensor quantity",
+        "अदिश राशि / Scalar quantity",
+        "सदिश राशि / Vector quantity",
+        "विमाहीन राशि / Dimensionless quantity"
+      ],
+      "answer": 1,
+      "explanation": "आवेश में केवल परिमाण (और चिह्न) होता है, कोई दिशा नहीं; अतः यह अदिश राशि है। / Charge has magnitude (with algebraic sign) and no direction; hence it is a scalar quantity."
+    },
+    {
+      "id": "C12PHY-01-013",
+      "q": "निम्नलिखित में से कौन-सा आवेश का मात्रक नहीं है? / Which of the following is NOT a unit of electric charge?",
+      "options": [
+        "वोल्ट / Volt",
+        "स्थैतकूलॉम / Statcoulomb",
+        "कूलॉम / Coulomb",
+        "फैराडे / Faraday"
+      ],
+      "answer": 0,
+      "explanation": "वोल्ट वैद्युत विभव का मात्रक है, आवेश का नहीं। / Volt is the unit of electric potential, not charge."
+    },
+    {
+      "id": "C12PHY-01-014",
+      "q": "1 स्थैतकूलॉम (statC) लगभग कितने कूलॉम के बराबर होता है? / 1 statcoulomb (statC) is approximately equal to how many coulombs?",
+      "options": [
+        "3 × 10⁹ C",
+        "1.6 × 10⁻¹⁹ C",
+        "9 × 10⁹ C",
+        "3.33 × 10⁻¹⁰ C"
+      ],
+      "answer": 3,
+      "explanation": "1 C = 3 × 10⁹ statC, अतः 1 statC ≈ 3.33 × 10⁻¹⁰ C। / 1 C = 3 × 10⁹ statC, so 1 statC ≈ 3.33 × 10⁻¹⁰ C."
+    },
+    {
+      "id": "C12PHY-01-015",
+      "q": "वैद्युत आवेश की योज्यता (additivity) का क्या अर्थ है? / What is meant by additivity of electric charge?",
+      "options": [
+        "कुल आवेश सभी आवेशों का बीजगणितीय योग है / Total charge is the algebraic sum of individual charges",
+        "आवेश सदिश योग का पालन करता है / Charges obey vector addition",
+        "कुल आवेश आवेशों का गुणनफल है / Total charge is the product of charges",
+        "आवेश केवल धनात्मक होते हैं / Charges are only positive"
+      ],
+      "answer": 0,
+      "explanation": "निकाय का कुल आवेश उसके सभी व्यक्तिगत आवेशों के चिह्न सहित बीजगणितीय योग के बराबर होता है। / Total charge of a system is the algebraic sum of all individual charges with their signs."
+    },
+    {
+      "id": "C12PHY-01-016",
+      "q": "आवेश का निश्चरता (invariance) गुण बताता है कि आवेश का मान: / The invariance property of charge states that the magnitude of charge:",
+      "options": [
+        "केवल विराम में स्थिर रहता है / Is constant only at rest",
+        "चाल के साथ घटता है / Decreases with speed",
+        "चाल के साथ बढ़ता है / Increases with speed",
+        "चाल पर निर्भर नहीं करता / Does not depend on speed"
+      ],
+      "answer": 3,
+      "explanation": "सापेक्षिकता में द्रव्यमान वेग पर निर्भर करता है, परंतु वैद्युत आवेश वेग से स्वतंत्र रहता है। / In relativity mass depends on velocity, whereas electric charge is independent of speed."
+    },
+    {
+      "id": "C12PHY-01-017",
+      "q": "दो वस्तुओं के बीच आवेशन की किस विधि में वास्तविक संपर्क आवश्यक नहीं है? / In which method of charging is physical contact between two bodies NOT required?",
+      "options": [
+        "चालन द्वारा आवेशन / Charging by conduction",
+        "प्रेरण द्वारा आवेशन / Charging by induction",
+        "घर्षण द्वारा आवेशन / Charging by friction",
+        "स्पर्श द्वारा आवेशन / Charging by touch"
+      ],
+      "answer": 1,
+      "explanation": "प्रेरण द्वारा आवेशन में आवेशित पिंड को बिना स्पर्श कराए दूसरे चालक पर विपरीत आवेश प्रेरित किया जाता है। / In charging by induction, an opposite charge is induced without physical contact."
+    },
+    {
+      "id": "C12PHY-01-018",
+      "q": "स्वर्ण-पत्र विद्युतदर्शी (Gold-leaf electroscope) का उपयोग किस लिए किया जाता है? / What is a gold-leaf electroscope used for?",
+      "options": [
+        "विद्युत धारा मापने के लिए / To measure electric current",
+        "आवेश की उपस्थिति संसूचित करने के लिए / To detect the presence of electric charge",
+        "प्रतिरोध मापने के लिए / To measure resistance",
+        "विभवान्तर मापने के लिए / To measure potential difference"
+      ],
+      "answer": 1,
+      "explanation": "स्वर्ण-पत्र विद्युतदर्शी किसी वस्तु पर आवेश की उपस्थिति और प्रकृति का पता लगाने के लिए प्रयुक्त होता है। / A gold-leaf electroscope detects the presence and nature of charge on a body."
+    },
+    {
+      "id": "C12PHY-01-019",
+      "q": "निम्न में से कौन-सा पदार्थ सबसे अच्छा विद्युत चालक है? / Which of the following materials is the best conductor of electricity?",
+      "options": [
+        "प्लास्टिक / Plastic",
+        "काँच / Glass",
+        "रबर / Rubber",
+        "चाँदी / Silver"
+      ],
+      "answer": 3,
+      "explanation": "चाँदी में मुक्त इलेक्ट्रॉनों की संख्या बहुत अधिक होती है और प्रतिरोधकता न्यूनतम होती है। / Silver has a very high free-electron density and minimal resistivity."
+    },
+    {
+      "id": "C12PHY-01-020",
+      "q": "निम्न में से कौन-सा विद्युत रोधी (insulator) का उदाहरण है? / Which of the following is an example of an electrical insulator?",
+      "options": [
+        "एल्युमीनियम / Aluminium",
+        "लोहा / Iron",
+        "ताँबा / Copper",
+        "एबोनाइट / Ebonite"
+      ],
+      "answer": 3,
+      "explanation": "एबोनाइट में मुक्त इलेक्ट्रॉन नहीं के बराबर होते हैं, अतः यह विद्युत रोधी है। / Ebonite has negligible free electrons, making it an insulator."
+    },
+    {
+      "id": "C12PHY-01-021",
+      "q": "अर्धसूत्री आवेश e/3 और 2e/3 वाले कण क्या कहलाते हैं? / Particles having fractional charges ±e/3 and ±2e/3 are called:",
+      "options": [
+        "न्यूट्रिनो / Neutrinos",
+        "पॉजिट्रॉन / Positrons",
+        "क्वार्क / Quarks",
+        "फोटॉन / Photons"
+      ],
+      "answer": 2,
+      "explanation": "प्रोटॉन और न्यूट्रॉन क्वार्क से बने होते हैं, परंतु स्वतंत्र अवस्था में क्वार्क नहीं पाए जाते। / Protons and neutrons are made of quarks, though free quarks are not observed in nature."
+    },
+    {
+      "id": "C12PHY-01-022",
+      "q": "एक धातु के गोले को +q आवेश देने पर उसका द्रव्यमान: / On giving a charge +q to a metal sphere, its mass:",
+      "options": [
+        "बढ़ जाता है / Increases",
+        "कम हो जाता है / Decreases",
+        "दोगुना हो जाता है / Doubles",
+        "वही रहता है / Remains same"
+      ],
+      "answer": 1,
+      "explanation": "धनावेश देने पर कुछ इलेक्ट्रॉन बाहर निकल जाते हैं, जिससे द्रव्यमान थोड़ा घट जाता है। / Removing electrons to impart positive charge slightly reduces its mass."
+    },
+    {
+      "id": "C12PHY-01-023",
+      "q": "भूसम्पर्कण (Earthing/Grounding) प्रक्रिया में अतिरिक्त आवेश कहाँ चला जाता है? / In earthing (grounding), where does the excess charge flow?",
+      "options": [
+        "वायु में / Into the air",
+        "कुचालक स्टैंड में / Into the insulating stand",
+        "विद्युतदर्शी में / Into the electroscope",
+        "पृथ्वी में / Into the Earth"
+      ],
+      "answer": 3,
+      "explanation": "पृथ्वी एक विशाल चालक भंडार है, जो अतिरिक्त आवेश को आसानी से ग्रहण या प्रदान कर सकती है। / The Earth acts as a huge conducting reservoir that shares excess charge."
+    },
+    {
+      "id": "C12PHY-01-024",
+      "q": "जब एक धनावेशित वस्तु को एक उदासीन चालक गोले के पास लाया जाता है, तो गोले के निकटवर्ती सिरे पर कौन-सा आवेश प्रेरित होता है? / When a positively charged body is brought near a neutral conducting sphere, what charge is induced on the nearer end?",
+      "options": [
+        "ऋणावेश / Negative charge",
+        "धनावेश / Positive charge",
+        "कोई आवेश नहीं / No charge",
+        "दोनों बराबर धनावेश / Equal positive charge"
+      ],
+      "answer": 0,
+      "explanation": "विपरीत आवेश आकर्षण के कारण निकटवर्ती सिरे पर ऋणावेश प्रेरित होता है। / Due to attraction of unlike charges, negative charge is induced on the nearer end."
+    },
+    {
+      "id": "C12PHY-01-025",
+      "q": "आवेश घनत्व के कितने प्रकार सतत आवेश वितरण में होते हैं? / How many types of charge density are used in continuous charge distribution?",
+      "options": [
+        "तीन / Three",
+        "चार / Four",
+        "एक / One",
+        "दो / Two"
+      ],
+      "answer": 0,
+      "explanation": "तीन प्रकार होते हैं: रैखिक (λ), पृष्ठीय (σ) और आयतन (ρ) आवेश घनत्व। / There are three types: linear (λ), surface (σ), and volume (ρ) charge density."
+    },
+    {
+      "id": "C12PHY-01-026",
+      "q": "निर्वात् की वैद्युतशीलता (ε₀) का मान SI मात्रक में क्या है? / What is the value of permittivity of free space (ε₀) in SI units?",
+      "options": [
+        "9 × 10⁹ C²N⁻¹m⁻²",
+        "8.854 × 10⁻¹² Nm²C⁻²",
+        "1.6 × 10⁻¹⁹ C²N⁻¹m⁻²",
+        "8.854 × 10⁻¹² C²N⁻¹m⁻²"
+      ],
+      "answer": 3,
+      "explanation": "निर्वात् की वैद्युतशीलता ε₀ = 8.854 × 10⁻¹² C²N⁻¹m⁻² (या F/m) होती है। / Permittivity of free space is ε₀ = 8.854 × 10⁻¹² C²N⁻¹m⁻² (or F/m)."
+    },
+    {
+      "id": "C12PHY-01-027",
+      "q": "ε₀ का मात्रक निम्न में से क्या है? / Which of the following is the unit of ε₀?",
+      "options": [
+        "V m",
+        "N m² C⁻²",
+        "N C⁻¹",
+        "C² N⁻¹ m⁻²"
+      ],
+      "answer": 3,
+      "explanation": "कूलॉम नियम F = q₁q₂/(4πε₀r²) से ε₀ का मात्रक C²N⁻¹m⁻² प्राप्त होता है। / From F = q₁q₂/(4πε₀r²), the unit of ε₀ is C²N⁻¹m⁻²."
+    },
+    {
+      "id": "C12PHY-01-028",
+      "q": "ε₀ का विमीय सूत्र क्या है? / What is the dimensional formula of ε₀?",
+      "options": [
+        "[M⁻¹ L⁻³ T⁴ A²]",
+        "[M L³ T⁻⁴ A⁻²]",
+        "[M L⁻³ T⁴ A²]",
+        "[M⁻¹ L³ T⁴ A²]"
+      ],
+      "answer": 0,
+      "explanation": "[ε₀] = [AT]² / ([MLT⁻²][L²]) = [M⁻¹L⁻³T⁴A²]। / [ε₀] = [AT]² / ([MLT⁻²][L²]) = [M⁻¹L⁻³T⁴A²]."
+    },
+    {
+      "id": "C12PHY-01-029",
+      "q": "कूलॉम के नियम के अनुसार दो बिंदु आवेशों के बीच बल किसके व्युत्क्रमानुपाती होता है? / According to Coulomb's law, the force between two point charges is inversely proportional to:",
+      "options": [
+        "उनके बीच की दूरी के वर्ग के / Square of the distance between them",
+        "दूरी के घन के / Cube of the distance",
+        "उनके बीच की दूरी के / Distance between them",
+        "दूरी के वर्गमूल के / Square root of the distance"
+      ],
+      "answer": 0,
+      "explanation": "F ∝ 1/r², इसे व्युत्क्रम वर्ग नियम भी कहते हैं। / F ∝ 1/r², known as the inverse-square law."
+    },
+    {
+      "id": "C12PHY-01-030",
+      "q": "निर्वात् में 1/(4πε₀) का संख्यात्मक मान क्या होता है? / What is the numerical value of 1/(4πε₀) in vacuum?",
+      "options": [
+        "9 × 10⁹ N m² C⁻²",
+        "9 × 10⁻⁹ N m² C⁻²",
+        "4π × 10⁻⁷ N m² C⁻²",
+        "8.85 × 10⁻¹² N m² C⁻²"
+      ],
+      "answer": 0,
+      "explanation": "k = 1/(4πε₀) ≈ 9 × 10⁹ N m² C⁻²। / k = 1/(4πε₀) ≈ 9 × 10⁹ N m² C⁻²."
+    },
+    {
+      "id": "C12PHY-01-031",
+      "q": "यदि दो बिंदु आवेशों के बीच की दूरी आधी कर दी जाए, तो उनके बीच वैद्युत बल कितना हो जाएगा? / If the distance between two point charges is halved, the electric force between them becomes:",
+      "options": [
+        "चार गुना / Four times",
+        "आधा / Half",
+        "एक-चौथाई / One-fourth",
+        "दोगुना / Two times"
+      ],
+      "answer": 0,
+      "explanation": "F ∝ 1/r²; दूरी r/2 होने पर F' = F / (1/2)² = 4F। / F ∝ 1/r²; when r becomes r/2, F' = 4F."
+    },
+    {
+      "id": "C12PHY-01-032",
+      "q": "यदि दो आवेशों के प्रत्येक का मान दोगुना कर दिया जाए और दूरी भी दोगुनी कर दी जाए, तो बल: / If each charge is doubled and the distance between them is also doubled, the force:",
+      "options": [
+        "आधा होगा / Becomes half",
+        "अपरिवर्तित रहेगा / Remains unchanged",
+        "चार गुना होगा / Becomes four times",
+        "दोगुना होगा / Doubles"
+      ],
+      "answer": 1,
+      "explanation": "F' = k(2q₁)(2q₂)/(2r)² = 4/4 F = F। / F' = k(2q₁)(2q₂)/(2r)² = F."
+    },
+    {
+      "id": "C12PHY-01-033",
+      "q": "किसी माध्यम का परावैद्युतांक (K या εᵣ) क्या होता है? / What is the dielectric constant (K or εᵣ) of a medium?",
+      "options": [
+        "ε / ε₀",
+        "ε₀ / ε",
+        "ε × ε₀",
+        "ε - ε₀"
+      ],
+      "answer": 0,
+      "explanation": "आपेक्षिक वैद्युतशीलता (परावैद्युतांक) K = εᵣ = ε / ε₀ एक विमाहीन राशि है। / Relative permittivity K = εᵣ = ε / ε₀ is a dimensionless quantity."
+    },
+    {
+      "id": "C12PHY-01-034",
+      "q": "धातु (चालक) का परावैद्युतांक K कितना होता है? / What is the dielectric constant K of a metal (conductor)?",
+      "options": [
+        "0",
+        "80",
+        "अनंत (∞) / Infinity (∞)",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "धातुओं के लिए वैद्युत बल की परिरक्षण क्षमता अनंत मानी जाती है, अतः K = ∞। / For metals, the dielectric constant is taken as infinity (∞)."
+    },
+    {
+      "id": "C12PHY-01-035",
+      "q": "निर्वात् के लिए परावैद्युतांक K का मान कितना होता है? / What is the value of dielectric constant K for vacuum?",
+      "options": [
+        "8.85 × 10⁻¹²",
+        "∞",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "निर्वात् के लिए ε = ε₀, अतः K = 1। / For vacuum, ε = ε₀, so K = 1."
+    },
+    {
+      "id": "C12PHY-01-036",
+      "q": "दो आवेशों को वायु की अपेक्षा जल (K = 80) में रखने पर उनके बीच बल: / When two charges are placed in water (K = 80) instead of air, the force between them:",
+      "options": [
+        "80 गुना घट जाता है / Decreases 80 times",
+        "शून्य हो जाता है / Becomes zero",
+        "80 गुना बढ़ जाता है / Increases 80 times",
+        "अपरिवर्तित रहता है / Remains unchanged"
+      ],
+      "answer": 0,
+      "explanation": "F_medium = F_air / K = F_air / 80। / F_medium = F_air / K = F_air / 80."
+    },
+    {
+      "id": "C12PHY-01-037",
+      "q": "निम्नलिखित में से कौन-सा बल केंद्रीय बल (central force) और संरक्षी बल (conservative force) दोनों है? / Which of the following forces is both central and conservative?",
+      "options": [
+        "स्थिरवैद्युत बल / Electrostatic force",
+        "चुम्बकीय बल / Magnetic force",
+        "श्यान बल / Viscous force",
+        "घर्षण बल / Frictional force"
+      ],
+      "answer": 0,
+      "explanation": "कूलॉम बल दोनों आवेशों को मिलाने वाली रेखा के अनुदिश कार्य करता है और संरक्षी है। / Coulomb force acts along the line joining the charges and is conservative."
+    },
+    {
+      "id": "C12PHY-01-038",
+      "q": "अध्यारोपण के सिद्धांत (Principle of Superposition) के अनुसार किसी आवेश पर कुल बल: / According to the principle of superposition, the net force on a charge is:",
+      "options": [
+        "सभी व्यक्तिगत बलों का अदिश योग / Scalar sum of all individual forces",
+        "सभी व्यक्तिगत बलों का सदिश योग / Vector sum of all individual forces",
+        "केवल निकटतम आवेश के कारण बल / Force due to nearest charge only",
+        "सभी बलों का औसत / Average of all forces"
+      ],
+      "answer": 1,
+      "explanation": "अन्य आवेशों की उपस्थिति दो आवेशों के बीच बल को प्रभावित नहीं करती; कुल बल सदिश योग होता है। / Force between two charges is unaffected by others; net force is the vector sum."
+    },
+    {
+      "id": "C12PHY-01-039",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन और प्रोटॉन के बीच स्थिरवैद्युत बल और गुरुत्वाकर्षण बल का अनुपात लगभग कितना होता है? / In a hydrogen atom, what is the approximate ratio of electrostatic force to gravitational force between electron and proton?",
+      "options": [
+        "2.3 × 10³⁹",
+        "10¹⁰",
+        "10⁻³⁹",
+        "10²⁰"
+      ],
+      "answer": 0,
+      "explanation": "Fₑ / F_g ≈ 2.27 × 10³⁹; वैद्युत बल गुरुत्वाकर्षण बल से अत्यंत प्रबल है। / Fₑ / F_g ≈ 2.27 × 10³⁹; electric force is immensely stronger than gravity."
+    },
+    {
+      "id": "C12PHY-01-040",
+      "q": "कूलॉम नियम किस स्थिति में सबसे अधिक सटीक लागू होता है? / Under which condition is Coulomb's law strictly applicable?",
+      "options": [
+        "केवल आवेशित प्लेटों के लिए / Only for charged plates",
+        "स्थिर बिंदु आवेशों के लिए / For stationary point charges",
+        "केवल गतिमान बड़े गोलों के लिए / Only for moving large spheres",
+        "केवल नाभिकीय दूरियों (< 10⁻¹⁵ m) के लिए / Only for nuclear distances (< 10⁻¹⁵ m)"
+      ],
+      "answer": 1,
+      "explanation": "कूलॉम का नियम स्थिर बिंदु आवेशों के बीच बल को सटीक रूप से व्यक्त करता है। / Coulomb's law accurately describes the force between stationary point charges."
+    },
+    {
+      "id": "C12PHY-01-041",
+      "q": "निर्वात् में 0.3 m दूरी पर स्थित 2 μC और 3 μC के दो बिंदु आवेशों के बीच बल का परिमाण क्या होगा? / What is the magnitude of force between two point charges of 2 μC and 3 μC placed 0.3 m apart in vacuum?",
+      "options": [
+        "6.0 N",
+        "0.6 N",
+        "0.06 N",
+        "1.2 N"
+      ],
+      "answer": 1,
+      "explanation": "F = kq₁q₂/r² = (9×10⁹ × 2×10⁻⁶ × 3×10⁻⁶)/(0.3)² = 0.054/0.09 = 0.6 N। / F = (9×10⁹ × 2×10⁻⁶ × 3×10⁻⁶)/(0.09) = 0.6 N."
+    },
+    {
+      "id": "C12PHY-01-042",
+      "q": "निर्वात् में 1 m दूरी पर रखे दो 1 C आवेशों के बीच प्रतिकर्षण बल कितना होता है? / What is the repulsive force between two 1 C charges placed 1 m apart in vacuum?",
+      "options": [
+        "8.85 × 10⁻¹² N",
+        "9 × 10⁹ N",
+        "1 N",
+        "9 × 10⁻⁹ N"
+      ],
+      "answer": 1,
+      "explanation": "F = 9×10⁹ × (1×1)/1² = 9 × 10⁹ N। / F = 9×10⁹ × (1×1)/1² = 9 × 10⁹ N."
+    },
+    {
+      "id": "C12PHY-01-043",
+      "q": "दो समान आवेश q दूरी r पर रखकर एक-दूसरे पर F बल लगाते हैं। यदि उनके बीच K = 4 वाला माध्यम भर दिया जाए, तो दूरी r/2 करने पर नया बल क्या होगा? / Two equal charges at distance r exert force F. If a medium of K = 4 is inserted and distance is made r/2, the new force is:",
+      "options": [
+        "4F",
+        "16F",
+        "F",
+        "F/4"
+      ],
+      "answer": 2,
+      "explanation": "F' = F / [K × (1/2)²] = F / [4 × 1/4] = F। / F' = F / [K × (1/2)²] = F / [4 × 1/4] = F."
+    },
+    {
+      "id": "C12PHY-01-044",
+      "q": "दो बिंदु आवेश +10 μC और -10 μC एक-दूसरे से 2 cm दूर हैं। उनके बीच कार्यरत बल की प्रकृति कैसी होगी? / Two point charges +10 μC and -10 μC are 2 cm apart. What is the nature of force between them?",
+      "options": [
+        "आकर्षण / Attractive",
+        "प्रतिकर्षण / Repulsive",
+        "शून्य / Zero",
+        "गुरुत्वाकर्षण केवल / Gravitational only"
+      ],
+      "answer": 0,
+      "explanation": "विपरीत प्रकृति के आवेश सदैव एक-दूसरे को आकर्षित करते हैं। / Unlike charges always attract each other."
+    },
+    {
+      "id": "C12PHY-01-045",
+      "q": "वायु में स्थित दो आवेशों के बीच बल 80 N है। जब उन्हें K = 4 वाले परावैद्युत माध्यम में उतनी ही दूरी पर रखा जाता है, तो बल होगा: / The force between two charges in air is 80 N. When placed at the same distance in a dielectric of K = 4, the force becomes:",
+      "options": [
+        "20 N",
+        "80 N",
+        "40 N",
+        "320 N"
+      ],
+      "answer": 0,
+      "explanation": "F_m = F_air / K = 80 / 4 = 20 N। / F_m = F_air / K = 80 / 4 = 20 N."
+    },
+    {
+      "id": "C12PHY-01-046",
+      "q": "एक वर्ग के चारों कोनों पर समान आवेश +q रखे गए हैं। वर्ग के केंद्र पर रखे आवेश +Q पर परिणामी बल क्या होगा? / Equal charges +q are placed at the four corners of a square. What is the net force on a charge +Q placed at the centre?",
+      "options": [
+        "शून्य / Zero",
+        "2kqQ/a²",
+        "4kqQ/a²",
+        "kqQ/a²"
+      ],
+      "answer": 0,
+      "explanation": "सममिति के कारण विपरीत कोनों से लगने वाले बल एक-दूसरे को निरस्त कर देते हैं। / By symmetry, forces due to diagonally opposite charges cancel out."
+    },
+    {
+      "id": "C12PHY-01-047",
+      "q": "एक समबाहु त्रिभुज के दो कोनों पर +q और +q आवेश हैं और तीसरे कोने पर भी +q है। त्रिभुज के केंद्रक (centroid) पर रखे +Q आवेश पर कुल बल होगा: / Equal charges +q are placed at the three vertices of an equilateral triangle. The net force on +Q at the centroid is:",
+      "options": [
+        "शून्य / Zero",
+        "3kqQ/r²",
+        "kqQ/r²",
+        "√3 kqQ/r²"
+      ],
+      "answer": 0,
+      "explanation": "तीनों बल समान परिमाण के हैं और 120° के कोण पर हैं, अतः उनका सदिश योग शून्य है। / The three equal forces are at 120° to each other, so their vector sum is zero."
+    },
+    {
+      "id": "C12PHY-01-048",
+      "q": "यदि दो आवेशों q₁ और q₂ के लिए q₁q₂ > 0 हो, तो उनके बीच बल होगा: / If for two charges q₁ and q₂, q₁q₂ > 0, the force between them is:",
+      "options": [
+        "आकर्षण बल / Attractive force",
+        "लंबवत् बल / Perpendicular force",
+        "प्रतिकर्षण बल / Repulsive force",
+        "शून्य / Zero"
+      ],
+      "answer": 2,
+      "explanation": "q₁q₂ > 0 का अर्थ है कि दोनों आवेश समान चिह्न के हैं, अतः वे प्रतिकर्षित करेंगे। / q₁q₂ > 0 means both charges have the same sign, so they repel."
+    },
+    {
+      "id": "C12PHY-01-049",
+      "q": "यदि दो आवेशों q₁ और q₂ के लिए q₁q₂ < 0 हो, तो उनके बीच बल होगा: / If for two charges q₁ and q₂, q₁q₂ < 0, the force between them is:",
+      "options": [
+        "शून्य / Zero",
+        "प्रतिकर्षण बल / Repulsive force",
+        "नियत बल / Constant force",
+        "आकर्षण बल / Attractive force"
+      ],
+      "answer": 3,
+      "explanation": "q₁q₂ < 0 का अर्थ है विपरीत चिह्न के आवेश, इसलिए आकर्षण बल लगेगा। / q₁q₂ < 0 implies opposite signs, so the force is attractive."
+    },
+    {
+      "id": "C12PHY-01-050",
+      "q": "1 μC तथा 4 μC के दो आवेश 10 cm की दूरी पर रखे हैं। उनके बीच लगने वाले बलों का अनुपात F₁₂ : F₂₁ क्या होगा? / Two charges of 1 μC and 4 μC are 10 cm apart. The ratio of forces F₁₂ : F₂₁ acting on them is:",
+      "options": [
+        "1 : 4",
+        "4 : 1",
+        "1 : 1",
+        "1 : 16"
+      ],
+      "answer": 2,
+      "explanation": "न्यूटन के तृतीय नियम के अनुसार दोनों आवेश एक-दूसरे पर समान और विपरीत बल लगाते हैं। / By Newton's third law, both exert equal and opposite forces on each other."
+    },
+    {
+      "id": "C12PHY-01-051",
+      "q": "दो एकसमान धातु गोलों पर क्रमशः +10 μC और -4 μC आवेश हैं। उन्हें स्पर्श कराकर अलग करने पर प्रत्येक पर आवेश होगा: / Two identical metal spheres have charges +10 μC and -4 μC. After touching and separating them, the charge on each will be:",
+      "options": [
+        "+7 μC",
+        "+6 μC",
+        "+3 μC",
+        "-3 μC"
+      ],
+      "answer": 2,
+      "explanation": "कुल आवेश = 10 + (-4) = +6 μC; सममित गोलों पर आधा-आधा बंटेगा = +3 μC प्रत्येक। / Total charge = 10 - 4 = +6 μC, shared equally as +3 μC each."
+    },
+    {
+      "id": "C12PHY-01-052",
+      "q": "कूलॉम बल का सदिश रूप है: / The vector form of Coulomb's law is:",
+      "options": [
+        "F⃗ = (1/4πε₀) (q₁q₂/r³) r̂",
+        "F⃗ = (4πε₀) (q₁q₂/r²) r̂",
+        "F⃗ = (1/4πε₀) (q₁q₂/r) r̂",
+        "F⃗ = (1/4πε₀) (q₁q₂/r²) r̂"
+      ],
+      "answer": 3,
+      "explanation": "एकांक सदिश r̂ = r⃗/r के साथ सही सदिश रूप F⃗ = (1/4πε₀)(q₁q₂/r²)r̂ होता है। / With unit vector r̂ = r⃗/r, Coulomb's law is F⃗ = (1/4πε₀)(q₁q₂/r²)r̂."
+    },
+    {
+      "id": "C12PHY-01-053",
+      "q": "वैद्युत क्षेत्र की तीव्रता (E) का SI मात्रक क्या है? / What is the SI unit of electric field intensity (E)?",
+      "options": [
+        "N C⁻¹ या V m⁻¹ / N C⁻¹ or V m⁻¹",
+        "N m C⁻¹",
+        "J C⁻¹",
+        "C N⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "E = F/q से N/C और E = -dV/dr से V/m दोनों वैद्युत क्षेत्र के SI मात्रक हैं। / Both N C⁻¹ (from F/q) and V m⁻¹ (from -dV/dr) are SI units of electric field."
+    },
+    {
+      "id": "C12PHY-01-054",
+      "q": "वैद्युत क्षेत्र की तीव्रता का विमीय सूत्र है: / The dimensional formula of electric field intensity is:",
+      "options": [
+        "[M L² T⁻³ A⁻¹]",
+        "[M L T⁻² A⁻¹]",
+        "[M L T⁻³ A⁻¹]",
+        "[M⁻¹ L T³ A]"
+      ],
+      "answer": 2,
+      "explanation": "[E] = [F]/[q] = [MLT⁻²]/[AT] = [MLT⁻³A⁻¹]। / [E] = [F]/[q] = [MLT⁻²]/[AT] = [MLT⁻³A⁻¹]."
+    },
+    {
+      "id": "C12PHY-01-055",
+      "q": "वैद्युत क्षेत्र की तीव्रता कैसी राशि है? / Electric field intensity is what type of quantity?",
+      "options": [
+        "अचर राशि / Constant quantity",
+        "सदिश राशि / Vector quantity",
+        "अदिश राशि / Scalar quantity",
+        "विमाहीन राशि / Dimensionless quantity"
+      ],
+      "answer": 1,
+      "explanation": "वैद्युत क्षेत्र की तीव्रता में परिमाण और दिशा दोनों होते हैं; यह सदिश राशि है। / Electric field intensity has both magnitude and direction; it is a vector."
+    },
+    {
+      "id": "C12PHY-01-056",
+      "q": "बिंदु आवेश q से r दूरी पर वैद्युत क्षेत्र की तीव्रता का सूत्र है: / The formula for electric field intensity at distance r from a point charge q is:",
+      "options": [
+        "E = q / (4πε₀r²)",
+        "E = q / (4πε₀r³)",
+        "E = 4πε₀ q / r²",
+        "E = q / (4πε₀r)"
+      ],
+      "answer": 0,
+      "explanation": "एक बिंदु आवेश के कारण वैद्युत क्षेत्र दूरी के वर्ग के व्युत्क्रमानुपाती होता है। / Electric field due to a point charge varies inversely as the square of distance."
+    },
+    {
+      "id": "C12PHY-01-057",
+      "q": "एकसमान वैद्युत क्षेत्र E में रखे आवेश q पर लगने वाला बल होता है: / The force on a charge q placed in a uniform electric field E is:",
+      "options": [
+        "F⃗ = q²E⃗",
+        "F⃗ = q/E⃗",
+        "F⃗ = qE⃗",
+        "F⃗ = E⃗/q"
+      ],
+      "answer": 2,
+      "explanation": "परिभाषा के अनुसार E⃗ = F⃗/q, अतः F⃗ = qE⃗। / By definition E⃗ = F⃗/q, so F⃗ = qE⃗."
+    },
+    {
+      "id": "C12PHY-01-058",
+      "q": "एक इलेक्ट्रॉन एकसमान वैद्युत क्षेत्र में रखा गया है। उस पर लगने वाले बल की दिशा होगी: / An electron is placed in a uniform electric field. The direction of force on it is:",
+      "options": [
+        "वैद्युत क्षेत्र के विपरीत / Opposite to the electric field",
+        "शून्य बल / Zero force",
+        "वैद्युत क्षेत्र के लंबवत् / Perpendicular to the electric field",
+        "वैद्युत क्षेत्र की दिशा में / Along the electric field"
+      ],
+      "answer": 0,
+      "explanation": "इलेक्ट्रॉन ऋणावेशित है (q = -e), अतः बल F⃗ = -eE⃗ क्षेत्र के विपरीत दिशा में होगा। / Electron is negatively charged, so F⃗ = -eE⃗ acts opposite to E⃗."
+    },
+    {
+      "id": "C12PHY-01-059",
+      "q": "वैद्युत बल रेखाएँ (Electric field lines) कभी एक-दूसरे को नहीं काटतीं क्योंकि: / Electric field lines never intersect each other because:",
+      "options": [
+        "वे बंद लूप बनाती हैं / They form closed loops",
+        "कटान बिंदु पर वैद्युत क्षेत्र की दो दिशाएँ संभव नहीं / Two directions of electric field at one point are impossible",
+        "वे समानांतर होती हैं / They are always parallel",
+        "वे अदिश होती हैं / They are scalar"
+      ],
+      "answer": 1,
+      "explanation": "किसी भी बिंदु पर वैद्युत क्षेत्र की केवल एक ही अद्वितीय दिशा होती है। / At any point, the electric field has only one unique direction."
+    },
+    {
+      "id": "C12PHY-01-060",
+      "q": "स्थिरवैद्युत क्षेत्र रेखाएँ निम्न में से क्या नहीं बनातीं? / Electrostatic field lines do NOT form:",
+      "options": [
+        "वक्र रेखाएँ / Curved lines",
+        "सीधी रेखाएँ / Straight lines",
+        "अपसारी रेखाएँ / Diverging lines",
+        "बंद लूप / Closed loops"
+      ],
+      "answer": 3,
+      "explanation": "स्थिरवैद्युत क्षेत्र रेखाएँ धनावेश से प्रारंभ होकर ऋणावेश पर समाप्त होती हैं, बंद लूप नहीं बनातीं। / Electrostatic field lines start on positive charges and end on negative charges; they never form closed loops."
+    },
+    {
+      "id": "C12PHY-01-061",
+      "q": "विलगित धनावेश के कारण वैद्युत क्षेत्र रेखाएँ होती हैं: / Electric field lines due to an isolated positive charge are:",
+      "options": [
+        "त्रिज्यीय बाहर की ओर / Radially outward",
+        "त्रिज्यीय अंदर की ओर / Radially inward",
+        "वृत्ताकार / Circular",
+        "समानांतर / Parallel"
+      ],
+      "answer": 0,
+      "explanation": "धनावेश से वैद्युत क्षेत्र रेखाएँ बाहर की ओर निकलती हैं। / Electric field lines emerge radially outward from a positive charge."
+    },
+    {
+      "id": "C12PHY-01-062",
+      "q": "विलगित ऋणावेश के कारण वैद्युत क्षेत्र रेखाएँ होती हैं: / Electric field lines due to an isolated negative charge are:",
+      "options": [
+        "वृत्ताकार / Circular",
+        "अतिपरवलयिक / Hyperbolic",
+        "त्रिज्यीय अंदर की ओर / Radially inward",
+        "त्रिज्यीय बाहर की ओर / Radially outward"
+      ],
+      "answer": 2,
+      "explanation": "ऋणावेश पर वैद्युत क्षेत्र रेखाएँ त्रिज्यीय रूप से अंदर की ओर समाप्त होती हैं। / Electric field lines converge radially inward onto a negative charge."
+    },
+    {
+      "id": "C12PHY-01-063",
+      "q": "एक चालक के अंदर स्थिरवैद्युत क्षेत्र की तीव्रता कितनी होती है? / What is the electrostatic field intensity inside a conductor?",
+      "options": [
+        "σ/ε₀",
+        "अनंत / Infinite",
+        "q/(4πε₀r²)",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "स्थिरवैद्युत संतुलन में किसी चालक के भीतर मुक्त आवेशों पर नेट बल शून्य होता है, अतः E = 0। / In electrostatic equilibrium, E = 0 everywhere inside a conductor."
+    },
+    {
+      "id": "C12PHY-01-064",
+      "q": "स्थिरवैद्युत क्षेत्र रेखाएँ किसी चालक के पृष्ठ से किस कोण पर निकलती या प्रवेश करती हैं? / At what angle do electrostatic field lines meet the surface of a conductor?",
+      "options": [
+        "180°",
+        "90° (लंबवत्) / 90° (Normal)",
+        "45°",
+        "0° (स्पर्शीय) / 0° (Tangential)"
+      ],
+      "answer": 1,
+      "explanation": "चालक का पृष्ठ समविभव होता है, इसलिए क्षेत्र रेखाएँ पृष्ठ के लंबवत् (90°) होती हैं। / A conductor surface is equipotential, so field lines meet it at 90°."
+    },
+    {
+      "id": "C12PHY-01-065",
+      "q": "किसी बिंदु पर वैद्युत क्षेत्र रेखाओं की सघनता (density) क्या दर्शाती है? / What does the closeness (density) of electric field lines represent?",
+      "options": [
+        "आवेश का द्रव्यमान / Mass of charge",
+        "क्षेत्र की चाल / Speed of field",
+        "आवेश की प्रकृति / Nature of charge",
+        "वैद्युत क्षेत्र की प्रबलता / Strength of the electric field"
+      ],
+      "answer": 3,
+      "explanation": "जहाँ क्षेत्र रेखाएँ अधिक सघन होती हैं, वहाँ वैद्युत क्षेत्र अधिक प्रबल होता है। / Closer field lines indicate a stronger electric field."
+    },
+    {
+      "id": "C12PHY-01-066",
+      "q": "वैद्युत क्षेत्र के लिए परीक्षण आवेश (test charge) q₀ कैसा होना चाहिए? / How should a test charge q₀ be chosen for defining electric field?",
+      "options": [
+        "बड़ा और ऋणात्मक / Large and negative",
+        "बहुत बड़ा और धनात्मक / Very large and positive",
+        "उदासीन / Neutral",
+        "अत्यंत छोटा और धनात्मक / Vanishingly small and positive"
+      ],
+      "answer": 3,
+      "explanation": "परीक्षण आवेश इतना छोटा होना चाहिए कि वह स्रोत आवेशों के वितरण को परिवर्तित न करे। / The test charge must be vanishingly small so it does not disturb the source charges."
+    },
+    {
+      "id": "C12PHY-01-067",
+      "q": "एकसमान वैद्युत क्षेत्र को वैद्युत क्षेत्र रेखाओं द्वारा कैसे निरूपित किया जाता है? / How is a uniform electric field represented by field lines?",
+      "options": [
+        "अपसारी रेखाओं द्वारा / By diverging lines",
+        "समानांतर और समदूरस्थ रेखाओं द्वारा / By parallel and equidistant lines",
+        "प्रतिच्छेदी रेखाओं द्वारा / By intersecting lines",
+        "संकेंद्रीय वृत्तों द्वारा / By concentric circles"
+      ],
+      "answer": 1,
+      "explanation": "एकसमान क्षेत्र में परिमाण और दिशा समान होने से रेखाएँ समानांतर व बराबर दूरी पर होती हैं। / Uniform field means constant magnitude and direction, shown by parallel equidistant lines."
+    },
+    {
+      "id": "C12PHY-01-068",
+      "q": "एक बिंदु आवेश +2 nC से 3 m दूरी पर वैद्युत क्षेत्र की तीव्रता कितनी होगी? / What is the electric field intensity at 3 m from a point charge of +2 nC?",
+      "options": [
+        "18 N/C",
+        "6 N/C",
+        "2 N/C",
+        "0.67 N/C"
+      ],
+      "answer": 2,
+      "explanation": "E = kq/r² = (9×10⁹ × 2×10⁻⁹) / 3² = 18/9 = 2 N/C। / E = (9×10⁹ × 2×10⁻⁹) / 9 = 2 N/C."
+    },
+    {
+      "id": "C12PHY-01-069",
+      "q": "एक इलेक्ट्रॉन के भार को संतुलित करने के लिए आवश्यक ऊर्ध्वाधर वैद्युत क्षेत्र की तीव्रता का सूत्र है: / The vertical electric field required to balance the weight of an electron is given by:",
+      "options": [
+        "E = m / ge",
+        "E = mg / e",
+        "E = mge",
+        "E = e / mg"
+      ],
+      "answer": 1,
+      "explanation": "संतुलन के लिए eE = mg ⇒ E = mg/e। / For equilibrium, eE = mg ⇒ E = mg/e."
+    },
+    {
+      "id": "C12PHY-01-070",
+      "q": "1.0 × 10⁴ N/C के एकसमान वैद्युत क्षेत्र में एक प्रोटॉन पर लगने वाला बल कितना होगा? / What force acts on a proton in a uniform electric field of 1.0 × 10⁴ N/C?",
+      "options": [
+        "1.6 × 10⁻¹⁹ N",
+        "1.6 × 10⁻²³ N",
+        "1.6 × 10⁻¹⁵ N",
+        "9.1 × 10⁻²⁷ N"
+      ],
+      "answer": 2,
+      "explanation": "F = eE = (1.6×10⁻¹⁹) × (10⁴) = 1.6 × 10⁻¹⁵ N। / F = eE = (1.6×10⁻¹⁹) × (10⁴) = 1.6 × 10⁻¹⁵ N."
+    },
+    {
+      "id": "C12PHY-01-071",
+      "q": "वैद्युत क्षेत्र में आवेशित कण का त्वरण (acceleration) किस सूत्र से दिया जाता है? / The acceleration of a charged particle in an electric field is given by:",
+      "options": [
+        "a = qm / E",
+        "a = qE / m",
+        "a = mE / q",
+        "a = E / qm"
+      ],
+      "answer": 1,
+      "explanation": "F = qE = ma ⇒ a = qE/m। / From F = qE = ma, we get a = qE/m."
+    },
+    {
+      "id": "C12PHY-01-072",
+      "q": "दो बराबर धनावेश +q और +q दूरी 2a पर स्थित हैं। उनके मध्य बिंदु पर वैद्युत क्षेत्र की तीव्रता होगी: / Two equal positive charges +q and +q are separated by distance 2a. The electric field at their midpoint is:",
+      "options": [
+        "kq/a²",
+        "2kq/a²",
+        "4kq/a²",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "दोनों क्षेत्र समान परिमाण के तथा विपरीत दिशा में हैं, अतः परिणामी क्षेत्र शून्य होगा। / Both fields are equal and opposite, giving zero net field."
+    },
+    {
+      "id": "C12PHY-01-073",
+      "q": "समान परिमाण के एक धनावेश +q और एक ऋणावेश -q के बीच की दूरी 2a है। मध्य बिंदु पर वैद्युत क्षेत्र की तीव्रता होगी: / A positive charge +q and a negative charge -q are distance 2a apart. The electric field at their midpoint is:",
+      "options": [
+        "शून्य / Zero",
+        "kq / a²",
+        "kq / 2a²",
+        "2kq / a²"
+      ],
+      "answer": 3,
+      "explanation": "दोनों क्षेत्र एक ही दिशा (+q से -q की ओर) में जुड़कर E = kq/a² + kq/a² = 2kq/a² होते हैं। / Both fields point in the same direction (from +q to -q), adding to 2kq/a²."
+    },
+    {
+      "id": "C12PHY-01-074",
+      "q": "यदि +Q से +4Q के बीच दूरी d है, तो किस बिंदु पर परिणामी वैद्युत क्षेत्र शून्य होगा (Q से दूरी)? / For charges +Q and +4Q separated by distance d, at what distance from +Q is the net electric field zero?",
+      "options": [
+        "d / 2",
+        "d / 4",
+        "d / 3",
+        "2d / 3"
+      ],
+      "answer": 2,
+      "explanation": "kQ/x² = k(4Q)/(d-x)² ⇒ (d-x)/x = 2 ⇒ d = 3x ⇒ x = d/3। / kQ/x² = k(4Q)/(d-x)² ⇒ x = d/3."
+    },
+    {
+      "id": "C12PHY-01-075",
+      "q": "वैद्युत क्षेत्र रेखाओं में वक्रता का क्या अर्थ है? / What does curvature of electric field lines indicate?",
+      "options": [
+        "क्षेत्र असमान है / The field is non-uniform",
+        "क्षेत्र एकसमान है / The field is uniform",
+        "क्षेत्र शून्य है / The field is zero",
+        "आवेश गतिमान नहीं हो सकता / Charge cannot move"
+      ],
+      "answer": 0,
+      "explanation": "वक्र क्षेत्र रेखाओं की स्पर्श रेखा की दिशा बदलती रहती है, अर्थात् क्षेत्र असमान है। / Direction changes along curved lines, so the field is non-uniform."
+    },
+    {
+      "id": "C12PHY-01-076",
+      "q": "एक समान रूप से आवेशित वलय (ring) के केंद्र पर वैद्युत क्षेत्र की तीव्रता कितनी होती है? / What is the electric field intensity at the centre of a uniformly charged ring?",
+      "options": [
+        "kq / R²",
+        "kq / 2R²",
+        "शून्य / Zero",
+        "2kq / R²"
+      ],
+      "answer": 2,
+      "explanation": "सममिति के कारण वलय के विपरीत अवयवों के क्षेत्र निरस्त हो जाते हैं। / By symmetry, fields of diametrically opposite elements cancel out."
+    },
+    {
+      "id": "C12PHY-01-077",
+      "q": "त्रिज्या R और आवेश Q वाले एकसमान आवेशित वलय की अक्ष पर केंद्र से x दूरी पर वैद्युत क्षेत्र की तीव्रता का सूत्र है: / The electric field on the axis of a uniformly charged ring of radius R and charge Q at distance x from centre is:",
+      "options": [
+        "E = kQ / (R² + x²)",
+        "E = kQx / (R² + x²)³/²",
+        "E = kQR / (R² + x²)³/²",
+        "E = kQx² / (R² + x²)"
+      ],
+      "answer": 1,
+      "explanation": "अक्ष पर घटक E = kQx/(R²+x²)³/² होता है; x = 0 पर E = 0 तथा x = ±R/√2 पर अधिकतम होता है। / On the axis, E = kQx/(R²+x²)³/²; zero at x=0 and maximum at x=±R/√2."
+    },
+    {
+      "id": "C12PHY-01-078",
+      "q": "आवेशित वलय की अक्ष पर वैद्युत क्षेत्र किस दूरी पर अधिकतम होता है? / At what distance along the axis of a uniformly charged ring is the electric field maximum?",
+      "options": [
+        "x = 0",
+        "x = ± R / √2",
+        "x = ± 2R",
+        "x = ± R"
+      ],
+      "answer": 1,
+      "explanation": "dE/dx = 0 हल करने पर x = ±R/√2 प्राप्त होता है। / Setting dE/dx = 0 gives x = ±R/√2."
+    },
+    {
+      "id": "C12PHY-01-079",
+      "q": "जब एक आवेशित वलय से दूरी बहुत अधिक हो (x >> R), तो वह किसकी तरह व्यवहार करता है? / At very large distances (x >> R) from a charged ring, it behaves like a:",
+      "options": [
+        "चुम्बक / Magnet",
+        "अनंत चादर / Infinite sheet",
+        "बिंदु आवेश / Point charge",
+        "वैद्युत द्विध्रुव / Electric dipole"
+      ],
+      "answer": 2,
+      "explanation": "x >> R होने पर E ≈ kQ/x², जो बिंदु आवेश के क्षेत्र के समान है। / For x >> R, E ≈ kQ/x², identical to a point charge."
+    },
+    {
+      "id": "C12PHY-01-080",
+      "q": "वैद्युत द्विध्रुव आघूर्ण (p) का सूत्र क्या है? / What is the formula for electric dipole moment (p)?",
+      "options": [
+        "p = q × 2a",
+        "p = q² × 2a",
+        "p = q × a²",
+        "p = q / 2a"
+      ],
+      "answer": 0,
+      "explanation": "वैद्युत द्विध्रुव आघूर्ण एक आवेश और दोनों आवेशों के बीच की दूरी के गुणनफल के बराबर होता है। / Dipole moment equals charge multiplied by separation between the two charges."
+    },
+    {
+      "id": "C12PHY-01-081",
+      "q": "वैद्युत द्विध्रुव आघूर्ण का SI मात्रक क्या है? / What is the SI unit of electric dipole moment?",
+      "options": [
+        "कूलॉम-मीटर (C m) / Coulomb-metre (C m)",
+        "V·m",
+        "C/m",
+        "N/C"
+      ],
+      "answer": 0,
+      "explanation": "p = q × d से मात्रक C·m प्राप्त होता है। / From p = q × d, the SI unit is C m."
+    },
+    {
+      "id": "C12PHY-01-082",
+      "q": "वैद्युत द्विध्रुव आघूर्ण का विमीय सूत्र है: / The dimensional formula of electric dipole moment is:",
+      "options": [
+        "[L⁻¹ T A]",
+        "[L² T A]",
+        "[L T A]",
+        "[M L T A]"
+      ],
+      "answer": 2,
+      "explanation": "[p] = [AT][L] = [LTA]। / [p] = [AT][L] = [LTA]."
+    },
+    {
+      "id": "C12PHY-01-083",
+      "q": "वैद्युत द्विध्रुव आघूर्ण सदिश (p⃗) की दिशा क्या होती है? / What is the direction of the electric dipole moment vector (p⃗)?",
+      "options": [
+        "शून्य / Undefined",
+        "ऋणावेश से धनावेश की ओर / From negative to positive charge",
+        "अक्ष के लंबवत् / Perpendicular to the axis",
+        "धनावेश से ऋणावेश की ओर / From positive to negative charge"
+      ],
+      "answer": 1,
+      "explanation": "परंपरा के अनुसार वैद्युत द्विध्रुव आघूर्ण की दिशा -q से +q की ओर ली जाती है। / By convention, p⃗ points from negative (-q) to positive (+q) charge."
+    },
+    {
+      "id": "C12PHY-01-084",
+      "q": "एक छोटे वैद्युत द्विध्रुव के कारण अक्षीय स्थिति (axial line) में दूरी r पर वैद्युत क्षेत्र की तीव्रता है: / The electric field due to a short electric dipole at distance r on its axial line is:",
+      "options": [
+        "E = p / (4πε₀r³)",
+        "E = p / (4πε₀r²)",
+        "E = 2p / (4πε₀r²)",
+        "E = 2p / (4πε₀r³)"
+      ],
+      "answer": 3,
+      "explanation": "छोटे द्विध्रुव के लिए अक्षीय स्थिति में E_axial = 2kp/r³। / For a short dipole, E_axial = 2kp/r³."
+    },
+    {
+      "id": "C12PHY-01-085",
+      "q": "एक छोटे वैद्युत द्विध्रुव के कारण निरक्षीय स्थिति (equatorial line) में दूरी r पर वैद्युत क्षेत्र की तीव्रता है: / The electric field due to a short electric dipole at distance r on its equatorial line is:",
+      "options": [
+        "E = 2p / (4πε₀r³)",
+        "शून्य / Zero",
+        "E = p / (4πε₀r²)",
+        "E = p / (4πε₀r³)"
+      ],
+      "answer": 3,
+      "explanation": "निरक्षीय स्थिति में E_eq = kp/r³ तथा इसकी दिशा p⃗ के विपरीत होती है। / On the equatorial line, E_eq = kp/r³, directed opposite to p⃗."
+    },
+    {
+      "id": "C12PHY-01-086",
+      "q": "समान दूरी r पर एक छोटे द्विध्रुव के अक्षीय व निरक्षीय वैद्युत क्षेत्रों का अनुपात E_axial : E_eq होता है: / At the same distance r, the ratio of axial to equatorial electric field of a short dipole is:",
+      "options": [
+        "1 : 1",
+        "2 : 1",
+        "1 : 2",
+        "4 : 1"
+      ],
+      "answer": 1,
+      "explanation": "E_axial = 2kp/r³ और E_eq = kp/r³, अतः अनुपात 2 : 1। / E_axial = 2kp/r³ and E_eq = kp/r³, so ratio is 2 : 1."
+    },
+    {
+      "id": "C12PHY-01-087",
+      "q": "एक वैद्युत द्विध्रुव के कारण वैद्युत क्षेत्र दूरी r पर किस प्रकार निर्भर करता है? / How does the electric field of a short electric dipole depend on distance r?",
+      "options": [
+        "E ∝ 1/r",
+        "E ∝ 1/r³",
+        "E ∝ 1/r²",
+        "E ∝ r²"
+      ],
+      "answer": 1,
+      "explanation": "बिंदु आवेश के लिए E ∝ 1/r² होता है, जबकि द्विध्रुव के लिए E ∝ 1/r³ होता है। / Dipole field falls off faster as 1/r³ compared to 1/r² for a point charge."
+    },
+    {
+      "id": "C12PHY-01-088",
+      "q": "एकसमान वैद्युत क्षेत्र E⃗ में रखे वैद्युत द्विध्रुव p⃗ पर लगने वाला नेट बल कितना होता है? / What is the net force on an electric dipole p⃗ placed in a uniform electric field E⃗?",
+      "options": [
+        "pE",
+        "शून्य / Zero",
+        "pE sinθ",
+        "2qE"
+      ],
+      "answer": 1,
+      "explanation": "+q पर qE⃗ और -q पर -qE⃗ बल लगता है, इसलिए नेट बल सदैव शून्य होता है। / Forces +qE⃗ and -qE⃗ cancel out, so net force is always zero."
+    },
+    {
+      "id": "C12PHY-01-089",
+      "q": "एकसमान वैद्युत क्षेत्र E⃗ में रखे द्विध्रुव p⃗ पर लगने वाला बल-आघूर्ण (torque) है: / The torque acting on an electric dipole p⃗ in a uniform electric field E⃗ is:",
+      "options": [
+        "τ⃗ = p⃗ × E⃗",
+        "τ⃗ = E⃗ × p⃗",
+        "τ = p⃗ · E⃗",
+        "τ = pE cosθ"
+      ],
+      "answer": 0,
+      "explanation": "बल-आघूर्ण का परिमाण τ = pE sinθ तथा सदिश रूप τ⃗ = p⃗ × E⃗ है। / Torque is τ⃗ = p⃗ × E⃗ with magnitude τ = pE sinθ."
+    },
+    {
+      "id": "C12PHY-01-090",
+      "q": "एकसमान वैद्युत क्षेत्र में रखे द्विध्रुव पर बल-आघूर्ण कब अधिकतम होता है? / When is the torque on a dipole in a uniform electric field maximum?",
+      "options": [
+        "θ = 0°",
+        "θ = 45°",
+        "θ = 90°",
+        "θ = 180°"
+      ],
+      "answer": 2,
+      "explanation": "sin90° = 1, अतः θ = 90° पर τ_max = pE। / Since sin90° = 1, torque is maximum (pE) at θ = 90°."
+    },
+    {
+      "id": "C12PHY-01-091",
+      "q": "एकसमान वैद्युत क्षेत्र में रखे द्विध्रुव की स्थायी संतुलन (stable equilibrium) अवस्था कब होती है? / When is an electric dipole in stable equilibrium in a uniform electric field?",
+      "options": [
+        "θ = 0°",
+        "θ = 60°",
+        "θ = 90°",
+        "θ = 180°"
+      ],
+      "answer": 0,
+      "explanation": "θ = 0° पर स्थितिज ऊर्जा U = -pE न्यूनतम होती है और τ = 0 होता है। / At θ = 0°, potential energy U = -pE is minimum and torque is zero."
+    },
+    {
+      "id": "C12PHY-01-092",
+      "q": "एकसमान वैद्युत क्षेत्र में द्विध्रुव की अस्थायी संतुलन (unstable equilibrium) अवस्था किस कोण पर होती है? / At what angle is a dipole in unstable equilibrium in a uniform electric field?",
+      "options": [
+        "θ = 90°",
+        "θ = 180°",
+        "θ = 0°",
+        "θ = 270°"
+      ],
+      "answer": 1,
+      "explanation": "θ = 180° पर τ = 0 परंतु स्थितिज ऊर्जा U = +pE अधिकतम होती है। / At θ = 180°, τ = 0 but potential energy U = +pE is maximum."
+    },
+    {
+      "id": "C12PHY-01-093",
+      "q": "असमान वैद्युत क्षेत्र में रखे वैद्युत द्विध्रुव पर क्या कार्य करता है? / What acts on an electric dipole placed in a non-uniform electric field?",
+      "options": [
+        "नेट बल और बल-आघूर्ण दोनों / Both net force and torque",
+        "केवल नेट बल / Only net force",
+        "केवल बल-आघूर्ण / Only torque",
+        "न बल न बल-आघूर्ण / Neither force nor torque"
+      ],
+      "answer": 0,
+      "explanation": "असमान क्षेत्र में दोनों आवेशों पर असमान बल लगते हैं, जिससे नेट बल और सामान्यतः बल-आघूर्ण दोनों कार्य करते हैं। / In a non-uniform field, unequal forces act on the two ends, producing both net force and torque (in general)."
+    },
+    {
+      "id": "C12PHY-01-094",
+      "q": "बल-आघूर्ण का SI मात्रक क्या होता है? / What is the SI unit of torque?",
+      "options": [
+        "N/m",
+        "न्यूटन-मीटर (N m) / Newton-metre (N m)",
+        "N/C",
+        "C·m"
+      ],
+      "answer": 1,
+      "explanation": "τ = r × F या pE से इसका मात्रक N·m है। / The SI unit of torque is N m."
+    },
+    {
+      "id": "C12PHY-01-095",
+      "q": "यदि +2 μC और -2 μC के आवेश 5 mm दूरी पर रखे हैं, तो द्विध्रुव आघूर्ण कितना होगा? / If charges +2 μC and -2 μC are 5 mm apart, what is the dipole moment?",
+      "options": [
+        "2 × 10⁻⁸ C m",
+        "1 × 10⁻⁸ C m",
+        "1 × 10⁻⁵ C m",
+        "4 × 10⁻⁸ C m"
+      ],
+      "answer": 1,
+      "explanation": "p = q × 2a = (2×10⁻⁶) × (5×10⁻³) = 1 × 10⁻⁸ C m। / p = (2×10⁻⁶) × (5×10⁻³) = 1 × 10⁻⁸ C m."
+    },
+    {
+      "id": "C12PHY-01-096",
+      "q": "4 × 10⁻⁹ C m आघूर्ण का एक द्विध्रुव 5 × 10⁴ N/C के एकसमान क्षेत्र से 30° पर है। उस पर बल-आघूर्ण होगा: / A dipole of moment 4 × 10⁻⁹ C m is at 30° to a uniform field of 5 × 10⁴ N/C. The torque on it is:",
+      "options": [
+        "1 × 10⁻⁴ N m",
+        "2 × 10⁻⁴ N m",
+        "4 × 10⁻⁴ N m",
+        "5 × 10⁻⁵ N m"
+      ],
+      "answer": 0,
+      "explanation": "τ = pE sin30° = (4×10⁻⁹)(5×10⁴)(0.5) = 1 × 10⁻⁴ N m। / τ = (4×10⁻⁹)(5×10⁴)(0.5) = 1 × 10⁻⁴ N m."
+    },
+    {
+      "id": "C12PHY-01-097",
+      "q": "एक वैद्युत द्विध्रुव के कारण निरक्षीय रेखा पर वैद्युत क्षेत्र की दिशा और द्विध्रुव आघूर्ण p⃗ के बीच का कोण होता है: / The angle between the equatorial electric field of a dipole and its dipole moment p⃗ is:",
+      "options": [
+        "180°",
+        "45°",
+        "0°",
+        "90°"
+      ],
+      "answer": 0,
+      "explanation": "निरक्षीय बिंदु पर E⃗ की दिशा p⃗ के ठीक विपरीत (180°) होती है। / On the equatorial line, E⃗ is antiparallel (180°) to p⃗."
+    },
+    {
+      "id": "C12PHY-01-098",
+      "q": "एक वैद्युत द्विध्रुव की अक्षीय रेखा पर वैद्युत क्षेत्र E⃗ और द्विध्रुव आघूर्ण p⃗ के बीच का कोण कितना होता है? / What is the angle between the axial electric field E⃗ and dipole moment p⃗?",
+      "options": [
+        "0°",
+        "180°",
+        "60°",
+        "90°"
+      ],
+      "answer": 0,
+      "explanation": "अक्षीय रेखा पर E⃗ की दिशा सदैव p⃗ की दिशा में ही होती है। / On the axial line, E⃗ is always parallel (0°) to p⃗."
+    },
+    {
+      "id": "C12PHY-01-099",
+      "q": "निम्न में से कौन-सा अणु ध्रुवीय (polar) अणु है? / Which of the following is a polar molecule?",
+      "options": [
+        "CO₂",
+        "H₂O",
+        "O₂",
+        "CH₄"
+      ],
+      "answer": 1,
+      "explanation": "H₂O की कोणीय संरचना के कारण इसका स्थायी वैद्युत द्विध्रुव आघूर्ण होता है। / Due to its bent geometry, H₂O has a permanent electric dipole moment."
+    },
+    {
+      "id": "C12PHY-01-100",
+      "q": "निम्न में से कौन-सा अणु अध्रुवीय (non-polar) है? / Which of the following is a non-polar molecule?",
+      "options": [
+        "HCl",
+        "H₂O",
+        "NH₃",
+        "CO₂"
+      ],
+      "answer": 3,
+      "explanation": "CO₂ रैखिक व सममित होने से इसका कुल द्विध्रुव आघूर्ण शून्य होता है। / CO₂ is linear and symmetric, so its net dipole moment is zero."
+    },
+    {
+      "id": "C12PHY-01-101",
+      "q": "वैद्युत द्विध्रुव के कारण अक्ष से θ कोण पर किसी व्यापक बिंदु (r, θ) पर वैद्युत क्षेत्र की तीव्रता होती है: / The electric field magnitude of a short dipole at a general point (r, θ) is:",
+      "options": [
+        "E = (2kp/r³) cosθ",
+        "E = (kp/r²) √(3cos²θ + 1)",
+        "E = (kp/r³) √(cos²θ + 3)",
+        "E = (kp/r³) √(3cos²θ + 1)"
+      ],
+      "answer": 3,
+      "explanation": "व्यापक सूत्र E = (kp/r³)√(3cos²θ+1) है; θ=0° पर 2kp/r³ और θ=90° पर kp/r³ देता है। / General formula gives 2kp/r³ at θ=0° and kp/r³ at θ=90°."
+    },
+    {
+      "id": "C12PHY-01-102",
+      "q": "यदि एक छोटे द्विध्रुव को एकसमान क्षेत्र में 180° तक घुमाने में किया गया कार्य W = pE(1 - cosθ) हो, तो θ = 0° से 180° तक घुमाने में कार्य होगा: / The work done in rotating a dipole from θ = 0° to θ = 180° in a uniform electric field E is:",
+      "options": [
+        "pE",
+        "-pE",
+        "0",
+        "2pE"
+      ],
+      "answer": 3,
+      "explanation": "W = pE(cos0° - cos180°) = pE(1 - (-1)) = 2pE। / W = pE(1 - (-1)) = 2pE."
+    },
+    {
+      "id": "C12PHY-01-103",
+      "q": "एक आवेशित कंघा कागज के छोटे टुकड़ों को क्यों आकर्षित करता है? / Why does a charged comb attract small pieces of paper?",
+      "options": [
+        "गुरुत्वाकर्षण बल के कारण / Due to gravity",
+        "प्रेरण और असमान वैद्युत क्षेत्र में द्विध्रुव पर नेट बल के कारण / Due to induction and net force on dipole in non-uniform field",
+        "कागज चुम्बकीय होता है / Paper is magnetic",
+        "केवल घर्षण के कारण / Only due to friction"
+      ],
+      "answer": 1,
+      "explanation": "कंघे के पास असमान वैद्युत क्षेत्र कागज में द्विध्रुव प्रेरित करता है और उस पर नेट आकर्षण बल लगाता है। / The non-uniform field polarizes the paper and exerts a net attractive force."
+    },
+    {
+      "id": "C12PHY-01-104",
+      "q": "वैद्युत फ्लक्स (Φ) का SI मात्रक क्या है? / What is the SI unit of electric flux (Φ)?",
+      "options": [
+        "N C⁻¹",
+        "C m⁻²",
+        "V m⁻¹",
+        "N m² C⁻¹ या V m / N m² C⁻¹ or V m"
+      ],
+      "answer": 3,
+      "explanation": "Φ = E·A से N m² C⁻¹ और (V/m)·m² = V m। / From Φ = E·A, the SI units are N m² C⁻¹ and V m."
+    },
+    {
+      "id": "C12PHY-01-105",
+      "q": "वैद्युत फ्लक्स का विमीय सूत्र क्या है? / What is the dimensional formula of electric flux?",
+      "options": [
+        "[M L³ T⁻³ A⁻¹]",
+        "[M L² T⁻³ A⁻¹]",
+        "[M L T⁻³ A⁻¹]",
+        "[M L³ T⁻² A⁻¹]"
+      ],
+      "answer": 0,
+      "explanation": "[Φ] = [E][A] = [MLT⁻³A⁻¹][L²] = [ML³T⁻³A⁻¹]। / [Φ] = [MLT⁻³A⁻¹][L²] = [ML³T⁻³A⁻¹]."
+    },
+    {
+      "id": "C12PHY-01-106",
+      "q": "वैद्युत फ्लक्स किस प्रकार की भौतिक राशि है? / Electric flux is which type of physical quantity?",
+      "options": [
+        "अदिश राशि / Scalar quantity",
+        "सदिश क्षेत्र / Vector field",
+        "सदिश राशि / Vector quantity",
+        "विमाहीन राशि / Dimensionless quantity"
+      ],
+      "answer": 0,
+      "explanation": "Φ = E⃗ · A⃗ दो सदिशों का अदिश गुणनफल है, अतः यह अदिश राशि है। / Φ = E⃗ · A⃗ is a dot product of two vectors, hence scalar."
+    },
+    {
+      "id": "C12PHY-01-107",
+      "q": "क्षेत्रफल सदिश (A⃗) की दिशा सदैव किस ओर होती है? / The direction of area vector (A⃗) is always:",
+      "options": [
+        "वैद्युत क्षेत्र के विपरीत / Opposite to electric field",
+        "पृष्ठ के समानांतर / Parallel to the surface",
+        "पृष्ठ के अभिलंबवत् बाहर की ओर / Outward normal to the surface",
+        "पृष्ठ के अंदर की ओर / Inward to the surface"
+      ],
+      "answer": 2,
+      "explanation": "किसी बंद पृष्ठ के लिए क्षेत्रफल सदिश बाहर की ओर अभिलंब लिया जाता है। / For a closed surface, the area vector is along the outward normal."
+    },
+    {
+      "id": "C12PHY-01-108",
+      "q": "गॉस के नियम (Gauss's law) का गणितीय रूप क्या है? / What is the mathematical form of Gauss's law?",
+      "options": [
+        "∮ E⃗ · dA⃗ = q_enclosed / ε₀",
+        "∮ E⃗ · dA⃗ = q_enclosed / 4πε₀",
+        "∮ E⃗ · dA⃗ = ε₀ q_enclosed",
+        "∮ E⃗ · dA⃗ = 0 सदैव"
+      ],
+      "answer": 0,
+      "explanation": "किसी बंद पृष्ठ से गुजरने वाला कुल वैद्युत फ्लक्स उस पृष्ठ के भीतर परिबद्ध कुल आवेश का 1/ε₀ गुना होता है। / Net electric flux through a closed surface is q_enclosed / ε₀."
+    },
+    {
+      "id": "C12PHY-01-109",
+      "q": "यदि किसी बंद गॉसीय पृष्ठ के भीतर एक वैद्युत द्विध्रुव रखा जाए, तो पृष्ठ से गुजरने वाला कुल वैद्युत फ्लक्स होगा: / If an electric dipole is enclosed inside a closed Gaussian surface, the net electric flux through the surface is:",
+      "options": [
+        "शून्य / Zero",
+        "q / ε₀",
+        "2q / ε₀",
+        "p / ε₀"
+      ],
+      "answer": 0,
+      "explanation": "द्विध्रुव पर कुल आवेश (+q) + (-q) = 0 है, अतः Φ = 0/ε₀ = 0। / Net enclosed charge of a dipole is zero, so Φ = 0."
+    },
+    {
+      "id": "C12PHY-01-110",
+      "q": "यदि बंद पृष्ठ की त्रिज्या दोगुनी कर दी जाए, तो केंद्र पर स्थित बिंदु आवेश से निकलने वाला कुल फ्लक्स: / If the radius of a closed Gaussian sphere enclosing a charge is doubled, the net electric flux:",
+      "options": [
+        "चार गुना हो जाएगा / Becomes four times",
+        "दोगुना हो जाएगा / Doubles",
+        "आधा हो जाएगा / Halves",
+        "अपरिवर्तित रहेगा / Remains unchanged"
+      ],
+      "answer": 3,
+      "explanation": "वैद्युत फ्लक्स केवल परिबद्ध आवेश पर निर्भर करता है, गॉसीय पृष्ठ के आकार या त्रिज्या पर नहीं। / Electric flux depends only on enclosed charge, not on the size or shape of the Gaussian surface."
+    },
+    {
+      "id": "C12PHY-01-111",
+      "q": "एक घन के केंद्र पर q आवेश रखा है। इसके किसी एक फलक (face) से गुजरने वाला वैद्युत फ्लक्स होगा: / A charge q is placed at the centre of a cube. The electric flux through any ONE face of the cube is:",
+      "options": [
+        "q / ε₀",
+        "q / 6ε₀",
+        "q / 4ε₀",
+        "q / 8ε₀"
+      ],
+      "answer": 1,
+      "explanation": "घन में 6 सममित फलक होते हैं, अतः एक फलक से फ्लक्स = q/(6ε₀)। / A cube has 6 symmetric faces, so flux through one face is q/(6ε₀)."
+    },
+    {
+      "id": "C12PHY-01-112",
+      "q": "एक घन के किसी एक कोने (corner) पर q आवेश रखा है। घन से गुजरने वाला कुल वैद्युत फ्लक्स होगा: / A charge q is placed at one corner of a cube. The total electric flux through the cube is:",
+      "options": [
+        "q / 6ε₀",
+        "q / 8ε₀",
+        "q / 24ε₀",
+        "q / ε₀"
+      ],
+      "answer": 1,
+      "explanation": "एक कोना 8 समान घनों में साझा होता है, अतः एक घन से फ्लक्स = q/(8ε₀)। / One corner is shared by 8 identical cubes, so flux through one cube is q/(8ε₀)."
+    },
+    {
+      "id": "C12PHY-01-113",
+      "q": "यदि किसी पृष्ठ के तल के समानांतर वैद्युत क्षेत्र है, तो उस पृष्ठ से गुजरने वाला फ्लक्स होगा: / If the electric field is parallel to the plane of a surface, the flux through it is:",
+      "options": [
+        "EA",
+        "-EA",
+        "शून्य / Zero",
+        "EA/2"
+      ],
+      "answer": 2,
+      "explanation": "तल के समानांतर होने पर E⃗ और क्षेत्रफल सदिश A⃗ के बीच कोण 90° होता है, और cos90° = 0। / Angle between E⃗ and normal A⃗ is 90°, so Φ = EA cos90° = 0."
+    },
+    {
+      "id": "C12PHY-01-114",
+      "q": "वैद्युत क्षेत्र E⃗ = 3î + 4ĵ N/C से गुजरने वाले y-z तल में स्थित 10 m² क्षेत्रफल से फ्लक्स होगा: / Flux of E⃗ = 3î + 4ĵ N/C through an area of 10 m² lying in the y-z plane is:",
+      "options": [
+        "40 N m²/C",
+        "70 N m²/C",
+        "50 N m²/C",
+        "30 N m²/C"
+      ],
+      "answer": 3,
+      "explanation": "y-z तल का क्षेत्रफल सदिश A⃗ = 10î है; Φ = E⃗·A⃗ = (3î+4ĵ)·(10î) = 30 N m²/C। / Area vector A⃗ = 10î; Φ = 3×10 = 30 N m²/C."
+    },
+    {
+      "id": "C12PHY-01-115",
+      "q": "रैखिक आवेश घनत्व λ वाली अनंत लंबाई की सीधी आवेशित तार से लंबवत् दूरी r पर वैद्युत क्षेत्र होता है: / The electric field at perpendicular distance r from an infinitely long straight wire of linear charge density λ is:",
+      "options": [
+        "E = λ / (ε₀r)",
+        "E = λ / (2ε₀)",
+        "E = λ / (2πε₀r)",
+        "E = λ / (4πε₀r²)"
+      ],
+      "answer": 2,
+      "explanation": "गॉस के नियम से बेलनाकार गॉसीय पृष्ठ लेने पर E = λ/(2πε₀r) प्राप्त होता है। / By Gauss's law using a cylindrical surface, E = λ/(2πε₀r)."
+    },
+    {
+      "id": "C12PHY-01-116",
+      "q": "अनंत लंबाई की आवेशित तार के कारण वैद्युत क्षेत्र दूरी r पर कैसे निर्भर करता है? / Electric field due to an infinitely long straight charged wire varies with distance r as:",
+      "options": [
+        "1 / r²",
+        "1 / r",
+        "1 / r³",
+        "स्वतंत्र / Independent of r"
+      ],
+      "answer": 1,
+      "explanation": "E = λ/(2πε₀r), अतः E ∝ 1/r। / E = λ/(2πε₀r), so E ∝ 1/r."
+    },
+    {
+      "id": "C12PHY-01-117",
+      "q": "पृष्ठीय आवेश घनत्व σ वाली अनंत समतल अचालक चादर के कारण किसी बिंदु पर वैद्युत क्षेत्र है: / The electric field due to an infinite plane non-conducting sheet of surface charge density σ is:",
+      "options": [
+        "E = σ / ε₀",
+        "E = σ / (2ε₀)",
+        "E = σ / (4ε₀)",
+        "E = 2σ / ε₀"
+      ],
+      "answer": 1,
+      "explanation": "गॉस के नियम से अनंत समतल चादर के दोनों ओर E = σ/(2ε₀) दूरी से स्वतंत्र होता है। / By Gauss's law, E = σ/(2ε₀) independent of distance."
+    },
+    {
+      "id": "C12PHY-01-118",
+      "q": "समान तथा विपरीत आवेश घनत्व +σ और -σ वाली दो समानांतर अनंत चादरों के बीच वैद्युत क्षेत्र होगा: / The electric field between two parallel infinite sheets with surface charge densities +σ and -σ is:",
+      "options": [
+        "σ / (2ε₀)",
+        "σ / ε₀",
+        "2σ / ε₀",
+        "शून्य / Zero"
+      ],
+      "answer": 1,
+      "explanation": "दोनों चादरों के बीच क्षेत्र एक ही दिशा में जुड़ जाते हैं: σ/(2ε₀) + σ/(2ε₀) = σ/ε₀। / Between the sheets fields add up: σ/(2ε₀) + σ/(2ε₀) = σ/ε₀."
+    },
+    {
+      "id": "C12PHY-01-119",
+      "q": "समान तथा विपरीत आवेश घनत्व +σ और -σ वाली दो समानांतर अनंत चादरों के बाहर वैद्युत क्षेत्र होगा: / The electric field outside two parallel infinite sheets with densities +σ and -σ is:",
+      "options": [
+        "σ / ε₀",
+        "शून्य / Zero",
+        "σ / (2ε₀)",
+        "2σ / ε₀"
+      ],
+      "answer": 1,
+      "explanation": "दोनों के बाहर क्षेत्र समान परिमाण व विपरीत दिशा में होते हैं, अतः निरस्त हो जाते हैं। / Outside the sheets, fields are equal and opposite, cancelling to zero."
+    },
+    {
+      "id": "C12PHY-01-120",
+      "q": "आवेशित चालक की सतह के ठीक बाहर वैद्युत क्षेत्र की तीव्रता होती है: / The electric field just outside the surface of a charged conductor is:",
+      "options": [
+        "शून्य / Zero",
+        "σ / (2ε₀)",
+        "σ / ε₀",
+        "2σ / ε₀"
+      ],
+      "answer": 2,
+      "explanation": "चालक के बाहर E = σ/ε₀ पृष्ठ के अभिलंबवत् होता है। / Just outside a charged conductor, E = σ/ε₀ normal to the surface."
+    },
+    {
+      "id": "C12PHY-01-121",
+      "q": "त्रिज्या R और आवेश q वाले एकसमान आवेशित पतले गोलीय खोल (spherical shell) के भीतर वैद्युत क्षेत्र होता है: / The electric field inside a uniformly charged thin spherical shell of radius R and charge q is:",
+      "options": [
+        "q / (4πε₀r²)",
+        "शून्य / Zero",
+        "q / (4πε₀R²)",
+        "σ / ε₀"
+      ],
+      "answer": 1,
+      "explanation": "खोल के भीतर कोई आवेश परिबद्ध नहीं होता (q_enclosed = 0), अतः E = 0। / No charge is enclosed inside the shell, so E = 0."
+    },
+    {
+      "id": "C12PHY-01-122",
+      "q": "आवेशित पतले गोलीय खोल (त्रिज्या R) के बाहर (r > R) वैद्युत क्षेत्र कैसे व्यवहार करता है? / Outside a uniformly charged thin spherical shell (r > R), the electric field behaves as if:",
+      "options": [
+        "आवेश शून्य हो / Charge is zero",
+        "संपूर्ण आवेश केंद्र पर केंद्रित हो / Entire charge is concentrated at the centre",
+        "दूरी पर निर्भर नहीं करता / Independent of distance",
+        "E ∝ r"
+      ],
+      "answer": 1,
+      "explanation": "r > R के लिए E = q/(4πε₀r²), जो बिंदु आवेश के समान है। / For r > R, E = q/(4πε₀r²), like a point charge at the centre."
+    },
+    {
+      "id": "C12PHY-01-123",
+      "q": "आवेशित चालक गोले की सतह पर (r = R) वैद्युत क्षेत्र की तीव्रता होती है: / The electric field on the surface (r = R) of a charged conducting sphere is:",
+      "options": [
+        "σ / (2ε₀)",
+        "शून्य / Zero",
+        "q / (4πε₀R²) = σ / ε₀",
+        "q / (2πε₀R²)"
+      ],
+      "answer": 2,
+      "explanation": "σ = q/(4πR²) रखने पर E = q/(4πε₀R²) = σ/ε₀। / Substituting σ = q/(4πR²) gives E = σ/ε₀."
+    },
+    {
+      "id": "C12PHY-01-124",
+      "q": "यदि किसी गॉसीय पृष्ठ से प्रवेश करने वाला फ्लक्स Φ₁ और बाहर निकलने वाला फ्लक्स Φ₂ हो, तो परिबद्ध आवेश होगा: / If flux entering a closed surface is Φ₁ and leaving is Φ₂, the enclosed charge is:",
+      "options": [
+        "ε₀ (Φ₁ + Φ₂)",
+        "ε₀ (Φ₁ - Φ₂)",
+        "(Φ₂ - Φ₁) / ε₀",
+        "ε₀ (Φ₂ - Φ₁)"
+      ],
+      "answer": 3,
+      "explanation": "नेट बहिर्गामी फ्लक्स Φ_net = Φ₂ - Φ₁ = q/ε₀ ⇒ q = ε₀(Φ₂ - Φ₁)। / Net outward flux Φ₂ - Φ₁ = q/ε₀."
+    },
+    {
+      "id": "C12PHY-01-125",
+      "q": "एक गोले के भीतर +17.7 μC आवेश है। उससे गुजरने वाला कुल वैद्युत फ्लक्स लगभग कितना होगा? / A sphere encloses a charge of +17.7 μC. The total electric flux through it is approximately:",
+      "options": [
+        "1 × 10⁶ N m²/C",
+        "2 × 10⁶ N m²/C",
+        "4 × 10⁶ N m²/C",
+        "0.5 × 10⁶ N m²/C"
+      ],
+      "answer": 1,
+      "explanation": "Φ = q/ε₀ = (17.7×10⁻⁶)/(8.85×10⁻¹²) = 2 × 10⁶ N m²/C। / Φ = (17.7×10⁻⁶)/(8.85×10⁻¹²) = 2 × 10⁶ N m²/C."
+    },
+    {
+      "id": "C12PHY-01-126",
+      "q": "अनंत आवेशित चादर से 10 cm और 20 cm दूरी पर वैद्युत क्षेत्रों का अनुपात क्या होगा? / What is the ratio of electric fields at 10 cm and 20 cm from an infinite charged sheet?",
+      "options": [
+        "1 : 1",
+        "4 : 1",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "answer": 0,
+      "explanation": "चादर का वैद्युत क्षेत्र E = σ/(2ε₀) दूरी पर निर्भर नहीं करता। / Field of an infinite sheet E = σ/(2ε₀) is independent of distance."
+    },
+    {
+      "id": "C12PHY-01-127",
+      "q": "किसी बंद पृष्ठ में 0 फ्लक्स होने का अर्थ है: / Zero net electric flux through a closed surface implies:",
+      "options": [
+        "पृष्ठ के भीतर कुल आवेश शून्य है / Net charge enclosed is zero",
+        "कोई आवेश नहीं है / No charges exist anywhere",
+        "पृष्ठ पर E हर जगह शून्य है / E is zero everywhere on the surface",
+        "पृष्ठ चालक है / The surface is conducting"
+      ],
+      "answer": 0,
+      "explanation": "Φ = q_in/ε₀ = 0 का अर्थ केवल q_in = 0 है; पृष्ठ पर E शून्य होना आवश्यक नहीं। / Φ = 0 only means q_in = 0; E need not be zero everywhere on the surface."
+    },
+    {
+      "id": "C12PHY-01-128",
+      "q": "गॉस के नियम का उपयोग तब सबसे सरल होता है जब आवेश वितरण में: / Gauss's law is easiest to apply when the charge distribution has:",
+      "options": [
+        "कोई सममिति न हो / No symmetry",
+        "अनंत विभव हो / Infinite potential",
+        "उच्च सममिति हो / High symmetry",
+        "केवल एक बिंदु आवेश न हो / No point charges"
+      ],
+      "answer": 2,
+      "explanation": "गोलीय, बेलनाकार या समतल सममिति होने पर गॉसीय पृष्ठ चुनकर समाकलन आसानी से किया जाता है। / Spherical, cylindrical, or planar symmetry simplifies evaluating the surface integral."
+    },
+    {
+      "id": "C12PHY-01-129",
+      "q": "क्या गॉस का नियम तभी सत्य है जब कूलॉम का नियम व्युत्क्रम वर्ग नियम का पालन करे? / Is Gauss's law strictly based on the inverse-square nature of Coulomb's law?",
+      "options": [
+        "केवल चालकों में / Only in conductors",
+        "केवल निर्वात् में नहीं / Not in vacuum",
+        "हाँ / Yes",
+        "नहीं / No"
+      ],
+      "answer": 2,
+      "explanation": "यदि बल 1/r² से भिन्न हो, तो ठोस कोण द्वारा क्षेत्रफल के निरसन से गॉस का नियम लागू नहीं होगा। / Gauss's law directly follows from the inverse-square dependence of Coulomb's law."
+    },
+    {
+      "id": "C12PHY-01-130",
+      "q": "रैखिक आवेश घनत्व (λ) का SI मात्रक क्या है? / What is the SI unit of linear charge density (λ)?",
+      "options": [
+        "C·m",
+        "C/m³",
+        "C/m",
+        "C/m²"
+      ],
+      "answer": 2,
+      "explanation": "λ = dq/dl, अतः मात्रक कूलॉम प्रति मीटर (C/m) है। / λ = dq/dl, so its SI unit is C/m."
+    },
+    {
+      "id": "C12PHY-01-131",
+      "q": "पृष्ठीय आवेश घनत्व (σ) का SI मात्रक क्या है? / What is the SI unit of surface charge density (σ)?",
+      "options": [
+        "C/m²",
+        "C/m",
+        "C/m³",
+        "N/C"
+      ],
+      "answer": 0,
+      "explanation": "σ = dq/dA, अतः मात्रक C/m² है। / σ = dq/dA, so its SI unit is C/m²."
+    },
+    {
+      "id": "C12PHY-01-132",
+      "q": "आयतन आवेश घनत्व (ρ) का SI मात्रक क्या है? / What is the SI unit of volume charge density (ρ)?",
+      "options": [
+        "C/m³",
+        "C/m²",
+        "C/m",
+        "C·m³"
+      ],
+      "answer": 0,
+      "explanation": "ρ = dq/dV, अतः मात्रक C/m³ है। / ρ = dq/dV, so its SI unit is C/m³."
+    },
+    {
+      "id": "C12PHY-01-133",
+      "q": "ठोस कोण (solid angle) का SI मात्रक क्या है? / What is the SI unit of solid angle?",
+      "options": [
+        "रेडियन (rad) / Radian (rad)",
+        "डिग्री / Degree",
+        "स्टेरेडियन (sr) / Steradian (sr)",
+        "मीटर / Metre"
+      ],
+      "answer": 2,
+      "explanation": "किसी पूर्ण बंद पृष्ठ द्वारा अंदर के बिंदु पर अंतरित ठोस कोण 4π स्टेरेडियन होता है। / The solid angle subtended by a closed surface at an interior point is 4π sr."
+    },
+    {
+      "id": "C12PHY-01-134",
+      "q": "समान आवेशित गोलीय खोल के अंदर r < R और बाहर r > R के लिए E-r ग्राफ कैसा होता है? / How does the E-r graph look for a uniformly charged thin spherical shell?",
+      "options": [
+        "r < R के लिए रेखीय बढ़ता है / Linearly increasing for r < R",
+        "r < R के लिए शून्य, r = R पर अधिकतम, r > R के लिए 1/r² के रूप में घटता है / Zero for r < R, max at r = R, falls as 1/r² for r > R",
+        "सभी r के लिए नियत / Constant for all r",
+        "r = R पर शून्य / Zero at r = R"
+      ],
+      "answer": 1,
+      "explanation": "खोल के भीतर E = 0, सतह पर E = σ/ε₀ और बाहर E ∝ 1/r² होता है। / Zero inside, abrupt jump to σ/ε₀ at r=R, then falling as 1/r²."
+    },
+    {
+      "id": "C12PHY-01-135",
+      "q": "अनंत समतल चादर के लिए E का दूरी r के साथ ग्राफ कैसी रेखा होती है? / The graph of electric field E versus distance r for an infinite plane sheet is:",
+      "options": [
+        "मूल बिंदु से गुजरती सीधी रेखा / Straight line through origin",
+        "अतिपरवलय / Hyperbola",
+        "परवलय / Parabola",
+        "r-अक्ष के समानांतर सीधी रेखा / Straight line parallel to the r-axis"
+      ],
+      "answer": 3,
+      "explanation": "E = σ/(2ε₀) नियत रहता है, इसलिए ग्राफ r-अक्ष के समानांतर क्षैतिज रेखा है। / E is constant, so the graph is a horizontal line parallel to the r-axis."
+    },
+    {
+      "id": "C12PHY-01-136",
+      "q": "कथन (A): आवेशित चालक का संपूर्ण आवेश उसकी बाहरी सतह पर रहता है। कारण (R): स्थिरवैद्युत संतुलन में चालक के अंदर वैद्युत क्षेत्र शून्य होता है। / Assertion (A): Entire excess charge on a conductor resides on its outer surface. Reason (R): Electrostatic field inside a conductor is zero.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "गॉस नियम से चालक के अंदर E=0 होने के कारण q_in=0 होता है, इसलिए सारा आवेश बाहरी सतह पर होता है। / By Gauss's law, E=0 inside a conductor implies q_in=0, so charge resides on the outer surface."
+    },
+    {
+      "id": "C12PHY-01-137",
+      "q": "कथन (A): दो वैद्युत क्षेत्र रेखाएँ एक-दूसरे को कभी नहीं काटतीं। कारण (R): यदि वे काटती हैं, तो कटान बिंदु पर वैद्युत क्षेत्र की दो दिशाएँ होंगी जो असंभव है। / Assertion (A): Two electric field lines never intersect. Reason (R): At an intersection point there would be two directions of electric field, which is impossible.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "किसी भी बिंदु पर वैद्युत क्षेत्र की अद्वितीय दिशा होती है। / Electric field at any point has a unique direction."
+    },
+    {
+      "id": "C12PHY-01-138",
+      "q": "कथन (A): एकसमान वैद्युत क्षेत्र में वैद्युत द्विध्रुव पर नेट बल शून्य होता है। कारण (R): द्विध्रुव के दोनों आवेश समान परिमाण व विपरीत प्रकृति के होते हैं। / Assertion (A): Net force on a dipole in a uniform electric field is zero. Reason (R): The two charges of a dipole are equal in magnitude and opposite in sign.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "F_net = (+q)E⃗ + (-q)E⃗ = 0। / Equal and opposite charges experience equal and opposite forces, summing to zero."
+    },
+    {
+      "id": "C12PHY-01-139",
+      "q": "कथन (A): स्थूल स्तर पर आवेश का क्वांटमीकरण उपेक्षित किया जा सकता है। कारण (R): मूल आवेश e का मान बहुत छोटा (1.6 × 10⁻¹⁹ C) होता है। / Assertion (A): Quantisation of charge can be ignored at the macroscopic level. Reason (R): The elementary charge e is very small (1.6 × 10⁻¹⁹ C).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "स्थूल आवेशों में इलेक्ट्रॉनों की संख्या अत्यधिक होती है, अतः आवेश सतत प्रतीत होता है। / At macroscopic scale, huge numbers of electrons make charge appear continuous."
+    },
+    {
+      "id": "C12PHY-01-140",
+      "q": "कथन (A): स्थिरवैद्युत क्षेत्र रेखाएँ बंद लूप बनाती हैं। कारण (R): स्थिरवैद्युत बल असंरक्षी बल है। / Assertion (A): Electrostatic field lines form closed loops. Reason (R): Electrostatic force is non-conservative.",
+      "options": [
+        "A और R दोनों असत्य हैं / Both A and R are false",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A और R दोनों सत्य हैं / Both A and R are true"
+      ],
+      "answer": 0,
+      "explanation": "स्थिरवैद्युत बल संरक्षी है और क्षेत्र रेखाएँ बंद लूप नहीं बनातीं। / Electrostatic force is conservative and field lines never form closed loops."
+    },
+    {
+      "id": "C12PHY-01-141",
+      "q": "कथन (A): कूलॉम का नियम स्थिर बिंदु आवेशों पर लागू होता है। कारण (R): गतिमान आवेश चुम्बकीय क्षेत्र भी उत्पन्न करते हैं। / Assertion (A): Coulomb's law holds for stationary point charges. Reason (R): Moving charges also produce magnetic fields.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "गतिमान आवेशों के बीच वैद्युत के साथ चुम्बकीय बल भी लगता है। / Moving charges interact via magnetic forces in addition to electrostatic forces."
+    },
+    {
+      "id": "C12PHY-01-142",
+      "q": "कथन (A): किसी बंद पृष्ठ में यदि कुल आवेश शून्य है, तो पृष्ठ पर वैद्युत क्षेत्र भी अवश्य शून्य होगा। कारण (R): गॉस के नियम के अनुसार Φ = q_in/ε₀ होता है। / Assertion (A): If net charge inside a closed surface is zero, E must be zero everywhere on it. Reason (R): By Gauss's law Φ = q_in/ε₀.",
+      "options": [
+        "A असत्य है परंतु R सत्य है / A is false but R is true",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A और R दोनों सत्य हैं / Both A and R are true",
+        "A और R दोनों असत्य हैं / Both A and R are false"
+      ],
+      "answer": 0,
+      "explanation": "q_in = 0 से केवल कुल फ्लक्स शून्य होता है, न कि प्रत्येक बिंदु पर E। / Zero net charge guarantees zero net flux, not zero field at every point."
+    },
+    {
+      "id": "C12PHY-01-143",
+      "q": "कथन (A): किसी आवेशित खोखले गोले के भीतर वैद्युत बल का अनुभव नहीं होता। कारण (R): खोखले चालक गोले के भीतर E = 0 होता है। / Assertion (A): No electrostatic force is felt inside a charged hollow conducting sphere. Reason (R): E = 0 inside a hollow conducting sphere.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "इसे स्थिरवैद्युत परिरक्षण (electrostatic shielding) कहते हैं। / This phenomenon is called electrostatic shielding."
+    },
+    {
+      "id": "C12PHY-01-144",
+      "q": "दो बिंदु आवेशों के बीच बल के संबंध में कूलॉम नियम और न्यूटन के गुरुत्वाकर्षण नियम में मुख्य अंतर क्या है? / What is the main difference between Coulomb's law and Newton's law of gravitation?",
+      "options": [
+        "वैद्युत बल आकर्षक और प्रतिकर्षक दोनों हो सकता है, गुरुत्वाकर्षण केवल आकर्षक / Electric force can be attractive or repulsive; gravity is only attractive",
+        "दोनों केवल आकर्षक हैं / Both are only attractive",
+        "वैद्युत बल माध्यम पर निर्भर नहीं करता / Electric force is independent of medium",
+        "गुरुत्वाकर्षण बल माध्यम पर निर्भर करता है / Gravity depends on medium"
+      ],
+      "answer": 0,
+      "explanation": "आवेश दो प्रकार के होते हैं इसलिए वैद्युत बल आकर्षक व प्रतिकर्षक दोनों होता है, जबकि द्रव्यमान केवल धनात्मक होता है। / Electric force can attract or repel and depends on the medium."
+    },
+    {
+      "id": "C12PHY-01-145",
+      "q": "ε₀ और μ₀ का संबंध प्रकाश की चाल c से क्या है? / What is the relation between ε₀, μ₀ and speed of light c?",
+      "options": [
+        "c = √(μ₀ε₀)",
+        "c = 1 / √(μ₀ε₀)",
+        "c = μ₀ / ε₀",
+        "c = ε₀ / μ₀"
+      ],
+      "answer": 1,
+      "explanation": "c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s। / c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s."
+    },
+    {
+      "id": "C12PHY-01-146",
+      "q": "एक इलेक्ट्रॉन तथा एक प्रोटॉन एकसमान वैद्युत क्षेत्र में स्वतंत्र छोड़े जाते हैं। उनके त्वरणों का अनुपात (a_e / a_p) क्या होगा? / An electron and a proton are released in the same uniform electric field. The ratio of their accelerations (a_e / a_p) is:",
+      "options": [
+        "1",
+        "e / m_e",
+        "m_e / m_p",
+        "m_p / m_e"
+      ],
+      "answer": 3,
+      "explanation": "दोनों पर समान बल eE लगता है, अतः a ∝ 1/m ⇒ a_e/a_p = m_p/m_e। / Both feel equal force eE, so a_e/a_p = m_p/m_e."
+    },
+    {
+      "id": "C12PHY-01-147",
+      "q": "किसी माध्यम में वैद्युतशीलता ε = Kε₀ होती है। जल (K = 80) के लिए ε का मान लगभग कितना होगा? / Permittivity of a medium is ε = Kε₀. For water (K = 80), ε is approximately:",
+      "options": [
+        "1.1 × 10⁻¹³ C²N⁻¹m⁻²",
+        "8.85 × 10⁻¹² C²N⁻¹m⁻²",
+        "7.08 × 10⁻¹⁰ C²N⁻¹m⁻²",
+        "7.08 × 10⁻¹² C²N⁻¹m⁻²"
+      ],
+      "answer": 2,
+      "explanation": "ε = 80 × 8.854×10⁻¹² ≈ 7.08 × 10⁻¹⁰ C²N⁻¹m⁻²। / ε = 80 × 8.854×10⁻¹² ≈ 7.08 × 10⁻¹⁰ C²N⁻¹m⁻²."
+    },
+    {
+      "id": "C12PHY-01-148",
+      "q": "एक वैद्युत क्षेत्र रेखा से मुक्त छोड़ा गया स्थिर आवेश किस पथ पर चलेगा? / A charge released from rest in a uniform electric field moves along:",
+      "options": [
+        "एक परवलय में / A parabola",
+        "एक कुंडलिनी में / A helix",
+        "एक सीधी रेखा में / A straight line",
+        "एक वृत्त में / A circle"
+      ],
+      "answer": 2,
+      "explanation": "एकसमान क्षेत्र में बल की दिशा नियत रहती है, अतः विराम से छूटा आवेश सीधी रेखा में चलता है। / Constant force direction makes a charge released from rest move in a straight line."
+    },
+    {
+      "id": "C12PHY-01-149",
+      "q": "एकसमान वैद्युत क्षेत्र के लंबवत् वेग से प्रवेश करने वाले आवेशित कण का पथ कैसा होगा? / What is the trajectory of a charged particle entering perpendicular to a uniform electric field?",
+      "options": [
+        "वृत्ताकार / Circular",
+        "परवलयाकार / Parabolic",
+        "दीर्घवृत्ताकार / Elliptical",
+        "सरल रेखीय / Straight line"
+      ],
+      "answer": 1,
+      "explanation": "क्षैतिज वेग नियत और ऊर्ध्वाधर त्वरण नियत होने से पथ परवलयाकार होता है। / Constant horizontal velocity and constant vertical acceleration yield a parabola."
+    },
+    {
+      "id": "C12PHY-01-150",
+      "q": "दोनों आवेश +q और -q के बीच एक अनावेशित चालक गुटका रखने पर उनके बीच बल: / Placing an uncharged conducting slab completely between two charges reduces the force between them to:",
+      "options": [
+        "अपरिवर्तित / Unchanged",
+        "शून्य / Zero",
+        "आधा / Half",
+        "दोगुना / Double"
+      ],
+      "answer": 1,
+      "explanation": "चालक के लिए K = ∞, अतः संपूर्ण स्थान चालक से भरने पर F = F₀/∞ = 0। / K = ∞ for a conductor, so force reduces to zero."
+    },
+    {
+      "id": "C12PHY-01-151",
+      "q": "किसी साबुन के बुलबुले को ऋणावेशित करने पर उसकी त्रिज्या: / When a soap bubble is negatively charged, its radius:",
+      "options": [
+        "शून्य हो जाती है / Becomes zero",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "घट जाती है / Decreases",
+        "बढ़ जाती है / Increases"
+      ],
+      "answer": 3,
+      "explanation": "समान आवेशों के प्रतिकर्षण के कारण बाहर की ओर वैद्युत दाब लगता है जिससे त्रिज्या बढ़ जाती है। / Electrostatic repulsion between like charges expands the bubble."
+    },
+    {
+      "id": "C12PHY-01-152",
+      "q": "यदि साबुन के बुलबुले को धनावेशित किया जाए, तो उसकी त्रिज्या: / When a soap bubble is positively charged, its radius:",
+      "options": [
+        "फूटकर सिकुड़ जाती है / Shrinks",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "घट जाती है / Decreases",
+        "बढ़ जाती है / Increases"
+      ],
+      "answer": 3,
+      "explanation": "धनावेश होने पर भी समान आवेश एक-दूसरे को प्रतिकर्षित करते हैं, अतः त्रिज्या बढ़ती है। / Positive charges also repel each other, increasing the radius."
+    },
+    {
+      "id": "C12PHY-01-153",
+      "q": "आवेशित कण पर किसी भी क्षण लगने वाला बल उसके वेग पर निर्भर करता है या नहीं (स्थिरवैद्युत क्षेत्र में)? / Does the electrostatic force on a charge depend on its velocity?",
+      "options": [
+        "नहीं / No",
+        "केवल उच्च वेग पर / Only at high speed",
+        "हाँ, वेग के अनुक्रमानुपाती / Yes, proportional to velocity",
+        "हाँ, वेग के वर्ग के अनुक्रमानुपाती / Yes, proportional to v²"
+      ],
+      "answer": 0,
+      "explanation": "स्थिरवैद्युत बल F = qE केवल आवेश और वैद्युत क्षेत्र पर निर्भर करता है, वेग पर नहीं। / Electrostatic force F = qE is independent of velocity."
+    },
+    {
+      "id": "C12PHY-01-154",
+      "q": "1 कूलॉम आवेश को एक बिंदु से दूसरे बिंदु तक ले जाने में आवश्यक कार्य को क्या कहते हैं (वैद्युत क्षेत्र के विरुद्ध)? / Work done per unit positive test charge in moving it against an electric field is related to:",
+      "options": [
+        "वैद्युत विभवान्तर / Electric potential difference",
+        "वैद्युत धारा / Electric current",
+        "वैद्युत फ्लक्स / Electric flux",
+        "वैद्युत धारिता / Electric capacitance"
+      ],
+      "answer": 0,
+      "explanation": "विभवान्तर ΔV = W/q₀। / Potential difference ΔV = W/q₀."
+    },
+    {
+      "id": "C12PHY-01-155",
+      "q": "एक ठोस अचालक आवेशित गोले (त्रिज्या R, आवेश q) के भीतर केंद्र से r दूरी पर वैद्युत क्षेत्र है: / The electric field inside a uniformly charged solid insulating sphere of radius R at distance r (< R) from centre is:",
+      "options": [
+        "E = kqr / R³",
+        "E = kq / R²",
+        "E = kq / r²",
+        "शून्य / Zero"
+      ],
+      "answer": 0,
+      "explanation": "ठोस अचालक गोले के अंदर E = (1/4πε₀)(qr/R³), अर्थात् E ∝ r। / Inside a uniformly charged insulating sphere, E ∝ r."
+    },
+    {
+      "id": "C12PHY-01-156",
+      "q": "एकसमान आवेशित ठोस अचालक गोले के केंद्र पर (r = 0) वैद्युत क्षेत्र कितना होता है? / What is the electric field at the centre (r = 0) of a uniformly charged solid insulating sphere?",
+      "options": [
+        "शून्य / Zero",
+        "kq / R²",
+        "σ / ε₀",
+        "अनंत / Infinite"
+      ],
+      "answer": 0,
+      "explanation": "r = 0 रखने पर E = kq(0)/R³ = 0। / Setting r = 0 gives E = 0."
+    },
+    {
+      "id": "C12PHY-01-157",
+      "q": "वैद्युत क्षेत्र रेखाओं का कौन-सा गुण सत्य है? / Which property of electric field lines is TRUE?",
+      "options": [
+        "वे ऋणावेश से निकलती हैं / They originate from negative charges",
+        "वे एक-दूसरे को काटती हैं / They intersect each other",
+        "वे कभी बंद लूप नहीं बनातीं / They never form closed loops",
+        "वे चालक के अंदर होती हैं / They exist inside conductors"
+      ],
+      "answer": 2,
+      "explanation": "स्थिरवैद्युत क्षेत्र रेखाएँ + से - की ओर जाती हैं और बंद लूप नहीं बनातीं। / Electrostatic field lines go from + to - and never form closed loops."
+    },
+    {
+      "id": "C12PHY-01-158",
+      "q": "दो बिंदु आवेश वायु में रखने पर प्रतिकर्षित होते हैं; उनके बीच सबसे बड़ा आकर्षण संभव है जब: / Two point charges repel in air; the charge product q₁q₂ is:",
+      "options": [
+        "शून्य / Zero",
+        "ऋणात्मक (< 0) / Negative (< 0)",
+        "धनात्मक (> 0) / Positive (> 0)",
+        "अपरिभाषित / Undefined"
+      ],
+      "answer": 2,
+      "explanation": "प्रतिकर्षण तभी होता है जब दोनों आवेश सजातीय हों (q₁q₂ > 0)। / Repulsion occurs only when both charges are like charges."
+    },
+    {
+      "id": "C12PHY-01-159",
+      "q": "किसी निकाय में 1 C आवेश प्रवाहित करने पर कितने न्यूटन का बल 1 N/C क्षेत्र में लगेगा? / What force acts on a 1 C charge placed in an electric field of 1 N/C?",
+      "options": [
+        "1.6 × 10⁻¹⁹ N",
+        "0 N",
+        "1 N",
+        "9 × 10⁹ N"
+      ],
+      "answer": 2,
+      "explanation": "F = qE = 1 × 1 = 1 N। / F = qE = 1 × 1 = 1 N."
+    },
+    {
+      "id": "C12PHY-01-160",
+      "q": "एक आवेशित कण जिसका द्रव्यमान m और आवेश q है, विरामावस्था से एकसमान क्षेत्र E में समय t तक चलता है। इसका वेग होगा: / A particle of mass m and charge q starts from rest in a uniform field E for time t. Its velocity is:",
+      "options": [
+        "qE / mt",
+        "qEmt",
+        "qEt / m",
+        "mt / qE"
+      ],
+      "answer": 2,
+      "explanation": "v = u + at = 0 + (qE/m)t = qEt/m। / v = (qE/m)t."
+    },
+    {
+      "id": "C12PHY-01-161",
+      "q": "एकसमान क्षेत्र E में विरामावस्था से समय t में आवेश q (द्रव्यमान m) द्वारा प्राप्त गतिज ऊर्जा है: / The kinetic energy gained by charge q (mass m) from rest in uniform field E after time t is:",
+      "options": [
+        "qEt / 2m",
+        "q²Et / 2m",
+        "q²E²t² / 2m",
+        "qE²t² / m"
+      ],
+      "answer": 2,
+      "explanation": "K = ½mv² = ½m(qEt/m)² = q²E²t²/(2m)। / K = ½m(qEt/m)² = q²E²t²/(2m)."
+    },
+    {
+      "id": "C12PHY-01-162",
+      "q": "एक इलेक्ट्रॉन का द्रव्यमान m_e = 9.1 × 10⁻³¹ kg है। यदि इसे धनावेशित करने के लिए 10¹² इलेक्ट्रॉन निकाले जाएँ, तो द्रव्यमान में कमी होगी: / If 10¹² electrons are removed from a neutral body, the decrease in its mass is:",
+      "options": [
+        "9.1 × 10⁻¹² kg",
+        "9.1 × 10⁻¹⁹ kg",
+        "9.1 × 10⁻³¹ kg",
+        "1.6 × 10⁻⁷ kg"
+      ],
+      "answer": 1,
+      "explanation": "Δm = n × m_e = 10¹² × 9.1×10⁻³¹ = 9.1 × 10⁻¹⁹ kg। / Δm = 10¹² × 9.1×10⁻³¹ = 9.1 × 10⁻¹⁹ kg."
+    },
+    {
+      "id": "C12PHY-01-163",
+      "q": "निम्न में से कौन-सा समीकरण आवेशित कण पर लगने वाले वैद्युत और गुरुत्वाकर्षण बल के संतुलन को दर्शाता है (तेल बूँद प्रयोग)? / Which equation represents equilibrium of an oil drop in Millikan's experiment?",
+      "options": [
+        "qE = ma",
+        "qV = mg",
+        "qB = mg",
+        "qE = mg"
+      ],
+      "answer": 3,
+      "explanation": "मिलिकन प्रयोग में आवेशित तेल की बूँद के लिए qE = mg। / In Millikan's oil drop experiment, qE = mg."
+    },
+    {
+      "id": "C12PHY-01-164",
+      "q": "एक अनंत आवेशित रेखा से 2 cm दूरी पर वैद्युत क्षेत्र 9 × 10⁴ N/C है। रैखिक आवेश घनत्व λ होगा: / An infinite line charge produces a field of 9 × 10⁴ N/C at a distance of 2 cm. The linear charge density λ is:",
+      "options": [
+        "2 × 10⁻⁷ C/m",
+        "10⁻⁷ C/m",
+        "5 × 10⁻⁸ C/m",
+        "10⁻⁶ C/m"
+      ],
+      "answer": 1,
+      "explanation": "E = 2kλ/r ⇒ λ = Er/(2k) = (9×10⁴ × 0.02)/(2 × 9×10⁹) = 10⁻⁷ C/m। / λ = Er/(2k) = 10⁻⁷ C/m."
+    },
+    {
+      "id": "C12PHY-01-165",
+      "q": "एक समतल चादर का पृष्ठीय आवेश घनत्व 8.85 × 10⁻⁶ C/m² है। इसके समीप वैद्युत क्षेत्र की तीव्रता होगी: / A plane sheet has surface charge density 8.85 × 10⁻⁶ C/m². Electric field near it is:",
+      "options": [
+        "2.5 × 10⁵ N/C",
+        "5 × 10⁴ N/C",
+        "1 × 10⁶ N/C",
+        "5 × 10⁵ N/C"
+      ],
+      "answer": 3,
+      "explanation": "E = σ/(2ε₀) = (8.85×10⁻⁶)/(2×8.85×10⁻¹²) = 5 × 10⁵ N/C। / E = σ/(2ε₀) = 5 × 10⁵ N/C."
+    },
+    {
+      "id": "C12PHY-01-166",
+      "q": "10 cm त्रिज्या के चालक गोले पर 1.0 × 10⁻⁶ C आवेश है। इसके केंद्र से 5 cm दूरी पर वैद्युत क्षेत्र होगा: / A conducting sphere of radius 10 cm has charge 1.0 × 10⁻⁶ C. The electric field at 5 cm from centre is:",
+      "options": [
+        "3.6 × 10⁶ N/C",
+        "1.8 × 10⁶ N/C",
+        "9 × 10⁵ N/C",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "r = 5 cm < R = 10 cm, इसलिए गोले के भीतर E = 0। / Since r < R, the electric field inside the conductor is zero."
+    },
+    {
+      "id": "C12PHY-01-167",
+      "q": "10 cm त्रिज्या के चालक गोले पर 1.0 μC आवेश है। इसकी सतह पर वैद्युत क्षेत्र की तीव्रता होगी: / A conducting sphere of radius 10 cm has charge 1.0 μC. The electric field at its surface is:",
+      "options": [
+        "9 × 10⁵ N/C",
+        "9 × 10⁶ N/C",
+        "9 × 10⁴ N/C",
+        "0 N/C"
+      ],
+      "answer": 0,
+      "explanation": "E = kq/R² = (9×10⁹ × 10⁻⁶)/(0.1)² = 9 × 10⁵ N/C। / E = (9×10⁹ × 10⁻⁶)/0.01 = 9 × 10⁵ N/C."
+    },
+    {
+      "id": "C12PHY-01-168",
+      "q": "एक बंद घन की भुजा a है और यह एकसमान वैद्युत क्षेत्र E = E₀î में रखा है। घन से गुजरने वाला कुल फ्लक्स होगा: / A closed cube of side a is placed in a uniform electric field E = E₀î. Total flux through the cube is:",
+      "options": [
+        "शून्य / Zero",
+        "2E₀a²",
+        "6E₀a²",
+        "E₀a²"
+      ],
+      "answer": 0,
+      "explanation": "एकसमान क्षेत्र में जितनी क्षेत्र रेखाएँ प्रवेश करती हैं उतनी ही बाहर निकलती हैं, अतः Φ_net = 0। / In a uniform field, incoming flux equals outgoing flux, so net flux is zero."
+    },
+    {
+      "id": "C12PHY-01-169",
+      "q": "किसी क्षेत्र में वैद्युत फ्लक्स धनात्मक होने का अर्थ क्या है? / What does positive net electric flux out of a closed surface mean?",
+      "options": [
+        "भीतर कोई आवेश नहीं / No charge inside",
+        "भीतर नेट धनावेश है / Net enclosed charge is positive",
+        "भीतर नेट ऋणावेश है / Net enclosed charge is negative",
+        "क्षेत्र शून्य है / Field is zero"
+      ],
+      "answer": 1,
+      "explanation": "Φ = q_in/ε₀ > 0 ⇒ q_in > 0 (धनावेश)। / Positive outward flux indicates positive net enclosed charge."
+    },
+    {
+      "id": "C12PHY-01-170",
+      "q": "किसी क्षेत्र में वैद्युत फ्लक्स ऋणात्मक होने का अर्थ है: / Negative net electric flux out of a closed surface means:",
+      "options": [
+        "क्षेत्र एकसमान है / Field is uniform",
+        "भीतर नेट धनावेश है / Net enclosed charge is positive",
+        "भीतर नेट ऋणावेश है / Net enclosed charge is negative",
+        "भीतर द्विध्रुव है / Dipole is inside"
+      ],
+      "answer": 2,
+      "explanation": "Φ < 0 का अर्थ है कि अधिक रेखाएँ अंदर आ रही हैं, अतः भीतर नेट ऋणावेश है। / Negative net flux means net enclosed charge is negative."
+    },
+    {
+      "id": "C12PHY-01-171",
+      "q": "यदि एक बिंदु आवेश q को R त्रिज्या के गोले के केंद्र पर रखा जाए और फिर गोले से a दूरी (a < R) पर विस्थापित कर दिया जाए, तो कुल फ्लक्स: / If a point charge q inside a sphere of radius R is shifted off-centre (still inside), the total flux:",
+      "options": [
+        "घट जाएगा / Decreases",
+        "अपरिवर्तित रहेगा / Remains unchanged",
+        "बढ़ जाएगा / Increases",
+        "शून्य हो जाएगा / Becomes zero"
+      ],
+      "answer": 1,
+      "explanation": "गॉस नियम के अनुसार फ्लक्स आवेश की स्थिति पर नहीं, केवल परिबद्ध आवेश पर निर्भर करता है। / By Gauss's law, flux is independent of the charge's position inside the closed surface."
+    },
+    {
+      "id": "C12PHY-01-172",
+      "q": "एक प्रोटॉन और एक अल्फा कण (α-particle) पर आवेशों का अनुपात क्या है? / What is the ratio of charge on a proton to that on an alpha particle?",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 4",
+        "1 : 1"
+      ],
+      "answer": 0,
+      "explanation": "प्रोटॉन पर +e और अल्फा कण पर +2e आवेश होता है। / Proton has +e and alpha particle has +2e charge."
+    },
+    {
+      "id": "C12PHY-01-173",
+      "q": "दो बिंदु आवेशों के बीच आकर्षण या प्रतिकर्षण बल F का मान किस वैज्ञानिक के नियम से ज्ञात होता है? / Which scientist formulated the inverse-square law for force between point charges?",
+      "options": [
+        "कूलॉम / Coulomb",
+        "ओम / Ohm",
+        "गॉस / Gauss",
+        "फैराडे / Faraday"
+      ],
+      "answer": 0,
+      "explanation": "चार्ल्स ऑगस्टिन डी कूलॉम ने 1785 में कूलॉम का नियम प्रस्तुत किया। / Charles-Augustin de Coulomb formulated Coulomb's law."
+    },
+    {
+      "id": "C12PHY-01-174",
+      "q": "निर्वात् में 1 C के दो आवेश 1 km दूर रखे हैं। उनके बीच बल कितना होगा? / Two 1 C charges are placed 1 km apart in vacuum. The force between them is:",
+      "options": [
+        "9 × 10⁶ N",
+        "9 N",
+        "9 × 10³ N",
+        "9 × 10⁹ N"
+      ],
+      "answer": 2,
+      "explanation": "F = (9×10⁹ × 1 × 1) / (10³)² = 9 × 10³ N। / F = (9×10⁹)/10⁶ = 9 × 10³ N."
+    },
+    {
+      "id": "C12PHY-01-175",
+      "q": "काँच (K ≈ 5) के माध्यम में रखे दो आवेशों के बीच बल निर्वात् की तुलना में: / Compared to vacuum, the force between two charges in glass (K ≈ 5) is:",
+      "options": [
+        "5 गुना कम होता है / 5 times smaller",
+        "5 गुना अधिक होता है / 5 times larger",
+        "समान होता है / Same",
+        "25 गुना कम होता है / 25 times smaller"
+      ],
+      "answer": 0,
+      "explanation": "F_glass = F_vac / K = F_vac / 5। / F_glass = F_vac / 5."
+    },
+    {
+      "id": "C12PHY-01-176",
+      "q": "दो आवेशित कण +2 μC और +8 μC एक-दूसरे से 30 cm दूर हैं। +2 μC से कितनी दूरी पर वैद्युत क्षेत्र शून्य होगा? / Two charges +2 μC and +8 μC are 30 cm apart. At what distance from +2 μC is the electric field zero?",
+      "options": [
+        "20 cm",
+        "5 cm",
+        "15 cm",
+        "10 cm"
+      ],
+      "answer": 3,
+      "explanation": "√(2)/x = √(8)/(30-x) ⇒ 1/x = 2/(30-x) ⇒ 3x = 30 ⇒ x = 10 cm। / 1/x = 2/(30-x) ⇒ x = 10 cm."
+    },
+    {
+      "id": "C12PHY-01-177",
+      "q": "एक छोटा द्विध्रुव जिसका आघूर्ण p है, x-अक्ष पर मूल बिंदु पर रखा है। बिंदु (r, 0) पर क्षेत्र की तीव्रता होगी: / A short dipole of moment p is at the origin along the x-axis. Field at (r, 0) is:",
+      "options": [
+        "kp / r²",
+        "2kp / r³",
+        "kp / r³",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "(r, 0) अक्षीय स्थिति है, अतः E = 2kp/r³। / (r, 0) lies on the axial line, so E = 2kp/r³."
+    },
+    {
+      "id": "C12PHY-01-178",
+      "q": "एक द्विध्रुव मूल बिंदु पर x-अक्ष के अनुदिश रखा है। बिंदु (0, r) पर वैद्युत क्षेत्र की तीव्रता होगी: / A short dipole is at the origin along the x-axis. Field magnitude at (0, r) is:",
+      "options": [
+        "kp / r²",
+        "0",
+        "2kp / r³",
+        "kp / r³"
+      ],
+      "answer": 3,
+      "explanation": "(0, r) निरक्षीय स्थिति है, अतः E = kp/r³। / (0, r) lies on the equatorial line, so E = kp/r³."
+    },
+    {
+      "id": "C12PHY-01-179",
+      "q": "द्विध्रुव के कारण वैद्युत क्षेत्र E और दूरी r के बीच संबंध log E बनाम log r ग्राफ की प्रवणता (slope) क्या होगी? / What is the slope of the log E vs log r graph for a short electric dipole?",
+      "options": [
+        "-2",
+        "-1",
+        "+3",
+        "-3"
+      ],
+      "answer": 3,
+      "explanation": "E = C r⁻³ ⇒ log E = log C - 3 log r; प्रवणता = -3। / Slope of log E vs log r is -3."
+    },
+    {
+      "id": "C12PHY-01-180",
+      "q": "बिंदु आवेश के लिए log E बनाम log r ग्राफ की प्रवणता (slope) क्या होगी? / What is the slope of the log E vs log r graph for a point charge?",
+      "options": [
+        "-1",
+        "+2",
+        "-2",
+        "-3"
+      ],
+      "answer": 2,
+      "explanation": "E = kq r⁻² ⇒ log E = log(kq) - 2 log r; प्रवणता = -2। / Slope of log E vs log r is -2."
+    }
+  ]
+}

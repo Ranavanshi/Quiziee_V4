@@ -1,0 +1,1867 @@
+{
+  "chapter": 4,
+  "chapterName": "गतिमान आवेश और चुम्बकत्व / Moving Charges and Magnetism",
+  "subject": "Physics",
+  "questions": [
+    {
+      "id": "C12PHY-04-001",
+      "q": "चुम्बकीय क्षेत्र (B) का SI मात्रक क्या है? / What is the SI unit of magnetic field (B)?",
+      "options": [
+        "हेनरी (H)",
+        "गॉस (G)",
+        "वेबर (Wb)",
+        "टेस्ला (T) या Wb/m² / Tesla (T) or Wb/m²"
+      ],
+      "answer": 3,
+      "explanation": "SI पद्धति में चुम्बकीय क्षेत्र का मात्रक टेस्ला (T) = N/(A·m) = Wb/m² है। / SI unit of B is tesla (T) = N/(A·m) = Wb/m²."
+    },
+    {
+      "id": "C12PHY-04-002",
+      "q": "1 टेस्ला (1 T) कितने गॉस (Gauss) के बराबर होता है? / 1 tesla equals how many gauss?",
+      "options": [
+        "10⁻⁴ गॉस / 10⁻⁴ gauss",
+        "10² गॉस / 10² gauss",
+        "10⁶ गॉस / 10⁶ gauss",
+        "10⁴ गॉस / 10⁴ gauss"
+      ],
+      "answer": 3,
+      "explanation": "गॉस CGS मात्रक है और 1 T = 10⁴ G। / 1 tesla = 10⁴ gauss."
+    },
+    {
+      "id": "C12PHY-04-003",
+      "q": "चुम्बकीय क्षेत्र की तीव्रता (B) का विमीय सूत्र है: / The dimensional formula of magnetic field (B) is:",
+      "options": [
+        "[M T⁻² A⁻¹]",
+        "[M L T⁻² A⁻¹]",
+        "[M L² T⁻² A⁻¹]",
+        "[M T⁻¹ A⁻¹]"
+      ],
+      "answer": 0,
+      "explanation": "F = ILB ⇒ [B] = [MLT⁻²]/([A][L]) = [MT⁻²A⁻¹]। / [B] = [MT⁻²A⁻¹]."
+    },
+    {
+      "id": "C12PHY-04-004",
+      "q": "ओर्स्टेड (Oersted) के प्रयोग ने क्या सिद्ध किया? / What did Oersted's experiment demonstrate?",
+      "options": [
+        "चुम्बक आवेश उत्पन्न करता है / Magnets create charge",
+        "विद्युत धारा चुम्बकीय क्षेत्र उत्पन्न करती है / Electric current produces a magnetic field",
+        "प्रकाश विद्युत चुम्बकीय तरंग है / Light is an EM wave",
+        "धारा से ऊष्मा उत्पन्न होती है / Current produces heat"
+      ],
+      "answer": 1,
+      "explanation": "धारावाही तार के पास चुम्बकीय सुई में विक्षेप दर्शाता है कि धारा चुम्बकीय क्षेत्र बनाती है। / Deflection of a compass needle near a current-carrying wire."
+    },
+    {
+      "id": "C12PHY-04-005",
+      "q": "गतिमान आवेश q (वेग v⃗) पर चुम्बकीय क्षेत्र B⃗ में लगने वाला चुम्बकीय बल है: / Magnetic force on a charge q moving with velocity v⃗ in magnetic field B⃗ is:",
+      "options": [
+        "F⃗ = q(v⃗ × B⃗)",
+        "F⃗ = q(v⃗ · B⃗)",
+        "F⃗ = q(B⃗ × v⃗)",
+        "F⃗ = (v⃗ × B⃗)/q"
+      ],
+      "answer": 0,
+      "explanation": "परिमाण F = qvB sinθ और दिशा दाएँ हाथ के नियम से प्राप्त होती है। / F = qvB sinθ, perpendicular to both v⃗ and B⃗."
+    },
+    {
+      "id": "C12PHY-04-006",
+      "q": "लॉरेंज बल (Lorentz force) का पूर्ण सदिश सूत्र है: / The complete vector formula for Lorentz force is:",
+      "options": [
+        "F⃗ = q[E⃗ + (B⃗ × v⃗)]",
+        "F⃗ = q(v⃗ × B⃗)",
+        "F⃗ = q[E⃗ + (v⃗ × B⃗)]",
+        "F⃗ = q(E⃗ · B⃗)"
+      ],
+      "answer": 2,
+      "explanation": "यह वैद्युत और चुम्बकीय बलों का सदिश योग है। / Sum of electric force qE⃗ and magnetic force q(v⃗×B⃗)."
+    },
+    {
+      "id": "C12PHY-04-007",
+      "q": "स्थिर आवेश (v = 0) पर एकसमान चुम्बकीय क्षेत्र में लगने वाला चुम्बकीय बल होता है: / The magnetic force on a stationary charge (v = 0) in a uniform magnetic field is:",
+      "options": [
+        "qB",
+        "qEB",
+        "शून्य / Zero",
+        "अनंत / Infinite"
+      ],
+      "answer": 2,
+      "explanation": "F = qvB sinθ में v = 0 रखने पर F = 0। / Magnetic force acts only on moving charges."
+    },
+    {
+      "id": "C12PHY-04-008",
+      "q": "एक आवेशित कण चुम्बकीय क्षेत्र की दिशा के समानांतर (θ = 0° या 180°) प्रवेश करता है। उस पर चुम्बकीय बल होगा: / A charged particle moves parallel (θ = 0° or 180°) to a uniform magnetic field. The magnetic force is:",
+      "options": [
+        "qvB/2",
+        "शून्य / Zero",
+        "qvB",
+        "2qvB"
+      ],
+      "answer": 1,
+      "explanation": "sin0° = sin180° = 0, अतः F = 0; कण सीधी रेखा में चलता रहता है। / sin0° = 0, so F = 0."
+    },
+    {
+      "id": "C12PHY-04-009",
+      "q": "चुम्बकीय बल द्वारा किसी गतिमान आवेशित कण पर किया गया कार्य सदैव होता है: / Work done by a magnetic force on a moving charged particle is always:",
+      "options": [
+        "धनात्मक / Positive",
+        "qvB",
+        "शून्य / Zero",
+        "½mv²"
+      ],
+      "answer": 2,
+      "explanation": "चुम्बकीय बल सदैव वेग के लंबवत् होता है (F⃗ ⊥ v⃗), अतः dW = F⃗·v⃗dt = 0। / Since F⃗ ⊥ v⃗, work done is always zero."
+    },
+    {
+      "id": "C12PHY-04-010",
+      "q": "एकसमान चुम्बकीय क्षेत्र गतिमान आवेशित कण की किस राशि को बदलता है? / A uniform magnetic field can change which quantity of a moving charged particle?",
+      "options": [
+        "केवल वेग की दिशा (और संवेग की दिशा) / Direction of velocity (and momentum)",
+        "गतिज ऊर्जा / Kinetic energy",
+        "आवेश / Charge",
+        "चाल / Speed"
+      ],
+      "answer": 0,
+      "explanation": "कार्य शून्य होने से चाल व गतिज ऊर्जा नियत रहते हैं, केवल दिशा बदलती है। / Speed and KE stay constant; only direction changes."
+    },
+    {
+      "id": "C12PHY-04-011",
+      "q": "जब आवेशित कण एकसमान चुम्बकीय क्षेत्र के लंबवत् (θ = 90°) प्रवेश करता है, तो उसका पथ कैसा होता है? / What is the path of a charged particle entering perpendicular (θ = 90°) to a uniform magnetic field?",
+      "options": [
+        "परवलयाकार / Parabolic",
+        "सरल रेखीय / Straight line",
+        "दीर्घवृत्ताकार / Elliptical",
+        "वृत्ताकार / Circular"
+      ],
+      "answer": 3,
+      "explanation": "चुम्बकीय बल आवश्यक अभिकेंद्र बल प्रदान करता है: qvB = mv²/r। / Magnetic force provides centripetal force, producing circular motion."
+    },
+    {
+      "id": "C12PHY-04-012",
+      "q": "एकसमान चुम्बकीय क्षेत्र में लंबवत् प्रवेश करने वाले आवेशित कण की वृत्तीय कक्षा की त्रिज्या है: / Radius of circular path of charge q (mass m, speed v) moving perpendicular to magnetic field B is:",
+      "options": [
+        "r = mvB / q",
+        "r = mB / (qv)",
+        "r = mv / (qB)",
+        "r = qB / (mv)"
+      ],
+      "answer": 2,
+      "explanation": "mv²/r = qvB ⇒ r = mv/(qB)। / r = mv/(qB)."
+    },
+    {
+      "id": "C12PHY-04-013",
+      "q": "एकसमान चुम्बकीय क्षेत्र में आवेशित कण के परिक्रमण का आवर्तकाल (T) है: / Time period (T) of revolution of a charged particle in a uniform magnetic field is:",
+      "options": [
+        "T = 2πqB / m",
+        "T = 2πmv / (qB)",
+        "T = 2πm / (qB)",
+        "T = qB / (2πm)"
+      ],
+      "answer": 2,
+      "explanation": "T = 2πr/v = 2πm/(qB), जो वेग v व त्रिज्या r से स्वतंत्र है। / T = 2πm/(qB), independent of speed and radius."
+    },
+    {
+      "id": "C12PHY-04-014",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] साइक्लोट्रॉन आवृत्ति (f = 1/T) का सूत्र है: / The formula for cyclotron frequency is:",
+      "options": [
+        "f = qB / m",
+        "f = 2πm / (qB)",
+        "f = qvB / (2πm)",
+        "f = qB / (2πm)"
+      ],
+      "answer": 3,
+      "explanation": "आवृत्ति केवल q/m और B पर निर्भर करती है। / Cyclotron frequency depends only on q/m and B. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-04-015",
+      "q": "यदि एक आवेशित कण चुम्बकीय क्षेत्र से न्यून कोण θ (0° < θ < 90°) पर प्रवेश करे, तो उसका पथ होगा: / If a charged particle enters a uniform magnetic field at an angle θ (0° < θ < 90°), its path is:",
+      "options": [
+        "कुंडलिनी (हेलिकल) / Helical",
+        "वृत्ताकार / Circular",
+        "सरल रेखीय / Straight line",
+        "परवलयाकार / Parabolic"
+      ],
+      "answer": 0,
+      "explanation": "लंबवत् घटक वृत्तीय गति और समानांतर घटक रेखीय गति मिलकर हेलिक्स बनाते हैं। / Combined circular and linear motions produce a helix."
+    },
+    {
+      "id": "C12PHY-04-016",
+      "q": "हेलिकल पथ की पिच (pitch) का सूत्र है: / The pitch of the helical path of a charged particle in a magnetic field is:",
+      "options": [
+        "p = mv / (qB)",
+        "p = qB / (mv)",
+        "p = (v cosθ) × (2πm / qB)",
+        "p = (v sinθ) × (2πm / qB)"
+      ],
+      "answer": 2,
+      "explanation": "पिच = समानांतर वेग (v cosθ) × आवर्तकाल (T)। / Pitch = v∥ × T."
+    },
+    {
+      "id": "C12PHY-04-017",
+      "q": "वेग चयनकर्ता (velocity selector) में जब E⃗ और B⃗ परस्पर लंबवत् हों, तो बिना विक्षेपित हुए गुजरने वाले कण का वेग है: / In a velocity selector with crossed E⃗ and B⃗ fields, undeflected particles have speed:",
+      "options": [
+        "v = B / E",
+        "v = E / B",
+        "v = E × B",
+        "v = √(EB)"
+      ],
+      "answer": 1,
+      "explanation": "संतुलन के लिए qE = qvB ⇒ v = E/B। / From qE = qvB, v = E/B."
+    },
+    {
+      "id": "C12PHY-04-018",
+      "q": "निर्वात् की चुम्बकशीलता (μ₀) का मान SI मात्रक में है: / The value of permeability of free space (μ₀) in SI units is:",
+      "options": [
+        "9 × 10⁹ T m A⁻¹",
+        "8.85 × 10⁻¹² T m A⁻¹",
+        "4π × 10⁷ T m A⁻¹",
+        "4π × 10⁻⁷ T m A⁻¹"
+      ],
+      "answer": 3,
+      "explanation": "μ₀ = 4π × 10⁻⁷ N/A² या T·m/A। / μ₀ = 4π × 10⁻⁷ T m A⁻¹."
+    },
+    {
+      "id": "C12PHY-04-019",
+      "q": "μ₀ / (4π) का संख्यात्मक मान है: / The numerical value of μ₀ / (4π) is:",
+      "options": [
+        "9 × 10⁹ T m A⁻¹",
+        "10⁻⁷ T m A⁻¹",
+        "4π × 10⁻⁷ T m A⁻¹",
+        "10⁷ T m A⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "μ₀/(4π) = 10⁻⁷ N/A²। / μ₀/(4π) = 10⁻⁷ T m A⁻¹."
+    },
+    {
+      "id": "C12PHY-04-020",
+      "q": "μ₀ का विमीय सूत्र क्या है? / What is the dimensional formula of μ₀?",
+      "options": [
+        "[M T⁻² A⁻¹]",
+        "[M L² T⁻² A⁻²]",
+        "[M L T⁻² A⁻²]",
+        "[M⁻¹ L⁻³ T⁴ A²]"
+      ],
+      "answer": 2,
+      "explanation": "[μ₀] = [B][L]/[A] = [MT⁻²A⁻¹][L]/[A] = [MLT⁻²A⁻²]। / [μ₀] = [MLT⁻²A⁻²]."
+    },
+    {
+      "id": "C12PHY-04-021",
+      "q": "1/√(μ₀ε₀) का मात्रक और विमाएँ किस भौतिक राशि के समान हैं? / The quantity 1/√(μ₀ε₀) has the same units and dimensions as:",
+      "options": [
+        "आवृत्ति / Frequency",
+        "चाल (वेग) / Speed (velocity)",
+        "बल / Force",
+        "त्वरण / Acceleration"
+      ],
+      "answer": 1,
+      "explanation": "c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s (प्रकाश की चाल)। / Equals the speed of light c."
+    },
+    {
+      "id": "C12PHY-04-022",
+      "q": "बायो-सावर्ट नियम (Biot-Savart law) का सूत्र है: / The mathematical expression of Biot-Savart law is:",
+      "options": [
+        "dB = (μ₀ / 4π) (I dl cosθ / r²)",
+        "dB = (μ₀ / 4π) (I dl / r)",
+        "dB = μ₀ I dl / r²",
+        "dB = (μ₀ / 4π) (I dl sinθ / r²)"
+      ],
+      "answer": 3,
+      "explanation": "यह धारा अल्पांश I dl⃗ के कारण चुम्बकीय क्षेत्र देता है। / Gives magnetic field due to current element I dl⃗."
+    },
+    {
+      "id": "C12PHY-04-023",
+      "q": "बायो-सावर्ट नियम का सदिश रूप है: / The vector form of Biot-Savart law is:",
+      "options": [
+        "dB⃗ = (μ₀ / 4π) [I (r̂ × dl⃗) / r²]",
+        "dB⃗ = μ₀ [I (dl⃗ × r⃗) / r²]",
+        "dB⃗ = (μ₀ / 4π) [I (dl⃗ × r̂) / r²]",
+        "dB⃗ = (μ₀ / 4π) [I (dl⃗ · r̂) / r²]"
+      ],
+      "answer": 2,
+      "explanation": "दिशा dl⃗ × r⃗ के अनुदिश होती है। / Direction is along dl⃗ × r⃗."
+    },
+    {
+      "id": "C12PHY-04-024",
+      "q": "त्रिज्या R और धारा I वाले वृत्ताकार धारावाही लूप के केंद्र पर चुम्बकीय क्षेत्र है: / Magnetic field at the centre of a circular current loop of radius R carrying current I is:",
+      "options": [
+        "B = μ₀ I R / 2",
+        "B = μ₀ I / (2R)",
+        "B = μ₀ I / (2πR)",
+        "B = μ₀ I / (4πR)"
+      ],
+      "answer": 1,
+      "explanation": "N फेरों की कुंडली के लिए B = μ₀NI/(2R)। / For N turns, B = μ₀NI/(2R)."
+    },
+    {
+      "id": "C12PHY-04-025",
+      "q": "N फेरों वाली वृत्ताकार कुंडली (त्रिज्या R, धारा I) के केंद्र पर चुम्बकीय क्षेत्र होता है: / Magnetic field at the centre of a circular coil of N turns, radius R, and current I is:",
+      "options": [
+        "μ₀ N I / R²",
+        "μ₀ N I / (2R)",
+        "μ₀ I / (2NR)",
+        "μ₀ N I / (2πR)"
+      ],
+      "answer": 1,
+      "explanation": "प्रत्येक फेरे का क्षेत्र जुड़कर N गुना हो जाता है। / B = μ₀NI/(2R)."
+    },
+    {
+      "id": "C12PHY-04-026",
+      "q": "त्रिज्या R के वृत्ताकार लूप की अक्ष पर केंद्र से x दूरी पर चुम्बकीय क्षेत्र का सूत्र है: / Magnetic field on the axis of a circular loop of radius R at distance x from centre is:",
+      "options": [
+        "B = μ₀ I / [2(R² + x²)¹/²]",
+        "B = μ₀ I R / [2(R² + x²)]",
+        "B = μ₀ I R² / [2(R² + x²)³/²]",
+        "B = μ₀ I x² / [2(R² + x²)³/²]"
+      ],
+      "answer": 2,
+      "explanation": "x = 0 रखने पर B = μ₀I/(2R) प्राप्त होता है। / Reduces to μ₀I/(2R) at x = 0."
+    },
+    {
+      "id": "C12PHY-04-027",
+      "q": "θ कोण के वृत्ताकार चाप (त्रिज्या R, धारा I) के केंद्र पर चुम्बकीय क्षेत्र है: / Magnetic field at the centre of a circular arc subtending angle θ (in radians) is:",
+      "options": [
+        "B = μ₀ I / (2Rθ)",
+        "B = μ₀ I θ / (4πR)",
+        "B = μ₀ I θ / (2R)",
+        "B = μ₀ I θ / (2πR)"
+      ],
+      "answer": 1,
+      "explanation": "पूर्ण वृत्त θ = 2π रखने पर B = μ₀I/(2R) मिलता है। / For θ = 2π, gives μ₀I/(2R)."
+    },
+    {
+      "id": "C12PHY-04-028",
+      "q": "एक अनंत लंबाई के सीधे धारावाही तार से लंबवत् दूरी r पर चुम्बकीय क्षेत्र होता है: / Magnetic field at perpendicular distance r from an infinitely long straight current-carrying wire is:",
+      "options": [
+        "B = μ₀ I / (2r)",
+        "B = μ₀ I / (2πr)",
+        "B = μ₀ I / (4πr²)",
+        "B = μ₀ I r / (2π)"
+      ],
+      "answer": 1,
+      "explanation": "यह तार से दूरी r के व्युत्क्रमानुपाती (1/r) होता है। / B ∝ 1/r."
+    },
+    {
+      "id": "C12PHY-04-029",
+      "q": "सीधे धारावाही तार के चारों ओर चुम्बकीय क्षेत्र रेखाएँ कैसी होती हैं? / Magnetic field lines around a straight current-carrying wire are:",
+      "options": [
+        "सीधी समानांतर रेखाएँ / Straight parallel lines",
+        "संकेंद्रीय वृत्त / Concentric circles",
+        "त्रिज्यीय बाहर की ओर / Radially outward",
+        "परवलय / Parabolas"
+      ],
+      "answer": 1,
+      "explanation": "दाएँ हाथ के अंगूठे के नियम से क्षेत्र रेखाएँ तार के लंबवत् तल में संकेंद्रीय वृत्त होती हैं। / Concentric circles in a plane perpendicular to the wire."
+    },
+    {
+      "id": "C12PHY-04-030",
+      "q": "किसी सीधे धारावाही तार की दिशा ज्ञात करने का नियम कौन-सा है? / Which rule gives the direction of magnetic field around a straight current-carrying wire?",
+      "options": [
+        "फ्लेमिंग का बाएँ हाथ का नियम / Fleming's left-hand rule",
+        "दाएँ हाथ के अंगूठे का नियम / Right-hand thumb rule",
+        "फ्लेमिंग का दाएँ हाथ का नियम / Fleming's right-hand rule",
+        "लेंज का नियम / Lenz's law"
+      ],
+      "answer": 1,
+      "explanation": "अंगूठा धारा की दिशा में रखने पर मुड़ी हुई अंगुलियाँ चुम्बकीय क्षेत्र दर्शाती हैं। / Thumb along current, curled fingers show B."
+    },
+    {
+      "id": "C12PHY-04-031",
+      "q": "बायो-सावर्ट नियम और कूलॉम नियम में एक प्रमुख समानता क्या है? / What is a major similarity between Biot-Savart law and Coulomb's law?",
+      "options": [
+        "दोनों व्युत्क्रम वर्ग नियम (1/r²) का पालन करते हैं / Both obey the inverse-square law (1/r²)",
+        "दोनों अदिश हैं / Both are scalar",
+        "दोनों कोण पर निर्भर नहीं करते / Both are independent of angle",
+        "दोनों केवल स्थिर आवेश के लिए हैं / Both apply to static charges only"
+      ],
+      "answer": 0,
+      "explanation": "दोनों में क्षेत्र दूरी के वर्ग के व्युत्क्रमानुपाती होता है। / Both vary as 1/r²."
+    },
+    {
+      "id": "C12PHY-04-032",
+      "q": "ऐम्पियर के परिपथीय नियम (Ampere's circuital law) का गणितीय रूप है: / The mathematical form of Ampere's circuital law is:",
+      "options": [
+        "∮ E⃗ · dl⃗ = μ₀ I_enclosed",
+        "∮ B⃗ · dA⃗ = μ₀ I_enclosed",
+        "∮ B⃗ · dl⃗ = I_enclosed / μ₀",
+        "∮ B⃗ · dl⃗ = μ₀ I_enclosed"
+      ],
+      "answer": 3,
+      "explanation": "किसी बंद लूप के अनुदिश B⃗ का रेखा समाकलन परिबद्ध धारा का μ₀ गुना होता है। / Line integral of B⃗ around a closed loop equals μ₀ I_enclosed."
+    },
+    {
+      "id": "C12PHY-04-033",
+      "q": "एक लंबी सीधी परिनालिका (solenoid) के भीतर (केंद्र के समीप) चुम्बकीय क्षेत्र होता है: / Magnetic field well inside a long straight solenoid with n turns per unit length and current I is:",
+      "options": [
+        "B = μ₀ n I / 2",
+        "B = μ₀ I / (2πn)",
+        "शून्य / Zero",
+        "B = μ₀ n I"
+      ],
+      "answer": 3,
+      "explanation": "जहाँ n = N/L प्रति एकांक लंबाई में फेरों की संख्या है। / Inside a long solenoid, field is uniform and equals μ₀nI."
+    },
+    {
+      "id": "C12PHY-04-034",
+      "q": "एक लंबी परिनालिका के किसी एक सिरे (end) पर चुम्बकीय क्षेत्र लगभग कितना होता है? / Magnetic field at one end of a long straight solenoid is approximately:",
+      "options": [
+        "शून्य / Zero",
+        "2 μ₀ n I",
+        "½ μ₀ n I",
+        "μ₀ n I"
+      ],
+      "answer": 2,
+      "explanation": "सिरों पर चुम्बकीय क्षेत्र मध्य के क्षेत्र का आधा होता है। / Half the field inside the middle of the solenoid."
+    },
+    {
+      "id": "C12PHY-04-035",
+      "q": "यदि परिनालिका के भीतर लोहे जैसी नर्म लोहे (soft iron) की क्रोड रख दी जाए, तो चुम्बकीय क्षेत्र: / If a soft iron core (relative permeability μᵣ) is placed inside a solenoid, the magnetic field becomes:",
+      "options": [
+        "शून्य हो जाता है / Becomes zero",
+        "μᵣ गुना बढ़ जाता है / Increases μᵣ times",
+        "μᵣ गुना घट जाता है / Decreases μᵣ times",
+        "अपरिवर्तित रहता है / Remains unchanged"
+      ],
+      "answer": 1,
+      "explanation": "B = μ₀μᵣnI। / Soft iron strongly concentrates magnetic field lines."
+    },
+    {
+      "id": "C12PHY-04-036",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] टोरोइड (toroid) के भीतर चुम्बकीय क्षेत्र का सूत्र है: / Magnetic field inside a toroid of mean radius r and total turns N is:",
+      "options": [
+        "शून्य / Zero",
+        "B = μ₀ N I / (2πr)",
+        "B = μ₀ N I",
+        "B = μ₀ I / (2πr)"
+      ],
+      "answer": 1,
+      "explanation": "प्रति एकांक लंबाई फेरे n = N/(2πr) रखने पर B = μ₀nI। / B = μ₀NI/(2πr). [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-04-037",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] एक आदर्श टोरोइड के केंद्रीय रिक्त स्थान और बाहर चुम्बकीय क्षेत्र होता है: / The magnetic field in the open space inside and outside an ideal toroid is:",
+      "options": [
+        "अनंत / Infinite",
+        "½ μ₀ n I",
+        "μ₀ n I",
+        "शून्य / Zero"
+      ],
+      "answer": 3,
+      "explanation": "अंदर के लूप में कोई धारा नहीं और बाहर नेट धारा शून्य होती है। / Net enclosed current is zero both inside the hole and outside. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-04-038",
+      "q": "एकसमान चुम्बकीय क्षेत्र B⃗ में रखे धारावाही चालक (लंबाई l, धारा I) पर लगने वाला बल है: / Force on a straight conductor of length l carrying current I in a uniform magnetic field B⃗ is:",
+      "options": [
+        "F⃗ = I (B⃗ × l⃗)",
+        "F = I l B cosθ",
+        "F⃗ = I (l⃗ · B⃗)",
+        "F⃗ = I (l⃗ × B⃗)"
+      ],
+      "answer": 3,
+      "explanation": "परिमाण F = IlB sinθ तथा दिशा फ्लेमिंग के बाएँ हाथ के नियम से दी जाती है। / Magnitude is IlB sinθ."
+    },
+    {
+      "id": "C12PHY-04-039",
+      "q": "चुम्बकीय क्षेत्र में धारावाही चालक पर लगने वाले बल की दिशा ज्ञात करने का नियम है: / The direction of force on a current-carrying conductor in a magnetic field is given by:",
+      "options": [
+        "किरचॉफ का नियम / Kirchhoff's rule",
+        "गॉस का नियम / Gauss's law",
+        "फ्लेमिंग का बाएँ हाथ का नियम / Fleming's left-hand rule",
+        "फ्लेमिंग का दाएँ हाथ का नियम / Fleming's right-hand rule"
+      ],
+      "answer": 2,
+      "explanation": "तर्जनी B, मध्यमा I, तो अंगूठा बल F की दिशा बताता है। / Forefinger: B, middle: I, thumb: F."
+    },
+    {
+      "id": "C12PHY-04-040",
+      "q": "दो अनंत समानांतर सीधे धारावाही तारों (धाराएँ I₁, I₂, दूरी d) के बीच प्रति एकांक लंबाई बल होता है: / Force per unit length between two parallel straight wires carrying currents I₁ and I₂ at separation d is:",
+      "options": [
+        "F/L = μ₀ I₁ I₂ d / (2π)",
+        "F/L = μ₀ I₁ I₂ / (2d)",
+        "F/L = μ₀ I₁ I₂ / (2πd)",
+        "F/L = μ₀ I₁ I₂ / (4πd²)"
+      ],
+      "answer": 2,
+      "explanation": "इसी सूत्र के आधार पर 1 एम्पियर की SI परिभाषा दी गई है। / Used to define the SI unit ampere."
+    },
+    {
+      "id": "C12PHY-04-041",
+      "q": "दो समानांतर तारों में जब समान दिशा में धारा बहती है, तो वे एक-दूसरे को: / Two parallel wires carrying currents in the SAME direction:",
+      "options": [
+        "प्रतिकर्षित करते हैं / Repel each other",
+        "कोई बल नहीं लगाते / Exert no force",
+        "आकर्षित करते हैं / Attract each other",
+        "घूमने लगते हैं / Rotate"
+      ],
+      "answer": 2,
+      "explanation": "समान दिशा की धाराएँ आकर्षण और विपरीत दिशा की धाराएँ प्रतिकर्षण उत्पन्न करती हैं। / Like currents attract; unlike currents repel."
+    },
+    {
+      "id": "C12PHY-04-042",
+      "q": "दो समानांतर तारों में जब विपरीत दिशाओं में धारा प्रवाहित हो, तो उनके बीच बल होता है: / Two parallel wires carrying currents in OPPOSITE directions:",
+      "options": [
+        "शून्य / Zero",
+        "लंबवत् / Perpendicular",
+        "प्रतिकर्षण बल / Repulsive force",
+        "आकर्षण बल / Attractive force"
+      ],
+      "answer": 2,
+      "explanation": "विपरीत दिशा की धाराएँ एक-दूसरे को प्रतिकर्षित करती हैं। / Opposite currents repel each other."
+    },
+    {
+      "id": "C12PHY-04-043",
+      "q": "1 एम्पियर वह धारा है जो निर्वात् में 1 m दूरी पर रखे दो समानांतर लंबे तारों के बीच प्रति मीटर कितना बल उत्पन्न करे? / 1 ampere produces what force per metre between two parallel wires 1 m apart in vacuum?",
+      "options": [
+        "1 × 10⁻⁷ N/m",
+        "1 N/m",
+        "4π × 10⁻⁷ N/m",
+        "2 × 10⁻⁷ N/m"
+      ],
+      "answer": 3,
+      "explanation": "F/L = (4π×10⁻⁷ × 1 × 1)/(2π × 1) = 2 × 10⁻⁷ N/m। / F/L = 2 × 10⁻⁷ N/m."
+    },
+    {
+      "id": "C12PHY-04-044",
+      "q": "एकसमान चुम्बकीय क्षेत्र B में रखी धारावाही कुंडली (N फेरे, क्षेत्रफल A, धारा I) पर लगने वाला बल-आघूर्ण है: / Torque on a current-carrying coil (N turns, area A, current I) in a uniform magnetic field B is:",
+      "options": [
+        "τ = I A B",
+        "τ = N I A B cosθ",
+        "τ = N I A B sinθ",
+        "τ = N I B / A"
+      ],
+      "answer": 2,
+      "explanation": "जहाँ θ क्षेत्रफल सदिश (अभिलंब) और B⃗ के बीच का कोण है। / θ is angle between normal to coil and B⃗."
+    },
+    {
+      "id": "C12PHY-04-045",
+      "q": "एक धारावाही लूप का चुम्बकीय द्विध्रुव आघूर्ण (M) होता है: / Magnetic dipole moment (M) of a current loop of N turns, area A, and current I is:",
+      "options": [
+        "M = N I / A",
+        "M = I / (N A)",
+        "M = I A / N",
+        "M = N I A"
+      ],
+      "answer": 3,
+      "explanation": "सदिश रूप में τ⃗ = M⃗ × B⃗। / M = NIA, directed along the area vector."
+    },
+    {
+      "id": "C12PHY-04-046",
+      "q": "चुम्बकीय द्विध्रुव आघूर्ण (M) का SI मात्रक है: / The SI unit of magnetic dipole moment is:",
+      "options": [
+        "Wb/m²",
+        "A m² या J/T / A m² or J/T",
+        "T/m",
+        "A/m"
+      ],
+      "answer": 1,
+      "explanation": "M = IA से A·m² और τ = MB sinθ से J/T। / Both A m² and J/T are valid SI units."
+    },
+    {
+      "id": "C12PHY-04-047",
+      "q": "एक समान चुम्बकीय क्षेत्र में रखी धारावाही कुंडली पर बल-आघूर्ण कब अधिकतम होता है? / When is the torque on a current loop in a uniform magnetic field maximum?",
+      "options": [
+        "जब θ = 45° हो / At θ = 45°",
+        "सदैव शून्य / Always zero",
+        "जब कुंडली का तल क्षेत्र के लंबवत् हो (θ = 0°) / When plane is perpendicular to B",
+        "जब कुंडली का तल क्षेत्र के समानांतर हो (θ = 90°) / When the plane of coil is parallel to B (θ = 90°)"
+      ],
+      "answer": 3,
+      "explanation": "तल B के समानांतर होने पर अभिलंब व B के बीच θ = 90° होता है, अतः sin90° = 1। / Normal is perpendicular to B, so τ_max = NIAB."
+    },
+    {
+      "id": "C12PHY-04-048",
+      "q": "चल कुंडली धारामापी (Moving coil galvanometer) में त्रिज्यीय चुम्बकीय क्षेत्र (radial magnetic field) क्यों उपयोग किया जाता है? / Why is a radial magnetic field used in a moving coil galvanometer?",
+      "options": [
+        "ताकि प्रतिरोध बढ़े / To increase resistance",
+        "ताकि धारा कम हो / To reduce current",
+        "ताकि θ सदैव 90° रहे और पैमाना रैखिक हो / So that θ stays 90° and the scale is linear",
+        "ताकि कुंडली भारी हो / To make coil heavy"
+      ],
+      "answer": 2,
+      "explanation": "त्रिज्यीय क्षेत्र में τ = NIAB = kφ ⇒ φ ∝ I (रैखिक पैमाना)। / Ensures plane is always parallel to B, giving φ ∝ I."
+    },
+    {
+      "id": "C12PHY-04-049",
+      "q": "चल कुंडली धारामापी की धारा सुग्राहिता (current sensitivity) का सूत्र है: / Current sensitivity of a moving coil galvanometer is:",
+      "options": [
+        "k / (N B A)",
+        "I / φ = N B A / k",
+        "φ / V = N B A / k",
+        "φ / I = N B A / k"
+      ],
+      "answer": 3,
+      "explanation": "जहाँ k ऐंठन नियतांक (torsional constant) है। / Where k is torsional constant of the spring."
+    },
+    {
+      "id": "C12PHY-04-050",
+      "q": "धारामापी की वोल्टेज सुग्राहिता (voltage sensitivity) का सूत्र है: / Voltage sensitivity of a moving coil galvanometer is:",
+      "options": [
+        "φ / V = N B A R / k",
+        "φ / V = N B A / (k R)",
+        "φ / V = k / (N B A R)",
+        "φ / V = N B A / k"
+      ],
+      "answer": 1,
+      "explanation": "वोल्टेज सुग्राहिता = धारा सुग्राहिता / प्रतिरोध (R)। / Voltage sensitivity = current sensitivity / R."
+    },
+    {
+      "id": "C12PHY-04-051",
+      "q": "यदि धारामापी में फेरों की संख्या दोगुनी कर दी जाए तो प्रतिरोध भी दोगुना हो जाता है; वोल्टेज सुग्राहिता: / If turns N of a galvanometer coil are doubled (doubling resistance R too), its voltage sensitivity:",
+      "options": [
+        "दोगुनी हो जाती है / Doubles",
+        "चार गुना हो जाती है / Quadruples",
+        "अपरिवर्तित रहती है / Remains unchanged",
+        "आधी हो जाती है / Halves"
+      ],
+      "answer": 2,
+      "explanation": "धारा सुग्राहिता दोगुनी और R दोगुना होने से φ/V = (NBA)/(kR) वही रहता है। / Ratio N/R stays constant."
+    },
+    {
+      "id": "C12PHY-04-052",
+      "q": "धारामापी को अमीटर (ammeter) में बदलने के लिए क्या जोड़ते हैं? / To convert a galvanometer into an ammeter, we connect:",
+      "options": [
+        "एक उच्च प्रतिरोध समानांतर क्रम में / A high resistance in parallel",
+        "एक कम प्रतिरोध श्रेणीक्रम में / A low resistance in series",
+        "एक उच्च प्रतिरोध श्रेणीक्रम में / A high resistance in series",
+        "एक कम प्रतिरोध (शंट) समानांतर क्रम में / A low resistance (shunt) in parallel"
+      ],
+      "answer": 3,
+      "explanation": "अमीटर का प्रभावी प्रतिरोध बहुत कम होना चाहिए। / Shunt diverts most current and lowers total resistance."
+    },
+    {
+      "id": "C12PHY-04-053",
+      "q": "धारामापी (प्रतिरोध G, पूर्ण पैमाना धारा I_g) को 0 से I परास के अमीटर में बदलने के लिए शंट प्रतिरोध S का सूत्र है: / Shunt resistance S needed to convert a galvanometer (G, I_g) into an ammeter of range I is:",
+      "options": [
+        "S = (I - I_g) G / I_g",
+        "S = I_g G / (I - I_g)",
+        "S = V / I_g - G",
+        "S = I G / I_g"
+      ],
+      "answer": 1,
+      "explanation": "समानांतर में विभव समान: I_g G = (I - I_g)S। / From I_g G = (I - I_g)S."
+    },
+    {
+      "id": "C12PHY-04-054",
+      "q": "धारामापी को वोल्टमीटर (voltmeter) में बदलने के लिए क्या जोड़ते हैं? / To convert a galvanometer into a voltmeter, we connect:",
+      "options": [
+        "एक उच्च प्रतिरोध समानांतर क्रम में / A high resistance in parallel",
+        "एक कम प्रतिरोध समानांतर क्रम में / A low resistance in parallel",
+        "एक उच्च प्रतिरोध श्रेणीक्रम में / A high resistance in series",
+        "एक कम प्रतिरोध श्रेणीक्रम में / A low resistance in series"
+      ],
+      "answer": 2,
+      "explanation": "वोल्टमीटर का प्रतिरोध बहुत अधिक होना चाहिए। / High series resistance limits current draw."
+    },
+    {
+      "id": "C12PHY-04-055",
+      "q": "धारामापी (G, I_g) को 0 से V वोल्ट परास के वोल्टमीटर में बदलने के लिए आवश्यक श्रेणी प्रतिरोध R है: / Series resistance R needed to convert a galvanometer (G, I_g) into a voltmeter of range V is:",
+      "options": [
+        "R = I_g G / (V - I_g)",
+        "R = (V / I_g) - G",
+        "R = V I_g - G",
+        "R = (V / I_g) + G"
+      ],
+      "answer": 1,
+      "explanation": "V = I_g(R + G) ⇒ R = V/I_g - G। / From V = I_g(R + G)."
+    },
+    {
+      "id": "C12PHY-04-056",
+      "q": "एक चल कुंडली धारामापी के भीतर नर्म लोहे की क्रोड (soft iron core) क्यों रखते हैं? / Why is a soft iron core placed inside the coil of a moving coil galvanometer?",
+      "options": [
+        "चुम्बकीय क्षेत्र को प्रबल और त्रिज्यीय बनाने के लिए / To make the magnetic field stronger and radial",
+        "कुंडली को ठंडा रखने के लिए / To cool the coil",
+        "धारा रोकने के लिए / To block current",
+        "प्रतिरोध बढ़ाने के लिए / To increase resistance"
+      ],
+      "answer": 0,
+      "explanation": "उच्च चुम्बकशीलता के कारण नर्म लोहा क्षेत्र रेखाओं को केंद्रित कर त्रिज्यीय बनाता है। / Soft iron concentrates field lines radially."
+    },
+    {
+      "id": "C12PHY-04-057",
+      "q": "20 cm लंबाई के सीधे तार में 5 A की धारा प्रवाहित हो रही है। यह 0.2 T के एकसमान चुम्बकीय क्षेत्र के लंबवत् रखा है। इस पर बल होगा: / A 20 cm wire carrying 5 A is perpendicular to a 0.2 T magnetic field. Force on it is:",
+      "options": [
+        "1.0 N",
+        "0.02 N",
+        "0.2 N",
+        "2.0 N"
+      ],
+      "answer": 2,
+      "explanation": "F = IlB sin90° = 5 × 0.2 × 0.2 = 0.2 N। / F = 0.2 N."
+    },
+    {
+      "id": "C12PHY-04-058",
+      "q": "एक सीधे तार से 10 cm दूरी पर चुम्बकीय क्षेत्र 2 × 10⁻⁵ T है। तार में प्रवाहित धारा होगी: / Magnetic field at 10 cm from a long straight wire is 2 × 10⁻⁵ T. The current is:",
+      "options": [
+        "10 A",
+        "1 A",
+        "20 A",
+        "2 A"
+      ],
+      "answer": 0,
+      "explanation": "B = 2×10⁻⁷ I / r ⇒ I = (2×10⁻⁵ × 0.1)/(2×10⁻⁷) = 10 A। / I = 10 A."
+    },
+    {
+      "id": "C12PHY-04-059",
+      "q": "10 cm त्रिज्या और 100 फेरों वाली वृत्ताकार कुंडली में 1 A की धारा बहती है। केंद्र पर चुम्बकीय क्षेत्र होगा: / A circular coil of 100 turns and 10 cm radius carries 1 A. Field at its centre is:",
+      "options": [
+        "6.28 × 10⁻⁵ T",
+        "1.25 × 10⁻³ T",
+        "6.28 × 10⁻⁴ T",
+        "3.14 × 10⁻⁴ T"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀NI/(2R) = (4π×10⁻⁷ × 100 × 1)/(2×0.1) = 2π×10⁻⁴ ≈ 6.28×10⁻⁴ T। / B ≈ 6.28×10⁻⁴ T."
+    },
+    {
+      "id": "C12PHY-04-060",
+      "q": "एक लंबी परिनालिका में प्रति मीटर 1000 फेरे हैं और 2 A धारा बहती है। भीतर चुम्बकीय क्षेत्र होगा: / A long solenoid has 1000 turns/m carrying 2 A. Magnetic field inside is:",
+      "options": [
+        "4π × 10⁻⁴ T",
+        "2π × 10⁻⁴ T",
+        "8π × 10⁻⁴ T",
+        "8π × 10⁻³ T"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀nI = (4π×10⁻⁷)(1000)(2) = 8π×10⁻⁴ T। / B = 8π×10⁻⁴ T."
+    },
+    {
+      "id": "C12PHY-04-061",
+      "q": "एक धारामापी का प्रतिरोध 15 Ω है और यह 4 mA पर पूर्ण पैमाने का विक्षेप देता है। इसे 0 से 6 A अमीटर में बदलने हेतु शंट प्रतिरोध लगभग होगा: / A galvanometer (G=15 Ω, I_g=4 mA) is converted to a 6 A ammeter. Approximate shunt S is:",
+      "options": [
+        "15 Ω",
+        "0.1 Ω",
+        "1.0 Ω",
+        "0.01 Ω"
+      ],
+      "answer": 3,
+      "explanation": "S = I_g G / (I - I_g) = (0.004 × 15)/(5.996) ≈ 0.01 Ω। / S ≈ 0.01 Ω."
+    },
+    {
+      "id": "C12PHY-04-062",
+      "q": "एक धारामापी का प्रतिरोध 12 Ω है और पूर्ण पैमाने की धारा 3 mA है। इसे 18 V वोल्टमीटर में बदलने के लिए श्रेणी प्रतिरोध होगा: / A galvanometer (G=12 Ω, I_g=3 mA) is converted to an 18 V voltmeter. Series resistance R is:",
+      "options": [
+        "6000 Ω",
+        "5900 Ω",
+        "5988 Ω",
+        "6012 Ω"
+      ],
+      "answer": 2,
+      "explanation": "R = V/I_g - G = 18/0.003 - 12 = 6000 - 12 = 5988 Ω। / R = 5988 Ω."
+    },
+    {
+      "id": "C12PHY-04-063",
+      "q": "एक प्रोटॉन और एक α-कण समान वेग से एकसमान चुम्बकीय क्षेत्र में लंबवत् प्रवेश करते हैं। उनकी त्रिज्याओं का अनुपात (r_p / r_α) होगा: / A proton and an α-particle enter perpendicular to the same B with equal velocity. Ratio r_p / r_α is:",
+      "options": [
+        "1 : 1",
+        "2 : 1",
+        "1 : 4",
+        "1 : 2"
+      ],
+      "answer": 3,
+      "explanation": "r = mv/(qB) ∝ m/q; (m_p/e) : (4m_p/2e) = 1 : 2। / r_p/r_α = 1 : 2."
+    },
+    {
+      "id": "C12PHY-04-064",
+      "q": "एक प्रोटॉन और एक α-कण समान वेग से समान चुम्बकीय क्षेत्र में घूम रहे हैं। उनके आवर्तकालों का अनुपात (T_p / T_α) होगा: / Ratio of time periods T_p / T_α for a proton and an α-particle in the same magnetic field is:",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 1",
+        "1 : 4"
+      ],
+      "answer": 1,
+      "explanation": "T = 2πm/(qB) ∝ m/q; 1 : 2। / T_p/T_α = 1 : 2."
+    },
+    {
+      "id": "C12PHY-04-065",
+      "q": "एक प्रोटॉन और एक ड्यूट्रॉन (m_d = 2m_p, q_d = e) समान चुम्बकीय क्षेत्र में समान गतिज ऊर्जा से प्रवेश करते हैं। उनकी त्रिज्याओं का अनुपात r_p / r_d होगा: / A proton and a deuteron with equal kinetic energy enter perpendicular to the same B. Ratio r_p / r_d is:",
+      "options": [
+        "√2 : 1",
+        "1 : 1",
+        "1 : √2",
+        "1 : 2"
+      ],
+      "answer": 2,
+      "explanation": "r = √(2mK)/(qB) ∝ √m/q ⇒ 1 : √2। / r_p/r_d = 1 : √2."
+    },
+    {
+      "id": "C12PHY-04-066",
+      "q": "हाइड्रोजन परमाणु में इलेक्ट्रॉन (आवेश e) r त्रिज्या की कक्षा में v चाल से घूम रहा है। इसका चुम्बकीय आघूर्ण होगा: / Magnetic dipole moment of an electron moving in a circle of radius r with speed v is:",
+      "options": [
+        "2 e v r",
+        "e v r",
+        "e v / (2r)",
+        "e v r / 2"
+      ],
+      "answer": 3,
+      "explanation": "I = e/T = ev/(2πr); M = IA = evr/2। / M = evr/2."
+    },
+    {
+      "id": "C12PHY-04-067",
+      "q": "बोर मैग्नेटॉन (μ_B) का मान लगभग कितना होता है? / What is the approximate value of one Bohr magneton (μ_B)?",
+      "options": [
+        "9.1 × 10⁻³¹ A m²",
+        "6.63 × 10⁻³⁴ A m²",
+        "1.6 × 10⁻¹⁹ A m²",
+        "9.27 × 10⁻²⁴ A m²"
+      ],
+      "answer": 3,
+      "explanation": "μ_B = eh/(4πm_e) ≈ 9.27 × 10⁻²⁴ A·m² (या J/T)। / μ_B ≈ 9.27 × 10⁻²⁴ J/T."
+    },
+    {
+      "id": "C12PHY-04-068",
+      "q": "इलेक्ट्रॉन के चुम्बकीय आघूर्ण (μ) और कोणीय संवेग (L) के अनुपात (घूर्ण-चुम्बकीय अनुपात) का मान है: / The gyromagnetic ratio (μ/L) of an orbiting electron is:",
+      "options": [
+        "m_e / (2e)",
+        "e / (2m_e)",
+        "e / m_e",
+        "2e / m_e"
+      ],
+      "answer": 1,
+      "explanation": "μ/L = (evr/2)/(m_e vr) = e/(2m_e) ≈ 8.8×10¹⁰ C/kg। / μ/L = e/(2m_e)."
+    },
+    {
+      "id": "C12PHY-04-069",
+      "q": "एक आवेशित कण जो एकसमान चुम्बकीय क्षेत्र में घूम रहा है, यदि उसकी चाल दोगुनी कर दी जाए तो उसकी कक्षा की त्रिज्या और आवर्तकाल क्रमशः: / If speed of a charged particle in a uniform magnetic field is doubled, its radius and time period become:",
+      "options": [
+        "त्रिज्या दोगुनी, आवर्तकाल अपरिवर्तित / Radius doubles, period unchanged",
+        "दोनों दोगुने / Both double",
+        "त्रिज्या अपरिवर्तित, आवर्तकाल दोगुना / Radius same, period doubles",
+        "त्रिज्या आधी, आवर्तकाल दोगुना / Radius halves, period doubles"
+      ],
+      "answer": 0,
+      "explanation": "r = mv/(qB) ∝ v, जबकि T = 2πm/(qB) वेग से स्वतंत्र है। / r ∝ v, T independent of v."
+    },
+    {
+      "id": "C12PHY-04-070",
+      "q": "एक इलेक्ट्रॉन एक चुम्बकीय क्षेत्र B = 10⁻⁴ T के लंबवत् 10⁷ m/s से प्रवेश करता है। त्रिज्या लगभग होगी: / An electron enters B = 10⁻⁴ T perpendicularly at 10⁷ m/s. Radius is approximately:",
+      "options": [
+        "5.7 m",
+        "0.057 m",
+        "1.14 m",
+        "0.57 m"
+      ],
+      "answer": 3,
+      "explanation": "r = (9.1×10⁻³¹ × 10⁷)/(1.6×10⁻¹⁹ × 10⁻⁴) ≈ 0.57 m। / r ≈ 0.57 m."
+    },
+    {
+      "id": "C12PHY-04-071",
+      "q": "एक सीधी धारावाही छड़ में धारा I दक्षिण से उत्तर की ओर है। छड़ के ठीक ऊपर स्थित बिंदु पर चुम्बकीय क्षेत्र की दिशा होगी: / Current flows south to north in a straight wire. Direction of B directly above it is:",
+      "options": [
+        "दक्षिण की ओर / South",
+        "पूर्व की ओर / East",
+        "पश्चिम की ओर / West",
+        "उत्तर की ओर / North"
+      ],
+      "answer": 1,
+      "explanation": "दाएँ हाथ के अंगूठे के नियम से ठीक ऊपर क्षेत्र पूर्व की ओर होता है। / By right-hand thumb rule, B points east above the wire."
+    },
+    {
+      "id": "C12PHY-04-072",
+      "q": "एक अल्फा कण और एक प्रोटॉन समान वेग से चुम्बकीय क्षेत्र में समानांतर चलते हैं। उन पर लगने वाले बल का अनुपात होगा: / An α-particle and proton move parallel to a magnetic field. Ratio of magnetic forces is:",
+      "options": [
+        "दोनों पर बल शून्य है / Zero on both",
+        "2 : 1",
+        "1 : 2",
+        "4 : 1"
+      ],
+      "answer": 0,
+      "explanation": "θ = 0° होने से sin0° = 0, अतः दोनों पर बल शून्य होगा। / Force is zero on both."
+    },
+    {
+      "id": "C12PHY-04-073",
+      "q": "कथन (A): चुम्बकीय क्षेत्र रेखाएँ सदैव बंद लूप बनाती हैं। कारण (R): प्रकृति में विलगित चुम्बकीय एकध्रुव (magnetic monopole) का अस्तित्व नहीं होता। / Assertion (A): Magnetic field lines always form closed loops. Reason (R): Isolated magnetic monopoles do not exist.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "विलगित ध्रुव न होने के कारण ∮ B⃗·dA⃗ = 0 होता है। / Absence of monopoles yields closed magnetic loops."
+    },
+    {
+      "id": "C12PHY-04-074",
+      "q": "कथन (A): एकसमान चुम्बकीय क्षेत्र में गतिमान आवेशित कण की गतिज ऊर्जा परिवर्तित नहीं होती। कारण (R): चुम्बकीय बल सदैव कण के वेग के लंबवत् कार्य करता है। / Assertion (A): Kinetic energy of a charge in a uniform magnetic field stays constant. Reason (R): Magnetic force is always perpendicular to velocity.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "P = F⃗·v⃗ = 0, अतः गतिज ऊर्जा नियत रहती है। / Perpendicular force does zero work."
+    },
+    {
+      "id": "C12PHY-04-075",
+      "q": "कथन (A): अमीटर का प्रतिरोध बहुत कम होना चाहिए। कारण (R): इसे परिपथ में धारा मापने के लिए श्रेणीक्रम में जोड़ा जाता है। / Assertion (A): An ammeter should have very low resistance. Reason (R): It is connected in series to measure current.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "ताकि श्रेणी में जोड़ने पर यह परिपथ की वास्तविक धारा को न घटाए। / Low resistance avoids altering the circuit current."
+    },
+    {
+      "id": "C12PHY-04-076",
+      "q": "कथन (A): दो समानांतर तारों में विपरीत दिशा में धारा बहने पर वे एक-दूसरे को प्रतिकर्षित करते हैं। कारण (R): दोनों तारों के बीच चुम्बकीय क्षेत्र एक ही दिशा में जुड़ जाते हैं। / Assertion (A): Opposite currents in parallel wires repel each other. Reason (R): Magnetic fields add in the same direction between them.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है / Both A and R are true and R is the correct explanation of A",
+        "A और R दोनों सत्य हैं परंतु R सही व्याख्या नहीं है / Both A and R are true but R is not the correct explanation",
+        "A सत्य है परंतु R असत्य है / A is true but R is false",
+        "A असत्य है परंतु R सत्य है / A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "बीच में क्षेत्र प्रबल होने से तार बाहर की ओर धकेले जाते हैं। / Stronger field between wires pushes them apart."
+    },
+    {
+      "id": "C12PHY-04-077",
+      "q": "एक इलेक्ट्रॉन एकसमान चुम्बकीय क्षेत्र में बिना विक्षेपित हुए चलता है, तब वेग और B⃗ के बीच कोण हो सकता है: / An electron moves undeflected through a uniform magnetic field. Angle between v⃗ and B⃗ can be:",
+      "options": [
+        "0° या 180°",
+        "60°",
+        "90°",
+        "45°"
+      ],
+      "answer": 0,
+      "explanation": "sinθ = 0 ⇒ θ = 0° या 180°। / Parallel or antiparallel motion gives zero force."
+    },
+    {
+      "id": "C12PHY-04-078",
+      "q": "विद्युत और चुम्बकीय क्षेत्रों के संयुक्त क्षेत्र में यदि कोई कण बिना विक्षेपित हुए सीधे निकले, तो: / If a charged particle passes undeflected through crossed E and B fields:",
+      "options": [
+        "E = B/v",
+        "E = vB",
+        "v = EB",
+        "qE = qB"
+      ],
+      "answer": 1,
+      "explanation": "विद्युत बल और चुम्बकीय बल एक-दूसरे को निरस्त करते हैं: qE = qvB। / Electric and magnetic forces cancel out."
+    },
+    {
+      "id": "C12PHY-04-079",
+      "q": "दो समानांतर लंबे तार 5 cm दूरी पर हैं और प्रत्येक में 2 A की धारा समान दिशा में है। प्रति मीटर आकर्षण बल होगा: / Force per metre between two parallel wires 5 cm apart each carrying 2 A is:",
+      "options": [
+        "3.2 × 10⁻⁵ N/m",
+        "4 × 10⁻⁶ N/m",
+        "8 × 10⁻⁶ N/m",
+        "1.6 × 10⁻⁵ N/m"
+      ],
+      "answer": 3,
+      "explanation": "F/L = 2×10⁻⁷ × (2×2)/0.05 = 8×10⁻⁷ / 0.05 = 1.6 × 10⁻⁵ N/m। / F/L = 1.6 × 10⁻⁵ N/m."
+    },
+    {
+      "id": "C12PHY-04-080",
+      "q": "निम्न में से किस कण को चुम्बकीय क्षेत्र द्वारा त्वरित (चाल में वृद्धि) नहीं किया जा सकता? / Which of the following statements is true about acceleration of a charge in a pure magnetic field?",
+      "options": [
+        "गतिज ऊर्जा बढ़ती है / KE increases",
+        "कोई त्वरण नहीं होता / Zero acceleration",
+        "चाल नहीं बढ़ सकती, केवल दिशा बदलती है / Speed cannot change; only direction changes",
+        "चाल तेजी से बढ़ती है / Speed increases rapidly"
+      ],
+      "answer": 2,
+      "explanation": "अभिकेंद्र त्वरण दिशा बदलता है, परिमाण (चाल) नहीं। / Magnetic field produces centripetal acceleration only."
+    },
+    {
+      "id": "C12PHY-04-081",
+      "q": "एक आयताकार धारावाही लूप जिसका क्षेत्रफल 0.05 m² है, 0.4 T के क्षेत्र में 10 A धारा ले जा रहा है। अधिकतम बल-आघूर्ण होगा: / Maximum torque on a 10 A loop of area 0.05 m² in a 0.4 T field is:",
+      "options": [
+        "0.2 N m",
+        "0.02 N m",
+        "0.4 N m",
+        "2.0 N m"
+      ],
+      "answer": 0,
+      "explanation": "τ_max = NIAB = 1 × 10 × 0.05 × 0.4 = 0.2 N·m। / τ_max = 0.2 N m."
+    },
+    {
+      "id": "C12PHY-04-082",
+      "q": "एक वृत्ताकार कुंडली की त्रिज्या आधी और फेरों की संख्या दोगुनी कर देने पर (समान धारा पर) केंद्र पर चुम्बकीय क्षेत्र: / If radius of a circular coil is halved and turns are doubled (same current), field at centre becomes:",
+      "options": [
+        "अपरिवर्तित / Unchanged",
+        "दोगुना (2B) / Doubles",
+        "चार गुना (4B) / Four times (4B)",
+        "आधा (B/2) / Halves"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀NI/(2R); N→2N और R→R/2 ⇒ B' = 4B। / B' = 4B."
+    },
+    {
+      "id": "C12PHY-04-083",
+      "q": "एक लंबे सीधे धारावाही तार से दूरी दोगुनी कर देने पर चुम्बकीय क्षेत्र: / Doubling the perpendicular distance from an infinitely long straight current-carrying wire makes B:",
+      "options": [
+        "एक-चौथाई / One-fourth",
+        "अपरिवर्तित / Unchanged",
+        "आधा / Half",
+        "दोगुना / Double"
+      ],
+      "answer": 2,
+      "explanation": "B ∝ 1/r। / B is inversely proportional to r."
+    },
+    {
+      "id": "C12PHY-04-084",
+      "q": "चल कुंडली धारामापी में धारा रोकने के लिए नहीं बल्कि संबद्ध स्पि्रंग (suspension) किस पदार्थ की होती है? / The suspension strip/spring in a moving coil galvanometer is made of:",
+      "options": [
+        "लोहा / Iron",
+        "ताँबा / Copper",
+        "फॉस्फर ब्रॉन्ज / Phosphor bronze",
+        "एल्युमीनियम / Aluminium"
+      ],
+      "answer": 2,
+      "explanation": "फॉस्फर ब्रॉन्ज का ऐंठन नियतांक k कम होता है जिससे सुग्राहिता अधिक होती है। / Phosphor bronze has low torsional constant k."
+    },
+    {
+      "id": "C12PHY-04-085",
+      "q": "अमीटर की परास बढ़ाने के लिए शंट प्रतिरोध का मान कैसा होना चाहिए? / To increase the range of an ammeter, the shunt resistance must be:",
+      "options": [
+        "हटा देना चाहिए / Removed",
+        "और कम करना चाहिए / Decreased further",
+        "बढ़ाना चाहिए / Increased",
+        "दोगुना करना चाहिए / Doubled"
+      ],
+      "answer": 1,
+      "explanation": "S = I_g G/(I - I_g); बड़ा I ⇒ छोटा S। / Larger range requires smaller shunt S."
+    },
+    {
+      "id": "C12PHY-04-086",
+      "q": "वोल्टमीटर की परास बढ़ाने के लिए श्रेणी प्रतिरोध का मान: / To increase the range of a voltmeter, the series resistance must be:",
+      "options": [
+        "घटाना चाहिए / Decreased",
+        "समानांतर में जोड़ना चाहिए / Connected in parallel",
+        "बढ़ाना चाहिए / Increased",
+        "शून्य करना चाहिए / Made zero"
+      ],
+      "answer": 2,
+      "explanation": "R = V/I_g - G; बड़ा V ⇒ बड़ा R। / Larger range requires larger series resistance R."
+    },
+    {
+      "id": "C12PHY-04-087",
+      "q": "एक धारामापी (G = 50 Ω) में 2% धारा प्रवाहित हो इसके लिए आवश्यक शंट प्रतिरोध है: / Shunt resistance required so that only 2% of total current passes through a 50 Ω galvanometer is:",
+      "options": [
+        "100 Ω",
+        "25 Ω",
+        "1 Ω",
+        "50/49 Ω (≈ 1.02 Ω)"
+      ],
+      "answer": 3,
+      "explanation": "S = I_g G/(I - I_g) = 2×50/(100-2) = 100/98 = 50/49 Ω। / S = 50/49 Ω."
+    },
+    {
+      "id": "C12PHY-04-088",
+      "q": "दो तार जो एक ही दिशा में क्रमशः I और 2I धारा ले जा रहे हैं, दूरी d पर हैं। उनके ठीक बीच में चुम्बकीय क्षेत्र होगा: / Two parallel wires carry currents I and 2I in the same direction, separated by d. Magnetic field midway is:",
+      "options": [
+        "शून्य / Zero",
+        "3μ₀ I / (πd)",
+        "μ₀ I / (πd)",
+        "μ₀ I / (2πd)"
+      ],
+      "answer": 2,
+      "explanation": "बीच में दोनों क्षेत्र विपरीत हैं: B = μ₀(2I)/(2π(d/2)) - μ₀I/(2π(d/2)) = μ₀I/(πd)। / Net B = μ₀I/(πd)."
+    },
+    {
+      "id": "C12PHY-04-089",
+      "q": "एक अनंत तार को इस प्रकार मोड़ा गया है कि उसका मध्य भाग R त्रिज्या का अर्धवृत्त हो और धारा I बहे। केंद्र पर चुम्बकीय क्षेत्र होगा: / Magnetic field at the centre of a semicircular arc of radius R carrying current I (straight ends radial) is:",
+      "options": [
+        "शून्य / Zero",
+        "μ₀ I / (2πR)",
+        "μ₀ I / (2R)",
+        "μ₀ I / (4R)"
+      ],
+      "answer": 3,
+      "explanation": "सीधे तारों का क्षेत्र केंद्र पर शून्य है और अर्धवृत्त का μ₀I/(4R)। / Field of semicircular arc is μ₀I/(4R)."
+    },
+    {
+      "id": "C12PHY-04-090",
+      "q": "एक धारावाही चालक की गति की दिशा और चुम्बकीय क्षेत्र की दिशा के बीच किस कोण पर बल अधिकतम होता है? / Force on a current-carrying wire in a magnetic field is maximum at angle:",
+      "options": [
+        "45°",
+        "180°",
+        "90°",
+        "0°"
+      ],
+      "answer": 2,
+      "explanation": "sin90° = 1 ⇒ F_max = IlB। / Maximum force at θ = 90°."
+    },
+    {
+      "id": "C12PHY-04-091",
+      "q": "एक एकसमान चुम्बकीय क्षेत्र में प्रवेश करने वाले एकसमान आवेशित कण के संवेग p और त्रिज्या r में संबंध है: / Relationship between momentum p and radius r of a charge q in magnetic field B is:",
+      "options": [
+        "p = q B / r",
+        "p = r / (qB)",
+        "p = q B r",
+        "p = q r / B"
+      ],
+      "answer": 2,
+      "explanation": "r = mv/(qB) = p/(qB) ⇒ p = qBr। / p = qBr."
+    },
+    {
+      "id": "C12PHY-04-092",
+      "q": "यदि एक आवेशित कण की त्रिज्या r है, तो उसकी गतिज ऊर्जा K को q, B, r, m के पदों में लिखें: / Kinetic energy K of a particle of mass m, charge q moving in radius r in field B is:",
+      "options": [
+        "q² B² / (2mr)",
+        "m q² B² r²",
+        "q² B² r² / (2m)",
+        "q B r / (2m)"
+      ],
+      "answer": 2,
+      "explanation": "K = p²/(2m) = q²B²r²/(2m)। / K = p²/(2m) = q²B²r²/(2m)."
+    },
+    {
+      "id": "C12PHY-04-093",
+      "q": "एक परिनालिका की लंबाई 0.5 m है और कुल फेरे 500 हैं। यदि धारा 5 A हो, तो अंदर चुम्बकीय क्षेत्र लगभग होगा: / A 0.5 m solenoid has 500 turns and carries 5 A. Magnetic field inside is approximately:",
+      "options": [
+        "3.14 × 10⁻³ T",
+        "6.28 × 10⁻⁴ T",
+        "6.28 × 10⁻³ T",
+        "1.25 × 10⁻² T"
+      ],
+      "answer": 2,
+      "explanation": "n = 500/0.5 = 1000 m⁻¹; B = 4π×10⁻⁷ × 1000 × 5 = 2π×10⁻³ ≈ 6.28×10⁻³ T। / B ≈ 6.28×10⁻³ T."
+    },
+    {
+      "id": "C12PHY-04-094",
+      "q": "निम्न में से कौन-सा वक्र किसी सीधे लंबे तार से r दूरी पर चुम्बकीय क्षेत्र B का सही ग्राफ है? / Which curve correctly shows B vs r outside a long straight current-carrying wire?",
+      "options": [
+        "सरल रेखा / Straight line",
+        "आयताकार अतिपरवलय (B ∝ 1/r) / Rectangular hyperbola (B ∝ 1/r)",
+        "क्षैतिज रेखा / Horizontal line",
+        "परवलय / Parabola"
+      ],
+      "answer": 1,
+      "explanation": "B = μ₀I/(2πr) ⇒ B-r ग्राफ अतिपरवलय होता है। / B ∝ 1/r gives a hyperbola."
+    },
+    {
+      "id": "C12PHY-04-095",
+      "q": "R त्रिज्या के ठोस बेलनाकार सीधे चालक (एकसमान धारा घनत्व) के भीतर (r < R) चुम्बकीय क्षेत्र कैसे बदलता है? / Inside a solid cylindrical wire of radius R carrying uniform current, B varies with r as:",
+      "options": [
+        "B = नियत / Constant",
+        "B ∝ 1/r",
+        "B ∝ r",
+        "B = 0"
+      ],
+      "answer": 2,
+      "explanation": "ऐम्पियर नियम से भीतर B = μ₀Ir/(2πR²) ⇒ B ∝ r। / Inside the wire, B increases linearly with r."
+    },
+    {
+      "id": "C12PHY-04-096",
+      "q": "धारावाही लूप के कारण उत्पन्न चुम्बकीय क्षेत्र रेखाएँ लूप के केंद्र पर कैसी होती हैं? / Magnetic field lines at the centre of a circular current loop are:",
+      "options": [
+        "शून्य / Zero",
+        "लूप के तल में / In the plane of the loop",
+        "वृत्ताकार / Circular",
+        "सीधी और लूप के तल के लंबवत् / Straight and perpendicular to the plane of the loop"
+      ],
+      "answer": 3,
+      "explanation": "केंद्र पर क्षेत्र रेखाएँ लूप की अक्ष के अनुदिश सीधी होती हैं। / Straight along the axis at the centre."
+    },
+    {
+      "id": "C12PHY-04-097",
+      "q": "किसी वृत्ताकार कुंडली की अक्ष पर अनंत दूरी पर चुम्बकीय क्षेत्र कितना होता है? / Magnetic field at infinity on the axis of a circular loop is:",
+      "options": [
+        "अनंत / Infinite",
+        "μ₀I/(2R)",
+        "शून्य / Zero",
+        "μ₀I/(4π)"
+      ],
+      "answer": 2,
+      "explanation": "x → ∞ होने पर B → 0। / B tends to zero as x → ∞."
+    },
+    {
+      "id": "C12PHY-04-098",
+      "q": "एक धारावाही लूप का चुम्बकीय आघूर्ण M है। इसे B क्षेत्र के लंबवत् (θ = 90°) से समानांतर (θ = 0°) तक घुमाने में स्थितिज ऊर्जा में परिवर्तन होगा: / Change in potential energy rotating a magnetic dipole M from θ = 90° to 0° in field B is:",
+      "options": [
+        "-MB",
+        "0",
+        "+MB",
+        "-2MB"
+      ],
+      "answer": 0,
+      "explanation": "U = -MB cosθ; U_f - U_i = -MB - 0 = -MB। / ΔU = -MB."
+    },
+    {
+      "id": "C12PHY-04-099",
+      "q": "एक एकसमान चुम्बकीय क्षेत्र B⃗ में M⃗ आघूर्ण के लूप पर नेट बल होता है: / Net force on a closed current loop in a uniform magnetic field is:",
+      "options": [
+        "MB",
+        "IAB",
+        "शून्य / Zero",
+        "2MB"
+      ],
+      "answer": 2,
+      "explanation": "एकसमान क्षेत्र में बंद लूप पर नेट बल सदैव शून्य होता है (बल-आघूर्ण हो सकता है)। / Net force is always zero."
+    },
+    {
+      "id": "C12PHY-04-100",
+      "q": "दोनों प्लेटों के बीच वैद्युत और चुम्बकीय क्षेत्र परस्पर लंबवत् हों तो उस व्यवस्था को क्या कहते हैं? / Perpendicular electric and magnetic fields used to select charged particles of one speed form a:",
+      "options": [
+        "वोल्टमीटर / Voltmeter",
+        "वेग चयनकर्ता / Velocity selector",
+        "संधारित्र / Capacitor",
+        "ट्रांसफार्मर / Transformer"
+      ],
+      "answer": 1,
+      "explanation": "v = E/B वाले कण बिना विक्षेपित हुए निकलते हैं। / Only v = E/B passes undeflected."
+    },
+    {
+      "id": "C12PHY-04-101",
+      "q": "SI में वेबर (Wb) / मीटर² किसके बराबर होता है? / 1 Wb/m² equals:",
+      "options": [
+        "1 गॉस (G)",
+        "1 एम्पियर (A)",
+        "1 टेस्ला (T)",
+        "1 हेनरी (H)"
+      ],
+      "answer": 2,
+      "explanation": "1 T = 1 Wb/m²। / 1 T = 1 Wb/m²."
+    },
+    {
+      "id": "C12PHY-04-102",
+      "q": "एक सीधी तार में धारा 3 A है। 6 cm दूर चुम्बकीय क्षेत्र होगा: / Field at 6 cm from a long wire carrying 3 A is:",
+      "options": [
+        "10⁻⁴ T",
+        "5 × 10⁻⁶ T",
+        "2 × 10⁻⁵ T",
+        "10⁻⁵ T"
+      ],
+      "answer": 3,
+      "explanation": "B = 2×10⁻⁷×3/0.06 = 10⁻⁵ T। / B = 10⁻⁵ T."
+    },
+    {
+      "id": "C12PHY-04-103",
+      "q": "एक धारावाही लूप की त्रिज्या 2 cm और धारा 2 A है। इसका चुम्बकीय द्विध्रुव आघूर्ण लगभग होगा: / Magnetic moment of a single loop of radius 2 cm carrying 2 A is:",
+      "options": [
+        "2.51 × 10⁻³ A m²",
+        "2.51 × 10⁻² A m²",
+        "1.25 × 10⁻³ A m²",
+        "4 × 10⁻³ A m²"
+      ],
+      "answer": 0,
+      "explanation": "M = Iπr² = 2 × 3.14 × 4×10⁻⁴ ≈ 2.51×10⁻³ A·m²। / M ≈ 2.51×10⁻³ A m²."
+    },
+    {
+      "id": "C12PHY-04-104",
+      "q": "बायो-सावर्ट नियम में θ किस-किस के बीच का कोण है? / In Biot-Savart law, θ is the angle between:",
+      "options": [
+        "dl⃗ और r⃗ / dl⃗ and r⃗",
+        "B⃗ और r⃗ / B⃗ and r⃗",
+        "I और B⃗ / I and B⃗",
+        "E⃗ और B⃗ / E⃗ and B⃗"
+      ],
+      "answer": 0,
+      "explanation": "θ धारा अल्पांश सदिश dl⃗ और स्थिति सदिश r⃗ के बीच का कोण है। / Angle between current element and displacement vector."
+    },
+    {
+      "id": "C12PHY-04-105",
+      "q": "चुम्बकीय क्षेत्र की दिशा ज्ञात करने वाला नियम जब धारा वृत्ताकार लूप में बह रही हो: / Which rule gives the pole/direction of B for a circular current loop?",
+      "options": [
+        "गॉस का नियम / Gauss's law",
+        "किरचॉफ का नियम / Kirchhoff's law",
+        "घड़ी नियम (Clock face rule) / Clock face rule",
+        "ओम का नियम / Ohm's law"
+      ],
+      "answer": 2,
+      "explanation": "वामावर्त धारा उत्तरी ध्रुव (N) तथा दक्षिणावर्त धारा दक्षिणी ध्रुव (S) दर्शाती है। / Anticlockwise = N pole, clockwise = S pole."
+    },
+    {
+      "id": "C12PHY-04-106",
+      "q": "यदि एक वृत्ताकार लूप को देखने पर धारा वामावर्त (anticlockwise) दिखे, तो वह फलक कैसा ध्रुव बनेगा? / A face of a current loop carrying anticlockwise current acts as:",
+      "options": [
+        "दक्षिणी ध्रुव (South pole)",
+        "उदासीन / Neutral",
+        "उत्तरी ध्रुव (North pole)",
+        "ऋणात्मक आवेश / Negative charge"
+      ],
+      "answer": 2,
+      "explanation": "वामावर्त धारा उत्तरी ध्रुव बनाती है। / Anticlockwise current produces a North pole."
+    },
+    {
+      "id": "C12PHY-04-107",
+      "q": "यदि एक वृत्ताकार लूप को देखने पर धारा दक्षिणावर्त (clockwise) दिखे, तो वह फलक होगा: / A face of a current loop carrying clockwise current acts as:",
+      "options": [
+        "धनावेश / Positive charge",
+        "दक्षिणी ध्रुव (South pole)",
+        "उदासीन / Neutral",
+        "उत्तरी ध्रुव (North pole)"
+      ],
+      "answer": 1,
+      "explanation": "दक्षिणावर्त धारा दक्षिणी ध्रुव बनाती है। / Clockwise current produces a South pole."
+    },
+    {
+      "id": "C12PHY-04-108",
+      "q": "100 Ω प्रतिरोध वाले एक धारामापी को 10 V वोल्टमीटर में बदलने के लिए (I_g = 10 mA) श्रेणी प्रतिरोध होगा: / Series resistance to convert a 100 Ω, 10 mA galvanometer to a 10 V voltmeter is:",
+      "options": [
+        "1000 Ω",
+        "1100 Ω",
+        "900 Ω",
+        "90 Ω"
+      ],
+      "answer": 2,
+      "explanation": "R = 10/0.01 - 100 = 1000 - 100 = 900 Ω। / R = 900 Ω."
+    },
+    {
+      "id": "C12PHY-04-109",
+      "q": "एक आवेशित कण की ऊर्जा चुम्बकीय क्षेत्र में: / Kinetic energy of a charged particle moving purely in a magnetic field:",
+      "options": [
+        "शून्य हो जाती है / Becomes zero",
+        "बढ़ती है / Increases",
+        "नियत रहती है / Remains constant",
+        "घटती है / Decreases"
+      ],
+      "answer": 2,
+      "explanation": "चुम्बकीय बल कार्य नहीं करता। / Magnetic force does no work."
+    },
+    {
+      "id": "C12PHY-04-110",
+      "q": "एक न्यूट्रॉन (आवेश = 0) चुम्बकीय क्षेत्र में लंबवत् वेग से प्रवेश करता है। उसका पथ होगा: / A neutron enters perpendicular to a magnetic field. Its path is:",
+      "options": [
+        "सीधी रेखा (अविक्षेपित) / Straight line (undeflected)",
+        "हेलिकल / Helical",
+        "परवलयाकार / Parabolic",
+        "वृत्ताकार / Circular"
+      ],
+      "answer": 0,
+      "explanation": "q = 0 होने से F = 0। / Uncharged particles feel no magnetic force."
+    },
+    {
+      "id": "C12PHY-04-111",
+      "q": "एक आवेशित कण का द्रव्यमान और वेग समान रखकर चुम्बकीय क्षेत्र B दोगुना करने पर वृत्तीय त्रिज्या: / Doubling B while keeping m, q, v constant makes the circular path radius:",
+      "options": [
+        "आधी हो जाएगी / Halved",
+        "चौथाई हो जाएगी / Quartered",
+        "दोगुनी हो जाएगी / Doubled",
+        "अपरिवर्तित रहेगी / Unchanged"
+      ],
+      "answer": 0,
+      "explanation": "r = mv/(qB) ⇒ r ∝ 1/B। / r is inversely proportional to B."
+    },
+    {
+      "id": "C12PHY-04-112",
+      "q": "चुम्बकीय क्षेत्र B की तीव्रता में SI मात्रक N A⁻¹ m⁻¹ को क्या कहा जाता है? / The unit N A⁻¹ m⁻¹ for magnetic field is called:",
+      "options": [
+        "टेस्ला (T)",
+        "जूल (J)",
+        "एम्पियर (A)",
+        "वेबर (Wb)"
+      ],
+      "answer": 0,
+      "explanation": "1 T = 1 N/(A·m)। / 1 T = 1 N A⁻¹ m⁻¹."
+    },
+    {
+      "id": "C12PHY-04-113",
+      "q": "एक अनंत तार और उसके पास स्थित एक आवेशित कण के बीच चुम्बकीय बल तब शून्य होता है जब कण: / Magnetic force between a current wire and a nearby charge is zero when the charge is:",
+      "options": [
+        "तार के समानांतर गतिमान हो / Moving parallel to wire",
+        "बहुत दूर हो ही नहीं / Moving perpendicular to B",
+        "तार की ओर गतिमान हो / Moving toward wire",
+        "विरामावस्था में हो / At rest"
+      ],
+      "answer": 3,
+      "explanation": "स्थिर आवेश (v=0) पर चुम्बकीय बल शून्य होता है। / Zero magnetic force on a stationary charge."
+    },
+    {
+      "id": "C12PHY-04-114",
+      "q": "एक परिनालिका में धारा दोगुनी और प्रति मीटर फेरों की संख्या आधी कर देने पर चुम्बकीय क्षेत्र: / If current in a solenoid is doubled and turns per unit length is halved, magnetic field B:",
+      "options": [
+        "दोगुना होगा / Doubles",
+        "चार गुना होगा / Quadruples",
+        "अपरिवर्तित रहेगा / Remains unchanged",
+        "आधा होगा / Halves"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀nI = μ₀(n/2)(2I) = μ₀nI। / B stays unchanged."
+    },
+    {
+      "id": "C12PHY-04-115",
+      "q": "यदि एक लंबी परिनालिका को दो समान आधे भागों में काट दिया जाए (समान धारा I के लिए), तो मध्य में चुम्बकीय क्षेत्र: / If a long solenoid is cut into two halves with the same current I, field inside remains:",
+      "options": [
+        "लगभग अपरिवर्तित (μ₀nI) / Nearly unchanged (μ₀nI)",
+        "आधा / Half",
+        "दोगुना / Double",
+        "शून्य / Zero"
+      ],
+      "answer": 0,
+      "explanation": "काटने से प्रति एकांक लंबाई फेरे n समान रहते हैं। / Turns per unit length n does not change."
+    },
+    {
+      "id": "C12PHY-04-116",
+      "q": "चल कुंडली धारामापी की कुंडली को किस धातु के फ्रेम पर लपेटा जाता है? / On what frame is the coil of a moving coil galvanometer wound (for damping)?",
+      "options": [
+        "एल्युमीनियम (ताकि भँवर धाराएँ अवमंदन करें) / Aluminium (for eddy current damping)",
+        "काँच / Glass",
+        "प्लास्टिक / Plastic",
+        "लकड़ी / Wood"
+      ],
+      "answer": 0,
+      "explanation": "एल्युमीनियम फ्रेम में भँवर धाराएँ कुंडली को शीघ्र स्थिर करती हैं। / Eddy currents in the aluminium frame damp oscillations."
+    },
+    {
+      "id": "C12PHY-04-117",
+      "q": "अमीटर का प्रभावी प्रतिरोध शंट के प्रतिरोध से: / Effective resistance of an ammeter compared to its shunt resistance S is:",
+      "options": [
+        "ठीक बराबर होता है / Exactly equal to S",
+        "बहुत अधिक होता है / Much greater than S",
+        "दोगुना होता है / Twice S",
+        "थोड़ा कम होता है / Slightly less than S"
+      ],
+      "answer": 3,
+      "explanation": "समानांतर क्रम में तुल्य प्रतिरोध सबसे छोटे प्रतिरोध (S) से भी कम होता है। / Parallel combination is always smaller than S."
+    },
+    {
+      "id": "C12PHY-04-118",
+      "q": "वोल्टमीटर का प्रभावी प्रतिरोध श्रेणी में जोड़े उच्च प्रतिरोध R से: / Effective resistance of a voltmeter compared to its series resistance R is:",
+      "options": [
+        "थोड़ा अधिक (R + G) होता है / Slightly greater than R (R + G)",
+        "आधा होता है / Half of R",
+        "कम होता है / Less than R",
+        "शून्य होता है / Zero"
+      ],
+      "answer": 0,
+      "explanation": "श्रेणीक्रम में R_total = R + G। / Total resistance is R + G."
+    },
+    {
+      "id": "C12PHY-04-119",
+      "q": "किसी क्षेत्र में विद्युत और चुम्बकीय दोनों क्षेत्र हों, और कण केवल वैद्युत क्षेत्र की दिशा में गतिमान हो तो पथ होगा: / A charge released from rest in parallel uniform E and B fields moves along:",
+      "options": [
+        "वृत्त में / A circle",
+        "परवलय में / A parabola",
+        "हेलिक्स में / A helix",
+        "सीधी रेखा में / A straight line"
+      ],
+      "answer": 3,
+      "explanation": "v⃗ || B⃗ होने से चुम्बकीय बल शून्य रहेगा और कण केवल E के अनुदिश त्वरित होगा। / Magnetic force stays zero; motion is straight along E."
+    },
+    {
+      "id": "C12PHY-04-120",
+      "q": "लॉरेंज बल में चुम्बकीय बल F = qvB sinθ कब शून्य होता है? / When is magnetic Lorentz force F = qvB sinθ zero?",
+      "options": [
+        "θ = 60°",
+        "v = 0 या θ = 0° या 180°",
+        "θ = 90°",
+        "θ = 45°"
+      ],
+      "answer": 1,
+      "explanation": "स्थिर या क्षेत्र के समानांतर गतिमान आवेश पर बल शून्य। / Zero when stationary or parallel to B."
+    },
+    {
+      "id": "C12PHY-04-121",
+      "q": "एक प्रोटॉन का विशिष्ट आवेश (e/m_p) लगभग कितना होता है? / Approximate specific charge (e/m_p) of a proton is:",
+      "options": [
+        "4.8 × 10⁷ C/kg",
+        "1.76 × 10¹¹ C/kg",
+        "9.6 × 10⁷ C/kg",
+        "1.6 × 10⁻¹⁹ C/kg"
+      ],
+      "answer": 2,
+      "explanation": "1.6×10⁻¹⁹ / 1.67×10⁻²⁷ ≈ 9.6×10⁷ C/kg। / ~9.6×10⁷ C/kg."
+    },
+    {
+      "id": "C12PHY-04-122",
+      "q": "α-कण का विशिष्ट आवेश प्रोटॉन के विशिष्ट आवेश का कितना होता है? / Specific charge of an α-particle compared to a proton is:",
+      "options": [
+        "दोगुना / Double",
+        "एक-चौथाई / One-fourth",
+        "समान / Equal",
+        "आधा (1/2) / Half"
+      ],
+      "answer": 3,
+      "explanation": "(2e)/(4m_p) = ½(e/m_p)। / Half of proton's q/m."
+    },
+    {
+      "id": "C12PHY-04-123",
+      "q": "त्रिज्या R की वृत्ताकार कुंडली में 1 A धारा से केंद्र पर क्षेत्र B₀ बनता है। यदि धारा 3 A कर दें, तो केंद्र पर क्षेत्र होगा: / Current in a circular coil is tripled. Field at centre becomes:",
+      "options": [
+        "9 B₀",
+        "3 B₀",
+        "B₀ / 3",
+        "B₀"
+      ],
+      "answer": 1,
+      "explanation": "B ∝ I। / Directly proportional to I."
+    },
+    {
+      "id": "C12PHY-04-124",
+      "q": "एक परिनालिका में प्रति cm 20 फेरे हैं। प्रति मीटर फेरों की संख्या n होगी: / A solenoid has 20 turns per cm. Turns per metre n is:",
+      "options": [
+        "200 m⁻¹",
+        "20 m⁻¹",
+        "2000 m⁻¹",
+        "20000 m⁻¹"
+      ],
+      "answer": 2,
+      "explanation": "1 m = 100 cm ⇒ 20 × 100 = 2000 m⁻¹। / 2000 turns/m."
+    },
+    {
+      "id": "C12PHY-04-125",
+      "q": "दो समानांतर लंबे तारों में क्रमशः 3 A और 4 A धारा समान दिशा में है और दूरी 10 cm है। प्रति मीटर बल होगा: / Force per metre between parallel wires 10 cm apart carrying 3 A and 4 A is:",
+      "options": [
+        "6 × 10⁻⁶ N/m",
+        "1.2 × 10⁻⁵ N/m",
+        "4.8 × 10⁻⁵ N/m",
+        "2.4 × 10⁻⁵ N/m"
+      ],
+      "answer": 3,
+      "explanation": "2×10⁻⁷ × (3×4)/0.1 = 2.4×10⁻⁵ N/m। / 2.4×10⁻⁵ N/m."
+    },
+    {
+      "id": "C12PHY-04-126",
+      "q": "एक धारावाही कुंडली को चुम्बकीय क्षेत्र B में θ = 0° से 90° घुमाने में किया गया कार्य है: / Work done rotating a current loop of moment M from θ=0° to 90° in field B is:",
+      "options": [
+        "M B",
+        "M B / 2",
+        "2 M B",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "W = MB(cos0° - cos90°) = MB। / W = MB."
+    },
+    {
+      "id": "C12PHY-04-127",
+      "q": "चल कुंडली धारामापी की धारा सुग्राहिता बढ़ाने का एक तरीका है: / Current sensitivity of a moving coil galvanometer increases if we:",
+      "options": [
+        "प्रतिरोध बढ़ाएँ",
+        "B घटाएँ",
+        "फेरों की संख्या N या क्षेत्रफल A या B बढ़ाएँ / Increase N, A, or B (or reduce k)",
+        "ऐंठन नियतांक k बढ़ाएँ"
+      ],
+      "answer": 2,
+      "explanation": "φ/I = NBA/k। / Directly proportional to N, B, A."
+    },
+    {
+      "id": "C12PHY-04-128",
+      "q": "धारामापी का प्रतिरोध 100 Ω है और पूर्ण विक्षेप धारा 1 mA है। इसे 0 से 1 A अमीटर बनाने हेतु शंट S होगा: / Shunt needed to convert a 100 Ω, 1 mA galvanometer into a 1 A ammeter is approximately:",
+      "options": [
+        "1 Ω",
+        "0.01 Ω",
+        "0.1 Ω",
+        "10 Ω"
+      ],
+      "answer": 2,
+      "explanation": "S = (0.001×100)/(1-0.001) ≈ 0.1 Ω। / S ≈ 0.1 Ω."
+    },
+    {
+      "id": "C12PHY-04-129",
+      "q": "एक धारामापी (G = 20 Ω, I_g = 5 mA) को 5 V वोल्टमीटर में बदलने हेतु श्रेणी प्रतिरोध R होगा: / Series resistor to convert a 20 Ω, 5 mA galvanometer to a 5 V voltmeter is:",
+      "options": [
+        "980 Ω",
+        "1000 Ω",
+        "1020 Ω",
+        "500 Ω"
+      ],
+      "answer": 0,
+      "explanation": "R = 5/0.005 - 20 = 1000 - 20 = 980 Ω। / R = 980 Ω."
+    },
+    {
+      "id": "C12PHY-04-130",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] साइक्लोट्रॉन किस कण को त्वरित करने के लिए उपयुक्त नहीं है? / Which particle cannot be accelerated effectively by a conventional cyclotron?",
+      "options": [
+        "ड्यूट्रॉन",
+        "अल्फा कण",
+        "प्रोटॉन",
+        "इलेक्ट्रॉन (अति लघु द्रव्यमान से सापेक्षिकता प्रभाव के कारण) / Electron"
+      ],
+      "answer": 3,
+      "explanation": "उच्च वेग पर इलेक्ट्रॉन का द्रव्यमान तेजी से बढ़कर अनुनाद तोड़ देता है। / Relativistic mass increase breaks resonance. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-04-131",
+      "q": "बायो-सावर्ट नियम से उत्पन्न चुम्बकीय क्षेत्र की दिशा हमेशा होती है: / Magnetic field direction given by Biot-Savart law is always:",
+      "options": [
+        "dl⃗ और r⃗ दोनों के लंबवत् / Perpendicular to both dl⃗ and r⃗",
+        "dl⃗ के समानांतर",
+        "r⃗ के समानांतर",
+        "धारा के विपरीत"
+      ],
+      "answer": 0,
+      "explanation": "क्रॉस उत्पाद dl⃗ × r⃗ के अनुदिश। / Perpendicular to plane of dl⃗ and r⃗."
+    },
+    {
+      "id": "C12PHY-04-132",
+      "q": "एक लंबी सीधी तार (धारा I) में यदि दूरी r पर क्षेत्र B हो, तो r/2 दूरी पर क्षेत्र होगा: / Field at r/2 from a long straight wire compared to field B at r is:",
+      "options": [
+        "4B",
+        "B/2",
+        "B",
+        "2B"
+      ],
+      "answer": 3,
+      "explanation": "B ∝ 1/r। / Doubles when distance halves."
+    },
+    {
+      "id": "C12PHY-04-133",
+      "q": "[हटाया गया पाठ्यक्रम / Removed Syllabus] ऐम्पियर नियम किस स्थिति में सबसे उपयोगी है? / Ampere's circuital law is most useful when:",
+      "options": [
+        "क्षेत्र असमान व अनियमित हो",
+        "धारा वितरण में उच्च सममिति हो / Current distribution has high symmetry",
+        "कोई धारा न हो",
+        "केवल एक बिंदु आवेश हो"
+      ],
+      "answer": 1,
+      "explanation": "सममित ऐम्पियर लूप चुनकर समाकलन सरल हो जाता है। / Useful for straight wire, solenoid, toroid. [नोट: यह प्रश्न हटाए गए पाठ्यक्रम से है / Note: This question is from a removed syllabus topic.]"
+    },
+    {
+      "id": "C12PHY-04-134",
+      "q": "समान चाल v से क्षेत्र B के लंबवत् चलते कण पर लगने वाला अभिकेंद्र त्वरण है: / Centripetal acceleration of charge q (mass m, speed v) moving perpendicular to B is:",
+      "options": [
+        "q B / (m v)",
+        "m v / (q B)",
+        "v² / (q B)",
+        "q v B / m"
+      ],
+      "answer": 3,
+      "explanation": "a = F/m = qvB/m। / a = qvB/m."
+    },
+    {
+      "id": "C12PHY-04-135",
+      "q": "त्रिज्या R वाले वृत्ताकार लूप के केंद्र पर क्षेत्र और अक्ष पर x = R दूरी पर क्षेत्र का अनुपात है: / Ratio of magnetic field at the centre of a loop to field on axis at x = R is:",
+      "options": [
+        "2√2 : 1",
+        "√2 : 1",
+        "4 : 1",
+        "2 : 1"
+      ],
+      "answer": 0,
+      "explanation": "B_center / B_axis = (R²+R²)³/² / R³ = (2)³/² = 2√2। / Ratio 2√2 : 1."
+    },
+    {
+      "id": "C12PHY-04-136",
+      "q": "एक आदर्श अमीटर के लिए शंट प्रतिरोध और एक आदर्श वोल्टमीटर के लिए श्रेणी प्रतिरोध क्रमशः हैं: / Ideal shunt resistance for ammeter and series resistance for voltmeter are:",
+      "options": [
+        "∞ Ω, 0 Ω",
+        "0 Ω, ∞ Ω",
+        "1 Ω, 1 MΩ",
+        "10 Ω, 10 Ω"
+      ],
+      "answer": 1,
+      "explanation": "क्रमशः शून्य और अनंत। / Zero and infinity."
+    },
+    {
+      "id": "C12PHY-04-137",
+      "q": "किसी क्षेत्र में विद्युत और चुम्बकीय क्षेत्र परस्पर लंबवत् हों और v = E/B हो, तो आवेश q पर परिणामी लॉरेंज बल होगा: / Net Lorentz force on charge q moving at v = E/B perpendicular to crossed E and B is:",
+      "options": [
+        "2qE",
+        "qvB",
+        "शून्य / Zero",
+        "qE"
+      ],
+      "answer": 2,
+      "explanation": "qE और qvB बराबर व विपरीत होते हैं। / Electric and magnetic forces cancel."
+    },
+    {
+      "id": "C12PHY-04-138",
+      "q": "एक बंद धारावाही लूप की परिमाप (perimeter) L है। समान तार से वर्गाकार व वृत्ताकार लूप बनाने पर किसका चुम्बकीय आघूर्ण अधिक होगा? / For a fixed wire length carrying current I, which shape gives larger magnetic moment?",
+      "options": [
+        "त्रिभुजाकार लूप",
+        "सभी बराबर",
+        "वृत्ताकार लूप / Circular loop",
+        "वर्गाकार लूप / Square loop"
+      ],
+      "answer": 2,
+      "explanation": "दिए गए परिमाप में वृत्त का क्षेत्रफल अधिकतम होता है और M = IA। / Circle maximizes area for fixed perimeter."
+    },
+    {
+      "id": "C12PHY-04-139",
+      "q": "चुम्बकीय क्षेत्र का एक अन्य मात्रक N s C⁻¹ m⁻¹ किसके बराबर है? / Unit N s C⁻¹ m⁻¹ is equal to:",
+      "options": [
+        "फैरड (F)",
+        "टेस्ला (T)",
+        "हेनरी (H)",
+        "वेबर (Wb)"
+      ],
+      "answer": 1,
+      "explanation": "B = F/(qv) ⇒ N/(C·m/s) = N s C⁻¹ m⁻¹ = T। / Equivalent to tesla."
+    },
+    {
+      "id": "C12PHY-04-140",
+      "q": "एक अनंत सीधे तार में 2 A धारा बह रही है। तार से 0.2 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.2 m from a long straight wire carrying 2 A is:",
+      "options": [
+        "2.0 μT",
+        "8.0 μT",
+        "1.0 μT",
+        "4.0 μT"
+      ],
+      "answer": 0,
+      "explanation": "B = (2×10⁻⁷ × 2)/0.2 = 2.0 μT। / B = 2.0 μT."
+    },
+    {
+      "id": "C12PHY-04-141",
+      "q": "एक अनंत सीधे तार में 5 A धारा बह रही है। तार से 0.5 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.5 m from a long straight wire carrying 5 A is:",
+      "options": [
+        "1.0 μT",
+        "8.0 μT",
+        "4.0 μT",
+        "2.0 μT"
+      ],
+      "answer": 3,
+      "explanation": "B = (2×10⁻⁷ × 5)/0.5 = 2.0 μT। / B = 2.0 μT."
+    },
+    {
+      "id": "C12PHY-04-142",
+      "q": "एक अनंत सीधे तार में 4 A धारा बह रही है। तार से 0.1 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.1 m from a long straight wire carrying 4 A is:",
+      "options": [
+        "8.0 μT",
+        "4.0 μT",
+        "32.0 μT",
+        "16.0 μT"
+      ],
+      "answer": 0,
+      "explanation": "B = (2×10⁻⁷ × 4)/0.1 = 8.0 μT। / B = 8.0 μT."
+    },
+    {
+      "id": "C12PHY-04-143",
+      "q": "एक अनंत सीधे तार में 10 A धारा बह रही है। तार से 0.25 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.25 m from a long straight wire carrying 10 A is:",
+      "options": [
+        "8.0 μT",
+        "16.0 μT",
+        "4.0 μT",
+        "32.0 μT"
+      ],
+      "answer": 0,
+      "explanation": "B = (2×10⁻⁷ × 10)/0.25 = 8.0 μT। / B = 8.0 μT."
+    },
+    {
+      "id": "C12PHY-04-144",
+      "q": "एक अनंत सीधे तार में 3 A धारा बह रही है। तार से 0.4 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.4 m from a long straight wire carrying 3 A is:",
+      "options": [
+        "3.0 μT",
+        "1.5 μT",
+        "6.0 μT",
+        "0.75 μT"
+      ],
+      "answer": 1,
+      "explanation": "B = (2×10⁻⁷ × 3)/0.4 = 1.5 μT। / B = 1.5 μT."
+    },
+    {
+      "id": "C12PHY-04-145",
+      "q": "एक अनंत सीधे तार में 6 A धारा बह रही है। तार से 0.2 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.2 m from a long straight wire carrying 6 A is:",
+      "options": [
+        "3.0 μT",
+        "12.0 μT",
+        "6.0 μT",
+        "24.0 μT"
+      ],
+      "answer": 2,
+      "explanation": "B = (2×10⁻⁷ × 6)/0.2 = 6.0 μT। / B = 6.0 μT."
+    },
+    {
+      "id": "C12PHY-04-146",
+      "q": "एक अनंत सीधे तार में 8 A धारा बह रही है। तार से 0.5 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.5 m from a long straight wire carrying 8 A is:",
+      "options": [
+        "12.8 μT",
+        "3.2 μT",
+        "1.6 μT",
+        "6.4 μT"
+      ],
+      "answer": 1,
+      "explanation": "B = (2×10⁻⁷ × 8)/0.5 = 3.2 μT। / B = 3.2 μT."
+    },
+    {
+      "id": "C12PHY-04-147",
+      "q": "एक अनंत सीधे तार में 1 A धारा बह रही है। तार से 0.1 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.1 m from a long straight wire carrying 1 A is:",
+      "options": [
+        "1.0 μT",
+        "4.0 μT",
+        "8.0 μT",
+        "2.0 μT"
+      ],
+      "answer": 3,
+      "explanation": "B = (2×10⁻⁷ × 1)/0.1 = 2.0 μT। / B = 2.0 μT."
+    },
+    {
+      "id": "C12PHY-04-148",
+      "q": "एक अनंत सीधे तार में 4 A धारा बह रही है। तार से 0.2 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.2 m from a long straight wire carrying 4 A is:",
+      "options": [
+        "4.0 μT",
+        "2.0 μT",
+        "8.0 μT",
+        "16.0 μT"
+      ],
+      "answer": 0,
+      "explanation": "B = (2×10⁻⁷ × 4)/0.2 = 4.0 μT। / B = 4.0 μT."
+    },
+    {
+      "id": "C12PHY-04-149",
+      "q": "एक अनंत सीधे तार में 5 A धारा बह रही है। तार से 0.2 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.2 m from a long straight wire carrying 5 A is:",
+      "options": [
+        "20.0 μT",
+        "2.5 μT",
+        "10.0 μT",
+        "5.0 μT"
+      ],
+      "answer": 3,
+      "explanation": "B = (2×10⁻⁷ × 5)/0.2 = 5.0 μT। / B = 5.0 μT."
+    },
+    {
+      "id": "C12PHY-04-150",
+      "q": "एक अनंत सीधे तार में 2 A धारा बह रही है। तार से 0.5 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.5 m from a long straight wire carrying 2 A is:",
+      "options": [
+        "1.6 μT",
+        "0.8 μT",
+        "3.2 μT",
+        "0.4 μT"
+      ],
+      "answer": 1,
+      "explanation": "B = (2×10⁻⁷ × 2)/0.5 = 0.8 μT। / B = 0.8 μT."
+    },
+    {
+      "id": "C12PHY-04-151",
+      "q": "एक अनंत सीधे तार में 10 A धारा बह रही है। तार से 0.1 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.1 m from a long straight wire carrying 10 A is:",
+      "options": [
+        "10.0 μT",
+        "40.0 μT",
+        "20.0 μT",
+        "80.0 μT"
+      ],
+      "answer": 2,
+      "explanation": "B = (2×10⁻⁷ × 10)/0.1 = 20.0 μT। / B = 20.0 μT."
+    },
+    {
+      "id": "C12PHY-04-152",
+      "q": "एक अनंत सीधे तार में 3 A धारा बह रही है। तार से 0.2 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.2 m from a long straight wire carrying 3 A is:",
+      "options": [
+        "12.0 μT",
+        "1.5 μT",
+        "3.0 μT",
+        "6.0 μT"
+      ],
+      "answer": 2,
+      "explanation": "B = (2×10⁻⁷ × 3)/0.2 = 3.0 μT। / B = 3.0 μT."
+    },
+    {
+      "id": "C12PHY-04-153",
+      "q": "एक अनंत सीधे तार में 7 A धारा बह रही है। तार से 0.2 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.2 m from a long straight wire carrying 7 A is:",
+      "options": [
+        "14.0 μT",
+        "7.0 μT",
+        "3.5 μT",
+        "28.0 μT"
+      ],
+      "answer": 1,
+      "explanation": "B = (2×10⁻⁷ × 7)/0.2 = 7.0 μT। / B = 7.0 μT."
+    },
+    {
+      "id": "C12PHY-04-154",
+      "q": "एक अनंत सीधे तार में 6 A धारा बह रही है। तार से 0.5 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.5 m from a long straight wire carrying 6 A is:",
+      "options": [
+        "9.6 μT",
+        "2.4 μT",
+        "4.8 μT",
+        "1.2 μT"
+      ],
+      "answer": 1,
+      "explanation": "B = (2×10⁻⁷ × 6)/0.5 = 2.4 μT। / B = 2.4 μT."
+    },
+    {
+      "id": "C12PHY-04-155",
+      "q": "एक अनंत सीधे तार में 4 A धारा बह रही है। तार से 0.5 m दूरी पर चुम्बकीय क्षेत्र होगा: / Magnetic field at 0.5 m from a long straight wire carrying 4 A is:",
+      "options": [
+        "1.6 μT",
+        "6.4 μT",
+        "0.8 μT",
+        "3.2 μT"
+      ],
+      "answer": 0,
+      "explanation": "B = (2×10⁻⁷ × 4)/0.5 = 1.6 μT। / B = 1.6 μT."
+    }
+  ]
+}
