@@ -1,0 +1,70 @@
+BIHAR BOARD CLASS 10 HISTORY - 300 MCQ BILINGUAL BANK
+VALIDATION REPORT
+Run date: 25 December 2026 (IST)
+======================================================================
+
+A. AUTOMATED CHECKS (validate.py, run on the output folder)
+PASS 1. All 8 chapter JSON files exist and parse (no trailing commas) 
+PASS 2. Chapter metadata (chapter, chapterName) correct and no extra top-level fields 
+PASS 3. subject == 'History' in every file 
+PASS 4. Every question has exactly the fields id, q, options, answer, explanation 
+PASS 5. Exactly 4 non-empty, mutually distinct options per question 
+PASS 6. answer is an integer 0-3 
+PASS 7. IDs unique and sequential in C10HIS-XX-NNN format 
+PASS 8. Total questions exactly 300 
+PASS 9. Chapter counts match the allocation 
+PASS 10. No exact duplicate questions (same stem and same option set; generic stems such as 'Which pair is NOT correctly matched?' are compared with their options), and no near-duplicates (English stem similarity >= 0.88 with the same correct answer) 
+PASS 11. Bilingual question: Hindi + ' / ' + English 
+PASS 12. Bilingual options: every option is 'Hindi / English' (numeric/code-only options for order and match items are identical on both sides) 
+PASS 13. Bilingual explanation in 'हिंदी: ...\nEnglish: ...' format 
+PASS 14. Hindi script hygiene (no orphan/doubled matras, double spaces, doubled punctuation) 
+PASS 15. answer index points to the author-marked correct option for every question (post-shuffle recheck) 
+PASS 16. History accuracy: correct answer of all 99 verified PYQs matches the original paper key (or, for the unkeyed 2023 paper, is one of the original options) 
+PASS 17. Every VERIFIED_PYQ_INDEX entry points to an existing question with identical stem/options/answer 
+PASS 18. Syllabus coverage: all 8 prescribed chapters present with topics listed 
+PASS 19. Answer distribution: overall A/B/C/D = 75 each, per-chapter spread <= 1, no run > 3, no ABCD/DCBA cycles 
+PASS 20. ANSWER_DISTRIBUTION_REPORT matches the actual data 
+PASS 21. No Markdown or comments inside chapter JSON 
+ALL PASS
+
+B. ZIP INTEGRITY
+  - 'unzip -t Bihar_Board_Class10_History_300_VVI_Bilingual.zip' reported: No errors detected in compressed data.
+  - All files were extracted from the ZIP to a temporary folder and the full check suite was re-run on the extracted copy. Result: ALL PASS.
+  - The ZIP contains the folder Bihar_Board_Class10_History/ with C10HIS-01.json ... C10HIS-08.json and the 5 report files.
+  - Note: this report was written after that test and then added to the archive. The final archive was tested again with 'unzip -t' after repacking.
+
+C. COUNTS
+  Total 300. Ch1 46, Ch2 36, Ch3 36, Ch4 58, Ch5 34, Ch6 28, Ch7 30, Ch8 32.
+  Verified PYQs 99, practice questions 201.
+
+D. ANSWER POSITIONS
+  Overall: A=75 (25.0%), B=75 (25.0%), C=75 (25.0%), D=75 (25.0%)
+  Per chapter: each letter count differs by at most 1. No run longer than 3. No A-B-C-D or D-C-B-A sequence. Only option order was shuffled; no answer was changed.
+
+E. DIFFICULTY MIX (rule-based estimate; the required JSON schema has no difficulty field)
+  Easy 96 (32.0%), Moderate 142 (47.3%), Difficult 62 (20.7%). Target: 30 / 50 / 20.
+  Rules: Difficult = multi-step formats (Assertion-Reason, match, statements, chronology, negative/'NOT correctly matched') or close-date discrimination.
+         Easy = repeated board questions, landmark dates with far-apart options, short direct recall.
+         Moderate = cause/effect items and other single-fact recall needing chapter detail.
+  Per chapter: Ch1 E14/M24/D8; Ch2 E13/M14/D9; Ch3 E14/M15/D7; Ch4 E25/M19/D14; Ch5 E10/M17/D7; Ch6 E5/M18/D5; Ch7 E4/M21/D5; Ch8 E11/M14/D7
+
+F. QUESTION-TYPE MIX
+  Bank includes factual, date, personality, organisation, location, movement, conceptual, cause-effect, consequence, line/quote-based, chronology, statement-based, Assertion-Reason, match (as 4 options) and 'NOT correctly matched' items.
+
+G. HISTORY ACCURACY: WHAT WAS AND WAS NOT CHECKED
+  - Automated: all 99 PYQ answers match the original archive or board key. For the unkeyed 2023 paper, the answer is one of the original options and was fixed from the textbook.
+  - Automated: the answer index of every question points to the author-marked correct option after shuffling.
+  - Manual: facts in practice items were checked against OCR text of the BSTBPC textbook chapters during writing. Examples: Davar 1854, TISCO 1907 Sakchi, Trade Union Act 1926, Chartists 1838, Dandi 12 March 1930, Simon Commission 3 Feb 1928, Calcutta Corporation Act 1899, Vernacular Press Act 1878, invention dates 1733/1769/1779/1785, Sambad Kaumudi 1821, London compulsory education 1870.
+  - Two archive keys that conflict with the textbook (2026 A Q51, 2023 J Q56) were excluded from the PYQ set instead of being repeated or altered.
+  - Limit: an automated check cannot prove historical truth. Accuracy rests on the textbook and keys named above.
+
+H. DUPLICATES
+  - No exact duplicates (same stem and same option set).
+  - Near-duplicate scan: difflib ratio >= 0.88 on English stems with the same correct answer found none. Pairs >= 0.75 were reviewed by hand (e.g. 'Where was Karl Marx born?' vs 'Where was Gutenberg born?'). They share a sentence pattern but test different facts, so they were kept.
+  - Some facts appear in more than one format (e.g. Trade Union Act 1926 as recall and inside a pair-matching item). These are different questions, not duplicates.
+
+I. BILINGUAL TEXT
+  - Every question, option and explanation was checked for a Hindi (Devanagari) side and an English (Latin) side in the required format.
+  - Order/match options made only of codes (e.g. '2, 1, 3, 4', 'a-iv, b-iii, ...') are identical in both languages by design.
+  - Hindi text was written directly, not machine-translated. Names use consistent forms (e.g. बिस्मार्क/Bismarck, मेजिनी/Mazzini, हो ची मिन्ह/Ho Chi Minh).
+  - The automated script check found no orphan or doubled matras and no double spaces. A script cannot judge grammar fully, so wording was also reviewed manually.
