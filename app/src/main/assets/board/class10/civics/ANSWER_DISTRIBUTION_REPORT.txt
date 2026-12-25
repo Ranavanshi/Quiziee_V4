@@ -1,0 +1,30 @@
+ANSWER DISTRIBUTION REPORT
+======================================================================
+Overall correct-answer positions (zero-based index):
+  A (index 0): 75
+  B (index 1): 75
+  C (index 2): 75
+  D (index 3): 75
+
+Chapter-wise correct-answer positions:
+  Chapter | A | B | C | D | Total
+  1 | 14 | 14 | 14 | 15 | 57
+  2 | 18 | 18 | 17 | 17 | 70
+  3 | 16 | 17 | 17 | 16 | 66
+  4 | 14 | 13 | 14 | 13 | 54
+  5 | 13 | 13 | 13 | 14 | 53
+
+Run and pattern checks:
+  Chapter 1: longest same-answer run = 2; AAA-type triples = 0
+  Chapter 2: longest same-answer run = 2; AAA-type triples = 0
+  Chapter 3: longest same-answer run = 2; AAA-type triples = 0
+  Chapter 4: longest same-answer run = 2; AAA-type triples = 0
+  Chapter 5: longest same-answer run = 2; AAA-type triples = 0
+
+Method:
+  - Each chapter's answer positions were generated to fixed per-chapter counts summing to 75 each overall.
+  - Correct options and distractors are placed by a seeded shuffle per question.
+  - Sequences with three identical positions or selected four-answer cycles were rejected and regenerated.
+  - The 'answer' index stores the position of the correct option after placement.
+  - Answer-position pattern is not included in any student-facing chapter JSON.
+

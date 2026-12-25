@@ -1,0 +1,36 @@
+VALIDATION REPORT — Bihar Board Class 10 Civics 300 VVI Bilingual Bank
+======================================================================
+Total questions: 300
+
+Chapter 1: 57 questions
+Chapter 2: 70 questions
+Chapter 3: 66 questions
+Chapter 4: 54 questions
+Chapter 5: 53 questions
+
+Exact duplicate question texts: 0
+Near-duplicate pairs (similarity >= 0.88): 0
+
+Consecutive-answer audit (chapter, longest same-answer run, AAA triples):
+  Chapter 1: longest run = 2, triples = 0
+  Chapter 2: longest run = 2, triples = 0
+  Chapter 3: longest run = 2, triples = 0
+  Chapter 4: longest run = 2, triples = 0
+  Chapter 5: longest run = 2, triples = 0
+
+Errors: 0
+
+Checks performed:
+  - Each of the five JSON files parses as valid UTF-8 JSON.
+  - Top-level and question-level keys are exactly the approved schema.
+  - 300 questions total; chapter counts 57, 70, 66, 54, 53.
+  - IDs follow C10CIV-CC-NNN and are unique; numbering restarts at 001.
+  - Every question has exactly four options and a valid answer index 0-3.
+  - Every question, option and explanation is bilingual with the required separator/labels.
+  - Answer totals are exactly 75 each for A, B, C and D.
+  - No run of three identical correct-answer positions in any chapter.
+  - Exact and near-duplicate question-text scan (normalised text; similarity threshold 0.88).
+  - Every PYQ index question ID exists in the chapter files, with year, set, question number, topic, source and classification.
+
+Note: This script checks structure, consistency, duplicates and answer-position balance. Factual accuracy was checked during authoring against the prescribed textbook and BSEB papers, not proved by this script.
+
