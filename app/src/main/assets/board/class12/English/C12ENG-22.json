@@ -1,0 +1,487 @@
+{
+  "chapter": 22,
+  "chapterName": "Syntax and Error Detection",
+  "subject": "English",
+  "questions": [
+    {
+      "id": "C12ENG-22-001",
+      "q": "Identify the correct sentence among the following:",
+      "options": [
+        "He always gave me a valuable advice.",
+        "He always gave me valuable advices.",
+        "He always gave me valuable advice.",
+        "He always give me a valuable advice."
+      ],
+      "answer": 2,
+      "explanation": "From UP Board 2025 Set 316 (RM): 'advice' is an uncountable noun, so it takes neither 'a' nor plural '-s'."
+    },
+    {
+      "id": "C12ENG-22-002",
+      "q": "Identify the correct sentence:",
+      "options": [
+        "No one besides your brother have known the fact.",
+        "No one besides your brother known the fact.",
+        "No one besides your brother know the fact.",
+        "No one besides your brother knows the fact."
+      ],
+      "answer": 3,
+      "explanation": "'No one' is singular and takes singular verb 'knows'."
+    },
+    {
+      "id": "C12ENG-22-003",
+      "q": "Which word in 'I prefer a pen than a pencil.' is an error?",
+      "options": [
+        "pen",
+        "than",
+        "prefer",
+        "pencil"
+      ],
+      "answer": 1,
+      "explanation": "Correct preposition after 'prefer' is 'to', not 'than': 'I prefer a pen to a pencil.'"
+    },
+    {
+      "id": "C12ENG-22-004",
+      "q": "Which word in 'The poem has many obscure illusions.' is an error?",
+      "options": [
+        "has",
+        "illusions",
+        "obscure",
+        "many"
+      ],
+      "answer": 1,
+      "explanation": "Homophone error (UP 2025 316 RM): literary references are 'allusions', not 'illusions'."
+    },
+    {
+      "id": "C12ENG-22-005",
+      "q": "Which word in 'What is the time in your watch?' is an error?",
+      "options": [
+        "What",
+        "time",
+        "watch",
+        "in"
+      ],
+      "answer": 3,
+      "explanation": "Correct preposition is 'by': 'What is the time by your watch?'"
+    },
+    {
+      "id": "C12ENG-22-006",
+      "q": "Which word in 'Always speak a truth.' is an error?",
+      "options": [
+        "a",
+        "truth",
+        "always",
+        "speak"
+      ],
+      "answer": 0,
+      "explanation": "From UP Board 2024 Set 316 (DZ): the correct idiom is 'speak the truth'."
+    },
+    {
+      "id": "C12ENG-22-007",
+      "q": "Which pair of sentences is CORRECT?\n(1) The iron will expand if you will heat it.\n(2) I will stay if he asks me.\n(3) Both you and I have been invited.\n(4) I and you are good players.",
+      "options": [
+        "Only 2 and 3",
+        "Only 2 and 4",
+        "Only 1 and 3",
+        "Only 1 and 4"
+      ],
+      "answer": 0,
+      "explanation": "From official UPMSP 2026-27 Model Paper: conditional clauses use simple present ('if you heat it'), and polite pronoun order is 2-3-1 ('you and I')."
+    },
+    {
+      "id": "C12ENG-22-008",
+      "q": "Which pair of sentences is INCORRECT?\n(1) What is the time by your watch?\n(2) Explain me the matter.\n(3) Many a nation is against war.\n(4) I am agree with you.",
+      "options": [
+        "Only 1 and 3",
+        "Only 1 and 2",
+        "Only 2 and 4",
+        "Only 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "From official UPMSP 2026-27 Model Paper: correct forms are 'Explain the matter to me' and 'I agree with you'."
+    },
+    {
+      "id": "C12ENG-22-009",
+      "q": "Choose the corrected sentence for: 'He was enough kind to help me.'",
+      "options": [
+        "He is enough kind helping me.",
+        "He was enough kindly to help me.",
+        "He was kind enough for help me.",
+        "He was kind enough to help me."
+      ],
+      "answer": 3,
+      "explanation": "When modifying an adjective, 'enough' always follows the adjective ('kind enough')."
+    },
+    {
+      "id": "C12ENG-22-010",
+      "q": "Choose the corrected sentence for: 'The Manager deprived the Principal with all powers.'",
+      "options": [
+        "The Manager deprived the Principal by all powers.",
+        "The Manager deprived the Principal of all powers.",
+        "The Manager deprived the Principal in all powers.",
+        "The Manager deprived the Principal from all powers."
+      ],
+      "answer": 1,
+      "explanation": "From UP Board 2024 Set 316 (DY): the verb 'deprive' always takes the preposition 'of'."
+    },
+    {
+      "id": "C12ENG-22-011",
+      "q": "Choose the corrected sentence for: 'Neither food nor water were given to me yesterday.'",
+      "options": [
+        "Neither food nor water have given to me yesterday.",
+        "Neither food nor water are given to me yesterday.",
+        "Neither food nor water was given to me yesterday.",
+        "Neither food nor water is gave to me yesterday."
+      ],
+      "answer": 2,
+      "explanation": "Singular subjects joined by 'neither... nor' take a singular verb ('was')."
+    },
+    {
+      "id": "C12ENG-22-012",
+      "q": "Choose the corrected sentence for: 'Being a holiday, we did not go to school.'",
+      "options": [
+        "Being holiday, we did not go to school.",
+        "Having holiday, we did not go to school.",
+        "We being a holiday, did not go to school.",
+        "It being a holiday, we did not go to school."
+      ],
+      "answer": 3,
+      "explanation": "Avoid dangling participle—'It' must be added as the dummy subject for 'holiday'."
+    },
+    {
+      "id": "C12ENG-22-013",
+      "q": "Choose the corrected sentence for: 'If he will come, I shall teach him.'",
+      "options": [
+        "If he came, I shall teach him.",
+        "If he had come, I shall teach him.",
+        "If he come, I shall teach him.",
+        "If he comes, I shall teach him."
+      ],
+      "answer": 3,
+      "explanation": "In open future conditions, the if-clause takes simple present tense ('comes')."
+    },
+    {
+      "id": "C12ENG-22-014",
+      "q": "Choose the corrected sentence for: 'India won the match by an inning.'",
+      "options": [
+        "India won the match by inning.",
+        "India won the match by an innings.",
+        "India won the match by inningses.",
+        "India won the match by the inning."
+      ],
+      "answer": 1,
+      "explanation": "From UP Board 2025 Set 316 (HV): 'innings' is always written with an '-s', even in singular."
+    },
+    {
+      "id": "C12ENG-22-015",
+      "q": "Choose the corrected sentence for: 'Kalidas is greater than any dramatist.'",
+      "options": [
+        "Kalidas is greater than no dramatist.",
+        "Kalidas is greater than any other dramatist.",
+        "Kalidas is greatest than any dramatist.",
+        "Kalidas is greater than all dramatist."
+      ],
+      "answer": 1,
+      "explanation": "'any other' excludes Kalidas himself from the comparison group."
+    },
+    {
+      "id": "C12ENG-22-016",
+      "q": "Choose the corrected sentence for: 'I am confident to win.'",
+      "options": [
+        "I am confident of winning.",
+        "I am confident at winning.",
+        "I am confident with win.",
+        "I am confident for win."
+      ],
+      "answer": 0,
+      "explanation": "From UP Board 2025 Set 316 (RM): 'confident' takes 'of + gerund'."
+    },
+    {
+      "id": "C12ENG-22-017",
+      "q": "Subject-verb agreement ('each of'): Choose the grammatically correct sentence:",
+      "options": [
+        "Each of the boys have submitted their work.",
+        "Each of the boys have submitted his work.",
+        "Each of the boys has submitted his work.",
+        "Each of the boy has submitted his work."
+      ],
+      "answer": 2,
+      "explanation": "'Each of + plural noun' takes a singular verb ('has') and singular pronoun ('his')."
+    },
+    {
+      "id": "C12ENG-22-018",
+      "q": "Latin comparative ('senior'): Choose the grammatically correct sentence:",
+      "options": [
+        "He is more senior to me by two years.",
+        "He is senior to me by two years.",
+        "He is senior than me by two years.",
+        "He is senior from me by two years."
+      ],
+      "answer": 1,
+      "explanation": "Latin comparatives (senior, junior, superior, inferior, prior) take 'to', never 'than'."
+    },
+    {
+      "id": "C12ENG-22-019",
+      "q": "Indefinite pronoun ('one'): Choose the grammatically correct sentence:",
+      "options": [
+        "One should do one's duty.",
+        "One should do our duty.",
+        "One should do their duty.",
+        "One should do his duty."
+      ],
+      "answer": 0,
+      "explanation": "Indefinite pronoun 'one' consistently uses possessive 'one's'."
+    },
+    {
+      "id": "C12ENG-22-020",
+      "q": "Correlative conjunction ('scarcely... when'): Choose the grammatically correct sentence:",
+      "options": [
+        "Scarcely had I entered the room when the bell rang.",
+        "Scarcely had I entered the room then the bell rang.",
+        "Scarcely I had entered the room when the bell rang.",
+        "Scarcely had I entered the room than the bell rang."
+      ],
+      "answer": 0,
+      "explanation": "'Scarcely/Hardly' pairs with 'when' and takes inverted word order ('had I')."
+    },
+    {
+      "id": "C12ENG-22-021",
+      "q": "Double negative with 'unless': Choose the grammatically correct sentence:",
+      "options": [
+        "Unless you will work hard, you will not pass.",
+        "Unless you work hard, you will not pass.",
+        "Unless you work hard, you will pass.",
+        "Unless you do not work hard, you will not pass."
+      ],
+      "answer": 1,
+      "explanation": "'Unless' already means 'if not', so never add a second negative inside its clause."
+    },
+    {
+      "id": "C12ENG-22-022",
+      "q": "Uncountable noun ('scenery'): Choose the grammatically correct sentence:",
+      "options": [
+        "The scenery of Kashmir is charming.",
+        "The scenery of Kashmir are charming.",
+        "A scenery of Kashmir is charming.",
+        "The sceneries of Kashmir are charming."
+      ],
+      "answer": 0,
+      "explanation": "'Scenery' is uncountable and takes singular verb 'is'."
+    },
+    {
+      "id": "C12ENG-22-023",
+      "q": "Compound single-idea subject ('bread and butter'): Choose the grammatically correct sentence:",
+      "options": [
+        "Breads and butters are wholesome.",
+        "Bread and butter are a wholesome breakfast.",
+        "Bread and butter is a wholesome breakfast.",
+        "Bread and butter were a wholesome breakfast."
+      ],
+      "answer": 2,
+      "explanation": "Two nouns forming a single combined idea take a singular verb."
+    },
+    {
+      "id": "C12ENG-22-024",
+      "q": "Subject name ending in '-s' ('Mathematics'): Choose the grammatically correct sentence:",
+      "options": [
+        "Mathematics have my favourite subject.",
+        "Mathematics are my favourite subject.",
+        "Mathematics is my favourite subject.",
+        "Mathematic is my favourite subject."
+      ],
+      "answer": 2,
+      "explanation": "Names of subjects ending in '-s' (Mathematics, Physics, Economics) are singular."
+    },
+    {
+      "id": "C12ENG-22-025",
+      "q": "Singular unit of distance ('ten miles'): Choose the grammatically correct sentence:",
+      "options": [
+        "Ten mile is a long distance to walk.",
+        "Ten miles is a long distance to walk.",
+        "Ten miles are a long distance to walk.",
+        "Ten miles were a long distance to walk."
+      ],
+      "answer": 1,
+      "explanation": "Plural units of distance, time, or amount viewed as a single whole take a singular verb."
+    },
+    {
+      "id": "C12ENG-22-026",
+      "q": "Collective class noun ('the poor'): Choose the grammatically correct sentence:",
+      "options": [
+        "Poor deserves our sympathy.",
+        "The poors deserve our sympathy.",
+        "The poor deserve our sympathy.",
+        "The poor deserves our sympathy."
+      ],
+      "answer": 2,
+      "explanation": "'The + adjective' denotes a whole class and takes a plural verb without '-s'."
+    },
+    {
+      "id": "C12ENG-22-027",
+      "q": "Time expression with starting point ('since'): Choose the grammatically correct sentence:",
+      "options": [
+        "He lived here since 2015.",
+        "He has been living here for 2015.",
+        "He is living here since 2015.",
+        "He has been living here since 2015."
+      ],
+      "answer": 3,
+      "explanation": "'Since' marks a specific starting point in time; 'for' marks duration."
+    },
+    {
+      "id": "C12ENG-22-028",
+      "q": "Time expression with duration ('for'): Choose the grammatically correct sentence:",
+      "options": [
+        "She reads since two hours.",
+        "She has been reading since two hours.",
+        "She is reading for two hours.",
+        "She has been reading for two hours."
+      ],
+      "answer": 3,
+      "explanation": "Two hours is a duration of time, requiring 'for' + present perfect continuous."
+    },
+    {
+      "id": "C12ENG-22-029",
+      "q": "Preposition after 'died' for disease: Choose the grammatically correct sentence:",
+      "options": [
+        "He died of malaria.",
+        "He died from malaria.",
+        "He died with malaria.",
+        "He died by malaria."
+      ],
+      "answer": 0,
+      "explanation": "Death caused directly by a disease takes 'died of'; injury/external cause often takes 'from'."
+    },
+    {
+      "id": "C12ENG-22-030",
+      "q": "Preposition after 'fond': Choose the grammatically correct sentence:",
+      "options": [
+        "She is fond with classical music.",
+        "She is fond for classical music.",
+        "She is fond of classical music.",
+        "She is fond in classical music."
+      ],
+      "answer": 2,
+      "explanation": "'Fond' always takes the preposition 'of'."
+    },
+    {
+      "id": "C12ENG-22-031",
+      "q": "Preposition after 'afraid': Choose the grammatically correct sentence:",
+      "options": [
+        "He is afraid from dogs.",
+        "He is afraid by dogs.",
+        "He is afraid with dogs.",
+        "He is afraid of dogs."
+      ],
+      "answer": 3,
+      "explanation": "The correct collocation is 'afraid of'."
+    },
+    {
+      "id": "C12ENG-22-032",
+      "q": "Preposition after 'listen': Choose the grammatically correct sentence:",
+      "options": [
+        "Please listen to what I say.",
+        "Please listen on what I say.",
+        "Please listen what I say.",
+        "Please listen at what I say."
+      ],
+      "answer": 0,
+      "explanation": "When followed by an object, 'listen' requires 'to'."
+    },
+    {
+      "id": "C12ENG-22-033",
+      "q": "Collective plural noun ('cattle'): Choose the grammatically correct sentence:",
+      "options": [
+        "The cattle is grazing in the field.",
+        "A cattle is grazing in the field.",
+        "The cattles are grazing in the field.",
+        "The cattle are grazing in the field."
+      ],
+      "answer": 3,
+      "explanation": "'Cattle' is always plural in meaning and form—never add '-s'."
+    },
+    {
+      "id": "C12ENG-22-034",
+      "q": "Uncountable noun ('information'): Choose the grammatically correct sentence:",
+      "options": [
+        "He gave me two informations.",
+        "He gave me many informations.",
+        "He gave me two pieces of information.",
+        "He gave me an information."
+      ],
+      "answer": 2,
+      "explanation": "'Information' is uncountable; count it using 'pieces of information'."
+    },
+    {
+      "id": "C12ENG-22-035",
+      "q": "Two-part plural noun ('spectacles'): Choose the grammatically correct sentence:",
+      "options": [
+        "My spectacles is missing.",
+        "My spectacles are missing.",
+        "A spectacles are missing.",
+        "My spectacle is missing."
+      ],
+      "answer": 1,
+      "explanation": "Items consisting of two joined parts (spectacles, scissors, trousers) take plural verbs."
+    },
+    {
+      "id": "C12ENG-22-036",
+      "q": "Redundant adverb ('return back'): Choose the grammatically correct sentence:",
+      "options": [
+        "He returned from London on last week.",
+        "He returned back from London last week.",
+        "He returned from London last week.",
+        "He has returned back from London last week."
+      ],
+      "answer": 2,
+      "explanation": "'Return' already includes the meaning of 'back', so 'return back' is redundant."
+    },
+    {
+      "id": "C12ENG-22-037",
+      "q": "Article before vowel-sound abbreviation ('M.A.'): Choose the grammatically correct sentence:",
+      "options": [
+        "She is the M.A. in English.",
+        "She is a M.A. in English.",
+        "She is M.A. in English.",
+        "She is an M.A. in English."
+      ],
+      "answer": 3,
+      "explanation": "The pronunciation of 'M' begins with a vowel sound (/em/), so 'an' is required."
+    },
+    {
+      "id": "C12ENG-22-038",
+      "q": "Article before consonant-sound word ('European'): Choose the grammatically correct sentence:",
+      "options": [
+        "He is a European tourist.",
+        "He is an European tourist.",
+        "He is an useful tourist.",
+        "He is European tourist."
+      ],
+      "answer": 0,
+      "explanation": "'European' begins with a consonant 'y' sound (/ju:/), requiring 'a'."
+    },
+    {
+      "id": "C12ENG-22-039",
+      "q": "Parallel comparative construction ('the higher... the colder'): Choose the grammatically correct sentence:",
+      "options": [
+        "The higher you climb, the colder it gets.",
+        "Higher you climb, colder it gets.",
+        "More high you climb, more cold it gets.",
+        "The highest you climb, the coldest it gets."
+      ],
+      "answer": 0,
+      "explanation": "Parallel comparative clauses require 'the + comparative... the + comparative'."
+    },
+    {
+      "id": "C12ENG-22-040",
+      "q": "Distributive pronoun for two ('neither'): Choose the grammatically correct sentence:",
+      "options": [
+        "Neither of the three sisters was present.",
+        "Neither of the two sisters was present.",
+        "Neither of the two sisters were present.",
+        "None of the two sisters was present."
+      ],
+      "answer": 1,
+      "explanation": "Use 'neither' for two (with singular verb 'was') and 'none' for more than two."
+    }
+  ]
+}

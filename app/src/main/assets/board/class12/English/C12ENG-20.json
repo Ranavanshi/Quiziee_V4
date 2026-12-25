@@ -1,0 +1,487 @@
+{
+  "chapter": 20,
+  "chapterName": "Narration (Direct and Indirect Speech)",
+  "subject": "English",
+  "questions": [
+    {
+      "id": "C12ENG-20-001",
+      "q": "Choose the correct indirect speech: He said, \"I am reading a novel.\"",
+      "options": [
+        "He said that I was reading a novel.",
+        "He said that he was reading a novel.",
+        "He told that he was reading a novel.",
+        "He said that he is reading a novel."
+      ],
+      "answer": 1,
+      "explanation": "In indirect speech with a past reporting verb ('said'), present continuous 'am reading' changes to past continuous 'was reading', and 'I' becomes 'he'."
+    },
+    {
+      "id": "C12ENG-20-002",
+      "q": "Choose the correct indirect speech: She said to me, \"Please, give me your book for two days.\"",
+      "options": [
+        "She told me that give her my book for two days.",
+        "She asked me to give me your book for two days.",
+        "She requested me to give her my book for two days.",
+        "She ordered me to give her my book for two days."
+      ],
+      "answer": 2,
+      "explanation": "Imperative sentences with 'Please' take 'requested' + object + 'to' + base verb, with pronouns adjusted accordingly."
+    },
+    {
+      "id": "C12ENG-20-003",
+      "q": "Choose the correct indirect speech: They said to us, \"Why are you not playing?\"",
+      "options": [
+        "They asked us that why we were not playing.",
+        "They asked us why we were not playing.",
+        "They told us why we were not playing.",
+        "They asked us why are we not playing."
+      ],
+      "answer": 1,
+      "explanation": "Wh-questions use 'asked' without 'that', shift to assertive word order (subject + verb), and change 'are playing' to 'were playing'."
+    },
+    {
+      "id": "C12ENG-20-004",
+      "q": "Choose the correct indirect speech: Joseph always says, \"My daughter was my life.\"",
+      "options": [
+        "Joseph always said that his daughter was his life.",
+        "Joseph always says that his daughter was his life.",
+        "Joseph always asks that his daughter was his life.",
+        "Joseph always says that his daughter had been his life."
+      ],
+      "answer": 1,
+      "explanation": "From UPMSP 2026-27 model paper pattern: when the reporting verb is in present tense ('always says'), the reported verb tense does not shift."
+    },
+    {
+      "id": "C12ENG-20-005",
+      "q": "Choose the correct indirect speech: The king said, \"Farewell! My countrymen.\"",
+      "options": [
+        "The king bade farewell to his countrymen.",
+        "The king ordered farewell to his countrymen.",
+        "The king prayed farewell for his countrymen.",
+        "The king wished farewell to his countrymen."
+      ],
+      "answer": 0,
+      "explanation": "Exclamations of parting like 'Farewell!' use 'bade farewell to' in indirect speech."
+    },
+    {
+      "id": "C12ENG-20-006",
+      "q": "Choose the correct indirect speech: She said, \"Brother, I shall give you my watch.\"",
+      "options": [
+        "She asked her brother that she would give him her watch.",
+        "She said her brother that I would give you my watch.",
+        "She told her brother that she would give him her watch.",
+        "She told her brother that she shall give him her watch."
+      ],
+      "answer": 2,
+      "explanation": "'Shall' shifts to 'would' in indirect speech with third-person subject 'she'."
+    },
+    {
+      "id": "C12ENG-20-007",
+      "q": "Choose the correct indirect speech: He said, \"This is my book.\"",
+      "options": [
+        "He told that this was his book.",
+        "He said that this is his book.",
+        "He said that that was his book.",
+        "He said that that is my book."
+      ],
+      "answer": 2,
+      "explanation": "'This' shifts to 'that', 'is' to 'was', and 'my' to 'his' when the reporting verb is past."
+    },
+    {
+      "id": "C12ENG-20-008",
+      "q": "Choose the correct indirect speech: She said to me, \"When shall I help you?\"",
+      "options": [
+        "She asked me when shall she help me.",
+        "She told me when she should help me.",
+        "She asked me that when she would help me.",
+        "She asked me when she should help me."
+      ],
+      "answer": 3,
+      "explanation": "In polite questions asking for instruction/offer, 'shall' becomes 'should' (or 'would') in assertive order."
+    },
+    {
+      "id": "C12ENG-20-009",
+      "q": "Choose the correct indirect speech: I said to her, \"Please, help me just now.\"",
+      "options": [
+        "I ordered her to help me just now.",
+        "I requested her that help me just then.",
+        "I asked her to helped me just then.",
+        "I requested her to help me just then."
+      ],
+      "answer": 3,
+      "explanation": "'Please' triggers 'requested... to', and 'now' changes to 'then'."
+    },
+    {
+      "id": "C12ENG-20-010",
+      "q": "Choose the correct indirect speech: The teacher said, \"The sun rises in the east.\"",
+      "options": [
+        "The teacher said the sun had risen in the east.",
+        "The teacher said that the sun rises in the east.",
+        "The teacher said that the sun rose in the east.",
+        "The teacher asked that the sun rises in the east."
+      ],
+      "answer": 1,
+      "explanation": "Universal truths remain in simple present tense even after a past reporting verb."
+    },
+    {
+      "id": "C12ENG-20-011",
+      "q": "Choose the correct indirect speech: Ravi said to Mohan, \"Do you like coffee?\"",
+      "options": [
+        "Ravi asked Mohan if he liked coffee.",
+        "Ravi told Mohan whether he likes coffee.",
+        "Ravi asked Mohan did he like coffee.",
+        "Ravi asked Mohan that if he liked coffee."
+      ],
+      "answer": 0,
+      "explanation": "Yes/no questions use 'if' or 'whether' (never 'that + if') and shift to assertive past tense."
+    },
+    {
+      "id": "C12ENG-20-012",
+      "q": "Choose the correct indirect speech: He said, \"Alas! I am ruined.\"",
+      "options": [
+        "He told with sorrow that I am ruined.",
+        "He asked with sorrow if he was ruined.",
+        "He exclaimed with sorrow that he was ruined.",
+        "He exclaimed with joy that he was ruined."
+      ],
+      "answer": 2,
+      "explanation": "'Alas!' expresses grief, converted using 'exclaimed with sorrow that'."
+    },
+    {
+      "id": "C12ENG-20-013",
+      "q": "Choose the correct indirect speech: She said, \"Hurrah! We have won the match.\"",
+      "options": [
+        "She exclaimed with sorrow that they had won the match.",
+        "She exclaimed with joy that they had won the match.",
+        "She told with joy that they won the match.",
+        "She exclaimed with joy that we have won the match."
+      ],
+      "answer": 1,
+      "explanation": "'Hurrah!' expresses joy; 'have won' shifts to 'had won'."
+    },
+    {
+      "id": "C12ENG-20-014",
+      "q": "Choose the correct indirect speech: The captain said to the soldiers, \"March forward.\"",
+      "options": [
+        "The captain wished the soldiers to march forward.",
+        "The captain asked the soldiers that march forward.",
+        "The captain requested the soldiers to march forward.",
+        "The captain ordered the soldiers to march forward."
+      ],
+      "answer": 3,
+      "explanation": "Military commands use 'ordered' + object + infinitive."
+    },
+    {
+      "id": "C12ENG-20-015",
+      "q": "Choose the correct indirect speech: My father said to me, \"Work hard.\"",
+      "options": [
+        "My father inquired me to work hard.",
+        "My father ordered that I worked hard.",
+        "My father begged me to work hard.",
+        "My father advised me to work hard."
+      ],
+      "answer": 3,
+      "explanation": "Constructive counsel takes 'advised' + object + 'to' + verb."
+    },
+    {
+      "id": "C12ENG-20-016",
+      "q": "Choose the correct indirect speech: He said to me, \"Don't waste your time.\"",
+      "options": [
+        "He advised me to not wasted my time.",
+        "He forbade me not to waste my time.",
+        "He advised me not to waste my time.",
+        "He told me don't waste my time."
+      ],
+      "answer": 2,
+      "explanation": "Negative imperatives use 'not to + verb' (note: 'forbade' should not take a second 'not')."
+    },
+    {
+      "id": "C12ENG-20-017",
+      "q": "Choose the correct indirect speech: She said, \"What a beautiful flower it is!\"",
+      "options": [
+        "She said what a beautiful flower it is.",
+        "She asked what a beautiful flower it was.",
+        "She exclaimed that it was a very beautiful flower.",
+        "She exclaimed that it is a very beautiful flower."
+      ],
+      "answer": 2,
+      "explanation": "Exclamatory sentences starting with 'What/How' become assertive statements using 'very' or 'great'."
+    },
+    {
+      "id": "C12ENG-20-018",
+      "q": "Choose the correct indirect speech: He said, \"May God bless you!\"",
+      "options": [
+        "He told that God will bless you.",
+        "He prayed that God might bless me.",
+        "He asked if God might bless me.",
+        "He ordered that God may bless me."
+      ],
+      "answer": 1,
+      "explanation": "Optative wishes use 'prayed/wished' + 'that' + subject + 'might'."
+    },
+    {
+      "id": "C12ENG-20-019",
+      "q": "Choose the correct indirect speech: Mohan said, \"I bought a car yesterday.\"",
+      "options": [
+        "Mohan said that I had bought a car the next day.",
+        "Mohan said that he had bought a car the previous day.",
+        "Mohan told that he has bought a car the previous day.",
+        "Mohan said that he bought a car yesterday."
+      ],
+      "answer": 1,
+      "explanation": "Simple past 'bought' becomes past perfect 'had bought', and 'yesterday' changes to 'the previous day'."
+    },
+    {
+      "id": "C12ENG-20-020",
+      "q": "Choose the correct indirect speech: Sita said, \"I will leave for Delhi tomorrow.\"",
+      "options": [
+        "Sita said that she would leave for Delhi the next day.",
+        "Sita said that she will leave for Delhi tomorrow.",
+        "Sita said that I would leave for Delhi the next day.",
+        "Sita told that she would leave for Delhi yesterday."
+      ],
+      "answer": 0,
+      "explanation": "'Will' changes to 'would' and 'tomorrow' changes to 'the next day'."
+    },
+    {
+      "id": "C12ENG-20-021",
+      "q": "Choose the correct indirect speech: He said to her, \"Where do you live?\"",
+      "options": [
+        "He asked her that where she lived.",
+        "He asked her where she lived.",
+        "He asked her where did she live.",
+        "He told her where she lives."
+      ],
+      "answer": 1,
+      "explanation": "Remove auxiliary 'do' and change 'live' to past 'lived' in assertive word order."
+    },
+    {
+      "id": "C12ENG-20-022",
+      "q": "Choose the correct indirect speech: The doctor said to the patient, \"Take this medicine daily.\"",
+      "options": [
+        "The doctor advised the patient to take that medicine daily.",
+        "The doctor asked the patient that take this medicine daily.",
+        "The doctor said the patient to take this medicine daily.",
+        "The doctor ordered the patient taking that medicine daily."
+      ],
+      "answer": 0,
+      "explanation": "'This' shifts to 'that' and medical instructions use 'advised... to'."
+    },
+    {
+      "id": "C12ENG-20-023",
+      "q": "Choose the correct indirect speech: He said, \"Let us go for a walk.\"",
+      "options": [
+        "He asked if we go for a walk.",
+        "He forbade them to go for a walk.",
+        "He ordered that we went for a walk.",
+        "He proposed that they should go for a walk."
+      ],
+      "answer": 3,
+      "explanation": "'Let us' expressing a suggestion changes to 'proposed/suggested that they/we should'."
+    },
+    {
+      "id": "C12ENG-20-024",
+      "q": "Choose the correct indirect speech: The beggar said, \"Please give me a coin.\"",
+      "options": [
+        "The beggar ordered to give him a coin.",
+        "The beggar warned to give a coin.",
+        "The beggar asked that give him a coin.",
+        "The beggar begged for a coin (or requested to be given a coin)."
+      ],
+      "answer": 3,
+      "explanation": "A polite plea from a beggar uses 'begged' or 'requested'."
+    },
+    {
+      "id": "C12ENG-20-025",
+      "q": "Choose the correct indirect speech: She said, \"I have finished my work.\"",
+      "options": [
+        "She said that she has finished her work.",
+        "She said that she finished her work.",
+        "She said that she had finished her work.",
+        "She told that I had finished my work."
+      ],
+      "answer": 2,
+      "explanation": "Present perfect 'have finished' backshifts to past perfect 'had finished'."
+    },
+    {
+      "id": "C12ENG-20-026",
+      "q": "Choose the correct indirect speech: He said, \"I can swim across the river.\"",
+      "options": [
+        "He asked if he could swim across the river.",
+        "He said that he can swim across the river.",
+        "He said that he could swim across the river.",
+        "He said that I could swim across the river."
+      ],
+      "answer": 2,
+      "explanation": "Modal 'can' changes to 'could' after past reporting verb."
+    },
+    {
+      "id": "C12ENG-20-027",
+      "q": "Choose the correct indirect speech: The teacher said to the boy, \"Have you done your homework?\"",
+      "options": [
+        "The teacher told the boy if he has done his homework.",
+        "The teacher asked the boy that had he done his homework.",
+        "The teacher asked the boy had he done his homework.",
+        "The teacher asked the boy if he had done his homework."
+      ],
+      "answer": 3,
+      "explanation": "Present perfect question becomes 'if + subject + had + V3'."
+    },
+    {
+      "id": "C12ENG-20-028",
+      "q": "Choose the correct indirect speech: He said, \"Two and two make four.\"",
+      "options": [
+        "He said that two and two make four.",
+        "He said that two and two made four.",
+        "He asked if two and two make four.",
+        "He said that two and two had made four."
+      ],
+      "answer": 0,
+      "explanation": "Mathematical truths never change tense in indirect speech."
+    },
+    {
+      "id": "C12ENG-20-029",
+      "q": "Choose the correct indirect speech: She said to him, \"I am waiting for you here.\"",
+      "options": [
+        "She asked him that she was waiting for him there.",
+        "She said him that she was waiting for you there.",
+        "She told him that she is waiting for him here.",
+        "She told him that she was waiting for him there."
+      ],
+      "answer": 3,
+      "explanation": "'Here' shifts to 'there', 'am waiting' to 'was waiting', and pronouns adjust cleanly."
+    },
+    {
+      "id": "C12ENG-20-030",
+      "q": "Choose the correct indirect speech: He said, \"Good morning, friends!\"",
+      "options": [
+        "He bade his friends good morning.",
+        "He wished his friends good morning.",
+        "He ordered his friends good morning.",
+        "He asked his friends good morning."
+      ],
+      "answer": 1,
+      "explanation": "Greetings like 'Good morning' take 'wished'; partings like 'Good night/Farewell' take 'bade'."
+    },
+    {
+      "id": "C12ENG-20-031",
+      "q": "Choose the correct indirect speech: The clerk said, \"I had posted the letter before noon.\"",
+      "options": [
+        "The clerk asked that he had posted the letter before noon.",
+        "The clerk said that he has posted the letter before noon.",
+        "The clerk said that he posted the letter before noon.",
+        "The clerk said that he had posted the letter before noon."
+      ],
+      "answer": 3,
+      "explanation": "Past perfect 'had posted' stays unchanged in indirect speech."
+    },
+    {
+      "id": "C12ENG-20-032",
+      "q": "Choose the correct indirect speech: He said to me, \"Who broke this window?\"",
+      "options": [
+        "He asked me who broke this window.",
+        "He told me who had broken that window.",
+        "He asked me who had broken that window.",
+        "He asked me that who had broken that window."
+      ],
+      "answer": 2,
+      "explanation": "Past simple 'broke' shifts to past perfect 'had broken' and 'this' becomes 'that'."
+    },
+    {
+      "id": "C12ENG-20-033",
+      "q": "Choose the correct indirect speech: She said, \"I must finish this task today.\"",
+      "options": [
+        "She said that she had to finish that task that day.",
+        "She said that she must finished that task today.",
+        "She told that she must finish this task today.",
+        "She said that I had to finish this task that day."
+      ],
+      "answer": 0,
+      "explanation": "'Must' indicating obligation commonly shifts to 'had to', and 'today' becomes 'that day'."
+    },
+    {
+      "id": "C12ENG-20-034",
+      "q": "Choose the correct indirect speech: He said to his servant, \"Clean the room at once.\"",
+      "options": [
+        "He requested his servant that clean the room at once.",
+        "He asked his servant if clean the room at once.",
+        "He ordered his servant to clean the room at once.",
+        "He advised his servant cleaning the room at once."
+      ],
+      "answer": 2,
+      "explanation": "Master-to-servant directive uses 'ordered + object + to + base verb'."
+    },
+    {
+      "id": "C12ENG-20-035",
+      "q": "Choose the correct indirect speech: My friend said, \"I saw a lion two days ago.\"",
+      "options": [
+        "My friend said that he had seen a lion two days before.",
+        "My friend told that I had seen a lion two days before.",
+        "My friend said that he saw a lion two days ago.",
+        "My friend said that he has seen a lion two days after."
+      ],
+      "answer": 0,
+      "explanation": "'Ago' shifts to 'before', and 'saw' becomes 'had seen'."
+    },
+    {
+      "id": "C12ENG-20-036",
+      "q": "Choose the correct direct speech: He asked me where I was going.",
+      "options": [
+        "He said to me, \"Where were you going?\"",
+        "He said to me, \"Where are you going?\"",
+        "He said to me, \"Where you are going?\"",
+        "He said to me, \"Are you going where?\""
+      ],
+      "answer": 1,
+      "explanation": "Reversing indirect 'was going' with 'asked' restores 'Where are you going?'"
+    },
+    {
+      "id": "C12ENG-20-037",
+      "q": "Choose the correct direct speech: She exclaimed with wonder that the Taj was very grand.",
+      "options": [
+        "She said, \"How grand the Taj is!\"",
+        "She said, \"Alas! The Taj is grand.\"",
+        "She said, \"Is the Taj grand?\"",
+        "She said, \"Please see the Taj.\""
+      ],
+      "answer": 0,
+      "explanation": "'How grand the Taj is!' converts directly to 'exclaimed with wonder that the Taj was very grand'."
+    },
+    {
+      "id": "C12ENG-20-038",
+      "q": "Choose the correct indirect speech: The old man said, \"God helps those who help themselves.\"",
+      "options": [
+        "The old man said that God helps those who help themselves.",
+        "The old man asked if God helps those who help themselves.",
+        "The old man said that God helped those who helped themselves.",
+        "The old man told that God had helped those who helped themselves."
+      ],
+      "answer": 0,
+      "explanation": "Proverbs and general truths retain simple present tense."
+    },
+    {
+      "id": "C12ENG-20-039",
+      "q": "Choose the correct indirect speech: He said, \"Let me do my work.\"",
+      "options": [
+        "He proposed that let me do his work.",
+        "He ordered that he should do my work.",
+        "He wished that he did his work.",
+        "He requested to be allowed to do his work."
+      ],
+      "answer": 3,
+      "explanation": "'Let me' asking permission uses 'requested to be allowed to' or 'asked that he might be allowed to'."
+    },
+    {
+      "id": "C12ENG-20-040",
+      "q": "Choose the correct indirect speech: Sarala said to Vimala, \"Will you call on me in the evening?\"",
+      "options": [
+        "Sarala asked Vimala if she would call on her in the evening.",
+        "Sarala told Vimala whether she will call on her in the evening.",
+        "Sarala asked Vimala that would she call on her in the evening.",
+        "Sarala asked Vimala if she will call on me in the evening."
+      ],
+      "answer": 0,
+      "explanation": "Yes/no question with 'will' converts to 'if + she + would + call on her'."
+    }
+  ]
+}
