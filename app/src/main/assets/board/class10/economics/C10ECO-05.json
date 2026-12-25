@@ -1,0 +1,535 @@
+{
+  "chapter": 5,
+  "chapterName": "रोजगार एवं सेवाएँ / Employment and Services",
+  "subject": "Economics",
+  "questions": [
+    {
+      "id": "C10ECO-05-001",
+      "q": "आर्थिक गतिविधि से क्या तात्पर्य है? / What is meant by an economic activity?",
+      "options": [
+        "वह गतिविधि जो केवल शौक के लिए की जाती है / An activity done only for a hobby",
+        "वह गतिविधि जो आय या उत्पादन के लिए की जाती है / An activity performed to earn income or create output",
+        "वह गतिविधि जो केवल सोने के लिए की जाती है / An activity done only for sleeping",
+        "वह गतिविधि जो परिवार के लिए बिना आय के की जाती है / An activity done for the family without earning income"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: आर्थिक गतिविधि में वस्तु या सेवा का उत्पादन, वितरण या उपभोग आय अर्जित करने के लिए होता है।\nEnglish: In an economic activity, production, distribution or consumption of goods or services is done to earn income."
+    },
+    {
+      "id": "C10ECO-05-002",
+      "q": "बेचने के लिए गेहूँ उगाने वाला किसान किस प्रकार की गतिविधि कर रहा है? / A farmer growing wheat for sale is engaged in which type of activity?",
+      "options": [
+        "केवल राजनीतिक गतिविधि / Only political activity",
+        "गैर-आर्थिक गतिविधि / Non-economic activity",
+        "केवल धार्मिक गतिविधि / Only religious activity",
+        "आर्थिक गतिविधि / Economic activity"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: गेहूँ बेचकर आय कमाना उत्पादन और विनिमय से जुड़ा है, इसलिए यह आर्थिक गतिविधि है।\nEnglish: Growing wheat for sale earns income through production and exchange, so it is an economic activity."
+    },
+    {
+      "id": "C10ECO-05-003",
+      "q": "कृषि, मत्स्य पालन और वानिकी किस क्षेत्र में आते हैं? / Agriculture, fishery and forestry belong to which sector?",
+      "options": [
+        "द्वितीयक क्षेत्र / Secondary sector",
+        "तृतीयक क्षेत्र / Tertiary sector",
+        "विदेशी क्षेत्र / Foreign sector",
+        "प्राथमिक क्षेत्र / Primary sector"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: ये गतिविधियाँ सीधे प्राकृतिक संसाधनों पर आधारित हैं, इसलिए प्राथमिक क्षेत्र में आती हैं।\nEnglish: These activities depend directly on natural resources, so they belong to the primary sector."
+    },
+    {
+      "id": "C10ECO-05-004",
+      "q": "विनिर्माण और औद्योगिक उत्पादन किस क्षेत्र में आते हैं? / Manufacturing and industrial production belong to which sector?",
+      "options": [
+        "तृतीयक क्षेत्र / Tertiary sector",
+        "द्वितीयक क्षेत्र / Secondary sector",
+        "प्राथमिक क्षेत्र / Primary sector",
+        "गैर-आर्थिक क्षेत्र / Non-economic sector"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: कच्चे माल को तैयार वस्तुओं में बदलने वाली विनिर्माण गतिविधियाँ द्वितीयक क्षेत्र में आती हैं।\nEnglish: Manufacturing activities that convert raw materials into finished goods belong to the secondary sector."
+    },
+    {
+      "id": "C10ECO-05-005",
+      "q": "बैंकिंग, परिवहन और शिक्षा किस क्षेत्र में आते हैं? / Banking, transport and education belong to which sector?",
+      "options": [
+        "तृतीयक क्षेत्र / Tertiary sector",
+        "द्वितीयक क्षेत्र / Secondary sector",
+        "खनन क्षेत्र / Mining sector",
+        "प्राथमिक क्षेत्र / Primary sector"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: ये सभी सेवाएँ प्रदान करते हैं, इसलिए ये तृतीयक या सेवा क्षेत्र में आते हैं।\nEnglish: All these provide services, so they belong to the tertiary or service sector."
+    },
+    {
+      "id": "C10ECO-05-006",
+      "q": "भारत में सबसे अधिक लोगों को रोजगार कौन-सा क्षेत्र देता है? / Which sector provides employment to the largest number of people in India?",
+      "options": [
+        "तृतीयक क्षेत्र / Tertiary sector",
+        "प्राथमिक क्षेत्र / Primary sector",
+        "द्वितीयक क्षेत्र / Secondary sector",
+        "विदेशी व्यापार क्षेत्र / Foreign trade sector"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: भारत में कृषि और संबद्ध गतिविधियाँ सबसे अधिक लोगों को रोजगार देती हैं।\nEnglish: Agriculture and allied activities provide employment to the largest number of people in India."
+    },
+    {
+      "id": "C10ECO-05-007",
+      "q": "भारत में नए रोजगार का महत्वपूर्ण स्रोत कौन-सा क्षेत्र बनता जा रहा है? / Which sector is becoming an important source of new employment in India?",
+      "options": [
+        "कुटीर उद्योग क्षेत्र / Cottage industry sector",
+        "खनन क्षेत्र / Mining sector",
+        "सेवा क्षेत्र / Service sector",
+        "कृषि क्षेत्र / Agriculture sector"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बैंकिंग, सूचना प्रौद्योगिकी, शिक्षा, स्वास्थ्य और पर्यटन जैसी सेवाओं में नए रोजगार के अवसर तेजी से बढ़ रहे हैं।\nEnglish: New employment opportunities are growing fast in services such as banking, information technology, education, health and tourism."
+    },
+    {
+      "id": "C10ECO-05-008",
+      "q": "छिपी बेरोजगारी किसे कहते हैं? / What is disguised unemployment?",
+      "options": [
+        "केवल शिक्षित लोगों का बेरोजगार होना / When only educated people are unemployed",
+        "केवल वृद्ध लोगों का काम न करना / When only old people do not work",
+        "आवश्यकता से अधिक लोगों का काम में लगे होने पर भी उत्पादन न बढ़ना / When more people are working than needed but output does not rise",
+        "काम करने की इच्छा रखने पर भी काम न मिलना / When people want work but do not get it"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: छिपी बेरोजगारी में अतिरिक्त श्रमिक काम में लगे दिखते हैं, पर उनका हटना उत्पादन को घटाता नहीं।\nEnglish: In disguised unemployment, extra workers appear to be employed, but removing them would not reduce output."
+    },
+    {
+      "id": "C10ECO-05-009",
+      "q": "छिपी बेरोजगारी मुख्य रूप से किस क्षेत्र में पाई जाती है? / Disguised unemployment is mainly found in which sector?",
+      "options": [
+        "कृषि क्षेत्र / Agricultural sector",
+        "सेवा क्षेत्र / Service sector",
+        "बैंकिंग क्षेत्र / Banking sector",
+        "औद्योगिक क्षेत्र / Industrial sector"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: परिवार के अधिक सदस्य खेती में लगे रहते हैं, लेकिन उत्पादन उतना ही रहता है—यह छिपी बेरोजगारी है।\nEnglish: Too many family members work on the farm while output stays the same—this is disguised unemployment."
+    },
+    {
+      "id": "C10ECO-05-010",
+      "q": "चीनी मिल के बंद रहने के मौसम में श्रमिकों का बेरोजगार होना किस प्रकार की बेरोजगारी है? / Workers remaining unemployed when a sugar mill is closed for the season is which type of unemployment?",
+      "options": [
+        "संरचनात्मक बेरोजगारी / Structural unemployment",
+        "छिपी बेरोजगारी / Disguised unemployment",
+        "मौसमी बेरोजगारी / Seasonal unemployment",
+        "शिक्षित बेरोजगारी / Educated unemployment"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: कुछ उद्योग और कृषि काम केवल कुछ मौसमों में होते हैं; बाकी समय श्रमिक बेरोजगार रहते हैं, इसे मौसमी बेरोजगारी कहते हैं।\nEnglish: Some industries and farm work operate only in certain seasons; workers remain jobless in other months, which is seasonal unemployment."
+    },
+    {
+      "id": "C10ECO-05-011",
+      "q": "शिक्षित बेरोजगारी का अर्थ क्या है? / What is meant by educated unemployment?",
+      "options": [
+        "केवल किसानों का खेत में काम न करना / Only farmers not working in fields",
+        "पढ़े-लिखे युवाओं को उनकी शिक्षा के अनुसार काम न मिलना / Educated young people not getting work according to their education",
+        "केवल बच्चों का स्कूल न जाना / Only children not going to school",
+        "केवल अशिक्षित लोगों का काम न मिलना / Only uneducated people not getting work"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: स्नातक और प्रशिक्षित युवाओं को रोजगार न मिलने या शिक्षा के अनुरूप काम न मिलने को शिक्षित बेरोजगारी कहते हैं।\nEnglish: Graduates and trained young people not getting jobs, or jobs matching their education, are called educated unemployed."
+    },
+    {
+      "id": "C10ECO-05-012",
+      "q": "संरचनात्मक बेरोजगारी कब पाई जाती है? / When is structural unemployment found?",
+      "options": [
+        "जब कारखानों में छुट्टियाँ हों / When factories have holidays",
+        "जब केवल मौसम बदलता है / When only the season changes",
+        "जब लोग स्वेच्छा से काम छोड़ें / When people voluntarily leave work",
+        "जब अर्थव्यवस्था की संरचना बदलने से कुछ कौशल या क्षेत्र अप्रचलित हो जाएँ / When changes in the structure of the economy make some skills or sectors obsolete"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: तकनीक या क्षेत्रों में बदलाव से जिन श्रमिकों के कौशल की माँग समाप्त हो जाती है, वे संरचनात्मक रूप से बेरोजगार होते हैं।\nEnglish: Workers whose skills are no longer demanded because of changes in technology or sectors become structurally unemployed."
+    },
+    {
+      "id": "C10ECO-05-013",
+      "q": "निम्नलिखित में से कौन आर्थिक गतिविधि नहीं है? / Which of the following is not an economic activity?",
+      "options": [
+        "गरीबी / Poverty",
+        "कृषि / Agriculture",
+        "संचार / Communication",
+        "परिवहन / Transportation"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: गरीबी एक सामाजिक-आर्थिक स्थिति है, कोई उत्पादन या आय कमाने वाली गतिविधि नहीं।\nEnglish: Poverty is a socio-economic condition, not an activity that produces goods or earns income."
+    },
+    {
+      "id": "C10ECO-05-014",
+      "q": "रोजगार से क्या तात्पर्य है? / What is meant by employment?",
+      "options": [
+        "उत्पादन या सेवा के बदले आय अर्जित करने का कार्य / Work performed to earn income in return for production or service",
+        "बिना किसी कार्य के आराम करना / Resting without any work",
+        "केवल कर जमा करना / Only paying taxes",
+        "केवल सरकारी सहायता लेना / Only receiving government assistance"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: रोजगार एक आर्थिक क्रिया है, जिसमें व्यक्ति कार्य करके आय प्राप्त करता है।\nEnglish: Employment is an economic activity in which a person works and earns income."
+    },
+    {
+      "id": "C10ECO-05-015",
+      "q": "वर्ष भर में केवल कुछ महीनों तक काम मिलने को क्या कहते हैं? / Work available for only a few months in a year is called what?",
+      "options": [
+        "संरचनात्मक बेरोजगारी / Structural unemployment",
+        "छिपी बेरोजगारी / Disguised unemployment",
+        "शिक्षित बेरोजगारी / Educated unemployment",
+        "मौसमी बेरोजगारी / Seasonal unemployment"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कृषि या मौसमी उद्योगों में काम सीमित महीनों तक रहता है; शेष समय बेरोजगारी को मौसमी बेरोजगारी कहते हैं।\nEnglish: Work in agriculture or seasonal industries lasts only a few months; joblessness in the remaining period is seasonal unemployment."
+    },
+    {
+      "id": "C10ECO-05-016",
+      "q": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम (MGNREGA) का पूरा नाम क्या है? / What is the full name of MGNREGA?",
+      "options": [
+        "महात्मा गांधी राष्ट्रीय ग्रामीण आवास गारंटी अधिनियम / Mahatma Gandhi National Rural Housing Guarantee Act",
+        "महात्मा गांधी राष्ट्रीय ग्रामीण शिक्षा गारंटी अधिनियम / Mahatma Gandhi National Rural Education Guarantee Act",
+        "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम / Mahatma Gandhi National Rural Employment Guarantee Act",
+        "महात्मा गांधी राष्ट्रीय ग्रामीण स्वास्थ्य गारंटी अधिनियम / Mahatma Gandhi National Rural Health Guarantee Act"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: MGNREGA ग्रामीण परिवारों को माँग पर अकुशल श्रम की गारंटी देता है।\nEnglish: MGNREGA guarantees unskilled manual work on demand to rural households."
+    },
+    {
+      "id": "C10ECO-05-017",
+      "q": "MGNREGA के अंतर्गत एक वित्तीय वर्ष में कितने दिनों की मजदूरी रोजगार की गारंटी है? / How many days of wage employment are guaranteed under MGNREGA in a financial year?",
+      "options": [
+        "50 दिन / 50 days",
+        "100 दिन / 100 days",
+        "150 दिन / 150 days",
+        "200 दिन / 200 days"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: MGNREGA के तहत हर ग्रामीण परिवार को एक वित्तीय वर्ष में कम से कम 100 दिन का अकुशल मजदूरी रोजगार मिलता है।\nEnglish: MGNREGA guarantees at least 100 days of unskilled wage employment to every rural household in a financial year."
+    },
+    {
+      "id": "C10ECO-05-018",
+      "q": "MGNREGA का मुख्य उद्देश्य क्या है? / What is the main objective of MGNREGA?",
+      "options": [
+        "केवल किसानों को बिना मजदूरी अनाज देना / Only giving free grain to farmers without work",
+        "ग्रामीण क्षेत्रों में मजदूरी रोजगार और जीवन-सुरक्षा देना / Providing wage employment and livelihood security in rural areas",
+        "केवल बड़ी कंपनियों को सस्ता ऋण देना / Only giving cheap loans to big companies",
+        "केवल शहरी गरीबों को रोजगार देना / Providing employment only to the urban poor"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: इस योजना से ग्रामीण गरीबों को काम और नियमित मजदूरी मिलती है, जिससे जीवन-सुरक्षा मजबूत होती है।\nEnglish: The scheme gives work and regular wages to the rural poor, strengthening livelihood security."
+    },
+    {
+      "id": "C10ECO-05-019",
+      "q": "जवाहर रोजगार योजना किस वर्ष शुरू हुई? / In which year was the Jawahar Rojgar Yojana started?",
+      "options": [
+        "1975 / 1975",
+        "1995 / 1995",
+        "1982 / 1982",
+        "1989 / 1989"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जवाहर रोजगार योजना 1989 में ग्रामीण क्षेत्रों में रोजगार के लिए शुरू की गई थी।\nEnglish: Jawahar Rojgar Yojana was started in 1989 for employment in rural areas."
+    },
+    {
+      "id": "C10ECO-05-020",
+      "q": "समेकित ग्रामीण विकास कार्यक्रम (IRDP) का उद्देश्य क्या था? / What was the objective of the Integrated Rural Development Programme (IRDP)?",
+      "options": [
+        "केवल शहरों में आवास बनाना / Only building houses in cities",
+        "गरीब परिवारों को उत्पादक संपत्ति और रोजगार के अवसर देना / Providing productive assets and employment opportunities to poor families",
+        "केवल बड़े उद्योग स्थापित करना / Only setting up large industries",
+        "केवल विदेशी व्यापार बढ़ाना / Only increasing foreign trade"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: IRDP गरीबी रेखा के नीचे के परिवारों को स्वरोजगार के लिए संपत्ति और सहायता देता था।\nEnglish: IRDP gave assets and assistance to below-poverty-line families for self-employment."
+    },
+    {
+      "id": "C10ECO-05-021",
+      "q": "भोजन के बदले कार्य (Food for Work) योजना का उद्देश्य क्या था? / What was the purpose of the Food for Work scheme?",
+      "options": [
+        "केवल शहरों में बिजली देना / Only supplying electricity in cities",
+        "भूख से राहत के लिए काम के बदले अनाज देना / Giving food grain in return for work to provide hunger relief",
+        "केवल नकद कर वसूलना / Only collecting cash taxes",
+        "केवल बैंक खाते खोलना / Only opening bank accounts"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: इस योजना में ग्रामीण श्रमिकों को मजदूरी के रूप में अनाज दिया जाता था, जिससे भूख और गरीबी कम हो।\nEnglish: In this scheme, rural workers were given food grain as wages to reduce hunger and poverty."
+    },
+    {
+      "id": "C10ECO-05-022",
+      "q": "निम्नलिखित में से कौन-सी योजना सबसे पहले शुरू की गई थी? / Which of the following schemes was started first?",
+      "options": [
+        "भोजन के बदले कार्य / Food for Work",
+        "समेकित ग्रामीण विकास कार्यक्रम / Integrated Rural Development Programme",
+        "जवाहर रोजगार योजना / Jawahar Rojgar Yojana",
+        "MGNREGA / MGNREGA"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: भोजन के बदले कार्य योजना 1977 में शुरू हुई, जो दिए गए विकल्पों में सबसे पहले थी।\nEnglish: The Food for Work scheme began in 1977, earlier than the other options given."
+    },
+    {
+      "id": "C10ECO-05-023",
+      "q": "कौशल विकास योजना का मुख्य उद्देश्य क्या है? / What is the main objective of a skill development scheme?",
+      "options": [
+        "केवल कर दरें बढ़ाना / Only raising tax rates",
+        "केवल विदेशी मुद्रा जमा करना / Only storing foreign currency",
+        "केवल बैंक शाखाएँ बंद करना / Only closing bank branches",
+        "युवाओं को रोजगार योग्य कौशल सिखाना / Teaching employable skills to young people"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: कौशल प्रशिक्षण से युवाओं की रोजगार क्षमता बढ़ती है और उन्हें स्वरोजगार के अवसर मिलते हैं।\nEnglish: Skill training raises young people's employability and gives them self-employment opportunities."
+    },
+    {
+      "id": "C10ECO-05-024",
+      "q": "आधारिक संरचना (Infrastructure) से क्या तात्पर्य है? / What is meant by infrastructure?",
+      "options": [
+        "केवल विदेशी कंपनियाँ / Only foreign companies",
+        "आर्थिक विकास में सहायक सुविधाएँ और सेवाएँ / Facilities and services that support economic development",
+        "केवल सरकारी इमारतें / Only government buildings",
+        "केवल कृषि उपकरण / Only agricultural tools"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: बिजली, परिवहन, संचार, बैंकिंग, शिक्षा और स्वास्थ्य जैसी सुविधाएँ आधारिक संरचना कहलाती हैं।\nEnglish: Facilities such as electricity, transport, communication, banking, education and health are called infrastructure."
+    },
+    {
+      "id": "C10ECO-05-025",
+      "q": "निम्नलिखित में से कौन आर्थिक आधारिक संरचना का उदाहरण है? / Which of the following is an example of economic infrastructure?",
+      "options": [
+        "स्वास्थ्य सेवाएँ / Health services",
+        "परिवहन / Transport",
+        "शिक्षा / Education",
+        "सामाजिक चेतना / Social awareness"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: परिवहन सीधे उत्पादन और व्यापार में सहायता करता है, इसलिए यह आर्थिक आधारिक संरचना है।\nEnglish: Transport directly supports production and trade, so it is economic infrastructure."
+    },
+    {
+      "id": "C10ECO-05-026",
+      "q": "निम्नलिखित में से कौन गैर-आर्थिक (सामाजिक) आधारिक संरचना का भाग है? / Which of the following is part of non-economic (social) infrastructure?",
+      "options": [
+        "संचार / Communication",
+        "वित्त / Finance",
+        "शिक्षा / Education",
+        "ऊर्जा / Energy"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: शिक्षा मानव पूँजी बनाती है और सामाजिक विकास से जुड़ी है, इसलिए यह गैर-आर्थिक आधारिक संरचना है।\nEnglish: Education builds human capital and relates to social development, so it is non-economic infrastructure."
+    },
+    {
+      "id": "C10ECO-05-027",
+      "q": "बैंकिंग सेवा किस क्षेत्र का भाग है? / Banking service is part of which sector?",
+      "options": [
+        "द्वितीयक क्षेत्र / Secondary sector",
+        "प्राथमिक क्षेत्र / Primary sector",
+        "तृतीयक क्षेत्र / Tertiary sector",
+        "औद्योगिक क्षेत्र / Industrial sector"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बैंकिंग एक सेवा है, इसलिए यह तृतीयक क्षेत्र में आती है।\nEnglish: Banking is a service, so it belongs to the tertiary sector."
+    },
+    {
+      "id": "C10ECO-05-028",
+      "q": "अस्पताल और प्राथमिक स्वास्थ्य केंद्र किस आधारिक संरचना में आते हैं? / Hospitals and primary health centres belong to which infrastructure?",
+      "options": [
+        "केवल आर्थिक आधारिक संरचना / Economic infrastructure only",
+        "केवल ऊर्जा संरचना / Energy infrastructure only",
+        "केवल परिवहन संरचना / Transport infrastructure only",
+        "सामाजिक या गैर-आर्थिक आधारिक संरचना / Social or non-economic infrastructure"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: स्वास्थ्य सेवाएँ मानव कल्याण और जीवन-स्तर से जुड़ी हैं, इसलिए ये सामाजिक आधारिक संरचना हैं।\nEnglish: Health services relate to human welfare and living standards, so they are social infrastructure."
+    },
+    {
+      "id": "C10ECO-05-029",
+      "q": "परिवहन आधारिक संरचना का आर्थिक विकास में क्या योगदान है? / What is the contribution of transport infrastructure to economic development?",
+      "options": [
+        "केवल बड़े उद्योगों को सब्सिडी देना / Only giving subsidies to large industries",
+        "केवल कृषि उत्पादन घटाना / Only reducing agricultural output",
+        "केवल विदेशी मुद्रा दर तय करना / Only fixing foreign exchange rates",
+        "कच्चे माल, श्रम और तैयार माल को बाजार तक पहुँचाना / Moving raw materials, labour and finished goods to markets"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सड़क, रेल और जल परिवहन से उत्पादन केंद्र बाजार से जुड़ते हैं और व्यापार तेज होता है।\nEnglish: Road, rail and water transport connect production centres to markets and speed up trade."
+    },
+    {
+      "id": "C10ECO-05-030",
+      "q": "डाक, दूरसंचार और इंटरनेट सेवाएँ आधारिक संरचना के किस भाग में आती हैं? / Postal, telecom and internet services belong to which part of infrastructure?",
+      "options": [
+        "ऊर्जा आधारिक संरचना / Energy infrastructure",
+        "सिंचाई आधारिक संरचना / Irrigation infrastructure",
+        "संचार आधारिक संरचना / Communication infrastructure",
+        "परिवहन आधारिक संरचना / Transport infrastructure"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: डाक, दूरसंचार, इंटरनेट और प्रसारण सेवाएँ संचार आधारिक संरचना हैं; सड़कें परिवहन, बिजलीघर ऊर्जा और नहरें सिंचाई से जुड़ी हैं।\nEnglish: Postal, telecom, internet and broadcasting services are communication infrastructure; roads, power plants and canals belong to transport, energy and irrigation."
+    },
+    {
+      "id": "C10ECO-05-031",
+      "q": "पर्यटन उद्योग किस क्षेत्र में आता है? / The tourism industry belongs to which sector?",
+      "options": [
+        "द्वितीयक क्षेत्र / Secondary sector",
+        "प्राथमिक क्षेत्र / Primary sector",
+        "खनन क्षेत्र / Mining sector",
+        "तृतीयक क्षेत्र / Tertiary sector"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: पर्यटन एक सेवा उद्योग है, इसलिए यह तृतीयक क्षेत्र में आता है।\nEnglish: Tourism is a service industry, so it belongs to the tertiary sector."
+    },
+    {
+      "id": "C10ECO-05-032",
+      "q": "बीपीओ (BPO) और कॉल सेंटर किस क्षेत्र के उदाहरण हैं? / BPO and call centres are examples of which sector?",
+      "options": [
+        "विनिर्माण क्षेत्र / Manufacturing sector",
+        "कृषि क्षेत्र / Agricultural sector",
+        "सेवा क्षेत्र / Service sector",
+        "खनन क्षेत्र / Mining sector"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बीपीओ और कॉल सेंटर सूचना प्रौद्योगिकी आधारित सेवाएँ प्रदान करते हैं, इसलिए ये सेवा क्षेत्र में आते हैं।\nEnglish: BPO and call centres provide information-technology-based services, so they belong to the service sector."
+    },
+    {
+      "id": "C10ECO-05-033",
+      "q": "सेवा क्षेत्र की मुख्य विशेषता क्या है? / What is the main feature of the service sector?",
+      "options": [
+        "यह मूर्त वस्तु के बजाय अमूर्त सेवाएँ प्रदान करता है / It provides intangible services rather than physical goods",
+        "इसमें मानव श्रम की आवश्यकता नहीं होती / It does not need human labour",
+        "यह केवल मूर्त वस्तुओं का उत्पादन करता है / It only produces physical goods",
+        "यह केवल कृषि उत्पादन में लगा होता है / It is engaged only in agricultural production"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: बैंकिंग, शिक्षा, स्वास्थ्य और परिवहन जैसी सेवाओं को प्रत्यक्ष रूप से छुआ नहीं जा सकता, इसलिए वे अमूर्त हैं।\nEnglish: Services such as banking, education, health and transport cannot be touched directly, so they are intangible."
+    },
+    {
+      "id": "C10ECO-05-034",
+      "q": "निम्नलिखित में से कौन असंगठित क्षेत्र में रोजगार का उदाहरण है? / Which of the following is an example of employment in the unorganised sector?",
+      "options": [
+        "फुटपाथ पर सब्जी बेचना / Selling vegetables on a footpath",
+        "सरकारी बैंक में नौकरी / A job in a government bank",
+        "विश्वविद्यालय में प्रोफेसर / A professor in a university",
+        "बड़ी कंपनी में प्रबंधक / A manager in a large company"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: फुटपाथ व्यापारी को नियमित वेतन, छुट्टी और सामाजिक सुरक्षा नहीं मिलती, इसलिए यह असंगठित क्षेत्र है।\nEnglish: A footpath vendor gets no regular salary, leave or social security, so this is the unorganised sector."
+    },
+    {
+      "id": "C10ECO-05-035",
+      "q": "बिहार में आजीविका का मुख्य स्रोत क्या है? / What is the main source of livelihood in Bihar?",
+      "options": [
+        "विदेशी व्यापार / Foreign trade",
+        "पर्यटन / Tourism",
+        "उद्योग / Industry",
+        "कृषि / Agriculture"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बिहार की अधिकांश आबादी कृषि और संबद्ध कार्यों से आजीविका कमाती है।\nEnglish: Most people in Bihar earn their livelihood from agriculture and allied activities."
+    },
+    {
+      "id": "C10ECO-05-036",
+      "q": "ग्रामीण क्षेत्रों में कौन-सी आर्थिक गतिविधि प्रमुख है? / Which economic activity is predominant in rural areas?",
+      "options": [
+        "द्वितीयक / Secondary",
+        "प्राथमिक / Primary",
+        "तृतीयक / Tertiary",
+        "इनमें से कोई नहीं / None of these"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ग्रामीण क्षेत्रों में कृषि, पशुपालन और मत्स्य पालन जैसी प्राथमिक गतिविधियाँ प्रमुख हैं।\nEnglish: Primary activities such as agriculture, animal husbandry and fishery dominate rural areas."
+    },
+    {
+      "id": "C10ECO-05-037",
+      "q": "असंगठित क्षेत्र के श्रमिकों की स्थिति कैसी होती है? / What is the condition of workers in the unorganised sector?",
+      "options": [
+        "काम के घंटे कानून से पूरी तरह तय होते हैं / Working hours are fully fixed by law",
+        "सामाजिक सुरक्षा पूरी होती है / They have full social security",
+        "नौकरी की सुरक्षा कम और आय अनियमित होती है / Job security is low and income is irregular",
+        "नियमित वेतन और पेंशन मिलती है / They get regular salary and pension"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: असंगठित श्रमिकों को नौकरी की सुरक्षा, नियमित वेतन, छुट्टी और सामाजिक सुरक्षा का लाभ सीमित मिलता है।\nEnglish: Unorganised workers have limited job security, regular wages, leave and social security."
+    },
+    {
+      "id": "C10ECO-05-038",
+      "q": "संगठित क्षेत्र की मुख्य विशेषता क्या है? / What is the main feature of the organised sector?",
+      "options": [
+        "केवल दैनिक मजदूरी / Only daily wage work",
+        "केवल मौसमी काम / Only seasonal work",
+        "अनियमित काम और कोई सुरक्षा नहीं / Irregular work and no security",
+        "नियमित वेतन, निश्चित काम के घंटे और सामाजिक सुरक्षा / Regular wages, fixed working hours and social security"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: संगठित क्षेत्र के उद्यमों और संस्थानों में श्रमिकों को नियमित वेतन तथा कानूनी सुरक्षा मिलती है।\nEnglish: Workers in organised enterprises and institutions get regular wages and legal protection."
+    },
+    {
+      "id": "C10ECO-05-039",
+      "q": "भविष्य निधि और ग्रेच्युटी जैसी सुविधाएँ किस क्षेत्र में मिलती हैं? / Facilities such as provident fund and gratuity are available in which sector?",
+      "options": [
+        "संगठित क्षेत्र / Organised sector",
+        "केवल कृषि क्षेत्र / Agricultural sector only",
+        "असंगठित क्षेत्र / Unorganised sector",
+        "केवल मौसमी क्षेत्र / Seasonal sector only"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: भविष्य निधि, ग्रेच्युटी और पेंशन संगठित क्षेत्र के रोजगार की सामाजिक सुरक्षा सुविधाएँ हैं।\nEnglish: Provident fund, gratuity and pension are social security benefits of employment in the organised sector."
+    },
+    {
+      "id": "C10ECO-05-040",
+      "q": "ग्रामीण क्षेत्रों में मजदूरी रोजगार की कानूनी गारंटी कौन-सी योजना देती है? / Which scheme gives a legal guarantee of wage employment in rural areas?",
+      "options": [
+        "MGNREGA / MGNREGA",
+        "IRDP / IRDP",
+        "जवाहर रोजगार योजना / Jawahar Rojgar Yojana",
+        "भोजन के बदले कार्य / Food for Work"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: MGNREGA के तहत काम माँगने पर ग्रामीण परिवार को मजदूरी रोजगार पाने का कानूनी अधिकार है।\nEnglish: Under MGNREGA, a rural household has a legal right to wage employment on demand."
+    },
+    {
+      "id": "C10ECO-05-041",
+      "q": "बिहार में बेरोजगारी की समस्या का एक प्रमुख कारण क्या है? / What is a major cause of unemployment in Bihar?",
+      "options": [
+        "उद्योगों की अधिकता / Too many industries",
+        "विदेशी निवेश की अधिकता / Too much foreign investment",
+        "कृषि पर अत्यधिक निर्भरता और कम उद्योग / Heavy dependence on agriculture and fewer industries",
+        "कृषि का पूर्ण अभाव / Complete absence of agriculture"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बिहार में अधिक लोग कृषि पर निर्भर हैं और उद्योग-सेवाओं में रोजगार के अवसर सीमित हैं।\nEnglish: Many people in Bihar depend on agriculture while employment opportunities in industry and services are limited."
+    },
+    {
+      "id": "C10ECO-05-042",
+      "q": "छिपी बेरोजगारी में अतिरिक्त श्रमिकों की सीमांत उत्पादकता कैसी होती है? / What is the marginal productivity of extra workers in disguised unemployment?",
+      "options": [
+        "लगभग शून्य / Nearly zero",
+        "बहुत अधिक / Very high",
+        "हमेशा दोगुनी / Always double",
+        "ऋणात्मक / Negative"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: छिपी बेरोजगारी में जब अतिरिक्त श्रमिक हटा दिए जाते हैं, तो कुल उत्पादन लगभग नहीं बदलता; उनकी सीमांत उत्पादकता शून्य के करीब होती है।\nEnglish: In disguised unemployment, output hardly changes when extra workers are removed; their marginal productivity is nearly zero."
+    },
+    {
+      "id": "C10ECO-05-043",
+      "q": "शिक्षा किस प्रकार की सेवा है? / Education is which type of service?",
+      "options": [
+        "खनन क्षेत्र की गतिविधि / Mining activity",
+        "द्वितीय क्षेत्र का विनिर्माण / Secondary sector manufacturing",
+        "तृतीयक क्षेत्र की सेवा / A tertiary sector service",
+        "प्राथमिक क्षेत्र का उत्पादन / Primary sector production"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: शिक्षा एक अमूर्त सेवा है, इसलिए यह तृतीयक क्षेत्र में आती है।\nEnglish: Education is an intangible service, so it belongs to the tertiary sector."
+    },
+    {
+      "id": "C10ECO-05-044",
+      "q": "कौशल विकास रोजगार के लिए क्यों आवश्यक है? / Why is skill development necessary for employment?",
+      "options": [
+        "इससे युवाओं की रोजगार योग्यता बढ़ती है / It increases young people's employability",
+        "इससे हर प्रशिक्षित युवक को सरकारी नौकरी मिल जाती है / It guarantees a government job to every trainee",
+        "इससे बुनियादी शिक्षा की आवश्यकता समाप्त हो जाती है / It removes the need for basic education",
+        "इससे उद्योगों की आवश्यकता समाप्त हो जाती है / It removes the need for industries"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: उद्योग और सेवाओं में आवश्यक कौशल सीखने से युवाओं को नौकरी और स्वरोजगार के अधिक अवसर मिलते हैं।\nEnglish: Learning skills needed in industry and services gives young people more chances for jobs and self-employment."
+    }
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "chapter": 3,
+  "chapterName": "मुद्रा, बचत एवं साख / Money, Savings and Credit",
+  "subject": "Economics",
+  "questions": [
+    {
+      "id": "C10ECO-03-001",
+      "q": "वस्तु-विनिमय प्रणाली क्या है? / What is the barter system?",
+      "options": [
+        "वस्तु के बदले वस्तु का सीधा विनिमय / Direct exchange of goods for goods",
+        "ऋण पत्र जारी करना / Issuing credit instruments",
+        "वस्तु के बदले मुद्रा का विनिमय / Exchange of goods for money",
+        "बैंक में जमा रखना / Keeping deposits in a bank"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: वस्तु-विनिमय प्रणाली में मुद्रा के बिना एक वस्तु को दूसरी वस्तु से सीधे बदला जाता है।\nEnglish: In the barter system, one good is exchanged directly for another without money."
+    },
+    {
+      "id": "C10ECO-03-002",
+      "q": "वस्तु-विनिमय प्रणाली की सबसे बड़ी कठिनाई क्या है? / What is the biggest difficulty of the barter system?",
+      "options": [
+        "करों का अधिक होना / Too many taxes",
+        "इच्छाओं का दोहरा संयोग न होना / Lack of double coincidence of wants",
+        "मुद्रा का अधिक होना / Too much money",
+        "बैंकों की अधिकता / Too many banks"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वस्तु-विनिमय में दोनों पक्षों को एक-दूसरे की वस्तुओं की आवश्यकता एक साथ होनी चाहिए, जो हमेशा संभव नहीं होता।\nEnglish: In barter, both parties must want each other's goods at the same time, which is not always possible."
+    },
+    {
+      "id": "C10ECO-03-003",
+      "q": "वस्तु-विनिमय प्रणाली में मूल्य की कोई सामान्य माप न होना कौन-सी कठिनाई है? / The absence of a common measure of value in barter is which difficulty?",
+      "options": [
+        "ऋण देने में सुविधा / Ease in giving loans",
+        "मुद्रा के संचय में सुविधा / Ease in storing money",
+        "वस्तुओं की कीमत तय करने में कठिनाई / Difficulty in fixing the value of goods",
+        "वस्तुओं के परिवहन में सुविधा / Ease in transporting goods"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बिना सामान्य मूल्य-माप के यह तय करना कठिन होता है कि एक गाय के बदले कितना अनाज मिले।\nEnglish: Without a common measure of value, it is hard to decide how much grain should be exchanged for a cow."
+    },
+    {
+      "id": "C10ECO-03-004",
+      "q": "वस्तु-विनिमय में वस्तुओं की अविभाज्यता क्या समस्या पैदा करती है? / What problem does the indivisibility of goods create in barter?",
+      "options": [
+        "कर बहुत कम हो जाते हैं / Taxes become very low",
+        "एक बड़ी वस्तु के छोटे भागों में विनिमय कठिन होता है / Exchange in small parts of a large good becomes difficult",
+        "मुद्रा बहुत अधिक हो जाती है / Money becomes excessive",
+        "वस्तुएँ बहुत सस्ती हो जाती हैं / Goods become very cheap"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: यदि कोई व्यक्ति एक घोड़े के बदले थोड़ा अनाज चाहता है, तो घोड़े को विभाजित करना संभव नहीं होता।\nEnglish: If a person wants a little grain for a horse, the horse cannot be divided to complete the exchange."
+    },
+    {
+      "id": "C10ECO-03-005",
+      "q": "वस्तु-विनिमय प्रणाली में संपत्ति को भविष्य के लिए संचित करना कठिन क्यों है? / Why is it difficult to store wealth for the future in a barter system?",
+      "options": [
+        "वस्तुएँ हमेशा अधिक मूल्यवान होती हैं / Goods always become more valuable",
+        "वस्तुएँ नष्ट हो सकती हैं या उन्हें रखने का स्थान चाहिए / Goods may spoil and need storage space",
+        "वस्तुएँ बैंक में अपने आप जमा हो जाती हैं / Goods deposit themselves in banks",
+        "वस्तुओं का कोई मूल्य नहीं होता / Goods have no value"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: अनाज, फल आदि वस्तुएँ खराब हो सकती हैं; इसलिए वस्तु-विनिमय में संपत्ति संचय कठिन है।\nEnglish: Goods such as grain and fruit can spoil, so storing wealth is difficult in barter."
+    },
+    {
+      "id": "C10ECO-03-006",
+      "q": "मुद्रा के विकास का सही क्रम कौन-सा है? / Which is the correct order of the evolution of money?",
+      "options": [
+        "सिक्के → वस्तु-विनिमय → कागजी मुद्रा → धातु-मुद्रा / Coins → barter → paper money → metallic money",
+        "कागजी मुद्रा → सिक्के → वस्तु-विनिमय → साख-मुद्रा / Paper money → coins → barter → credit money",
+        "साख-मुद्रा → कागजी मुद्रा → वस्तु-विनिमय → सिक्के / Credit money → paper money → barter → coins",
+        "वस्तु-विनिमय → वस्तु-मुद्रा → धातु-मुद्रा → सिक्के → कागजी मुद्रा → साख-मुद्रा / Barter → commodity money → metallic money → coins → paper money → credit money"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मुद्रा पहले वस्तु-विनिमय से वस्तु-मुद्रा, फिर धातु और सिक्कों, फिर कागजी व साख-मुद्रा के रूप में विकसित हुई।\nEnglish: Money evolved from barter to commodity money, then metallic money and coins, then paper money and credit money."
+    },
+    {
+      "id": "C10ECO-03-007",
+      "q": "वस्तु-मुद्रा किसे कहते हैं? / What is commodity money?",
+      "options": [
+        "केवल बैंक का चेक / Only a bank cheque",
+        "केवल सरकारी बॉन्ड / Only a government bond",
+        "केवल कागजी नोट / Only paper notes",
+        "विनिमय के माध्यम के रूप में प्रयुक्त होने वाली वस्तु / A commodity used as a medium of exchange"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जब अनाज, पशु या नमक जैसी वस्तु को ही विनिमय का माध्यम बनाया जाता है, तो उसे वस्तु-मुद्रा कहते हैं।\nEnglish: When a commodity such as grain, cattle or salt is used as a medium of exchange, it is called commodity money."
+    },
+    {
+      "id": "C10ECO-03-008",
+      "q": "धातु-मुद्रा का प्रचलन क्यों हुआ? / Why did metallic money come into use?",
+      "options": [
+        "धातुओं का कोई मूल्य नहीं होता / Because metals have no value",
+        "धातुओं की टिकाऊपन, विभाज्यता और सीमित उपलब्धता के कारण / Because metals are durable, divisible and limited in supply",
+        "धातुएँ बहुत हल्की होती हैं / Because metals are very light",
+        "धातुएँ खराब हो जाती हैं / Because metals spoil quickly"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सोना, चाँदी और ताँबा टिकाऊ तथा विभाज्य थे, इसलिए वे विनिमय के माध्यम बने।\nEnglish: Gold, silver and copper were durable and divisible, so they became mediums of exchange."
+    },
+    {
+      "id": "C10ECO-03-009",
+      "q": "कागजी मुद्रा का प्रचलन मुख्य रूप से क्यों हुआ? / Why did paper money mainly come into use?",
+      "options": [
+        "धातु-मुद्रा को ले जाने और सुरक्षित रखने में कठिनाई के कारण / Because carrying and storing metallic money was difficult",
+        "कागजी मुद्रा खराब नहीं होती / Because paper money never spoils",
+        "कागजी मुद्रा कोई मूल्य नहीं रखती / Because paper money has no value",
+        "धातुएँ बहुत सस्ती थीं / Because metals were very cheap"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: धातु के सिक्के भारी होते थे और चोरी का खतरा रहता था, इसलिए कागजी नोटों का प्रचलन हुआ।\nEnglish: Metallic coins were heavy and risky to carry, so paper notes came into use."
+    },
+    {
+      "id": "C10ECO-03-010",
+      "q": "निम्नलिखित में से कौन साख-मुद्रा का उदाहरण है? / Which of the following is an example of credit money?",
+      "options": [
+        "धातु का सिक्का / Metallic coin",
+        "एक रुपये का नोट / One-rupee note",
+        "कागजी करेंसी नोट / Paper currency note",
+        "बैंक ड्राफ्ट / Bank draft"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बैंक ड्राफ्ट एक साख-पत्र है, इसलिए यह साख-मुद्रा का उदाहरण है।\nEnglish: A bank draft is a credit instrument, so it is an example of credit money."
+    },
+    {
+      "id": "C10ECO-03-011",
+      "q": "'मनी इज व्हाट मनी डज' (Money is what money does) कथन किससे संबंधित है? / The statement 'Money is what money does' is associated with which idea?",
+      "options": [
+        "मुद्रा केवल कागज है / Money is only paper",
+        "मुद्रा केवल बैंक जमा है / Money is only bank deposits",
+        "मुद्रा केवल सोना है / Money is only gold",
+        "मुद्रा को उसके कार्यों से परिभाषित किया जाता है / Money is defined by the functions it performs"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: यह कथन बताता है कि जो वस्तु मुद्रा के कार्य करती है, उसे ही मुद्रा कहा जाता है।\nEnglish: This statement says that whatever performs the functions of money is called money."
+    },
+    {
+      "id": "C10ECO-03-012",
+      "q": "मुद्रा का प्राथमिक कार्य क्या है? / What is the primary function of money?",
+      "options": [
+        "मूल्य का हस्तांतरण / Transfer of value",
+        "विनिमय का माध्यम / Medium of exchange",
+        "केवल साख देना / Giving credit only",
+        "मूल्य का संचय / Store of value"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मुद्रा का सबसे महत्वपूर्ण कार्य वस्तुओं और सेवाओं के विनिमय को सरल बनाना है।\nEnglish: The most important function of money is to make the exchange of goods and services easy."
+    },
+    {
+      "id": "C10ECO-03-013",
+      "q": "मुद्रा का 'मूल्य का माप' कार्य क्या है? / What is the 'measure of value' function of money?",
+      "options": [
+        "करों को समाप्त करना / Abolishing taxes",
+        "वस्तुओं को नष्ट करना / Destroying goods",
+        "वस्तुओं और सेवाओं का मूल्य मुद्रा में व्यक्त करना / Expressing the value of goods and services in money",
+        "बैंकों को ऋण देना / Giving loans to banks"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: मुद्रा के द्वारा प्रत्येक वस्तु और सेवा की कीमत एक समान इकाई में व्यक्त की जाती है।\nEnglish: Money expresses the price of every good and service in a common unit."
+    },
+    {
+      "id": "C10ECO-03-014",
+      "q": "भविष्य के लिए धन बचाकर रखने में मुद्रा का कौन-सा कार्य सहायक है? / Which function of money helps in saving wealth for the future?",
+      "options": [
+        "विनिमय का माध्यम / Medium of exchange",
+        "मूल्य का माप / Measure of value",
+        "मूल्य का हस्तांतरण / Transfer of value",
+        "मूल्य का संचय / Store of value"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: मुद्रा को सुरक्षित रखकर बाद में उपयोग के लिए संचित किया जा सकता है, इसे मूल्य का संचय कहते हैं।\nEnglish: Money can be kept safely for later use; this is called the store of value function."
+    },
+    {
+      "id": "C10ECO-03-015",
+      "q": "आज देय ऋण का भुगतान भविष्य में मुद्रा से करने की सुविधा मुद्रा के किस कार्य से संबंधित है? / The facility to pay a debt later in money is related to which function of money?",
+      "options": [
+        "विनिमय का माध्यम / Medium of exchange",
+        "स्थगित भुगतान का मानक / Standard of deferred payment",
+        "मूल्य का संचय / Store of value",
+        "मूल्य का माप / Measure of value"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मुद्रा के द्वारा भविष्य में देय भुगतान की राशि तय की जाती है, इसे स्थगित भुगतान का मानक कहते हैं।\nEnglish: Money is used to fix the amount of payments due in the future; this is the standard of deferred payment."
+    },
+    {
+      "id": "C10ECO-03-016",
+      "q": "वैध मुद्रा (Legal Tender) किसे कहते हैं? / What is legal tender money?",
+      "options": [
+        "जिसे केवल व्यापारी स्वीकार करते हैं / Money accepted only by traders",
+        "जिसे केवल विदेशों में स्वीकार किया जाता है / Money accepted only abroad",
+        "जिसे कानून के अनुसार भुगतान में स्वीकार करना अनिवार्य है / Money that must be accepted for payment under the law",
+        "जिसे केवल बैंक स्वीकार करते हैं / Money accepted only by banks"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: करेंसी नोट और सिक्के कानूनी मुद्रा हैं; उन्हें भुगतान में लेने से इंकार नहीं किया जा सकता।\nEnglish: Currency notes and coins are legal tender; they cannot be refused in payment."
+    },
+    {
+      "id": "C10ECO-03-017",
+      "q": "भारत में एक रुपये के नोट को छोड़कर अन्य करेंसी नोट कौन जारी करता है? / In India, who issues currency notes other than the one-rupee note?",
+      "options": [
+        "भारतीय स्टेट बैंक / State Bank of India",
+        "केंद्रीय वित्त मंत्रालय / Central Finance Ministry",
+        "भारतीय रिजर्व बैंक / Reserve Bank of India",
+        "राष्ट्रीयकृत बैंक / Nationalised banks"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भारतीय रिजर्व बैंक एक रुपये के नोट को छोड़कर सभी करेंसी नोट जारी करता है।\nEnglish: The Reserve Bank of India issues all currency notes except the one-rupee note."
+    },
+    {
+      "id": "C10ECO-03-018",
+      "q": "भारत में एक रुपये का नोट कौन जारी करता है? / Who issues the one-rupee note in India?",
+      "options": [
+        "नीति आयोग / NITI Aayog",
+        "भारतीय रिजर्व बैंक / Reserve Bank of India",
+        "भारतीय स्टेट बैंक / State Bank of India",
+        "भारत सरकार का वित्त विभाग / Finance Department of the Government of India"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: एक रुपये का नोट भारत सरकार के वित्त विभाग द्वारा जारी किया जाता है।\nEnglish: The one-rupee note is issued by the Finance Department of the Government of India."
+    },
+    {
+      "id": "C10ECO-03-019",
+      "q": "भारतीय रिजर्व बैंक की स्थापना किस वर्ष हुई? / In which year was the Reserve Bank of India established?",
+      "options": [
+        "1921 / 1921",
+        "1955 / 1955",
+        "1935 / 1935",
+        "1947 / 1947"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भारतीय रिजर्व बैंक की स्थापना 1935 में हुई और इसने 1 अप्रैल 1935 से कार्य शुरू किया।\nEnglish: The Reserve Bank of India was established in 1935 and began operations on 1 April 1935."
+    },
+    {
+      "id": "C10ECO-03-020",
+      "q": "प्लास्टिक मुद्रा से क्या तात्पर्य है? / What is meant by plastic money?",
+      "options": [
+        "प्लास्टिक से बने सिक्के / Coins made of plastic",
+        "केवल बैंक ड्राफ्ट / Bank drafts only",
+        "केवल कागजी नोट / Paper notes only",
+        "डेबिट और क्रेडिट कार्ड जैसे भुगतान साधन / Payment instruments such as debit and credit cards"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: डेबिट कार्ड, क्रेडिट कार्ड आदि प्लास्टिक कार्ड के रूप में भुगतान का साधन होते हैं, इसलिए इन्हें प्लास्टिक मुद्रा कहते हैं।\nEnglish: Debit cards, credit cards and similar cards are payment instruments, so they are called plastic money."
+    },
+    {
+      "id": "C10ECO-03-021",
+      "q": "डेबिट कार्ड की मुख्य विशेषता क्या है? / What is the main feature of a debit card?",
+      "options": [
+        "यह ब्याज देता है / It pays interest",
+        "भुगतान सीधे ग्राहक के बैंक खाते से होता है / Payment is made directly from the customer's bank account",
+        "यह केवल विदेशों में काम करता है / It works only abroad",
+        "यह बैंक से ऋण देता है / It gives a loan from the bank"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: डेबिट कार्ड से भुगतान करने पर राशि ग्राहक के अपने खाते से तुरंत कट जाती है।\nEnglish: When a debit card is used, the amount is immediately deducted from the customer's own account."
+    },
+    {
+      "id": "C10ECO-03-022",
+      "q": "क्रेडिट कार्ड से खरीदारी करने पर भुगतान कब किया जाता है? / When is payment made for a purchase made with a credit card?",
+      "options": [
+        "खरीदते समय तुरंत खाते से / Immediately from the account at purchase",
+        "बाद में निर्धारित तिथि तक / Later, by the due date",
+        "केवल नकद में उसी समय / Only in cash at the same time",
+        "कभी नहीं किया जाता / It is never paid"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: क्रेडिट कार्ड में ग्राहक अभी खरीदता है और भुगतान बाद में बिल की निर्धारित तिथि तक करता है।\nEnglish: With a credit card, the customer buys now and pays later by the due date on the bill."
+    },
+    {
+      "id": "C10ECO-03-023",
+      "q": "ई-मनी या डिजिटल भुगतान का उदाहरण कौन-सा है? / Which of the following is an example of e-money or digital payment?",
+      "options": [
+        "मोबाइल वॉलेट से भुगतान / Payment through a mobile wallet",
+        "नकद रुपये से भुगतान / Payment in cash",
+        "अनाज से भुगतान / Payment in grain",
+        "सोने के सिक्के से भुगतान / Payment in gold coins"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मोबाइल वॉलेट, UPI आदि इलेक्ट्रॉनिक रूप से किए गए भुगतान ई-मनी के उदाहरण हैं।\nEnglish: Payments through mobile wallets, UPI and similar electronic means are examples of e-money."
+    },
+    {
+      "id": "C10ECO-03-024",
+      "q": "मुद्रा ने वस्तु-विनिमय की किस कठिनाई को समाप्त किया? / Which difficulty of barter did money remove?",
+      "options": [
+        "इच्छाओं के दोहरे संयोग की आवश्यकता / The need for a double coincidence of wants",
+        "उपभोग की आवश्यकता / The need for consumption",
+        "उत्पादन की आवश्यकता / The need for production",
+        "श्रम की आवश्यकता / The need for labour"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मुद्रा के आने से व्यक्ति को अपनी वस्तु के बदले सीधे उसी वस्तु का इंतजार नहीं करना पड़ता।\nEnglish: With money, a person need not wait for a direct match between what he wants and what he offers."
+    },
+    {
+      "id": "C10ECO-03-025",
+      "q": "मुद्रा श्रम-विभाजन और विशेषीकरण को कैसे बढ़ावा देती है? / How does money promote division of labour and specialisation?",
+      "options": [
+        "मुद्रा के अभाव से / By the absence of money",
+        "विनिमय कठिन होने से / By making exchange difficult",
+        "कर बढ़ने से / By raising taxes",
+        "विनिमय सरल होने से लोग एक ही कार्य में दक्ष हो सकते हैं / Easier exchange allows people to become skilled in one task"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: जब मुद्रा से आसानी से विनिमय होता है, तो लोग अपनी आवश्यकता की वस्तुएँ खरीदकर एक विशेष कार्य पर ध्यान दे सकते हैं।\nEnglish: When money makes exchange easy, people can buy what they need and focus on one specialised task."
+    },
+    {
+      "id": "C10ECO-03-026",
+      "q": "मुद्रा पूँजी-निर्माण में कैसे सहायक है? / How does money help in capital formation?",
+      "options": [
+        "वस्तुओं को नष्ट करती है / It destroys goods",
+        "बचत को निवेश में बदलने में सहायता करती है / It helps convert savings into investment",
+        "विनिमय को रोकती है / It stops exchange",
+        "उपभोग को बढ़ाकर बचत घटाती है / It increases consumption and reduces savings"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: मुद्रा में बचत सुरक्षित रखी जा सकती है और उसे उत्पादक निवेश में लगाया जा सकता है, जिससे पूँजी बनती है।\nEnglish: Savings can be held safely in money and used for productive investment, which creates capital."
+    },
+    {
+      "id": "C10ECO-03-027",
+      "q": "बचत क्या है? / What is saving?",
+      "options": [
+        "व्यय और निवेश का योग / The sum of expenditure and investment",
+        "आय और कर का योग / The sum of income and tax",
+        "उत्पादन और उपभोग का अंतर / The difference between production and consumption",
+        "आय और उपभोग का अंतर / The difference between income and consumption"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: बचत = आय − उपभोग। आय का जो भाग उपभोग में खर्च नहीं होता, वह बचत है।\nEnglish: Saving = income − consumption. The part of income not spent on consumption is saving."
+    },
+    {
+      "id": "C10ECO-03-028",
+      "q": "आय के स्तर का बचत पर सामान्यतः क्या प्रभाव पड़ता है? / What effect does the level of income usually have on saving?",
+      "options": [
+        "आय बढ़ने पर बचत घटने लगती है / When income rises, saving starts to fall",
+        "आय बढ़ने पर बचत तुरंत शून्य हो जाती है / When income rises, saving immediately becomes zero",
+        "आय बढ़ने पर बचत बढ़ने की प्रवृत्ति होती है / When income rises, saving tends to rise",
+        "आय का बचत पर कोई प्रभाव नहीं पड़ता / Income has no effect on saving"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सामान्यतः आय बढ़ने पर उपभोग के बाद बचत के लिए अधिक राशि बचती है; कम आय में बचत की गुंजाइश कम होती है।\nEnglish: A higher income usually leaves more room for saving after consumption; with low income, little is left to save."
+    },
+    {
+      "id": "C10ECO-03-029",
+      "q": "साख (Credit) का अर्थ क्या है? / What is meant by credit?",
+      "options": [
+        "भविष्य में भुगतान करने के वादे पर वर्तमान में ऋण या वस्तु प्राप्त करना / Receiving a loan or goods now against a promise to pay later",
+        "कर बिना लौटाए देना / Giving money without repayment",
+        "वस्तुओं का नष्ट करना / Destroying goods",
+        "वर्तमान में तुरंत नकद भुगतान करना / Paying cash immediately"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: साख में विश्वास के आधार पर वर्तमान में राशि या वस्तु मिलती है और भविष्य में उसका भुगतान किया जाता है।\nEnglish: In credit, money or goods are received now on trust and repaid in the future."
+    },
+    {
+      "id": "C10ECO-03-030",
+      "q": "साख का आधार क्या है? / What is the basis of credit?",
+      "options": [
+        "विश्वास / Trust",
+        "उपभोग / Consumption",
+        "बचत / Saving",
+        "निवेश / Investment"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: साख विश्वास पर आधारित होती है कि उधार लेने वाला भविष्य में भुगतान करेगा।\nEnglish: Credit rests on trust that the borrower will repay in the future."
+    },
+    {
+      "id": "C10ECO-03-031",
+      "q": "ऋण पर दिए जाने वाले अतिरिक्त भुगतान को क्या कहते हैं? / What is the extra payment made on a loan called?",
+      "options": [
+        "लगान / Rent",
+        "कर / Tax",
+        "ब्याज / Interest",
+        "मजदूरी / Wages"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: उधार ली गई राशि पर समय के साथ जो अतिरिक्त राशि चुकाई जाती है, उसे ब्याज कहते हैं।\nEnglish: The extra amount paid over time on borrowed money is called interest."
+    },
+    {
+      "id": "C10ECO-03-032",
+      "q": "चेक क्या है? / What is a cheque?",
+      "options": [
+        "सरकार द्वारा जारी डाक टिकट / A postage stamp issued by the government",
+        "वस्तु के बदले वस्तु का सौदा / A barter deal",
+        "किसान द्वारा लिखा गया पत्र / A letter written by a farmer",
+        "बैंक को दिया गया आदेश जिससे खाते से राशि का भुगतान होता है / A written order to a bank to pay an amount from an account"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: चेक एक साख-पत्र है; उसमें खाताधारक बैंक को निर्दिष्ट राशि देने का आदेश देता है।\nEnglish: A cheque is a credit instrument in which the account holder orders the bank to pay a specified amount."
+    },
+    {
+      "id": "C10ECO-03-033",
+      "q": "बैंक ड्राफ्ट क्या है? / What is a bank draft?",
+      "options": [
+        "सरकार द्वारा जारी करंसी नोट / A currency note issued by the government",
+        "कृषि उपकरण का नाम / A name of a farm tool",
+        "बैंक द्वारा जारी भुगतान का आदेश जो किसी अन्य शाखा या बैंक पर देय होता है / A payment order issued by a bank on another branch or bank",
+        "ग्राहक द्वारा बैंक को दिया गया साधारण पत्र / A simple letter from a customer to a bank"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बैंक ड्राफ्ट बैंक द्वारा तैयार किया जाता है और इससे निर्दिष्ट व्यक्ति या संस्था को भुगतान होता है।\nEnglish: A bank draft is prepared by a bank and is used to pay a specified person or organisation."
+    },
+    {
+      "id": "C10ECO-03-034",
+      "q": "प्रतिज्ञा पत्र (Promissory Note) क्या होता है? / What is a promissory note?",
+      "options": [
+        "बैंक का वार्षिक रिपोर्ट / A bank's annual report",
+        "सरकारी बजट / A government budget",
+        "ऋण लेने वाले का लिखित वचन कि वह निश्चित तिथि पर राशि चुकाएगा / A written promise by a borrower to repay a fixed amount on a fixed date",
+        "किसी वस्तु का बिल / A bill for goods"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: प्रतिज्ञा पत्र में ऋणी स्वयं लिखित रूप से भुगतान का वचन देता है।\nEnglish: In a promissory note, the debtor personally promises in writing to pay."
+    },
+    {
+      "id": "C10ECO-03-035",
+      "q": "विनिमय बिल (Bill of Exchange) क्या है? / What is a bill of exchange?",
+      "options": [
+        "वस्तुओं की कीमत सूची / A price list of goods",
+        "एक व्यक्ति द्वारा दूसरे व्यक्ति पर निश्चित राशि के भुगतान का लिखित आदेश / A written order by one person directing another to pay a fixed amount",
+        "बैंक में खाता खोलने का फॉर्म / A form for opening a bank account",
+        "कर माफी का आदेश / An order for tax exemption"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: विनिमय बिल में एक पक्ष दूसरे पक्ष को निश्चित तिथि पर राशि देने का आदेश देता है।\nEnglish: In a bill of exchange, one party orders another to pay a fixed amount on a fixed date."
+    },
+    {
+      "id": "C10ECO-03-036",
+      "q": "भारत में प्रचलित हुंडी किससे संबंधित है? / Hundi, used in India, is related to what?",
+      "options": [
+        "कृषि कर / Agricultural tax",
+        "भूमि मापन / Land measurement",
+        "जल सिंचाई / Water irrigation",
+        "साख और धन हस्तांतरण का पारंपरिक साधन / A traditional instrument of credit and money transfer"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: हुंडी भारत में पारंपरिक रूप से व्यापारिक साख और धन भेजने के लिए प्रयोग की जाती रही है।\nEnglish: Hundi has traditionally been used in India for trade credit and transferring money."
+    },
+    {
+      "id": "C10ECO-03-037",
+      "q": "साख-मुद्रा और वैध मुद्रा में मुख्य अंतर क्या है? / What is the main difference between credit money and legal tender money?",
+      "options": [
+        "साख-मुद्रा को कानूनी मान्यता होती है / Credit money has legal recognition",
+        "वैध मुद्रा केवल विदेशों में चलती है / Legal tender money is used only abroad",
+        "वैध मुद्रा को कानूनी मान्यता होती है, साख-मुद्रा को नहीं / Legal tender money has legal recognition, credit money does not",
+        "दोनों बिल्कुल समान हैं / Both are exactly the same"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: करेंसी नोट और सिक्के वैध मुद्रा हैं, जबकि चेक और बैंक ड्राफ्ट साख-मुद्रा हैं और उन्हें स्वीकार करना कानूनी रूप से अनिवार्य नहीं होता।\nEnglish: Currency notes and coins are legal tender, while cheques and bank drafts are credit money and need not be accepted by law."
+    },
+    {
+      "id": "C10ECO-03-038",
+      "q": "माइक्रोफाइनेंस (सूक्ष्म वित्त) क्या है? / What is microfinance?",
+      "options": [
+        "बड़ी कंपनियों को बड़े ऋण / Large loans to big companies",
+        "गरीब और छोटे उद्यमियों को बिना या कम जमानत पर छोटे ऋण / Small loans to poor people and small entrepreneurs with little or no collateral",
+        "सरकार को दिया गया विदेशी ऋण / Foreign loans given to the government",
+        "केवल बीमा पॉलिसी / Only insurance policies"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: सूक्ष्म वित्त छोटे ऋण, बचत और अन्य वित्तीय सेवाएँ गरीब परिवारों तक पहुँचाता है।\nEnglish: Microfinance provides small loans, savings and other financial services to poor households."
+    },
+    {
+      "id": "C10ECO-03-039",
+      "q": "स्वयं सहायता समूह (SHG) की मुख्य विशेषता क्या है? / What is the main feature of a Self Help Group (SHG)?",
+      "options": [
+        "सरकारी कर वसूलना / Collecting government taxes",
+        "केवल बड़ी कंपनियों को ऋण देना / Giving loans only to large companies",
+        "विदेशी मुद्रा का व्यापार करना / Trading in foreign currency",
+        "सदस्यों की छोटी बचत और आपसी सहयोग से ऋण उपलब्ध कराना / Providing loans through members' small savings and mutual cooperation"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: SHG में मुख्यतः महिलाएँ छोटी बचत करती हैं और आपसी विश्वास के आधार पर सदस्यों को ऋण देती हैं।\nEnglish: In an SHG, mainly women save small amounts and lend to members on the basis of mutual trust."
+    },
+    {
+      "id": "C10ECO-03-040",
+      "q": "सूक्ष्म वित्त संस्थान सबसे पहले किस देश में शुरू हुए? / Microfinance institutions first started in which country?",
+      "options": [
+        "चीन / China",
+        "बांग्लादेश / Bangladesh",
+        "म्यांमार / Myanmar",
+        "भारत / India"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: आधुनिक सूक्ष्म वित्त की शुरुआत बांग्लादेश में हुई, जहाँ ग्रामीण बैंक ने गरीबों को छोटे ऋण दिए।\nEnglish: Modern microfinance began in Bangladesh, where Grameen Bank gave small loans to poor people."
+    },
+    {
+      "id": "C10ECO-03-041",
+      "q": "ऋण के समय बैंक द्वारा माँगी गई जमानत को क्या कहते हैं? / What is the security demanded by a bank at the time of a loan called?",
+      "options": [
+        "संपार्श्विक (Collateral) / Collateral",
+        "लाभांश / Dividend",
+        "बचत / Saving",
+        "ब्याज / Interest"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: भूमि, मकान या अन्य संपत्ति को ऋण के समय जमानत के रूप में रखा जाता है, जिसे संपार्श्विक कहते हैं।\nEnglish: Land, a house or another asset kept as security for a loan is called collateral."
+    },
+    {
+      "id": "C10ECO-03-042",
+      "q": "साख की शर्तों (Terms of Credit) में निम्नलिखित में से क्या शामिल होता है? / Which of the following is included in the terms of credit?",
+      "options": [
+        "ब्याज दर, जमानत, दस्तावेज और पुनर्भुगतान की अवधि / Interest rate, collateral, documents and repayment period",
+        "केवल बैंक की इमारत / Only the bank building",
+        "केवल उधारकर्ता का नाम / Only the borrower's name",
+        "केवल मौसम / Only the weather"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: साख की शर्तें तय करती हैं कि ऋण कितना महँगा है, कब और कैसे चुकाया जाएगा तथा क्या जमानत रखी जाएगी।\nEnglish: Terms of credit decide how costly the loan is, when and how it will be repaid, and what security is held."
+    },
+    {
+      "id": "C10ECO-03-043",
+      "q": "संस्थागत साख स्रोत कौन-सा है? / Which is an institutional source of credit?",
+      "options": [
+        "साहूकार / Moneylender",
+        "जमींदार / Landlord",
+        "व्यावसायिक बैंक / Commercial bank",
+        "व्यापारी / Trader"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बैंक, सहकारी समितियाँ और क्षेत्रीय ग्रामीण बैंक संस्थागत साख स्रोत हैं; साहूकार, व्यापारी और जमींदार गैर-संस्थागत स्रोत हैं।\nEnglish: Banks, cooperative societies and regional rural banks are institutional sources; moneylenders, traders and landlords are non-institutional sources."
+    },
+    {
+      "id": "C10ECO-03-044",
+      "q": "मुद्रा की विशेषताओं में निम्नलिखित में से क्या शामिल है? / Which of the following is/are characteristic(s) of money?",
+      "options": [
+        "सामान्य स्वीकार्यता, वैध मुद्रा और विनिमय का माध्यम—ये सभी / General acceptability, legal tender and medium of exchange—all of these",
+        "केवल सामान्य स्वीकार्यता / Only general acceptability",
+        "केवल वैध मुद्रा / Only legal tender",
+        "केवल विनिमय का माध्यम / Only medium of exchange"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मुद्रा को सामान्य रूप से स्वीकार किया जाता है, वह वैध मुद्रा होती है और विनिमय का माध्यम है।\nEnglish: Money is generally accepted, is legal tender and serves as a medium of exchange."
+    },
+    {
+      "id": "C10ECO-03-045",
+      "q": "अर्थव्यवस्था के संतुलन के लिए क्या आवश्यक है? / What is required for the equilibrium of the economy?",
+      "options": [
+        "बचत = निवेश / Saving = Investment",
+        "उपभोग = निवेश / Consumption = Investment",
+        "आय = निवेश / Income = Investment",
+        "आय = बचत / Income = Saving"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: समग्र अर्थशास्त्र में संतुलन की स्थिति तब मानी जाती है जब बचत और निवेश बराबर हों।\nEnglish: In macroeconomics, equilibrium is taken to exist when saving equals investment."
+    },
+    {
+      "id": "C10ECO-03-046",
+      "q": "निम्नलिखित में से कौन-सी संपत्ति सबसे कम तरल है? / Which of the following assets has the least liquidity?",
+      "options": [
+        "करेंसी / Currency",
+        "बॉन्ड / Bond",
+        "अचल संपत्ति (भूमि-मकान) / Real estate (land and building)",
+        "बैंक जमा / Bank deposit"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: अचल संपत्ति को तुरंत नकद में बदलना कठिन होता है, इसलिए यह सबसे कम तरल है।\nEnglish: Real estate is difficult to convert into cash quickly, so it has the least liquidity."
+    },
+    {
+      "id": "C10ECO-03-047",
+      "q": "रूस की मुद्रा कौन-सी है? / What is the currency of Russia?",
+      "options": [
+        "रूबल / Ruble",
+        "रियाल / Rial",
+        "दीनार / Dinar",
+        "टका / Taka"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: रूस की मुद्रा रूबल है।\nEnglish: The currency of Russia is the ruble."
+    },
+    {
+      "id": "C10ECO-03-048",
+      "q": "भारत में मुद्रा की पूर्ति और साख पर नियंत्रण कौन करता है? / Who controls money supply and credit in India?",
+      "options": [
+        "भारतीय रिजर्व बैंक / Reserve Bank of India",
+        "भारतीय स्टेट बैंक / State Bank of India",
+        "वित्त मंत्रालय / Ministry of Finance",
+        "नीति आयोग / NITI Aayog"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: भारतीय रिजर्व बैंक देश की मौद्रिक नीति और बैंकिंग प्रणाली का नियंत्रण करता है।\nEnglish: The Reserve Bank of India controls the country's monetary policy and banking system."
+    }
+  ]
+}

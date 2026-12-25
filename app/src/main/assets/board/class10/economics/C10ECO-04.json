@@ -1,0 +1,535 @@
+{
+  "chapter": 4,
+  "chapterName": "हमारी वित्तीय संस्थाएँ / Our Financial Institutions",
+  "subject": "Economics",
+  "questions": [
+    {
+      "id": "C10ECO-04-001",
+      "q": "वित्तीय संस्थाएँ क्या होती हैं? / What are financial institutions?",
+      "options": [
+        "वे संस्थाएँ जो केवल यात्रा कराती हैं / Institutions that only arrange travel",
+        "वे संस्थाएँ जो धन का लेन-देन, बचत और साख की सुविधा देती हैं / Institutions that facilitate money transactions, savings and credit",
+        "वे संस्थाएँ जो केवल चुनाव कराती हैं / Institutions that only hold elections",
+        "वे संस्थाएँ जो केवल अनाज बेचती हैं / Institutions that only sell grain"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: बैंक, सहकारी समितियाँ, बीमा कंपनियाँ आदि वित्तीय संस्थाएँ हैं, जो धन के प्रवाह और साख को व्यवस्थित करती हैं।\nEnglish: Banks, cooperative societies and insurance companies are financial institutions that organise the flow of money and credit."
+    },
+    {
+      "id": "C10ECO-04-002",
+      "q": "वित्तीय संस्थाएँ मुख्यतः किन दो प्रकार की होती हैं? / Financial institutions are mainly of which two types?",
+      "options": [
+        "सरकारी और राजनीतिक / Government and political",
+        "संस्थागत और गैर-संस्थागत / Institutional and non-institutional",
+        "कृषि और उद्योग / Agricultural and industrial",
+        "ग्रामीण और शहरी / Rural and urban"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: वित्तीय संस्थाएँ संस्थागत (बैंक, सहकारी समितियाँ) और गैर-संस्थागत (साहूकार, व्यापारी, जमींदार) होती हैं।\nEnglish: Financial institutions are institutional (banks, cooperatives) and non-institutional (moneylenders, traders, landlords)."
+    },
+    {
+      "id": "C10ECO-04-003",
+      "q": "निम्नलिखित में से कौन गैर-संस्थागत वित्तीय स्रोत है? / Which of the following is a non-institutional source of finance?",
+      "options": [
+        "साहूकार / Moneylender",
+        "सहकारी बैंक / Cooperative bank",
+        "क्षेत्रीय ग्रामीण बैंक / Regional Rural Bank",
+        "व्यावसायिक बैंक / Commercial bank"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: साहूकार, व्यापारी और जमींदार गैर-संस्थागत स्रोत हैं; उन पर सरकारी नियंत्रण और बैंकिंग नियम लागू नहीं होते।\nEnglish: Moneylenders, traders and landlords are non-institutional sources; banking rules and regulation do not apply to them in the same way."
+    },
+    {
+      "id": "C10ECO-04-004",
+      "q": "निम्नलिखित में से कौन संस्थागत वित्तीय स्रोत है? / Which of the following is an institutional source of finance?",
+      "options": [
+        "जमींदार / Landlord",
+        "व्यावसायिक बैंक / Commercial bank",
+        "साहूकार / Moneylender",
+        "व्यापारी / Trader"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: व्यावसायिक बैंक एक संस्थागत वित्तीय संस्था है, जो जमा स्वीकार करता है और ऋण देता है।\nEnglish: A commercial bank is an institutional financial body that accepts deposits and gives loans."
+    },
+    {
+      "id": "C10ECO-04-005",
+      "q": "व्यावसायिक बैंक किसे कहते हैं? / What is a commercial bank?",
+      "options": [
+        "वह संस्था जो केवल कर वसूलती है / An institution that only collects taxes",
+        "वह संस्था जो केवल वस्तुएँ बनाती है / An institution that only manufactures goods",
+        "वह संस्था जो केवल बीमा करती है / An institution that only provides insurance",
+        "वह बैंक जो जमा स्वीकार करता है और लाभ के लिए ऋण देता है / A bank that accepts deposits and gives loans for profit"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: व्यावसायिक बैंक जमा और ऋण का मुख्य कारोबार करता है और ब्याज के अंतर से लाभ कमाता है।\nEnglish: A commercial bank mainly deals in deposits and loans and earns profit from the interest margin."
+    },
+    {
+      "id": "C10ECO-04-006",
+      "q": "व्यावसायिक बैंक का सबसे महत्वपूर्ण कार्य क्या है? / What is the most important function of a commercial bank?",
+      "options": [
+        "जमा स्वीकार करना / Accepting deposits",
+        "मुद्रा छापना / Printing currency",
+        "कर वसूलना / Collecting taxes",
+        "बीमा पॉलिसी बेचना / Selling insurance policies"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जमा स्वीकार करना व्यावसायिक बैंक का आधारभूत कार्य है; इसी धन से वह ऋण देता है।\nEnglish: Accepting deposits is the basic function of a commercial bank; it lends from these funds."
+    },
+    {
+      "id": "C10ECO-04-007",
+      "q": "व्यापारियों और बड़ी संस्थाओं के लिए कौन-सा जमा खाता सबसे सुविधाजनक है? / Which deposit account is most convenient for traders and large institutions?",
+      "options": [
+        "बचत खाता / Savings account",
+        "आवर्ती जमा / Recurring deposit",
+        "सावधि जमा / Fixed deposit",
+        "चालू खाता / Current account"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: चालू खाते में जमा और निकासी पर प्रतिबंध नहीं होता तथा इसे माँग जमा कहा जाता है।\nEnglish: A current account has no restriction on deposits and withdrawals and is treated as a demand deposit."
+    },
+    {
+      "id": "C10ECO-04-008",
+      "q": "बचत खाते की मुख्य विशेषता क्या है? / What is the main feature of a savings account?",
+      "options": [
+        "इसमें असीमित ओवरड्राफ्ट मिलता है / It gives unlimited overdraft",
+        "सीमित निकासी के साथ बचत पर ब्याज मिलता है / It earns interest with limited withdrawals",
+        "इसमें कोई ब्याज नहीं मिलता / It earns no interest",
+        "इसका उपयोग केवल कंपनियाँ करती हैं / Only companies can use it"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: बचत खाते में आमतौर पर कुछ निश्चित निकासी होती हैं और जमा पर ब्याज मिलता है।\nEnglish: A savings account usually allows limited withdrawals and pays interest on deposits."
+    },
+    {
+      "id": "C10ECO-04-009",
+      "q": "सावधि जमा (Fixed Deposit) की विशेषता क्या है? / What is the feature of a fixed deposit?",
+      "options": [
+        "राशि प्रतिदिन निकाली जा सकती है / Money can be withdrawn daily",
+        "इस पर ब्याज नहीं मिलता / It earns no interest",
+        "निश्चित अवधि के लिए राशि जमा रहती है और अधिक ब्याज मिलता है / Money remains deposited for a fixed period and earns higher interest",
+        "यह केवल व्यापारी खोल सकते हैं / Only traders can open it"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: सावधि जमा में राशि तय समय तक बैंक में रहती है, इसलिए बैंक अधिक ब्याज देता है।\nEnglish: In a fixed deposit, money stays with the bank for a set period, so the bank pays higher interest."
+    },
+    {
+      "id": "C10ECO-04-010",
+      "q": "चालू जमा को किस अन्य नाम से जाना जाता है? / Current deposits are known by which other name?",
+      "options": [
+        "सावधि जमा / Fixed deposits",
+        "आवर्ती जमा / Recurring deposits",
+        "माँग जमा / Demand deposits",
+        "दीर्घकालीन जमा / Long-term deposits"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: चालू जमा को जब चाहे निकाला जा सकता है, इसलिए इसे माँग जमा कहते हैं।\nEnglish: Current deposits can be withdrawn on demand, so they are called demand deposits."
+    },
+    {
+      "id": "C10ECO-04-011",
+      "q": "व्यावसायिक बैंक मुख्य रूप से लाभ कैसे कमाते हैं? / How do commercial banks mainly earn profit?",
+      "options": [
+        "मुद्रा छापकर / By printing currency",
+        "ऋण पर लिए गए ब्याज और जमा पर दिए गए ब्याज के अंतर से / From the difference between interest received on loans and interest paid on deposits",
+        "वस्तुएँ बेचकर / By selling goods",
+        "कर वसूलकर / By collecting taxes"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: बैंक जमा पर कम ब्याज देते हैं और ऋण पर अधिक ब्याज लेते हैं; इसी अंतर से उनका लाभ होता है।\nEnglish: Banks pay lower interest on deposits and charge higher interest on loans; this difference is their profit."
+    },
+    {
+      "id": "C10ECO-04-012",
+      "q": "व्यावसायिक बैंक का दूसरा प्रमुख कार्य क्या है? / What is the second major function of a commercial bank?",
+      "options": [
+        "ऋण और अग्रिम प्रदान करना / Granting loans and advances",
+        "बीमा करना / Providing insurance",
+        "शेयर बाजार चलाना / Running the stock exchange",
+        "कर वसूलना / Collecting taxes"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: बैंक जमा के एक भाग को उत्पादक कार्यों के लिए ऋण और अग्रिम के रूप में देता है।\nEnglish: A bank uses a part of its deposits to give loans and advances for productive purposes."
+    },
+    {
+      "id": "C10ECO-04-013",
+      "q": "ओवरड्राफ्ट सुविधा का क्या अर्थ है? / What is meant by an overdraft facility?",
+      "options": [
+        "बैंक को दिए गए ऋण पर ब्याज / Interest on a loan given to the bank",
+        "चालू खाते में जमा से अधिक राशि निकालने की अनुमति / Permission to withdraw more than the balance in a current account",
+        "सावधि जमा से पहले राशि निकालने की अनुमति / Permission to withdraw before a fixed deposit matures",
+        "बिना खाते के ऋण लेना / Taking a loan without an account"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: ओवरड्राफ्ट में ग्राहक चालू खाते की जमा राशि से अधिक निकाल सकता है, पर अतिरिक्त राशि पर ब्याज देता है।\nEnglish: In an overdraft, a customer may withdraw more than the current account balance but pays interest on the excess."
+    },
+    {
+      "id": "C10ECO-04-014",
+      "q": "व्यावसायिक बैंक का एजेंसी कार्य कौन-सा है? / Which is an agency function of a commercial bank?",
+      "options": [
+        "ऋण देना / Giving loans",
+        "ग्राहकों को तिजोरी देना / Providing lockers to customers",
+        "प्रतिभूतियों की खरीद-बिक्री करना / Buying and selling of securities",
+        "जमा स्वीकार करना / Accepting deposits"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ग्राहक की ओर से प्रतिभूतियों की खरीद-बिक्री, बिलों का भुगतान आदि बैंक के एजेंसी कार्य हैं।\nEnglish: Buying and selling securities and paying bills on behalf of customers are agency functions of a bank."
+    },
+    {
+      "id": "C10ECO-04-015",
+      "q": "बैंक द्वारा ग्राहकों को तिजोरी (Locker) देना किस प्रकार का कार्य है? / Providing lockers to customers by a bank is which type of function?",
+      "options": [
+        "मौद्रिक नीति का कार्य / Monetary policy function",
+        "कर वसूली का कार्य / Tax collection function",
+        "सहायक या उपयोगिता कार्य / Secondary or utility function",
+        "प्राथमिक कार्य / Primary function"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: ग्राहकों के बहुमूल्य सामान की सुरक्षित रखवाली के लिए तिजोरी देना बैंक का सहायक सेवा कार्य है।\nEnglish: Providing lockers for the safe custody of customers' valuables is a secondary service function of a bank."
+    },
+    {
+      "id": "C10ECO-04-016",
+      "q": "भारत में सहकारी साख व्यवस्था की संरचना कैसी है? / What is the structure of the cooperative credit system in India?",
+      "options": [
+        "दो-स्तरीय: बैंक और बीमा कंपनी / Two-tier: bank and insurance company",
+        "एक-स्तरीय: केवल राज्य बैंक / One-tier: only a state bank",
+        "चार-स्तरीय: ग्राम, प्रखंड, जिला और केंद्र / Four-tier: village, block, district and centre",
+        "त्रिस्तरीय: प्राथमिक साख समिति, जिला सहकारी बैंक और राज्य सहकारी बैंक / Three-tier: primary credit society, district cooperative bank and state cooperative bank"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सहकारी साख व्यवस्था गाँव स्तर पर प्राथमिक समिति, जिला स्तर पर सहकारी बैंक और राज्य स्तर पर राज्य सहकारी बैंक से बनती है।\nEnglish: The cooperative credit system consists of primary societies at village level, cooperative banks at district level and a state cooperative bank at state level."
+    },
+    {
+      "id": "C10ECO-04-017",
+      "q": "प्राथमिक कृषि साख समिति मुख्यतः किस प्रकार का ऋण देती है? / What type of loan does a Primary Agricultural Credit Society mainly give?",
+      "options": [
+        "केवल विदेशी मुद्रा ऋण / Only foreign currency loans",
+        "केवल आवास ऋण / Only housing loans",
+        "केवल दीर्घकालीन ऋण / Only long-term loans",
+        "अल्पकालीन और मध्यम अवधि का ऋण / Short-term and medium-term loans"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: प्राथमिक कृषि साख समितियाँ किसानों को बुवाई, खाद आदि के लिए अल्पकालीन और मध्यम अवधि के ऋण देती हैं।\nEnglish: Primary agricultural credit societies give short-term and medium-term loans to farmers for seeds, fertiliser and similar needs."
+    },
+    {
+      "id": "C10ECO-04-018",
+      "q": "किसानों को दीर्घकालीन ऋण मुख्य रूप से कौन देता है? / Who mainly provides long-term loans to farmers?",
+      "options": [
+        "साहूकार / Moneylender",
+        "भूमि विकास बैंक / Land Development Bank",
+        "व्यापारी / Trader",
+        "प्राथमिक कृषि साख समिति / Primary Agricultural Credit Society"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: भूमि विकास बैंक कृषि के विकास, सिंचाई और भूमि सुधार के लिए दीर्घकालीन ऋण प्रदान करता है।\nEnglish: Land Development Banks provide long-term loans for agricultural development, irrigation and land improvement."
+    },
+    {
+      "id": "C10ECO-04-019",
+      "q": "भूमि विकास बैंक को पहले किस नाम से जाना जाता था? / What was the Land Development Bank earlier known as?",
+      "options": [
+        "सहकारी बैंक / Cooperative Bank",
+        "भूमि बंधक बैंक / Land Mortgage Bank",
+        "नाबार्ड / NABARD",
+        "क्षेत्रीय ग्रामीण बैंक / Regional Rural Bank"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: भूमि विकास बैंक का पुराना नाम भूमि बंधक बैंक था।\nEnglish: The Land Development Bank was earlier called the Land Mortgage Bank."
+    },
+    {
+      "id": "C10ECO-04-020",
+      "q": "क्षेत्रीय ग्रामीण बैंक की स्थापना किस वर्ष हुई? / In which year were Regional Rural Banks established?",
+      "options": [
+        "1969 / 1969",
+        "1982 / 1982",
+        "1975 / 1975",
+        "1991 / 1991"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: क्षेत्रीय ग्रामीण बैंकों की स्थापना 1975 में हुई थी।\nEnglish: Regional Rural Banks were established in 1975."
+    },
+    {
+      "id": "C10ECO-04-021",
+      "q": "क्षेत्रीय ग्रामीण बैंक किनकी आवश्यकताओं को पूरा करने के लिए स्थापित किए गए? / Regional Rural Banks were established to meet the needs of which groups?",
+      "options": [
+        "साहूकार / Moneylenders",
+        "बड़े औद्योगिक घराने / Large industrial houses",
+        "विदेशी बैंक / Foreign banks",
+        "सीमांत और छोटे किसान / Marginal and small farmers"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: क्षेत्रीय ग्रामीण बैंक छोटे और सीमांत किसानों, कारीगरों तथा कमजोर वर्गों की साख आवश्यकताएँ पूरी करने के लिए बनाए गए।\nEnglish: Regional Rural Banks were set up to meet the credit needs of small and marginal farmers, artisans and weaker sections."
+    },
+    {
+      "id": "C10ECO-04-022",
+      "q": "क्षेत्रीय ग्रामीण बैंक में केंद्र सरकार, राज्य सरकार और प्रायोजक बैंक का हिस्सा क्रमशः कितना होता है? / What is the share of the central government, state government and sponsor bank in a Regional Rural Bank respectively?",
+      "options": [
+        "15%, 35% और 50% / 15%, 35% and 50%",
+        "35%, 50% और 15% / 35%, 50% and 15%",
+        "50%, 15% और 35% / 50%, 15% and 35%",
+        "50%, 35% और 15% / 50%, 35% and 15%"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: RRB की चुकता पूँजी में केंद्र सरकार 50%, राज्य सरकार 15% और प्रायोजक बैंक 35% का योगदान करते हैं।\nEnglish: In an RRB's paid-up capital, the central government contributes 50%, the state government 15% and the sponsor bank 35%."
+    },
+    {
+      "id": "C10ECO-04-023",
+      "q": "NABARD का पूरा नाम क्या है? / What is the full form of NABARD?",
+      "options": [
+        "राष्ट्रीय कृषि और ग्रामीण सहकारी बैंक / National Agricultural and Rural Cooperative Bank",
+        "राष्ट्रीय कृषि और ग्रामीण विकास बैंक / National Bank for Agriculture and Rural Development",
+        "राष्ट्रीय उद्योग और कृषि विकास बैंक / National Bank for Industry and Agricultural Development",
+        "राष्ट्रीय आवास और ग्रामीण विकास बैंक / National Housing and Rural Development Bank"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: NABARD का अर्थ राष्ट्रीय कृषि और ग्रामीण विकास बैंक है।\nEnglish: NABARD stands for National Bank for Agriculture and Rural Development."
+    },
+    {
+      "id": "C10ECO-04-024",
+      "q": "NABARD की स्थापना किस वर्ष हुई? / In which year was NABARD established?",
+      "options": [
+        "1975 / 1975",
+        "1982 / 1982",
+        "1990 / 1990",
+        "1969 / 1969"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: NABARD की स्थापना 12 जुलाई 1982 को हुई थी।\nEnglish: NABARD was established on 12 July 1982."
+    },
+    {
+      "id": "C10ECO-04-025",
+      "q": "NABARD किस माध्यम से ग्रामीण विकास में सहायता करता है? / How does NABARD support rural development?",
+      "options": [
+        "कृषि और ग्रामीण विकास के लिए पुनर्वित्त प्रदान करके / By providing refinance for agriculture and rural development",
+        "विदेशी व्यापार पर प्रतिबंध लगाकर / By banning foreign trade",
+        "मुद्रा छापकर / By printing currency",
+        "सीधे कर वसूलकर / By collecting taxes directly"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: NABARD बैंकों, सहकारी संस्थाओं और ग्रामीण बैंकों को पुनर्वित्त देता है, जिससे वे किसानों और ग्रामीण कार्यों को ऋण दे सकें।\nEnglish: NABARD gives refinance to banks, cooperatives and rural banks so that they can lend to farmers and rural activities."
+    },
+    {
+      "id": "C10ECO-04-026",
+      "q": "'बैंकों का बैंक' किसे कहा जाता है? / Which institution is called the 'bank of banks'?",
+      "options": [
+        "भारतीय स्टेट बैंक / State Bank of India",
+        "NABARD / NABARD",
+        "भारतीय रिजर्व बैंक / Reserve Bank of India",
+        "SIDBI / SIDBI"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भारतीय रिजर्व बैंक व्यावसायिक बैंकों के लिए बैंकर का बैंक है और उनका नियंत्रण तथा पुनर्वित्त करता है।\nEnglish: The Reserve Bank of India is the banker's bank for commercial banks and regulates and refinances them."
+    },
+    {
+      "id": "C10ECO-04-027",
+      "q": "भारत में मौद्रिक नीति कौन तैयार करता है? / Who formulates monetary policy in India?",
+      "options": [
+        "नीति आयोग / NITI Aayog",
+        "भारतीय स्टेट बैंक / State Bank of India",
+        "भारतीय रिजर्व बैंक / Reserve Bank of India",
+        "वित्त मंत्रालय / Ministry of Finance"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: भारतीय रिजर्व बैंक देश की मौद्रिक नीति बनाता और लागू करता है।\nEnglish: The Reserve Bank of India formulates and implements the country's monetary policy."
+    },
+    {
+      "id": "C10ECO-04-028",
+      "q": "SIDBI का मुख्य कार्य क्या है? / What is the main role of SIDBI?",
+      "options": [
+        "केवल आवास ऋण देना / Only giving housing loans",
+        "केवल कृषि उत्पादन बढ़ाना / Only increasing agricultural production",
+        "केवल विदेशी व्यापार करना / Only conducting foreign trade",
+        "सूक्ष्म, लघु और मध्यम उद्योगों को वित्त उपलब्ध कराना / Providing finance to micro, small and medium enterprises"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: SIDBI लघु उद्योगों के लिए शिखर वित्तीय संस्था है और उन्हें ऋण व पुनर्वित्त देती है।\nEnglish: SIDBI is the apex financial institution for small industries and provides them loans and refinance."
+    },
+    {
+      "id": "C10ECO-04-029",
+      "q": "EXIM Bank का मुख्य कार्य क्या है? / What is the main function of EXIM Bank?",
+      "options": [
+        "केवल किसानों को बीज देना / Only providing seeds to farmers",
+        "केवल राज्य सरकारों को कर देना / Only giving taxes to state governments",
+        "भारत के आयात और निर्यात व्यापार को वित्त उपलब्ध कराना / Financing India's import and export trade",
+        "केवल घरेलू बचत लेना / Only collecting household savings"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: एक्जिम बैंक अंतर्राष्ट्रीय व्यापार और निर्यात-आयात से जुड़े वित्तीय लेन-देन को सहायता देता है।\nEnglish: EXIM Bank supports international trade and finance related to exports and imports."
+    },
+    {
+      "id": "C10ECO-04-030",
+      "q": "पूँजी बाजार से क्या तात्पर्य है? / What is meant by the capital market?",
+      "options": [
+        "केवल कर संग्रह / Only tax collection",
+        "दीर्घकालीन धन जुटाने और निवेश की व्यवस्था / The arrangement for raising long-term funds and investment",
+        "केवल विदेशी मुद्रा विनिमय / Only foreign exchange",
+        "अल्पकालीन दैनिक साख की व्यवस्था / Arrangement for short-term day-to-day credit"
+      ],
+      "answer": 1,
+      "explanation": "Hindi: पूँजी बाजार में शेयर, डिबेंचर और बॉन्ड आदि दीर्घकालीन प्रतिभूतियों का लेन-देन होता है।\nEnglish: The capital market deals in long-term securities such as shares, debentures and bonds."
+    },
+    {
+      "id": "C10ECO-04-031",
+      "q": "मुद्रा बाजार और पूँजी बाजार में मुख्य अंतर क्या है? / What is the main difference between the money market and the capital market?",
+      "options": [
+        "मुद्रा बाजार दीर्घकालीन और पूँजी बाजार अल्पकालीन धन से संबंधित है / The money market deals in long-term funds and the capital market in short-term funds",
+        "दोनों केवल विदेशी मुद्रा से संबंधित हैं / Both deal only in foreign currency",
+        "मुद्रा बाजार अल्पकालीन और पूँजी बाजार दीर्घकालीन धन से संबंधित है / The money market deals in short-term funds and the capital market in long-term funds",
+        "दोनों में कोई अंतर नहीं है / There is no difference between them"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: मुद्रा बाजार में एक वर्ष तक की अल्पकालीन साख का लेन-देन होता है, जबकि पूँजी बाजार दीर्घकालीन निवेश के लिए है।\nEnglish: The money market deals in short-term credit up to one year, while the capital market is for long-term investment."
+    },
+    {
+      "id": "C10ECO-04-032",
+      "q": "शेयर बाजार (Stock Exchange) किसका प्रमुख भाग है? / The stock exchange is a major part of which market?",
+      "options": [
+        "सरकारी कर विभाग / Government tax department",
+        "मुद्रा बाजार / Money market",
+        "कृषि मंडी / Agricultural market",
+        "पूँजी बाजार / Capital market"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: शेयर बाजार में कंपनियों के शेयर और प्रतिभूतियों की खरीद-बिक्री होती है, इसलिए यह पूँजी बाजार का भाग है।\nEnglish: Shares and securities of companies are bought and sold on the stock exchange, so it is part of the capital market."
+    },
+    {
+      "id": "C10ECO-04-033",
+      "q": "भारत में प्रतिभूति बाजार का नियामक कौन है? / Who is the regulator of the securities market in India?",
+      "options": [
+        "भारतीय रिजर्व बैंक / Reserve Bank of India",
+        "NABARD / NABARD",
+        "SIDBI / SIDBI",
+        "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) / Securities and Exchange Board of India (SEBI)"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: SEBI निवेशकों के हितों की रक्षा करता है और प्रतिभूति बाजार को नियंत्रित करता है।\nEnglish: SEBI protects investors' interests and regulates the securities market."
+    },
+    {
+      "id": "C10ECO-04-034",
+      "q": "बीमा (Insurance) का मुख्य उद्देश्य क्या है? / What is the main purpose of insurance?",
+      "options": [
+        "केवल ऋण देना / Only giving loans",
+        "केवल शेयर खरीदना / Only buying shares",
+        "जोखिम को कई लोगों में बाँटकर नुकसान से सुरक्षा देना / To protect against loss by spreading risk among many people",
+        "केवल कर बचाना / Only saving taxes"
+      ],
+      "answer": 2,
+      "explanation": "Hindi: बीमा में छोटा प्रीमियम देकर बड़े जोखिम से सुरक्षा प्राप्त की जाती है।\nEnglish: In insurance, a small premium gives protection against a large risk."
+    },
+    {
+      "id": "C10ECO-04-035",
+      "q": "जीवन बीमा और सामान्य बीमा में अंतर क्या है? / What is the difference between life insurance and general insurance?",
+      "options": [
+        "जीवन बीमा व्यक्ति के जीवन से संबंधित है, सामान्य बीमा संपत्ति और अन्य जोखिमों से / Life insurance relates to a person's life, general insurance to property and other risks",
+        "सामान्य बीमा केवल मृत्यु का होता है / General insurance covers only death",
+        "जीवन बीमा केवल वाहनों का होता है / Life insurance covers only vehicles",
+        "दोनों एक ही हैं / Both are the same"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: जीवन बीमा मृत्यु या बीमारी जैसे जीवन-संबंधी जोखिम को कवर करता है; सामान्य बीमा में वाहन, इमारत, फसल आदि आते हैं।\nEnglish: Life insurance covers life-related risks such as death or illness; general insurance covers vehicles, buildings, crops and similar risks."
+    },
+    {
+      "id": "C10ECO-04-036",
+      "q": "म्यूचुअल फंड (Mutual Fund) क्या है? / What is a mutual fund?",
+      "options": [
+        "केवल सरकारी कर जमा करने वाली संस्था / An institution that only collects government taxes",
+        "केवल कृषि ऋण देने वाली समिति / A society that only gives farm loans",
+        "केवल विदेशी मुद्रा रखने वाला बैंक / A bank that only holds foreign currency",
+        "कई निवेशकों का धन जमा करके प्रतिभूतियों में निवेश करने वाली संस्था / An institution that pools money from many investors and invests in securities"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: म्यूचुअल फंड छोटी बचत को एकत्र करके शेयर, बॉन्ड आदि में निवेश करता है और लाभ निवेशकों को बाँटता है।\nEnglish: A mutual fund collects small savings, invests them in shares, bonds and similar instruments, and shares returns with investors."
+    },
+    {
+      "id": "C10ECO-04-037",
+      "q": "गैर-बैंकिंग वित्तीय कंपनी (NBFC) क्या है? / What is a non-banking financial company (NBFC)?",
+      "options": [
+        "वह वित्तीय कंपनी जो ऋण और निवेश की सुविधा देती है पर पूरा बैंक नहीं है / A financial company that gives loans and investment services but is not a full bank",
+        "वह संस्था जो मुद्रा जारी करती है / An institution that issues currency",
+        "वह बैंक जो चेक जारी करता है और जमा स्वीकार करता है / A bank that issues cheques and accepts deposits",
+        "वह कंपनी जो केवल सरकारी कर वसूलती है / A company that only collects government taxes"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: NBFC ऋण और अन्य वित्तीय सेवाएँ देती है, लेकिन उसके पास बैंक जैसी पूर्ण बैंकिंग अनुमति नहीं होती।\nEnglish: An NBFC gives loans and other financial services but does not have a full banking licence."
+    },
+    {
+      "id": "C10ECO-04-038",
+      "q": "भारत की वित्तीय राजधानी किस शहर को कहा जाता है? / Which city is called the financial capital of India?",
+      "options": [
+        "मुंबई / Mumbai",
+        "पटना / Patna",
+        "बेंगलुरु / Bengaluru",
+        "दिल्ली / Delhi"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: मुंबई में बॉम्बे स्टॉक एक्सचेंज, बैंकों और वित्तीय संस्थाओं की बड़ी उपस्थिति के कारण इसे वित्तीय राजधानी कहा जाता है।\nEnglish: Mumbai is called the financial capital because of the Bombay Stock Exchange, banks and major financial institutions located there."
+    },
+    {
+      "id": "C10ECO-04-039",
+      "q": "सहकारी साख समिति अधिनियम किस वर्ष पारित हुआ? / In which year was the Cooperative Credit Society Act passed?",
+      "options": [
+        "1947 / 1947",
+        "1912 / 1912",
+        "1919 / 1919",
+        "1904 / 1904"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: सहकारी साख समिति अधिनियम 1904 में पारित हुआ, जिससे सहकारी साख संस्थाओं को कानूनी आधार मिला।\nEnglish: The Cooperative Credit Society Act was passed in 1904 and gave a legal base to cooperative credit institutions."
+    },
+    {
+      "id": "C10ECO-04-040",
+      "q": "पूँजी बाजार का भाग कौन-सा है? / Which of the following is a part of the capital market?",
+      "options": [
+        "प्रतिभूति बाजार, औद्योगिक बाजार और विकास वित्तीय संस्थाएँ—ये सभी / Securities market, industrial market and development financial institutions—all of these",
+        "केवल प्रतिभूति बाजार / Securities market only",
+        "केवल विकास वित्तीय संस्थाएँ / Development financial institutions only",
+        "केवल औद्योगिक बाजार / Industrial market only"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: पूँजी बाजार में प्रतिभूति बाजार, औद्योगिक बाजार और विकास वित्तीय संस्थाएँ सभी सम्मिलित हैं।\nEnglish: The capital market includes the securities market, industrial market and development financial institutions."
+    },
+    {
+      "id": "C10ECO-04-041",
+      "q": "सहकारिता के मूल तत्व कौन-से हैं? / What are the basic elements of a cooperative?",
+      "options": [
+        "आपसी सहयोग, स्वैच्छिक सदस्यता और लोकतांत्रिक कार्यप्रणाली—ये सभी / Mutual cooperation, voluntary membership and democratic functioning—all of these",
+        "केवल लोकतांत्रिक कार्यप्रणाली / Democratic functioning only",
+        "केवल आपसी सहयोग / Mutual cooperation only",
+        "केवल स्वैच्छिक सदस्यता / Voluntary membership only"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: सहकारी संस्था आपसी सहयोग, स्वैच्छिक सदस्यता और लोकतांत्रिक प्रबंधन के सिद्धांतों पर चलती है।\nEnglish: A cooperative works on the principles of mutual cooperation, voluntary membership and democratic management."
+    },
+    {
+      "id": "C10ECO-04-042",
+      "q": "निम्नलिखित में से कौन-सा बैंक सबसे पहले स्थापित हुआ? / Which of the following banks was established first?",
+      "options": [
+        "सेंट्रल बैंक ऑफ इंडिया / Central Bank of India",
+        "बैंक ऑफ इंडिया / Bank of India",
+        "इंडियन बैंक / Indian Bank",
+        "पंजाब नेशनल बैंक / Punjab National Bank"
+      ],
+      "answer": 3,
+      "explanation": "Hindi: दिए गए विकल्पों में पंजाब नेशनल बैंक (1894) सबसे पहले स्थापित हुआ।\nEnglish: Among the given options, Punjab National Bank (1894) was established first."
+    },
+    {
+      "id": "C10ECO-04-043",
+      "q": "निम्नलिखित में से कौन व्यावसायिक बैंक का कार्य नहीं है? / Which of the following is not a function of a commercial bank?",
+      "options": [
+        "करेंसी नोट जारी करना / Issuing currency notes",
+        "ग्राहकों को तिजोरी देना / Providing lockers to customers",
+        "ऋण देना / Giving loans",
+        "जमा स्वीकार करना / Accepting deposits"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: करेंसी नोट जारी करना भारतीय रिजर्व बैंक का कार्य है, व्यावसायिक बैंक का नहीं।\nEnglish: Issuing currency notes is the function of the Reserve Bank of India, not of a commercial bank."
+    },
+    {
+      "id": "C10ECO-04-044",
+      "q": "सहकारी साख व्यवस्था में राज्य स्तर पर सर्वोच्च संस्था कौन है? / Which institution is at the apex of the cooperative credit system at state level?",
+      "options": [
+        "राज्य सहकारी बैंक / State Cooperative Bank",
+        "प्राथमिक कृषि साख समिति / Primary Agricultural Credit Society",
+        "जिला केंद्रीय सहकारी बैंक / District Central Cooperative Bank",
+        "भूमि विकास बैंक / Land Development Bank"
+      ],
+      "answer": 0,
+      "explanation": "Hindi: राज्य सहकारी बैंक राज्य स्तर पर सहकारी साख व्यवस्था की शिखर संस्था है।\nEnglish: The State Cooperative Bank is the apex institution of the cooperative credit structure at state level."
+    }
+  ]
+}

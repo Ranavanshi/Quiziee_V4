@@ -1,0 +1,84 @@
+BIHAR BOARD CLASS 10 ECONOMICS - 300 VVI BILINGUAL MCQs
+VALIDATION REPORT
+==========================================================
+
+1. JSON FILES
+   Chapter JSON files parsed: 7/7
+   VERIFIED_PYQ_INDEX.json parsed: yes
+
+2. QUESTION COUNT
+   Total questions: 300
+   Chapter 1: 46 (expected 46)
+   Chapter 2: 46 (expected 46)
+   Chapter 3: 48 (expected 48)
+   Chapter 4: 44 (expected 44)
+   Chapter 5: 44 (expected 44)
+   Chapter 6: 38 (expected 38)
+   Chapter 7: 34 (expected 34)
+
+3. SCHEMA AND OPTIONS
+   Every question has exactly 4 options: PASS
+   Every answer index is 0-3: PASS
+   Every question, option and explanation is bilingual: PASS
+   No extra question-level fields: PASS
+   Correct option rechecked after shuffling against source: PASS
+
+4. IDS AND DUPLICATES
+   Unique IDs: PASS
+   ID pattern C10ECO-XX-NNN: PASS
+   Exact repeated questions: 0
+   Near-duplicate screen >=0.80 Jaccard: 0 pairs
+   Lower-similarity shared-template pairs (0.72-0.79): 23 - manually reviewed as distinct concepts
+
+5. ANSWER POSITION DISTRIBUTION
+   A (index 0): 75
+   B (index 1): 75
+   C (index 2): 75
+   D (index 3): 75
+
+   Chapter-wise distribution:
+   Chapter 1: A=12, B=12, C=11, D=11
+   Chapter 2: A=11, B=11, C=12, D=12
+   Chapter 3: A=12, B=12, C=12, D=12
+   Chapter 4: A=11, B=11, C=11, D=11
+   Chapter 5: A=11, B=11, C=11, D=11
+   Chapter 6: A=10, B=9, C=10, D=9
+   Chapter 7: A=8, B=9, C=8, D=9
+
+6. ANSWER PATTERN AUDIT
+   Longest run of the same answer position: 2
+   Fixed A-B-C-D / D-C-B-A cycles: 0
+   Global 25/25/25/25 balance: PASS
+   Per-chapter balance: PASS (each chapter within 1 question of equal A/B/C/D)
+
+7. PYQ INDEX
+   Verified PYQs indexed: 53
+   PYQ years: 2022, 2024, 2025, 2026
+   PYQ subject codes/sets: 111 Set A, 111 Set D, 111 Set E, 211 Set G
+   Every PYQ ID exists in chapter JSON: PASS
+   Every PYQ has a source URL: PASS
+
+8. CONTENT REVIEW (FULL 300-QUESTION RECHECK)
+   All 300 questions re-read for facts, answer keys and option quality.
+   Factual error corrected: 1
+     C10ECO-07-018: World Consumer Rights Day was wrongly shown as 24 December.
+     It is now National Consumer Day in India, observed on 24 December.
+   Correct answer keys checked against source wording and textbook: PASS
+   Language, name or precision corrections: 6 questions
+   Weak or silly options rewritten: 34 questions
+   Total questions changed: 41
+   PYQ wording and options kept exact; only one PYQ explanation language order was fixed.
+   (PYQ answer keys and options were not altered.)
+
+9. FINAL RESULT
+   Errors: 0
+   Status: PASS
+
+10. ZIP ARCHIVE
+   Archive name: Bihar_Board_Class10_Economics_300_VVI_Bilingual.zip
+   Expected files: 11
+   Files present: 11
+   CRC / testzip: PASS
+   File hashes match files on disk: PASS
+   ZIP opens successfully: PASS
+   Final status: PASS
